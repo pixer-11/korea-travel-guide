@@ -37,6 +37,10 @@ export const REGION_ALIAS = {
   // Tianzhong is a township in Changhua County. Its only guide was folded into
   // the Changhua one (2026-11-09), which left the hub with nothing on it.
   tianzhong: 'changhua',
+  // Tsonjin Boldog is one sight, the Chinggis Khaan statue beside the road from
+  // Ulaanbaatar to Terelj. Its only guide was the Danzanravjaa Museum, which is
+  // in Sainshand, 460 km away (2026-12-24); with that moved the hub was empty.
+  'tsonjin-boldog': 'terelj',
 };
 
 /** The region name a post should carry for each canonical slug above. */
@@ -52,6 +56,7 @@ export const REGION_CANONICAL_NAME = {
   frankfurt: 'Frankfurt',
   'new-taipei': 'New Taipei',
   changhua: 'Changhua',
+  terelj: 'Terelj',
 };
 
 /** The canonical region name for `region`, or null when it is not an alias source. */

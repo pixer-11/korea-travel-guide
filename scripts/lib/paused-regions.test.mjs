@@ -7,7 +7,10 @@ import { buildRotatedQueue } from '../generate.mjs';
 const { countries } = JSON.parse(readFileSync('data/countries.json', 'utf8'));
 const { targets } = JSON.parse(readFileSync('data/targets.json', 'utf8'));
 const PILOT = ['Matsuyama', 'Takamatsu', 'Naoshima', 'Teshima', 'Okayama', 'Kurashiki', 'Sapa'];
-const inPilot = (t) => PILOT.includes(t.region);
+// Listed for its one guide (the Danzanravjaa Museum), not to be filled up: a
+// small Gobi railway town, paused the day it was added (2026-12-24).
+const PAUSED = [...PILOT, 'Sainshand'];
+const inPilot = (t) => PAUSED.includes(t.region);
 const active = countries.filter((c) => c.active);
 const without = active.map(({ pausedRegions, ...c }) => c);
 
@@ -24,7 +27,7 @@ test('the pilot cities queue no place guide, from targets or from templates', ()
 });
 
 test('a hand-dispatched CITY run on a paused city writes nothing; on another city it still runs', () => {
-  for (const city of PILOT) assert.deepEqual(buildRotatedQueue(targets, new Set(), active, [], { onlyRegion: city }), [], city);
+  for (const city of PAUSED) assert.deepEqual(buildRotatedQueue(targets, new Set(), active, [], { onlyRegion: city }), [], city);
   assert.ok(buildRotatedQueue(targets, new Set(), active, [], { onlyRegion: 'Kyoto' }).length > 0);
 });
 

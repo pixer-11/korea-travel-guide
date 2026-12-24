@@ -1,6 +1,6 @@
 ---
 title: "THE MART: Chicago Travel Guide (4.5★)"
-description: THE MART in Chicago (formally the Merchandise Mart, on the river at 222 W Merchandise Mart Plaza) is the massive wholesale design building on the north bank of the Chicago River, best known for its trade-only furniture showrooms and public design events. 4.5★ (2,590 reviews). What visitors say, hours, and tips.
+description: THE MART, formally the Merchandise Mart, is Chicago's giant Art Deco wholesale building on the river. See the 1930s lobby murals on a weekday, and the free light show on its river front from April to December. 4.5★ (2,590 reviews).
 country: "United States"
 region: "Chicago"
 category: "hidden-gem"
@@ -20,26 +20,26 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/49d77968f964a520275d1fe3"
 place:
-  id: "ChIJbWgo47YsDogRu4biFIJq-EM"
-  name: "THE MART"
-  address: "222 W Merchandise Mart Plaza, Chicago, IL 60654, USA"
+  id: ChIJbWgo47YsDogRu4biFIJq-EM
+  name: THE MART
+  address: 222 W Merchandise Mart Plaza, Chicago, IL 60654, USA
   rating: 4.5
   userRatingsTotal: 2590
-  googleMapsUrl: "https://maps.google.com/?cid=4897781701694097083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=4897781701694097083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 41.888409599999996
   lng: -87.6354498
-  phone: "+1 800-677-6278"
+  phone: +1 800-677-6278
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: Closed"
-    - "Sunday: Closed"
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: Closed'
+    - 'Sunday: Closed'
   busyness:
-    updated: 2026-09-22
+    updated: 2026-09-22T00:00:00.000Z
     weekdayBusy:
       - 9
       - 10
@@ -49,63 +49,59 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_4d452d714a49466962347552676f44735937346f6757624a496843"
+    venueId: ven_4d452d714a49466962347552676f44735937346f6757624a496843
+  hoursSource: https://www.themart.com/plan-your-visit/
 tags:
   - "chicago"
   - "local market"
-quickAnswer: "THE MART in Chicago (formally the Merchandise Mart, on the river at 222 W Merchandise Mart Plaza) is the massive wholesale design building on the north bank of the Chicago River, best known for its trade-only furniture showrooms and public design events. It's open weekdays 9am-5pm and closed Saturday and Sunday, so plan a weekday visit around a trade show or the building's public-facing shops and river-level restaurants. Give yourself at least an hour just to get oriented in the lobby before heading up."
+quickAnswer: 'THE MART, formally the Merchandise Mart, is a huge Art Deco wholesale building on the north bank of the Chicago River. Visitors come for the 1930s lobby and its murals, the food hall, and ART on THE MART, the free light show on the river front. Go inside on a weekday: the shops and food hall open 9am to 6pm, Monday to Friday, and close on Sunday. Check before a Saturday trip. The light show runs Thursday to Sunday evenings from April to late December.'
 faq:
-  - q: "What are THE MART's hours?"
-    a: "It's open 9am to 5pm Monday through Friday and completely closed on Saturday and Sunday, so any visit needs to be planned for a weekday."
-  - q: "How do I get to THE MART by public transit?"
-    a: "Take the CTA Brown or Purple Line to the Merchandise Mart stop; the elevated tracks run right up to the building's north side, making it one of the easiest downtown Chicago stops to reach directly."
-  - q: "Can the public actually go inside and browse the showrooms?"
-    a: "Most upper-floor showrooms are trade-only and cater to interior designers and architects, but the ground floor has restaurants and retail open to anyone, and trade show weeks often open normally closed floors to a wider audience."
-  - q: "Is THE MART worth visiting if I'm not in the design industry?"
-    a: "Yes for the building itself and any trade show happening that week; the scale of the structure and its Art Deco lobby details are worth seeing even without showroom access."
-  - q: "What's nearby if I want to combine THE MART with other sights?"
-    a: "It sits right on the Chicago River next to the Riverwalk and is a short walk from both the Loop and River North, so it slots easily into a downtown walking day."
+  - q: What are THE MART's hours?
+    a: The shops and food hall are open from 9am to 6pm, Monday to Friday, and closed on Sunday. THE MART's website gives two answers for Saturday, 10am to 3pm on the home page and closed on the visitor page, so check before you go. Showrooms set their own hours.
+  - q: How do I get to THE MART by public transit?
+    a: Take the CTA Brown Line to Merchandise Mart. Purple Line Express trains stop there too, at weekday rush hours only. The station is on the Wells Street side and connects straight to the building's second floor. On weekdays, bus 37 stops on Orleans Street, at the other end.
+  - q: Can the public actually go inside and browse the showrooms?
+    a: You can walk into the lobby, the shops and the food hall. The kitchen and bath showrooms on the first floor are open to the public too. Many of the upper-floor showrooms sell only through designers, so ask at the door or at the information desk.
+  - q: Is THE MART worth visiting if I'm not in the design industry?
+    a: Yes, for half an hour on a weekday. The Art Deco lobby has 17 painted murals and a terrazzo floor laid out like a carpet, and eight giant bronze heads of American shopkeepers stand outside by the river.
+  - q: What's nearby if I want to combine THE MART with other sights?
+    a: The Riverwalk is on the opposite bank, and the Loop starts on the other side of the bridge. The restaurants of River North are a block or two behind the building.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
-You come to THE MART expecting a building and end up inside something closer to a small vertical city. This is the Merchandise Mart, a single structure so large it once had its own zip code, sitting on the north bank of the Chicago River just west of the Loop. It's a working wholesale hub first and a landmark second, and both facts shape how you should plan a visit.
+## A wholesale building with a painted lobby
 
-## What THE MART actually is
+When THE MART opened in 1930 it was the largest building in the world. It covers two city blocks, and the tower in the middle is 25 storeys high. Marshall Field & Co. built it so that shopkeepers from all over the country could order their stock under one roof. It was so big that until 2008 it had a ZIP code to itself. Joseph P. Kennedy bought it in 1945, and his family kept it until 1998.
 
-The building holds floor after floor of high-end home design and furniture showrooms, mostly wholesale spaces that sell to interior designers and architects rather than walk-in shoppers. Layered on top of that is a rotating lineup of trade shows, design weeks, and industry expos that periodically open parts of the building to a wider audience. The lobby and ground-floor retail feel like any large commercial atrium; the upper floors, where the showrooms live, feel like a different world entirely, quiet corridors lined with glass doors and furniture staged like film sets.
+It's still a working building. Most of the floors are offices and design showrooms, and about 30,000 people come through on a weekday.
 
-## Getting there and getting oriented
+## What to look for in the lobby
 
-THE MART sits right on the river at 222 W Merchandise Mart Plaza, with its own stop on the CTA Brown and Purple lines called Merchandise Mart, elevated tracks running almost directly into the building's north side. It's a short walk from the Loop and from River North, and the Chicago Riverwalk passes close enough that you can tack the building onto a walk along the water.
+- **The murals.** Look up at the band along the top of the walls. Jules Guerin painted trade around the world in 17 panels, in red and gold leaf, with each country's goods in front and its landmarks behind. Find Italy: Venetian glass, fishing boats and the Doge's Palace.
+- **The floor.** The green and orange terrazzo was designed to look like a carpet, and the building's initials are worked into the border.
+- **The heads outside.** Eight giant bronze busts stand on white pillars by the river and stare back at the front door. They're American shopkeepers, Woolworth, Marshall Field and Montgomery Ward among them. Kennedy ordered them in 1953.
 
-Once inside, head straight to the information desk in the main lobby; the floor directories are not always intuitive given how many showrooms share a level.
+## Upstairs: the showrooms
 
-- CTA Brown/Purple Line: Merchandise Mart stop, steps from the entrance
-- Walkable from River North and the Loop in under 15 minutes
-- Chicago Riverwalk runs along the river just across from the building, offering views of its facade
+There are more than 250 design showrooms, and each one sets its own rules on visitors. The kitchen and bath showrooms on the first floor are open to the public. Many of the upstairs ones sell only through designers, though some will let you look round. If a door is open, ask. "I'm not in the trade, may I look around?" is enough. The information desk in the lobby can tell you which ones take visitors.
 
-## The weekday-only rhythm
+## When to go in
 
-THE MART keeps strict business hours: 9am to 5pm, Monday through Friday, closed entirely on Saturday and Sunday. That schedule is a hangover from its identity as a trade building rather than a tourist attraction, and it means weekend visitors will find the doors locked no matter how good the building looks from the riverwalk. If you're building a Chicago weekend itinerary, this has to be a weekday stop, ideally paired with something else in the Loop or River North before or after.
+The shops and food hall open from 9am to 6pm, Monday to Friday, and close on Sunday. Saturday is unclear: THE MART's own website says 10am to 3pm on one page and closed on another. A weekday is the safe choice. If Saturday is your only day, check before you make the trip.
 
-## Showroom floors versus public floors
+In June a big trade fair, NeoCon, fills the building. It's a lively time to see the lobby, and a poor one if you came for the architecture.
 
-Most of the upper-floor showrooms are trade-only, meaning they're set up to sell to design professionals and won't necessarily welcome a browsing tourist the way a retail store would. The ground floor and lower levels function differently, with restaurants, a food hall-style setup, and occasional public retail that anyone can walk into. Trade shows change this equation for a few days at a time, opening normally closed floors to badge-holders and sometimes the general public, so it's worth checking what's scheduled before you go if you specifically want to see the design floors.
+## After dark: films on the river front
 
-## Trade show weeks
+From April to late December, ART on THE MART projects films across the whole river side of the building. It's free, and it runs for half an hour a night, Thursday to Sunday. In 2026 it started at 8:30pm in April and May, at 9pm from June to early September, and at 7:30pm after that. Watch from the Riverwalk on the opposite bank, between Wells and Franklin streets, where speakers carry the sound.
 
-The building's calendar of design and trade expos is really the reason it draws visitors beyond the design industry itself. During major show weeks the atrium fills with temporary booths, industry professionals move through in badge lanyards, and the normally hushed showroom floors get genuinely busy. Outside of those windows, the upper floors are much quieter, closer to a library than a market.
+## Getting there
 
-If your goal is people-watching and the buzz of an active trade show, time your visit to a scheduled event; if you'd rather see the architecture and river views without crowds, pick a plain midweek afternoon between shows.
+- **By train:** take the CTA Brown Line to Merchandise Mart, or the Purple Line Express at weekday rush hours. The station is on the Wells Street side, on the east, and connects to the building's second floor.
+- **On foot:** the building is just across the river from the Loop, and about 10 minutes from Ogilvie station.
+- **By bus:** on weekdays the 37 stops on Orleans Street, on the west side. The 125 does too, at rush hours only.
 
-## Reading the building itself
+## Fitting it in
 
-THE MART's scale is really the attraction even without a specific showroom to visit. The building was for decades cited as one of the largest in the world by floor area, and that bulk is obvious the moment you're standing in the lobby looking down a corridor that seems to disappear. Art Deco details survive in the stonework and lobby fixtures from its original construction era, a contrast with the design-forward, contemporary staging inside the showrooms themselves. Even a short pass through the ground floor gives you a sense of the proportions that made it famous.
-
-## Getting past the lobby without a trade badge
-
-Not having a designer credential or trade show badge doesn't mean you're stuck at the front door. The ground-floor restaurants and retail are open to anyone during business hours, and that's the easiest way to spend real time in the building without needing an appointment. If you want access to a specific showroom, calling ahead or checking whether a showroom has posted public hours for a current market week is more reliable than showing up and hoping.
-
-Because everything runs on the Monday-to-Friday, 9-to-5 schedule, timing a visit outside of peak lunch and meeting hours tends to make the lobby and elevators less congested than a midday visit, when deliveries, meetings, and showroom staff are all moving through at once.
-
-Dress like you're visiting an office building rather than a tourist site; some showroom staff will assume you're a trade visitor unless you say otherwise, and a polite "just looking, not trade" at a showroom door is usually all it takes to be pointed toward the public areas instead.
+Allow half an hour for the lobby and the bronze heads, or an hour with lunch in the food hall. On a Thursday or Friday you can do both halves of the visit: the lobby before 6pm, dinner in River North behind the building, then across the river once it's dark.

@@ -1,8 +1,8 @@
 ---
-title: 'Gorkhi Terelj National Park: Khustai National Park Travel Guide'
-description: Gorkhi Terelj National Park sits in the granite hills northeast of Ulaanbaatar. 4.6★ (2,321 reviews). What visitors say, hours, and tips.
+title: Gorkhi Terelj National Park Travel Guide (4.6★)
+description: Gorkhi Terelj National Park sits in the granite hills northeast of Ulaanbaatar. How to get there, what to see in a day, and what a night in a ger camp is like.
 country: Mongolia
-region: Khustai National Park
+region: Terelj
 category: hidden-gem
 pubDate: '2026-10-11T14:24:51.658Z'
 heroImage:
@@ -36,16 +36,16 @@ place:
     venueId: ven_63556c6e5a624a44325f4b5230566c496a4b78767963614a496843
   hoursOmitted: Google files weekend closing for a park with a village and ger camps in it; people visit every day
 tags:
-  - khustai national park
+  - terelj
   - hidden gem
-quickAnswer: Gorkhi Terelj National Park sits in the granite hills northeast of Ulaanbaatar. It is a different place from Khustai National Park, which lies west of the city and is where you go to see wild takhi horses. You can visit Terelj any day of the week. Weekends are busier, because that is when people drive out from the city.
+quickAnswer: Gorkhi Terelj National Park sits in the granite hills northeast of Ulaanbaatar, roughly 50–70 km from the centre. People come for Turtle Rock, the Aryabal Meditation Temple, horse riding and a night in a ger camp. You can go on any day of the week, though weekends are busier, because that's when families drive out from the city. A day trip works, and one night is better.
 faq:
   - q: Are Gorkhi Terelj and Khustai the same national park?
     a: No. Gorkhi-Terelj is northeast of Ulaanbaatar and is known for its granite rocks, larch forest and the Tuul River. Khustai Nuruu is roughly 100 km west of the city and is known for its reintroduced Przewalski's horses (takhi).
   - q: How do I get to Gorkhi Terelj from Ulaanbaatar?
     a: Most visitors go with a hired driver, a guesthouse tour or a ger camp transfer. The park is roughly 50–70 km away, and city traffic usually makes the drive take longer than the distance suggests. Public transport is limited, so book your return before you set off.
   - q: Which days can I visit?
-    a: Any day. Ger camps in the park take guests all week, and families from Ulaanbaatar come out at weekends, so weekdays are quieter. Google Maps marks the park as closed on Saturday and Sunday; ignore that.
+    a: Any day. Ger camps in the park take guests all week, and families from Ulaanbaatar come out at weekends, so weekdays are quieter. Some maps show the park as closed on Saturday and Sunday, but it isn't.
   - q: How long should I spend in Terelj?
     a: You can see Turtle Rock and Aryabal Meditation Temple on a day trip. One or two nights in a ger camp gives you time for horse riding and quiet mornings by the river.
   - q: What is worth seeing nearby?
@@ -54,20 +54,13 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
 ---
-
-## Two parks, opposite sides of the city
-
-This page has two park names on it, so start with a map. Gorkhi-Terelj and Khustai are separate protected areas, and Ulaanbaatar lies between them.
-
-Gorkhi-Terelj is northeast of the capital. Its granite outcrops rise out of larch forest, and the Tuul River runs along the southern side. Khustai Nuruu is roughly 100 km west of the city. It is open steppe, and it is where Przewalski's horses, called takhi in Mongolian, were brought back to the wild in the early 1990s.
-
-Terelj comes first. Khustai gets its own section further down.
-
 ## Rock, river and larch
+
+Gorkhi-Terelj is where Ulaanbaatar goes to get out of the city. It lies northeast of the capital, with granite outcrops rising out of larch forest and the Tuul River along the southern side.
 
 The road into Terelj leaves the city's ger districts behind. The valley narrows and the hills turn to bare, weathered granite. Rocks have split into towers and boulders, and the slopes above them carry dark larch. In summer the valley floor is grazing land, and you will see horses, yaks and white gers spread along the river.
 
-The park was declared a national park in 1993. It is wild country with one small developed strip where the tourist ger camps sit. Leave that strip on foot or on horseback and the camps fall behind you quickly.
+Gorkhi-Terelj became a national park in 1993. It is wild country with one small developed strip where the tourist ger camps sit. Leave that strip on foot or on horseback and the camps fall behind you quickly.
 
 What most people come to see:
 
@@ -107,10 +100,10 @@ Gers have a few customs, and following them quietly makes a good impression.
 
 Most camps have pit or shared toilets and limited showers. Electricity often runs only part of the day. Ask about both when you book, and bring a torch.
 
-## If you meant Khustai
+## Terelj or Khustai?
 
-Khustai is a separate trip west of the city. You go there for the takhi, the only truly wild horse species, which had died out in the wild before it was reintroduced here. The park's visitor centre and ger camp sit near the entrance. Rangers can usually tell you which valleys the herds are using that week.
+Khustai National Park is a separate trip, about 100 km west of the city. You go there for the takhi, or Przewalski's horse, the only truly wild horse species. It had died out in the wild, and the first ones came back here in the early 1990s.
 
-The horses tend to come down toward water in the evening. That makes an overnight stay far more rewarding than a quick drive-through. Red deer and marmots share the steppe with them.
+The horses tend to come down toward water in the evening, so an overnight stay at Khustai is far more rewarding than a quick drive-through.
 
 If you have the days, do both parks. Terelj gives you granite and forest. Khustai gives you open steppe and horses that have never been ridden.

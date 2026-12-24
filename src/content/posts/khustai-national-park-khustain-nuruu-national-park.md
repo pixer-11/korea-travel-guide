@@ -1,6 +1,6 @@
 ---
 title: "Khustain Nuruu National Park: Khustai National Park Travel Guide"
-description: Khustain Nuruu National Park (Khustai National Park) is in Töv Province, roughly a two-hour drive west of Ulaanbaatar, and it's the best-known place in Mongolia to see wild Przewalski's horses, or takhi. 4.5★ (156 reviews). What visitors say, hours, and tips.
+description: Khustain Nuruu National Park (Khustai National Park) is in Töv Province, roughly a two-hour drive west of Ulaanbaatar, and it's the best-known place in Mongolia to see wild Przewalski's horses, or takhi. Dawn and dusk are the best hours. 4.5★ (156 reviews).
 country: "Mongolia"
 region: "Khustai National Park"
 category: "attraction"
@@ -15,41 +15,35 @@ heroImage:
     y: 50
 gallery: []
 place:
-  id: "ChIJ1_5E9X0xl10RJdXJqDk2E10"
-  name: "Khustain Nuruu National Park"
-  address: "bayangol district II khoroo, JWVP+F8R, Daaga Yarimiil Hiid, Töv, Mongolia"
+  id: ChIJ1_5E9X0xl10RJdXJqDk2E10
+  name: Khustain Nuruu National Park
+  address: bayangol district II khoroo, JWVP+F8R, Daaga Yarimiil Hiid, Töv, Mongolia
   rating: 4.5
   userRatingsTotal: 156
-  googleMapsUrl: "https://maps.google.com/?cid=6706763891357635877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6706763891357635877&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 47.643739499999995
   lng: 105.93577239999999
-  phone: "+976 21 24 5087"
-  openingHours:
-    - "Monday: 8:30 AM – 5:30 PM"
-    - "Tuesday: 8:30 AM – 5:30 PM"
-    - "Wednesday: 8:30 AM – 5:30 PM"
-    - "Thursday: 8:30 AM – 5:30 PM"
-    - "Friday: 8:30 AM – 5:30 PM"
-    - "Saturday: Closed"
-    - "Sunday: Closed"
+  phone: +976 21 24 5087
+  hoursOmitted: The park is open all year, weekends included; Google shows the weekday office hours
 tags:
   - "khustai national park"
   - "top attraction"
-quickAnswer: "Khustain Nuruu National Park (Khustai National Park) is in Töv Province, roughly a two-hour drive west of Ulaanbaatar, and it's the best-known place in Mongolia to see wild Przewalski's horses, or takhi. Its visitor centre currently opens Monday to Friday, 8:30am–5:30pm, and is closed at weekends, so plan a weekday trip and check before you set off."
+quickAnswer: Khustain Nuruu National Park (Khustai National Park) is in Töv Province, roughly a two-hour drive west of Ulaanbaatar, and it's the best-known place in Mongolia to see wild Przewalski's horses, or takhi. The park is open all year, weekends included. The horses are easiest to find around dawn and dusk, when they come down from the hills to drink, so stay the night if you can.
 faq:
-  - q: "How do I get to Khustai National Park from Ulaanbaatar?"
-    a: "Drive west on the paved Kharkhorin highway, take the signed Khustai turn-off and follow the dirt track south to the visitor centre. It takes around two hours. Most visitors go with a hired driver or a tour, because there's no reliable public transport for the last stretch."
-  - q: "Is the park open at weekends?"
-    a: "The visitor centre currently shows Monday to Friday, 8:30am–5:30pm, and is listed as closed on Saturday and Sunday. Hours change with the season, so check with the park before you go."
-  - q: "Will I definitely see Przewalski's horses?"
-    a: "Sightings are likely but not guaranteed. The herds move around, and you often see them first on distant slopes. Going out with a ranger and bringing binoculars gives you the best chance. If you can, arrange an overnight stay with the park in advance for extra time."
-  - q: "How long should I spend there?"
-    a: "A day trip from Ulaanbaatar works if you leave early and arrive on a weekday when the visitor centre is open. Two days with a pre-arranged overnight stay is more relaxed and gives you more chances to find several herds."
-  - q: "What is the best season to visit?"
-    a: "June to September, when the grass is green and the tracks are easiest to drive. July and August can bring afternoon storms. Winter is very cold."
+  - q: How do I get to Khustai National Park from Ulaanbaatar?
+    a: Drive west on the paved Kharkhorin highway, take the signed Khustai turn-off and follow the dirt track south to the visitor centre. It takes around two hours. Most visitors go with a hired driver or a tour, because there's no reliable public transport for the last stretch.
+  - q: Is the park open at weekends?
+    a: Yes. The park is open all year, weekends included, and the visitor centre is open daily, from about 9am to 5pm. Times shift with the season, so check with the park if you expect to arrive late.
+  - q: Will I definitely see Przewalski's horses?
+    a: Sightings are likely but not guaranteed. The herds move around, and you often see them first on distant slopes. Going out with a ranger and bringing binoculars gives you the best chance. If you can, arrange an overnight stay with the park in advance for extra time.
+  - q: How long should I spend there?
+    a: 'A day trip from Ulaanbaatar works if you leave early. Two days with a pre-arranged overnight stay is better: you are there at dusk and dawn, when the horses come down to drink.'
+  - q: What is the best season to visit?
+    a: June to September, when the grass is green and the tracks are easiest to drive. July and August can bring afternoon storms. Winter is very cold.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Horses on the ridgelines
@@ -66,11 +60,11 @@ Head west out of the capital on the paved highway towards Kharkhorin. Leave it a
 
 Most visitors come with a driver or on a tour from Ulaanbaatar. There's no public transport you can rely on for the final stretch. The dirt section washes out after summer rain, so a high-clearance vehicle is the sensible choice.
 
-## Working around the weekday office
+## Timing your visit
 
-The hours matter more than usual here. Google currently lists the visitor centre as open Monday to Friday, 8:30am–5:30pm, and closed on Saturday and Sunday. Park hours change with the season, so check the official park website or call ahead for this month's times.
+The park is open all year, weekends included, and the visitor centre is open daily, from about 9am to 5pm. Times shift with the season, so check with the park if you expect to arrive late.
 
-Leave Ulaanbaatar early and you can be at the gate by late morning. That leaves the afternoon for game drives before the 5:30pm close. If you want more time on the tracks, ask the park in advance about an overnight stay at the ger camp. Don't just turn up expecting a bed.
+Leave Ulaanbaatar early and you can be at the gate by late morning, which leaves the afternoon for the tracks. The best hours are dawn and dusk, when the takhi come down from the hills to drink. To be there then, ask the park in advance about an overnight stay at the ger camp. Don't just turn up expecting a bed.
 
 Summer, from June to September, is when most people visit. The grass is green and the tracks are easiest to drive, though July and August bring afternoon storms. Winter is bitterly cold, and you'll need a lot more planning to visit then.
 

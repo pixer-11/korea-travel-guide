@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cairo-al-azhar-mosque
-srcHash: '6ac72a6476b6'
+srcHash: '1e1f94807f0e'
 title: 'Mezquita de al-Azhar: guía de viaje de El Cairo (4.8★)'
-description: En pleno barrio de El Gamaliya, en El Cairo islámico, la mezquita de al-Azhar se alza frente al bazar de Jan el-Jalili, al otro lado de la calle al-Azhar. Con una valoración de 4.8★ (21,124 reseñas), le contamos qué opinan los visitantes, su horario y algunos consejos.
-quickAnswer: En pleno barrio de El Gamaliya, en El Cairo islámico, la mezquita de al-Azhar se alza frente al bazar de Jan el-Jalili (Khan el-Khalili), al otro lado de la calle al-Azhar. Según Google, por ahora solo abre los viernes, de 11:00 AM – 7:00 PM, así que conviene comprobar el horario antes de ir y llegar cuando haya terminado la oración del mediodía del viernes. Calcule entre 45–60 minutos de visita, lleve hombros y rodillas cubiertos y cuente con dejar el calzado en la entrada.
+description: En pleno barrio de El Gamaliya, en El Cairo islámico, la mezquita de al-Azhar se alza frente al bazar de Jan el-Jalili, al otro lado de la calle al-Azhar. Vaya fuera de las horas de oración y, los viernes, pasadas las 2pm. 4.8★ (21,124 reseñas).
+quickAnswer: En pleno barrio de El Gamaliya, en El Cairo islámico, la mezquita de al-Azhar se alza frente al bazar de Jan el-Jalili (Khan el-Khalili), al otro lado de la calle al-Azhar. Se puede visitar todos los días fuera de las horas de oración, más o menos desde la mañana hasta última hora de la tarde. Los viernes conviene llegar a partir de las 2:00 PM, cuando ya ha terminado la oración principal de la semana. Calcule entre 45–60 minutos de visita, lleve hombros y rodillas cubiertos y cuente con dejar el calzado en la entrada.
 faq:
   - q: ¿Cuándo pueden visitar los turistas la mezquita de al-Azhar?
-    a: Según Google, en estos momentos abre los viernes de 11:00 AM – 7:00 PM y permanece cerrada el resto de la semana. En El Cairo, los horarios de visita de las mezquitas varían a lo largo del año, sobre todo durante el Ramadán y los días festivos, de modo que es recomendable confirmarlos antes de ir. Si acude un viernes, espere a que haya concluido la oración del mediodía.
+    a: Todos los días fuera de las horas de oración, más o menos desde la mañana hasta última hora de la tarde. Mientras se reza no se admiten turistas, y la pausa más larga es la del viernes, desde el mediodía hasta cerca de las 2:00 PM. Durante el Ramadán y en las fiestas religiosas los horarios cambian.
   - q: ¿Qué ropa debo llevar para visitar la mezquita de al-Azhar?
     a: 'Todos los visitantes deben llevar cubiertos los hombros y las rodillas. Las mujeres han de cubrirse el cabello, por lo que conviene llevar un pañuelo. Como hay que descalzarse en la entrada, unos calcetines resultan muy útiles: el mármol del patio puede estar caliente.'
   - q: ¿Cómo se llega a la mezquita de al-Azhar?
-    a: Puede tomar la línea 3 del metro hasta Bab El Shaaria y caminar unos 15 minutos hacia el este, o bien ir en taxi o en coche de una aplicación de transporte hasta la plaza de al-Hussein. La mezquita queda frente a Jan el-Jalili, con la calle al-Azhar de por medio.
+    a: Puede tomar la línea 3 del metro hasta Bab El Shaaria y caminar unos 15 minutos hacia el sureste, o bien ir en taxi o en coche de una aplicación de transporte hasta la plaza de al-Hussein. La mezquita queda frente a Jan el-Jalili, con la calle al-Azhar de por medio.
   - q: ¿Cuánto tiempo hace falta para visitar la mezquita de al-Azhar?
     a: Reserve entre 45–60 minutos para recorrer el patio, la sala de oración y los alminares. La mayoría de los visitantes la incluye en un paseo de media jornada junto con Jan el-Jalili, la mezquita de al-Hussein y la calle al-Muizz.
   - q: ¿Qué hay cerca de la mezquita de al-Azhar?
@@ -28,7 +28,7 @@ Hoy continúa siendo una mezquita en activo. En la sala de oración hay estudian
 
 ## Qué observar en el interior
 
-Cada una de las dinastías que gobernaron El Cairo dejó su huella, por lo que el edificio se lee como una sucesión de estratos geológicos. Fíjese en estos elementos:
+Los sucesivos gobernantes de El Cairo fueron ampliando la mezquita, así que cada parte es de una época distinta. Fíjese en estos elementos:
 
 - **El patio (sahn):** es el núcleo original de época fatimí, bordeado de arcos en forma de quilla y yeserías talladas.
 - **Los alminares:** varios sobresalen por encima de los tejados. El más fácil de reconocer es el de doble remate, levantado para el sultán al-Ghuri a principios del siglo XVI.
@@ -41,15 +41,15 @@ Desde el rincón más alejado del patio, vuelva la vista hacia la entrada: verá
 
 La mezquita ocupa el lado sur de la calle al-Azhar, frente a la mezquita de al-Hussein y las callejuelas de Jan el-Jalili (Khan el-Khalili). La mayoría de los visitantes recorre los tres lugares en un mismo paseo.
 
-La parada de metro más cercana es Bab El Shaaria, en la línea 3. Desde allí hay unos 15 minutos a pie hacia el este por calles muy concurridas. Si viene de Zamalek o del centro (Downtown), resulta más sencillo tomar un taxi o pedir un coche por aplicación, que le dejará en la plaza de al-Hussein.
+La parada de metro más cercana es Bab El Shaaria, en la línea 3. Desde allí hay unos 15 minutos a pie hacia el sureste por calles muy concurridas. Si viene de Zamalek o del centro (Downtown), resulta más sencillo tomar un taxi o pedir un coche por aplicación, que le dejará en la plaza de al-Hussein.
 
 El tráfico en la calle al-Azhar es intenso. En lugar de sortear los coches, cruce por los pasos de peatones señalizados junto a al-Hussein.
 
-## Cómo organizarse según el horario publicado
+## Organizar la visita según las oraciones
 
-En estos momentos, Google indica un horario muy reducido: solo los viernes, de 11:00 AM – 7:00 PM, y el resto de los días figura como cerrado. En El Cairo, los horarios de visita de las mezquitas cambian a lo largo del año, especialmente durante el Ramadán y las festividades religiosas. Tome la información de esta semana como un aviso y no como una norma fija, y confírmela antes de ir.
+La mezquita recibe visitantes todos los días, más o menos desde la mañana hasta última hora de la tarde, y detiene las visitas mientras se reza. Las oraciones con las que es más fácil coincidir son la del mediodía y la de media tarde. Si llega en ese momento, cruce a Jan el-Jalili, tómese un té y vuelva cuando haya terminado. Durante el Ramadán y en las fiestas religiosas los horarios cambian.
 
-Si su visita cae en viernes, tenga presente que la oración colectiva del mediodía es la más importante de la semana. Por lo general, a quienes no son musulmanes se les pide que esperen a que termine. Lo ideal es ir por la tarde, con margen de sobra antes del cierre a las 7:00 PM. A última hora, el mármol del patio se enfría y la luz sobre las arcadas se vuelve más suave.
+El viernes es la excepción. La oración comunitaria del mediodía es la más importante de la semana, y los turistas no pueden entrar desde el mediodía hasta cerca de las 2:00 PM. Vaya por la mañana o deje la mezquita para más tarde. A última hora de la tarde el mármol del patio ya se ha enfriado y la luz sobre las arcadas es más suave.
 
 ## Normas para cruzar la Puerta de los Barberos
 

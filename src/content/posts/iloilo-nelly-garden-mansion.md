@@ -1,6 +1,6 @@
 ---
 title: "Nelly Garden Mansion: Iloilo Travel Guide (4.2★)"
-description: Nelly Garden Mansion is a 1928 beaux-arts house on E. Lopez Street in Jaro, Iloilo City, built for the statesman Don Vicente Lopez and open for tours Monday to Friday, 9am to 4pm. 4.2★ (204 reviews). What visitors say, hours, and tips.
+description: Nelly Garden Mansion is a 1928 beaux-arts house on E. Lopez Street in Jaro, Iloilo City, built for the statesman Don Vicente Lopez. Guided tours run Monday to Friday, 9am to 4pm, by reservation only. 4.2★ (204 reviews).
 country: "Philippines"
 region: "Iloilo"
 category: "hidden-gem"
@@ -37,20 +37,21 @@ place:
 tags:
   - "iloilo"
   - "old quarter"
-quickAnswer: "Nelly Garden Mansion is a 1928 beaux-arts house on E. Lopez Street in Jaro, Iloilo City, built for the statesman Don Vicente Lopez and open for tours Monday to Friday, 9am to 4pm. It's closed Saturdays and Sundays, so plan a weekday visit and confirm your tour before you make the trip. Give it about an hour, then walk to Jaro Cathedral and the belfry on Jaro Plaza."
+quickAnswer: Nelly Garden Mansion is a 1928 beaux-arts house on E. Lopez Street in Jaro, Iloilo City, built for the statesman Don Vicente Lopez and open for tours Monday to Friday, 9am to 4pm. Visits are by reservation only, with no walk-ins, and the house is closed on Saturdays and Sundays, so book a weekday before you make the trip. Give it about an hour, then walk to Jaro Cathedral and the belfry on Jaro Plaza.
 faq:
-  - q: "What days is Nelly Garden Mansion open?"
-    a: "Monday to Friday, 9am to 4pm. It's closed on Saturday and Sunday, so plan your visit for a weekday."
-  - q: "Do I need to book a tour in advance?"
-    a: "It's strongly advised. The mansion is still a Lopez family home and tours are guided, so confirm a slot through its current contact channels before you travel to Jaro."
-  - q: "How do I get to Nelly Garden Mansion from downtown Iloilo?"
-    a: "Take a Grab or taxi to E. Lopez Street in Jaro, or ride a Jaro-bound jeepney from the City Proper and get off near Jaro Plaza. It's walkable from the cathedral."
-  - q: "How long should I spend there?"
-    a: "About an hour for the tour. Add one to two hours to walk E. Lopez Street's other ancestral houses and visit Jaro Cathedral and the belfry."
-  - q: "What else is nearby?"
-    a: "Jaro Metropolitan Cathedral (National Shrine of Our Lady of the Candles) and its separate bell tower on Jaro Plaza, plus the other sugar-era ancestral houses along E. Lopez Street."
+  - q: What days is Nelly Garden Mansion open?
+    a: Monday to Friday, 9am to 4pm. It's closed on Saturday and Sunday, so plan your visit for a weekday.
+  - q: Do I need to book a tour in advance?
+    a: Yes. Visits are guided and by reservation only, with no walk-ins, because the mansion is still a Lopez family home. Book a slot through its current contact channels before you travel to Jaro.
+  - q: How do I get to Nelly Garden Mansion from downtown Iloilo?
+    a: Take a Grab or taxi to E. Lopez Street in Jaro, or ride a Jaro-bound jeepney from the City Proper and get off near Jaro Plaza. It's walkable from the cathedral.
+  - q: How long should I spend there?
+    a: About an hour for the tour. Add one to two hours to walk E. Lopez Street's other ancestral houses and visit Jaro Cathedral and the belfry.
+  - q: What else is nearby?
+    a: Jaro Metropolitan Cathedral (National Shrine of Our Lady of the Candles) and its separate bell tower on Jaro Plaza, plus the other sugar-era ancestral houses along E. Lopez Street.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A 1928 house built for a statesman
@@ -70,7 +71,7 @@ This is a guided visit, not a museum you wander alone. A tour takes you through 
 - Period furniture and family details that show this was, and is, a lived-in home
 - The view back over the grounds that gave the mansion its "garden" name
 
-What you'll see depends on the guide and on what the family opens that day. Treat the list above as what to watch for, not a guarantee. The visit is less about any single object. It's about standing inside a complete house from Iloilo's sugar-era peak.
+What you'll see depends on the guide and on what the family opens that day. Some rooms may be closed on the day you come. Seen together, the rooms and furniture show how a rich Iloilo family lived during the sugar boom.
 
 ## Sugar money on E. Lopez Street
 
@@ -102,11 +103,11 @@ Iloilo International Airport is in Cabatuan, well outside the city. From the air
 
 Nelly Garden is still owned by the Lopez family, and that shapes the etiquette. It isn't a state-run site with a ticket booth and fixed tours every half hour.
 
-- **Arrange ahead.** Confirm through the mansion's current contact channels before you go. Turning up unannounced can mean waiting or being turned away, even on a weekday.
+- **Book before you go.** Visits are by reservation only, so reach the mansion through its current contact channels first. Turn up unannounced and you will see the house from the gate, even on a weekday.
 - **Ask about photos first.** Rules can vary from room to room. The guide will tell you.
 - **Dress modestly.** It's a private residence in a conservative, church-centred district, so skip beachwear.
 - **Carry pesos in cash.** Ask about current tour fees when you book. Tour fees can change.
-- **Use Hiligaygon courtesies if you can.** Ilonggo is famously soft-spoken, and a "salamat" (thank you) to your guide goes a long way.
+- **Use a little Hiligaynon if you can.** It's famously soft-spoken, and a "salamat" (thank you) to your guide goes a long way.
 
 Follow the guide's lead and stay with the group. Treat the rooms the way you'd treat a friend's grandparents' house. That's the right tone.
 

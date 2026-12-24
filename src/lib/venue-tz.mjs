@@ -110,6 +110,7 @@ export const REGION_TZ = {
     Ulaanbaatar: ULN, Terelj: ULN, 'Tsonjin Boldog': ULN, 'Khustai National Park': ULN,
     Kharkhorin: ULN, Tsetserleg: ULN, 'Lake Khuvsgul': ULN, Murun: ULN,
     Dalanzadgad: ULN, 'Gobi Gurvansaikhan National Park': ULN, Erdenet: ULN, Darkhan: ULN,
+    Sainshand: ULN, // Dornogovi, on the railway to China (2026-12-24)
     Batnorov: ULN, // Khentii province, east of the capital (10-29 event)
     Olgii: HOVD, Khovd: HOVD,
   },

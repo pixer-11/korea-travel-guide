@@ -12011,6 +12011,33 @@
       "days": "建议安排1至2天行程：半天时间即可漫步美观地区的运河沿岸，参观博物馆并逛逛购物老街；若有第二天，则可以体验乘船游运河、前往附近的儿岛一日游，或是放慢脚步，细细品味这座老城的韵味。"
     }
   },
+  "Sainshand": {
+    "en": {
+      "blurb": "Sainshand is the capital of Dornogovi province in the eastern Gobi, a railway town where the Trans-Mongolian line runs on towards the Chinese border. People stop here for Danzanravjaa, the 19th-century lama and playwright whose belongings fill the town's museum, and for Khamaryn Khiid, the desert monastery he founded.",
+      "getting": "Sainshand is about 460 km southeast of Ulaanbaatar. The train takes roughly 10 hours, often overnight, and a paved road covers the same route in about 6 to 7 hours by car. Khamaryn Khiid and the Shambhala site are 40 to 50 km south of town, around an hour by taxi or hired car.",
+      "days": "Allow one night and two days: an afternoon for the museum and the town, and the next morning for Khamaryn Khiid."
+    },
+    "ko": {
+      "blurb": "사인샨드는 동고비에 있는 도르노고비 주의 주도로, 몽골 횡단철도가 중국 국경으로 이어지는 길목의 철도 도시입니다. 여행자들은 19세기 승려이자 극작가 단잔랍자의 유품을 모은 박물관과, 그가 사막에 세운 하마린 히드 사원을 보러 이곳에 내립니다.",
+      "getting": "울란바토르에서 남동쪽으로 약 460km 떨어져 있습니다. 기차로는 10시간쯤 걸리고 야간열차가 많으며, 포장도로로는 차로 6~7시간쯤 걸립니다. 하마린 히드와 샴발라는 시내에서 남쪽으로 40~50km 떨어져 있어 택시나 빌린 차로 한 시간쯤 잡으면 됩니다.",
+      "days": "1박 2일이면 충분합니다. 하루는 오후에 박물관과 시내를 보고, 다음 날 아침 하마린 히드에 다녀오세요."
+    },
+    "ja": {
+      "blurb": "サインシャンドは東ゴビにあるドルノゴビ県の県都で、モンゴル縦貫鉄道が中国国境へと延びていく途中の鉄道の町です。旅行者の目当ては、19世紀の僧侶で劇作家でもあったダンザンラブジャーの遺品を集めた博物館と、彼が砂漠に開いたハマリーン・ヒード寺です。",
+      "getting": "ウランバートルの南東約460kmにあります。列車で10時間ほど、夜行が多く、舗装道路なら車で6〜7時間ほどです。ハマリーン・ヒード寺とシャンバラは町の南40〜50kmにあり、タクシーか貸切車で1時間ほどみておきましょう。",
+      "days": "1泊2日が目安です。初日の午後に博物館と町を見て、翌朝ハマリーン・ヒード寺へ向かいましょう。"
+    },
+    "es": {
+      "blurb": "Sainshand es la capital de la provincia de Dornogovi, en el Gobi oriental, una ciudad ferroviaria por la que el Transmongoliano sigue hacia la frontera china. Se viene por Danzanravjaa, el lama y dramaturgo del siglo XIX cuyas pertenencias llenan el museo local, y por Khamaryn Khiid, el monasterio que fundó en el desierto.",
+      "getting": "Está a unos 460 km al sureste de Ulán Bator. El tren tarda unas 10 horas, a menudo de noche, y por carretera asfaltada son entre 6 y 7 horas en coche. Khamaryn Khiid y el lugar de Shambhala quedan de 40 a 50 km al sur de la ciudad, a una hora aproximada en taxi o coche con conductor.",
+      "days": "Reserve una noche y dos días: una tarde para el museo y la ciudad, y la mañana siguiente para Khamaryn Khiid."
+    },
+    "zh": {
+      "blurb": "赛音山达是东戈壁省的首府，也是蒙古纵贯铁路通往中国边境途中的一座铁路小城。旅行者在这里下车，多半是为了丹赞拉布杰：这位19世纪的喇嘛兼剧作家的遗物收藏在城里的博物馆，他在沙漠中创建的哈马林寺也在附近。",
+      "getting": "赛音山达位于乌兰巴托东南约460公里处。火车约需10小时，多为夜车；走柏油公路开车约6至7小时。哈马林寺和香巴拉在城南40至50公里，乘出租车或包车约一小时。",
+      "days": "安排两天一夜就够：第一天下午看博物馆、逛逛小城，第二天早上去哈马林寺。"
+    }
+  },
   "Tsonjin Boldog": {
     "en": {
       "blurb": "Rising 40 metres above the steppe on the banks of the Tuul River, the stainless-steel statue at Tsonjin Boldog is the world's largest equestrian monument, depicting Genghis Khan gazing east toward his Khentii homeland. An elevator carries visitors up through the horse's body to an observation deck on its head, while the circular base below houses a museum on Mongol history.",

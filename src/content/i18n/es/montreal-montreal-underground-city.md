@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: montreal-montreal-underground-city
-srcHash: '9dcedab02f02'
+srcHash: '53e36875aae9'
 title: 'Ciudad Subterránea de Montreal: guía de viaje de Montreal (4.4★)'
-description: La Ciudad Subterránea de Montreal, conocida como RESO, es la red de túneles que recorre el subsuelo del centro de la ciudad. El acceso aquí reseñado se encuentra en el 747 Rue du Square-Victoria, en el World Trade Centre Montréal, junto a la estación de metro Square-Victoria–OACI de la línea naranja. Con 4.4★ (6,160 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: Bajo el centro de Montreal se extiende la Ciudad Subterránea, una red de túneles a la que los locales llaman RESO. El acceso que figura en esta ficha está en el 747 Rue du Square-Victoria, dentro del World Trade Centre Montréal y al lado de la estación de metro Square-Victoria–OACI, en la línea naranja. Según Google, abre de lunes a viernes de 8am–6pm y cierra los fines de semana, así que conviene ir un día laborable. Para recorrer el trayecto que va desde el límite del Viejo Montreal hasta los centros comerciales del centro, reserve entre dos y tres horas.
+description: La Ciudad Subterránea de Montreal, conocida como RESO, es la red de túneles que recorre el subsuelo del centro de la ciudad. Una buena puerta de entrada es el World Trade Centre Montréal, en el 747 Rue du Square-Victoria, junto a la estación de metro Square-Victoria–OACI, donde se conserva un trozo del Muro de Berlín. 4.4★ (6,160 reseñas).
+quickAnswer: Bajo el centro de Montreal se extiende la Ciudad Subterránea, una red de túneles a la que los locales llaman RESO. Una buena puerta de entrada es el World Trade Centre Montréal, en el 747 Rue du Square-Victoria, al lado de la estación de metro Square-Victoria–OACI, en la línea naranja. La mayoría de los pasillos están abiertos todos los días mientras circula el metro, y los centros comerciales del recorrido siguen su horario de tiendas. Para recorrer el trayecto que va desde el límite del Viejo Montreal hasta los centros comerciales del centro, reserve entre dos y tres horas.
 faq:
   - q: ¿Cuál es la estación de metro más próxima al acceso de la Ciudad Subterránea en Square-Victoria?
     a: La estación Square-Victoria–OACI, en la línea naranja (Línea 2). Comunica directamente con el World Trade Centre Montréal, situado en el 747 Rue du Square-Victoria, y su salida a la calle conserva la boca de metro modernista de Guimard que París regaló a la ciudad.
   - q: ¿Abre los fines de semana?
-    a: Según Google, este acceso abre de lunes a viernes de 8am–6pm y permanece cerrado sábados y domingos. Cada edificio de la red tiene su propio horario, de modo que, si piensa ir en fin de semana, compruebe antes los de aquellos por los que vaya a pasar.
+    a: Sí. La mayor parte de la red está abierta mientras circula el metro, desde las 5:30am hasta la 1am aproximadamente, los siete días de la semana. Las tiendas y las zonas de restauración tienen su propio horario, y algunos pasos entre torres de oficinas se cierran por la noche y los fines de semana.
   - q: ¿Cuánto tiempo necesito?
     a: La Ruelle des Fortifications, con su fragmento del Muro de Berlín y la fuente de Anfitrite, se ve en unos veinte minutos. Si continúa a paso tranquilo por los centros comerciales del centro hasta McGill, Peel o Place-des-Arts, cuente con dos o tres horas.
   - q: ¿Cómo evito perderme?
@@ -42,7 +42,7 @@ Este tramo se recorre en unos veinte minutos, y es el motivo por el que merece l
 
 La estación Square-Victoria–OACI pertenece a la línea naranja (Línea 2) y comunica directamente con el World Trade Centre. A una parada está Place-d'Armes, cuya salida da al Palais des congrès, a pocos pasos de la Basílica de Notre-Dame. Desde allí, la red se extiende hacia el norte y el oeste, en dirección al bullicioso corazón del centro.
 
-Según Google, este acceso abre los días laborables de 8am–6pm y cierra sábados y domingos. Como cada edificio del RESO fija su propio horario, es posible que otros centros comerciales y pasillos estén abiertos cuando esta puerta permanece cerrada. Si su ruta depende de un paso concreto, compruébelo antes.
+La mayoría de los pasillos están abiertos todos los días mientras circula el metro, desde las 5:30am hasta la 1am aproximadamente. Los edificios del recorrido, en cambio, tienen su propio horario: los centros comerciales siguen el de las tiendas, y algunos pasos entre torres de oficinas se cierran por la noche y los fines de semana. Si su ruta depende de un paso concreto, compruébelo antes.
 
 ## Siga las flechas azules
 
@@ -50,7 +50,7 @@ Perderse le ocurre a todo el mundo y no tiene mayor importancia. Busque los cart
 
 En un paseo hacia el noroeste desde este punto, estas son las paradas principales:
 
-- **Estación McGill (línea verde, Línea 1)**: aquí se encuentran el Centro Eaton de Montreal y las Promenades Cathédrale, que discurren bajo la catedral Christ Church.
+- **Estación McGill (línea verde, Línea 1)**: aquí se encuentran el Centro Eaton de Montreal y las Promenades Cathédrale, la galería comercial que queda justo debajo de la catedral Christ Church.
 - **Place Ville Marie**: la torre en forma de cruz donde empezó todo, conectada con la Gare Centrale.
 - **Estación Peel**: da acceso a Les Cours Mont-Royal y a las calles comerciales del oeste.
 - **Place-des-Arts**: el extremo cultural de la red, unido a las salas de conciertos y al Complexe Desjardins.
@@ -76,4 +76,4 @@ Si hace buen tiempo, combine ambos mundos. Recorra la Ruelle des Fortifications,
 
 ## Antes de ir
 
-Consulte el plano oficial del RESO antes de ponerse en marcha, pues las conexiones entre edificios cambian a medida que se reforman las torres. Elija un día laborable, cuando este acceso está abierto, y comience por el Muro de Berlín y la fuente antes de adentrarse en los pasillos comerciales. A partir de ahí, deje que le guíen las flechas azules y salga a la superficie donde prefiera.
+Consulte el plano oficial del RESO antes de ponerse en marcha, pues las conexiones entre edificios cambian a medida que se reforman las torres. Comience por el Muro de Berlín y la fuente antes de adentrarse en los pasillos comerciales. A partir de ahí, deje que le guíen las flechas azules y salga a la superficie donde prefiera.

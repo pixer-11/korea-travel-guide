@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: iloilo-nelly-garden-mansion
-srcHash: '50c3de9fdea5'
+srcHash: 'bc6f0914c0c3'
 title: 'Nelly Garden Mansion: guía de viaje de Iloílo (4.2★)'
-description: En la calle E. Lopez de Jaro, en Iloílo, se alza Nelly Garden Mansion, una casa de estilo beaux arts construida en 1928 para el estadista Don Vicente Lopez que admite visitas de lunes a viernes, de 9am a 4pm. Con 4.2★ (204 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: Nelly Garden Mansion es una casa de estilo beaux arts levantada en 1928 en la calle E. Lopez de Jaro, en la ciudad de Iloílo. Se construyó para el estadista Don Vicente Lopez y abre a las visitas de lunes a viernes, de 9am a 4pm. Como sábados y domingos permanece cerrada, conviene elegir un día laborable y confirmar la visita antes de desplazarse. Reserve alrededor de una hora y, al terminar, acérquese a pie hasta la catedral de Jaro y su campanario, situados en la plaza de Jaro.
+description: En la calle E. Lopez de Jaro, en Iloílo, se alza Nelly Garden Mansion, una casa de estilo beaux arts construida en 1928 para el estadista Don Vicente Lopez. Las visitas guiadas son de lunes a viernes, de 9am a 4pm, y solo con reserva. 4.2★ (204 reseñas).
+quickAnswer: Nelly Garden Mansion es una casa de estilo beaux arts levantada en 1928 en la calle E. Lopez de Jaro, en la ciudad de Iloílo. Se construyó para el estadista Don Vicente Lopez y abre a las visitas de lunes a viernes, de 9am a 4pm. Solo se entra con reserva previa, y sábados y domingos permanece cerrada, así que conviene reservar un día laborable antes de desplazarse. Reserve alrededor de una hora y, al terminar, acérquese a pie hasta la catedral de Jaro y su campanario, situados en la plaza de Jaro.
 faq:
   - q: ¿Qué días abre Nelly Garden Mansion?
     a: De lunes a viernes, de 9am a 4pm. Sábados y domingos permanece cerrada, así que planee la visita para un día laborable.
   - q: ¿Hay que reservar la visita con antelación?
-    a: Es muy recomendable. La mansión sigue siendo el hogar de la familia Lopez y las visitas son guiadas, de modo que conviene confirmar un turno a través de sus canales de contacto actuales antes de desplazarse a Jaro.
+    a: Sí. La mansión sigue siendo el hogar de la familia Lopez, las visitas son guiadas y solo se entra con reserva previa. Pida un turno a través de sus canales de contacto actuales antes de desplazarse a Jaro.
   - q: ¿Cómo se llega a Nelly Garden Mansion desde el centro de Iloílo?
     a: Puede tomar un Grab o un taxi hasta la calle E. Lopez, en Jaro, o subir en el centro a un jeepney con destino a Jaro y bajarse cerca de la plaza de Jaro. Desde la catedral se llega a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -35,7 +35,7 @@ No se trata de un museo que se recorre por libre, sino de una visita guiada. El 
 - El mobiliario de época y los detalles familiares, que demuestran que esta fue, y sigue siendo, una casa habitada
 - La vista sobre los jardines, que dieron a la mansión el «garden» de su nombre
 
-Lo que llegue a ver dependerá del guía y de las estancias que la familia abra ese día, así que tome la lista anterior como una orientación y no como una promesa. Más que un objeto concreto, lo que cuenta es la experiencia de estar dentro de una casa completa del apogeo azucarero de Iloílo.
+Lo que llegue a ver dependerá del guía y de las estancias que la familia abra ese día, así que puede encontrar alguna habitación cerrada. Vistos en conjunto, los cuartos y los muebles muestran cómo vivía una familia rica de Iloílo en pleno auge del azúcar.
 
 ## El dinero del azúcar en la calle E. Lopez
 
@@ -67,7 +67,7 @@ El Aeropuerto Internacional de Iloílo se encuentra en Cabatuan, bastante alejad
 
 Nelly Garden continúa en manos de la familia Lopez, lo que condiciona las normas de cortesía. No es un recinto público con taquilla y visitas fijas cada media hora.
 
-- **Organícelo con antelación.** Confirme la visita a través de los canales de contacto actuales de la mansión antes de ir. Si se presenta sin avisar, puede que tenga que esperar o que no le dejen entrar, incluso en día laborable.
+- **Reserve antes de ir.** Solo se entra con reserva, así que póngase primero en contacto con la mansión por sus canales actuales. Si se presenta sin avisar, verá la casa desde la verja, incluso en día laborable.
 - **Pregunte antes de hacer fotos.** Las normas pueden cambiar de una estancia a otra, y el guía le indicará cuáles rigen.
 - **Vista con discreción.** Es una residencia privada en un distrito conservador que gira en torno a la iglesia, así que deje la ropa de playa para otro momento.
 - **Lleve pesos en efectivo.** Pregunte por las tarifas vigentes al reservar, ya que pueden variar.

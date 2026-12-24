@@ -1,6 +1,6 @@
 ---
 title: 'Medinah Temple: Chicago Travel Guide (4.3★)'
-description: Medinah Temple, at 600 N Wabash Ave in Chicago's River North, is now the shell around a Bloomingdale's Home & Furniture store, but the exterior alone is worth the detour. 4.3★ (343 reviews). What visitors say, hours, and tips.
+description: Medinah Temple, the 1912 Shriners' auditorium at 600 N Wabash Ave in Chicago's River North, now houses Bally's casino, open 24 hours to anyone aged 21 or over. The Moorish Revival exterior is worth the detour on its own.
 country: United States
 region: Chicago
 category: attraction
@@ -21,88 +21,73 @@ gallery:
 place:
   id: ChIJ_716D2wtDogRO8Z5MHM1m4g
   name: Medinah Temple
-  address: 'Medinah Temple, 600 N Wabash Ave, Chicago, IL 60611, USA'
+  address: Medinah Temple, 600 N Wabash Ave, Chicago, IL 60611, USA
   rating: 4.3
   userRatingsTotal: 343
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9843520179399149115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9843520179399149115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 41.8929305
   lng: -87.62716569999999
   openingHours:
-    - 'Monday: 9:00 AM – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 5:00 PM'
-    - 'Thursday: 9:00 AM – 5:00 PM'
-    - 'Friday: 9:00 AM – 5:00 PM'
-    - 'Saturday: Closed'
-    - 'Sunday: Closed'
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
+  hoursSource: https://casinos.ballys.com/chicago/
 tags:
   - chicago
   - historic site
-quickAnswer: Medinah Temple, at 600 N Wabash Ave in Chicago's River North, is now the shell around a Bloomingdale's Home & Furniture store, but the exterior alone is worth the detour. Go on a weekday between 9am and 5pm (it's closed weekends), and pause on Wabash to take in the Moorish domes and terracotta before or after browsing inside.
+quickAnswer: 'Medinah Temple, the Shriners'' hall of 1912 at 600 N Wabash Ave in River North, now houses Bally''s Chicago casino. It''s open 24 hours a day to anyone aged 21 or over, with no admission charge, so you can walk in, look up at the dome from the third floor and leave without placing a bet. Bring photo ID. If you''re under 21 you still get the best part from the pavement: onion domes, horseshoe arches and patterned brick.'
 faq:
   - q: Is Medinah Temple open to the public?
-    a: Yes, the building now operates as a Bloomingdale's Home & Furniture store, so anyone can walk in during store hours, 9am–5pm Monday through Friday. It's closed Saturday and Sunday.
+    a: Yes, if you're 21 or older. It has housed Bally's Chicago casino since September 2023 and is open 24 hours a day, with no admission charge. Bring photo ID. Anyone can enjoy the outside.
   - q: How do I get to Medinah Temple by public transit?
-    a: The closest CTA stop is Grand/State on the Red Line, about a 5-minute walk. Brown, Purple, Orange and Pink Line riders can use Merchandise Mart or Washington/Wells, roughly 10–12 minutes on foot.
+    a: The closest CTA stop is Grand on the Red Line, about a 5-minute walk. From the Brown and Purple Line stop at Merchandise Mart it's about 12 minutes on foot.
   - q: How much time should I spend there?
-    a: 15–20 minutes is enough for most visitors — a slow look at the exterior facade plus a walk through the ground floor. It's a quick architectural stop, not a full museum visit.
+    a: Ten minutes for the outside, and another 15–20 if you go in to see the dome.
   - q: When is the quietest time to visit?
-    a: Weekday mornings shortly after the 9am opening tend to be calmest, before nearby office workers and shoppers arrive for lunch.
+    a: A weekday morning. The casino floor is busiest in the evening and at weekends.
   - q: What else is nearby?
-    a: Tree Studios is just around the corner, The Rookery Building and Loop architecture are a short ride south, and Merchandise Mart with its riverfront architecture boat tours is a few blocks west.
+    a: Tree Studios, the artists' studios of 1894, shares the block. The shops of Michigan Avenue are a few minutes east, and THE MART and the Riverwalk are 10–15 minutes away on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 
-You don't visit Medinah Temple for a guided tour. There isn't one. You visit for the double-take moment on the sidewalk, when a Moorish Revival fantasy of onion domes, horseshoe arches and glazed terracotta suddenly rises above a stretch of River North storefronts.
+You turn a corner in River North, among steakhouses and hotels, and there are onion domes. Medinah Temple fills the Wabash Avenue side of a whole block with horseshoe arches, stained glass and patterned brick, like something a film crew forgot to take down.
 
-Built in 1912 for a Shriners' fraternal organization, the building once held concerts, circuses and even elephants on its stage. Today the shell survives as a Chicago landmark, its interior reworked into a Bloomingdale's Home & Furniture store.
+The Shriners built it in 1912 as a clubhouse with a 4,200-seat auditorium inside. The annual Shrine Circus performed here, and the acoustics were so good that the Chicago Symphony Orchestra came to make records, including many of its best known with Georg Solti. The Shriners left in 2000. A Bloomingdale's furniture store used the building from 2003 to 2020, and in September 2023 it reopened as Bally's Chicago, the city's first casino.
 
-## What you're actually looking at
+## From the pavement
 
-The exterior is the real attraction. Look up at the striped brick-and-terracotta facade, the crescent-topped minarets, and the arabesque detailing that would look more at home in Marrakech than the Midwest.
+This is the part everybody can enjoy, at any age and any hour. Cross to the far side of Wabash to get both domes in one picture. Then come back and look closely at the brickwork and the coloured glass around the doors. The low sun of late afternoon suits the brick, and the building is lit after dark.
 
-Step inside and the contrast is jarring in a good way. Retail furniture and lighting displays now sit beneath what was once a 4,200-seat auditorium, and if you know where to look, you can still trace the shape of the old proscenium and upper balconies in the bones of the space.
+## Going inside
+
+You have to be 21 or over, and staff can ask for ID at the door. There's no admission charge and nobody makes you play.
+
+Go straight up to the third floor. The casino fills three levels of the old auditorium, and from the top you're close to the dome and can still make out the arch that framed the stage. There's a café, a noodle bar and a couple of bars if you want to sit down.
+
+Casinos are strict about cameras. Ask a member of staff before you photograph the ceiling, and keep the tables and other people out of the picture.
 
 ## Getting there
 
-Medinah Temple sits at 600 N Wabash Ave, right at the edge of River North, a few blocks north of the river and an easy walk from the Loop.
+- **Red Line:** Grand, about 5 minutes on foot
+- **Brown and Purple Lines:** Merchandise Mart, about 12 minutes on foot
+- **From Michigan Avenue:** 5 minutes west along Ohio or Ontario Street
 
-- **Red Line**: Grand/State station, about a 5-minute walk east
-- **Brown, Purple, Orange, Pink Lines**: Merchandise Mart or Washington/Wells stops, roughly 10–12 minutes on foot
-- **On foot from Michigan Avenue**: 5–8 minutes west along Grand or Ohio
+Parking in River North is slow and expensive. If you're staying downtown, walk.
 
-Parking in River North is metered street parking or pricier garage lots, walking or transit is simpler.
+## On the same walk
 
-## When to go
+- **Tree Studios** backs onto the temple and shares its block. It was built in 1894 so that artists would stay in Chicago after the World's Fair.
+- **THE MART** is 10–15 minutes west, on the river. Go on a weekday if you'd like to see inside.
+- **The Riverwalk** is about 10 minutes south, and most of the architecture boat tours leave from there.
 
-The building keeps retail hours during the week. It's closed Saturday and Sunday, so don't build a weekend River North itinerary around it.
+## How long will the casino stay?
 
-Weekday mornings right after opening tend to be calmest, before lunchtime shoppers and nearby office workers filter through. Since it functions as a working store, there's no rush. You're not competing with tour groups or timed-entry lines.
-
-## Pair it with the neighborhood
-
-River North rewards a slow wander, and Medinah Temple works well as one stop among several.
-
-- **The Rookery Building** and Loop architecture are a short ride south
-- **Tree Studios**, another historic complex, sits just around the corner on State Street
-- **Merchandise Mart** and its river-adjacent architecture boat tours are a few blocks west
-- Michigan Avenue shopping is close enough for an afternoon combo
-
-Give the temple itself 15–20 minutes: a slow circle outside to photograph the facade, then a pass through the ground floor inside.
-
-## How to visit like a local
-
-Because this is a functioning store inside a landmark, the etiquette is simple: browse like a shopper, not a tourist ducking in for photos only.
-
-- **Photograph the exterior from across Wabash Ave**, where you can fit the domes and full facade in frame without traffic clutter
-- **Go on a weekday**, since weekend closures rule that option out entirely
-- **Pay by card** as you would in any US department store, cash isn't needed
-- **Don't expect docents or plaques inside**, the landmark story lives on the outside, so read up beforehand if you want the history rather than expecting it on-site
-- **Skip the rush hours around lunch** near the Loop's office towers if you want the sidewalk to yourself for photos
-
-Because it's under most visitors' radar compared to Chicago's marquee sights, you'll likely have the exterior view mostly to yourself, even on a busy River North afternoon. That's the real appeal here, a five-minute architectural surprise tucked into an ordinary shopping block, not a ticketed attraction demanding hours of your day.
+Bally's is building a permanent casino and hotel beside the river in River West and says it will open in 2027. The temple is its temporary home, so if your trip is further off than that, check what's inside before you plan on seeing the dome. The outside is a protected Chicago Landmark and isn't going anywhere.

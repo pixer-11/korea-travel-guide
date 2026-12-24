@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: oaxaca-mercado-benito-juarez
-srcHash: '5403235d43b3'
+srcHash: 'd84ca712973d'
 title: 'Mercado Benito Juárez: guía de viaje de Oaxaca (4.5★)'
-description: El Mercado Benito Juárez es el principal mercado techado del Centro de Oaxaca. Está en la calle Las Casas, a una cuadra al sur del Zócalo, y en él se venden frutas y verduras, pasta de mole, chocolate, chapulines, mezcal, textiles y artesanías. Con 4.5★ (33,173 reseñas), reunimos aquí las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: A una cuadra al sur del Zócalo, sobre la calle Las Casas, se encuentra el Mercado Benito Juárez, el gran mercado techado del Centro de Oaxaca. Allí se compran frutas y verduras, pasta de mole, chocolate, chapulines, mezcal, textiles y artesanías. Según Google, abre de lunes a viernes de 9am–5pm y cierra los fines de semana, así que conviene comprobarlo antes de planear una visita en sábado. Basta con dedicarle una hora; después, cruce la calle y coma carne asada en el Mercado 20 de Noviembre.
+description: El Mercado Benito Juárez es el principal mercado techado del Centro de Oaxaca. Está en la calle Las Casas, a una cuadra al sur del Zócalo, y en él se venden frutas y verduras, pasta de mole, chocolate, chapulines, mezcal, textiles y artesanías. Abre todos los días. 4.5★ (33,173 reseñas).
+quickAnswer: A una cuadra al sur del Zócalo, sobre la calle Las Casas, se encuentra el Mercado Benito Juárez, el gran mercado techado del Centro de Oaxaca. Allí se compran frutas y verduras, pasta de mole, chocolate, chapulines, mezcal, textiles y artesanías. Abre todos los días, también los fines de semana, desde primera hora de la mañana hasta última hora de la tarde. Basta con dedicarle una hora; después, cruce la calle y coma carne asada en el Mercado 20 de Noviembre.
 faq:
   - q: ¿Dónde se encuentra exactamente el Mercado Benito Juárez?
     a: Está en la calle Las Casas, en el Centro de Oaxaca, a una cuadra al sur del Zócalo. Justo enfrente, del lado sur, queda el Mercado 20 de Noviembre. Desde cualquier punto del centro histórico, lo más cómodo es llegar caminando.
   - q: ¿El Mercado Benito Juárez abre los fines de semana?
-    a: Según Google, permanece cerrado sábados y domingos y abre de lunes a viernes de 9am–5pm. Como los horarios pueden variar, confírmelo en el lugar antes de organizar una visita en fin de semana.
+    a: Sí. Abre todos los días, sábados y domingos incluidos, desde primera hora de la mañana hasta última hora de la tarde. Cada puesto tiene su propio horario, así que algunos abren más tarde o recogen antes.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una hora aproximadamente puede recorrer los pasillos y probar algunas cosas. Si quiere comprar artesanías, calcule más tiempo, y lo mismo si piensa comer carne asada enfrente, en el Mercado 20 de Noviembre.
   - q: ¿Qué conviene comprar para llevar a casa?
@@ -22,7 +22,7 @@ faq:
 
 Basta caminar una cuadra hacia el sur desde el Zócalo para que la calle se convierta en mercado. El Mercado Benito Juárez ocupa una manzana entera del Centro de Oaxaca. Se entra por la calle Las Casas, y una vez dentro, bajo un techo alto, se extiende una cuadrícula de pasillos estrechos. Los puestos están pegados unos a otros, y muchas veces apenas caben dos personas a la vez entre ellos.
 
-No se trata de ningún secreto. Pocos lugares de la ciudad reúnen tantas reseñas, y los visitantes no dejan de llegar, así que lo normal es encontrarse con más gente. También encontrará comerciantes en plena faena, porque los oaxaqueños siguen viniendo aquí a comprar queso, chiles y lo básico para la casa.
+Los pasillos se llenan, y no solo de visitantes: los oaxaqueños siguen viniendo aquí a comprar queso, chiles y lo básico para la casa.
 
 ## Qué se vende en sus pasillos
 
@@ -52,8 +52,8 @@ Por la mañana encontrará los puestos bien surtidos y se adelantará a la gente
 
 ## Horario y lo que hay justo al lado
 
-Por ahora, Google indica que el mercado abre de lunes a viernes de 9am–5pm y que cierra sábados y domingos. Como los horarios de los mercados cambian, confírmelo en el lugar si piensa ir en fin de semana. Una hora alcanza para recorrer todos los pasillos, aunque, si quiere comprar artesanías, conviene calcular más tiempo.
+El mercado abre todos los días, fines de semana incluidos, desde primera hora de la mañana hasta última hora de la tarde. Cada puesto tiene su propio horario, así que vaya antes de media tarde si quiere encontrarlos todos abiertos. Una hora alcanza para recorrer todos los pasillos, aunque, si quiere comprar artesanías, conviene calcular más tiempo.
 
-Al otro lado de la calle Las Casas, hacia el sur, está el **Mercado 20 de Noviembre**, el gemelo del Benito Juárez. Su gran atractivo es el humeante pasillo de las carnes. Usted elige en la carnicería tasajo, cecina o chorizo, que pasan directamente al asador, y las mujeres que recorren el pasillo le ofrecen tortillas y salsas para acompañar. Después se come en mesas compartidas.
+Al otro lado de la calle Aldama, en el lado sur del mercado, está el **Mercado 20 de Noviembre**, el gemelo del Benito Juárez. Su gran atractivo es el humeante pasillo de las carnes. Usted elige en la carnicería tasajo, cecina o chorizo, que pasan directamente al asador, y las mujeres que recorren el pasillo le ofrecen tortillas y salsas para acompañar. Después se come en mesas compartidas.
 
 El **Zócalo** y la **Catedral de Oaxaca** quedan a pocos pasos hacia el norte. Si continúa por la calle peatonal Macedonio Alcalá, llegará al **Templo de Santo Domingo**, de modo que es muy fácil combinar el mercado con una mañana de paseo por el centro.

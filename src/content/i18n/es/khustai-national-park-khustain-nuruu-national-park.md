@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: khustai-national-park-khustain-nuruu-national-park
-srcHash: '50b40ba014fa'
+srcHash: '4153ad4e8a66'
 title: 'Parque Nacional Khustain Nuruu (Khustai): guía de viaje'
-description: 'A unas dos horas en coche al oeste de Ulán Bator, en la provincia de Töv, el Parque Nacional Khustain Nuruu (Khustai) es el lugar más conocido de Mongolia para ver caballos de Przewalski, o takhi, en libertad. 4.5★ (156 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A unas dos horas en coche al oeste de Ulán Bator, en la provincia de Töv, se encuentra el Parque Nacional Khustain Nuruu (Khustai), el lugar más conocido de Mongolia para ver en libertad caballos de Przewalski, también llamados takhi. Actualmente, su centro de visitantes abre de lunes a viernes, de 8:30 a 17:30, y cierra los fines de semana. Conviene, por tanto, organizar la excursión en un día laborable y confirmar el horario antes de salir.
+description: A unas dos horas en coche al oeste de Ulán Bator, en la provincia de Töv, el Parque Nacional Khustain Nuruu (Khustai) es el lugar más conocido de Mongolia para ver caballos de Przewalski, o takhi, en libertad. Las mejores horas son el amanecer y el anochecer. 4.5★ (156 reseñas).
+quickAnswer: A unas dos horas en coche al oeste de Ulán Bator, en la provincia de Töv, se encuentra el Parque Nacional Khustain Nuruu (Khustai), el lugar más conocido de Mongolia para ver en libertad caballos de Przewalski, también llamados takhi. El parque está abierto todo el año, también los fines de semana. Los caballos se dejan ver mejor al amanecer y al anochecer, cuando bajan de las colinas a beber, así que, si puede, quédese a dormir.
 faq:
   - q: ¿Cómo se llega al Parque Nacional Khustai desde Ulán Bator?
     a: Hay que conducir hacia el oeste por la carretera asfaltada de Kharkhorin, tomar el desvío señalizado de Khustai y seguir hacia el sur la pista de tierra que lleva al centro de visitantes. El trayecto dura unas dos horas. Como para el último tramo no existe un transporte público fiable, la mayoría de los visitantes contrata un conductor o se apunta a una excursión.
   - q: ¿Abre el parque los fines de semana?
-    a: Actualmente, el centro de visitantes indica un horario de lunes a viernes, de 8:30 a 17:30, y figura como cerrado sábados y domingos. Dado que el horario varía según la temporada, consulte con el parque antes de ir.
+    a: Sí. El parque está abierto todo el año, también los fines de semana, y el centro de visitantes atiende a diario, más o menos de 9:00 a 17:00. El horario varía según la temporada, así que consulte con el parque si prevé llegar tarde.
   - q: ¿Es seguro que veré caballos de Przewalski?
     a: Lo más probable es que sí, pero no está garantizado. Las manadas se desplazan y a menudo se divisan primero en laderas lejanas. Salir con un guarda y llevar prismáticos aumenta al máximo las posibilidades. Si le es posible, acuerde con el parque una pernoctación con antelación para disponer de más tiempo.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Basta con una excursión de un día desde Ulán Bator si sale temprano y llega un día laborable, cuando el centro de visitantes está abierto. Con dos días y una noche concertada de antemano, la visita resulta más tranquila y hay más ocasiones de encontrar varias manadas.
+    a: 'Basta con una excursión de un día desde Ulán Bator si sale temprano. Es mejor, sin embargo, dedicarle dos días con una noche concertada de antemano: así estará allí al anochecer y al amanecer, cuando los caballos bajan a beber.'
   - q: ¿Cuál es la mejor época para visitarlo?
     a: De junio a septiembre, cuando la hierba está verde y las pistas son más fáciles de transitar. En julio y agosto puede haber tormentas por la tarde. El invierno es muy frío.
 ---
@@ -32,11 +32,11 @@ Desde la capital, tome hacia el oeste la carretera asfaltada que va a Kharkhorin
 
 La mayoría de los visitantes llega con conductor o en una excursión organizada desde Ulán Bator, ya que para el último tramo no existe un transporte público fiable. Las lluvias de verano estropean el tramo sin asfaltar, de modo que lo más sensato es ir en un vehículo de gran altura libre al suelo.
 
-## Cómo adaptarse al horario de oficina
+## A qué hora ir
 
-Aquí los horarios tienen más importancia de lo habitual. Según Google, el centro de visitantes abre de lunes a viernes, de 8:30 a 17:30, y permanece cerrado sábados y domingos. Como el horario del parque varía según la temporada, consulte la web oficial o llame antes para conocer el de este mes.
+El parque está abierto todo el año, también los fines de semana, y el centro de visitantes atiende a diario, más o menos de 9:00 a 17:00. El horario varía según la temporada, así que consulte con el parque si prevé llegar tarde.
 
-Si sale temprano de Ulán Bator, llegará a la entrada a media mañana y dispondrá de la tarde para recorrer las pistas en busca de fauna antes del cierre de las 17:30. Para disfrutar de más tiempo, pregunte al parque con antelación por la posibilidad de pernoctar en el campamento de ger; no se presente contando con encontrar cama.
+Si sale temprano de Ulán Bator, llegará a la entrada a media mañana y tendrá la tarde para recorrer las pistas. Las mejores horas son el amanecer y el anochecer, cuando los takhi bajan de las colinas a beber. Para estar allí en ese momento, pregunte al parque con antelación por la posibilidad de pernoctar en el campamento de ger; no se presente contando con encontrar cama.
 
 La mayor afluencia se concentra en verano, de junio a septiembre. Es entonces cuando la hierba está verde y las pistas resultan más fáciles de transitar, aunque en julio y agosto son frecuentes las tormentas por la tarde. El invierno es tremendamente frío, y visitar el parque en esa época exige una planificación mucho mayor.
 

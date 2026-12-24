@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: oaxaca-jardin-etnobotanico-de-oaxaca
-srcHash: '0211db5cdf7b'
+srcHash: 'beb4046d1f65'
 title: 'Jardín Etnobotánico de Oaxaca: guía de viaje (4.4★)'
-description: Detrás del Templo de Santo Domingo, en el Centro de Oaxaca de Juárez, se encuentra el Jardín Etnobotánico de Oaxaca. Con 4.4★ (5,916 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: Detrás del Templo de Santo Domingo, en el Centro de Oaxaca de Juárez, se encuentra el Jardín Etnobotánico de Oaxaca. Sus terrenos pertenecieron en otro tiempo al convento y hoy albergan plantas reunidas en todo el estado de Oaxaca. Abre de lunes a viernes, de 10am a 5pm, y permanece cerrado los fines de semana. Como solo se accede con visita guiada, conviene confirmar primero los horarios y los idiomas de los recorridos en la entrada de Reforma Sur.
+description: Detrás del Templo de Santo Domingo, en el Centro de Oaxaca de Juárez, se encuentra el Jardín Etnobotánico de Oaxaca. Solo se entra con visita guiada, así que confirme la víspera los horarios en la entrada de Reforma Sur. 4.4★ (5,916 reseñas).
+quickAnswer: Detrás del Templo de Santo Domingo, en el Centro de Oaxaca de Juárez, se encuentra el Jardín Etnobotánico de Oaxaca. Sus terrenos pertenecieron en otro tiempo al convento y hoy albergan plantas reunidas en todo el estado de Oaxaca. Solo se entra con visita guiada. La mayoría de los recorridos sale a última hora de la mañana, entre semana y los sábados, y el programa cambia, así que conviene confirmar la víspera los horarios y los idiomas en la entrada de Reforma Sur.
 faq:
   - q: ¿Abre el Jardín Etnobotánico de Oaxaca los fines de semana?
-    a: No. Su horario es de lunes a viernes, de 10am a 5pm; sábados y domingos permanece cerrado. Lo mejor es programar la visita entre semana.
+    a: Los sábados por la mañana suele haber recorridos. De lunes a viernes salen varios al día, casi todos entre las 10:30am y el mediodía. El programa cambia, así que pregunte en la entrada o en la oficina de turismo antes de organizar el fin de semana en torno a la visita, sobre todo si piensa ir en domingo.
   - q: ¿Puedo recorrer el jardín por mi cuenta?
     a: No, todas las visitas son guiadas. En la entrada de Reforma Sur le indicarán los horarios y los idiomas de los recorridos de ese día. Los recorridos en español son más frecuentes que los que se ofrecen en inglés.
   - q: ¿Cuánto dura la visita?
@@ -51,10 +51,11 @@ Algunos datos prácticos:
 
 - **La entrada está en Reforma Sur**, a un costado del conjunto de Santo Domingo y no en la plaza del templo. Desde Macedonio Alcalá hay que rodear la manzana.
 - **Hay más recorridos en español que en inglés.** Pregunte en el mostrador de la entrada qué idiomas se ofrecen el día de su visita y, si necesita el recorrido en inglés, inscríbase con tiempo.
-- **El jardín abre de lunes a viernes, de 10am a 5pm.** Sábados y domingos permanece cerrado, y muchos visitantes que llegan en fin de semana se encuentran con la reja cerrada.
+- **La mayoría de los recorridos sale entre las 10:30am y el mediodía**, entre semana y los sábados. El programa cambia, así que confírmelo la víspera.
+- **Tiene dos nombres.** Ahora también se llama *Jardín Etnobiológico de Oaxaca*, y los letreros pueden usar cualquiera de los dos.
 - **Las tarifas están publicadas en la entrada.** Consulte allí el precio vigente antes del recorrido.
 
-Si dispone de una tarde libre entre semana, elija un recorrido que empiece temprano: así le quedará tiempo para hacer preguntas al terminar.
+Si puede, elija un recorrido de la mañana: tendrá tiempo de quedarse a hacer preguntas y la tarde libre para el museo de al lado.
 
 ## Sol, sombra y qué llevar
 

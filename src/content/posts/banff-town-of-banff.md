@@ -1,6 +1,6 @@
 ---
 title: 'Town of Banff: Travel Guide (4.7★)'
-description: 'Town of Banff is the town hall at 110 Bear St in downtown Banff, Alberta: the headquarters of the only incorporated municipality inside Banff National Park. 4.7★ (338 reviews). What visitors say, hours, and tips.'
+description: Banff is a small working town inside Banff National Park, Alberta. Where to start, how to walk it in half a day, where to park, and how to reach the gondola and the lakes without a car.
 country: Canada
 region: Banff
 category: hidden-gem
@@ -24,100 +24,70 @@ gallery:
 place:
   id: ChIJS-IcikbKcFMRw6oJpKl8W3o
   name: Town of Banff
-  address: '110 Bear St, Banff, AB T1L 0A1, Canada'
+  address: 110 Bear St, Banff, AB T1L 0A1, Canada
   rating: 4.7
   userRatingsTotal: 338
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=8816777763551292099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=8816777763551292099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 51.1750666
   lng: -115.57218700000001
   phone: +1 403-762-1200
-  openingHours:
-    - 'Monday: 8:30 AM – 4:30 PM'
-    - 'Tuesday: 8:30 AM – 4:30 PM'
-    - 'Wednesday: 8:30 AM – 4:30 PM'
-    - 'Thursday: 8:30 AM – 4:30 PM'
-    - 'Friday: 8:30 AM – 4:30 PM'
-    - 'Saturday: Closed'
-    - 'Sunday: Closed'
+  hoursOmitted: Banff is a town; Google files the hours of the town hall office at this address
 tags:
   - banff
   - old quarter
-quickAnswer: >-
-  Town of Banff is the town hall at 110 Bear St in downtown Banff, Alberta: the
-  headquarters of the only incorporated municipality inside Banff National Park.
-  It's currently open Monday to Friday, 8:30am–4:30pm, and closed on weekends,
-  so plan a weekday stop. Pair it with the Whyte Museum and the public library
-  on the same block of Bear Street.
+quickAnswer: Banff is a real town set inside a national park, and you can walk its centre end to end in about 15 minutes. Start at the Banff Visitor Centre, 224 Banff Avenue, for trail and road conditions; it's open every day except December 25. Then follow Banff Avenue or Bear Street south to Central Park and the Bow River. Half a day covers the town itself. You need a Parks Canada pass if you stop anywhere in the park, and Roam buses reach the gondola without a car.
 faq:
-  - q: Where is the Town of Banff town hall?
-    a: >-
-      It's at 110 Bear St, Banff, AB T1L 0A1. That's one block west of Banff
-      Avenue in the downtown townsite, across from the Whyte Museum of the
-      Canadian Rockies.
+  - q: Where should I start in Banff?
+    a: At the Banff Visitor Centre, 224 Banff Avenue. Parks Canada and the local tourism office share it, so one stop covers trail and road conditions, permits, maps and local advice. It's open 8am–8pm from mid-May to early September and 9am–5pm the rest of the year, and closed on December 25.
   - q: Is the Town of Banff office open on weekends?
-    a: >-
-      No. It's currently open Monday to Friday, 8:30am–4:30pm, and closed
-      Saturday and Sunday. Check the town's official website before you go, in
-      case hours change on holidays.
-  - q: Can visitors attend Banff town council meetings?
-    a: >-
-      Yes, council meetings are open to the public. The town's official website
-      posts the dates and agendas.
+    a: No. The town hall at 110 Bear Street keeps weekday office hours, 8:30am–4:30pm. It handles municipal business such as parking tickets and permits. For travel questions use the visitor centre, which opens at weekends too.
+  - q: Can I get around Banff without a car?
+    a: Yes. The centre is easy on foot, and Roam Transit Route 1 runs all year between downtown and Sulphur Mountain, for the gondola and the hot springs. Other Roam routes go to Lake Louise and Canmore.
   - q: How long should I spend there?
-    a: >-
-      Allow 15–30 minutes for an errand at the counter. If you add the Whyte
-      Museum and a walk to the Bow River nearby, make it one to two hours.
+    a: Half a day is enough for the main streets, the river and one museum. Most people stay two or three nights and use the town as a base for the lakes and trails.
   - q: Do I need a park pass to visit downtown Banff?
-    a: >-
-      If you stop anywhere in Banff National Park, including the townsite, you
-      need a valid Parks Canada pass. Parks Canada's website lists the current
-      pass options.
+    a: 'Yes, if you stop anywhere in Banff National Park, and that includes the town. You don''t need one to drive straight through without stopping, except on the scenic parkways: the Icefields Parkway and the Bow Valley Parkway. In summer 2027, from June 18 to September 6, Canadian citizens and permanent residents get in free.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-24'
 ---
 
-## A town hall inside a national park
+## A town with a mountain at the end of the street
 
-Most visitors never think about who runs Banff. The answer sits at 110 Bear St, one block west of the crowds on Banff Avenue. This is the seat of the Town of Banff, the municipal government of the townsite.
+Stand in the middle of Banff Avenue, look north, and the street runs out at Cascade Mountain. Banff does that everywhere. It's a working town of about 9,000 people set inside a national park, and because Parks Canada keeps it from spreading, there are no suburbs. The last hotel is followed by forest.
 
-Banff is unusual: it is a self-governing town that sits entirely within Banff National Park. Parks Canada still holds authority over land use, so the town operates inside federal rules that most Canadian municipalities never face. For a curious traveller, this building is where that arrangement takes physical form.
+That makes it easy to use. Shops, museums, the river and the bus stops are all within a few minutes of one another, and the big sights are a short ride away.
 
-## When it's open and why you'd go
+## Start at the visitor centre
 
-Plan this for a weekday. Town hall currently keeps office hours:
+The Banff Visitor Centre is at 224 Banff Avenue. Go there before you decide on a hike, because the staff know which trails are icy, which roads are closed and where the bears have been.
 
-- **Monday to Friday:** 8:30am–4:30pm
-- **Saturday and Sunday:** closed
+- **Mid-May to early September:** 8am–8pm
+- **Rest of the year:** 9am–5pm
+- **December 25:** closed
 
-People who aren't residents usually come for practical reasons rather than sightseeing:
+Some maps send you to 110 Bear Street instead. That's the town hall, a weekday office for residents' permits and parking tickets.
 
-- sorting out a municipal parking matter
-- asking about town permits or bylaws, including rules for short-term rentals and businesses
-- picking up municipal information on transit, recycling and wildlife-aware waste rules
+## A half-day walk
 
-If you're interested in local politics, council meetings are open to the public. You'll see a park town argue over housing, traffic and growth limits. The town's official website posts the schedule and agendas, so check it before you plan around a meeting.
+1. **Banff Avenue.** The main street, with the shops, the restaurants and the Cascade Mountain view. Side streets get quieter within a block.
+2. **Bear Street.** One block west. Cars crawl along here and people walk down the middle. The Whyte Museum, at the river end, is the place to learn who painted, climbed and photographed these mountains first.
+3. **Central Park and the Bow River.** Cross the footbridge here, turn left and follow the river downstream. Bow Falls is 20 to 30 minutes away on foot.
+4. **The Cascade of Time Garden.** Come back by the Banff Avenue bridge. The garden is at its south end and looks straight up the main street. In summer it's the best free view in town.
 
-## Doing business at the counter
+## Getting around
 
-Treat this as a working office, not an attraction. Staff serve residents and businesses first, so arrive with a specific question and the paperwork you need. A vague "what's here?" won't get you far.
+Roam is the local bus. Route 1 runs all year between downtown and Sulphur Mountain, where the Banff Gondola and the Upper Hot Springs are. Other routes go to Lake Louise and Canmore, and in summer the seats to Lake Louise are worth reserving.
 
-- **Come early in the day.** Arriving close to 8:30am leaves room for a follow-up before the 4:30pm close.
-- **Don't leave a weekend problem for the weekend.** A parking issue on Saturday waits until Monday, because the building is shut. Online services are your only option then.
-- **Paying:** expect standard Canadian options, such as debit or credit card. Confirm current methods on the town's site before you go.
-- **Getting here:** walk. Downtown Banff is compact, and Bear Street is a short block from Banff Avenue. Roam Transit, the local bus network, stops nearby. Driving in the park also requires a valid Parks Canada pass.
+If you're driving, on-street parking downtown is paid from 8am to 8pm every day of the year. The big lot at the train station is free, and it's about a seven-minute walk from the centre. In July and August, arrive before mid-morning.
 
-The reception is polite and direct, in the usual Canadian civic style. Line up, wait to be called, and say clearly what you need.
+## Rules that matter here
 
-## The rest of Bear Street
+- **Buy a park pass.** You need one if you stop anywhere in the park, the town included. You can get it at the park gates, at the visitor centre or online.
+- **Keep your distance from wildlife.** Elk graze on lawns and beside footpaths. Stay 30 metres from elk and deer and 100 metres from bears, wolves and cougars.
+- **Never leave food or rubbish outside,** not even for a minute at a picnic table.
 
-This block is the quieter cultural side of downtown. Once you're done at the counter, there's plenty within a few minutes' walk:
+## When to come
 
-- **Whyte Museum of the Canadian Rockies**, across the street, covers mountain art, archives and early Banff history.
-- **Banff Public Library**, at the Bear Street end of the block, is a calm place to check email or browse.
-- **Central Park and the Bow River**, a few minutes south, has riverside paths and benches.
-- **Banff Avenue**, one block east, is lined with shops and restaurants and looks north to Cascade Mountain.
-
-Give the town hall itself 15–30 minutes, depending on your errand. Then spend an hour or two on the museum and the river, and you've seen a side of Banff that most day-trippers drive straight past.
+July and August are warm, busy and booked up. In September the larches turn gold and the crowds thin out. From late November to April the town belongs to skiers, and the evenings are at their prettiest. April, May and early November are the quiet, muddy weeks, when rooms are easier to find and many high trails are still under snow.

@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tsonjin-boldog-danzanravjaa-museum
-srcHash: '7e71c50c96cb'
-title: 'Museo Danzanravjaa: guía de viaje de Tsonjin Boldog (4.7★)'
-description: El Museo Danzanravjaa se encuentra en Sainshand, capital de la provincia de Dornogovi, en el Gobi oriental. Con 4.7★ (142 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Museo Danzanravjaa está en Sainshand, capital de la provincia de Dornogovi, en el Gobi oriental, y no cerca de la estatua de Gengis Kan de Tsonjin Boldog, a las afueras de Ulán Bator. En sus salas se exponen los objetos que han llegado hasta nuestros días del lama y poeta Danzanravjaa, figura del siglo XIX. Actualmente abre de lunes a viernes, de 11am–6pm, y permanece cerrado los fines de semana. Conviene, por tanto, organizar el viaje para llegar entre semana y reservar alrededor de una hora para la visita.
+srcHash: '664d94103a6b'
+title: 'Museo Danzanravjaa: guía de viaje de Sainshand (4.7★)'
+description: El Museo Danzanravjaa se encuentra en Sainshand, capital de la provincia de Dornogovi, en el Gobi oriental. Guarda los objetos del lama y poeta Danzanravjaa, del siglo XIX, que se enterraron en el desierto para salvarlos. 4.7★ (142 reseñas).
+quickAnswer: 'El Museo Danzanravjaa está en Sainshand, capital de la provincia de Dornogovi, en el Gobi oriental. En sus salas se exponen los objetos que han llegado hasta nuestros días del lama y poeta Danzanravjaa, figura del siglo XIX. Conviene ir entre semana, a partir de última hora de la mañana, y reservar alrededor de una hora: los fines de semana suele estar cerrado.'
 faq:
-  - q: ¿El Museo Danzanravjaa está en Tsonjin Boldog?
-    a: No. Su dirección está en Sainshand, capital de la provincia de Dornogovi, en el Gobi oriental. La estatua de Gengis Kan de Tsonjin Boldog se encuentra al este de Ulán Bator, en otra dirección.
+  - q: ¿Dónde está el Museo Danzanravjaa?
+    a: En Sainshand, capital de la provincia de Dornogovi, en el Gobi oriental, a unos 460 km al sureste de Ulán Bator, en la línea férrea que va a la frontera china. El museo está en el centro de la ciudad, unos 2,5 km al sur de la estación.
   - q: ¿Cómo se llega a Sainshand?
-    a: La mayoría de los visitantes viaja desde Ulán Bator en el Transmongoliano, a menudo en el tren nocturno. También hay una carretera asfaltada. Ya en la ciudad, al museo se llega con un breve paseo o en taxi.
+    a: La mayoría de los visitantes viaja desde Ulán Bator en el Transmongoliano, a menudo en el tren nocturno. También hay una carretera asfaltada. De la estación al museo, tome un taxi o calcule entre 35 y 40 minutos a pie.
   - q: ¿Qué horario tiene el museo?
-    a: Actualmente abre de lunes a viernes, de 11am–6pm, y cierra sábados y domingos. Como el horario puede variar según la temporada y en torno a los días festivos, confírmelo en el lugar antes de ir.
+    a: Entre semana, de 11am a 6pm. Los fines de semana suele estar cerrado, y el horario también cambia en torno a los días festivos, así que pida en su alojamiento que llamen al museo antes de fijar el día.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una hora aproximadamente se ve toda la colección. Para visitar el monasterio de Khamaryn Khiid y el centro de Shambhala, al sur de la ciudad, reserve un día entero más.
   - q: ¿Se pueden hacer fotos en el interior?
@@ -35,17 +35,17 @@ No espere una gran colección nacional, sino una exposición recogida. Al tratar
 
 Casi todas las cartelas están en mongol y la información en inglés es escasa. Leer algo sobre Danzanravjaa antes de la visita ayuda mucho, y contratar un guía local en Sainshand ayuda todavía más, porque la historia que esconde cada caja es la mitad del interés.
 
-## Cómo llegar a Sainshand (y no a Tsonjin Boldog)
+## Cómo llegar a Sainshand
 
-En este caso es fundamental no equivocarse de lugar. Aunque algunos listados incluyen el museo bajo el epígrafe «Tsonjin Boldog», su dirección está en Sainshand, en Dornogovi. El complejo de la estatua de Tsonjin Boldog se alza al este de Ulán Bator, justo en la dirección contraria.
+Sainshand está a unos 460 km al sureste de Ulán Bator, en la línea que lleva a la frontera china en Zamyn-Üüd. No es una excursión de un día desde la capital, así que cuente al menos con una noche.
 
-Sainshand es una de las paradas del Transmongoliano, el ferrocarril que une Ulán Bator con Zamyn-Üüd, en la frontera china. La mayoría de los visitantes llega en tren desde la capital, y muchos optan por el servicio nocturno. Quien prefiera conducir o alquilar un coche dispone además de una carretera asfaltada entre Sainshand y Ulán Bator. Como el museo está dentro de la propia ciudad, desde la llegada basta con un breve trayecto en taxi o un paseo a pie.
+La mayoría de los visitantes llega en el Transmongoliano, y muchos eligen el tren nocturno. También hay carretera asfaltada desde Ulán Bator para quien conduzca o alquile un coche. El museo está en el centro, unos 2,5 km al sur de la estación. Tome un taxi o calcule entre 35 y 40 minutos a pie.
 
 ## Planifique la visita teniendo en cuenta el fin de semana
 
-Por ahora, el museo cierra los sábados y domingos y abre de lunes a viernes, de 11am–6pm. En Mongolia, los horarios de los museos pueden variar según la temporada y en torno a festividades como el Naadam o el Tsagaan Sar, así que pregunte en su alojamiento o infórmese en el lugar antes de ir.
+Cuente con los días laborables, de 11am a 6pm. Los fines de semana suele estar cerrado. El horario cambia además según la temporada y en torno a festividades como el Naadam o el Tsagaan Sar, así que pida en su alojamiento que llamen antes.
 
-El error que más caro sale es llegar en fin de semana: si su tren entra un viernes por la noche, encontrará las puertas cerradas hasta el lunes. Lo más sensato es llegar a mitad de semana, ver el museo por la tarde y salir hacia Khamaryn Khiid a la mañana siguiente. Gracias a que abre tarde, hay tiempo de desayunar y dar un paseo por la ciudad antes de la visita.
+Si puede, llegue a mitad de semana, vea el museo por la tarde y salga hacia Khamaryn Khiid a la mañana siguiente. Como abre tarde, hay tiempo de desayunar y dar un paseo por la ciudad antes de la visita.
 
 Los meses más benignos en el Gobi son los de finales de primavera y principios de otoño. En verano las tardes son calurosas y el invierno es muy duro, pero como las salas son interiores, el clima influye sobre todo en la excursión posterior por el desierto.
 
@@ -59,10 +59,10 @@ Además de piezas de museo, estos objetos siguen siendo sagrados y en uso, y as�
 - **No dirija los pies** hacia las imágenes religiosas ni toque las piezas expuestas.
 - **Interésese por la historia de los custodios.** El personal suele conocerla bien, y explica por qué se salvó tanto cuando la mayoría de los monasterios del país fueron destruidos.
 
-Los viajeros internacionales apenas conocen este museo. Por eso suele ser fácil captar la atención del personal y hacerle preguntas, algo que las grandes instituciones rara vez permiten.
+Las salas suelen estar tranquilas, así que puede preguntar al personal cómo se salvó la colección de las purgas.
 
 ## Excursión a Khamaryn Khiid y al centro de Shambhala
 
-El museo cobra todo su sentido como primera parte de una visita doble. En la década de 1820, Danzanravjaa fundó al sur de Sainshand el monasterio de Khamaryn Khiid, que fue arrasado durante las purgas y reconstruido parcialmente después. Muy cerca se encuentra el centro energético de Shambhala, un círculo de 108 estupas donde los peregrinos se tumban en el suelo para absorber la que consideran la energía del lugar.
+Si piensa ir a Khamaryn Khiid, vea antes el museo. En la década de 1820, Danzanravjaa fundó el monasterio, al sur de Sainshand, que fue arrasado durante las purgas y reconstruido parcialmente después. Muy cerca se encuentra el centro energético de Shambhala, un círculo de 108 estupas donde los peregrinos se tumban en el suelo para absorber la que consideran la energía del lugar.
 
 En Sainshand, conductores y agencias organizan excursiones por la llanura de grava. Ver antes los objetos da significado al recinto vacío del monasterio, pues acabará de contemplar las pinturas y los trajes que en otro tiempo llenaban aquellas salas.

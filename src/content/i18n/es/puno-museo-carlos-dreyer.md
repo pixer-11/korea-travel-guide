@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: puno-museo-carlos-dreyer
-srcHash: '1b51d5af4aeb'
+srcHash: '60890bc7f2f4'
 title: 'Museo Carlos Dreyer: guía de viaje de Puno (4.5★)'
-description: A pocos pasos de la Plaza de Armas, en pleno centro de Puno, el Museo Carlos Dreyer es un pequeño museo situado en la calle Conde de Lemos. Con 4.5★ (291 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
-quickAnswer: A pocos pasos de la Plaza de Armas, en pleno centro de Puno, el Museo Carlos Dreyer es un pequeño museo situado en la calle Conde de Lemos. Sus salas reúnen los cuadros del altiplano pintados por Carlos Dreyer junto a objetos y obras de arte incas y coloniales. Actualmente abre de lunes a viernes, de 9am a 6pm, y cierra los fines de semana. Conviene, por tanto, reservarle un día laborable y calcular alrededor de una hora de visita.
+description: A pocos pasos de la Plaza de Armas, en pleno centro de Puno, el Museo Carlos Dreyer es un pequeño museo situado en la calle Conde de Lemos. Reúne los cuadros del altiplano que pintó Dreyer y piezas incas y coloniales. Cierra los domingos. 4.5★ (291 reseñas).
+quickAnswer: A pocos pasos de la Plaza de Armas, en pleno centro de Puno, el Museo Carlos Dreyer es un pequeño museo situado en la calle Conde de Lemos. Sus salas reúnen los cuadros del altiplano pintados por Carlos Dreyer junto a objetos y obras de arte incas y coloniales. Abre de lunes a viernes de 9am a 6pm y los sábados de 9am a 4pm; cierra los domingos y festivos. Calcule alrededor de una hora de visita.
 faq:
   - q: ¿Qué horario tiene el Museo Carlos Dreyer?
-    a: Actualmente abre de lunes a viernes, de 9am a 6pm, y permanece cerrado sábados y domingos. En torno a los días festivos el horario puede variar, así que le recomendamos confirmarlo antes de ir.
+    a: De lunes a viernes, de 9am a 6pm, y los sábados, de 9am a 4pm. Cierra los domingos y festivos.
   - q: ¿Dónde se encuentra el Museo Carlos Dreyer y cómo se llega?
     a: Está en Conde de Lemos 289, una calle que sale de la Plaza de Armas, en el centro de Puno. Desde la mayoría de los hoteles céntricos o desde el Jirón Lima se llega con un breve paseo. Por la altitud, conviene tomarse las cuestas con calma.
   - q: ¿Cuánto tiempo hace falta para visitar el museo?
@@ -44,15 +44,15 @@ Una vez en la plaza, tome como referencia la Catedral de Puno. La calle debe su 
 
 Si acaba de llegar, camine sin prisa. Las calles de Puno son empinadas y, con la altitud, hasta una manzana cuesta arriba se hace pesada.
 
-## Organice la visita según el horario entre semana
+## Organice la visita según el cierre del domingo
 
-En este museo, el horario pesa más que en la mayoría. Actualmente abre de lunes a viernes, de 9am a 6pm, y cierra sábados y domingos.
+El museo abre de lunes a viernes de 9am a 6pm y los sábados de 9am a 4pm. Cierra los domingos y festivos.
 
-Este detalle sorprende a más de uno. Son muchos los viajeros que pasan un fin de semana en Puno: el sábado lo dedican al lago y el domingo ya están en carretera. Si ese es su plan, solo podrá visitar el museo si llega en un día laborable. Tenga en cuenta, además, que en torno a los días festivos el horario puede cambiar, por lo que conviene confirmarlo antes de salir.
+Son muchos los viajeros que pasan un fin de semana en Puno: el sábado lo dedican al lago y el domingo ya están en carretera. Si ese es su plan, elija para el sábado una excursión en barco de medio día y venga directamente al volver, con margen antes de las 4pm.
 
 Algunas formas de incluirlo en su itinerario:
 
-- **La tarde de su llegada.** Si su autobús o su vuelo llega un día laborable, pasar una hora en un museo tranquilo es una manera suave de aclimatarse a la altitud.
+- **La tarde de su llegada.** Si su autobús o su vuelo llega a primera hora de la tarde, pasar una hora en un museo tranquilo es una manera suave de aclimatarse a la altitud.
 - **Después de una excursión de medio día a los Uros.** Las salidas matinales a las islas suelen regresar a tiempo para una visita por la tarde.
 - **Antes de un viaje nocturno.** Los autobuses de noche a Cusco o Arequipa le dejan todo el día libre en la ciudad.
 

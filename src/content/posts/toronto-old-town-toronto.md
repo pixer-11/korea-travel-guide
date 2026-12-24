@@ -1,6 +1,6 @@
 ---
 title: "Old Town: Toronto Travel Guide"
-description: "Old Town Toronto is the city's original ten-block Town of York, east of Yonge Street around St. Lawrence Market, and its address at 258 Adelaide St E #400 is a fourth-floor suite, not a gated attraction."
+description: Old Town Toronto is the city's original ten-block Town of York, east of Yonge Street around St. Lawrence Market. Its 19th-century streets, market hall and cathedral make a walk of about two hours.
 country: "Canada"
 region: "Toronto"
 category: "hidden-gem"
@@ -20,54 +20,48 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Old_Town,_Toronto,_ON,_Canada_-_panoramio.jpg"
 place:
-  id: "ChIJkRk_s03L1IkR0v5MOCwJ7xs"
-  name: "Old Town Toronto"
-  address: "258 Adelaide St E #400, Toronto, ON M5A 1N1, Canada"
+  id: ChIJkRk_s03L1IkR0v5MOCwJ7xs
+  name: Old Town Toronto
+  address: '258 Adelaide St E #400, Toronto, ON M5A 1N1, Canada'
   rating: 4.5
   userRatingsTotal: 50
-  googleMapsUrl: "https://maps.google.com/?cid=2012837643985682130&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2012837643985682130&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 43.651925
   lng: -79.3705823
-  phone: "+1 416-410-9242"
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: Closed"
-    - "Friday: Closed"
-    - "Saturday: Closed"
-    - "Sunday: Closed"
+  phone: +1 416-410-9242
+  hoursOmitted: The neighbourhood is public streets; Google shows the hours of an office suite (Tue-Wed 9-5)
 tags:
   - "toronto"
   - "old quarter"
-quickAnswer: "Old Town Toronto is the city's original ten-block Town of York, east of Yonge Street around St. Lawrence Market, and its address at 258 Adelaide St E #400 is a fourth-floor suite, not a gated attraction. At the moment that office is open only Tuesday and Wednesday, 9am–5pm. The streets, the market and the cathedral are what you actually come for, and you can walk them any day."
+quickAnswer: Old Town Toronto is the city's original ten-block Town of York, east of Yonge Street around St. Lawrence Market. There's no gate and no ticket. You come for the streets, the market and the cathedral, and a walk takes about two hours. The market hall is closed on Mondays, and Saturday morning, when the farmers' stalls are out, is the best time to come.
 faq:
-  - q: "Is Old Town Toronto an attraction with an entrance?"
-    a: "No. The neighbourhood is public streets you can walk at any time. The address at 258 Adelaide St E #400 is a fourth-floor office suite that is currently open only Tuesday and Wednesday, 9am–5pm."
-  - q: "What is the nearest subway station?"
-    a: "King Station on Line 1. From there it's about a 10-minute walk east along King Street. The 504 King streetcar stops at Jarvis and Sherbourne, closer in."
-  - q: "How long should I spend in Old Town?"
-    a: "About two hours covers the First Post Office, St. Lawrence Hall, St. James Cathedral, the Gooderham Building, Berczy Park and a meal at St. Lawrence Market. Add an hour if you're carrying on east to the Distillery District."
-  - q: "What should I eat there?"
-    a: "The peameal bacon sandwich in St. Lawrence Market, which Carousel Bakery made famous. The market's hours vary, so check its official site first."
-  - q: "What's nearby?"
-    a: "The Distillery District is a 15-minute walk east. Union Station and the waterfront are about 10 minutes southwest along Front Street."
+  - q: Is Old Town Toronto an attraction with an entrance?
+    a: 'No. It''s a neighbourhood of public streets, and you can walk it at any hour, any day. The hours to plan around are St. Lawrence Market''s: the hall is closed on Mondays.'
+  - q: What is the nearest subway station?
+    a: King Station on Line 1. From there it's about a 10-minute walk east along King Street. The 504 King streetcar stops at Jarvis and Sherbourne, closer in.
+  - q: How long should I spend in Old Town?
+    a: About two hours covers the First Post Office, St. Lawrence Hall, St. James Cathedral, the Gooderham Building, Berczy Park and a meal at St. Lawrence Market. Add an hour if you're carrying on east to the Distillery District.
+  - q: What should I eat there?
+    a: The peameal bacon sandwich in St. Lawrence Market, which Carousel Bakery made famous. The market is closed on Mondays.
+  - q: What's nearby?
+    a: The Distillery District is a 15-minute walk east. Union Station and the waterfront are about 10 minutes southwest along Front Street.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## The ten blocks that started Toronto
 
 Toronto began here. In 1793 the colonial surveyors laid out the Town of York as a small grid of ten blocks between what are now George, Berkeley, Adelaide and Front streets. Today Old Town covers that grid and spills west towards Yonge.
 
-The listed address, 258 Adelaide St E #400, is a suite on the fourth floor of an office building. Treat it as a reference point. The neighbourhood around it gets far less attention than the waterfront towers a few blocks south.
+The old grid gets far less attention than the waterfront towers a few blocks south. That works in your favour: you can stop in the middle of a pavement and look up.
 
 ## What to look at on foot
 
 Red brick and stone set the tone. Most of the buildings here are 19th-century commercial blocks. A loop of about two hours takes in the essentials:
 
-- **Toronto's First Post Office**, 260 Adelaide St E, next door to the listed address. It dates from 1833 and is still a working post office.
+- **Toronto's First Post Office**, 260 Adelaide St E. It dates from 1833 and is still a working post office.
 - **St. Lawrence Market**, Front and Jarvis. The South Market hall holds two levels of butchers, fishmongers and cheese counters.
 - **St. Lawrence Hall**, King and Jarvis. It opened in 1850 as the town's ballroom and lecture hall.
 - **St. James Cathedral**, King and Church. This Anglican cathedral was completed in the 1850s and has a tall Gothic Revival spire.
@@ -84,11 +78,11 @@ The 504 King streetcar is a quicker way across. Get off at Jarvis or Sherbourne.
 
 Parking downtown is in paid municipal lots and garages. Transit is simpler.
 
-## Market mornings and the office door
+## Market mornings
 
-Plan around two schedules. The suite at #400 currently opens only Tuesday and Wednesday, 9am–5pm, and it is closed the rest of the week. Don't build a weekend around knocking on that door.
+Plan the walk around the market. The South Market hall opens Tuesday to Friday from 9am to 7pm, Saturday from 7am to 5pm and Sunday from 10am to 5pm. It is closed on Mondays.
 
-St. Lawrence Market keeps its own hours, which differ from the office's, so check the market's official site before you go. On Saturdays the farmers' stalls are there too, and turning up early usually means shorter lines at the busiest counters.
+Saturday is the day to come. The farmers' market runs from 5am to 3pm, and turning up early usually means shorter lines at the busiest counters.
 
 At the market:
 

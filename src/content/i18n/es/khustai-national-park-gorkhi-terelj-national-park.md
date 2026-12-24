@@ -1,32 +1,25 @@
 ---
 lang: es
 slug: khustai-national-park-gorkhi-terelj-national-park
-srcHash: '2e88a5281bcf'
-title: 'Parque Nacional Gorkhi-Terelj y Parque Nacional Khustai: guía de viaje'
-description: Entre las colinas de granito al noreste de Ulán Bator se extiende el Parque Nacional Gorkhi-Terelj. Con una valoración de 4.6★ (2,321 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: El Parque Nacional Gorkhi-Terelj se encuentra entre colinas de granito al noreste de Ulán Bator. No debe confundirse con el Parque Nacional Khustai, situado al oeste de la ciudad, que es adonde hay que ir para ver los caballos salvajes takhi. A Terelj se puede ir cualquier día de la semana; los fines de semana hay más gente, porque es cuando salen los habitantes de la capital.
+srcHash: '148a1a6f005e'
+title: 'Parque Nacional Gorkhi-Terelj: guía de viaje (4.6★)'
+description: El Parque Nacional Gorkhi-Terelj se extiende entre colinas de granito al noreste de Ulán Bator. Cómo llegar, qué ver en un día y cómo es pasar la noche en un campamento de yurtas.
+quickAnswer: El Parque Nacional Gorkhi-Terelj se extiende entre colinas de granito al noreste de Ulán Bator, a unos 50–70 km del centro. Se viene por la Roca de la Tortuga, el Templo de Meditación Aryabal, los paseos a caballo y una noche en un campamento de yurtas. Se puede ir cualquier día de la semana; los fines de semana hay más gente, porque es cuando salen las familias de la capital. Da para una excursión de un día, pero es mejor quedarse una noche.
 faq:
   - q: ¿Gorkhi-Terelj y Khustai son el mismo parque nacional?
     a: No. Gorkhi-Terelj está al noreste de Ulán Bator y destaca por sus rocas de granito, su bosque de alerces y el río Tuul. Khustai Nuruu se encuentra a unos 100 km al oeste de la ciudad y es conocido por los caballos de Przewalski (takhi) que se reintrodujeron allí.
   - q: ¿Cómo se llega a Gorkhi-Terelj desde Ulán Bator?
     a: La mayoría de los visitantes va con un conductor contratado, en una excursión organizada por su casa de huéspedes o con el traslado de un campamento de yurtas. El parque está a unos 50–70 km, pero el tráfico de la ciudad suele alargar el trayecto más de lo que sugiere la distancia. Como el transporte público es escaso, reserve la vuelta antes de salir.
   - q: ¿Qué días se puede visitar?
-    a: Cualquier día. Los campamentos de yurtas del parque reciben huéspedes toda la semana y los fines de semana llegan familias de Ulán Bator, así que entre semana hay más tranquilidad. Google Maps indica que el parque cierra sábados y domingos, pero puede pasarlo por alto.
+    a: Cualquier día. Los campamentos de yurtas del parque reciben huéspedes toda la semana y los fines de semana llegan familias de Ulán Bator, así que entre semana hay más tranquilidad. Algunos mapas indican que el parque cierra sábados y domingos, pero no es así.
   - q: ¿Cuánto tiempo conviene pasar en Terelj?
     a: En una excursión de un día se pueden ver la Roca de la Tortuga y el Templo de Meditación Aryabal. Con una o dos noches en un campamento de yurtas tendrá tiempo para montar a caballo y disfrutar de mañanas tranquilas junto al río.
   - q: ¿Qué merece la pena ver en los alrededores?
     a: La Estatua Ecuestre de Gengis Kan, en Tsonjin Boldog, es una parada cómoda en la carretera entre la ciudad y el parque. El Parque Nacional Khustai, hogar del takhi, requiere un viaje aparte con pernoctación al oeste de Ulán Bator.
 ---
-
-## Dos parques en extremos opuestos de la ciudad
-
-En esta página aparecen los nombres de dos parques, así que lo primero es consultar un mapa. Gorkhi-Terelj y Khustai son espacios protegidos distintos, con Ulán Bator en medio.
-
-Gorkhi-Terelj queda al noreste de la capital. Sus formaciones de granito emergen de un bosque de alerces, y el río Tuul discurre por su lado sur. Khustai Nuruu está a unos 100 km al oeste de la ciudad. Es una estepa abierta, y allí se devolvió a la naturaleza, a principios de los años noventa, al caballo de Przewalski, que en mongol se llama takhi.
-
-Primero, Terelj. A Khustai se le dedica un apartado propio más adelante.
-
 ## Roca, río y alerces
+
+Gorkhi-Terelj es el parque nacional al que se escapa la gente de Ulán Bator cuando quiere salir de la ciudad. Queda al noreste de la capital, con formaciones de granito que emergen de un bosque de alerces y el río Tuul al sur.
 
 Al tomar la carretera hacia Terelj, los barrios de yurtas de la ciudad van quedando atrás. El valle se estrecha y las colinas se convierten en granito desnudo y erosionado. La roca se ha fragmentado en torres y bloques, y por encima de ellos las laderas se cubren de oscuros alerces. En verano, el fondo del valle sirve de pasto: caballos, yaks y yurtas blancas salpican la orilla del río.
 
@@ -70,10 +63,10 @@ La yurta tiene sus propias costumbres, y respetarlas con discreción causa muy b
 
 La mayoría de los campamentos dispone de letrinas o aseos compartidos y de duchas limitadas. A menudo la electricidad solo funciona parte del día. Pregunte por ambas cosas al reservar y lleve una linterna.
 
-## Si lo que buscaba era Khustai
+## ¿Terelj o Khustai?
 
-Khustai exige un viaje aparte hacia el oeste de la ciudad. Se va allí para ver el takhi, la única especie de caballo verdaderamente salvaje, que había desaparecido en estado silvestre antes de ser reintroducida en este lugar. El centro de visitantes y el campamento de yurtas del parque se encuentran cerca de la entrada. Los guardas suelen saber en qué valles se mueven las manadas esa semana.
+El Parque Nacional Khustai exige un viaje aparte, a unos 100 km al oeste de la ciudad. Se va allí para ver el takhi, o caballo de Przewalski, la única especie de caballo verdaderamente salvaje. Había desaparecido en estado silvestre y volvió a este lugar a principios de los años noventa.
 
-Al atardecer, los caballos tienden a bajar hacia el agua, por lo que pasar la noche allí resulta mucho más gratificante que una visita rápida en coche. Comparten la estepa con ciervos rojos y marmotas.
+Al atardecer, los caballos tienden a bajar hacia el agua, así que pasar la noche en Khustai resulta mucho más gratificante que una visita rápida en coche.
 
 Si dispone de días suficientes, visite ambos parques. Terelj ofrece granito y bosque; Khustai, estepa abierta y caballos que jamás han sido montados.

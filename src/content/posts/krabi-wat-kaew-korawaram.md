@@ -1,6 +1,6 @@
 ---
 title: 'Wat Kaew Korawaram: Krabi Travel Guide (4.6★)'
-description: Wat Kaew Korawaram is Krabi Town's showpiece Buddhist temple, a short walk or tuk-tuk ride from the riverside market — famous for its gleaming white-and-gold ordination hall and the giant golden Buddha statue on the hillside behind it. 4.6★ (376 reviews). What visitors say, hours, and tips.
+description: Wat Kaew Korawaram is the white temple on the hill in the middle of Krabi Town, with a dark blue roof, a staircase guarded by golden nagas and a hall painted from end to end. 4.6★ (376 reviews). Entry is free.
 country: Thailand
 region: Krabi
 category: attraction
@@ -22,79 +22,67 @@ gallery:
 place:
   id: ChIJaYdu3ZmUUTARYqEqIUu2hjk
   name: Wat Kaew Korawaram
-  address: >-
-    ถนนอิศรา Krabi, Tambon Pak Nam, Amphoe Mueang Krabi, Chang Wat Krabi 81000,
-    Thailand
+  address: ถนนอิศรา Krabi, Tambon Pak Nam, Amphoe Mueang Krabi, Chang Wat Krabi 81000, Thailand
   rating: 4.6
   userRatingsTotal: 376
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4145200940836364642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4145200940836364642&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 8.0632606
   lng: 98.9141363
   phone: +66 93 648 2206
-  openingHours:
-    - 'Monday: 8:00 AM – 4:30 PM'
-    - 'Tuesday: 8:00 AM – 4:30 PM'
-    - 'Wednesday: 8:00 AM – 4:30 PM'
-    - 'Thursday: 8:00 AM – 4:30 PM'
-    - 'Friday: 8:00 AM – 4:30 PM'
-    - 'Saturday: Closed'
-    - 'Sunday: Closed'
+  hoursOmitted: Google shows weekday office hours; the temple is open to visitors every day in daylight
 tags:
   - krabi
   - historic site
-quickAnswer: >-
-  Wat Kaew Korawaram is Krabi Town's showpiece Buddhist temple, a short walk or
-  tuk-tuk ride from the riverside market — famous for its gleaming
-  white-and-gold ordination hall and the giant golden Buddha statue on the
-  hillside behind it. Give it 45 minutes to an hour, dress modestly (shoulders
-  and knees covered), and go in the late afternoon when the heat has broken and
-  the light hits the gold roof tiles.
+quickAnswer: Wat Kaew Korawaram is the white temple on a low hill in the centre of Krabi Town, reached by a wide staircase with golden naga rails from Maharat Road. Entry is free, and the grounds are open every day in daylight. Allow 30 to 45 minutes, cover your shoulders and knees, and come in the late afternoon, when the stairs are cooler and the low sun is on the white walls.
 faq:
   - q: How do I get to Wat Kaew Korawaram from central Krabi Town?
-    a: It's on Thanon Isara in Tambon Pak Nam, a 10–15 minute walk from most riverside guesthouses, or a few minutes by tuk-tuk from Chao Fah Pier or the bus terminal. There's free parking if you're on a rented scooter.
+    a: Walk. The main staircase starts on Maharat Road, across from the Vogue shopping mall, and most riverside guesthouses are 10 to 15 minutes away on foot. A tuk-tuk from Chao Fah Pier takes a few minutes. The bus terminal is further out, about 5 km north of town. With a scooter or a car, take the lane up from Chao Fah Road instead.
   - q: Is there an entrance fee?
-    a: No official ticket. Entry is free, though donation boxes are placed near the main hall for those who wish to contribute.
+    a: No. Entry is free, and there are donation boxes near the main hall if you'd like to leave something.
   - q: How long should I spend there?
-    a: Around 45 minutes to an hour covers the main viharn, the hilltop golden Buddha statue, and the surrounding shrine buildings without rushing.
+    a: 30 to 45 minutes is enough for the staircase, the hall and the view from the terrace.
   - q: What should I wear?
-    a: 'Standard Thai temple etiquette applies: cover your shoulders and knees, and be ready to remove your shoes before entering any hall with a Buddha image.'
+    a: Cover your shoulders and knees, as at any Thai temple, and take your shoes off before you go into the hall. Carry a sarong or a light scarf to cover up with if you need it.
   - q: When is the best time of day to visit?
-    a: Early morning before 9am or late afternoon after 4pm, avoiding the intense midday heat and, in the June–October wet season, sudden downpours that make the outdoor staircases slippery.
+    a: Late afternoon, or before 9am. There's little shade on the stairs or the terrace, and midday is hot. From May to October a shower can leave the steps slippery.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-12'
+updatedDate: '2026-12-24'
 ---
 
-## Why go
+## A white temple with a blue roof
 
-You don't come to Wat Kaew Korawaram expecting a ruin or a relic on the scale of Ayutthaya, you come because it's the temple that Krabi Town actually uses, and it shows. The main viharn (ordination hall) is a modern construction, finished in the early 1990s, but it's built with an unapologetic wow factor: white walls trimmed in gold, a multi-tiered roof that catches the light, and naga serpents guarding every staircase.
+Most Thai temples come in red, gold and green. This one is white from the base to the tips of the roof, with dark blue tiles and hardly any gilding outside. You can see it from much of Krabi Town, up on its low hill above the shops.
 
-Locals still bring offerings here, monks still chant at dawn, and the whole complex sits on a small forested hill that gives you one of the better free views over Krabi Town's tin roofs and the limestone karsts beyond.
+The plainness stops at the door. Inside, the ceiling is red and gold, the walls are blue and lilac, and painted figures run along them the whole length of the hall. A large golden Buddha sits at the far end, and open windows on both sides let the light in.
+
+## Up the naga stairs
+
+A broad staircase climbs from Maharat Road, and its handrails are two long golden nagas, the serpents that guard Thai temples.
+
+At the top you step onto a wide, bare terrace, with the main hall in the middle and a smaller pavilion on each side. Turn round before you go in. The town's rooftops are below you, with the river beyond them.
 
 ## Getting there
 
-The temple sits on Thanon Isara (Isara Road) in Tambon Pak Nam, right in the historic core of Krabi Town, close enough to the Chao Fah Pier riverside walk and the Krabi Town night market that you can fold it into an evening stroll. If you're staying in town, it's a 10–15 minute walk from most guesthouses near the river; a tuk-tuk from the pier area or bus terminal costs only a few minutes' ride and drivers all know it by name.
+- **On foot:** the staircase is on Maharat Road, across from the Vogue mall, 10 to 15 minutes from most riverside guesthouses.
+- **By tuk-tuk or motorbike taxi:** a few minutes from Chao Fah Pier, longer from the bus terminal, which is about 5 km north of town. Say "Wat Kaew" and the driver will know it.
+- **By scooter or car:** a lane climbs the south side of the hill from Chao Fah Road, which saves you the stairs.
 
-There's no MRT or train system in Krabi, so tuk-tuk, motorbike taxi, or your own rented scooter are the realistic options, parking is easy and free at the temple grounds.
+## Shoes off, voices down
 
-## What to see
+The temple goes back to about 1887, when families settling at the river mouth built a lodge for monks. It became a royal temple in 2000, and monks still study Buddhist teaching and the Pali language here.
 
-Climb the naga-flanked staircase to the main viharn first. Take your shoes off before stepping onto the platform, as you would at any Thai temple, and look up at the roof finials (chofah) that curl like flames against the sky. Inside, the principal Buddha image sits under a coffered ceiling painted with murals; incense smoke curls up from the offering tables near the entrance.
-
-From there, follow the path around the back of the hill to find the giant standing golden Buddha statue that overlooks the town. This is the image most visitors remember, partly for its scale and partly for the view alongside it: corrugated rooftops, the Krabi River snaking toward the sea, and jungle-covered limestone peaks in the distance. Smaller shrine buildings and bell towers are scattered around the grounds, worth a slow lap if you have the time.
+So it's a working place of worship first. Leave your shoes outside the hall, keep your shoulders and knees covered, and stay to one side if people are praying. Women shouldn't touch a monk or hand anything to him directly. Donations go in the boxes near the hall.
 
 ## When to go
 
-Early morning (before 9am) or late afternoon (after 4pm) are the most comfortable windows, Krabi's midday heat is intense and there's limited shade on the open staircase and hilltop viewpoint. Late afternoon has the edge: the light turns warm and low, which flatters the gold roof tiles and makes for the best photos over the town. Avoid visiting during heavy midday rain showers in the wet season (roughly June to October), since the outdoor staircases and viewpoint path can get slick.
+Come late in the afternoon if you can. The stairs and the terrace have little shade, and by four o'clock the worst of the heat has passed. Before 9am is the other good time, and the quieter one.
 
-## How to visit like a local
+In the wet season, roughly May to October, watch your step on the stairs after rain.
 
-This is a working temple, not a museum, so the etiquette that matters here is the etiquette that matters everywhere in Thailand: cover your shoulders and knees, remove your shoes before entering any building with a Buddha image, and keep your voice down if a monk is chanting or someone is praying nearby. There's no entrance fee and no ticket booth, donations go in the boxes near the main hall if you'd like to leave one, and it's respectful to do so quietly rather than making a show of it.
+## Making an evening of it
 
-Women should avoid touching monks directly. Locals tend to visit in the cool hours around sunrise or just before sunset, both to pay respects and to catch the view, so timing your visit the same way puts you in step with how the temple is actually used rather than just photographed. The most common mistake visitors make is treating the hilltop Buddha statue purely as a photo backdrop and skipping the viharn itself, the ordination hall's interior murals and the atmosphere of an active place of worship are the more memorable half of the visit.
+Krabi's weekend walking street sets up in the lane beside the Vogue mall, just across Maharat Road, on Friday, Saturday and Sunday evenings. On other nights, walk down to the river and eat at the stalls by Chao Fah Pier.
 
-## Nearby
-
-Once you're down from the hill, the Krabi Town night market and the Chao Fah Pier promenade are both close enough to combine into one outing, especially if you time your temple visit for late afternoon and let it run into evening. Fish-feeding at the mangrove boardwalk near the pier and the town's clock tower roundabout are both walkable from the temple gates, making this a natural anchor for a half-day loop around central Krabi Town.
+If the temple you've seen in photos has a giant golden Buddha on a mountain top, that's a different one. It's Wat Tham Suea, the Tiger Cave Temple, a short drive outside town, and it takes more than 1,200 steps to reach the summit.

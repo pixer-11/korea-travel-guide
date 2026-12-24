@@ -1,6 +1,6 @@
 ---
 title: "Al-Azhar Mosque: Cairo Travel Guide (4.8★)"
-description: Al-Azhar Mosque stands in El Gamaliya in Islamic Cairo, just across Al-Azhar Street from the Khan el-Khalili bazaar. 4.8★ (21,124 reviews). What visitors say, hours, and tips.
+description: Al-Azhar Mosque stands in El Gamaliya in Islamic Cairo, just across Al-Azhar Street from the Khan el-Khalili bazaar. Go outside prayer times, and on a Friday after about 2pm. 4.8★ (21,124 reviews).
 country: "Egypt"
 region: "Cairo"
 category: "attraction"
@@ -20,40 +20,34 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Courtyard_of_Al-Azhar_Mosque_Cairo_Egypt_2019_(3).jpg"
 place:
-  id: "ChIJ9SH986JAWBQR6FIeS8dSZ2c"
-  name: "Al-Azhar Mosque"
-  address: "El-Darb El-Ahmar, El Gamaliya, Cairo Governorate 4293024, Egypt"
+  id: ChIJ9SH986JAWBQR6FIeS8dSZ2c
+  name: Al-Azhar Mosque
+  address: El-Darb El-Ahmar, El Gamaliya, Cairo Governorate 4293024, Egypt
   rating: 4.8
   userRatingsTotal: 21124
-  googleMapsUrl: "https://maps.google.com/?cid=7451015124420023016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=7451015124420023016&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 30.045999799999997
   lng: 31.262512299999997
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: Closed"
-    - "Thursday: Closed"
-    - "Friday: 11:00 AM – 7:00 PM"
-    - "Saturday: Closed"
-    - "Sunday: Closed"
+  hoursOmitted: Google shows Friday 11am-7pm only; the mosque takes visitors every day outside prayer times
 tags:
   - "cairo"
   - "Al-Azhar Mosque"
-quickAnswer: "Al-Azhar Mosque stands in El Gamaliya in Islamic Cairo, just across Al-Azhar Street from the Khan el-Khalili bazaar. At the moment Google lists it as open only on Friday, 11:00 AM – 7:00 PM, so check the hours before you go and plan to arrive after the midday Friday prayer has finished. Allow 45–60 minutes, cover your shoulders and knees, and expect to leave your shoes at the gate."
+quickAnswer: Al-Azhar Mosque stands in El Gamaliya in Islamic Cairo, just across Al-Azhar Street from the Khan el-Khalili bazaar. Visitors are welcome every day outside prayer times, roughly from morning until late afternoon. On Fridays, come after about 2pm, once the main prayer of the week is over. Allow 45–60 minutes, cover your shoulders and knees, and expect to leave your shoes at the gate.
 faq:
-  - q: "When is Al-Azhar Mosque open to visitors?"
-    a: "Google currently lists it as open Friday 11:00 AM – 7:00 PM and closed on other days. Mosque visiting hours in Cairo shift through the year and around Ramadan and holidays, so confirm before you go. On Fridays, arrive after the midday prayer has ended."
-  - q: "What should I wear to visit Al-Azhar Mosque?"
-    a: "Everyone should cover their shoulders and knees. Women should cover their hair, so bring a scarf. You'll take your shoes off at the entrance, so socks are useful because the courtyard marble can be hot."
-  - q: "How do I get to Al-Azhar Mosque?"
-    a: "Take Metro Line 3 to Bab El Shaaria and walk about 15 minutes east, or take a taxi or ride-hailing car to Al-Hussein Square. The mosque faces Khan el-Khalili across Al-Azhar Street."
-  - q: "How long should I spend at Al-Azhar Mosque?"
-    a: "Plan on 45–60 minutes for the courtyard, the prayer hall and the minarets. Most visitors make it part of a half-day walk with Khan el-Khalili, Al-Hussein Mosque and Al-Muizz Street."
-  - q: "What is near Al-Azhar Mosque?"
-    a: "Khan el-Khalili bazaar and Al-Hussein Mosque are directly opposite. The Wikala of al-Ghuri is just west along Al-Azhar Street, Al-Muizz Street is a short walk north, and Al-Azhar Park lies to the east."
+  - q: When is Al-Azhar Mosque open to visitors?
+    a: Every day outside prayer times, roughly from morning until late afternoon. Sightseers are asked to wait while prayers are on, and the longest pause is on Friday, from about noon to 2pm. Times shift during Ramadan and on religious holidays.
+  - q: What should I wear to visit Al-Azhar Mosque?
+    a: Everyone should cover their shoulders and knees. Women should cover their hair, so bring a scarf. You'll take your shoes off at the entrance, so socks are useful because the courtyard marble can be hot.
+  - q: How do I get to Al-Azhar Mosque?
+    a: Take Metro Line 3 to Bab El Shaaria and walk about 15 minutes southeast, or take a taxi or ride-hailing car to Al-Hussein Square. The mosque faces Khan el-Khalili across Al-Azhar Street.
+  - q: How long should I spend at Al-Azhar Mosque?
+    a: Plan on 45–60 minutes for the courtyard, the prayer hall and the minarets. Most visitors make it part of a half-day walk with Khan el-Khalili, Al-Hussein Mosque and Al-Muizz Street.
+  - q: What is near Al-Azhar Mosque?
+    a: Khan el-Khalili bazaar and Al-Hussein Mosque are directly opposite. The Wikala of al-Ghuri is just west along Al-Azhar Street, Al-Muizz Street is a short walk north, and Al-Azhar Park lies to the east.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Marble, minarets and a thousand years of study
@@ -66,7 +60,7 @@ It remains a working mosque. Students sit with books in the prayer hall, and peo
 
 ## What to look for inside
 
-Every dynasty that ruled Cairo added something, so the building reads like layers of rock. Look for these:
+Cairo's later rulers kept adding to the mosque, so one corner can be centuries younger than the next. Look for these:
 
 - **The courtyard (sahn):** the original Fatimid core, edged with keel-shaped arches and carved stucco.
 - **The minarets:** several rise above the roofline. The twin-headed one built for Sultan al-Ghuri in the early 1500s is the easiest to pick out.
@@ -79,15 +73,15 @@ Stand in the far corner of the courtyard and look back toward the gate. From the
 
 The mosque sits on the south side of Al-Azhar Street, facing Al-Hussein Mosque and the lanes of Khan el-Khalili. Most visitors combine all three on one walk.
 
-The nearest metro stop is Bab El Shaaria on Line 3. From there it's a walk of about 15 minutes east through busy streets. A taxi or ride-hailing app will drop you at Al-Hussein Square, which is simpler if you're coming from Zamalek or Downtown.
+The nearest metro stop is Bab El Shaaria on Line 3. From there it's a walk of about 15 minutes southeast through busy streets. A taxi or ride-hailing app will drop you at Al-Hussein Square, which is simpler if you're coming from Zamalek or Downtown.
 
 Al-Azhar Street carries heavy traffic. Cross at the marked pedestrian points near Al-Hussein rather than weaving between cars.
 
-## Planning around the listed hours
+## Planning around prayer times
 
-Google currently shows a very narrow schedule: Friday only, 11:00 AM – 7:00 PM, with every other day marked closed. Mosque visiting hours in Cairo change through the year and around Ramadan and religious holidays. Treat this week's listing as a warning, not a permanent rule, and confirm before you go.
+The mosque takes visitors every day, roughly from morning until late afternoon, and pauses sightseeing while prayers are on. The noon and mid-afternoon prayers are the two you are most likely to meet. If you arrive during one, cross to Khan el-Khalili for a tea and come back when it ends. Visiting times shift during Ramadan and on religious holidays.
 
-If Friday is your day, remember that Friday's midday congregational prayer is the most important of the week. Non-Muslim visitors are normally asked to wait until it ends. Aim for the afternoon, comfortably inside the 7:00 PM close. In late afternoon the courtyard marble cools and the light on the arcades turns softer.
+Friday is the exception. The midday congregational prayer is the most important of the week, and sightseers are kept out from about noon to 2pm. Come in the morning, or leave the mosque for later in the day. In late afternoon the courtyard marble cools and the light on the arcades turns softer.
 
 ## Getting through the Barber's Gate properly
 

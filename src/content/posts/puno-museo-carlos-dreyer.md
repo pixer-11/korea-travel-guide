@@ -1,6 +1,6 @@
 ---
 title: "Museo Carlos Dreyer: Puno Travel Guide (4.5★)"
-description: Museo Carlos Dreyer is a small museum on Conde de Lemos, a few steps from the Plaza de Armas in central Puno. 4.5★ (291 reviews). What visitors say, hours, and tips.
+description: Museo Carlos Dreyer is a small museum on Conde de Lemos, a few steps from the Plaza de Armas in central Puno. It shows Dreyer's paintings of the altiplano beside Inca and colonial pieces, and closes on Sundays. 4.5★ (291 reviews).
 country: "Peru"
 region: "Puno"
 category: "attraction"
@@ -16,41 +16,43 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJIXkMDetpXZERJOqV2g5GOY4"
-  name: "Museo Carlos Dreyer"
-  address: "Conde de Lemos 289, Puno 21001, Peru"
+  id: ChIJIXkMDetpXZERJOqV2g5GOY4
+  name: Museo Carlos Dreyer
+  address: Conde de Lemos 289, Puno 21001, Peru
   rating: 4.5
   userRatingsTotal: 291
-  googleMapsUrl: "https://maps.google.com/?cid=10248299456669018660&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10248299456669018660&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -15.840574799999999
   lng: -70.0289439
-  phone: "+51 951 141 485"
+  phone: +51 951 141 485
   openingHours:
-    - "Monday: 9:00 AM – 6:00 PM"
-    - "Tuesday: 9:00 AM – 6:00 PM"
-    - "Wednesday: 9:00 AM – 6:00 PM"
-    - "Thursday: 9:00 AM – 6:00 PM"
-    - "Friday: 9:00 AM – 6:00 PM"
-    - "Saturday: Closed"
-    - "Sunday: Closed"
+    - 'Monday: 9:00 AM – 6:00 PM'
+    - 'Tuesday: 9:00 AM – 6:00 PM'
+    - 'Wednesday: 9:00 AM – 6:00 PM'
+    - 'Thursday: 9:00 AM – 6:00 PM'
+    - 'Friday: 9:00 AM – 6:00 PM'
+    - 'Saturday: 9:00 AM – 4:00 PM'
+    - 'Sunday: Closed'
+  hoursSource: https://museodreyer.munipuno.gob.pe/
 tags:
   - "puno"
   - "museum"
-quickAnswer: "Museo Carlos Dreyer is a small museum on Conde de Lemos, a few steps from the Plaza de Armas in central Puno. It pairs Carlos Dreyer's paintings of the altiplano with Inca and colonial artifacts and art. At the moment it opens Monday to Friday, 9am to 6pm, and it is closed on weekends, so plan it for a weekday and allow about an hour."
+quickAnswer: Museo Carlos Dreyer is a small museum on Conde de Lemos, a few steps from the Plaza de Armas in central Puno. It pairs Carlos Dreyer's paintings of the altiplano with Inca and colonial artifacts and art. It opens Monday to Friday from 9am to 6pm and Saturday from 9am to 4pm, and closes on Sundays and public holidays. Allow about an hour.
 faq:
-  - q: "When is Museo Carlos Dreyer open?"
-    a: "At the moment it opens Monday to Friday, 9am to 6pm, and it is closed on Saturday and Sunday. Hours can change around holidays, so check before you go."
-  - q: "Where is Museo Carlos Dreyer and how do I get there?"
-    a: "It's at Conde de Lemos 289, a street off the Plaza de Armas in central Puno. From most central hotels or from Jirón Lima it's a short walk. Take the uphill stretches slowly because of the altitude."
-  - q: "How long should I spend at the museum?"
-    a: "About an hour covers the collection: Carlos Dreyer's paintings plus the Inca and colonial artifacts and art. It's a compact museum, so it's easy to fit around a lake tour."
-  - q: "Is it worth visiting before a Lake Titicaca tour?"
-    a: "Yes. The pre-Hispanic, Inca and colonial pieces give you background on the region you'll see at Sillustani and on the lake. Dreyer's paintings show the altiplano landscapes you'll travel through."
-  - q: "What else is nearby?"
-    a: "Puno Cathedral and the Plaza de Armas are right next to it, and the Balcón del Conde de Lemos is on the same street. Jirón Lima has cafés and restaurants, and Cerro Huajsapata has views over the town to the lake."
+  - q: When is Museo Carlos Dreyer open?
+    a: Monday to Friday from 9am to 6pm, and Saturday from 9am to 4pm. It is closed on Sundays and public holidays.
+  - q: Where is Museo Carlos Dreyer and how do I get there?
+    a: It's at Conde de Lemos 289, a street off the Plaza de Armas in central Puno. From most central hotels or from Jirón Lima it's a short walk. Take the uphill stretches slowly because of the altitude.
+  - q: How long should I spend at the museum?
+    a: 'About an hour covers the collection: Carlos Dreyer''s paintings plus the Inca and colonial artifacts and art. It''s a compact museum, so it''s easy to fit around a lake tour.'
+  - q: Is it worth visiting before a Lake Titicaca tour?
+    a: Yes. The pre-Hispanic, Inca and colonial pieces give you background on the region you'll see at Sillustani and on the lake. Dreyer's paintings show the altiplano landscapes you'll travel through.
+  - q: What else is nearby?
+    a: Puno Cathedral and the Plaza de Armas are right next to it, and the Balcón del Conde de Lemos is on the same street. Jirón Lima has cafés and restaurants, and Cerro Huajsapata has views over the town to the lake.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A painter's collection on Conde de Lemos
@@ -79,15 +81,15 @@ From the plaza, Puno Cathedral is your landmark. The street takes its name from 
 
 Go slowly on the walk if you've only just arrived. Puno's streets climb, and the altitude makes even a short uphill block feel like work.
 
-## Planning around the weekday hours
+## Planning around the Sunday closure
 
-The schedule matters more here than at most museums. Currently the museum opens Monday to Friday, 9am to 6pm. It is closed on Saturday and Sunday.
+The museum opens Monday to Friday from 9am to 6pm, and Saturday from 9am to 4pm. It is closed on Sundays and public holidays.
 
-That catches people out. Many travellers spend a weekend in Puno, with Saturday out on the lake and Sunday on the road. If that's your plan, the museum is off the table unless you arrive on a weekday. Hours can change around public holidays, so check before you set out.
+Many travellers spend a weekend in Puno, with Saturday out on the lake and Sunday on the road. If that's your plan, choose a half-day boat trip on Saturday and come straight here afterwards, well before 4pm.
 
 A few ways to fit it in:
 
-- **Arrival afternoon.** If your bus or flight lands on a weekday, an hour in a quiet museum is a gentle way to adjust to the altitude.
+- **Arrival afternoon.** If your bus or flight gets in by early afternoon, an hour in a quiet museum is a gentle way to adjust to the altitude.
 - **After a half-day Uros tour.** Morning island trips usually return in time for an afternoon visit.
 - **Before an evening departure.** Night buses to Cusco or Arequipa leave you a free day in town.
 

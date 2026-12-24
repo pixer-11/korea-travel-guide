@@ -1,6 +1,6 @@
 ---
 title: "Punta Cruz Watchtower: Bohol Travel Guide (4.4★)"
-description: Punta Cruz Watchtower is a triangular coral-stone tower from 1796, on the point at Maribojoc, Bohol, about a 30–40 minute drive up the west coast from Tagbilaran City. 4.4★ (241 reviews). What visitors say, hours, and tips.
+description: Punta Cruz Watchtower is a triangular coral-stone tower from 1796, on the point at Maribojoc, Bohol, about a 30–40 minute drive up the west coast from Tagbilaran City. Come in late afternoon, when the sun is low over the Cebu Strait. 4.4★ (241 reviews).
 country: "Philippines"
 region: "Bohol"
 category: "hidden-gem"
@@ -19,46 +19,40 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Punta_Cruz_Watchtower_2019.jpg"
 place:
-  id: "ChIJgR_CnCm1qzMRcA7rVWwvKhY"
-  name: "Punta Cruz Watchtower"
-  address: "Barangay Rd, Maribojoc, Bohol, Philippines"
+  id: ChIJgR_CnCm1qzMRcA7rVWwvKhY
+  name: Punta Cruz Watchtower
+  address: Barangay Rd, Maribojoc, Bohol, Philippines
   rating: 4.4
   userRatingsTotal: 241
-  googleMapsUrl: "https://maps.google.com/?cid=1597141160200703600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1597141160200703600&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 9.7350306
   lng: 123.7900813
-  openingHours:
-    - "Monday: 9:00 AM – 8:00 PM"
-    - "Tuesday: 9:00 AM – 8:00 PM"
-    - "Wednesday: 9:00 AM – 8:00 PM"
-    - "Thursday: 9:00 AM – 8:00 PM"
-    - "Friday: 9:00 AM – 8:00 PM"
-    - "Saturday: Closed"
-    - "Sunday: Closed"
+  hoursOmitted: Published times disagree (8-5, 9-8, weekends or not); treat it as a daytime stop
 tags:
   - "bohol"
   - "old quarter"
-quickAnswer: "Punta Cruz Watchtower is a triangular coral-stone tower from 1796, on the point at Maribojoc, Bohol, about a 30–40 minute drive up the west coast from Tagbilaran City. At the moment it opens Monday to Friday, 9am–8pm, and is closed on weekends, so plan a weekday visit. Go in the late afternoon for the light over the Cebu Strait."
+quickAnswer: Punta Cruz Watchtower is a triangular coral-stone tower from 1796, on the point at Maribojoc, Bohol, about a 30–40 minute drive up the west coast from Tagbilaran City. Treat it as a daytime stop and check the times with your driver on the day. Late afternoon is best, for the light over the Cebu Strait.
 faq:
-  - q: "What days is Punta Cruz Watchtower open?"
-    a: "Google's current listing shows Monday to Friday, 9am–8pm, closed Saturday and Sunday. Hours at heritage sites can change around holidays and local fiestas, so check before you go."
-  - q: "How do I get to Punta Cruz Watchtower from Tagbilaran?"
-    a: "Take the coastal road north through Cortes to Maribojoc, roughly 30–40 minutes by car. A hired driver is easiest. Alternatively, catch a jeepney or bus toward Loon, get off at Maribojoc and take a tricycle to the point; ask for 'Punta Cruz'."
-  - q: "How long should I spend there?"
-    a: "About 30–45 minutes for the tower and grounds. Allow longer if you want to stay for the late-afternoon light over the Cebu Strait."
-  - q: "What is the best time of day to visit?"
-    a: "Late afternoon on a weekday. The tower faces west over the water, and sunset falls inside the current 8pm closing time. Midday is hot because there's little shade."
-  - q: "What else is nearby?"
-    a: "Maribojoc's Holy Cross Parish Church in town, Loon's Our Lady of Light church to the north, and the Abatan River near Cortes, known for evening firefly boat trips."
+  - q: What days is Punta Cruz Watchtower open?
+    a: It's usually open from about 8am to 5pm, but the hours aren't fixed, and weekends are the least certain. Come in daylight, and ask your driver or the Maribojoc tourism office on the day, above all on a weekend, a public holiday or a fiesta.
+  - q: How do I get to Punta Cruz Watchtower from Tagbilaran?
+    a: Take the coastal road north through Cortes to Maribojoc, roughly 30–40 minutes by car. A hired driver is easiest. Alternatively, catch a jeepney or bus toward Loon, get off at Maribojoc and take a tricycle to the point; ask for 'Punta Cruz'.
+  - q: How long should I spend there?
+    a: About 30–45 minutes for the tower and grounds. Allow longer if you want to stay for the late-afternoon light over the Cebu Strait.
+  - q: What is the best time of day to visit?
+    a: Late afternoon. The tower faces west over the water, and the low sun warms the stone. Midday is hot because there's little shade.
+  - q: What else is nearby?
+    a: Maribojoc's Holy Cross Parish Church in town, Loon's Our Lady of Light church to the north, and the Abatan River near Cortes, known for evening firefly boat trips.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 A squat, three-sided tower of grey coral stone sits on a low point of land where Bohol's west coast bends. On one side are rooftops and palms. On the other, open water runs out toward Cebu. Punta Cruz has stood watching that water since 1796, and it is still the kind of place you can often have nearly to yourself.
 
 ## A Lookout Built for Raiders
 
-This was a working watchtower, not an ornament. Spanish-era Maribojoc built it in 1796 under the Augustinian friars. Lookouts posted here watched the strait for raiding boats from the south, and a warning from the tower gave the town time to react.
+This was a working watchtower, not an ornament. Spanish-era Maribojoc built it in 1796 under the Augustinian Recollect friars. Lookouts posted here watched the strait for raiding boats from the south, and a warning from the tower gave the town time to react.
 
 Its shape is what sets it apart. Most Philippine coastal watchtowers are round or square. Punta Cruz is triangular, so each face looks out over a different stretch of sea. The walls are cut coral stone, the same material as the colonial churches along this coast. Up close you can see the pitted, porous blocks that give that building style its texture.
 
@@ -76,11 +70,11 @@ What you get from the top:
 
 Thirty to forty-five minutes covers the tower and the grounds. Stay longer only if you're waiting for the light to change.
 
-## The Weekday-Only Timing Quirk
+## Before You Set Off
 
-This is where visitors most often get caught out. Google's current listing shows the tower open **Monday to Friday, 9am–8pm**, and **closed on Saturday and Sunday**. A lot of Bohol day trips happen at weekends, so it's easy to arrive at a locked gate.
+The tower is usually open from about 8am to 5pm, but the hours aren't fixed, and weekends are the least certain. Come in daylight, and have your driver ring ahead if you want to climb the tower.
 
-Heritage sites in the Philippines can change their hours around holidays and fiestas. Check the listing or ask your driver before you set off. On a normal weekday, the long evening hours mean the late-afternoon light falls well inside the schedule.
+Small heritage sites in the Philippines also change their hours around holidays and fiestas, so ask again if your visit falls near one. If the door is shut, the point and the sea view are still worth the short detour.
 
 ## Light Over the Cebu Strait
 
@@ -117,4 +111,4 @@ The tower fits neatly into a slow west-coast day. Maribojoc's Holy Cross Parish 
 
 Further north, Loon has its own Our Lady of Light church, which was also struck in 2013, plus a coastline of mangroves and fishing villages. Heading back south, the Abatan River near Cortes is known for evening firefly boat trips. That makes a good finish after a late-afternoon stop at the tower.
 
-A sensible weekday order: Loon in the morning, Maribojoc's church at midday, Punta Cruz for the late light, then the river after dark.
+A sensible order: Loon in the morning, Maribojoc's church at midday, Punta Cruz for the late light, then the river after dark.

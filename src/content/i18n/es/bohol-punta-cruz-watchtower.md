@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: bohol-punta-cruz-watchtower
-srcHash: '4839799d9a6d'
+srcHash: '26f5289c26ed'
 title: 'Torre vigía de Punta Cruz: guía de viaje de Bohol (4.4★)'
-description: En el promontorio de Maribojoc (Bohol), a unos 30–40 minutos en coche por la costa oeste desde la ciudad de Tagbilaran, se alza la torre vigía de Punta Cruz, una construcción triangular de piedra coralina que data de 1796. Tiene una valoración de 4.4★ (241 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: La torre vigía de Punta Cruz es una construcción triangular de piedra coralina levantada en 1796. Se encuentra en el promontorio de Maribojoc, en Bohol, a unos 30–40 minutos en coche costa arriba desde la ciudad de Tagbilaran. Actualmente abre de lunes a viernes, de 9am–8pm, y cierra los fines de semana, así que conviene ir entre semana. La mejor hora es el final de la tarde, cuando la luz cae sobre el estrecho de Cebú.
+description: En el promontorio de Maribojoc (Bohol), a unos 30–40 minutos en coche por la costa oeste desde la ciudad de Tagbilaran, se alza la torre vigía de Punta Cruz, una construcción triangular de piedra coralina que data de 1796. Vaya al final de la tarde, con el sol bajo sobre el estrecho de Cebú. 4.4★ (241 reseñas).
+quickAnswer: La torre vigía de Punta Cruz es una construcción triangular de piedra coralina levantada en 1796. Se encuentra en el promontorio de Maribojoc, en Bohol, a unos 30–40 minutos en coche costa arriba desde la ciudad de Tagbilaran. Cuente con ella como parada de día y confirme el horario con su conductor el mismo día. La mejor hora es el final de la tarde, cuando la luz cae sobre el estrecho de Cebú.
 faq:
   - q: ¿Qué días abre la torre vigía de Punta Cruz?
-    a: Según la ficha actual de Google, abre de lunes a viernes, de 9am–8pm, y cierra sábados y domingos. Los horarios de los lugares históricos pueden cambiar en festivos y fiestas locales, así que compruébelos antes de ir.
+    a: La torre suele abrir de 8am a 5pm, más o menos, pero no tiene un horario fijo, y los fines de semana es cuando menos seguro resulta. Vaya de día y pregunte ese mismo día a su conductor o en la oficina de turismo de Maribojoc, sobre todo si es fin de semana, festivo o fiesta local.
   - q: ¿Cómo se llega a la torre vigía de Punta Cruz desde Tagbilaran?
     a: Hay que seguir la carretera costera hacia el norte, pasando por Cortes, hasta Maribojoc; en coche se tarda unos 30–40 minutos. Lo más cómodo es contratar un conductor. Otra opción es tomar un jeepney o un autobús en dirección a Loon, bajarse en Maribojoc y seguir en triciclo hasta el promontorio; pregunte por «Punta Cruz».
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Unos 30–45 minutos para la torre y el recinto. Si quiere quedarse a ver la luz del atardecer sobre el estrecho de Cebú, calcule algo más.
   - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: El final de la tarde de un día laborable. La torre mira al oeste, hacia el mar, y la puesta de sol se produce antes del cierre actual de las 8pm. A mediodía hace mucho calor, porque apenas hay sombra.
+    a: El final de la tarde. La torre mira al oeste, hacia el mar, y el sol bajo da un tono cálido a la piedra. A mediodía hace mucho calor, porque apenas hay sombra.
   - q: ¿Qué más se puede ver en los alrededores?
     a: En el propio pueblo, la iglesia parroquial de la Santa Cruz de Maribojoc; al norte, la iglesia de Nuestra Señora de la Luz de Loon; y, cerca de Cortes, el río Abatan, conocido por sus paseos nocturnos en barca para ver luciérnagas.
 ---
@@ -22,7 +22,7 @@ Allí donde se curva la costa oeste de Bohol, sobre una lengua de tierra baja, s
 
 ## Una atalaya contra los asaltantes
 
-No se trata de un adorno, sino de una auténtica torre de vigilancia. La levantó en 1796 el Maribojoc de la época española, bajo la dirección de los frailes agustinos. Desde aquí, los vigías escrutaban el estrecho en busca de embarcaciones de saqueadores llegadas del sur, y la alerta que daban desde la torre permitía al pueblo prepararse a tiempo.
+No se trata de un adorno, sino de una auténtica torre de vigilancia. La levantó en 1796 el Maribojoc de la época española, bajo la dirección de los frailes agustinos recoletos. Desde aquí, los vigías escrutaban el estrecho en busca de embarcaciones de saqueadores llegadas del sur, y la alerta que daban desde la torre permitía al pueblo prepararse a tiempo.
 
 Lo que la distingue es su forma. Casi todas las torres vigía costeras de Filipinas son redondas o cuadradas, pero la de Punta Cruz es triangular, de modo que cada una de sus caras domina un tramo distinto de mar. Sus muros son de piedra coralina tallada, el mismo material de las iglesias coloniales de esta costa. De cerca se aprecian los bloques porosos y picados que dan textura a ese estilo constructivo.
 
@@ -40,11 +40,11 @@ Desde lo alto se contempla:
 
 Con treinta a cuarenta y cinco minutos basta para ver la torre y el recinto. Solo merece la pena quedarse más si se quiere esperar a que cambie la luz.
 
-## Solo entre semana: la peculiaridad del horario
+## Antes de salir
 
-Aquí es donde más visitantes se llevan una sorpresa. Según la ficha actual de Google, la torre abre de **lunes a viernes, de 9am–8pm**, y permanece **cerrada sábados y domingos**. Como muchas excursiones de un día por Bohol se hacen en fin de semana, no es raro encontrarse la verja cerrada.
+La torre suele abrir de 8am a 5pm, más o menos, pero no tiene un horario fijo, y los fines de semana es cuando menos seguro resulta. Vaya de día y, si quiere subir a la torre, pida a su conductor que llame antes.
 
-En Filipinas, los lugares históricos pueden modificar su horario en festivos y fiestas patronales. Consulte la ficha o pregunte a su conductor antes de salir. En un día laborable normal, el amplio horario de tarde permite disfrutar sin prisas de la luz del atardecer.
+En Filipinas, los lugares históricos pequeños también cambian de horario en festivos y fiestas patronales, así que vuelva a preguntar si su visita cae cerca de alguno. Si la puerta está cerrada, el promontorio y las vistas al mar ya justifican el pequeño desvío.
 
 ## La luz sobre el estrecho de Cebú
 
@@ -81,4 +81,4 @@ La torre encaja a la perfección en una jornada pausada por la costa oeste. En e
 
 Más al norte, Loon cuenta con su propia iglesia de Nuestra Señora de la Luz (Our Lady of Light), también afectada en 2013, además de un litoral de manglares y aldeas de pescadores. De regreso hacia el sur, el río Abatan, cerca de Cortes, es famoso por sus paseos nocturnos en barca para ver luciérnagas, un buen broche final tras la visita a la torre al caer la tarde.
 
-Un orden razonable para un día laborable: Loon por la mañana, la iglesia de Maribojoc a mediodía, Punta Cruz con la última luz y, ya de noche, el río.
+Un orden razonable: Loon por la mañana, la iglesia de Maribojoc a mediodía, Punta Cruz con la última luz y, ya de noche, el río.

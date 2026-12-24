@@ -700,7 +700,7 @@
       "regions": [
         "Ulaanbaatar",
         "Terelj",
-        "Tsonjin Boldog",
+        "Sainshand",
         "Khustai National Park",
         "Kharkhorin",
         "Tsetserleg",
@@ -713,7 +713,10 @@
         "Olgii",
         "Khovd"
       ],
-      "continent": "Asia"
+      "continent": "Asia",
+      "pausedRegions": [
+        "Sainshand"
+      ]
     },
     {
       "name": "Georgia",

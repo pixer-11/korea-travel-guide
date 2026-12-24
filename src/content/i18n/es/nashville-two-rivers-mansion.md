@@ -1,59 +1,52 @@
 ---
 lang: es
 slug: nashville-two-rivers-mansion
-srcHash: '29cfbc1f65c6'
+srcHash: 'f9b936f46433'
 title: 'Two Rivers Mansion: Guía de Viaje de Nashville (4.7★)'
-description: 'Two Rivers Mansion, una villa de estilo italianizante en la zona de Donelson/McGavock Pike de Nashville, tiene un horario público célebremente reducido: de 9:00 a 12:00 solo los lunes, miércoles y jueves, sin acceso de viernes a domingo ni los martes. 4.7★ (146 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Two Rivers Mansion, una villa de estilo italianizante en la zona de Donelson/McGavock Pike de Nashville, tiene un horario público célebremente reducido: de 9:00 a 12:00 solo los lunes, miércoles y jueves, sin acceso de viernes a domingo ni los martes. Es conocida sobre todo como sede de bodas y eventos, por lo que el interior de la mansión solo puede visitarse con facilidad durante esas tres franjas matutinas entre semana. Conviene reservar entre 30 y 45 minutos para recorrer la casa y los jardines, y es recomendable confirmar de antemano, ya que los eventos pueden cerrarla incluso dentro del horario publicado.'
+description: 'Two Rivers Mansion, una casa de campo italianizante empezada en 1859 cerca del aeropuerto de Nashville y de Opryland, solo se ve por dentro en visita guiada: de junio a octubre y en algunas fechas navideñas de noviembre y diciembre.'
+quickAnswer: Two Rivers Mansion solo se ve por dentro en las visitas guiadas de Friends of Two Rivers. Las visitas para el público van de junio a octubre; en 2026 salieron los lunes, miércoles y jueves, a cada hora en punto desde las 9am hasta el mediodía. En noviembre y diciembre hay visitas navideñas en fechas concretas. Los grupos son pequeños, así que compre la entrada con antelación. La casa queda cerca del aeropuerto y de Opryland.
 faq:
-  - q: ¿Cuál es el horario de Two Rivers Mansion?
-    a: Está abierta al público únicamente los lunes, miércoles y jueves, de 9:00 a 12:00. Permanece cerrada los martes, viernes, sábados y domingos.
+  - q: ¿Qué horario tiene Two Rivers Mansion?
+    a: No hay horario de visita libre. Las visitas guiadas para el público van de junio a octubre; en 2026 fueron los lunes, miércoles y jueves a las 9am, 10am, 11am y mediodía. En noviembre y diciembre hay visitas navideñas en fechas concretas. El calendario está en la web de Friends of Two Rivers.
   - q: ¿Cómo se llega a Two Rivers Mansion?
-    a: Se encuentra en 3130 McGavock Pike, en Nashville, cerca del aeropuerto y de Opryland. No existe una ruta de transporte público dedicada, así que lo más práctico es ir en auto o pedir un servicio de transporte privado; el estacionamiento en el lugar resulta sencillo dado el bajo número de visitantes.
-  - q: ¿Cuánto tiempo debería planear para la visita?
-    a: Entre 30 y 45 minutos alcanzan para un recorrido guiado por el interior y una caminata por los jardines. No hay cafetería ni tienda en el lugar, por lo que funciona mejor como una parada corta que como una salida de medio día.
-  - q: ¿Se puede visitar los fines de semana?
-    a: No. La mansión permanece cerrada de viernes a domingo, principalmente porque durante esos días funciona como sede de bodas y eventos.
-  - q: ¿Suele haber mucha gente en Two Rivers Mansion?
-    a: No; es un sitio tranquilo y poco frecuentado incluso para los estándares de Nashville, en parte porque el horario tan restringido de las mañanas entre semana mantiene bajo el número de visitantes de forma natural.
+    a: Está en 3130 McGavock Pike, a un corto trayecto en coche del aeropuerto internacional de Nashville y de Opryland. Lo práctico es ir en coche o con una aplicación de transporte.
+  - q: ¿Cuánto tiempo conviene reservar?
+    a: Alrededor de una hora para la visita, que incluye la mansión y la 1802 House, y algo más si quiere pasear por el terreno.
+  - q: ¿Se puede visitar en fin de semana?
+    a: No en las visitas habituales de verano. Algunas de las navideñas caen en sábado o domingo; en 2026, entre el 28 de noviembre y el 20 de diciembre. El resto de los fines de semana se dedica sobre todo a bodas y actos privados.
+  - q: ¿Hay mucha gente en Two Rivers Mansion?
+    a: No. Los grupos son pequeños a propósito, así que el riesgo no es encontrar la casa llena, sino quedarse sin plaza. Reserve con tiempo.
 ---
 
-La mayoría de quienes visitan Nashville nunca pasan de los bares de honky-tonk en Broadway para conocer esta casa de piedra caliza clara asentada junto a McGavock Pike, y es precisamente por eso que vale la pena el desvío. Two Rivers Mansion es una villa de estilo italianizante de mediados del siglo XIX, construida para la familia Harding-McGavock, con una fachada simétrica, aleros con ménsulas y una cúpula que le da un aire ligeramente toscano frente a las tierras de labranza de Tennessee que antes rodeaba.
+## La casa entre dos ríos
 
-La casa toma su nombre de su antigua ubicación entre los ríos Cumberland y Stones, y hoy se levanta sobre un terreno administrado por Metro Nashville, rodeado de un campo de golf y una vía verde que hacen que los jardines se sientan más amplios y tranquilos de lo que suele ofrecer un único predio histórico.
+El río Stones se une al Cumberland muy cerca de aquí, y la plantación que creció entre los dos tomó de ahí su nombre. David McGavock empezó esta mansión de ladrillo en 1859 para su esposa, Willie Harding, que había heredado la finca de su padre. Fue una de las últimas grandes casas de campo que se empezaron en torno a Nashville antes de la guerra de Secesión, y no se terminó hasta la década de 1870. En ella vivieron tres generaciones de la familia. El último heredero murió en 1965 y poco después la compró la ciudad.
 
-## Por qué el horario de apertura es tan importante aquí
+Durante la visita, fíjese en el porche trasero. Tres de sus ladrillos llevan grabados los nombres David, Willie y Frank, los del matrimonio y su único hijo. Esos ladrillos, como la carpintería del interior, los hicieron en la plantación personas esclavizadas.
 
-Este es el detalle que sorprende a muchos. Two Rivers Mansion abre al público únicamente los lunes, miércoles y jueves, de 9:00 a 12:00, y permanece cerrada por completo los martes, viernes, sábados y domingos.
+## Solo se entra con visita guiada
 
-Esa ventana tan estrecha existe porque la mansión funciona principalmente como sede privada de eventos y bodas; los fines de semana, cuando la mayoría de los turistas tiene tiempo libre, suelen estar reservados para ceremonias y recepciones en lugar de visitas públicas.
+No hay taquilla ni horario de visita libre. Todas las visitas las organiza Friends of Two Rivers:
 
-- Vaya un lunes, miércoles o jueves por la mañana, y trate de llegar lo más cerca posible de las 9:00
-- Descarte por completo los planes de fin de semana: no hay acceso público de viernes a domingo
-- Llame con anticipación si es posible, ya que un evento reservado puede anular el horario publicado incluso en un día habilitado
+- **De junio a octubre:** visitas para el público a la mansión y a la 1802 House. En 2026 salieron los lunes, miércoles y jueves a las 9am, 10am, 11am y mediodía.
+- **Lunes a mediodía:** una versión más larga, para un máximo de cinco personas, que sigue hasta las tumbas de los McGavock en el cementerio de Mt. Olivet.
+- **Octubre:** algunas visitas nocturnas de fantasmas y visitas de día en Halloween.
+- **Noviembre y diciembre:** visitas navideñas en fechas concretas, con las dos casas decoradas.
 
-## Un paseo por los jardines
+Los grupos pueden pedir una visita privada, pero no una o dos personas sueltas. Las fechas cambian cada temporada, así que consulte la web y compre con antelación.
 
-Incluso fuera de esas tres franjas matutinas, el parque circundante suele ser accesible, y merece la pena caminarlo independientemente de si la casa está abierta o no. Árboles maduros enmarcan el camino de entrada hacia la mansión, y el césped desciende hacia las tierras bajas junto al río que dieron nombre a la propiedad.
+## Qué va a ver
 
-El campo de golf vecino hace que, de fondo, se escuche de vez en cuando el golpe de los palos, un recordatorio curioso pero no del todo desagradable de que se trata de un parque urbano en funcionamiento, y no de una pieza de museo acordonada.
+La mansión es una de las casas italianizantes más antiguas y mejor conservadas del centro de Tennessee. El estilo llegó desde las casas de labranza de Italia pasando por Inglaterra, y era una forma cara de construir. De eso se trataba: la fachada debía mostrar lo que la familia podía permitirse.
 
-## Lo que realmente se puede ver por dentro
+El edificio pequeño de al lado pasa fácilmente inadvertido. La 1802 House, dos plantas de ladrillo en sobrio estilo federal, es una de las casas de ladrillo más antiguas de Nashville. Los McGavock vivieron en ella mientras la grande se levantaba en su patio trasero.
 
-Cuando la casa está abierta, las visitas guiadas por un anfitrión suelen recorrer las habitaciones principales de la planta baja: salones con mobiliario de época, ventanales altos que inundan las salas de luz matinal (algo lógico, dado el horario) y detalles arquitectónicos como el yeso ornamental y la escalera, que delatan una vivienda acomodada de la época previa a la Guerra Civil y no una simple granja.
+## Fuera de la casa
 
-Conviene reservar entre 30 y 45 minutos para recorrer con calma el interior y dar una vuelta pausada por el exterior. No es una casa grande, y como no hay cafetería ni tienda de regalos donde entretenerse después, funciona mejor como una parada breve que como el eje de un día completo.
+De una plantación que llegó a tener 1.100 acres quedan 14. Al lado hay un campo de golf municipal y el Two Rivers Greenway, un sendero que cruza el río Cumberland por una pasarela, de modo que una visita de una hora puede convertirse en media jornada a pie o en bicicleta. Muchos fines de semana hay bodas en el césped. Si coincide con una, admire la fachada desde el camino de entrada.
 
-## Cómo llegar y qué combinar cerca
+## Cómo encajarla en el viaje
 
-Two Rivers Mansion se encuentra en 3130 McGavock Pike, a pocos minutos en auto del Aeropuerto Internacional de Nashville y no lejos de Opryland y del Grand Ole Opry House, lo que la convierte en un complemento fácil si ya se está por la zona para asistir a un espectáculo o tomar un vuelo.
+Funciona mejor como primera o última parada. Está en 3130 McGavock Pike, a un corto trayecto en coche del aeropuerto y de Opryland, y con una visita por la mañana queda libre toda la tarde.
 
-No existe un enlace directo de transporte público pensado para turistas que quieran llegar hasta aquí, así que lo más práctico es ir en auto o pedir un servicio de transporte privado; estacionar en el lugar es sencillo, dado lo reducido del número de visitantes durante el horario limitado de apertura.
-
-## Visitarla sin las multitudes
-
-Two Rivers Mansion sigue siendo, casi por accidente, uno de esos rincones poco conocidos de Nashville, y el horario tan restringido de las mañanas entre semana ayuda a que siga siéndolo. No encontrará autobuses turísticos esperando afuera ni filas para comprar entradas.
-
-Esto significa que la etiqueta aquí tiene menos que ver con evitar multitudes y más con respetar un espacio de eventos en pleno funcionamiento. Conviene bajar la voz si se está preparando una boda para esa noche, mantenerse dentro de los senderos marcados alrededor del césped y no dar por hecho que se puede entrar fuera del horario publicado de lunes, miércoles y jueves por la mañana solo porque el portón parezca abierto.
-
-Si el objetivo es ver el interior y no solo los jardines, conviene tratar la visita como una cita concertada: elegir una de las tres mañanas disponibles, llegar a la hora de apertura y tener un plan alternativo para el resto del día, ya que la visita en sí no tomará mucho tiempo.
+Si las fechas no le cuadran, Belmont Mansion, cerca de Music Row, es la casa italianizante más conocida de la ciudad.

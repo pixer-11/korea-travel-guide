@@ -1,9 +1,6 @@
 ---
 title: 'Liang Yi Museum: Sheung Wan Travel Guide'
-description: >-
-  Liang Yi Museum, on Hollywood Road in Sheung Wan, is a private collection of
-  antique Chinese furniture and rare European vanity cases open only Monday to
-  Friday, 10am to 6pm, and closed all weekend.
+description: Liang Yi Museum, on Hollywood Road in Sheung Wan, is a private collection of antique Chinese furniture and rare European vanity cases, shown by appointment from Monday to Friday, 10am to 6pm.
 country: Hong Kong
 region: Sheung Wan
 category: attraction
@@ -21,11 +18,10 @@ gallery: []
 place:
   id: ChIJXUIbqX4ABDQR2zdA8I5K6ik
   name: Liang Yi Museum
-  address: '181, 199 Hollywood Rd, Sheung Wan, Hong Kong Island, Hong Kong'
+  address: 181, 199 Hollywood Rd, Sheung Wan, Hong Kong Island, Hong Kong
   rating: 4.2
   userRatingsTotal: 57
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3020308477881890779&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3020308477881890779&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.284763299999998
   lng: 114.14958999999999
@@ -38,6 +34,7 @@ place:
     - 'Friday: 10:00 AM – 6:00 PM'
     - 'Saturday: Closed'
     - 'Sunday: Closed'
+  hoursSource: https://liangyimuseum.com/visitorsinformation
 tags:
   - sheung wan
   - museum
@@ -50,40 +47,28 @@ quickAnswer: >-
   there's no walk-in ticket booth.
 faq:
   - q: Do I need to book Liang Yi Museum in advance?
-    a: >-
-      Yes. Entry is by appointment only through the museum's website or email;
-      there is no walk-in ticket counter, so book before you arrive in Hong Kong
-      if possible.
+    a: Yes. Entry is by appointment only, through the museum's website, email or WhatsApp, and the visit is a guided tour. Bring a passport or ID card, because every visitor is registered at the door. Children under 12 are not admitted.
   - q: What days is Liang Yi Museum open?
-    a: >-
-      Monday to Friday, 10am to 6pm. It is closed both Saturday and Sunday, so
-      plan a weekday visit.
+    a: Monday to Friday, 10am to 6pm, by appointment. It is closed on Saturdays, Sundays and public holidays.
   - q: How do I get to Liang Yi Museum from the MTR?
-    a: >-
-      Sheung Wan Station or Central Station are both about a 10 to 12 minute
-      uphill walk to Hollywood Road, near the junction with Aberdeen Street.
+    a: Walk uphill from Sheung Wan Station to Hollywood Road, about 10 minutes. The museum is at 181-199, past Man Mo Temple if you come from Central.
   - q: How long should I plan for a visit?
-    a: >-
-      Most guided visits run around 1 to 1.5 hours, covering both the Chinese
-      furniture floors and the European vanity case collection upstairs.
+    a: Most guided visits run around 1 to 1.5 hours, covering both the Chinese furniture floors and the European vanity case collection upstairs.
   - q: Is Liang Yi Museum touristy or crowded?
-    a: >-
-      No, it's an under-the-radar stop even in a well-visited neighbourhood,
-      since tours are kept to small groups by appointment rather than open
-      ticketing.
+    a: No, it's an under-the-radar stop even in a well-visited neighbourhood, since tours are kept to small groups by appointment rather than open ticketing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-06'
+updatedDate: '2026-12-24'
 ---
 Most visitors walking Hollywood Road are chasing antique shops and the smell of dried seafood drifting up from Des Voeux Road. Liang Yi Museum sits behind an unmarked, almost fortress-like facade at 181-199 Hollywood Rd, and unless you already know it's there, you'll walk straight past it.
 
-That anonymity is deliberate. This is a private museum, founded by collector Peggy Lee, and it doesn't chase footfall the way its neighbours do. Inside, four floors hold one of the world's more significant private collections of classical Chinese furniture, alongside a separate collection of European gold and silver vanity cases from the early 20th century.
+That anonymity is deliberate. This is a private museum, opened in 2014 by the collector Peter Fung and run by his daughter Lynn, and it doesn't chase footfall the way its neighbours do. Inside, four floors hold one of the world's more significant private collections of classical Chinese furniture, alongside a separate collection of European and American vanity cases from the early 20th century.
 
 ## Why this museum runs differently
 
-Liang Yi isn't a drop-in attraction, and that's the first thing to understand before you plan a visit. It's open Monday to Friday, 10am to 6pm, and closed entirely on Saturdays and Sundays, which rules out the museum for anyone treating this as a weekend Hollywood Road stroll.
+Liang Yi isn't a drop-in attraction, and that's the first thing to understand before you plan a visit. It's open Monday to Friday, 10am to 6pm, and closed on Saturdays, Sundays and public holidays, which rules out a weekend Hollywood Road stroll.
 
-Entry is by appointment only, arranged in advance through the museum, not bought at a door. There's no ticket counter to queue at, no signage shouting for attention, because the museum was never built for casual walk-ins.
+Entry is by appointment only, arranged in advance with the museum, and the visit is a guided tour. Bring a passport or ID card: every visitor is registered at the door. Children under 12 are not admitted, and anything bigger than a small handbag goes in the cloakroom.
 
 ## Booking your visit
 
@@ -96,7 +81,7 @@ Because it operates on private-museum rules, you need to plan this one before yo
 
 ## The furniture collection
 
-The core of Liang Yi is Ming and Qing dynasty furniture, much of it made from huanghuali and zitan, dense hardwoods prized for centuries in Chinese cabinetry. These are the woods that give classical Chinese pieces their weight and near-black sheen, and seeing them assembled at this scale, rather than as a single piece in a hotel lobby, is the point of the visit.
+The core of Liang Yi is Ming and Qing dynasty furniture, much of it made from huanghuali and zitan, dense hardwoods prized for centuries in Chinese cabinetry. Huanghuali has a warm amber grain, and zitan is so dark it's almost black. You may have seen one such chair in a hotel lobby; here they fill whole floors.
 
 Cabinets, daybeds, and scholar's chairs are arranged so you can walk around them, not just view them from behind rope lines. The joinery on these pieces was built without nails or glue, using mortise-and-tenon construction refined over hundreds of years, and the museum's lighting is set up specifically to let you see those joins.
 
@@ -108,16 +93,16 @@ These cases were made by houses like Cartier and Van Cleef & Arpels for a client
 
 ## Getting there through Sheung Wan
 
-Liang Yi sits on Hollywood Road between Aberdeen Street and Wa In Fong, in the stretch of Sheung Wan known for its antique dealers. The nearest MTR stop is Sheung Wan Station, roughly a 10 to 12 minute walk uphill via Cochrane Street or Ladder Street.
+Liang Yi is at 181-199 Hollywood Road, in the stretch of Sheung Wan known for its antique dealers. The nearest MTR stop is Sheung Wan Station, about 10 minutes away on foot, uphill all the way.
 
 Central Station, on the Island and Tsuen Wan lines, is a similar walking distance if you're coming the other way. Taxis and ride-hailing apps can drop you directly on Hollywood Road, which is worth doing if you're pressed for time before your appointment.
 
-Plan roughly 1 to 1.5 hours for a full visit, more if the tour runs at a leisurely pace through both floors. Since the museum is closed weekends, pair a weekday visit with nearby Man Mo Temple or the antique shops that line Hollywood Road and Upper Lascar Row, both an easy walk away.
+Plan roughly 1 to 1.5 hours for a full visit, more if the tour runs at a leisurely pace. Since the museum is closed at weekends, pair a weekday visit with nearby Man Mo Temple or the antique shops that line Hollywood Road and Upper Lascar Row, both an easy walk away.
 
 ## Visiting without disrupting the quiet
 
-Liang Yi's under-the-radar status isn't an accident, and it's worth respecting once you're inside. Because tours run in small groups on a fixed schedule, arriving late can mean missing the group entirely rather than just catching up.
+Tours run in small groups on a fixed schedule, so if you arrive late you may miss yours altogether. Keep your voice down so that everyone can hear the guide.
 
-Photography policies can be restrictive given the value and fragility of the pieces, so ask your guide before raising a phone or camera. Bags may need to be checked or minimised before you enter the galleries, since visitors move closely past furniture with no barriers.
+Photography policies can be restrictive given the value and fragility of the pieces, so ask your guide before raising a phone or camera. Bags larger than 20 × 15 × 5 cm go in the cloakroom, because you walk close to the furniture with no barriers in between.
 
 Dress and behave as you would in a private home rather than a public gallery: this is someone's collection, displayed on their terms, and the small scale of each visit is what makes it worth the advance planning.

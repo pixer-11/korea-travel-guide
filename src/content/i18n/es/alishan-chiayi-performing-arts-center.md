@@ -1,73 +1,54 @@
 ---
 lang: es
 slug: alishan-chiayi-performing-arts-center
-srcHash: '93c26b18d313'
+srcHash: '90f1c3cbdef5'
 title: 'Centro de Artes Escénicas de Chiayi: Guía de viaje (4,4★)'
-description: 'El Centro de Artes Escénicas de Chiayi se encuentra en el municipio de Minxiong, a poca distancia en coche al norte de la ciudad de Chiayi. 4,4★ (3.691 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Centro de Artes Escénicas de Chiayi se encuentra en el municipio de Minxiong, a poca distancia en coche al norte de la ciudad de Chiayi. Abre de lunes a viernes de 8:00 a 17:00 y permanece cerrado los fines de semana, así que conviene organizarse en función de eso si se quiere ver el interior; el exterior de hormigón esculpido y los jardines, en cambio, pueden admirarse en cualquier momento al pasar por allí. Basta con dedicarle entre 30 y 45 minutos, salvo que coincida con alguna función, en cuyo caso conviene consultar la programación y reservar con antelación.
+description: 'El Centro de Artes Escénicas de Chiayi, en Minxiong, merece una parada aunque no tenga entradas: un jardín con estanque de lotos, galerías cubiertas y edificios de ladrillo rojo, abierto día y noche, y teatros que abren cuando hay función.'
+quickAnswer: Vaya por el jardín. El Centro de Artes Escénicas de Chiayi, en Minxiong, reúne en más de seis hectáreas un estanque de lotos, galerías cubiertas y edificios de ladrillo rojo al estilo del sur de Fujian, y el recinto está abierto día y noche. Los teatros solo abren cuando hay función. Los dos cerraron en junio de 2026 para reparar los rociadores contra incendios, así que consulte la programación antes de organizar la noche. Calcule una hora, mejor a última hora de la tarde.
 faq:
-  - q: ¿Cuál es el horario del Centro de Artes Escénicas de Chiayi?
-    a: Abre de lunes a viernes, de 8:00 a 17:00, y permanece cerrado por completo los sábados y domingos. Si se quiere ver el interior, conviene planear la visita entre semana.
+  - q: ¿Qué horario tiene el Centro de Artes Escénicas de Chiayi?
+    a: El jardín y el recinto están abiertos día y noche, también los fines de semana. Los teatros y las salas de exposiciones abren cuando hay función. El horario de lunes a viernes de 8am a 5pm que aparece en los mapas no se aplica al jardín.
   - q: ¿Cómo se llega al Centro de Artes Escénicas de Chiayi?
-    a: Se encuentra en el municipio de Minxiong, a unos 15-20 minutos en coche al norte de la ciudad de Chiayi. La mayoría de los visitantes llega en coche o en escúter, ya que el transporte público en la zona es limitado; hay aparcamiento cerca de la plaza.
+    a: Está en el número 265 de Jianguo Road, sección 2, en Minxiong. Desde la estación de tren de Minxiong son unos 20 minutos a pie hacia el sur. En coche o moto se tarda entre 15 y 20 minutos desde la ciudad de Chiayi. Hay aparcamiento al aire libre y subterráneo.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Con 30-45 minutos alcanza para recorrer los jardines y ver el exterior. Si se asiste a una función, hay que sumar el tiempo del espectáculo en sí, que suele durar entre 1,5 y 2 horas.
-  - q: ¿Vale la pena visitarlo si no hay ninguna función programada?
-    a: Sí. La arquitectura de hormigón del edificio, sus patios y los estanques reflectantes pueden verse en cualquier momento, y son gran parte del atractivo aunque no haya espectáculo.
+    a: Alrededor de una hora para rodear con calma el estanque, las galerías y los pabellones. Quédese un poco más si quiere ver la iluminación nocturna.
+  - q: ¿Merece la pena si no hay ninguna función?
+    a: Sí. La mayoría viene por el estanque, las galerías y los edificios de ladrillo rojo, y se pueden recorrer sin entrada.
   - q: ¿Qué más hay cerca?
-    a: La Casa Encantada de Minxiong (la antigua Residencia de Minxiong) está a poca distancia en coche, y la ciudad de Chiayi, con sus mercados nocturnos y la estación del Ferrocarril Forestal de Alishan, queda lo bastante cerca como para combinarla en la misma jornada.
+    a: Al lado está Minxiong Forest (民雄之森), una pasarela blanca que se ilumina de noche. La Casa Encantada de Minxiong, una mansión de 1929 en ruinas envuelta en raíces de baniano, queda a un corto trayecto en coche. La ciudad de Chiayi, con su mercado nocturno y el Ferrocarril Forestal de Alishan, está a 15 o 20 minutos hacia el sur.
 ---
 
-## Por qué merece una parada
+## Un teatro que se visita por el jardín
 
-Se dobla la curva en la carretera Jianguo y el edificio simplemente aparece: un apilamiento de formas de hormigón en bruto, angulosas y casi brutalistas, que se eleva sobre un césped que suaviza el conjunto.
+A primera vista parece una antigua mansión con un lago en medio. Unos edificios de ladrillo rojo al estilo del sur de Fujian rodean un gran estanque de lotos, unidos por galerías cubiertas, y un escenario se asoma sobre el agua. Es el centro de artes escénicas del condado de Chiayi, en Minxiong. El arquitecto Huang Yung-hung lo planteó como un parque con teatros dentro, y en un día cualquiera la mayoría de quienes pasean por aquí no lleva entrada.
 
-Se trata del Centro de Artes Escénicas de Chiayi y, aunque no se llegue a ver ningún espectáculo, la arquitectura por sí sola justifica un desvío de camino a Alishan o de regreso de allí. Es uno de los edificios públicos más singulares del condado de Chiayi, y no es raro ver a fotógrafos detenerse a admirar su geometría y cómo la luz de la tarde incide sobre el hormigón visto.
+Tardó en llegar. El proyecto empezó en 1995, las obras se pararon dos veces por falta de dinero y el centro abrió por fin en mayo de 2005.
 
-## Qué se puede ver realmente
+## En qué fijarse
 
-De cerca, el complejo se revela como tres espacios conectados entre sí —un gran teatro, una sala de conciertos y un espacio experimental tipo caja negra— envueltos por patios y escalinatas escalonadas.
+- **El estanque de lotos.** Dele la vuelta completa. La vista de los edificios de ladrillo al otro lado del agua es la que todos fotografían.
+- **Las galerías cubiertas.** Dan sombra a mediodía y sirven de marco para casi cualquier foto.
+- **Los árboles en flor.** La lluvia de oro y el flamboyán florecen hacia principios de junio, más o menos a la vez que el loto.
+- **Las luces de noche.** La iluminación exterior ganó un German Design Award en 2024, así que vale la pena quedarse hasta que oscurezca.
 
-Los vecinos suelen limitarse a pasear por los jardines en lugar de entrar. La plaza de acceso es un lugar muy frecuentado por niños en bicicleta y paseantes al atardecer, momento en el que los estanques reflectantes capturan la silueta del edificio.
+## Si quiere ver una función
 
-Si la visita coincide con alguna función, el interior también merece verse:
-
-- Vestíbulos de hormigón pulido con techos altos y angulosos
-- Un teatro principal con capacidad para más de mil personas
-- Exposiciones o instalaciones rotativas en los espacios del foyer
-- Escalinatas del anfiteatro exterior que se usan para reuniones informales
-
-## Cómo llegar
-
-El centro está en la aldea de Wenlong, dentro del municipio de Minxiong, a pocos kilómetros al norte del centro de la ciudad de Chiayi.
-
-La mayoría de los visitantes llega en coche o en escúter, ya que las opciones de transporte público son limitadas en esta zona. Desde la ciudad de Chiayi, el trayecto en coche dura aproximadamente entre 15 y 20 minutos, y suele haber aparcamiento de sobra cerca de la plaza.
-
-Si se viene directamente desde Alishan, la ruta desciende serpenteando por las estribaciones montañosas antes de llegar a las tierras de cultivo más llanas, lo que ofrece una manera pintoresca de dividir el trayecto de regreso hacia la estación de tren de Chiayi o hacia la estación del tren de alta velocidad.
+La sala principal (演藝廳) y el pequeño teatro experimental (實驗劇場) solo abren cuando hay programa. Los dos cerraron a principios de junio de 2026, después de que una revisión detectara fallos en los rociadores, y en agosto el condado preveía reabrirlos a mediados de octubre. Consulte la programación del centro antes de organizar la noche en torno a un espectáculo. Lo que cerró fueron las salas, no el jardín.
 
 ## Cuándo ir
 
-El centro solo abre entre semana: de 8:00 a 17:00, de lunes a viernes. Permanece cerrado los sábados y domingos, algo que sorprende a algunos viajeros, dado que buena parte de la programación cultural de Taiwán suele concentrarse en los fines de semana.
+El jardín no tiene puerta ni hora de cierre. Lo mejor es llegar a última hora de la tarde, cuando afloja el calor y el sol bajo enciende el ladrillo, y quedarse hasta que se enciendan las luces. En verano, el mediodía se hace duro incluso bajo las galerías.
 
-Si el objetivo es entrar al edificio, conviene planear la visita para un día laborable. Si solo se busca disfrutar de la arquitectura y los jardines, cualquier día sirve, ya que el exterior y la plaza son accesibles incluso con las puertas cerradas.
+## Cómo llegar
 
-Las primeras horas de la mañana o justo antes del cierre suelen ser los momentos de menor afluencia, con una luz suave que favorece las superficies de hormigón en las fotografías.
+La dirección es Jianguo Road, sección 2, número 265, en Minxiong, un poco al norte de la ciudad de Chiayi.
 
-## Cómo visitarlo como un local
+- **En tren:** tome un tren local hasta Minxiong y camine unos 20 minutos hacia el sur.
+- **En autobús:** los autobuses que van a la estación de tren de Chiayi paran enfrente, en Minxiong Tax Office (民雄稅捐處). El trayecto dura unos 30 minutos.
+- **En coche o moto:** entre 15 y 20 minutos desde Chiayi, con aparcamiento al aire libre y subterráneo.
 
-Conviene abordar esta visita ante todo como una parada arquitectónica y fotográfica, y solo en segundo lugar como una visita a una sala de espectáculos, a menos que se haya programado específicamente para ver una función.
+## Ya que está en Minxiong
 
-- Conviene consultar antes en línea la programación oficial del Centro de Artes Escénicas de Chiayi, ya que no hay funciones todos los días.
-- Es preferible acceder a pie o en escúter atravesando la plaza en lugar de ir directamente en coche a una entrada trasera, ya que el propio recorrido de acceso forma parte de la experiencia.
-- Las mañanas entre semana antes de las 10:00 suelen tener menos visitantes y la mejor luz para fotografiar el exterior.
-- Cuando hay función, las entradas suelen venderse con antelación a través de los canales locales de taquilla y no en la puerta, así que no conviene contar con poder entrar sin reserva previa.
-- Para recorrer los jardines basta con ropa informal, aunque conviene vestir de manera más elegante si se asiste a una función real.
-- Es recomendable combinar la visita con un almuerzo en Minxiong o en la ciudad de Chiayi, ya que en el propio recinto apenas hay oferta gastronómica.
-
-Este edificio no es un imán turístico imprescindible como sí lo son el tren forestal de Alishan o sus vistas del amanecer, así que no hay que esperar aglomeraciones ni puestos de recuerdos. Se trata de un hito cívico bien conocido que atrae sobre todo a aficionados a los conciertos, estudiantes y amantes de la arquitectura, más que a autobuses de turistas: vale la pena ir por la estructura en sí misma y considerar cualquier función como un plus.
-
-## Cerca de allí, ya que se está en la zona
-
-El municipio de Minxiong no es solo una parada de paso. La antigua Residencia de Minxiong (conocida a veces como la "Casa Encantada de Minxiong") está a poca distancia en coche y atrae por sí sola a un flujo constante de visitantes curiosos.
-
-La propia ciudad de Chiayi, con sus mercados nocturnos y el punto de partida del Ferrocarril Forestal de Alishan, queda lo bastante cerca como para combinarla con esta visita en un recorrido de una sola tarde, ya sea antes o después de subir a la montaña.
+- **Minxiong Forest (民雄之森)** es una pasarela blanca de 225 metros que dibuja una curva junto al centro. De noche se ilumina.
+- **La Casa Encantada de Minxiong (民雄鬼屋)** es lo que queda de una mansión de ladrillo de tres plantas que la familia Liu construyó en 1929, hoy envuelta en raíces de baniano. Está a un corto trayecto en coche. Lleve buen calzado, porque el suelo es una maraña de raíces y alambres.
+- **La ciudad de Chiayi** tiene el mercado nocturno y la salida del Ferrocarril Forestal de Alishan.

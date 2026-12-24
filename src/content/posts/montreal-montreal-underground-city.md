@@ -1,6 +1,6 @@
 ---
 title: 'Montréal Underground City: Montreal Travel Guide (4.4★)'
-description: Montréal Underground City (the RESO) is the tunnel network under downtown Montreal, and this listed entry is 747 Rue du Square-Victoria, at the World Trade Centre Montréal next to Square-Victoria–OACI metro on the Orange Line. 4.4★ (6,160 reviews). What visitors say, hours, and tips.
+description: Montréal Underground City (the RESO) is the tunnel network under downtown Montreal. A good way in is 747 Rue du Square-Victoria, next to Square-Victoria–OACI metro, where a piece of the Berlin Wall stands in a covered lane. 4.4★ (6,160 reviews).
 country: Canada
 region: Montreal
 category: hidden-gem
@@ -23,19 +23,10 @@ place:
   address: '747 Rue du Square-Victoria #247, Montréal, QC H2Y 3Y9, Canada'
   rating: 4.4
   userRatingsTotal: 6160
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17513423890340497415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17513423890340497415&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.5030419
   lng: -73.5711864
-  openingHours:
-    - 'Monday: 8:00 AM – 6:00 PM'
-    - 'Tuesday: 8:00 AM – 6:00 PM'
-    - 'Wednesday: 8:00 AM – 6:00 PM'
-    - 'Thursday: 8:00 AM – 6:00 PM'
-    - 'Friday: 8:00 AM – 6:00 PM'
-    - 'Saturday: Closed'
-    - 'Sunday: Closed'
   busyness:
     updated: 2026-11-01T00:00:00.000Z
     weekdayBusy:
@@ -47,50 +38,25 @@ place:
       - 16
       - 17
     venueId: ven_4d50447577442d566938425277557961495576437064714a496843
+  hoursOmitted: Google shows one office building (Mon-Fri 8-6); most of the network is open daily while the metro runs
 tags:
   - montreal
   - hidden gem
-quickAnswer: >-
-  Montréal Underground City (the RESO) is the tunnel network under downtown
-  Montreal, and this listed entry is 747 Rue du Square-Victoria, at the World
-  Trade Centre Montréal next to Square-Victoria–OACI metro on the Orange Line.
-  Google currently shows it open 8am–6pm Monday to Friday and closed at
-  weekends, so plan a weekday visit. Give yourself two to three hours to walk
-  from the Old Montreal edge up to the downtown malls.
+quickAnswer: Montréal Underground City (the RESO) is the tunnel network under downtown Montreal. A good way in is 747 Rue du Square-Victoria, at the World Trade Centre Montréal next to Square-Victoria–OACI metro on the Orange Line. Most corridors are open while the metro runs, seven days a week, and the malls along them keep shop hours. Give yourself two to three hours to walk from the Old Montreal edge up to the downtown malls.
 faq:
-  - q: >-
-      Which metro station is nearest to the Montréal Underground City entrance
-      at Square-Victoria?
-    a: >-
-      Square-Victoria–OACI on the Orange Line (Line 2). It connects straight to
-      the World Trade Centre Montréal at 747 Rue du Square-Victoria, and its
-      street exit has the Guimard Art Nouveau entrance given by Paris.
+  - q: Which metro station is nearest to the Montréal Underground City entrance at Square-Victoria?
+    a: Square-Victoria–OACI on the Orange Line (Line 2). It connects straight to the World Trade Centre Montréal at 747 Rue du Square-Victoria, and its street exit has the Guimard Art Nouveau entrance given by Paris.
   - q: Is it open at weekends?
-    a: >-
-      Google currently lists this entry as open 8am–6pm Monday to Friday and
-      closed on Saturday and Sunday. Other buildings in the network keep their
-      own hours, so check the ones you plan to pass through before a weekend
-      visit.
+    a: Yes. Most of the network is open while the metro runs, from about 5:30am to 1am, seven days a week. Shops and food courts keep their own hours, and some links between office towers close in the evening and at weekends.
   - q: How long do I need?
-    a: >-
-      Allow about twenty minutes for the Ruelle des Fortifications, with its
-      Berlin Wall section and Amphitrite fountain. Walking on through the
-      downtown malls to McGill, Peel or Place-des-Arts takes two to three hours
-      at a relaxed pace.
+    a: Allow about twenty minutes for the Ruelle des Fortifications, with its Berlin Wall section and Amphitrite fountain. Walking on through the downtown malls to McGill, Peel or Place-des-Arts takes two to three hours at a relaxed pace.
   - q: How do I avoid getting lost?
-    a: >-
-      Follow the blue RESO signs. They point to buildings and metro stations by
-      name. Look at the official RESO map before you go, because some links
-      close while towers are renovated.
+    a: Follow the blue RESO signs. They point to buildings and metro stations by name. Look at the official RESO map before you go, because some links close while towers are renovated.
   - q: What is near this entrance?
-    a: >-
-      Old Montreal is just above you. Place-d'Armes station, one stop away,
-      comes out near the Palais des congrès and a short walk from Notre-Dame
-      Basilica. The downtown shopping core around McGill station is reachable
-      underground.
+    a: Old Montreal is just above you. Place-d'Armes station, one stop away, comes out near the Palais des congrès and a short walk from Notre-Dame Basilica. The downtown shopping core around McGill station is reachable underground.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-01'
+updatedDate: '2026-12-24'
 ---
 
 Climb out of the Orange Line at Square-Victoria–OACI and you pass under a cast-iron Art Nouveau arch with a "Métropolitain" sign. It is a real Hector Guimard entrance, given to Montreal by Paris in the 1960s. A few steps on, the address on your map, 747 Rue du Square-Victoria, opens into the World Trade Centre Montréal. That is a good way to step into a city that carries on below its streets.
@@ -103,7 +69,7 @@ Most of it is not very deep. You walk through mall atriums, glass-roofed passage
 
 ## The Berlin Wall in a covered lane
 
-The World Trade Centre has the best single sight on the network. Its inner street is the Ruelle des Fortifications, an old Old Montreal lane that was roofed over in glass. Stone facades line both sides, so it still looks like a street that someone put indoors.
+The World Trade Centre has the best single sight on the network. Its inner street is the Ruelle des Fortifications, a lane in Old Montreal that was later roofed over in glass. Stone facades line both sides, so it still looks like a street that someone put indoors.
 
 Along the lane you will find:
 
@@ -117,7 +83,7 @@ This stretch takes about twenty minutes and is the reason to start here and not 
 
 Square-Victoria–OACI is on the Orange Line (Line 2) and connects you straight to the World Trade Centre. Place-d'Armes, one stop away, comes out by the Palais des congrès and is a short walk from Notre-Dame Basilica. From there the network heads north and west towards the busier downtown core.
 
-Google currently lists this entry as open 8am–6pm on weekdays and closed on Saturday and Sunday. Every building in the RESO keeps its own hours, so other malls and corridors may open on days when this door is shut. Check before you plan a route around one link.
+Most corridors are open every day while the metro runs, from about 5:30am to 1am. The buildings along the way keep their own hours: malls follow shop hours, and some links between office towers close in the evening and at weekends. Check before you plan a route around one link.
 
 ## Following the blue arrows
 
@@ -125,7 +91,7 @@ Getting lost happens to everyone and won't do you any harm. Look for the blue RE
 
 These are the main stops on a north-west walk from here:
 
-- **McGill station (Green Line 1)**: the Montréal Eaton Centre and the Promenades Cathédrale run beneath Christ Church Cathedral.
+- **McGill station (Green Line 1)**: the Montréal Eaton Centre, and Promenades Cathédrale, the mall right underneath Christ Church Cathedral.
 - **Place Ville Marie**: the cross-shaped tower where it all began, linked to Gare Centrale.
 - **Peel station**: the way to Les Cours Mont-Royal and the western shopping streets.
 - **Place-des-Arts**: the cultural end, connected to the concert halls and Complexe Desjardins.
@@ -151,4 +117,4 @@ On a fine day, mix it up. Walk the Ruelle des Fortifications, come up at Place-d
 
 ## Before you go
 
-Look at the official RESO map before you set off, since the links between buildings change as towers are renovated. Start on a weekday, while this entry is open, and begin with the Berlin Wall and the fountain before the shopping corridors. After that, follow the blue arrows and come up wherever you like.
+Look at the official RESO map before you set off, since the links between buildings change as towers are renovated. Begin with the Berlin Wall and the fountain before the shopping corridors. After that, follow the blue arrows and come up wherever you like.

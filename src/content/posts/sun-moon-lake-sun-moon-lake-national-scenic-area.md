@@ -1,6 +1,6 @@
 ---
 title: "Sun Moon Lake National Scenic Area: Travel Guide (4.5★)"
-description: Sun Moon Lake National Scenic Area in Yuchi Township, Nantou County, is best seen by linking the ferry piers at Shuishe, Xuanguang and Ita Thao with the lakeshore bike path and the ropeway. 4.5★ (10,432 reviews). What visitors say, hours, and tips.
+description: Sun Moon Lake National Scenic Area in Yuchi Township, Nantou County, is best seen by linking the ferry piers at Shuishe, Xuanguang and Ita Thao with the lakeshore bike path and the ropeway. The lakeshore is open every day. 4.5★ (10,432 reviews).
 country: "Taiwan"
 region: "Sun Moon Lake"
 category: "hidden-gem"
@@ -16,41 +16,35 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJoYM8jwXWaDQR828obgPcS_s"
-  name: "Sun Moon Lake National Scenic Area"
-  address: "No. 599號, Zhongshan Rd, Shuishe Village, Yuchi Township, Nantou County, Taiwan 555"
+  id: ChIJoYM8jwXWaDQR828obgPcS_s
+  name: Sun Moon Lake National Scenic Area
+  address: No. 599號, Zhongshan Rd, Shuishe Village, Yuchi Township, Nantou County, Taiwan 555
   rating: 4.5
   userRatingsTotal: 10432
-  googleMapsUrl: "https://maps.google.com/?cid=18107808634064367603&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=18107808634064367603&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 23.851592099999998
   lng: 120.90170289999998
-  phone: "+886 49 285 5668"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: Closed"
-    - "Sunday: Closed"
+  phone: +886 49 285 5668
+  hoursOmitted: The lake has no opening hours; the listed Mon-Fri 9-5 is the administration desk, while the Xiangshan Visitor Centre at the same address opens daily
 tags:
   - "sun moon lake"
   - "old quarter"
-quickAnswer: "Sun Moon Lake National Scenic Area in Yuchi Township, Nantou County, is best seen by linking the ferry piers at Shuishe, Xuanguang and Ita Thao with the lakeshore bike path and the ropeway. You can walk around the lake on any day. The administration office at No. 599 Zhongshan Road is a different matter: it opens weekdays only, 9am to 5pm, and is closed on Saturday and Sunday."
+quickAnswer: Sun Moon Lake National Scenic Area in Yuchi Township, Nantou County, is best seen by linking the ferry piers at Shuishe, Xuanguang and Ita Thao with the lakeshore bike path and the ropeway. You can walk around the lake on any day. For maps and advice, stop at the Xiangshan Visitor Centre, No. 599 Zhongshan Road, which is open daily from 9am to 5pm.
 faq:
-  - q: "How do I get to Sun Moon Lake without a car?"
-    a: "Take a direct bus from Taichung High Speed Rail Station to Shuishe. The ride takes about an hour and a half. There is no train to the lake."
-  - q: "Is the Sun Moon Lake National Scenic Area office open on weekends?"
-    a: "No. The administration office at No. 599 Zhongshan Road opens Monday to Friday, 9am to 5pm, and is closed on Saturday and Sunday. The lake, boats and trails are still there to visit on weekends."
-  - q: "How long should I spend at Sun Moon Lake?"
-    a: "Give it at least one full day to cover the boats, the ropeway and part of the bike path. Staying one night lets you see the early-morning mist before the day-trippers come."
-  - q: "What's the best way to get around the lake?"
-    a: "Ride the boats between Shuishe, Xuanguang and Ita Thao piers, rent a bike for the lakeshore path, and take the ropeway from near Ita Thao to the Formosan Aboriginal Culture Village."
-  - q: "When is it least crowded?"
-    a: "Weekdays and early mornings. Weekends and Taiwanese public holidays bring tour coaches and full ferries."
+  - q: How do I get to Sun Moon Lake without a car?
+    a: Take a direct bus from Taichung High Speed Rail Station to Shuishe. The ride takes about an hour and a half. There is no train to the lake.
+  - q: Where is the Sun Moon Lake visitor centre, and is it open on weekends?
+    a: The Xiangshan Visitor Centre is at No. 599 Zhongshan Road, on the lake's western side. It opens every day, 9am to 5pm, weekends included. The Japanese architect Norihiko Dan designed the building, a pair of long concrete curves that bend down towards the water, so it is worth a stop in its own right.
+  - q: How long should I spend at Sun Moon Lake?
+    a: Give it at least one full day to cover the boats, the ropeway and part of the bike path. Staying one night lets you see the early-morning mist before the day-trippers come.
+  - q: What's the best way to get around the lake?
+    a: Ride the boats between Shuishe, Xuanguang and Ita Thao piers, rent a bike for the lakeshore path, and take the ropeway from near Ita Thao to the Formosan Aboriginal Culture Village.
+  - q: When is it least crowded?
+    a: Weekdays and early mornings. Weekends and Taiwanese public holidays bring tour coaches and full ferries.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A lake best read from the water
@@ -77,7 +71,7 @@ Give the lake at least a full day. It's better to stay overnight so you're there
 
 Weekends and Taiwanese public holidays bring tour coaches and full ferries. Mid-week is the easier choice. Early morning is the best time here: mist often lies on the water before the first boats leave, and the piers are still quiet.
 
-- **Weekday business:** do it Monday to Friday, 9am to 5pm. Leave time before the office closes. The office is shut on Saturday and Sunday, so don't plan an office visit for the weekend.
+- **Maps and advice:** the Xiangshan Visitor Centre is open daily, 9am to 5pm. Its long concrete roofs curve down towards the water, so the building is a sight in itself.
 - **Paying:** use cash or an EasyCard for small purchases around the piers. Ticket prices are posted at each pier and at the ropeway station.
 - **At Ita Thao:** the lanes near the pier sell Thao-style snacks and food. The row of stalls gives you something to eat while you wait for a boat.
 - **Tea:** the Yuchi hills grow black tea, including Ruby Red (Taiwan Tea No. 18). Order it by name and you're drinking the local crop.

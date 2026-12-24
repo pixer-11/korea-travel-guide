@@ -1,6 +1,6 @@
 ---
 title: 'Jardín Etnobotánico de Oaxaca: Travel Guide (4.4★)'
-description: The Jardín Etnobotánico de Oaxaca sits in Centro, Oaxaca de Juárez, behind the Templo de Santo Domingo. 4.4★ (5,916 reviews). What visitors say, hours, and tips.
+description: The Jardín Etnobotánico de Oaxaca sits in Centro, Oaxaca de Juárez, behind the Templo de Santo Domingo. You can only go in on a guided walk, so ask about times at the Reforma Sur entrance the day before. 4.4★ (5,916 reviews).
 country: Mexico
 region: Oaxaca
 category: attraction
@@ -25,62 +25,33 @@ gallery:
 place:
   id: ChIJtbqERzkix4URvuq2QnCL0S0
   name: Jardín Etnobotánico de Oaxaca
-  address: >-
-    Reforma Sur n, RUTA INDEPENDENCIA, Centro, 68000 Oaxaca de Juárez, Oax.,
-    Mexico
+  address: Reforma Sur n, RUTA INDEPENDENCIA, Centro, 68000 Oaxaca de Juárez, Oax., Mexico
   rating: 4.4
   userRatingsTotal: 5916
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3301573316111166142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3301573316111166142&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 17.065591299999998
   lng: -96.72196079999999
   phone: +52 951 516 5325
-  openingHours:
-    - 'Monday: 10:00 AM – 5:00 PM'
-    - 'Tuesday: 10:00 AM – 5:00 PM'
-    - 'Wednesday: 10:00 AM – 5:00 PM'
-    - 'Thursday: 10:00 AM – 5:00 PM'
-    - 'Friday: 10:00 AM – 5:00 PM'
-    - 'Saturday: Closed'
-    - 'Sunday: Closed'
+  hoursOmitted: Entry is by guided walk at set times, weekdays and Saturday mornings; the Mon-Fri 10-5 Google shows is the office
 tags:
   - oaxaca
   - top attraction
-quickAnswer: >-
-  The Jardín Etnobotánico de Oaxaca sits in Centro, Oaxaca de Juárez, behind the
-  Templo de Santo Domingo. Its grounds once belonged to the convent and now hold
-  plants gathered from across Oaxaca state. It opens Monday to Friday, 10am to
-  5pm, and closes on weekends. Entry is by guided tour, so confirm tour times
-  and languages at the Reforma Sur entrance first.
+quickAnswer: The Jardín Etnobotánico de Oaxaca sits in Centro, Oaxaca de Juárez, behind the Templo de Santo Domingo. Its grounds once belonged to the convent and now hold plants gathered from across Oaxaca state. You can only go in on a guided walk. Most leave in the late morning, on weekdays and on Saturdays, and the timetable changes, so ask at the Reforma Sur entrance the day before.
 faq:
   - q: Is the Jardín Etnobotánico de Oaxaca open on weekends?
-    a: >-
-      No. It opens Monday to Friday, 10am to 5pm, and is closed on Saturday and
-      Sunday. Plan a weekday visit.
+    a: Usually on Saturday mornings, yes. Walks also run several times a day from Monday to Friday, mostly between 10:30am and noon. The timetable changes, so ask at the entrance or the city tourist office before you plan a weekend around it, above all for a Sunday.
   - q: Can I walk around the garden on my own?
-    a: >-
-      No. Visits are by guided tour. Ask at the entrance on Reforma Sur for that
-      day's tour times and languages. Spanish tours run more often than English
-      ones.
+    a: No. Visits are by guided tour. Ask at the entrance on Reforma Sur for that day's tour times and languages. Spanish tours run more often than English ones.
   - q: How long does a visit take?
-    a: >-
-      Allow an hour or more for the tour itself. Add time for the Museo de las
-      Culturas de Oaxaca in the former convent next door, which overlooks the
-      garden.
+    a: Allow an hour or more for the tour itself. Add time for the Museo de las Culturas de Oaxaca in the former convent next door, which overlooks the garden.
   - q: How do I get there from the Zócalo?
-    a: >-
-      Walk north along the pedestrian Andador Macedonio Alcalá to the Templo de
-      Santo Domingo. It takes about ten minutes. Then go around the convent
-      complex to the garden entrance on Reforma Sur.
+    a: Walk north along the pedestrian Andador Macedonio Alcalá to the Templo de Santo Domingo. It takes about ten minutes. Then go around the convent complex to the garden entrance on Reforma Sur.
   - q: What is the best season to visit?
-    a: >-
-      Both seasons work. In the dry months, roughly November to May, the cacti
-      and agaves stand out sharply. During the rains, usually June to September,
-      the beds and pools are greener and fuller. Bring sun protection all year.
+    a: Both seasons work. In the dry months, roughly November to May, the cacti and agaves stand out sharply. During the rains, usually June to September, the beds and pools are greener and fuller. Bring sun protection all year.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-14'
+updatedDate: '2026-12-24'
 ---
 
 ## Behind the church
@@ -116,10 +87,11 @@ Some practical points:
 
 - **The entrance is on Reforma Sur**, on the side of the Santo Domingo complex, not on the church plaza. Walk around the block from Macedonio Alcalá.
 - **Spanish tours run more often than English ones.** Ask at the entrance desk which languages run on the day you plan to visit, and sign up early if you need English.
-- **The garden opens Monday to Friday, 10am to 5pm.** It is closed on Saturday and Sunday. Many visitors arrive on a weekend and find the gate shut.
+- **Most walks leave between 10:30am and noon**, on weekdays and on Saturdays. The timetable changes, so check it the day before.
+- **Look for two names.** The garden now also goes by *Jardín Etnobiológico de Oaxaca*, and signs may use either.
 - **Ticket prices are posted at the entrance.** Check there for the current rate before your tour.
 
-If you have an afternoon free on a weekday, a tour that starts earlier in the day gives you time to stay for questions afterwards.
+Pick a morning walk if you can. You can stay behind for questions, and you still have the afternoon for the museum next door.
 
 ## Sun, shade and what to carry
 

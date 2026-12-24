@@ -1,69 +1,55 @@
 ---
 lang: es
 slug: chicago-the-mart
-srcHash: '67baaaac2e95'
+srcHash: "fd4d5767b78d"
 title: 'THE MART: Guía de viaje de Chicago (4.5★)'
-description: THE MART en Chicago (oficialmente el Merchandise Mart, junto al río en 222 W Merchandise Mart Plaza) es el enorme edificio mayorista de diseño situado en la orilla norte del río Chicago, conocido sobre todo por sus salas de exposición de muebles solo para profesionales y por sus eventos de diseño abiertos al público. 4.5★ (2,590 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: THE MART en Chicago (oficialmente el Merchandise Mart, junto al río en 222 W Merchandise Mart Plaza) es el enorme edificio mayorista de diseño situado en la orilla norte del río Chicago, conocido sobre todo por sus salas de exposición de muebles solo para profesionales y por sus eventos de diseño abiertos al público. Abre entre semana de 9am a 5pm y permanece cerrado los sábados y domingos, así que conviene planear la visita en un día laborable, aprovechando alguna feria comercial o los locales y restaurantes junto al río abiertos al público general. Reserve al menos una hora solo para orientarse en el vestíbulo antes de subir a los pisos superiores.
+description: THE MART, oficialmente el Merchandise Mart, es el gigantesco edificio mayorista art déco de Chicago, a orillas del río. Entre semana puede ver los murales del vestíbulo, de los años treinta, y de abril a diciembre, el espectáculo gratuito de proyecciones en su fachada. 4.5★ (2,590 reseñas).
+quickAnswer: 'THE MART, oficialmente el Merchandise Mart, es un enorme edificio mayorista art déco en la orilla norte del río Chicago. Se visita por su vestíbulo de los años treinta con murales, por su zona de restauración y por ART on THE MART, las proyecciones gratuitas sobre la fachada que da al río. Entre semana es cuando conviene entrar: las tiendas y la zona de restauración abren de lunes a viernes de 9am a 6pm y cierran los domingos. Si piensa ir un sábado, confírmelo antes. Las proyecciones son de jueves a domingo por la noche, de abril a finales de diciembre.'
 faq:
   - q: ¿Cuál es el horario de THE MART?
-    a: Abre de 9am a 5pm de lunes a viernes y permanece completamente cerrado los sábados y domingos, por lo que cualquier visita debe planearse para un día laborable.
+    a: 'Las tiendas y la zona de restauración abren de lunes a viernes de 9am a 6pm y cierran los domingos. Para los sábados, la web de THE MART da dos respuestas: de 10am a 3pm en la portada y cerrado en la página de visitas, así que confírmelo antes de ir. Cada sala de exposición tiene su propio horario.'
   - q: ¿Cómo llego a THE MART en transporte público?
-    a: Tome la línea Brown o Purple del CTA hasta la parada Merchandise Mart; las vías elevadas llegan justo hasta el lado norte del edificio, lo que la convierte en una de las paradas del centro de Chicago más fáciles de alcanzar directamente.
+    a: Tome la línea Brown de la CTA hasta Merchandise Mart. Los trenes exprés de la línea Purple también paran allí, pero solo en las horas punta de los días laborables. La estación está en el lado de Wells Street y comunica directamente con el segundo piso del edificio. De lunes a viernes, el autobús 37 para en Orleans Street, en el otro extremo.
   - q: ¿Puede el público entrar realmente y recorrer las salas de exposición?
-    a: La mayoría de las salas de exposición de los pisos superiores son exclusivas para profesionales y están orientadas a diseñadores de interiores y arquitectos, pero la planta baja cuenta con restaurantes y comercios abiertos a cualquiera, y las semanas de ferias comerciales suelen abrir al público más amplio pisos que normalmente permanecen cerrados.
+    a: Al vestíbulo, las tiendas y la zona de restauración puede entrar cualquiera. Las salas de cocinas y baños de la planta baja también están abiertas al público. Muchas de las de los pisos superiores solo venden a través de diseñadores, así que pregunte en la puerta o en el mostrador de información.
   - q: ¿Vale la pena visitar THE MART si no trabajo en el sector del diseño?
-    a: Sí, tanto por el propio edificio como por cualquier feria comercial que coincida esa semana; la escala de la estructura y los detalles Art Déco de su vestíbulo merecen verse aunque no se tenga acceso a las salas de exposición.
+    a: Sí, para media hora entre semana. El vestíbulo art déco tiene 17 murales y un suelo de terrazo que imita una alfombra, y fuera, junto al río, hay ocho enormes bustos de bronce de grandes comerciantes estadounidenses.
   - q: ¿Qué hay cerca para combinar THE MART con otros lugares de interés?
-    a: Se encuentra justo a orillas del río Chicago, junto al Riverwalk, y a poca distancia a pie tanto del Loop como de River North, por lo que encaja fácilmente en un día de recorrido a pie por el centro.
+    a: El Riverwalk está en la orilla de enfrente, y al otro lado del puente empieza el Loop. Los restaurantes de River North quedan a una o dos manzanas por detrás del edificio.
 ---
 
-Uno llega a THE MART esperando encontrar un edificio y termina dentro de algo más parecido a una pequeña ciudad vertical. Se trata del Merchandise Mart, una única estructura tan grande que llegó a tener su propio código postal, ubicada en la orilla norte del río Chicago, justo al oeste del Loop. Es, ante todo, un centro mayorista en pleno funcionamiento, y solo en segundo lugar un hito arquitectónico; ambos aspectos determinan cómo conviene planear la visita.
+## Un edificio mayorista con murales en el vestíbulo
 
-## Qué es realmente THE MART
+Cuando abrió, en 1930, THE MART era el edificio más grande del mundo. Ocupa dos manzanas, y la torre central tiene 25 pisos. Lo construyó Marshall Field & Co. para que los comerciantes de todo el país pudieran hacer sus pedidos bajo un mismo techo. Era tan grande que hasta 2008 tuvo un código postal para él solo. Joseph P. Kennedy lo compró en 1945, y su familia lo conservó hasta 1998.
 
-El edificio alberga piso tras piso de salas de exposición de diseño de interiores y mobiliario de alta gama, en su mayoría espacios mayoristas que venden a diseñadores de interiores y arquitectos, no al público que entra a curiosear. A esto se suma un calendario rotativo de ferias comerciales, semanas de diseño y exposiciones del sector que, de forma periódica, abren partes del edificio a un público más amplio.
+Sigue siendo un lugar de trabajo. Casi todos los pisos son oficinas y salas de exposición de diseño, y entre semana pasan por aquí unas 30.000 personas al día.
 
-El vestíbulo y los locales comerciales de la planta baja se sienten como los de cualquier gran atrio comercial; los pisos superiores, donde se encuentran las salas de exposición, pertenecen a un mundo completamente distinto: pasillos silenciosos flanqueados por puertas de vidrio y muebles dispuestos como si fueran escenografías de cine.
+## Qué mirar en el vestíbulo
 
-## Cómo llegar y cómo orientarse
+- **Los murales.** Levante la vista hacia la franja más alta de las paredes. Jules Guerin pintó el comercio del mundo en 17 paneles, en rojo y pan de oro, con los productos de cada país delante y sus monumentos detrás. Busque el de Italia: cristal de Venecia, barcas de pesca y el Palacio Ducal.
+- **El suelo.** El terrazo verde y naranja se diseñó para que pareciera una alfombra, y en la cenefa están las iniciales del edificio.
+- **Los bustos de bronce junto al río.** Son ocho, gigantescos, sobre pedestales blancos, y miran hacia la puerta principal. Representan a grandes comerciantes estadounidenses, entre ellos Woolworth, Marshall Field y Montgomery Ward. Los encargó Kennedy en 1953.
 
-THE MART se encuentra justo a orillas del río, en 222 W Merchandise Mart Plaza, y cuenta con su propia parada en las líneas Brown y Purple del CTA, llamada Merchandise Mart, cuyas vías elevadas llegan casi directamente hasta el lado norte del edificio. Está a poca distancia a pie tanto del Loop como de River North, y el Riverwalk de Chicago pasa lo bastante cerca como para incluir el edificio en un paseo junto al agua.
+## Arriba: las salas de exposición
 
-Al entrar, conviene dirigirse directamente al mostrador de información del vestíbulo principal, ya que los directorios de plantas no siempre resultan intuitivos dada la cantidad de salas de exposición que comparten un mismo nivel.
+Hay más de 250 salas de exposición de diseño, y cada una decide si admite visitas. Las de cocinas y baños de la planta baja están abiertas al público. Muchas de las de arriba solo venden a través de diseñadores, aunque algunas le dejarán echar un vistazo. Si la puerta está abierta, pregunte. Basta con decir que no es profesional y que solo quiere mirar. En el mostrador de información del vestíbulo le dirán cuáles admiten visitas.
 
-- Línea Brown/Purple del CTA: parada Merchandise Mart, a pasos de la entrada
-- A menos de 15 minutos a pie desde River North y desde el Loop
-- El Riverwalk de Chicago discurre junto al río, justo enfrente del edificio, y ofrece vistas de su fachada
+## Cuándo entrar
 
-## Un ritmo exclusivamente entre semana
+Las tiendas y la zona de restauración abren de lunes a viernes de 9am a 6pm y cierran los domingos. Lo del sábado no está claro: la web de THE MART indica de 10am a 3pm en una página y cerrado en otra. Lo más seguro es ir entre semana. Si solo puede ir un sábado, confírmelo antes de desplazarse.
 
-THE MART mantiene un horario comercial estricto: de 9am a 5pm, de lunes a viernes, con cierre total los sábados y domingos. Ese horario es herencia de su identidad como edificio comercial más que como atracción turística, lo que significa que quien lo visite en fin de semana encontrará las puertas cerradas por mucho que el edificio luzca bien desde el Riverwalk.
+En junio llena el edificio una gran feria del sector, NeoCon. Es buen momento para ver el vestíbulo animado, y malo si viene por la arquitectura.
 
-Si se está preparando un itinerario de fin de semana en Chicago, esta debe ser una parada entre semana, idealmente combinada con alguna otra actividad en el Loop o en River North antes o después.
+## De noche: proyecciones en la fachada del río
 
-## Pisos de exposición frente a pisos públicos
+De abril a finales de diciembre, ART on THE MART proyecta películas sobre toda la fachada que da al río. Es gratis y dura media hora por noche, de jueves a domingo. En 2026 empezaba a las 8:30pm en abril y mayo, a las 9pm de junio a principios de septiembre y a las 7:30pm a partir de entonces. Véalo desde el Riverwalk, en la orilla de enfrente, entre las calles Wells y Franklin, donde hay altavoces con el sonido.
 
-La mayoría de las salas de exposición de los pisos superiores son exclusivas para profesionales del sector, es decir, están concebidas para vender a diseñadores y arquitectos, y no necesariamente reciben con los brazos abiertos a un turista que solo quiere curiosear, como sí lo haría una tienda minorista. La planta baja y los niveles inferiores funcionan de otra manera, con restaurantes, una especie de mercado gastronómico y comercios ocasionales abiertos a cualquier persona.
+## Cómo llegar
 
-Las ferias comerciales cambian esta ecuación durante unos días, abriendo pisos que normalmente permanecen cerrados a quienes portan una acreditación y, en ocasiones, también al público en general, por lo que conviene consultar el calendario antes de ir si el objetivo específico es conocer los pisos de diseño.
+- **En tren:** tome la línea Brown de la CTA hasta Merchandise Mart, o la Purple exprés en las horas punta de los días laborables. La estación está en el lado este, en Wells Street, y comunica con el segundo piso del edificio.
+- **A pie:** desde el Loop solo hay que cruzar el río. Desde la estación de Ogilvie son unos 10 minutos.
+- **En autobús:** de lunes a viernes, el 37 para en Orleans Street, en el lado oeste. El 125 también, pero solo en horas punta.
 
-## Semanas de ferias comerciales
+## Cómo encajarlo en el día
 
-El calendario de ferias y exposiciones de diseño del edificio es, en realidad, el motivo por el que atrae a visitantes ajenos al propio sector del diseño. Durante las semanas de las principales ferias, el atrio se llena de puestos temporales, los profesionales del sector circulan con sus acreditaciones colgadas al cuello, y los pisos de exposición, normalmente silenciosos, se vuelven genuinamente animados. Fuera de esas fechas, los pisos superiores están mucho más tranquilos, más parecidos a una biblioteca que a un mercado.
-
-Si lo que se busca es observar gente y sentir el bullicio de una feria en marcha, conviene programar la visita coincidiendo con algún evento previsto; si en cambio se prefiere apreciar la arquitectura y las vistas al río sin aglomeraciones, lo mejor es elegir una tarde entre semana cualquiera, en un período sin ferias.
-
-## Cómo interpretar el edificio en sí
-
-La escala de THE MART constituye, por sí sola, un atractivo, incluso sin tener una sala de exposición concreta que visitar. Durante décadas se citó al edificio como uno de los más grandes del mundo por superficie construida, y esa magnitud resulta evidente en cuanto uno se detiene en el vestíbulo y mira a lo largo de un pasillo que parece no tener fin.
-
-En la piedra y en los accesorios del vestíbulo perviven detalles Art Déco de su época de construcción original, lo que genera un contraste con la puesta en escena contemporánea y vanguardista que caracteriza el interior de las salas de exposición. Incluso un breve recorrido por la planta baja transmite una idea de las proporciones que hicieron famoso al edificio.
-
-## Cómo ir más allá del vestíbulo sin una acreditación comercial
-
-No contar con una credencial de diseñador o una acreditación de feria comercial no significa quedarse varado en la puerta principal. Los restaurantes y comercios de la planta baja están abiertos a cualquiera durante el horario comercial, y esa es la manera más sencilla de pasar un buen rato dentro del edificio sin necesidad de concertar una cita. Si el interés está puesto en acceder a una sala de exposición concreta, resulta más fiable llamar con antelación o comprobar si esa sala ha publicado horarios de atención al público para la semana de mercado en curso, en lugar de presentarse sin más y confiar en la suerte.
-
-Dado que todo funciona bajo el mismo horario de lunes a viernes, de 9 a 5, programar la visita fuera de las horas punta de almuerzo y reuniones suele hacer que el vestíbulo y los ascensores estén menos congestionados que a mediodía, cuando coinciden entregas, reuniones y personal de las salas de exposición circulando al mismo tiempo.
-
-Conviene vestirse como si se fuera a visitar un edificio de oficinas y no una atracción turística; parte del personal de las salas de exposición dará por hecho que se trata de un visitante comercial a menos que se indique lo contrario, y basta con decir amablemente "solo estoy mirando, no soy del sector" en la puerta de una sala de exposición para que se indique el camino hacia las zonas abiertas al público.
+Calcule media hora para el vestíbulo y los bustos de bronce, o una hora si come en la zona de restauración. Un jueves o un viernes puede verlo por dentro y por fuera: el vestíbulo antes de las 6pm, cena en River North, detrás del edificio, y al otro lado del río cuando ya sea de noche.
