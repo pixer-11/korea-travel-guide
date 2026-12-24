@@ -1,5 +1,27 @@
 {
   "validate-content": {},
-  "audit-translations": {},
-  "audit-hours-claims": {}
+  "audit-translations": {
+    "broken-syllable posts/ko/tashkent-new-year-s-tree-lighting-and-independence-square-celebrations.md": {
+      "since": "2026-12-24",
+      "last": "2026-12-24",
+      "seen": 1
+    }
+  },
+  "audit-hours-claims": {
+    "HOURS-CONTRADICTION nice-promenade-du-paillon.md": {
+      "since": "2026-12-24",
+      "last": "2026-12-24",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION taroko-gorge-xiangde-temple.md": {
+      "since": "2026-12-24",
+      "last": "2026-12-24",
+      "seen": 1
+    },
+    "HOURS-CONTRADICTION yokohama-yokohama-landmark-tower.md": {
+      "since": "2026-12-24",
+      "last": "2026-12-24",
+      "seen": 1
+    }
+  }
 }
