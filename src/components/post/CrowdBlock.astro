@@ -105,7 +105,7 @@ const embedTitle = `${placeName.replace(/"/g, '&quot;')} busy times — Wander A
                 <span class="pcrowd-cell-v">
                   {lines.length
                     ? lines.map((l, j) => <>{j ? <br /> : null}{l.label && <b>{l.label} </b>}{l.text}</>)
-                    : ps('ps.noStandout')}
+                    : ps(key === 'quiet' && tab.rows.some((r: any) => r.quiet.length) ? 'ps.quietLate' : 'ps.noStandout')}
                 </span>
               </div>
             );

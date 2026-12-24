@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: gyeongju-cafe-arae-heon
-srcHash: '5660e22a75d5'
+srcHash: 'ce4eeb96ccab'
 title: 'Cafe Arae Heon: Guía de viaje de Gyeongju'
 description: Cafe Arae Heon es una cafetería de estilo hanok en Bobul-ro, cerca del templo Bulguksa en Gyeongju, conocida por sus grandes ventanales hanok que enmarcan vistas de jardín y montaña.
-quickAnswer: Cafe Arae Heon es una cafetería de estilo hanok en Bobul-ro, cerca del templo Bulguksa en Gyeongju, conocida por sus grandes ventanales hanok que enmarcan vistas de jardín y montaña, sus dulces de estilo tradicional y su atmósfera serena y fotogénica, reflejada en una calificación de 4.9 con más de 1,400 reseñas. Planifica de 1 a 1.5 horas, idealmente un día de semana por la mañana o justo después de la apertura, y combina la visita con Bulguksa o la Gruta de Seokguram, ya que ambos están a pocos minutos.
+quickAnswer: Cafe Arae Heon es una cafetería de estilo hanok en Bobul-ro, cerca del templo Bulguksa en Gyeongju, conocida por sus grandes ventanales hanok que enmarcan vistas de jardín y montaña, sus dulces de estilo tradicional y su atmósfera serena y fotogénica, reflejada en una calificación de 4.9 con más de 1,400 reseñas. Planifica de 1 a 1.5 horas, idealmente justo a la apertura, a las 11 a. m., un día de semana (cierra los miércoles), y combina la visita con Bulguksa o la Gruta de Seokguram, ya que ambos están a pocos minutos.
 faq:
   - q: ¿Cómo llego a Cafe Arae Heon sin auto?
     a: Toma un autobús o un taxi hacia la zona del templo Bulguksa desde el centro de Gyeongju o la terminal de autobuses; la cafetería está a poca distancia de Bulguksa, en Bobul-ro. Confirma las rutas de autobús vigentes en el lugar, ya que Gyeongju no tiene metro y los números de las rutas pueden cambiar.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Calcula entre 45 minutos y 1.5 horas, más si llegas en un horario concurrido y debes esperar mesa, ya que los asientos junto a la ventana son el principal atractivo y vale la pena disfrutarlos con calma.
   - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: La media mañana entre semana o el bajón de la media tarde (entre las 2 y las 4 p. m.) suelen ser los momentos más tranquilos; los fines de semana durante la temporada de flores de cerezo (abril) y la temporada de follaje otoñal (octubre-noviembre) son los más concurridos.
+    a: Justo a la apertura, a las 11 a. m., un día de semana; cierra los miércoles. En Corea las cafeterías se llenan después del almuerzo, y los fines de semana durante la temporada de flores de cerezo (abril) y la temporada de follaje otoñal (octubre-noviembre) son los más concurridos.
   - q: ¿Puedo combinarla con otros lugares de Gyeongju?
     a: 'Sí: está cerca del templo Bulguksa y del camino que sube a la Gruta de Seokguram, ambos declarados Patrimonio de la Humanidad por la UNESCO, lo que la convierte en un complemento fácil para un itinerario de medio día centrado en templos.'
   - q: ¿Necesito reservar con anticipación o llevar efectivo?
@@ -38,7 +38,7 @@ En el menú encontrarás clásicos de cafetería con un toque coreano: busca opc
 
 ## Cuándo ir
 
-La media mañana entre semana, después del ajetreo inicial del desayuno pero antes del almuerzo, suele ofrecer la mejor combinación de buena luz y multitudes manejables. La primavera (abril-mayo) y el otoño (octubre-noviembre) son las temporadas altas de viaje en Gyeongju gracias a las flores de cerezo y al follaje otoñal, respectivamente, lo que hace que la cafetería, al igual que los templos cercanos, se llene notablemente más los fines de semana durante esos periodos.
+La cafetería abre a las 11 a. m., así que el momento más tranquilo es la primera hora de un día de semana, antes de que la gente termine de almorzar y venga a tomar café. La primavera (abril-mayo) y el otoño (octubre-noviembre) son las temporadas altas de viaje en Gyeongju gracias a las flores de cerezo y al follaje otoñal, respectivamente, lo que hace que la cafetería, al igual que los templos cercanos, se llene notablemente más los fines de semana durante esos periodos.
 
 Las mañanas de invierno son más tranquilas, y la estética de árboles desnudos y luz tenue sigue favoreciendo las vistas desde las ventanas del hanok, mientras que las tardes de verano pueden ser calurosas y concurridas dada la popularidad del lugar como punto para fotografías.
 
@@ -46,7 +46,7 @@ Las mañanas de invierno son más tranquilas, y la estética de árboles desnudo
 
 Dado el volumen de reseñas y la reputación de la cafetería, es de esperar que haya espera en las horas pico. Los coreanos que visitan cafeterías hanok populares suelen anotar su nombre en una lista de espera (a menudo mediante una tablet o un sistema de código QR en la entrada) y aprovechan ese tiempo para recorrer los terrenos del templo cercano en lugar de hacer fila parados.
 
-Llegar justo a la apertura o durante el bajón de la media tarde (aproximadamente entre las 2 y las 4 p. m., cuando ya pasó el bullicio del almuerzo y aún no llega el de la noche) es la manera más segura de conseguir un asiento junto a la ventana sin una espera larga. En Corea, el pago se hace mayoritariamente con tarjeta o pago móvil (Naver Pay, Kakao Pay), incluso en cafeterías pequeñas, así que no sientas que necesitas llevar efectivo específicamente para esta parada; no se espera propina en ningún lugar de Corea del Sur, incluidas las cafeterías.
+Llegar justo a la apertura, a las 11 a. m., es la manera más segura de conseguir un asiento junto a la ventana sin una espera larga. En Corea, el pago se hace mayoritariamente con tarjeta o pago móvil (Naver Pay, Kakao Pay), incluso en cafeterías pequeñas, así que no sientas que necesitas llevar efectivo específicamente para esta parada; no se espera propina en ningún lugar de Corea del Sur, incluidas las cafeterías.
 
 Si quieres demostrar que hiciste tu tarea, refiérete al lugar por su nombre completo, "Arae Heon" (아래헌), al pedir indicaciones al personal o a un taxista, ya que decir solo "cafetería" no bastará para distinguirla de las decenas de otras que hay en la zona de Bulguksa. El error más común de los visitantes es tratarla como una parada rápida de cinco minutos para tomar una foto y luego irse corriendo; el diseño del lugar premia tomarse un tiempo para disfrutar de una bebida y realmente sentarse junto a la ventana, en lugar de tomar una foto desde la puerta y marcharse.
 

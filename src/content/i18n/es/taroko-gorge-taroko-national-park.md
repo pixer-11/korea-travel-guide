@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taroko-gorge-taroko-national-park
-srcHash: '9138fe00d55f'
+srcHash: '12bced1c24e0'
 title: 'Parque Nacional de Taroko: Guía de viaje del Desfiladero de Taroko (4.6★)'
 description: 'El Desfiladero de Taroko (Taroko Gorge), en el Parque Nacional de Taroko, en la costa este de Taiwán cerca de Hualien, es un cañón de mármol tallado por el río Liwu con senderos, templos y puentes colgantes. 4.6★ (24.797 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Desfiladero de Taroko (Taroko Gorge) es un cañón de mármol tallado por el río Liwu en el Parque Nacional de Taroko, cerca de Hualien, en la costa este de Taiwán. El terremoto del 3 de abril de 2024 cerró buena parte. En diciembre de 2026 puedes visitar el sendero de la terraza de Taroko, los miradores de Chongde sobre los acantilados de Qingshui, y Tianxiang, con el templo Xiangde y el sendero Tabido. La Gruta de las Golondrinas, Shakadang, el Santuario de la Primavera Eterna y Baiyang siguen cerrados. La Ruta 8 a Tianxiang abre cinco veces al día a horas fijas y está cerrada de 18:30 a 6:30, así que consulta el aviso de carreteras y senderos del parque antes de salir.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la mejor manera de moverse dentro del parque?
     a: Con coche, organiza el día según las cinco franjas en que abre la Ruta 8. Sin coche, toma el autobús 1141, el único que recorre el desfiladero. Sale dos veces al día de la estación de autobuses de Hualien (花蓮轉運站), pasa por el centro de visitantes y Lushui y llega a Tianxiang; tiene 20 asientos y se reserva en línea. Si solo vas al centro de visitantes, toma el 310 o el 1129 desde la estación de tren de Hualien, o el 310 o el 302 desde la de Xincheng.
   - q: ¿Cuándo hay menos gente en el parque?
-    a: 'Entre semana. Las horas de más gente son los fines de semana entre las 9:00 y las 17:00. No cuentes con la tarde-noche: la carretera del desfiladero está cerrada de 18:30 a 6:30. La primera franja para subir en coche es de 6:30 a 8:00.'
+    a: 'Entre semana. Los fines de semana y los festivos hay más gente. No cuentes con la tarde-noche: la carretera del desfiladero está cerrada de 18:30 a 6:30. La primera franja para subir en coche es de 6:30 a 8:00.'
   - q: ¿Necesito un permiso para hacer senderismo aquí?
     a: No para los senderos que están abiertos ahora. Los de la terraza de Taroko, Dekalun, Dali-Datong, Lushui y Lushui-Wenshan no lo exigen. El antiguo camino de Zhuilu y el monte Qingshui requieren un permiso de acceso al parque, pero ambos están cerrados. Las cumbres altas, como Qilai y Nanhu, también necesitan permiso.
   - q: ¿Qué hay cerca si quiero alargar el viaje?
@@ -62,7 +62,7 @@ Con coche puedes hacer los tres en un día. El parque sugiere empezar por el tem
 
 ## Cuándo ir
 
-Los fines de semana entre las 9:00 y las 17:00 son el momento de mayor afluencia en el parque, así que ve entre semana si puedes. Para Tianxiang, el parque aconseja subir temprano y bajar temprano.
+Los fines de semana y los festivos hay más gente, así que ve entre semana si puedes. Para Tianxiang, el parque aconseja subir temprano y bajar temprano.
 
 No planees una tarde-noche en el desfiladero a menos que duermas allí, porque la carretera está cerrada de 18:30 a 6:30. El hotel Silks Place Taroko, en Tianxiang, vuelve a admitir huéspedes desde enero de 2025.
 

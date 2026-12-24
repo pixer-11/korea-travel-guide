@@ -416,9 +416,9 @@ test('묶음이 셋 이상이면 큰 것 둘만 말한다 — 한 문장에 담�
   assert.equal(s, 'Mondays, Wednesdays, Thursdays and Fridays 9:00-10:00 and 18:00-19:00 · Tuesdays and Saturdays 9:00-10:00');
 });
 
-test('quietDayGroups 계약 — 읽을 수 없으면 null, 남는 시간이 없으면 빈 배열', () => {
-  assert.equal(quietDayGroups({ weekdayQuiet: [9] }, undefined), null, '영업시간이 없으면 판정하지 않는다');
-  assert.equal(quietDayGroups(null, week('9:00 AM – 5:00 PM')), null);
+test('quietDayGroups 계약 — 영업시간을 모르면 저장된 평일·주말, 남는 시간이 없으면 빈 배열', () => {
+  assert.deepEqual(quietDayGroups({ weekdayQuiet: [9] }, undefined).map((g) => [g.days.length, g.quiet]), [[5, [9]]]);
+  assert.deepEqual(quietDayGroups(null, week('9:00 AM – 5:00 PM')), []);
   assert.deepEqual(quietDayGroups({ weekdayQuiet: [3], weekendQuiet: [3] }, week('9:00 AM – 5:00 PM')), [],
     '새벽 3시는 어느 날에도 열려 있지 않다');
 });

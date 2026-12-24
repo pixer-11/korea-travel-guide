@@ -44,7 +44,7 @@ tags:
 quickAnswer: Murallas de Segovia, the medieval city walls of Segovia, Spain, are best entered at the Puerta de San Andrés on Plaza del Socorro, at the foot of the old Jewish quarter. The gate opens from 10am to 2pm every day except 1 and 6 January and 25 December, with last admission at 1:45pm, so plan a morning. You can walk the outer circuit of the walls at any hour.
 faq:
   - q: When can I visit the Murallas de Segovia?
-    a: The Puerta de San Andrés on Plaza del Socorro opens from 10am to 2pm, weekends included. It closes only on 1 and 6 January and 25 December. Last admission is at 1:45pm, and 10am to 11am is the quietest hour. The outside of the walls can be walked at any time.
+    a: The Puerta de San Andrés on Plaza del Socorro opens from 10am to 2pm, weekends included. It closes only on 1 and 6 January and 25 December. Last admission is at 1:45pm. The outside of the walls can be walked at any time.
   - q: Where is the entrance to the walls?
     a: The main visitor access is the Puerta de San Andrés, Plaza del Socorro 1, at the bottom of the old Jewish quarter (Judería). It's a short downhill walk from the Plaza Mayor and the Cathedral.
   - q: How long does a visit take?
@@ -96,7 +96,7 @@ A full loop on foot takes about two hours at an easy pace with stops. You can al
 
 The Puerta de San Andrés opens from 10am to 2pm, Monday to Sunday, and the last visitors go in at 1:45pm. The only closed days are 1 and 6 January and 25 December. There is no afternoon session, which catches out day-trippers from Madrid who leave the walls until after lunch.
 
-The first hour, from 10am to 11am, is the quietest. If you only reach Segovia in the afternoon, the outside of the walls is still open to you.
+If you only reach Segovia in the afternoon, the outside of the walls is still open to you.
 
 ## Getting into the Puerta de San Andrés
 

@@ -30,7 +30,7 @@ gallery: []
 tags:
   - dubai
   - event
-quickAnswer: 'Anuv Jain: Dastakhat World Tour plays Dubai on November 20, 2026, at the Dubai Millennium Amphitheatre in Expo City Dubai. The venue is open-air, and the Dubai Metro Red Line''s Expo 2020 station serves the site directly. Ticket categories and prices are set by the tour''s ticket seller, so you won''t find them on this page.'
+quickAnswer: 'Anuv Jain: Dastakhat World Tour plays Dubai on November 20, 2026, at the Dubai Millennium Amphitheatre in Expo City Dubai. The venue is open-air, and the Dubai Metro Red Line''s Expo 2020 station serves the site directly. Ticket categories and prices are set by the tour''s ticket seller.'
 faq:
   - q: When and where is Anuv Jain's Dastakhat World Tour in Dubai?
     a: The Dubai show is on November 20, 2026, at the Dubai Millennium Amphitheatre in Expo City Dubai, in the Dubai South area.

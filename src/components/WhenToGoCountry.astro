@@ -90,9 +90,7 @@ const quietFor = (p: any) => {
   const labels = { am: t('post.am'), pm: t('post.pm'), lang };
   // The days that agree, not the bucket: printing weekdayQuiet whole told a
   // reader a venue was quiet at an hour it locks its gate on the Monday.
-  const groups = quietDayGroups(bz, p?.data?.place?.openingHours);
-  if (!groups) return formatHourRanges(bz.weekdayQuiet, labels) || formatHourRanges(bz.weekendQuiet, labels);
-  const g = groups.find((x: any) => x.quiet.length);
+  const g = quietDayGroups(bz, p?.data?.place?.openingHours)[0];
   if (!g) return null;
   const hours = formatHourRanges(g.quiet, labels);
   if (!hours) return null;

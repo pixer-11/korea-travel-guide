@@ -61,6 +61,21 @@ export function hasBusynessConflict(b) {
   return clash(b?.weekdayQuiet, b?.weekdayBusy) || clash(b?.weekendQuiet, b?.weekendBusy);
 }
 
+// ── when to come ─────────────────────────────────────────────
+// A park is quietest at ten in the evening because it is dark and everyone has
+// gone home. True, and no advice: of the 249 guides with a quiet hour after 8pm,
+// 79 never close or have no known hours (parks, viewpoints, trails, a cathedral;
+// 2026-12-24). The bars draw what was measured and keep those hours; a sentence
+// that tells someone when to come leaves them out. Where there are doors, a quiet
+// late evening is a real one (a museum's late night, a bar before its crowd).
+/**
+ * The quiet hours worth recommending.
+ * @param {number[]} quiet
+ * @param {Set<number> | null | undefined} open  the open hours; nothing when unknown
+ */
+export const quietToCome = (quiet, open) =>
+  (open && open.size < 24 ? quiet : (quiet ?? []).filter((h) => h >= 6 && h < 20));
+
 // ── the week, day by day ─────────────────────────────────────
 // The stored split is weekday/weekend, so every claim is one sentence about
 // five days or two — and the days inside a bucket often keep different hours.
@@ -77,8 +92,8 @@ export const DAY_NAMES = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'
 
 /**
  * Each day's resolved hours, with anything outside that day's own opening
- * hours removed.
- * @returns {Map<string, {quiet: number[], busy: number[]}> | null} null when
+ * hours removed. `come`: the quiet hours worth recommending (quietToCome).
+ * @returns {Map<string, {quiet: number[], busy: number[], come: number[]}> | null} null when
  *   there is no readable week to check against — the caller keeps the stored
  *   weekday/weekend split, because nothing contradicts it.
  */
@@ -91,10 +106,8 @@ export function perDayBusyness(busyness, openingHours) {
     const open = byDay.get(day);
     const keep = (/** @type {number[]} */ xs) => xs.filter((h) => open.has(((h % 24) + 24) % 24));
     const weekend = DAY_NAMES.indexOf(day) >= 5;
-    out.set(day, {
-      quiet: keep(weekend ? r.weekendQuiet : r.weekdayQuiet),
-      busy: keep(weekend ? r.weekendBusy : r.weekdayBusy),
-    });
+    const quiet = keep(weekend ? r.weekendQuiet : r.weekdayQuiet);
+    out.set(day, { quiet, busy: keep(weekend ? r.weekendBusy : r.weekdayBusy), come: quietToCome(quiet, open) });
   }
   return out;
 }
@@ -126,13 +139,18 @@ function groupDays(perDay, pick) {
 }
 
 /**
- * Days grouped by the quiet hours they share — for a sentence that only talks
- * about quiet ("Quietest Fridays and Saturdays 5-6pm").
- * @returns {{days: string[], quiet: number[], busy: number[]}[] | null}
+ * Days grouped by the quiet hours worth recommending — for a sentence that only
+ * talks about quiet ("Quietest Fridays and Saturdays 5-6pm"). Without a readable
+ * week there is nothing to check the two stored halves against, so they are the
+ * groups, weekdays first.
+ * @returns {{days: string[], quiet: number[], busy: number[]}[]}
  */
 export function quietDayGroups(busyness, openingHours) {
-  const perDay = perDayBusyness(busyness, openingHours);
-  return perDay && groupDays(perDay, (d) => [d.quiet]);
+  const r = resolveBusyness(busyness);
+  const half = (/** @type {'weekday' | 'weekend'} */ k) => ({ busy: r[`${k}Busy`], come: quietToCome(r[`${k}Quiet`], null) });
+  const perDay = perDayBusyness(busyness, openingHours)
+    ?? new Map(DAY_NAMES.map((day, i) => [day, half(i < 5 ? 'weekday' : 'weekend')]));
+  return groupDays(new Map([...perDay].map(([day, d]) => [day, { quiet: d.come, busy: d.busy }])), (d) => [d.quiet]);
 }
 
 /**

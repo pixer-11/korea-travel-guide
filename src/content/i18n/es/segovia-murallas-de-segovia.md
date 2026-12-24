@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: segovia-murallas-de-segovia
-srcHash: 'a4f5742bb377'
+srcHash: '357e3c64bb2c'
 title: 'Murallas de Segovia: guía de viaje'
 description: El mejor punto para entrar en las Murallas de Segovia, el recinto medieval que rodea la ciudad, es la Puerta de San Andrés, en la plaza del Socorro, a los pies de la antigua judería.
 quickAnswer: El mejor punto para entrar en las Murallas de Segovia, el recinto medieval que rodea la ciudad, es la Puerta de San Andrés, en la plaza del Socorro, a los pies de la antigua judería. La puerta abre de 10am a 2pm todos los días salvo el 1 y el 6 de enero y el 25 de diciembre, con última admisión a la 1:45pm, así que conviene reservar una mañana. El recorrido exterior de la muralla, en cambio, puede hacerse a pie a cualquier hora.
 faq:
   - q: ¿Cuándo se pueden visitar las Murallas de Segovia?
-    a: La Puerta de San Andrés, en la plaza del Socorro, abre de 10am a 2pm, también los fines de semana. Solo cierra el 1 y el 6 de enero y el 25 de diciembre. La última admisión es a la 1:45pm, y la hora más tranquila va de 10am a 11am. El exterior de la muralla se puede recorrer en cualquier momento.
+    a: La Puerta de San Andrés, en la plaza del Socorro, abre de 10am a 2pm, también los fines de semana. Solo cierra el 1 y el 6 de enero y el 25 de diciembre. La última admisión es a la 1:45pm. El exterior de la muralla se puede recorrer en cualquier momento.
   - q: ¿Dónde está la entrada a la muralla?
     a: El acceso principal para visitantes es la Puerta de San Andrés, en la plaza del Socorro 1, en la parte baja de la antigua judería. Desde la Plaza Mayor y la Catedral se llega en un breve paseo cuesta abajo.
   - q: ¿Cuánto dura la visita?
@@ -56,7 +56,7 @@ La vuelta completa a pie dura unas dos horas a ritmo tranquilo y con paradas. Ta
 
 La Puerta de San Andrés abre de 10am a 2pm, de lunes a domingo, y los últimos visitantes entran a la 1:45pm. Solo cierra el 1 y el 6 de enero y el 25 de diciembre. Por la tarde no vuelve a abrir, y por eso muchos excursionistas de Madrid que dejan la muralla para después de comer se encuentran con la puerta cerrada.
 
-La primera hora, de 10am a 11am, es la más tranquila. Si llega a Segovia por la tarde, el exterior de la muralla sigue a su disposición.
+Si llega a Segovia por la tarde, el exterior de la muralla sigue a su disposición.
 
 ## La visita a la Puerta de San Andrés
 

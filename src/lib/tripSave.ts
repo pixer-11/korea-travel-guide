@@ -9,7 +9,7 @@
 // recommends booking ahead. Nothing is invented; a field the post lacks stays
 // empty and /my-trip shows nothing for it.
 import { formatHourRanges, localizeOpeningLine } from './hours.mjs';
-import { resolveBusyness, perDayBusyness, DAY_NAMES } from './busyness.mjs';
+import { resolveBusyness, perDayBusyness, quietToCome, DAY_NAMES } from './busyness.mjs';
 import { parseWeek } from './open-now.mjs';
 import { venueTimeZone } from './venue-tz.mjs';
 import { recommendsBooking } from './bookAhead.mjs';
@@ -36,13 +36,13 @@ export function tripHoursAndQuiet(place: any, lang: string, ampm: { am: string; 
   const perDay = perDayBusyness(place?.busyness, place?.openingHours);
   const shared = (days: string[]) => {
     if (!perDay) return undefined;
-    const lists = days.map((d) => perDay.get(d)!.quiet);
+    const lists = days.map((d) => perDay.get(d)!.come);
     return lists[0].filter((h: number) => lists.every((l: number[]) => l.includes(h)));
   };
   const bz = resolveBusyness(place?.busyness);
   const quiet = perDay
     ? { wd: fmt(shared(DAY_NAMES.slice(0, 5))) || '', we: fmt(shared(DAY_NAMES.slice(5))) || '' }
-    : { wd: fmt(bz.weekdayQuiet) || '', we: fmt(bz.weekendQuiet) || '' };
+    : { wd: fmt(quietToCome(bz.weekdayQuiet, null)) || '', we: fmt(quietToCome(bz.weekendQuiet, null)) || '' };
   return { hours, quiet };
 }
 

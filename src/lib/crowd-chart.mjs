@@ -11,7 +11,7 @@
 // and inside a half, days only share a row when they agree on quiet, busy AND
 // opening hours — every cell is a claim about every day named on its row.
 
-import { perDayBusyness, resolveBusyness, DAY_NAMES } from './busyness.mjs';
+import { perDayBusyness, quietToCome, resolveBusyness, DAY_NAMES } from './busyness.mjs';
 import { openHourSetsByDay } from './hours.mjs';
 
 // A venue's day starts in the morning, not at midnight: a bar open 18:00–02:00
@@ -29,7 +29,8 @@ const WEEKENDS = DAY_NAMES.slice(5);
 
 /**
  * @typedef {{h: number, level: 'quiet' | 'mid' | 'busy' | 'closed'}} Cell
- * @typedef {{days: string[], quiet: number[], busy: number[], cells: Cell[]}} Row
+ * @typedef {{days: string[], quiet: number[], come: number[], busy: number[], cells: Cell[]}} Row
+ *   `quiet` is what the bar shows, `come` what a sentence may recommend
  */
 
 /** Cells from the first open hour to the last, in venue-day order. */
@@ -64,11 +65,11 @@ export function crowdRows(busyness, openingHours) {
       const quiet = weekend ? r.weekendQuiet : r.weekdayQuiet;
       const busy = weekend ? r.weekendBusy : r.weekdayBusy;
       if (!quiet.length && !busy.length) return [];
-      return [{ days: [...days], quiet, busy, cells: cellsFor(new Set(FALLBACK_HOURS), quiet, busy) }];
+      return [{ days: [...days], quiet, come: quietToCome(quiet, null), busy, cells: cellsFor(new Set(FALLBACK_HOURS), quiet, busy) }];
     }
     const groups = new Map();
     for (const day of days) {
-      const { quiet, busy } = perDay.get(day);
+      const { quiet, busy, come } = perDay.get(day);
       const open = openByDay.get(day);
       // A closed day, or a day we measured nothing on, gets no row: an all-
       // "normal" bar is not a finding about the venue.
@@ -76,7 +77,7 @@ export function crowdRows(busyness, openingHours) {
       const key = [quiet.join(','), busy.join(','), [...open].sort((a, b) => a - b).join(',')].join('|');
       const g = groups.get(key);
       if (g) g.days.push(day);
-      else groups.set(key, { days: [day], quiet, busy, cells: cellsFor(open, quiet, busy) });
+      else groups.set(key, { days: [day], quiet, come, busy, cells: cellsFor(open, quiet, busy) });
     }
     return [...groups.values()];
   };
@@ -97,7 +98,7 @@ export function crowdRows(busyness, openingHours) {
 export function summaryLines(rows, key) {
   const m = new Map();
   for (const r of rows) {
-    const hours = [...r[key]];
+    const hours = [...(key === 'quiet' ? r.come : r.busy)];
     if (!hours.length) continue;
     const k = hours.join(',');
     const g = m.get(k);

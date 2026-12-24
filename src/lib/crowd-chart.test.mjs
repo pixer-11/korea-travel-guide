@@ -37,6 +37,21 @@ test('hours outside a day\'s opening hours are dropped; a lunch break is a close
   assert.equal(cells.find((c) => c.h === 18).level, 'busy');
 });
 
+test('a park that never closes: the bar keeps the empty night, the sentence does not recommend it', () => {
+  const b = { weekdayQuiet: [7, 21, 22], weekdayBusy: [16], weekendQuiet: [21, 22], weekendBusy: [15] };
+  const r = crowdRows(b, week('Open 24 hours'));
+  assert.equal(r.weekday[0].cells.find((c) => c.h === 21).level, 'quiet');
+  assert.deepEqual(summaryLines(r.weekday, 'quiet').map((l) => l.hours), [[7]]);
+  assert.deepEqual(summaryLines(r.weekend, 'quiet'), [], 'the page says "only late in the evening" for this');
+  assert.deepEqual(r.weekend[0].quiet, [21, 22]);
+  // no opening hours at all: the same rule
+  const u = crowdRows(b, undefined);
+  assert.deepEqual(summaryLines(u.weekday, 'quiet').map((l) => l.hours), [[7]]);
+  // doors: a quiet last hour is a real tip
+  const m = crowdRows({ weekdayQuiet: [20], weekdayBusy: [], weekendQuiet: [], weekendBusy: [] }, week('10:00 AM – 9:00 PM'));
+  assert.deepEqual(summaryLines(m.weekday, 'quiet').map((l) => l.hours), [[20]]);
+});
+
 test('late-night hours run after the evening, not before the morning', () => {
   const r = crowdRows({ weekdayQuiet: [], weekdayBusy: [22, 0], weekendQuiet: [], weekendBusy: [] }, week('6:00 PM – 2:00 AM'));
   assert.deepEqual(r.weekday[0].cells.map((c) => c.h), [18, 19, 20, 21, 22, 23, 0, 1]);

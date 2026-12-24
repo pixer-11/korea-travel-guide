@@ -40,7 +40,7 @@ faq:
   - q: What's the best way to get around inside the park?
     a: With a car, plan around the five release times on Highway 8. Without one, take bus 1141, the only bus that goes through the gorge. It runs twice a day from Hualien Bus Station by way of the visitor center and Lushui to Tianxiang, has 20 seats and is booked online. For the visitor center alone, take bus 310 or 1129 from Hualien Station, or 310 or 302 from Xincheng Station.
   - q: When is the park least crowded?
-    a: 'On weekdays. Weekends between 9am and 5pm are the busiest hours of the week. Don''t plan on the evening: the road through the gorge is shut from 6:30pm to 6:30am. The first window for driving up is 6:30-8am.'
+    a: 'On weekdays. Weekends and public holidays are busier. Don''t plan on the evening: the road through the gorge is shut from 6:30pm to 6:30am. The first window for driving up is 6:30-8am.'
   - q: Do I need a permit to hike here?
     a: Not for the trails that are open now. The Taroko Terrace, Dekalun, Dali-Datong, Lushui and Lushui-Wenshan trails need no permit. Zhuilu Old Road and Mt. Qingshui require a Park Access Permit, but both are closed. High peaks such as Mt. Qilai and Mt. Nanhu need permits too.
   - q: What's nearby if I want to extend the trip?
@@ -94,7 +94,7 @@ With a car you can do all three in a day. The park suggests Xiangde Temple first
 
 ## When to go
 
-Weekends between 9am and 5pm are the park's busiest stretch, so go on a weekday if you can. The park's advice for Tianxiang is to go up early and come down early.
+Weekends and public holidays are busier, so go on a weekday if you can. The park's advice for Tianxiang is to go up early and come down early.
 
 Don't plan an evening in the gorge unless you sleep there, because the road is shut from 6:30pm to 6:30am. The hotel Silks Place Taroko at Tianxiang has been taking guests again since January 2025.
 

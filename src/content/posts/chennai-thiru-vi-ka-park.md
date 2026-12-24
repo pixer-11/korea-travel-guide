@@ -40,44 +40,25 @@ place:
 tags:
   - chennai
   - park
-quickAnswer: >-
-  Thiru Vi Ka Park in Shenoy Nagar, Chennai, is a fenced neighbourhood park open
-  only during two windows: 5–9am and 5–9pm daily. Go in the early slot for a
-  calm walk on the track before the morning crowd builds; evenings get busy with
-  families and joggers. There's no entry fee to check, but confirm current
-  opening times before you head out.
+quickAnswer: 'Thiru Vi Ka Park in Shenoy Nagar, Chennai, is a fenced neighbourhood park open only during two windows: 5–9am and 5–9pm daily. Go in the early slot for a calm walk on the track before the morning crowd builds; evenings get busy with families and joggers. Shenoy Nagar metro station, on the Green Line, is inside the park itself.'
 faq:
   - q: What are the opening hours of Thiru Vi Ka Park?
-    a: >-
-      It opens twice daily, every day: 5:00–9:00 AM and 5:00–9:00 PM. It's
-      closed outside these two windows, including the whole midday and
-      late-night period.
+    a: 'It opens twice daily, every day: 5:00–9:00 AM and 5:00–9:00 PM. It''s closed outside these two windows, including the whole midday and late-night period.'
   - q: Is there an entry fee?
-    a: >-
-      Most neighbourhood parks of this type in Chennai are free or charge a
-      token nominal fee, but this isn't officially confirmed here, so check the
-      signboard at the gate when you arrive.
+    a: City corporation parks in Chennai are normally free to walk into. The board at the gate shows the rules and any charge for the courts.
   - q: How do I get to Thiru Vi Ka Park?
-    a: >-
-      It's in Shenoy Nagar, Chennai; the nearest Chennai Metro stop is Shenoy
-      Nagar station on the Blue Line, a short auto or taxi ride from the park
-      gate.
+    a: Take the Chennai Metro Green Line to Shenoy Nagar. The station stands inside the park grounds, and the park gate is round the back of the station building.
   - q: When is the best time to visit?
-    a: >-
-      Early morning, right after the 5am opening, is calmest and coolest for
-      walking the track. Evenings after 5pm get busier with families and
-      after-work crowds.
+    a: Early morning, right after the 5am opening, is calmest and coolest for walking the track. Evenings after 5pm get busier with families and after-work crowds.
   - q: How long should I spend here?
-    a: >-
-      45 minutes to an hour covers a full walk around the track and time to sit
-      by the pond area.
+    a: 45 minutes to an hour covers a full walk around the track and a sit-down in the covered reading area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2026-12-24'
 ---
 ## What this park actually is
 
-Thiru Vi Ka Park sits on Thiru Vi Ka Park Road in Shenoy Nagar, a residential pocket of central Chennai. It's a walled, gated green space built around a walking track, not a garden of monuments or ruins. Locals use it as a fitness loop: joggers, walkers, and older residents doing morning stretches on the grass verges. The pond and landscaped beds inside make it a step up from a bare municipal ground, which is why it holds a strong 4.5 rating across over 2,000 reviews.
+Thiru Vi Ka Park sits on Thiru Vi Ka Park Road in Shenoy Nagar, a residential pocket of central Chennai. It's a walled, gated green space built around a walking track, not a garden of monuments or ruins. Locals use it as a fitness loop: joggers, walkers, and older residents doing morning stretches on the grass verges. It closed in 2011 while the metro was built underneath and only reopened in April 2023. Along with the track it now has a skating rink, a basketball court, cricket nets, outdoor gyms and a covered reading area. More than 2,000 reviewers rate it 4.5 on average.
 
 ## The two-window schedule
 
@@ -100,8 +81,8 @@ There's a single main paved track ringing the park, wide enough for two-way walk
 
 - Wear closed shoes; the track surface can be uneven in patches.
 - Carry water, especially for the evening slot when humidity is higher.
-- Entry is typically free for a park like this, but there's no official confirmation here, so treat it as unconfirmed and check a signboard at the gate.
+- City corporation parks are normally free to walk into. Check the board at the gate for any charge to use the courts.
 - Skip bringing outside food onto the lawns if you see posted restrictions; check the gate noticeboard on arrival.
 - Photography is fine for personal use; this isn't a spot with restricted zones.
 
-Getting there is straightforward by autorickshaw or taxi to Shenoy Nagar; the park address (No 13, Thuru Vi Ka Park Road) is well known to local drivers. Shenoy Nagar Metro station, on the Chennai Metro Blue Line, is the nearest rail link, putting you within a short auto ride of the gate. Pair a morning visit here with a walk through the surrounding residential streets afterward, a low-key way to see how the neighbourhood actually runs its day.
+Getting there is straightforward by autorickshaw or taxi to Shenoy Nagar; the park address (No 13, Thuru Vi Ka Park Road) is well known to local drivers. The metro is easier still: Shenoy Nagar station, on the Green Line, stands inside the park, and the gate is round the back of it. Pair a morning visit here with a walk through the surrounding residential streets afterward, a low-key way to see how the neighbourhood actually runs its day.

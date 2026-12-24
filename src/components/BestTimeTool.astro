@@ -21,7 +21,7 @@ import { heroOf, TOOL_OG } from '../lib/toolOgPhoto.mjs';
 import { useTranslations, localizePath, klookLocale, type Lang } from '../i18n/utils';
 import { localizePlace } from '../i18n/places';
 import { resolveBusyness, quietDayGroups, perDayBusyness, dayGroupKind, dayGroupText, DAY_NAMES } from '../lib/busyness.mjs';
-import { formatHour, formatHourRanges } from '../lib/hours.mjs';
+import { formatHour, formatHourRanges, openHourSetsByDay } from '../lib/hours.mjs';
 import { parseWeek } from '../lib/open-now.mjs';
 import { venueTimeZone } from '../lib/venue-tz.mjs';
 import { cardHeading } from '../lib/placeLabel.mjs';
@@ -90,25 +90,27 @@ const index = posts
     const rb = resolveBusyness(place.busyness);
     // A card has room for one claim, so the words show the biggest group of days
     // that agree — and say which days those are unless it is the whole week.
-    const groups = quietDayGroups(place.busyness, place.openingHours);
-    const g = groups?.[0];
-    const wq = groups ? (g?.quiet ?? []) : (rb.weekdayQuiet.length ? rb.weekdayQuiet : rb.weekendQuiet);
-    const web = groups ? (g?.busy ?? []) : rb.weekendBusy;
+    const perDay = perDayBusyness(place.busyness, place.openingHours);
+    const g = quietDayGroups(place.busyness, place.openingHours)[0];
+    const wq = g?.quiet ?? [];
+    const web = g ? g.busy : rb.weekendBusy;
     const dayLabel = g && dayGroupKind(g.days).kind !== 'daily' ? dayGroupText(g.days, t) : '';
     const withDays = (s: string | null) => (s && dayLabel ? `${dayLabel} ${s}` : s);
     // The bar, per day of the week. The script picks the day the reader is
     // looking at (today in the venue's own time zone, or the weekday/weekend
-    // they chose); the server renders the words' group as the default.
-    const perDay = perDayBusyness(place.busyness, place.openingHours);
+    // they chose); the server renders a day of the words' group as the default.
+    // A seventeenth letter, 'n', marks a day without a closing time: the plan
+    // sends nobody to a park at 9pm because it is empty then (quietToCome).
+    const open = perDay && openHourSetsByDay(place.openingHours);
     const week = place.hoursOmitted ? null : parseWeek(place.openingHours);
     const dayPatterns = DAY_NAMES.map((dn, di) => {
       const d = perDay?.get(dn) ?? (di >= 5 ? { quiet: rb.weekendQuiet, busy: rb.weekendBusy } : { quiet: rb.weekdayQuiet, busy: rb.weekdayBusy });
       const q = new Set(d.quiet), b = new Set(d.busy);
-      return HOURS.map((h): Cell => (!openHour(week, di, h) ? 'x' : b.has(h) ? 'b' : q.has(h) ? 'q' : 'm')).join('');
+      return HOURS.map((h): Cell => (!openHour(week, di, h) ? 'x' : b.has(h) ? 'b' : q.has(h) ? 'q' : 'm')).join('')
+        + ((open?.get(dn)?.size ?? 24) < 24 ? '' : 'n');
     });
     const uniq = [...new Set(dayPatterns)];
-    const quiet = new Set(wq), busy = new Set(web);
-    const defaultCells = HOURS.map((h) => (busy.has(h) ? 'b' : quiet.has(h) ? 'q' : 'm'));
+    const defaultCells = [...dayPatterns[g ? DAY_NAMES.indexOf(g.days[0]) : 5]].slice(0, HOURS.length);
     return {
       s: slug,
       u: postHref(slug, lang, i18nTitles), // English when this language has no translation yet
@@ -767,10 +769,11 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
     const num = (tpl: string, n: number) => tpl.replace(/0/, String(n));
     const H = (h: number) => S.hours[h] as string;
     const PAGE = Number(root.dataset.page) || 24;
-    type Card = { el: HTMLElement; tz: string; pats: string[]; days: string; rating: number; order: number; status: string; hour: number; day: number; nh: boolean };
+    const HOUR_CELLS = 16; // 7am … 10pm, one letter each
+    type Card = { el: HTMLElement; tz: string; pats: string[]; days: string; rating: number; order: number; status: string; hour: number; day: number; nh: boolean; unlit: boolean };
     const cards: Card[] = [...root.querySelectorAll<HTMLElement>('.bt-card')].map((el, i) => ({
       el, tz: el.dataset.tz || '', pats: (el.dataset.p || '').split('|'), days: el.dataset.d || '0000000',
-      rating: Number(el.dataset.rating) || 0, order: i, status: 'o', hour: -1, day: 0, nh: el.dataset.nh === '1',
+      rating: Number(el.dataset.rating) || 0, order: i, status: 'o', hour: -1, day: 0, nh: el.dataset.nh === '1', unlit: false,
     }));
     const WEEK = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
     const clock = (tz: string) => {
@@ -789,6 +792,10 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
     // End of the quiet run that contains `h` (exclusive hour).
     const quietEnd = (pat: string, h: number) => { let e = h; while (e <= 22 && pat[e - 7] === 'q') e++; return e; };
     const CLS: Record<string, string> = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' };
+    // The seventeenth letter: no closing time that day, so a quiet late evening
+    // is a dark, empty park and not a tip (lib/busyness.mjs quietToCome).
+    const lateNight = (pat: string, h: number) => pat[HOUR_CELLS] === 'n' && h >= 20;
+    const sure = (c: Card) => !c.nh && !c.unlit;
     // A guide's title is "Place: what to know (4.5★)"; small spaces want the place.
     const shortName = (c: Card) => (c.el.querySelector('h3')!.textContent || '').split(/\s*[:：(（]/)[0].trim();
 
@@ -798,6 +805,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
         else { c.day = st.day; c.hour = st.hour; }
         const pat = pattern(c, c.day);
         c.status = cellAt(pat, c.hour);
+        c.unlit = c.status === 'q' && lateNight(pat, c.hour);
         // Bar: that day's cells, the hour being looked at outlined.
         const cells = c.el.querySelectorAll<HTMLElement>('.bt-bar i');
         cells.forEach((cell, i) => {
@@ -810,7 +818,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
         const p = c.el.querySelector<HTMLElement>('[data-status]')!;
         p.textContent = `${label} · ${when}`;
         p.className = `bt-status st-${c.status}`;
-        c.el.classList.toggle('is-quiet', c.status === 'q' && !c.nh);
+        c.el.classList.toggle('is-quiet', c.status === 'q' && sure(c));
       }
     }
 
@@ -819,9 +827,10 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
       return (!st.cat || d.cat === st.cat) && (!st.country || d.c === st.country) && (!st.region || d.r === st.region) && (!st.q || (d.q || '').includes(st.q));
     };
     const RANK: Record<string, number> = { q: 0, m: 1, b: 2, o: 3, x: 4 };
-    // A quiet hour we cannot place inside opening hours ranks just below the
-    // confirmed ones, never at the top of "quietest now".
-    const rankOf = (c: Card) => RANK[c.status] + (c.nh && c.status === 'q' ? 0.5 : 0);
+    // A quiet hour we cannot place inside opening hours, or one that is only
+    // quiet because it is night, ranks just below the others, never at the top
+    // of "quietest now".
+    const rankOf = (c: Card) => RANK[c.status] + (c.status === 'q' && !sure(c) ? 0.5 : 0);
 
     function render() {
       const vis = cards.filter(matches);
@@ -853,11 +862,12 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
         const holdsFocus = document.activeElement instanceof Node && c.el.contains(document.activeElement);
         c.el.classList.toggle('is-more', i != null && i >= st.shown && !holdsFocus);
       }
-      // Same rule as widget(): a place whose hours we cannot confirm is not
-      // counted as quiet, normal or busy — the legend said "Quiet 47" over a
-      // widget that said "Quiet right now: 46" (live check, 11-03).
+      // Same rule as widget(): a place whose hours we cannot confirm, or a park
+      // that is empty because it is 10pm, is not counted as quiet, normal or
+      // busy — the legend said "Quiet 47" over a widget that said "Quiet right
+      // now: 46" (live check, 11-03).
       const n = { q: 0, m: 0, b: 0 } as Record<string, number>;
-      for (const c of vis) if (c.status in n && !c.nh) n[c.status]++;
+      for (const c of vis) if (c.status in n && sure(c)) n[c.status]++;
       root.querySelector('[data-n-q]')!.textContent = String(n.q);
       root.querySelector('[data-n-m]')!.textContent = String(n.m);
       root.querySelector('[data-n-b]')!.textContent = String(n.b);
@@ -900,7 +910,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
     }
 
     function widget(sorted: Card[]) {
-      const quiet = sorted.filter((c) => c.status === 'q' && !c.nh).sort((a, b) => b.rating - a.rating);
+      const quiet = sorted.filter((c) => c.status === 'q' && sure(c)).sort((a, b) => b.rating - a.rating);
       const pick = st.mode === 'pick';
       const when = `${S.days[st.day]} ${H(st.hour)}`;
       root.querySelector('[data-w-kicker]')!.textContent = pick ? S.wPick.replace('{when}', when) : S.wNow;
@@ -1092,7 +1102,7 @@ const cellCls = { q: 'quiet', b: 'busy', m: 'mid', x: 'closed' } as const;
       // per place, never earlier than the place's own quiet start.
       const items = plan.map((s) => bySlug.get(s)).filter(Boolean).map((c) => {
         const pat = pattern(c!, day);
-        const first = [...pat].findIndex((x) => x === 'q');
+        const first = [...pat].findIndex((x, i) => x === 'q' && !lateNight(pat, i + 7));
         return { c: c!, pat, start: first < 0 ? null : first + 7 };
       });
       items.sort((a, b) => (a.start ?? 99) - (b.start ?? 99));

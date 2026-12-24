@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: dubai-anuv-jain-dastakhat-world-tour
-srcHash: 'c2748cda8b3c'
+srcHash: '583f3389c4ab'
 title: Anuv Jain“Dastakhat”世界巡演迪拜站：日期、门票与场馆
 description: Anuv Jain“Dastakhat”世界巡演迪拜站的演出日期为2026年11月20日，地点是迪拜世博城的迪拜千禧圆形剧场。
-quickAnswer: Anuv Jain“Dastakhat”世界巡演迪拜站的日程为2026年11月20日，地点在迪拜世博城（Expo City Dubai）内的迪拜千禧圆形剧场（Dubai Millennium Amphitheatre）。场馆为露天设计，迪拜地铁红线的世博2020站（Expo 2020）直达园区。票档和票价均由巡演票务方制定，本页没有列出。
+quickAnswer: Anuv Jain“Dastakhat”世界巡演迪拜站的日程为2026年11月20日，地点在迪拜世博城（Expo City Dubai）内的迪拜千禧圆形剧场（Dubai Millennium Amphitheatre）。场馆为露天设计，迪拜地铁红线的世博2020站（Expo 2020）直达园区。票档和票价均由巡演票务方制定。
 faq:
   - q: Anuv Jain的Dastakhat世界巡演迪拜站在什么时间、什么地点？
     a: 迪拜站的演出日期为2026年11月20日，地点是迪拜世博城的迪拜千禧圆形剧场，位于迪拜南城（Dubai South）片区。

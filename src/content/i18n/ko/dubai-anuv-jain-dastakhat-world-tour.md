@@ -1,10 +1,10 @@
 ---
 lang: ko
 slug: dubai-anuv-jain-dastakhat-world-tour
-srcHash: 'c2748cda8b3c'
+srcHash: '583f3389c4ab'
 title: '아누브 자인 다스타카트 월드 투어 두바이 공연: 일정, 티켓, 공연장 안내'
 description: 아누브 자인(Anuv Jain)의 다스타카트 월드 투어 두바이 공연은 2026년 11월 20일 일정이었습니다. 장소는 엑스포 시티 두바이의 두바이 밀레니엄 원형극장이었습니다.
-quickAnswer: 아누브 자인(Anuv Jain)의 다스타카트 월드 투어(Dastakhat World Tour) 두바이 공연 일정은 2026년 11월 20일이었습니다. 장소는 엑스포 시티 두바이(Expo City Dubai)에 있는 두바이 밀레니엄 원형극장(Dubai Millennium Amphitheatre)이었습니다. 지붕이 없는 야외 공연장이며, 두바이 메트로 레드 라인의 Expo 2020역에서 곧바로 이어집니다. 좌석 등급과 가격은 투어 공식 티켓 판매처가 정하는 부분이라 이 페이지에는 싣지 않았습니다.
+quickAnswer: 아누브 자인(Anuv Jain)의 다스타카트 월드 투어(Dastakhat World Tour) 두바이 공연 일정은 2026년 11월 20일이었습니다. 장소는 엑스포 시티 두바이(Expo City Dubai)에 있는 두바이 밀레니엄 원형극장(Dubai Millennium Amphitheatre)이었습니다. 지붕이 없는 야외 공연장이며, 두바이 메트로 레드 라인의 Expo 2020역에서 곧바로 이어집니다. 좌석 등급과 가격은 투어 공식 티켓 판매처가 정합니다.
 faq:
   - q: 아누브 자인의 다스타카트 월드 투어 두바이 공연은 언제, 어디였나요?
     a: 두바이 공연 일정은 2026년 11월 20일이었습니다. 장소는 두바이 사우스(Dubai South) 지역 엑스포 시티 두바이 안에 있는 두바이 밀레니엄 원형극장이었습니다.

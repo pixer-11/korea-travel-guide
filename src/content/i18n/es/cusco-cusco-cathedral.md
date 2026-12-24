@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cusco-cusco-cathedral
-srcHash: '9caea87c076a'
+srcHash: 'a7b833760d85'
 title: 'Catedral del Cusco: guía de viaje (4.6★)'
 description: En el lado noreste de la Plaza de Armas, en pleno centro del Cusco, se alza la catedral. Con una valoración de 4.6★ (2,214 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: La Catedral del Cusco ocupa el lado noreste de la Plaza de Armas, en el centro de la ciudad. Se levantó entre los siglos XVI y XVII y alberga una enorme colección de pintura colonial. Por ahora, Google solo indica dos breves franjas matinales, de 6 a 7 y de 8 a 9 de la mañana, que parecen corresponder a los horarios de misa. Antes de ir, conviene consultar el horario oficial de visitas turísticas.
+quickAnswer: La Catedral del Cusco ocupa el lado noreste de la Plaza de Armas, en el centro de la ciudad. Se levantó entre los siglos XVI y XVII y alberga una enorme colección de pintura colonial. A primera hora hay misa. Las visitas turísticas empiezan todos los días a las 10am y terminan entre las 5pm y las 6pm, con boleto y entrada por la iglesia del Triunfo, a la derecha.
 faq:
   - q: ¿Dónde se encuentra exactamente la Catedral del Cusco?
     a: En el lado noreste de la Plaza de Armas, en el centro del Cusco, en lo alto de una escalinata. A su derecha está la Iglesia del Triunfo y a su izquierda, la Iglesia de la Sagrada Familia. Se llega a pie desde cualquier punto del centro histórico.
   - q: ¿Cuál es el horario de apertura?
-    a: Por ahora, Google indica dos breves franjas diarias, de 6:00 a 7:00 y de 8:00 a 9:00, que parecen corresponder a las misas. Las visitas turísticas pueden tener un horario distinto, que cambia a lo largo del año y en días festivos. Antes de ir, consulte la información oficial del arzobispado o pregunte en la entrada.
+    a: Hasta las 10am la catedral abre solo para la misa. Las visitas turísticas empiezan a las 10am (algunas guías indican las 10:30am) y terminan entre las 5pm y las 6pm, todos los días. Los domingos y las fiestas religiosas pueden empezar más tarde, así que lo más seguro es ir una mañana entre semana.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Con una hora aproximadamente se ven los principales cuadros, el Señor de los Temblores y la sillería del coro. Si desea recorrer con detenimiento las dos iglesias laterales, reserve más tiempo.
   - q: ¿Se pueden hacer fotos en el interior?
@@ -34,7 +34,7 @@ Por dentro, los tres espacios se comunican entre sí y se puede pasar de uno a o
 
 Es el cuadro que todos vienen a buscar. En la catedral cuelga una Última Cena de Marcos Zapata, pintor quechua de la Escuela Cusqueña que vivió en el siglo XVIII. En la bandeja colocada ante Cristo aparece un cuy asado, el mismo que todavía se sirve en las fiestas de toda la región andina. Si se fija bien, descubrirá también frutas andinas y chicha junto al pan y el vino de siempre.
 
-La Escuela Cusqueña es la principal razón por la que la reseña editorial pone el acento en la pintura colonial. Los lienzos que cubren estos muros son obra de artistas indígenas y mestizos formados en las técnicas europeas, que incorporaron detalles en pan de oro y plantas, animales y rostros de la tierra. No deje de buscar:
+La mayoría de los lienzos que cubren estos muros pertenecen a la Escuela Cusqueña. Son obra de artistas indígenas y mestizos formados en las técnicas europeas, que incorporaron detalles en pan de oro y plantas, animales y rostros de la tierra. No deje de buscar:
 
 - La Última Cena de Zapata, con su cuy
 - Las Vírgenes de mantos triangulares en forma de montaña, imagen que suele asociarse con la Pachamama
@@ -49,17 +49,17 @@ Cada Lunes Santo, en la semana anterior a la Pascua, el crucifijo sale en una de
 
 En lo alto de la torre norte se halla la campana María Angola, fundida en el siglo XVII y una de las mayores de Sudamérica. Suena en las grandes festividades religiosas.
 
-## Cómo organizar la visita según los horarios de misa
+## Cuándo pueden entrar los visitantes
 
-El horario resulta poco habitual. Según Google, la catedral abre a diario en dos breves franjas: de 6:00 a 7:00 y de 8:00 a 9:00. Todo indica que se trata de misas matinales y no de un horario pensado para turistas. Quien entre en esas horas asistirá a un acto de culto, no a la visita de un museo.
+La catedral funciona con dos horarios. Hasta las 10am, las puertas de la plaza se abren para la misa y no para las visitas. La visita con boleto empieza a las 10am (algunas guías indican las 10:30am) y termina entre las 5pm y las 6pm, todos los días de la semana.
 
-En el Cusco, los horarios de visita turística de las iglesias varían a lo largo del año y en torno a las fiestas religiosas. Antes de planificar el día, consulte la información oficial del arzobispado o pregunte en la puerta que da a la plaza. No confíe en que, por presentarse a media tarde, vaya a encontrarla abierta.
+Las aplicaciones de mapas suelen mostrar solo las horas de misa, de 6am a 7am y de 8am a 9am, y por eso parece que el resto del día está cerrada. No es así. Los domingos y las fiestas religiosas, eso sí, pueden empezar más tarde, de modo que conviene ir entre semana. La primera hora y media es la más tranquila y la que tiene mejor luz en el interior.
 
-La entrada para visitantes suele venderse por separado del boleto turístico general de la ciudad, y el boleto del circuito religioso del Cusco ha incluido la catedral junto con otros templos como San Blas. Los precios vigentes figuran en la entrada y en la web oficial. Para contemplar los cuadros con calma se necesita alrededor de una hora, y algo más si quiere recorrer las tres iglesias.
+El boleto se compra en la iglesia del Triunfo, a la derecha de la catedral. Desde allí la visita atraviesa la nave principal y sale por la Sagrada Familia, a la izquierda. El boleto turístico general de la ciudad no la incluye. Sí lo hace el boleto del circuito religioso, que se vende aparte y cubre también el Museo de Arte Religioso y la iglesia de San Cristóbal. Para contemplar los cuadros con calma se necesita alrededor de una hora, y algo más si quiere recorrer las tres iglesias.
 
 ## Entrar durante la misa
 
-Quien acuda a la misa de las 6 o de las 8 entra en una iglesia en pleno uso, y eso exige otro comportamiento. Tenga en cuenta lo siguiente:
+Quien entre antes de las 10am lo hace en una iglesia en pleno uso, y eso exige otro comportamiento. Tenga en cuenta lo siguiente:
 
 - Entre en silencio por la puerta abierta y siéntese en uno de los últimos bancos o quédese de pie a un lado.
 - Descúbrase la cabeza. Lleve los hombros cubiertos y evite los pantalones cortos; a esa hora, además, la piedra está fría.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: dubai-anuv-jain-dastakhat-world-tour
-srcHash: 'c2748cda8b3c'
+srcHash: '583f3389c4ab'
 title: 'Anuv Jain: Dastakhat World Tour en Dubái: fechas, entradas y recinto'
 description: El Dastakhat World Tour de Anuv Jain se anunció en Dubái para el 20 de noviembre de 2026, en el Dubai Millennium Amphitheatre de Expo City Dubai.
-quickAnswer: El Dastakhat World Tour de Anuv Jain se anunció en Dubái para el 20 de noviembre de 2026, en el Dubai Millennium Amphitheatre de Expo City Dubai. Era un recinto al aire libre, y la estación Expo 2020 de la Línea Roja (Red Line) del metro de Dubái daba servicio directo al lugar. Las categorías y los precios de las entradas los fijaba la ticketera oficial de la gira, por lo que no figuran en esta página.
+quickAnswer: El Dastakhat World Tour de Anuv Jain se anunció en Dubái para el 20 de noviembre de 2026, en el Dubai Millennium Amphitheatre de Expo City Dubai. Era un recinto al aire libre, y la estación Expo 2020 de la Línea Roja (Red Line) del metro de Dubái daba servicio directo al lugar. Las categorías y los precios de las entradas los fijaba la ticketera oficial de la gira.
 faq:
   - q: ¿Cuándo y dónde era el concierto del Dastakhat World Tour de Anuv Jain en Dubái?
     a: La fecha anunciada para Dubái era el 20 de noviembre de 2026, en el Dubai Millennium Amphitheatre de Expo City Dubai, en la zona de Dubai South.

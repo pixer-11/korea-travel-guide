@@ -34,20 +34,14 @@ place:
 tags:
   - gyeongju
   - trendy cafe
-quickAnswer: >-
-  Cafe Arae Heon is a hanok-style café on Bobul-ro near Bulguksa Temple in
-  Gyeongju, known for large hanok windows framing garden and mountain views,
-  traditional-style pastries, and a serene, photogenic atmosphere reflected in a
-  4.9 rating from over 1,400 reviews. Plan 1–1.5 hours, ideally on a weekday
-  morning or right after opening, and pair the visit with Bulguksa or Seokguram
-  Grotto since both are minutes away.
+quickAnswer: Cafe Arae Heon is a hanok-style café on Bobul-ro near Bulguksa Temple in Gyeongju, known for large hanok windows framing garden and mountain views, traditional-style pastries, and a serene, photogenic atmosphere reflected in a 4.9 rating from over 1,400 reviews. Plan 1–1.5 hours, ideally right at opening, 11am, on a weekday (it's closed on Wednesday), and pair the visit with Bulguksa or Seokguram Grotto since both are minutes away.
 faq:
   - q: How do I get to Cafe Arae Heon without a car?
     a: Take a bus or taxi toward the Bulguksa Temple area from downtown Gyeongju or the bus terminal; the café is a short distance from Bulguksa on Bobul-ro. Confirm current bus routes locally, as Gyeongju has no subway and bus numbers can change.
   - q: How long should I plan to spend there?
     a: Budget 45 minutes to 1.5 hours, more if you arrive during a busy period and need to wait for a table, since the window seats are the main appeal and worth lingering over.
   - q: What's the best time of day to visit?
-    a: Late morning on a weekday or the mid-afternoon lull (around 2–4pm) tends to be calmest; weekends during cherry blossom season (April) and fall foliage season (October–November) are the busiest.
+    a: Right at opening, 11am, on a weekday; the café is closed on Wednesday. Cafés in Korea fill up after lunch, and weekends during cherry blossom season (April) and fall foliage season (October–November) are the busiest.
   - q: Can I combine it with other Gyeongju sights?
     a: Yes, it's close to Bulguksa Temple and the road up to Seokguram Grotto, both UNESCO World Heritage Sites, making it an easy add-on to a temple-focused half-day itinerary.
   - q: Do I need to book ahead or bring cash?
@@ -55,7 +49,7 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-12-05'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -80,13 +74,13 @@ Portions and exact pricing shift with the season, so treat any menu board as the
 
 ## When to go
 
-Late morning on a weekday, after the initial breakfast rush but before lunch, tends to offer the calmest combination of good light and manageable crowds. Spring (April–May), and autumn (October–November) are Gyeongju's peak travel seasons thanks to cherry blossoms and fall foliage respectively, which means the café, like the temples nearby, gets noticeably busier on weekends during those windows.
+The café opens at 11am, so the calmest time is the first hour on a weekday, before people finish lunch and come for coffee. Spring (April–May) and autumn (October–November) are Gyeongju's peak travel seasons thanks to cherry blossoms and fall foliage respectively, which means the café, like the temples nearby, gets noticeably busier on weekends during those windows.
 
 Winter mornings are quieter and the bare-tree, low-light aesthetic still suits the hanok's window views, while summer afternoons can be hot and crowded given the site's popularity as a photo stop.
 
 ## How to visit like a local
 
-Given the volume of reviews and the café's reputation, expect a wait at peak hours, Koreans visiting popular hanok cafés typically add their name to a waitlist (often via a tablet or QR-code system at the entrance) and use the time to walk the nearby temple grounds rather than stand in line. Arriving right at opening or in the mid-afternoon lull (roughly 2–4pm, after lunch crowds fade and before the evening rush) is the most reliable way to get a window seat without a long wait.
+Given the volume of reviews and the café's reputation, expect a wait at peak hours, Koreans visiting popular hanok cafés typically add their name to a waitlist (often via a tablet or QR-code system at the entrance) and use the time to walk the nearby temple grounds rather than stand in line. Arriving right at opening, 11am, is the most reliable way to get a window seat without a long wait.
 
 Payment in Korea is overwhelmingly by card or mobile pay (Naver Pay, Kakao Pay) even at small cafés, so don't feel you need to carry cash specifically for this stop, tipping isn't expected anywhere in South Korea, including cafés. If you want to sound like you've done your homework, refer to the place by its full name, "Arae Heon" (아래헌), when asking staff or a taxi driver for directions, since "café" alone won't distinguish it from the dozens of others in the Bulguksa area.
 

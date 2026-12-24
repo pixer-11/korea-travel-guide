@@ -19,40 +19,34 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Cusco-Cathedral.jpg"
 place:
-  id: "ChIJl9eabXPWbZERaUOxoJ0PlfU"
-  name: "Cusco Cathedral"
-  address: "F2MC+85M, Cusco 08002, Peru"
+  id: ChIJl9eabXPWbZERaUOxoJ0PlfU
+  name: Cusco Cathedral
+  address: F2MC+85M, Cusco 08002, Peru
   rating: 4.6
   userRatingsTotal: 2214
-  googleMapsUrl: "https://maps.google.com/?cid=17696067480502485865&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=17696067480502485865&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -13.5161895
   lng: -71.9778728
-  openingHours:
-    - "Monday: 6:00 – 7:00 AM, 8:00 – 9:00 AM"
-    - "Tuesday: 6:00 – 7:00 AM, 8:00 – 9:00 AM"
-    - "Wednesday: 6:00 – 7:00 AM, 8:00 – 9:00 AM"
-    - "Thursday: 6:00 – 7:00 AM, 8:00 – 9:00 AM"
-    - "Friday: 6:00 – 7:00 AM, 8:00 – 9:00 AM"
-    - "Saturday: 6:00 – 7:00 AM, 8:00 – 9:00 AM"
-    - "Sunday: 6:00 – 7:00 AM, 8:00 – 9:00 AM"
+  hoursOmitted: Google lists only the morning Mass times; sightseeing visits run daily from 10am to 5-6pm
 tags:
   - "cusco"
   - "Cusco Cathedral"
-quickAnswer: "Cusco Cathedral stands on the northeast side of the Plaza de Armas in central Cusco. It was built in the 16th and 17th centuries and is full of colonial paintings. Google currently lists two short morning windows, 6–7am and 8–9am, which look like Mass times, so check the official schedule for tourist visiting arrangements before you go."
+quickAnswer: Cusco Cathedral stands on the northeast side of the Plaza de Armas in central Cusco. It was built in the 16th and 17th centuries and is full of colonial paintings. Early mornings are for Mass. Sightseeing visits start at 10am every day and end between 5pm and 6pm, by ticket, through the Triunfo church on the right.
 faq:
-  - q: "Where exactly is Cusco Cathedral?"
-    a: "It's on the northeast side of the Plaza de Armas in central Cusco, at the top of a flight of steps. The Iglesia del Triunfo is to its right and the Iglesia de la Sagrada Familia to its left. You can walk there from anywhere in the historic centre."
-  - q: "What are the opening hours?"
-    a: "Google currently lists two short windows every day, 6:00–7:00am and 8:00–9:00am, which look like Mass times. Visiting arrangements for tourists can be separate and change through the year and on holidays, so check the archdiocese's official information or ask at the entrance before you go."
-  - q: "How long should I spend inside?"
-    a: "About an hour covers the main paintings, the Señor de los Temblores and the choir stalls. Allow more if you want to see the two side churches properly."
-  - q: "Can I take photos inside?"
-    a: "No. Photography inside the cathedral has long been forbidden and staff enforce it. Take your pictures of the facade from the Plaza de Armas or the balconies around it."
-  - q: "What should I see nearby?"
-    a: "La Compañía de Jesús is across the plaza. The twelve-angled stone on Calle Hatun Rumiyoq and the San Blas neighbourhood are a short walk uphill, and Qorikancha is about ten minutes downhill on foot."
+  - q: Where exactly is Cusco Cathedral?
+    a: It's on the northeast side of the Plaza de Armas in central Cusco, at the top of a flight of steps. The Iglesia del Triunfo is to its right and the Iglesia de la Sagrada Familia to its left. You can walk there from anywhere in the historic centre.
+  - q: What are the opening hours?
+    a: Until 10am the cathedral is open for Mass only. Sightseeing starts at 10am (some listings say 10:30am) and ends between 5pm and 6pm, every day. Sundays and church holidays can start later, so a weekday morning is the safest choice.
+  - q: How long should I spend inside?
+    a: About an hour covers the main paintings, the Señor de los Temblores and the choir stalls. Allow more if you want to see the two side churches properly.
+  - q: Can I take photos inside?
+    a: No. Photography inside the cathedral has long been forbidden and staff enforce it. Take your pictures of the facade from the Plaza de Armas or the balconies around it.
+  - q: What should I see nearby?
+    a: La Compañía de Jesús is across the plaza. The twelve-angled stone on Calle Hatun Rumiyoq and the San Blas neighbourhood are a short walk uphill, and Qorikancha is about ten minutes downhill on foot.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Granite from the Inca city
 
@@ -70,7 +64,7 @@ Inside, the spaces open into one another, so you walk from one to the next witho
 
 This is the painting people come looking for. In the cathedral hangs a Last Supper by Marcos Zapata, an 18th-century Quechua painter of the Cusco School. On the platter in front of Christ is a roasted cuy, the guinea pig that is still a festive dish across the Andes. Look closely and you'll also find Andean fruits and chicha among the more familiar bread and wine.
 
-The Cusco School is the main reason the editorial summary stresses colonial paintings. Indigenous and mestizo artists trained in European techniques painted the canvases that cover the walls here. They added gold-leaf detail and local plants, animals and faces. Things to look for:
+Most of the canvases on these walls belong to the Cusco School. Indigenous and mestizo artists trained in European techniques painted them, adding gold-leaf detail and local plants, animals and faces. Things to look for:
 
 - Zapata's Last Supper and its cuy
 - Virgins in triangular, mountain-shaped robes, an image often linked to Pachamama
@@ -85,17 +79,17 @@ Every Holy Monday, the week before Easter, the crucifix is carried out through t
 
 High in the north tower hangs the María Angola bell, cast in the 17th century and among the largest bells in South America. You'll hear it on major feast days.
 
-## Timing your visit around the Mass windows
+## When visitors can go in
 
-The hours are unusual. Google currently shows the cathedral open in two short blocks every day: 6:00–7:00am and 8:00–9:00am. That pattern fits morning Masses rather than a tourist schedule. If you want to see the interior during these windows, you'd be arriving for worship, not a museum visit.
+The cathedral keeps two timetables. Until 10am the doors on the plaza are open for Mass, not for sightseeing. Ticketed visits start at 10am (some listings say 10:30am) and end between 5pm and 6pm, every day of the week.
 
-Visiting hours for tourists at Cusco's churches change through the year and around religious holidays. Check the archdiocese's official information or ask at the door on the plaza before planning your day around it. Don't rely on turning up mid-afternoon on the off chance.
+Map listings often carry only the Mass times, 6–7am and 8–9am, which makes the cathedral look shut for the rest of the day. It isn't. Sundays and church holidays can start later, though, so plan on a weekday. The first hour and a half is the calmest, and the light inside is at its best then.
 
-Admission for visitors is usually sold separately from the city's general tourist ticket, and Cusco's religious-circuit ticket has covered the cathedral along with churches such as San Blas. Current prices are posted at the entrance and on the official site. A proper look at the paintings takes about an hour. Add time if you want to see all three churches.
+You buy the ticket at the Triunfo church, to the right of the cathedral. The visit runs from there through the main church and out by the Sagrada Familia on the left. The city's general tourist ticket doesn't cover it. A separate religious-circuit ticket does, together with the Museum of Religious Art and the church of San Cristóbal. A proper look at the paintings takes about an hour. Add time if you want to see all three churches.
 
 ## Stepping in during Mass
 
-Going in during the 6am or 8am slot means walking into a working church, and the behaviour is different. Here's what to do:
+Go in before 10am and you're walking into a working church, where the behaviour is different. Here's what to do:
 
 - Come in quietly through the open door and take a pew towards the back, or stand at the side.
 - Take hats off. Cover your shoulders and skip shorts, which also helps with the cold stone at that hour.

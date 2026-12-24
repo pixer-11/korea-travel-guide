@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { resolveBusyness, hasBusynessConflict, perDayBusyness, quietDayGroups, busyDayGroups, dayGroupKind, dayGroupText } from './busyness.mjs';
+import { resolveBusyness, hasBusynessConflict, perDayBusyness, quietDayGroups, quietToCome, busyDayGroups, dayGroupKind, dayGroupText } from './busyness.mjs';
 
 // The real record that exposed this: Lyon's Café Joyeux, weekend quiet 9-16 and
 // weekend busy 11-18, overlapping at 11-16.
@@ -105,10 +105,39 @@ test('✅ 한산 묶음과 혼잡 묶음은 따로 센다 — 한 줄이 다른 
   assert.ok(busyDayGroups(b, MET).length >= 2, '혼잡은 날마다 다르므로 더 쪼개진다');
 });
 
-test('✅ 읽을 주간표가 없으면 판정하지 않는다 — 호출자가 기존 평일/주말을 쓴다', () => {
+test('✅ 읽을 주간표가 없으면 저장된 평일·주말이 그대로 묶음이다 — 반박할 것이 없다', () => {
   assert.equal(perDayBusyness({ weekdayQuiet: [9] }, undefined), null);
-  assert.equal(quietDayGroups({ weekdayQuiet: [9] }, []), null);
+  const g = quietDayGroups({ weekdayQuiet: [9], weekendQuiet: [8] }, []);
+  assert.deepEqual(g.map((x) => [dayGroupKind(x.days).kind, x.quiet]), [['weekdays', [9]], ['weekends', [8]]]);
+  assert.deepEqual(quietDayGroups({ weekendQuiet: [8] }, undefined).map((x) => dayGroupKind(x.days).kind), ['weekends'],
+    '잰 것이 없는 평일은 묶음이 되지 않는다');
+  assert.deepEqual(quietDayGroups(null, undefined), []);
   assert.equal(busyDayGroups(null, WEEK('9:00 AM – 5:00 PM')), null);
+});
+
+// A park is empty at 10pm because it is dark: true, and no advice. 31 guides told
+// readers to come then until 2026-12-24.
+test('🛑 문 닫는 시간이 없는 곳의 밤은 권하지 않는다 — 막대에는 남는다', () => {
+  const always = WEEK('Open 24 hours');
+  const b = { weekdayQuiet: [5, 7, 20, 21, 22], weekendQuiet: [21, 22] };
+  assert.deepEqual(quietDayGroups(b, always).map((x) => [dayGroupKind(x.days).kind, x.quiet]), [['weekdays', [7]]]);
+  assert.deepEqual(perDayBusyness(b, always).get('Saturday').quiet, [21, 22], '잰 것은 그대로다');
+  assert.deepEqual(perDayBusyness(b, always).get('Saturday').come, []);
+});
+
+test('🛑 영업시간을 모르면 문 닫는 시간도 모른다 — 낮만 권한다', () => {
+  assert.deepEqual(quietDayGroups({ weekdayQuiet: [7, 21, 22], weekendQuiet: [22] }, undefined).map((x) => x.quiet), [[7]]);
+});
+
+test('✅ 문 닫는 시간이 있으면 늦은 저녁도 권한다 — 야간개장, 손님 들기 전의 바', () => {
+  const bar = WEEK('6:00 PM – 2:00 AM');
+  assert.deepEqual(quietDayGroups({ weekdayQuiet: [20, 21], weekendQuiet: [20, 21] }, bar)[0].quiet, [20, 21]);
+  assert.deepEqual(quietToCome([5, 21], new Set([5, 21])), [5, 21]);
+});
+
+test('quietToCome — 경계는 6시와 20시', () => {
+  assert.deepEqual(quietToCome([5, 6, 19, 20], null), [6, 19]);
+  assert.deepEqual(quietToCome(undefined, null), []);
 });
 
 test('묶음 이름 — 실측 분포대로', () => {

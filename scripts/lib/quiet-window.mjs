@@ -34,17 +34,6 @@ export function hourRuns24(hours) {
   return spans.length > 1 ? `${spans.slice(0, -1).join(', ')} and ${spans.at(-1)}` : spans[0];
 }
 
-/** "weekdays 7:00-8:00 and 19:00-23:00 · weekends 9:00-11:00", or null. */
-export function quietWindowSummary(busyness) {
-  if (!busyness) return null;
-  const parts = [];
-  const wd = hourRuns24(busyness.weekdayQuiet);
-  const we = hourRuns24(busyness.weekendQuiet);
-  if (wd) parts.push(`weekdays ${wd}`);
-  if (we) parts.push(`weekends ${we}`);
-  return parts.length ? parts.join(' · ') : null;
-}
-
 // ── the days the quiet hours actually hold on ────────────────
 // "Weekends" is one bucket to BestTime and two different days to a venue.
 // Subhash Bose Park in Kochi is shut 9am-2pm on Saturday and opens at 11am on
@@ -70,18 +59,16 @@ export function dayGroupLabel(days) {
 }
 
 /**
- * quietWindowSummary, but each run labelled with the days it is true on.
- * Falls back to the stored weekday/weekend split when there is no readable
- * week to check against — there is nothing to contradict then.
+ * "weekdays 7:00-8:00 · weekends 9:00-11:00", or null: the quiet hours worth
+ * recommending, each run labelled with the days it is true on. Without a
+ * readable week these are the stored weekday/weekend halves.
  * At most two groups: a third is a schedule too fiddly for one sentence. The
  * groups are separated by "·", not a comma, so a label that lists days of its
  * own ("Mondays, Wednesdays and Fridays") still reads as one claim.
  */
 export function quietWindowSummaryWithinHours(busyness, openingHours) {
-  const groups = quietDayGroups(busyness, openingHours);
-  if (groups === null) return quietWindowSummary(busyness);
   const parts = [];
-  for (const g of groups) {
+  for (const g of quietDayGroups(busyness, openingHours)) {
     if (parts.length >= 2) break;
     const runs = hourRuns24(g.quiet);
     if (!runs) continue;

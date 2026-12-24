@@ -1403,7 +1403,7 @@ async function buildLivePost(target) {
   };
   // An hour stored as both quiet and busy is busy (src/lib/busyness resolveBusyness,
   // what the page's own crowd box shows): the Blanton's 5pm was in both lists.
-  const { resolveBusyness } = await import('../src/lib/busyness.mjs');
+  const { resolveBusyness, quietToCome } = await import('../src/lib/busyness.mjs');
   const bz = place.busyness && { ...place.busyness, ...resolveBusyness(place.busyness) };
   // BestTime reports foot traffic around the venue, which does not stop when the
   // doors do — a café that opens at 11 still has a quiet 7–9am on the pavement
@@ -1412,8 +1412,8 @@ async function buildLivePost(target) {
   const openHours = openHourSet(place.openingHours);
   const inOpen = (a) => (!openHours ? a : (a ?? []).filter((h) => openHours.has(((h % 24) + 24) % 24)));
   const crowdFacts = bz && {
-    quietestWeekday: span(inOpen(bz.weekdayQuiet)),
-    quietestWeekend: span(inOpen(bz.weekendQuiet)),
+    quietestWeekday: span(quietToCome(inOpen(bz.weekdayQuiet), openHours)),
+    quietestWeekend: span(quietToCome(inOpen(bz.weekendQuiet), openHours)),
     busiestWeekend: span(inOpen(bz.weekendBusy)),
   };
 
