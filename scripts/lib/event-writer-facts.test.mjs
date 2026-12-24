@@ -10,7 +10,7 @@ const src = readFileSync(new URL('../discover-events.mjs', import.meta.url), 'ut
 
 test('event facts carry venue, organiser, official site, ticket page and performer — only when present', () => {
   const block = src.slice(src.indexOf('const eventFacts = '), src.indexOf('guidance:', src.indexOf('const eventFacts = ')));
-  for (const k of ['venue: str(item.venue, 120)', 'organizer: str(item.organizer)', 'officialSite: officialPage(item.organizerUrl) ?? undefined', 'officialTicketPage: normalizeOffer({ url: item.ticketUrl })?.url', 'performer: str(item.performer)']) {
+  for (const k of ['venue: str(item.venue, 120)', 'organizer: str(item.organizer)', 'officialSite: officialPage(item.organizerUrl) ?? undefined', 'officialTicketPage: normalizeOffer({ url: item.ticketUrl })?.url', 'performer: str(item.performer)', 'gettingThere: str(item.gettingThere, 600)']) {
     assert.ok(block.includes(k), k);
   }
   assert.match(block, /kind === 'event' \?/, 'events only; hotspots unchanged');
@@ -26,6 +26,17 @@ test('event facts carry venue, organiser, official site, ticket page and perform
   assert.equal(officialPage('https://www.chinaopen.com/en/'), 'https://www.chinaopen.com/en/');
   // A purchase agent handed over as "the official ticket page" came back in the prose (ATEEZ Tokyo, 12-24).
   assert.equal(normalizeOffer({ url: 'https://www.japanconcerttickets.com/ateez' })?.url, undefined);
+});
+
+test('nobody asks the writer for the way there from memory', async () => {
+  const writer = readFileSync(new URL('./writer.mjs', import.meta.url), 'utf8');
+  assert.doesNotMatch(writer, /STABLE: the nearest subway station/);
+  assert.doesNotMatch(writer, /Prefer specifics \(station, exit/);
+  assert.match(writer, /When facts\.gettingThere is present/);
+  assert.match(writer, /NEVER from memory: an exit number, a compass direction/);
+  const { EVENT_GUIDANCE } = await import('./event-guidance.mjs');
+  assert.match(EVENT_GUIDANCE, /when facts\.gettingThere is given, the way there comes from it/);
+  assert.match(src, /verifyPrompt\(item, country, \{ directions: true \}\)/, 'discovery asks for it');
 });
 
 test('the guidance tells the writer to use them, and never a price — one copy, shared', async () => {

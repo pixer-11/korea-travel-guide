@@ -4,9 +4,31 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { applyVerdict, calledOff, parseVerdict, humanDate, verifyPrompt } from './event-verify.mjs';
+import { applyVerdict, calledOff, parseVerdict, humanDate, verifyPrompt, wayThere } from './event-verify.mjs';
 
 const V = (o) => ({ inClaimedCity: true, inClaimedCountry: true, sourceUrl: 'https://example.org/x', summary: 'The source summary of what, where and when.', ...o });
+
+// 211 of 554 venue guides sent readers wrong (2026-12-25): the way was written from memory.
+test('the way to the venue comes with the page it was read on, or not at all', () => {
+  const text = 'Take Line S1 to Sportforum. The arena is a five-minute walk from Exit A.';
+  const url = 'https://www.example-arena.com/visit';
+  assert.equal(wayThere({ text, url }), text);
+  assert.equal(wayThere({ text }), null, 'no page, no directions');
+  assert.equal(wayThere({ text, url: 'the arena site' }), null);
+  assert.equal(wayThere({ text: 'By metro.', url }), null);
+  assert.equal(wayThere(null), null);
+  assert.equal(wayThere('Take Line S1 to Sportforum.'), null);
+  assert.equal(wayThere({ text: `${text} The shuttle costs €4.`, url }), text, 'no prices in a guide');
+
+  const claim = { name: 'A show', city: 'Milan', startDate: '2027-01-16', endDate: '2027-01-16', venue: 'Arena' };
+  const same = V({ status: 'confirmed', startDate: '2027-01-16', endDate: '2027-01-16', venue: 'Arena' });
+  assert.equal(applyVerdict(claim, { ...same, gettingThere: { text, url } }, 'Italy').item.gettingThere, text);
+  assert.equal('gettingThere' in applyVerdict(claim, same, 'Italy').item, false);
+  assert.deepEqual(applyVerdict(claim, { ...same, gettingThere: { text, url } }, 'Italy').changed, [], 'not a correction');
+
+  assert.match(verifyPrompt(claim, 'Italy', { directions: true }), /"gettingThere":\{.*never from memory/);
+  assert.doesNotMatch(verifyPrompt(claim, 'Italy'), /gettingThere/, 'the re-check of dates does not ask');
+});
 
 test('held in another country is not written (Big Mountain: Pak Chong, Thailand, not Sisophon)', () => {
   const r = applyVerdict({ name: 'Big Mountain Music Village', city: 'Sisophon', startDate: '2026-12-12', endDate: '2026-12-13' },

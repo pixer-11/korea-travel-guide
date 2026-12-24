@@ -18,6 +18,8 @@
 // one the search cannot tie to a source is not written.
 import { objectInText } from './json-list.mjs';
 import { normalizeOffer } from '../../src/lib/eventOffers.mjs';
+import { moneyClaims } from './money-claim.mjs';
+import { splitSentences } from './invented-outcomes.mjs';
 
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 const isIso = (s) => ISO.test(String(s ?? '')) && !Number.isNaN(Date.parse(`${s}T00:00:00Z`));
@@ -32,7 +34,12 @@ const foldAny = (s) => String(s ?? '').normalize('NFKD').replace(/(?<=\p{Script=
 /** Two spellings of one hall. */
 export const sameVenue = (a, b) => foldAny(a) === foldAny(b);
 
-export function verifyPrompt(item, country) {
+/**
+ * @param {{ directions?: boolean }} [ask] also bring back how the venue's own page says to
+ *   get there. For guides about to be written: 211 of 554 sent readers wrong when the way
+ *   was written from memory (2026-12-25). No search of its own: only what the check has open.
+ */
+export function verifyPrompt(item, country, { directions = false } = {}) {
   const claim = {
     name: item.name, city: item.city, country,
     startDate: item.startDate ?? null, endDate: item.endDate ?? null,
@@ -50,9 +57,21 @@ export function verifyPrompt(item, country) {
     `- "unconfirmed": the event exists but no source states dates for this edition (e.g. next year's dates are not announced yet, only last year's are).\n` +
     `- "not_found": no source shows this event happening in this city around these dates (the act is not playing there, or it was a different city or year).\n` +
     `Respond with ONLY one JSON object, no prose, no code fence: ` +
-    `{"status":"confirmed|corrected|unconfirmed|not_found","startDate":"YYYY-MM-DD or null","endDate":"YYYY-MM-DD or null (last day; same as startDate if one day)","city":"the city it is held in, or null","country":"the country it is held in, or null","inClaimedCity":true if it is held in the claimed city (any spelling or language of the same city) else false,"inClaimedCountry":true or false,"venue":"the named venue as the source names it, or null","sourceUrl":"the page that states the dates, or null","ticketUrl":"the page where tickets for THIS edition are sold by the organiser, the venue or the ticket seller a source names as the official one, or null; never a resale site, a listing or a news article, and never a guess","calledOff":"the first day (YYYY-MM-DD, or YYYY-MM when only the month is stated) of the edition in this city that the organiser, the venue or the official ticket seller has called off altogether, or postponed without a new date; null when none of them says so, when only one night of several is off, or when it was another year's edition","repeats":true if it comes round more than once a year in this city, each time an event of its own (a weekly or monthly market, a club's home games), else false; one run of days or nights is one event,"summary":"1-2 factual sentences: what, where, when — using the source's facts","note":"one short line: what differed, or why unconfirmed"}. ` +
+    `{"status":"confirmed|corrected|unconfirmed|not_found","startDate":"YYYY-MM-DD or null","endDate":"YYYY-MM-DD or null (last day; same as startDate if one day)","city":"the city it is held in, or null","country":"the country it is held in, or null","inClaimedCity":true if it is held in the claimed city (any spelling or language of the same city) else false,"inClaimedCountry":true or false,"venue":"the named venue as the source names it, or null","sourceUrl":"the page that states the dates, or null","ticketUrl":"the page where tickets for THIS edition are sold by the organiser, the venue or the ticket seller a source names as the official one, or null; never a resale site, a listing or a news article, and never a guess","calledOff":"the first day (YYYY-MM-DD, or YYYY-MM when only the month is stated) of the edition in this city that the organiser, the venue or the official ticket seller has called off altogether, or postponed without a new date; null when none of them says so, when only one night of several is off, or when it was another year's edition","repeats":true if it comes round more than once a year in this city, each time an event of its own (a weekly or monthly market, a club's home games), else false; one run of days or nights is one event,${directions ? `"gettingThere":{"text":"how to reach the venue by public transport as the venue's own page or the transport operator's gives it: station, line, exit, minutes on foot, shuttle; at most 60 words, no fares","url":"that page"} or null; only when a page you already have in this check says it, never from memory and never with a search of its own,` : ''}"summary":"1-2 factual sentences: what, where, when — using the source's facts","note":"one short line: what differed, or why unconfirmed"}. ` +
     `For several dates (e.g. concerts on 18, 19 and 22 January) give the first as startDate and the last as endDate and list them in summary. A concert that sells out often gains an extra night weeks after the first announcement, before or after the original ones: look for added shows, and count them. Never guess a date.`
   );
+}
+
+/**
+ * The way to the venue as its own page gives it, or null. A page address has to come with
+ * it, and prices go: guides never carry one.
+ */
+export function wayThere(reply) {
+  const text = typeof reply?.text === 'string' ? reply.text.replace(/\s+/g, ' ').trim() : '';
+  if (text.length < 15 || !/^https?:\/\/\S+$/.test(String(reply.url ?? ''))) return null;
+  // "…from Exit A. The shuttle…": the splitter takes "A." for an initial, as in "J. Smith".
+  const kept = splitSentences(text.replace(/\b(Exit [A-Z]\d{0,2}\.) /g, '$1\n')).map((s) => s.trim()).filter((s) => !moneyClaims(s, { all: true }).length).join(' ').slice(0, 600);
+  return kept.length < 15 ? null : kept;
 }
 
 /** The verdict object in a reply (the first JSON object with a "status"), or null. */
@@ -126,6 +145,8 @@ export function applyVerdict(item, verdict, country) {
   }
   const venue = typeof verdict.venue === 'string' ? verdict.venue.trim() : '';
   if (venue && !sameVenue(venue, out.venue)) { changed.push(`venue "${out.venue || '—'}" → "${venue}"`); out.venue = venue; }
+  const way = wayThere(verdict.gettingThere);
+  if (way) out.gettingThere = way;
   // The search's own summary carried the wrong dates in every case above; once
   // anything changed, the source's summary replaces it.
   if (changed.length && typeof verdict.summary === 'string' && verdict.summary.trim().length > 20) out.summary = verdict.summary.trim();
