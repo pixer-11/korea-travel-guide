@@ -1220,8 +1220,10 @@ html[lang^='zh'] .cover-inner h1 {
   background: rgba(255, 253, 249, 0.08); border: 1px solid rgba(255, 253, 249, 0.12);
   border-radius: 14px; padding: clamp(0.9rem, 2vw, 1.3rem);
 }
-.crowd-panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.75rem; }
-.crowd-panel-head b { color: #fffdf9; font-size: 0.95rem; }
+/* The venue changes every week: a name that leaves no room for the note sends it
+   to the line below ("Santuario Itsukushima" pushed it past the edge at 360px). */
+.crowd-panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.1rem 1rem; margin-bottom: 0.75rem; }
+.crowd-panel-head b { color: #fffdf9; font-size: 0.95rem; min-width: 0; overflow-wrap: anywhere; }
 .crowd-panel-head span { font-size: 0.8125rem; color: #d5cebf; letter-spacing: 0.04em; white-space: nowrap; }
 /* The mock's palette: quiet sage low, normal terracotta mid, busy pale
    apricot tall — capsule bars; the height IS the crowd level, and the pale
