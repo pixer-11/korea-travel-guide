@@ -155,30 +155,31 @@
     "sunshine-coast-aussie-world",
     "panaji-goa-marathon",
     "paris-aespa-synk-compl-xity-tour",
-    "lorne-lorne-pier-to-pub-mountain-to-surf-running-events"
+    "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
+    "cardiff-the-cardiff-market"
   ],
-  "lastSentDay": "2026-12-24",
+  "lastSentDay": "2026-12-25",
   "material": {
-    "day": "2026-12-24",
-    "slug": "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
-    "title": "Lorne Pier to Pub / Mountain to Surf running events: Dates, Tickets & Venue (Lorne)",
+    "day": "2026-12-25",
+    "slug": "cardiff-the-cardiff-market",
+    "title": "The Cardiff Market: Travel Guide (4.5★)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2026-12-24-lorne-lorne-pier-to-pub-mountain-to-surf-running-events-1.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-24-lorne-lorne-pier-to-pub-mountain-to-surf-running-events-2.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-24-lorne-lorne-pier-to-pub-mountain-to-surf-running-events-3.jpg",
-      "https://wanderatlasguides.com/og/social/2026-12-24-lorne-lorne-pier-to-pub-mountain-to-surf-running-events-4.jpg"
+      "https://wanderatlasguides.com/og/social/2026-12-25-cardiff-the-cardiff-market-1.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-25-cardiff-the-cardiff-market-2.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-25-cardiff-the-cardiff-market-3.jpg",
+      "https://wanderatlasguides.com/og/social/2026-12-25-cardiff-the-cardiff-market-4.jpg"
     ],
-    "igCaption": "Lorne turns into one big race-day party every January — an 8km run from the mountains ending on the same beach where the famous Pier to Pub swimmers finish. Coffee queues, sunscreen, and a packed foreshore included.\n\n#Lorne #Australia #events #LorneMountainToSurf #GreatOceanRoad\n📷 Photo: Bob Tan / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Sheba_Also 43,000 photos / Wikimedia Commons (CC BY-SA 2.0) (edited)\n📷 Photo: Foursquare user content (Lorne Surf Life Saving Club) (edited)",
-    "thOption": "Swim, run, or both? Lots of Lorne families split duties — one swims the Pier to Pub, one runs the Mountain to Surf, kids watch at the finish line.",
-    "link": "https://wanderatlasguides.com/posts/lorne-lorne-pier-to-pub-mountain-to-surf-running-events/"
+    "igCaption": "Step under the 1891 iron-and-glass roof of Cardiff Market, where cockles, Welsh cakes and secondhand records all share the same two floors. Grab a hot Welsh cake off the griddle and watch the city shop around you.\n\n#TheCardiffMarket #Cardiff #UnitedKingdom #travelguide #CardiffMarket\n📷 Photo: Tiia Monto / Wikimedia Commons (CC BY-SA 4.0) (edited)\n📷 Photo: Daniel from Glasgow, United Kingdom / Wikimedia Commons (CC BY 2.0) (edited)\n📷 Photo: M J Richardson / Wikimedia Commons (CC BY-SA 2.0) (edited)",
+    "thOption": "Welsh cakes fresh off the griddle or a day-old bag from the shelf — which would you pick at Cardiff Market?",
+    "link": "https://wanderatlasguides.com/posts/cardiff-the-cardiff-market/"
   },
   "social": {
-    "thDay": "2026-12-24",
-    "thId": "18134806543873255",
-    "igDay": "2026-12-23",
-    "igId": "18662070676039505",
-    "thSlug": "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
-    "igSlug": "paris-aespa-synk-compl-xity-tour",
+    "thDay": "2026-12-25",
+    "thId": "18124475677788169",
+    "igDay": "2026-12-25",
+    "igId": "17915978154310124",
+    "thSlug": "cardiff-the-cardiff-market",
+    "igSlug": "cardiff-the-cardiff-market",
     "history": [
       {
         "day": "2026-10-10",
@@ -1480,7 +1481,25 @@
         "day": "2026-12-18",
         "slug": "santa-maria-de-punilla-cosquin-rock-2027",
         "thId": "18117645821201891",
-        "igId": "17933562036185629"
+        "igId": "17933562036185629",
+        "insights": {
+          "at": "2026-12-25",
+          "th": {
+            "views": 3,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "ig": {
+            "reach": 0,
+            "saved": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "views": 0
+          }
+        }
       },
       {
         "day": "2026-12-19",
@@ -1513,6 +1532,12 @@
         "day": "2026-12-24",
         "slug": "lorne-lorne-pier-to-pub-mountain-to-surf-running-events",
         "thId": "18134806543873255"
+      },
+      {
+        "day": "2026-12-25",
+        "slug": "cardiff-the-cardiff-market",
+        "thId": "18124475677788169",
+        "igId": "17915978154310124"
       }
     ]
   }
