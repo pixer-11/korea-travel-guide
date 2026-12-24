@@ -37,7 +37,7 @@ faq:
   - q: Where are tickets sold?
     a: World Table Tennis publishes ticket information on its event page, worldtabletennis.com/eventInfo?eventId=3615. That page is where any price is shown.
   - q: What level of tournament is a WTT Feeder?
-    a: It is the entry tier of the World Table Tennis series. It awards world ranking points, and it carries a prize purse. Fields usually mix experienced internationals with rising players.
+    a: It is the entry tier of the World Table Tennis series. It awards world ranking points. Fields usually mix experienced internationals with rising players.
   - q: What else is on in Tashkent at that time?
     a: Navruz, Uzbekistan's biggest holiday, falls on March 21, the day after the final. Chorsu Bazaar, the Khast Imam complex and the decorated Tashkent Metro stations are all easy to see between sessions.
 aiGenerated: true
@@ -45,7 +45,7 @@ draft: false
 ---
 ## Five days of table tennis at Olympic Town
 
-The tournament dates are March 16-20, 2027. It is a WTT Feeder event, which is the entry tier of the World Table Tennis series. Feeders hand out world ranking points, and this edition carries its own prize purse.
+The tournament dates are March 16-20, 2027. It is a WTT Feeder event, which is the entry tier of the World Table Tennis series. Feeders hand out world ranking points.
 
 That tier shapes what you see. Fields at Feeder events usually mix established international players with young professionals and national-team hopefuls, all chasing points to move up to Contender and Star Contender events. Early days are taken up by qualifying and first-round matches across several tables at once. The final days narrow to fewer tables and the medal matches.
 

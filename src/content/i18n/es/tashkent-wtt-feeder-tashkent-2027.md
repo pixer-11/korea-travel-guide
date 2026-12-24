@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-wtt-feeder-tashkent-2027
-srcHash: 'af906c83c981'
+srcHash: 'fe3cc79654a0'
 title: 'WTT Feeder Tashkent 2027: fechas, entradas y sede (Taskent)'
 description: El WTT Feeder Tashkent 2027 es un torneo de World Table Tennis con sede en Olympic Town Tashkent, en Taskent (Uzbekistán). Las fechas de esta edición son del 16 al 20 de marzo de 2027.
 quickAnswer: El WTT Feeder Tashkent 2027 es un torneo del circuito World Table Tennis con sede en Olympic Town Tashkent, en Taskent (Uzbekistán). Las fechas de la edición de 2027 son del 16 al 20 de marzo. En la página propia del evento en worldtabletennis.com, World Table Tennis publica el calendario, los cuadros y la información sobre entradas.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: World Table Tennis publica la información sobre entradas en la página del evento, worldtabletennis.com/eventInfo?eventId=3615. Cualquier precio aparece en esa página.
   - q: ¿Qué categoría tiene un torneo WTT Feeder?
-    a: Es el escalón de entrada del circuito World Table Tennis. Reparte puntos para la clasificación mundial y esta edición cuenta con una bolsa de premios de US$30,000. En los cuadros suelen coincidir internacionales veteranos y jugadores emergentes.
+    a: Es el escalón de entrada del circuito World Table Tennis. Reparte puntos para la clasificación mundial. En los cuadros suelen coincidir internacionales veteranos y jugadores emergentes.
   - q: ¿Qué más ocurre en Taskent en esas fechas?
     a: El 21 de marzo, al día siguiente de la final, cae el Navruz, la mayor festividad de Uzbekistán. Entre sesión y sesión resulta fácil visitar el bazar Chorsu, el complejo Khast Imam y las estaciones decoradas del metro de Taskent.
 ---
 
 ## Cinco días de tenis de mesa en Olympic Town
 
-Las fechas del torneo son del 16 al 20 de marzo de 2027. Se trata de una prueba WTT Feeder, el escalón de entrada del circuito World Table Tennis. Los Feeder otorgan puntos para la clasificación mundial, y en esta edición la bolsa de premios asciende a US$30,000.
+Las fechas del torneo son del 16 al 20 de marzo de 2027. Se trata de una prueba WTT Feeder, el escalón de entrada del circuito World Table Tennis. Los Feeder otorgan puntos para la clasificación mundial.
 
 Esa categoría determina el tipo de juego que verá el público. En los torneos Feeder suelen coincidir jugadores internacionales consolidados con jóvenes profesionales y aspirantes a la selección nacional, todos ellos en busca de puntos para dar el salto a las pruebas Contender y Star Contender. Durante las primeras jornadas se disputan la fase previa y la primera ronda en varias mesas a la vez. En los últimos días quedan menos mesas en juego y llegan los partidos por las medallas.
 
@@ -28,7 +28,7 @@ Esa categoría determina el tipo de juego que verá el público. En los torneos 
 
 Todas las jornadas del programa tienen lugar en Olympic Town Tashkent, el complejo polideportivo de la ciudad. World Table Tennis, la entidad organizadora, recoge el evento en worldtabletennis.com. La información sobre entradas y el orden de juego diario están en la página del evento, worldtabletennis.com/eventInfo?eventId=3615.
 
-La mayoría de los visitantes llega al complejo en taxi. En Taskent se usa sobre todo la aplicación de transporte Yandex Go, con la que no hace falta regatear la tarifa. Para moverse por el centro, el metro de Taskent es barato y rápido. Sus estaciones de la época soviética merecen además una visita por sí mismas, con sus lámparas de araña, su mármol y sus mosaicos temáticos.
+La mayoría de los visitantes llega al complejo en taxi. En Taskent se usa sobre todo la aplicación de transporte Yandex Go, con la que no hace falta regatear la tarifa. Para moverse por el centro, el metro de Taskent es rápido. Sus estaciones de la época soviética merecen además una visita por sí mismas, con sus lámparas de araña, su mármol y sus mosaicos temáticos.
 
 ## Cómo ver un partido en el pabellón
 
