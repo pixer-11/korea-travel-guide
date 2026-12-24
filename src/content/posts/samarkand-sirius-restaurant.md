@@ -11,7 +11,7 @@ tags:
 quickAnswer: Sirius Restaurant is a rooftop dining spot in Samarkand that has built a fast, strong reputation since opening, mainly on English-speaking service and terrace atmosphere. There's no fixed "best time" data published yet, so book ahead and ask for a terrace table at sunset. Confirm current hours and reservation policy directly with the restaurant before you go, since a new venue's schedule can still shift.
 faq:
   - q: Where is Sirius Restaurant in Samarkand?
-    a: It's a rooftop restaurant in Samarkand; confirm the exact address and neighbourhood when you book, since specific location details weren't verified here.
+    a: It's a rooftop restaurant in Samarkand. Confirm the exact address and neighbourhood when you book.
   - q: Do I need a reservation at Sirius?
     a: It's wise to book ahead, especially for the rooftop terrace, given the restaurant's fast-growing popularity since opening.
   - q: Is the staff able to help English-speaking visitors?
@@ -19,7 +19,7 @@ faq:
   - q: What's the best time of day to visit the rooftop terrace?
     a: Aim for sunset or evening, when Samarkand's daytime heat has eased and the terrace setting is at its most comfortable.
   - q: Is the terrace open year-round?
-    a: Not confirmed; check directly with the restaurant whether the rooftop operates in colder months before planning your visit around it.
+    a: If you're planning your visit around the terrace, ask the restaurant directly whether it's open during the colder months.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/561854270_S1OnPb9I6jhY3cLD4YO84lAjj5lIMZuZkcYDD8JySOo.jpg
@@ -54,7 +54,7 @@ Because Sirius is a recent opening, treat any hours or contact details you find 
 - Confirm whether they take walk-ins or require booking, especially on weekend evenings.
 - If you have dietary restrictions, mention them when booking rather than on arrival, since English-speaking staff make this easier here than at many local spots.
 
-No menu or price details are confirmed here, so don't arrive with fixed expectations on cost; ask on the night or check whatever menu they post at the door.
+Keep an open mind about the cost and ask on the night or check any menu posted at the door.
 
 ## Getting the service right, Sirius-style
 

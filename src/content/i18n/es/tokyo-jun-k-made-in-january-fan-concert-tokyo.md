@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-jun-k-made-in-january-fan-concert-tokyo
-srcHash: '7267f3fe69bb'
+srcHash: '69ed06ac4a19'
 title: 'Concierto para fans de JUN. K ''Made in January'' en Tokio: fechas, entradas y recinto (Tokio)'
 description: El 30 de enero de 2027, el Tokyo Nihon Engineering College Arena acoge las dos funciones del concierto para fans 'Made in January' de JUN. K en Tokio. Las entradas y los detalles del espectáculo corren a cargo de su organizadora, JYP Entertainment.
 quickAnswer: El 30 de enero de 2027, el Tokyo Nihon Engineering College Arena acoge las dos funciones del concierto para fans 'Made in January' de JUN. K en Tokio. Las entradas y los detalles del espectáculo corren a cargo de su organizadora, JYP Entertainment. El nombre del concierto alude al cumpleaños del vocalista de 2PM, que nació en enero. El recinto se encuentra en el campus de la escuela Nihon Kogakuin, en Kamata, dentro del distrito de Ota y a poca distancia del aeropuerto de Haneda.
@@ -28,7 +28,7 @@ Al repartirse en dos actuaciones el mismo día, el público queda dividido en do
 
 El título tiene que ver con su cumpleaños. Jun. K, cuyo nombre real es Kim Min-jun y que nació en Busan, cumple años a mediados de enero, de modo que un concierto a finales de ese mes funciona como una celebración con sus fans, aunque con algo de retraso.
 
-Es el vocalista principal de 2PM y uno de los compositores más prolíficos del grupo. En paralelo a su trabajo con la banda, ha desarrollado también una carrera en solitario en Japón. Un concierto para fans se sitúa a medio camino entre un recital y un encuentro con el público: además de canciones, incluye momentos de conversación en los que se dirige a la sala en japonés y en coreano. Como el repertorio y el orden de la actuación se desvelan esa misma noche, esta guía no entra en ellos.
+Es el vocalista principal de 2PM y uno de los compositores más prolíficos del grupo. En paralelo a su trabajo con la banda, ha desarrollado también una carrera en solitario en Japón. Un concierto para fans se sitúa a medio camino entre un recital y un encuentro con el público: además de canciones, incluye momentos de conversación en los que se dirige a la sala en japonés y en coreano. El repertorio y el orden de la actuación se desvelan esa misma noche.
 
 ## El recinto de Kamata
 

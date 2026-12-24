@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: macau-verivery-concert-give-me-five-keep-that-vibe-in-macau
-srcHash: '82815a40699c'
+srcHash: '7cfed8203f0a'
 title: VERIVERY演唱会《GIVE ME FIVE, KEEP THAT VIBE》澳门站：日期、门票与场馆（澳门）
 description: VERIVERY演唱会《GIVE ME FIVE, KEEP THAT VIBE》澳门站日期为2026年12月19日，地点为路氹金光大道澳门银河内的G Box。
 quickAnswer: VERIVERY演唱会《GIVE ME FIVE, KEEP THAT VIBE》澳门站日期为2026年12月19日，地点为路氹金光大道澳门银河内的G Box。这是组合与粉丝团VERRER共同巡演中的一站，仅在周六晚上演出一场。门票信息、座位图和演出时间均由主办方发布。香港歌迷一般搭乘渡轮，或经港珠澳大桥前往路氹。
@@ -28,7 +28,7 @@ faq:
 
 VERIVERY是韩国Jellyfish娱乐旗下的男子组合，2019年1月凭《Ring Ring Ring》出道。组合从一开始就主打亲自参与音乐视频和视觉内容的制作，歌迷追随他们，既为音乐，也为这份创作参与感。
 
-巡演名称突出了俏皮、击掌般的欢乐氛围。曲目和演出顺序，本文不作揣测。演出形式可参照一般的K-pop演唱会：有编排好的舞台表演，有与观众互动的谈话环节，安可部分则围绕粉丝应援展开。
+巡演名称突出了俏皮、击掌般的欢乐氛围。演出形式可参照一般的K-pop演唱会：有编排好的舞台表演，有与观众互动的谈话环节，安可部分则围绕粉丝应援展开。
 
 ## 门票、座位与演出时间
 

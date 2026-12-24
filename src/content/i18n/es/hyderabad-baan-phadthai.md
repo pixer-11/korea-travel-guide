@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hyderabad-baan-phadthai
-srcHash: '0c7b49059055'
+srcHash: '03f319c32086'
 title: 'Baan Phadthai: dónde comer en Hyderabad'
 description: Procedente de Bangkok y avalado por un Bib Gourmand de Michelin, Baan Phadthai ha abierto sus puertas en Hyderabad, dentro de Sattva Knowledge City.
 quickAnswer: Procedente de Bangkok y avalado por un Bib Gourmand de Michelin, Baan Phadthai ha abierto sus puertas en Hyderabad, dentro de Sattva Knowledge City. Su fama se debe a un phad thai elaborado con una salsa de 18 ingredientes, y aquí lo acompañan ocho platos creados en exclusiva para esta sucursal. Como el local acaba de inaugurarse y los horarios todavía pueden variar, conviene reservar con antelación siempre que sea posible y comprobar el horario vigente antes de ir.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hace falta reservar?
     a: Es recomendable. Al tratarse de una apertura reciente y muy mediática, las mesas pueden agotarse rápido durante las primeras semanas. En lugar de presentarse sin más, llame antes o compruebe si es posible reservar en línea.
   - q: ¿Cuál es el horario de apertura?
-    a: No podemos confirmarlo aquí, porque en los locales recién inaugurados los horarios todavía pueden estar ajustándose. Consúltelo directamente con el restaurante o en el directorio de Sattva Knowledge City antes de ir.
+    a: El horario de los restaurantes recién inaugurados aún puede cambiar. Consúltelo directamente con el restaurante o en el directorio de Sattva Knowledge City antes de ir.
   - q: ¿La carta es la misma que la del restaurante original de Bangkok?
     a: No del todo. Se mantiene el phad thai insignia, pero la carta de Hyderabad incluye ocho platos creados en exclusiva para este local que no figuran en la de Bangkok.
 ---

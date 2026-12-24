@@ -71,7 +71,7 @@ Local road races follow a familiar pattern. Visiting runners settle in faster wh
 - **Tricycles:** the motorbike sidecars are how people get around town, including to a pre-dawn start. Drivers are paid in cash pesos, ideally with small notes.
 - **Cash generally:** Puerto Galera has fewer ATMs than mainland cities. Many visitors bring cash from Batangas or Manila for food, transport and port fees.
 
-Entry fees and registration terms are set by the organiser, and this page gives no figures.
+Entry fees and registration terms are set by the organiser.
 
 ## Where runners sleep and what comes after
 

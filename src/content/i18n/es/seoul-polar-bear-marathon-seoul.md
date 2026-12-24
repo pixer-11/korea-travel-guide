@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: seoul-polar-bear-marathon-seoul
-srcHash: 'df4f30517a07'
+srcHash: '0761e2ad8515'
 title: 'Polar Bear Marathon Seoul: fechas, inscripciones y lugar de salida (Seúl)'
 description: 'La Polar Bear Marathon Seoul es una carrera invernal con tres distancias: media maratón, 10K y 5K.'
-quickAnswer: 'La Polar Bear Marathon Seoul es una carrera invernal con tres distancias: media maratón, 10K y 5K. La fecha de la edición de 2027 es el sábado 23 de enero de 2027. La salida es a las 09:00 desde la explanada Yeongrongi Eokssae (Yeongrongi Eokssae Field), situada bajo el puente Sinjeong, junto al arroyo Anyangcheon, en el suroeste de Seúl. Las cuotas de inscripción, los tiempos de corte y el mapa del recorrido figuran en la página de inscripción del organizador, y esta guía no reproduce ninguno de esos datos.'
+quickAnswer: 'La Polar Bear Marathon Seoul es una carrera invernal con tres distancias: media maratón, 10K y 5K. La fecha de la edición de 2027 es el sábado 23 de enero de 2027. La salida es a las 09:00 desde la explanada Yeongrongi Eokssae (Yeongrongi Eokssae Field), situada bajo el puente Sinjeong, junto al arroyo Anyangcheon, en el suroeste de Seúl. Las cuotas de inscripción, los tiempos de corte y el mapa del recorrido figuran en la página de inscripción del organizador.'
 faq:
   - q: ¿Cuándo es la Polar Bear Marathon Seoul de 2027?
     a: La fecha es el sábado 23 de enero de 2027, con salida a las 09:00.
@@ -51,7 +51,7 @@ Con tres distancias, la elección depende del entrenamiento de cada uno y del ti
 - **10K:** la opción intermedia más popular, con la longitud justa para entrar bien en calor
 - **5K:** una carrera corta y distendida, la preferida de quienes debutan y de quienes corren con amigos
 
-Las cuotas de inscripción, los tiempos de corte, la recogida de dorsales y el trazado exacto figuran en la página de inscripción del organizador. Esta guía no los reproduce.
+Las cuotas de inscripción, los tiempos de corte, la recogida de dorsales y el trazado exacto figuran en la página de inscripción del organizador.
 
 ## Cómo llegar a la ribera
 

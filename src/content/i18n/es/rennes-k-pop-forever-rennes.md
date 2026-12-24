@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rennes-k-pop-forever-rennes
-srcHash: '94d67936b569'
+srcHash: '9da02f531e82'
 title: 'K-Pop Forever! (Rennes): fechas, entradas y recinto (Rennes)'
 description: La cita de K-Pop Forever! (Rennes) es en Le Liberté, la sala de conciertos de la Esplanade Charles de Gaulle, en pleno centro de Rennes, con dos funciones el sábado 12 de diciembre de 2026.
 quickAnswer: 'La cita de K-Pop Forever! (Rennes) es en Le Liberté, la sala de conciertos de la Esplanade Charles de Gaulle, en pleno centro de Rennes, con dos funciones el sábado 12 de diciembre de 2026. Se trata de un espectáculo de homenaje: no actúan los artistas originales, sino un elenco que interpreta en directo los éxitos de Blackpink, BTS, Twice y otros grupos. En la página de entradas 2026 del espectáculo figuran los precios y las ubicaciones, y la estación de metro Charles de Gaulle (línea b) queda justo al lado de la sala.'
@@ -54,7 +54,7 @@ En las noches de homenaje al K-pop, el público participa. Estas son algunas cos
 
 En los recintos franceses y en las máquinas expendedoras de STAR es normal pagar con tarjeta sin contacto, así que el móvil o la tarjeta bastan para los productos oficiales, las bebidas y el metro. Unas nociones de francés facilitan el trato con el personal: *billet* significa entrada, *placement libre* indica asientos no numerados o localidades de pie, y *placement numéroté*, butaca asignada.
 
-Los precios y las categorías de localidades figuran en la página de venta de entradas del espectáculo, por lo que esta guía no incluye cifras. Para un grupo familiar, la cuestión principal es qué función se adapta mejor al más pequeño.
+Los precios y las categorías de localidades figuran en la página de venta de entradas del espectáculo. Para un grupo familiar, la cuestión principal es qué función se adapta mejor al más pequeño.
 
 ## Qué más hacer el 12 de diciembre
 

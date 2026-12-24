@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-seville-half-marathon-medio-maraton-de-sevilla
-srcHash: '652ab195db19'
+srcHash: 'd1d4bca563af'
 title: 'Medio Maratón de Sevilla: fechas, inscripción y ubicación'
 description: La edición de 2026 del Medio Maratón de Sevilla es el domingo 13 de diciembre de 2026. En la web oficial del organizador figuran el enlace de inscripción y la información sobre la ubicación de la prueba.
 quickAnswer: La edición de 2026 del Medio Maratón de Sevilla es el domingo 13 de diciembre de 2026. En la web oficial del organizador figuran el enlace de inscripción y la información sobre la ubicación de la prueba. Son 21,1 km de asfalto por una de las grandes ciudades más llanas de España, con el fresco de mediados de diciembre. Al terminar, el ambiente navideño de la Catedral y de Triana queda a un paseo.
@@ -35,7 +35,7 @@ La fecha es lo único fijo: domingo, 13 de diciembre de 2026. Todo lo demás fig
 - la información sobre la recogida de dorsales
 - el mapa del recorrido y las normas sobre guardarropa y chips de cronometraje
 
-Aquí no se indica el precio de la inscripción. La cuota vigente aparece en la página de inscripción. En España, la inscripción a una media maratón suele incluir chip de cronometraje y bolsa del corredor, aunque la web de la carrera detalla exactamente qué incluye esta.
+La cuota vigente aparece en la página de inscripción. En España, la inscripción a una media maratón suele incluir chip de cronometraje y bolsa del corredor, aunque la web de la carrera detalla exactamente qué incluye esta.
 
 Quien venga solo a animar no tiene que pagar nada, porque el público sigue la carrera gratis desde la acera. Lo habitual es concentrarse en los tramos céntricos más concurridos y en las inmediaciones de la meta.
 

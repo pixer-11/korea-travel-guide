@@ -23,7 +23,7 @@ gallery: []
 tags:
   - buenos aires
   - event
-quickAnswer: Love The 90s Argentina is a nostalgia concert at Movistar Arena in Buenos Aires, and the date is Saturday, March 13, 2027. The bill brings together several pop, dance and eurodance acts from the 1990s. The organiser and the venue publish ticket links and the running order; no prices or set times appear here.
+quickAnswer: Love The 90s Argentina is a nostalgia concert at Movistar Arena in Buenos Aires, and the date is Saturday, March 13, 2027. The bill brings together several pop, dance and eurodance acts from the 1990s. The organiser and the venue publish ticket links and the running order.
 faq:
   - q: When and where is Love The 90s Argentina?
     a: The date is Saturday, March 13, 2027, and the venue is Movistar Arena on Humboldt street in Villa Crespo, Buenos Aires.
@@ -72,7 +72,7 @@ A few local habits help:
 
 ## Tickets, weather and what to carry
 
-The organiser publishes ticket links, seating categories and venue rules on its official channels. Movistar Arena lists its events on its own site. Prices are not quoted here, so the authoritative figure is whatever those pages show.
+The organiser publishes ticket links, seating categories and venue rules on its official channels. Movistar Arena lists its events on its own site. The prices shown on those pages are the official rates.
 
 Mid-March is late summer in Buenos Aires: warm, often humid, and thunderstorms come through some evenings. The arena is indoors, so a light layer covers the walk and the queue.
 

@@ -82,7 +82,7 @@ faq:
   - q: What kind of food does it serve?
     a: Indian street food — chaat, kathi rolls, samosas, and masala chai — rather than a full curry-and-biryani restaurant menu. Portions suit ordering a few dishes to share.
   - q: How much does a meal cost?
-    a: Prices aren't published here reliably since street-food menus shift; expect casual, snack-style pricing typical of Ubud cafés, and confirm current prices on arrival.
+    a: Expect snack prices typical of casual Ubud cafés. Street-food menus change, so confirm current prices on arrival.
   - q: Is it busy, and should I book ahead?
     a: It's well-rated (4.6 from ~795 reviews) but still under the radar, so booking generally isn't necessary. Just avoid the tight 12:30–1:30pm lunch rush for the easiest seating.
   - q: What else is nearby?

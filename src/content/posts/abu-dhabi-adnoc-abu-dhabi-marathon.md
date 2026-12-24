@@ -65,7 +65,7 @@ December 12, 2026 falls on a Saturday. The UAE's weekend is Saturday and Sunday,
 
 There is no ticket in the concert sense. A place in the race is a registration for one of the four distances. The organiser publishes registration, the course map and race-day logistics on its official site.
 
-Earlier editions have used the long, flat roads of central Abu Dhabi, with the Corniche waterfront at the centre of the route. The city's grid of wide, straight avenues suits fast running. Course details for each edition come from the organiser, so this guide does not describe a route of its own.
+Earlier editions have used the long, flat roads of central Abu Dhabi, with the Corniche waterfront at the centre of the route. The city's grid of wide, straight avenues suits fast running. The organiser publishes course details for each edition.
 
 Runners usually pick up race packs before race day. Supporters tend to choose one or two spots along the route rather than following the whole distance.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: makati-kariton-x-sabi-sounds
-srcHash: '71ac38dc285c'
+srcHash: '7a011016eb0b'
 title: 'Kariton x Sabi Sounds: Guía de viaje de Makati'
 description: Kariton x Sabi Sounds es un nuevo café, heladería (gelateria) y listening bar de todo el día en Salcedo Village, Makati, que combina el gelato de Erwan Heussaff (Kariton) con el concepto de vinilos y cócteles de la importación de Melbourne, Sabi Sounds.
 quickAnswer: Kariton x Sabi Sounds es un nuevo café, heladería (gelateria) y listening bar de todo el día en Salcedo Village, Makati, que combina el gelato de Erwan Heussaff (Kariton) con el concepto de vinilos y cócteles de la importación de Melbourne, Sabi Sounds. Funciona desde el café de la mañana hasta los discos de la madrugada, así que conviene ir temprano para una hora tranquila de espresso y gelato, o después del anochecer, cuando los tocadiscos y los platos pequeños toman el protagonismo. Confirma los horarios actuales y si hace falta reservar mesa antes de ir, ya que un lugar tan nuevo aún puede estar ajustando su programación.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Debería ir por la mañana o por la noche?
     a: La mañana es ideal para un café o un gelato rápido y resulta más tranquila; la noche es cuando salen los platos pequeños y toma protagonismo el ambiente de bar de discos, así que conviene elegir según si buscas la calma de un café o la energía de un bar.
   - q: ¿Necesito reservar?
-    a: No está confirmado si se requiere reserva, pero dado lo nuevo y comentado que es el lugar, vale la pena consultar o reservar con antelación para las visitas nocturnas, especialmente los fines de semana.
+    a: Como el local acaba de abrir y ya está dando que hablar, vale la pena consultar o reservar con antelación si piensa ir por la noche, especialmente los fines de semana.
   - q: ¿Cómo llego hasta allí?
     a: Salcedo Village se puede recorrer a pie desde el distrito de negocios de la Avenida Ayala (Ayala Avenue), en el centro de Makati, y está a un corto trayecto de la estación de MRT Ayala, lo que facilita combinar la visita con otros cafés de Salcedo o con el Saturday Market.
 ---

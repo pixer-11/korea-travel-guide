@@ -57,9 +57,9 @@ From the European side, allow about an hour door to door. Confirm the exact addr
 
 Plan ahead. A tiny dining room that has just been starred doesn't have many seats, and walk-ins are a gamble. Some practical points:
 
-- **Reserve early** through the restaurant's official channels, and check its current opening days and hours before you plan the evening around it. They were not available when this guide was written.
+- **Reserve early** through the restaurant's official channels, and check its current opening days and hours before you plan the evening around it.
 - **Mention dietary needs when you book.** A counter kitchen cooking over fire plans its service carefully, and last-minute swaps are harder.
 - **Arrive on time.** Counter seating usually runs to a shared rhythm, so one late party holds up everyone else.
 - **Paying:** cards are widely accepted in Istanbul restaurants. Tipping around 10 percent is customary in Turkey for good service, often left in cash even when you pay the bill by card.
 
-Prices aren't published here, so check the restaurant's own site or ask when you reserve. At the counter, you can watch the cooking and talk to the chefs when they have a moment, so take the chance to ask what's on the fire.
+Check prices on the restaurant's own site or ask when you reserve. At the counter, you can watch the cooking and talk to the chefs when they have a moment, so take the chance to ask what's on the fire.

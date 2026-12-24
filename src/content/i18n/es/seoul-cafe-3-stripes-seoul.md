@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-cafe-3-stripes-seoul
-srcHash: '3519a394bca3'
+srcHash: '7d8822d3e870'
 title: CAFE 3 STRIPES SEOUL
 description: CAFE 3 STRIPES SEOUL es el café y espacio artístico de la marca Adidas en Seongsu-dong, el barrio industrial convertido en zona hipster de Seúl, inaugurado a fines de 2025 con un llamativo evento de presentación tipo desfile de moda.
 quickAnswer: CAFE 3 STRIPES SEOUL es el café y espacio artístico de la marca Adidas en Seongsu-dong, el barrio industrial convertido en zona hipster de Seúl, inaugurado a fines de 2025 con un llamativo evento de presentación tipo desfile de moda. Vale la pena ir por su interior muy cuidado en el diseño y listo para Instagram, y por un menú de unos 50 artículos orientado a lo saludable, creado junto con el colectivo creativo coreano DORE CREATIVE CREW; considéralo una parada de entre 45 y 60 minutos combinada con otras tiendas insignia y cafés de Seongsu. Confirma el horario vigente y si se necesita reserva antes de ir, ya que este tipo de espacios de marca tipo "pop-up" suelen ajustar sus horarios según la temporada.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cómo llego a CAFE 3 STRIPES SEOUL?
     a: Toma la Línea 2 del metro de Seúl hasta la estación de Seongsu (Seongsu Station), luego camina hacia el norte hasta la zona de cafés y tiendas insignia de Seongsu-dong; el café se encuentra dentro de este conjunto de antiguos edificios industriales reconvertidos.
   - q: ¿Necesito hacer reserva?
-    a: No está confirmado si se requiere reserva, pero al tratarse de un espacio de marca recién inaugurado y muy comentado, conviene revisar los canales oficiales o redes sociales de Adidas Korea poco antes de la visita para confirmar la política de reservas y los horarios.
+    a: Como este nuevo espacio de la marca ha despertado mucho interés, conviene consultar los canales oficiales o las redes sociales de Adidas Korea poco antes de la visita para saber si hace falta reservar y conocer los horarios.
   - q: ¿Qué hay en el menú?
-    a: Cerca de 50 artículos orientados a lo saludable y pensados para la Generación Z, desarrollados junto con el colectivo creativo coreano DORE CREATIVE CREW; los platos y precios exactos no están publicados, así que conviene consultarlo en el lugar o a través de los canales oficiales.
+    a: Cerca de 50 artículos orientados a lo saludable y pensados para la Generación Z, desarrollados junto con el colectivo creativo coreano DORE CREATIVE CREW. Conviene consultar la carta y los precios en el local o a través de los canales oficiales.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Calcula entre 45 y 60 minutos para ver las instalaciones, fotografiar el espacio y pedir algo del menú; más tiempo si lo combinas con un recorrido más amplio de cafés por Seongsu-dong.
   - q: ¿Qué más hay cerca?

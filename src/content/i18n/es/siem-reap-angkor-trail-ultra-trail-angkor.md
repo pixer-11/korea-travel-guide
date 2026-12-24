@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-angkor-trail-ultra-trail-angkor
-srcHash: '5ebd0f962cb1'
+srcHash: '50346b6bf040'
 title: 'Angkor Trail (Ultra-Trail Angkor): fechas, entradas y sede (Siem Reap)'
 description: La edición de 2027 del Angkor Trail (Ultra-Trail Angkor) es el 23 de enero de 2027 y recorre el Parque Arqueológico de Angkor, situado justo al norte de Siem Reap (Camboya).
 quickAnswer: La edición de 2027 del Angkor Trail (Ultra-Trail Angkor) es el 23 de enero de 2027 y recorre el Parque Arqueológico de Angkor, situado justo al norte de Siem Reap (Camboya). Se trata de una carrera por senderos entre templos que atrae a corredores de todo el mundo. En este caso, las inscripciones hacen las veces de entradas y el organizador las vende en su web oficial. Tanto los corredores como el público se alojan en la ciudad de Siem Reap.
@@ -28,7 +28,7 @@ No es un maratón de asfalto, sino una carrera por caminos y senderos. El recorr
 
 Reúne a participantes de muchos países. Llegan en avión desde toda Asia, desde Europa y desde más lejos, y su presencia transforma la ciudad durante el fin de semana: las casas de huéspedes se llenan de gente con chalecos de hidratación y en los desayunos solo se habla de tiempos de corte y del cuidado de los pies.
 
-En su web oficial, el organizador publica las distancias, los puntos de salida, los tiempos de corte y los enlaces de inscripción. Como estos datos varían de una edición a otra, esta guía no los reproduce.
+En su web oficial, el organizador publica las distancias, los puntos de salida, los tiempos de corte y los enlaces de inscripción. Estos datos varían de una edición a otra.
 
 ## Cómo se pisa Angkor
 

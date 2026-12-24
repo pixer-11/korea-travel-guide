@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-impala
-srcHash: 'd73b1158c537'
+srcHash: 'a2d068f8529f'
 title: 'Impala: dónde comer en Londres'
 description: En pleno Soho londinense, Impala es un restaurante de cocina a la brasa firmado por Super 8, el grupo responsable de Kiln y Mountain.
 quickAnswer: En pleno Soho londinense, Impala es un restaurante de cocina a la brasa firmado por Super 8, el grupo responsable de Kiln y Mountain. Su jefe de cocina, Meedu Saad, trabaja sobre fuego abierto y reinterpreta con un toque del Soho platos inspirados en El Cairo. Ya daba que hablar antes de su apertura, así que conviene consultar los horarios vigentes en sus canales oficiales y reservar con la mayor antelación posible.
@@ -24,7 +24,7 @@ Todo en Impala gira en torno al fuego. En el centro del local hay una parrilla a
 
 Se trata de la apertura más reciente de Super 8, uno de los grupos de restauración que más han influido en la manera de comer del centro de Londres durante la última década. El restaurante ya estaba en boca de todos antes de abrir sus puertas. No son pocos, entre los aficionados a la gastronomía londinense, los que ya ven en 2026 el año de su consagración.
 
-Esta guía se limita a lo que está confirmado. No incluye la carta, los precios ni el horario: un restaurante recién inaugurado los cambia a menudo y preferimos no aventurar cifras. Antes de ir, consulte la web oficial o las redes sociales del grupo.
+Los restaurantes recién inaugurados suelen cambiar la carta, los precios y el horario con frecuencia. Antes de ir, consulte la web oficial o las redes sociales del grupo.
 
 ## El Cairo, a través de la parrilla
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: vitoria-gasteiz-vitoria-gasteiz-half-marathon-media-maraton-de-vitoria-gasteiz
-srcHash: '2a10e905d978'
+srcHash: '35b19f5f2c41'
 title: 维多利亚-加斯特伊斯半程马拉松（Media Maratón de Vitoria-Gasteiz）：日期、门票与场地（维多利亚-加斯特伊斯）
 description: 维多利亚-加斯特伊斯半程马拉松（Media Maratón de Vitoria-Gasteiz）的比赛日期为2026年12月20日（星期日），赛道设在西班牙巴斯克自治区阿拉瓦省首府维多利亚-加斯特伊斯的城市街道上。
 quickAnswer: 维多利亚-加斯特伊斯半程马拉松（Media Maratón de Vitoria-Gasteiz）的比赛日期为2026年12月20日（星期日），赛道设在西班牙巴斯克自治区阿拉瓦省首府维多利亚-加斯特伊斯的城市街道上。这是一项一年一度的21.1公里路跑赛事，所谓“门票”，其实就是参赛号码布。号码布发放、赛道详情和起跑信息均由主办方通过官方赛事渠道发布。
@@ -28,7 +28,7 @@ faq:
 
 2026年赛事的日期为12月20日（星期日）。赛事的西班牙语名称是Media Maratón de Vitoria-Gasteiz；巴斯克语是这座城市的另一种官方语言，半程马拉松在巴斯克语里叫作 *erdi maratoia*。
 
-对路跑赛事而言，“门票”指的就是参赛号码布，西班牙语叫 *dorsal*。观众在路边观赛，什么都不需要。报名办法、赛道图和起跑区信息由主办方在官方赛事网站上公布。本文不涉及报名费用，也不作任何报价。
+对路跑赛事而言，“门票”指的就是参赛号码布，西班牙语叫 *dorsal*。观众在路边观赛，什么都不需要。报名办法、赛道图和起跑区信息由主办方在官方赛事网站上公布。
 
 跑者赛前需要领取的物品：
 

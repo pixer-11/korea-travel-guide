@@ -61,7 +61,7 @@ A three-night run means many fans cover more than one show. Some come for the fi
 
 NCT WISH is SM Entertainment's Korea-and-Japan-based NCT unit. The members are Sion, Riku, Yushi, Jaehee, Ryo and Sakuya. Their songs lean bright and upbeat, and the group's staging has a schoolboy, coming-of-age feel.
 
-The tour title, 'INTO THE WISH: Face Our WISH', frames this as a second full concert tour rather than a fan meeting. Setlist and running time are not given here. Galaxy Macau's ticketing pages carry the official show information for each date.
+The tour title, 'INTO THE WISH: Face Our WISH', frames this as a second full concert tour rather than a fan meeting. Galaxy Macau's ticketing pages carry the official show information for each date.
 
 ## Tickets and the official pages
 

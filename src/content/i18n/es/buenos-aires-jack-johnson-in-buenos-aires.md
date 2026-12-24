@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: buenos-aires-jack-johnson-in-buenos-aires
-srcHash: '859dbbfb78f1'
+srcHash: 'a4946646a9e3'
 title: 'Jack Johnson en Buenos Aires: fechas, entradas y recinto (Buenos Aires)'
 description: El concierto de Jack Johnson en Buenos Aires es el 5 de febrero de 2027 en el Movistar Arena, en el barrio de Villa Crespo. Es una de las paradas de su gira sudamericana de 2027.
-quickAnswer: El concierto de Jack Johnson en Buenos Aires es el 5 de febrero de 2027 en el Movistar Arena, en el barrio de Villa Crespo, como parte de su gira sudamericana de 2027. El estadio está en la calle Humboldt, a una caminata de las estaciones Dorrego y Malabia de la línea B del subte. La venta de entradas y los pormenores de la noche dependen del propio recinto y de los canales oficiales de la gira. En esta página no figura ningún precio.
+quickAnswer: El concierto de Jack Johnson en Buenos Aires es el 5 de febrero de 2027 en el Movistar Arena, en el barrio de Villa Crespo, como parte de su gira sudamericana de 2027. El estadio está en la calle Humboldt, a una caminata de las estaciones Dorrego y Malabia de la línea B del subte. La venta de entradas y los pormenores de la noche dependen del propio recinto y de los canales oficiales de la gira.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Jack Johnson en Buenos Aires?
     a: La fecha es el 5 de febrero de 2027 y el recinto es el Movistar Arena, en la calle Humboldt, en Villa Crespo (Buenos Aires). El concierto forma parte de su gira sudamericana de 2027.
@@ -28,7 +28,7 @@ Su repertorio se remonta a *Brushfire Fairytales* (2001) e incluye los discos qu
 
 La cita en Buenos Aires es el 5 de febrero de 2027 y el escenario es el Movistar Arena. El concierto forma parte de las fechas de su gira sudamericana de 2027, que por esas mismas semanas pasa también por otras ciudades del continente.
 
-Las entradas del estadio se venden a través de su ticketera oficial, y el propio recinto publica su programación en su sitio web. Allí aparecen los precios, los planos de ubicaciones y el horario de apertura de puertas. Esta página no menciona ninguna cifra, porque cualquiera sería una conjetura.
+Las entradas del estadio se venden a través de su ticketera oficial, y el propio recinto publica su programación en su sitio web. Allí aparecen los precios, los planos de ubicaciones y el horario de apertura de puertas.
 
 Quienes viajan desde el extranjero suelen tomar el concierto como eje de una escapada de varios días. Febrero es pleno verano y también temporada alta de vacaciones para los argentinos, de modo que los hoteles de Palermo y Villa Crespo se llenan.
 

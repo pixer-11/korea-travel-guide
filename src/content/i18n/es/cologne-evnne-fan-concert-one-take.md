@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cologne-evnne-fan-concert-one-take
-srcHash: '8f8fea07086b'
+srcHash: 'e46f39f240ca'
 title: 'EVNNE Fan-Concert [One Take] en Colonia: fecha, entradas y recinto'
 description: 'El EVNNE Fan-Concert [One Take] tiene una única fecha en Colonia: el viernes 19 de febrero de 2027, en Die Kantine, una sala de conciertos situada en el norte de la ciudad.'
-quickAnswer: 'El EVNNE Fan-Concert [One Take] tiene una única fecha en Colonia: el viernes 19 de febrero de 2027, en Die Kantine, una sala de conciertos situada en el norte de la ciudad. La venta de entradas para las fechas europeas corre a cargo del promotor de la gira, y en esta guía no figura ningún precio. Dos días después, el 21 de febrero de 2027, llega el turno de Berlín, con el Kesselhaus como recinto.'
+quickAnswer: 'El EVNNE Fan-Concert [One Take] tiene una única fecha en Colonia: el viernes 19 de febrero de 2027, en Die Kantine, una sala de conciertos situada en el norte de la ciudad. La venta de entradas para las fechas europeas corre a cargo del promotor de la gira. Dos días después, el 21 de febrero de 2027, llega el turno de Berlín, con el Kesselhaus como recinto.'
 faq:
   - q: ¿Cuándo y dónde es el fan-concert One Take de EVNNE en Colonia?
     a: La fecha es el viernes 19 de febrero de 2027 y el recinto es Die Kantine, una sala de conciertos del tamaño de un club situada en el norte de Colonia.
@@ -32,11 +32,11 @@ Todos los datos caben en una breve lista:
 - **Recinto:** Die Kantine, Colonia
 - **Siguiente parada:** Kesselhaus, Berlín, domingo 21 de febrero de 2027
 
-Die Kantine es una sala de conciertos veterana del norte de la ciudad, bastante alejada de la catedral y del casco antiguo. Su programación combina rock, hip-hop y giras de artistas internacionales. Se trata de un espacio con el público de pie, de la escala de un club mediano, y no de un gran recinto con sectores numerados. En esta guía no figuran los horarios de apertura de puertas ni de inicio; esa información aparece en la entrada y en los canales del promotor.
+Die Kantine es una sala de conciertos veterana del norte de la ciudad, bastante alejada de la catedral y del casco antiguo. Su programación combina rock, hip-hop y giras de artistas internacionales. Se trata de un espacio con el público de pie, de la escala de un club mediano, y no de un gran recinto con sectores numerados. Los horarios de apertura de puertas y de inicio del concierto figuran en la entrada y en los canales del promotor.
 
 ## Entradas para el concierto de Colonia
 
-La venta de entradas de la etapa europea corre a cargo del promotor de la gira. Por su parte, Die Kantine anuncia sus conciertos en su propia página de eventos. El precio figura en el punto de venta y en la propia entrada; aquí no se reproduce, porque cualquier cifra copiada en una guía acaba quedándose desfasada.
+La venta de entradas de la etapa europea corre a cargo del promotor de la gira. Por su parte, Die Kantine anuncia sus conciertos en su propia página de eventos. El precio figura en el punto de venta y en la propia entrada.
 
 En Europa, las giras de K-pop suelen ofrecer varios tipos de entrada. Algunas incluyen ventajas adicionales, como el acceso a la prueba de sonido o una foto de grupo, y suelen ser las primeras en agotarse. Las ventajas que corresponden a este concierto de Colonia se detallan únicamente en la oferta de entradas del promotor. Quienes se quedan sin entrada suelen recurrir exclusivamente a la reventa oficial: las capturas de pantalla de códigos QR que circulan por las redes sociales son una estafa conocida en los conciertos de K-pop en Europa.
 

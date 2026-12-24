@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-cairo-international-book-fair
-srcHash: 'bbfc63e50f55'
+srcHash: '98518eea7a9f'
 title: 'Feria Internacional del Libro de El Cairo: fechas, entradas y sede (El Cairo)'
 description: Las fechas de la 58.ª Feria Internacional del Libro de El Cairo son del 20 de enero al 2 de febrero de 2027, en el Centro Internacional de Exposiciones de Egipto (Egypt International Exhibition Center), situado en el Quinto Asentamiento (Fifth Settlement) de Nuevo Cairo. El Estado de Catar es el invitado de honor.
 quickAnswer: Las fechas de la 58.ª Feria Internacional del Libro de El Cairo son del 20 de enero al 2 de febrero de 2027. La sede es el Centro Internacional de Exposiciones de Egipto (Egypt International Exhibition Center), en el Quinto Asentamiento (Fifth Settlement) de Nuevo Cairo, y el Estado de Catar es el invitado de honor. La feria corre a cargo de la Organización General Egipcia del Libro (Egyptian General Book Organization), que es quien informa sobre las entradas y el programa diario. Entre semana, las mañanas suelen ser más tranquilas que los viernes y sábados, cuando acuden las familias en masa.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas y la sede de la Feria Internacional del Libro de El Cairo 2027?
     a: Las fechas de la 58.ª edición son del 20 de enero al 2 de febrero de 2027, y la sede es el Centro Internacional de Exposiciones de Egipto (Egypt International Exhibition Center), en el Quinto Asentamiento (Fifth Settlement) de Nuevo Cairo. El Estado de Catar es el invitado de honor.
   - q: ¿Quién organiza la feria y dónde se informa sobre las entradas?
-    a: La organiza la Organización General Egipcia del Libro (Egyptian General Book Organization), que es quien informa sobre las entradas, el horario de apertura y el programa de charlas y firmas. Aquí no se indica ningún precio.
+    a: La organiza la Organización General Egipcia del Libro (Egyptian General Book Organization), que es quien informa sobre las entradas, el horario de apertura y el programa de charlas y firmas.
   - q: ¿Cómo se llega al Centro Internacional de Exposiciones de Egipto?
     a: La mayoría de los visitantes extranjeros utiliza aplicaciones de transporte como Uber o Careem, ya que el recinto está en Nuevo Cairo, muy al este del centro. La duración del trayecto depende del tráfico, de modo que fuera de la hora punta el viaje es bastante más rápido.
   - q: ¿Cuándo hay menos gente en la feria?

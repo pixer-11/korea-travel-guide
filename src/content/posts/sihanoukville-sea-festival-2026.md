@@ -52,13 +52,13 @@ This guide covers three parts of the programme:
 - **Food:** coastal Cambodian cooking, where seafood is the obvious draw.
 - **Beach events:** activities on the sand and by the water.
 
-This guide does not guess at headliners or set times. What you can count on is Cambodian seaside food at its usual best. Grilled squid on skewers, crab, fish amok steamed in banana leaf and fresh coconuts are standard along this coast.
+What you can count on is Cambodian seaside food at its usual best. Grilled squid on skewers, crab, fish amok steamed in banana leaf and fresh coconuts are standard along this coast.
 
 ## Dates, tickets and the venue question
 
 The dates are December 18–20, 2026. Sea Festival is a government-backed promotion of seaside tourism, not a commercial gated festival. Cambodia's previous editions have been run as town-wide public celebrations along the shore.
 
-Sihanoukville has several candidate stretches of sand. Ochheuteal and Serendipity beaches sit on the southern side of town. Independence Beach and Victory Beach face west, and Otres runs further south towards Ream. This guide names the beaches rather than the exact festival grounds.
+Sihanoukville has several candidate stretches of sand. Ochheuteal and Serendipity beaches sit on the southern side of town. Independence Beach and Victory Beach face west, and Otres runs further south towards Ream.
 
 ## Getting to Sihanoukville
 

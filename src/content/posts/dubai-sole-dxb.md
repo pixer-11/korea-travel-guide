@@ -49,7 +49,7 @@ It reads like a festival, a trade fair and a street-style show at once. The core
 
 The 2026 edition runs from Friday, December 11 to Sunday, December 13. That puts it at the start of Dubai's busiest tourist season, just after UAE National Day on December 2.
 
-The organiser publishes the daily programme, entry options and ticket links on the official Sole DXB website and social channels. Lineups, set times and brand activations are specific to each edition, so this guide leaves them out rather than guessing. Ticket tiers and prices sit on the same official pages.
+The organiser publishes the daily programme, entry options and ticket links on the official Sole DXB website and social channels. Lineups, set times and brand activations vary from one edition to the next. Ticket tiers and prices sit on the same official pages.
 
 ## Getting to Dubai Design District
 

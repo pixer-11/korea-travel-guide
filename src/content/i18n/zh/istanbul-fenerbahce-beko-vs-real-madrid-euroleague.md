@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-fenerbahce-beko-vs-real-madrid-euroleague
-srcHash: '3fa702d7dfa8'
+srcHash: '2d27565714c3'
 title: 费内巴切贝科对阵皇家马德里（欧篮联）：比赛日期、门票与场馆（伊斯坦布尔）
 description: 费内巴切贝科对阵皇家马德里是一场欧篮联常规赛，比赛日期为2027年1月29日，地点在伊斯坦布尔亚洲区阿塔谢希尔的乌尔克体育与活动馆。
 quickAnswer: 费内巴切贝科对阵皇家马德里是一场欧篮联常规赛，比赛日期为2027年1月29日，场馆是位于伊斯坦布尔亚洲区阿塔谢希尔（Ataşehir）的乌尔克体育与活动馆（Ülker Sports and Event Hall）。赛程和购票链接由欧篮联官方在euroleaguebasketball.net上公布。
@@ -28,7 +28,7 @@ faq:
 
 根据赛程，这场比赛的日期为2027年1月29日，场地是乌尔克体育与活动馆（Ülker Sports and Event Hall）。完整赛程、开赛时间和购票链接均由欧篮联官方在euroleaguebasketball.net上公布，该轮比赛如有任何赛程调整，也会在这个网站上发布。
 
-票价因座位等级和对手而异，因此本文不列具体数字。实时价格可在euroleaguebasketball.net所链接的票务页面上查看。皇家马德里来访时，篮架后方的下层看台通常留给费内巴切最铁杆的支持者，中立观众则多半选择场边两侧的座位。
+票价因座位等级和对手而异。实时价格可在euroleaguebasketball.net所链接的票务页面上查看。皇家马德里来访时，篮架后方的下层看台通常留给费内巴切最铁杆的支持者，中立观众则多半选择场边两侧的座位。
 
 ## 如何前往乌尔克体育与活动馆
 

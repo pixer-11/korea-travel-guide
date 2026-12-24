@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-patti-smith-concert
-srcHash: '03dd3d6cea63'
+srcHash: '46e657091b20'
 title: 'Concierto de Patti Smith en Roma: fechas, entradas y recinto'
 description: La fecha del concierto de Patti Smith en Roma es el 6 de diciembre de 2026. El escenario es el Auditorium Parco della Musica, en el barrio de Flaminio, al norte del centro histórico.
 quickAnswer: La fecha del concierto de Patti Smith en Roma es el 6 de diciembre de 2026. El escenario es el Auditorium Parco della Musica, en el barrio de Flaminio, al norte del centro histórico. El propio Auditorium vende las entradas en su taquilla y en su sitio web. La mayoría del público llega en el tranvía 2, que sale de Flaminio (línea A del metro).
@@ -32,7 +32,7 @@ Durante cinco décadas, Smith ha fundido el rock con la poesía. *Horses*, su pr
 - «People Have the Power», que normalmente se convierte en un coro colectivo
 - «Dancing Barefoot» y «Pissing in a River»
 
-Smith obtuvo además el National Book Award por *Just Kids*, sus memorias, y en sus conciertos es habitual que intercale lecturas y poemas entre canción y canción. Esta guía no recoge el repertorio ni la formación de esta fecha, de modo que lo esperable es un recorrido por su catálogo, sin ningún tema garantizado.
+Smith obtuvo además el National Book Award por *Just Kids*, sus memorias, y en sus conciertos es habitual que intercale lecturas y poemas entre canción y canción.
 
 ## Cómo llegar a Viale Pietro de Coubertin
 

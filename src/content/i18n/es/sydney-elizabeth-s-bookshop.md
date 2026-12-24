@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-elizabeth-s-bookshop
-srcHash: '1437157b12e3'
+srcHash: 'dcf91311533c'
 title: 'Elizabeth''s Bookshop: guía de viaje de Sídney (4.6★)'
 description: En el 257 de King St, en Newtown (Sídney), se encuentra Elizabeth's Bookshop, a un corto paseo por King Street desde la estación de Newtown, en la línea T2 Inner West. Con 4.6★ (418 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Elizabeth's Bookshop se encuentra en el 257 de King St, en Newtown (Sídney). Desde la estación de Newtown, en la línea T2 Inner West, se llega con un corto paseo por King Street. Actualmente cierra a las 10:30pm todas las noches, así que puede curiosear entre sus estantes después de cenar. Los fines de semana, la franja más tranquila suele ser la de 3pm a 6pm, y las de mayor afluencia, de 10am–12pm y de 2pm–3pm.
@@ -39,7 +39,7 @@ Lo más sencillo es ir en tren. La estación de Newtown, de la línea T2 Inner W
 
 La mejor visita es la que se planifica eligiendo bien la hora. Según las previsiones de BestTime, los fines de semana la librería suele estar más tranquila de 3pm a 6pm. Es entonces cuando hay sitio para agacharse ante los estantes inferiores y sacar libros sin tropezar con nadie.
 
-Procure no llegar un fin de semana entre las 10am y las 12pm ni entre las 2pm y las 3pm. Son los picos previstos, y en esas horas los estrechos pasillos de un local de King Street se llenan enseguida. No disponemos de previsiones para los días laborables. Aun así, el cierre a las 10:30pm deja entre semana una larga tarde-noche que la mayoría de los visitantes ni se plantea aprovechar.
+Procure no llegar un fin de semana entre las 10am y las 12pm ni entre las 2pm y las 3pm. Son los picos previstos, y en esas horas los estrechos pasillos de un local de King Street se llenan enseguida. El cierre a las 10:30pm deja entre semana una larga tarde-noche que la mayoría de los visitantes ni se plantea aprovechar.
 
 En cualquier librería de este tipo conviene seguir algunas costumbres:
 

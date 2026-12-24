@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tokyo-txt-tomorrow-x-together-world-tour-steal-the-wind-tokyo-dome
-srcHash: '52ad58e80b94'
+srcHash: '0885a4562929'
 title: TXT（Tomorrow X Together）世界巡演 Steal the Wind 东京巨蛋站：日期、门票与场馆（东京）
 description: TXT（Tomorrow X Together）世界巡演 Steal the Wind 东京站日程为2027年1月7日和8日，场馆是位于东京文京区的东京巨蛋。
 quickAnswer: TXT（Tomorrow X Together）世界巡演 Steal the Wind 东京站日程为2027年1月7日和8日，场馆是位于东京文京区的东京巨蛋。门票信息由主办方公布。在日本，演唱会门票通常采用抽选制，实名购票，入场时查验身份证件。大多数歌迷乘电车前往，可在水道桥站（JR中央·总武线或都营三田线）或后乐园站（丸之内线、南北线）下车。
@@ -24,7 +24,7 @@ faq:
 
 Tomorrow X Together 的 Steal the Wind 世界巡演东京站日程为2027年1月7日和8日，两晚的场馆都是东京巨蛋。崔秀彬、崔然竣、崔杋圭、姜太显和休宁凯于2019年在 Big Hit 旗下出道。能在这座日本最负盛名的演出场馆连开两场，意味着他们跻身于为数不多的K-pop团体之列。
 
-演出曲目、开场时间和购票链接均由主办方公布，本文不再转载。
+演出曲目、开场时间和购票链接均由主办方公布。
 
 ## TXT 日本场门票怎么买
 

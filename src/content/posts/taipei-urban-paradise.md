@@ -20,7 +20,7 @@ faq:
   - q: Do I need a reservation?
     a: It's strongly recommended. As a recently opened, trending boutique buffet, seatings can fill up, especially evenings and weekends. Book through Breeze's official channels before you go.
   - q: How much does it cost?
-    a: Exact pricing isn't published here, but boutique buffets in Xinyi's mall scene generally sit on the pricier side of Taipei dining. Check current pricing directly with Breeze Song Gao before visiting.
+    a: Boutique buffets in Xinyi's malls tend to be among Taipei's pricier dining options. Check current pricing directly with Breeze Song Gao before visiting.
   - q: When is the best time to visit to avoid crowds?
     a: Weekday lunches or the first seating after opening tend to be calmest, since Xinyi's mall foot traffic builds through the afternoon into a busier evening, especially on weekends.
   - q: What else can I do nearby?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-thai-sikh-run
-srcHash: '0b32b07995dc'
+srcHash: 'c85ec6b18ce7'
 title: 'Thai Sikh Run: fechas, entradas y sede (Bangkok)'
 description: La Thai Sikh Run 2027 de Bangkok reúne una media maratón y una carrera popular el 31 de enero de 2027. Su sede está en Burapha Road, en The Old Siam Plaza.
 quickAnswer: La Thai Sikh Run 2027 de Bangkok reúne una media maratón y una carrera popular el 31 de enero de 2027. Su sede está en Burapha Road, en The Old Siam Plaza. Las inscripciones y entradas de esta 31.ª edición se gestionan en runlah.com, la plataforma de inscripción de la carrera. La estación de MRT más cercana es Sam Yot, en la Línea Azul, y queda a un breve paseo.
@@ -26,7 +26,7 @@ La media maratón cubre la distancia reglamentaria de 21.1 km. La carrera popula
 
 ## Inscripción en runlah.com
 
-Todas las inscripciones se tramitan en un único sitio. La inscripción, las categorías y el programa del evento se publican en la página TSR2027 de runlah.com. Allí también figuran los horarios de salida, los datos para recoger la bolsa del corredor y las cuotas, de modo que esta guía no los repite.
+Todas las inscripciones se tramitan en un único sitio. La inscripción, las categorías y el programa del evento se publican en la página TSR2027 de runlah.com. Allí también figuran los horarios de salida, los datos para recoger la bolsa del corredor y las cuotas.
 
 Las carreras en ruta de Bangkok suelen empezar antes del amanecer para evitar el calor. Por eso los corredores acostumbran a organizar el desplazamiento en función de una salida de madrugada. En las carreras tailandesas, la entrega de dorsales y bolsas del corredor suele hacerse en días fijados antes de la prueba. Esas fechas aparecen en la plataforma de inscripción.
 

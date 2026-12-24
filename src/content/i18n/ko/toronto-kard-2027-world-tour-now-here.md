@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: toronto-kard-2027-world-tour-now-here
-srcHash: '21662b3e13e3'
+srcHash: '0e76d6207b37'
 title: 'KARD 2027 월드투어 ''Now Here'' 토론토 공연: 일정·티켓·공연장 안내'
 description: KARD 2027 월드투어 'Now Here'의 토론토 공연 일정은 2027년 1월 14일이며, 장소는 토론토 동부 735 Queen Street East에 있는 오페라 하우스(The Opera House)입니다.
 quickAnswer: KARD 2027 월드투어 'Now Here'의 토론토 공연 일정은 2027년 1월 14일이며, 장소는 토론토 동부 735 Queen Street East에 있는 오페라 하우스(The Opera House)입니다. 티켓과 투어 일정은 envolprod.com에 공개되어 있습니다. 같은 주의 캐나다 투어에는 캘거리와 밴쿠버 공연도 포함됩니다.
@@ -28,7 +28,7 @@ KARD의 토론토 공연 일정은 2027년 1월 14일입니다. KARD는 DSP미�
 - 정식 데뷔곡 'Hola Hola'
 - 댄스 플로어에서 명성을 쌓게 해 준 'Rumor'와 'Bomb Bomb'
 
-토론토 공연은 'Now Here' 월드투어 일정 중 하나이며, 같은 주에 캘거리와 밴쿠버 공연이 이어집니다. 티켓과 전체 투어 일정은 envolprod.com에 공개되어 있습니다. 세트리스트는 공개되지 않았기 때문에 이 안내에서는 다루지 않습니다.
+토론토 공연은 'Now Here' 월드투어 일정 중 하나이며, 같은 주에 캘거리와 밴쿠버 공연이 이어집니다. 티켓과 전체 투어 일정은 envolprod.com에 공개되어 있습니다.
 
 ## 보드빌 극장의 정취가 남은 오페라 하우스
 

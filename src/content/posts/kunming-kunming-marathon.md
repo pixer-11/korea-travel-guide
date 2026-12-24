@@ -64,7 +64,7 @@ In December the red-billed and black-headed gulls are back on Dianchi. These bir
 
 Entries are the "tickets" for this event. The organiser publishes the race guide, registration rules and entry details on sco-marathon.com, on the page at sco-marathon.com/html/zhinan.html.
 
-The site is in Chinese, so browser translation helps. Large Chinese city marathons commonly hand out places by ballot rather than first come, first served, with full and half marathon places drawn separately. Fees, cut-off times, start times and the bib-collection schedule all sit on the organiser's pages. This guide doesn't repeat them, because none of those figures are printed here.
+The site is in Chinese, so browser translation helps. Large Chinese city marathons commonly hand out places by ballot rather than first come, first served, with full and half marathon places drawn separately. Fees, cut-off times, start times and the bib-collection schedule all sit on the organiser's pages.
 
 ## Running at 1,890 metres
 

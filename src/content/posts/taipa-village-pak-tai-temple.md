@@ -34,16 +34,16 @@ tags:
   - "historic site"
 quickAnswer: "Pak Tai Temple sits in Taipa Village, Macau, a few minutes' walk from the snack shops of Rua do Cunha. It's a small, quiet temple dedicated to Pak Tai, the god of the north, and it dates from the 1840s. You'll need 15 to 20 minutes inside. Pair it with Rua do Cunha and the Taipa Houses-Museum for a half-day."
 faq:
-  - q: "Where exactly is Pak Tai Temple in Taipa Village?"
-    a: "It sits on a small square in old Taipa Village, a short walk from the end of Rua do Cunha, the village's main pedestrian lane. The Taipa Houses-Museum and Our Lady of Carmel Church are within a few minutes' walk."
-  - q: "How long should I spend there?"
-    a: "15 to 20 minutes covers the temple. Plan two to three hours if you combine it with Rua do Cunha, the church and the Houses-Museum."
-  - q: "How do I get there from the Cotai casinos?"
-    a: "Walk. Taipa Village is roughly 10 to 15 minutes on foot from the Venetian and Galaxy, and many visitors ride the free casino shuttles to those resorts first. Several city buses also stop at Taipa Village."
-  - q: "Is there a special time to visit?"
-    a: "Pak Tai's birthday falls on the third day of the third lunar month. Traditionally the festival brings Cantonese opera and big crowds to Taipa. On any other day the temple is usually quiet."
-  - q: "What are the opening hours?"
-    a: "Hours aren't published reliably. Check locally before you make a special trip, and aim to visit during daylight."
+  - q: Where exactly is Pak Tai Temple in Taipa Village?
+    a: It sits on a small square in old Taipa Village, a short walk from the end of Rua do Cunha, the village's main pedestrian lane. The Taipa Houses-Museum and Our Lady of Carmel Church are within a few minutes' walk.
+  - q: How long should I spend there?
+    a: 15 to 20 minutes covers the temple. Plan two to three hours if you combine it with Rua do Cunha, the church and the Houses-Museum.
+  - q: How do I get there from the Cotai casinos?
+    a: Walk. Taipa Village is roughly 10 to 15 minutes on foot from the Venetian and Galaxy, and many visitors ride the free casino shuttles to those resorts first. Several city buses also stop at Taipa Village.
+  - q: Is there a special time to visit?
+    a: Pak Tai's birthday falls on the third day of the third lunar month. Traditionally the festival brings Cantonese opera and big crowds to Taipa. On any other day the temple is usually quiet.
+  - q: What are the opening hours?
+    a: Check the opening hours locally before you make a special trip, and aim to visit during daylight.
 aiGenerated: true
 draft: false
 ---
@@ -62,7 +62,7 @@ Taipa Village is a compact grid of lanes on the south side of Taipa. Getting in 
 - **By bus:** several city routes stop at Taipa Village. Check the stop names on the Macau transport site before you go, because routes change.
 - **From Rua do Cunha:** this pedestrian street is the village's main lane. Walk to its end and keep going; the temple is a short walk away on a small square.
 
-Opening hours aren't published reliably. Check locally before going, and plan to arrive in daylight.
+Check the opening hours locally before going, and plan to arrive in daylight.
 
 ## Inside the temple without causing offence
 

@@ -76,7 +76,7 @@ Driving is the hard option. Broadway is closed, the side streets are narrow, and
 
 The parade is a public street event. Most spectators stand or sit along the sidewalks of North Broadway, and you need no ticket to stand at the curb.
 
-In past years the organisers have offered grandstand seating near the main viewing area along the route. The Chinese Chamber of Commerce of Los Angeles handles the parade and any seating. Its own channels carry the current details and prices, so no figures appear here.
+In past years the organisers have offered grandstand seating near the main viewing area along the route. The Chinese Chamber of Commerce of Los Angeles handles the parade and any seating. The chamber publishes current details and prices through its own channels.
 
 ## Holding a curb on Broadway
 

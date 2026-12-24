@@ -56,7 +56,7 @@ There are six Shanghai nights, in two blocks: January 14, 15 and 16, then Januar
 
 The timing matters if you are travelling in. Spring Festival 2027 falls on February 6, so these nights sit in the weeks of the build-up. Shanghai's streets fill with red lanterns and mall decorations around then. The national travel rush, chunyun, usually starts around this time too, so trains and flights out of Shanghai fill quickly.
 
-The performance permit from Shanghai's culture and tourism bureau lists a 19:00 start for every night. No setlist or support acts are given here. Promoters for mainland arena shows print the show time on each ticket.
+The performance permit from Shanghai's culture and tourism bureau lists a 19:00 start for every night. Promoters for mainland arena shows print the show time on each ticket.
 
 ## The saucer on the Huangpu
 

@@ -109,7 +109,7 @@ Every stall is separate, so the rules change from one table to the next.
 
 - **Ask before you bargain.** Where the maker is behind the table, a gentle counter-offer is normal. A stall with printed tags usually means fixed prices.
 - **Pay the way people here do.** Many stalls take UPI by QR code, which is what local shoppers mostly use. Foreign cards without a UPI link often won't work, so carry some rupees for smaller stalls.
-- **No prices here.** We don't print figures. Prices are set by each stall and depend on the piece, so ask at the table.
+- **Ask about prices.** Prices are set by each stall and depend on the piece, so ask at the table.
 - **Check the weave.** For ikat, turn the fabric over. On true double or single ikat, the pattern shows on both sides.
 - **Ask for rolls.** Pattachitra and appliqué pack best rolled rather than folded. Stallholders are used to wrapping them for travel.
 

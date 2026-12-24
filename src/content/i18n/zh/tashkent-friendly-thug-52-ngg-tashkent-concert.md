@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tashkent-friendly-thug-52-ngg-tashkent-concert
-srcHash: 'cb7f004dd3c6'
+srcHash: 'c947fb2cb586'
 title: Friendly Thug 52 NGG塔什干演唱会：日期、门票与场地（塔什干）
 description: Friendly Thug 52 NGG塔什干演唱会的日程为2026年12月5日，地点在乌兹别克斯坦塔什干的尤努斯阿巴德区。
 quickAnswer: Friendly Thug 52 NGG塔什干演唱会的日程为2026年12月5日，地点在乌兹别克斯坦塔什干的尤努斯阿巴德区（Yunusabad）。该区位于城北，有尤努斯阿巴德地铁线（Yunusobod）通达，其余路段可靠Yandex Go打车解决。具体场馆和票价公布在主办方的票务页面上。本文介绍的是演出日期、所在城区、当季天气，以及塔什干演出之夜的一般情形。
@@ -21,8 +21,6 @@ faq:
 ## 塔什干城北的一个周六
 
 演出日期为2026年12月5日。当晚，说唱歌手Friendly Thug 52 NGG登上塔什干的舞台，演出地点在市中心以北的大型住宅区——尤努斯阿巴德区（Yunusabad）。
-
-本文只写明艺人、日期和城区，没有列出具体场馆、入场时间和暖场嘉宾。因此，本文只讲在尤努斯阿巴德看演出时普遍适用的内容：怎样北上、12月的天气如何，以及塔什干观众怎样看一场说唱演出。
 
 ## 名字里的“52”
 

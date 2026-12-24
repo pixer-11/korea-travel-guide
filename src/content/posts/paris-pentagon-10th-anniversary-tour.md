@@ -45,7 +45,7 @@ draft: false
 
 The date is November 6, 2026, a Friday. Pentagon debuted in October 2016 under Cube Entertainment, so this Paris show sits right on the group's tenth anniversary. Their fandom, Universe, has followed them from "Gorilla" through to "Shine", the 2018 single that became their best-known song.
 
-Le Trabendo holds a few hundred people, which is small for a K-pop tour stop. That means sightlines are close everywhere on the floor. No setlist, support act or show length has been given for this date, and this guide doesn't guess at any of them.
+Le Trabendo holds a few hundred people, which is small for a K-pop tour stop. That means sightlines are close everywhere on the floor.
 
 ## Le Trabendo, inside the Parc de la Villette
 
@@ -74,4 +74,4 @@ At the bar and the cloakroom (*vestiaire*), contactless card payment is the norm
 
 The Parc de la Villette is free to walk through and is lit at night. Its red steel *folies* by architect Bernard Tschumi are the landmarks to steer by on the way to Le Trabendo. The Canal de l'Ourcq runs through the park, and its banks have bars and quick food a few minutes from the doors.
 
-Fans coming from outside Paris often stay near the Gare de l'Est or Gare du Nord. From there, Line 5 runs straight to Porte de Pantin with no changes. The tour organiser holds the ticket and entry details for this date. Ticket prices are on the official sales page, and this guide gives none.
+Fans coming from outside Paris often stay near the Gare de l'Est or Gare du Nord. From there, Line 5 runs straight to Porte de Pantin with no changes. The tour organiser holds the ticket and entry details for this date.

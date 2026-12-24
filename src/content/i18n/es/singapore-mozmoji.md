@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-mozmoji
-srcHash: '1e6531f6e793'
+srcHash: '21d6ab9c3c9c'
 title: 'Mozmoji: guía de viaje de Singapur'
 description: En South Bridge Road, en pleno barrio chino de Singapur, Mozmoji ocupa dos plantas en las que conviven una cafetería, una galería y una tienda de cerámica artesanal elaborada por artesanos chinos.
 quickAnswer: En South Bridge Road, en pleno barrio chino de Singapur, Mozmoji ocupa dos plantas en las que conviven una cafetería, una galería y una tienda de cerámica artesanal elaborada por artesanos chinos. Merece la pena ir por su café de filtro y sus postres, aunque conviene reservar un rato para recorrer las piezas expuestas. Como abrió hace poco y ya cuenta con muchos seguidores en internet, antes de ir compruebe el horario vigente y si hace falta reservar.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Se puede comprar la cerámica de Mozmoji?
     a: Sí. La cafetería es también una tienda de cerámica, y las piezas artesanales expuestas están a la venta.
   - q: ¿Hace falta reservar y cuál es el horario?
-    a: Esta guía no recoge el horario ni la política de reservas. Antes de ir, sobre todo en fin de semana, consulte las redes sociales o la ficha del propio Mozmoji para conocer el horario vigente y las normas para sentarse.
+    a: Antes de ir, sobre todo en fin de semana, consulte las redes sociales o la ficha del propio Mozmoji para conocer el horario vigente y las normas para sentarse.
   - q: ¿Qué más hay cerca?
     a: El templo de Sri Mariamman, la mezquita Jamae y el templo de la Reliquia del Diente de Buda se encuentran en South Bridge Road o en sus inmediaciones. El Maxwell Food Centre, en el extremo sur de la calle, queda también a un corto paseo.
 ---
@@ -41,7 +41,7 @@ Antes de salir, consulte el número exacto del local. La calle es larga y, entre
 
 ## Qué pedir y qué mirar
 
-La gente acude por el café de filtro y los postres. Esta guía no recoge la carta, así que fíjese en lo que se ofrece en el mostrador al llegar, ya que los productos de temporada y las bebidas pueden variar.
+La gente acude por el café de filtro y los postres. Fíjese en lo que se ofrece en el mostrador al llegar, ya que los productos de temporada y las bebidas pueden variar.
 
 Calcule alrededor de una hora, tiempo suficiente para tomar algo, probar un postre y recorrer sin prisa la cerámica de las dos plantas. Si piensa comprar alguna pieza, dedíquele más tiempo: cada obra hecha a mano es distinta, así que conviene tomarlas una a una y revisar el esmalte y la base.
 

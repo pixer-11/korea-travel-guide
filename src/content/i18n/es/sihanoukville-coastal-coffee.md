@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sihanoukville-coastal-coffee
-srcHash: '54b54ea916c8'
+srcHash: 'a73b74c9a304'
 title: 'Coastal Coffee: guía de viaje de Sihanoukville'
 description: Coastal Coffee, en la playa de Ochheuteal (Sihanoukville), es un café luminoso y abierto a primera línea de mar donde tomar un café o una bebida fría frente al agua. Nuestro editor lo visitó en persona.
 quickAnswer: En plena playa de Ochheuteal, en Sihanoukville, Coastal Coffee cuenta con su propio rincón de arena, un columpio bajo el letrero y un salón que se abre directamente al mar. A nuestro editor le pareció un buen lugar para sentarse de cara a la playa con un café o una bebida fría. El interior es limpio y está bien diseñado, y el espacio transmite una maravillosa sensación de amplitud. Lo ideal es ir de día, cuando el sol hace brillar el agua. Antes de acercarse, conviene consultar el horario actualizado en una aplicación de mapas.
@@ -42,4 +42,4 @@ Si tiene previsto pasar el día en la playa, la visita se combina bien con unas 
 
 Conviene ir de día, cuando el mar luce más brillante. Los asientos próximos a las puertas abiertas ofrecen las mejores vistas al agua.
 
-No hemos podido confirmar el horario en una fuente oficial, así que le recomendamos consultarlo en una aplicación de mapas el mismo día antes de ir.
+Consulte el horario en una aplicación de mapas el mismo día de la visita, antes de salir.

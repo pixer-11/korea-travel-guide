@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puerto-galera-puerto-galera-international-marathon
-srcHash: 'a009a06ca23e'
+srcHash: '44bc94210f15'
 title: 'Maratón Internacional de Puerto Galera: fechas, inscripciones y sede (Puerto Galera)'
 description: 'El Maratón Internacional de Puerto Galera, en Mindoro Oriental, tiene como fecha el 6 de diciembre de 2026 y ofrece tres distancias: 10K, 21K y 42K.'
 quickAnswer: La fecha del Maratón Internacional de Puerto Galera, en Mindoro Oriental, es el 6 de diciembre de 2026, con pruebas de 10K, 21K y 42K. La organización de la carrera es quien facilita la información sobre inscripciones, dorsales y lugar de salida. Para llegar, la mayoría de los corredores toma un autobús de Manila al puerto de Batangas y, desde allí, un ferri hasta Mindoro.
@@ -47,7 +47,7 @@ Las carreras populares del país siguen unas pautas conocidas, y quien viene de 
 - **Triciclos:** estas motos con sidecar son el medio de transporte habitual en la localidad, también para llegar a una salida de madrugada. A los conductores se les paga en pesos en efectivo, preferiblemente con billetes pequeños.
 - **Efectivo en general:** en Puerto Galera hay menos cajeros automáticos que en las ciudades de la isla principal. Muchos visitantes traen dinero en efectivo desde Batangas o Manila para la comida, el transporte y las tasas portuarias.
 
-Las cuotas y las condiciones de inscripción las fija la organización; en esta página no figuran importes.
+Las cuotas y las condiciones de inscripción las fija la organización.
 
 ## Dónde se alojan los corredores y qué hacer después
 

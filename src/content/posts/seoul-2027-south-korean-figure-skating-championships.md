@@ -33,7 +33,7 @@ faq:
   - q: How do I get to Mokdong Ice Rink by subway?
     a: Omokgyo Station on Line 5 is a short walk from the rink. Line 5 runs directly from Gimpo Airport and central Seoul. From Incheon Airport, visitors usually take AREX to Gimpo and change to Line 5.
   - q: Where are tickets and the session schedule published?
-    a: The Korean Skating Union publishes the timetable, skating order and admission details on its official site. No ticket price is given here; the current details are on the organiser's site.
+    a: The Korean Skating Union publishes the timetable, skating order and admission details on its official site. The organiser's website carries the latest ticket information.
   - q: Which days are the most important to watch?
     a: The weekend sessions on January 9 and 10 carry the free skates and the deciding scores. Those results count toward selection for international competitions.
   - q: What should I wear to watch skating at Mokdong?

@@ -31,12 +31,12 @@ gallery:
 tags:
   - abu dhabi
   - event
-quickAnswer: Ludovico Einaudi & UAE National Orchestra plays Etihad Arena on Yas Island, Abu Dhabi, on Sunday, January 24, 2027, pairing the Italian composer's piano with a full orchestra. The arena is on the Yas Bay waterfront, a short drive from Abu Dhabi's international airport and roughly half an hour from the city centre. No ticket prices or set times are given here; for those, go to the arena's official channels.
+quickAnswer: Ludovico Einaudi & UAE National Orchestra plays Etihad Arena on Yas Island, Abu Dhabi, on Sunday, January 24, 2027, pairing the Italian composer's piano with a full orchestra. The arena is on the Yas Bay waterfront, a short drive from Abu Dhabi's international airport and roughly half an hour from the city centre. The arena publishes ticket prices and performance times through its official channels.
 faq:
   - q: When and where is Ludovico Einaudi performing with the UAE National Orchestra?
     a: The concert takes place on Sunday, January 24, 2027, at Etihad Arena on the Yas Bay waterfront, Yas Island, Abu Dhabi.
   - q: Where are tickets sold?
-    a: Tickets for Etihad Arena shows normally go through the arena's official website, which holds the ticket categories, seating plans and entry rules. No prices are given here; the current figures are on the official listing.
+    a: Tickets for Etihad Arena shows normally go through the arena's official website, which holds the ticket categories, seating plans and entry rules. Current ticket prices appear on the official event listing.
   - q: How do I get to Etihad Arena from Abu Dhabi city or Dubai?
     a: Most people come by car, taxi, Careem or Uber. It's about 30 minutes from central Abu Dhabi and a short drive from the airport. From Dubai it's usually a bit over an hour by road. There is parking around Yas Bay.
   - q: Is it a seated concert, and what should I wear?
@@ -70,7 +70,7 @@ His best-known pieces are familiar even to people who couldn't name him:
 - **"Una Mattina"** and **"I Giorni"**, from his earlier solo albums
 - **"Le Onde"** and **"Divenire"**, the second a natural fit for orchestral forces
 
-No setlist for this concert is listed here. The pieces above are the ones his audiences usually hope to hear, not a programme.
+The pieces above are the ones his audiences usually hope to hear, not a programme.
 
 ## Etihad Arena on Yas Bay
 
@@ -105,7 +105,7 @@ This crowd keeps quiet in a way rock arena crowds don't. A few habits make the n
 - **Late arrivals wait.** Ushers at seated orchestral shows commonly hold latecomers until a break between pieces.
 - **Dress is smart-casual.** Abu Dhabi expects modest dress in public places, and the arena's air conditioning makes a light layer useful.
 
-Ticketing for Etihad Arena shows normally runs through the arena's official website. That's where ticket categories, seating plans and entry rules for this concert are held. Ticket prices aren't given here. The current figures appear on the official listing, and resale outside official channels is where fans most often get caught out.
+Ticketing for Etihad Arena shows normally runs through the arena's official website. That's where ticket categories, seating plans and entry rules for this concert are held. Current ticket prices appear on the official listing, and resale outside official channels is where fans most often get caught out.
 
 Bag rules at large UAE venues tend to be strict. Bring only a small bag; a full backpack or camera kit will slow you down at the security line.
 

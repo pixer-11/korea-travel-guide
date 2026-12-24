@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vitoria-gasteiz-vitoria-gasteiz-half-marathon-media-maraton-de-vitoria-gasteiz
-srcHash: '2a10e905d978'
+srcHash: '35b19f5f2c41'
 title: 'Media Maratón de Vitoria-Gasteiz: fechas, dorsales y lugar (Vitoria-Gasteiz)'
 description: La fecha de la Media Maratón de Vitoria-Gasteiz de 2026 es el domingo 20 de diciembre de 2026. La carrera recorre las calles de Vitoria-Gasteiz, capital de Álava, en el País Vasco.
 quickAnswer: La fecha de la Media Maratón de Vitoria-Gasteiz de 2026 es el domingo 20 de diciembre de 2026. Su recorrido transcurre por las calles de Vitoria-Gasteiz, capital de Álava, en el País Vasco. Es una prueba anual en ruta de 21.1km, y lo que aquí equivale a una entrada es el dorsal. La organización gestiona los dorsales, el recorrido y la información de salida a través de sus canales oficiales.
@@ -28,7 +28,7 @@ Se trata de una prueba anual en ruta de 21.1km por la capital vasca. Para lo que
 
 La edición de 2026 es el domingo 20 de diciembre. En castellano, la prueba se llama Media Maratón de Vitoria-Gasteiz; en euskera, la otra lengua oficial de la ciudad, una media maratón es una *erdi maratoia*.
 
-En una carrera en ruta, lo que equivale a una entrada es el *dorsal*. Para ver la prueba desde la acera, el público no necesita nada. En la web oficial de la carrera, la organización publica la inscripción, el mapa del recorrido y la información sobre la zona de salida. Aquí no se indican precios ni se cita ninguno.
+En una carrera en ruta, lo que equivale a una entrada es el *dorsal*. Para ver la prueba desde la acera, el público no necesita nada. En la web oficial de la carrera, la organización publica la inscripción, el mapa del recorrido y la información sobre la zona de salida.
 
 Antes de la salida, los corredores recogen:
 

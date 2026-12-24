@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-katseye-wildworld-tour
-srcHash: '0e15428de67d'
+srcHash: 'e3d4a70e0473'
 title: 'KATSEYE Wildworld Tour en Chicago: fechas, entradas y recinto'
 description: La fecha de Chicago del KATSEYE Wildworld Tour es el jueves 5 de noviembre de 2026, en el United Center (1901 W. Madison Street), en el barrio de Near West Side.
 quickAnswer: 'La fecha de Chicago del KATSEYE Wildworld Tour es el jueves 5 de noviembre de 2026, en el United Center (1901 W. Madison Street), en el barrio de Near West Side. El pabellón queda a unas 2 millas al oeste del Loop. La mayoría de los fans llega en los autobuses #19 United Center Express o #20 Madison de la CTA, o bien a pie desde las estaciones de las líneas Verde y Rosa.'
@@ -28,7 +28,7 @@ Chicago es una de las paradas del Wildworld Tour. El espectáculo se monta en la
 
 KATSEYE nació de *The Debut: Dream Academy*, el concurso de HYBE y Geffen Records que buscó integrantes por todo el mundo. De ahí surgió un grupo femenino que combina el sistema de formación del K-pop con una base de pop estadounidense. Sus miembros proceden de varios países, y eso se nota en el público, donde los fans cantan con acentos de todo tipo.
 
-Canciones como «Debut», «Touch» y «Gnarly» se hicieron famosas primero en internet. Los seguidores no solo se saben las letras, sino también las coreografías. Durante los pasajes de baile se ven los móviles en alto, y los cánticos de los fans llegan justo a tiempo. Esta guía no recoge el repertorio de la gira ni los posibles teloneros.
+Canciones como «Debut», «Touch» y «Gnarly» se hicieron famosas primero en internet. Los seguidores no solo se saben las letras, sino también las coreografías. Durante los pasajes de baile se ven los móviles en alto, y los cánticos de los fans llegan justo a tiempo.
 
 ## Cómo llegar al Near West Side
 
@@ -65,4 +65,3 @@ La mayoría de los fans que vienen de fuera se aloja en el Loop o en el West Loo
 
 Lo básico es breve: KATSEYE, el Wildworld Tour, el United Center y el 5 de noviembre de 2026. Los conciertos del pabellón y sus enlaces oficiales de venta de entradas aparecen en el calendario de eventos del United Center. Las webs de reventa funcionan al margen de esa venta oficial, y en los grandes fandoms es habitual que los propios seguidores se avisen unos a otros de los anuncios falsos que surgen en torno a las fechas importantes.
 
-Esta guía no incluye los precios de las entradas, el horario de apertura de puertas ni la duración del concierto.

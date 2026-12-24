@@ -61,7 +61,7 @@ Players on a budget often book rooms in Sant Boi itself or in neighbouring Corne
 
 ## Inside the playing hall
 
-The organisers set the venue, the round times and the entry fees for players. This guide gives no figures for any of them. At FIDE-rated opens across Spain, spectators can usually watch the top boards from behind a rope or barrier. Live game boards often run on screens or online for those who cannot attend.
+The organisers set the venue, the round times and the entry fees for players. At FIDE-rated opens across Spain, spectators can usually watch the top boards from behind a rope or barrier. Live game boards often run on screens or online for those who cannot attend.
 
 The FIDE Laws of Chess shape how the room works:
 

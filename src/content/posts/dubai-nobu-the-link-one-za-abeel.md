@@ -44,7 +44,7 @@ Getting into the building isn't like walking into a street-level restaurant. The
 
 ## The food and the room
 
-Details on a fixed menu weren't available at the time of writing, and Nobu's Dubai locations tend to rotate signature dishes with seasonal specials, so treat any specific dish name as illustrative rather than guaranteed. What you can expect, based on the brand's identity, is the house language of Japanese technique layered with Peruvian citrus and chili.
+Nobu's Dubai locations tend to rotate signature dishes with seasonal specials, so a particular dish may not always be available. What you can expect, based on the brand's identity, is the house language of Japanese technique layered with Peruvian citrus and chili.
 
 - Signature-style dishes built around miso, yuzu, and tiradito-style preparations
 - A sushi and robata component alongside cooked mains

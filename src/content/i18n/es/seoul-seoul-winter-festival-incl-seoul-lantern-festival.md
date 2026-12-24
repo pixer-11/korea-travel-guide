@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-seoul-winter-festival-incl-seoul-lantern-festival
-srcHash: '17960d70d920'
+srcHash: 'ed2891928a99'
 title: 'Festival de Invierno de Seúl (con el Festival de Linternas de Seúl): fechas, entradas y sedes (Seúl)'
 description: Las fechas del Festival de Invierno de Seúl, que incluye el Festival de Linternas de Seúl, son del 11 de diciembre de 2026 al 31 de enero de 2027. Son 52 días de programa repartidos entre la plaza de Gwanghwamun, el arroyo Cheonggyecheon, la plaza de Seúl, el DDP, Bosingak y el parque Ttukseom Hangang.
 quickAnswer: Las fechas del Festival de Invierno de Seúl, que incluye el Festival de Linternas de Seúl, son del 11 de diciembre de 2026 al 31 de enero de 2027. Son 52 días de programa repartidos entre la plaza de Gwanghwamun, el arroyo Cheonggyecheon, la plaza de Seúl, el DDP, Bosingak y el parque Ttukseom Hangang. El Gobierno Metropolitano de Seúl publica en english.seoul.go.kr el calendario, la información sobre las sedes y, si los hay, los enlaces de venta de entradas o de reserva. Las linternas del Cheonggyecheon lucen más cuando ya ha anochecido, y las sedes del centro están tan próximas entre sí que se pueden recorrer a pie en una sola tarde.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está el Festival de Linternas de Seúl y cuál es la estación de metro más cercana?
     a: Las linternas se extienden a lo largo del arroyo Cheonggyecheon a partir de la plaza Cheonggye, junto a la escultura Spring. La estación más cercana al extremo occidental del arroyo es la de Gwanghwamun (línea 5), aunque la de Jonggak (línea 1) también queda a poca distancia.
   - q: ¿Dónde se publican las entradas y las reservas?
-    a: El organizador publica en english.seoul.go.kr la información sobre la venta de entradas y las reservas de la pista de hielo, de los programas del río Han y del resto de actividades. Es en esa web donde figuran los precios vigentes; aquí no se indica ninguna cifra.
+    a: El organizador publica en english.seoul.go.kr la información sobre la venta de entradas y las reservas de la pista de hielo, de los programas del río Han y del resto de actividades. En esa web también figuran los precios vigentes.
   - q: ¿Cuánto tiempo hace falta para ver el festival?
     a: 'La mayoría de los visitantes dedica entre dos y tres horas a recorrer a pie las sedes del centro: Gwanghwamun, el paseo de las linternas, Bosingak y la plaza de Seúl. Para ir al DDP y al parque Ttukseom Hangang hay que tomar el metro por separado.'
   - q: ¿Qué ocurre en Bosingak en Nochevieja?

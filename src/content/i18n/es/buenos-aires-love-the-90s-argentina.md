@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: buenos-aires-love-the-90s-argentina
-srcHash: 'd8cb8c94b205'
+srcHash: 'c3df0f7c27a0'
 title: 'Love The 90s Argentina: fechas, entradas y recinto (Buenos Aires)'
 description: Love The 90s Argentina es un concierto nostálgico en el Movistar Arena de Buenos Aires con fecha del sábado 13 de marzo de 2027.
-quickAnswer: Love The 90s Argentina es un concierto nostálgico en el Movistar Arena de Buenos Aires con fecha del sábado 13 de marzo de 2027. En el cartel coinciden varios artistas de pop, dance y eurodance de los años noventa. Los enlaces de venta de entradas y el orden de actuación los publican el organizador y el recinto; en esta página no figuran precios ni horarios de los pases.
+quickAnswer: Love The 90s Argentina es un concierto nostálgico en el Movistar Arena de Buenos Aires con fecha del sábado 13 de marzo de 2027. En el cartel coinciden varios artistas de pop, dance y eurodance de los años noventa. Los enlaces de venta de entradas y el orden de actuación los publican el organizador y el recinto.
 faq:
   - q: ¿Cuándo y dónde es Love The 90s Argentina?
     a: La fecha es el sábado 13 de marzo de 2027 y el recinto, el Movistar Arena, en la calle Humboldt del barrio de Villa Crespo, en Buenos Aires.
@@ -51,7 +51,7 @@ Algunas costumbres locales resultan útiles:
 
 ## Entradas, clima y qué llevar
 
-El organizador publica en sus canales oficiales los enlaces de venta, las categorías de localidades y las normas del recinto. El Movistar Arena, por su parte, anuncia su programación en su propio sitio web. Aquí no se indican precios: la cifra de referencia es la que figure en esas páginas.
+El organizador publica en sus canales oficiales los enlaces de venta, las categorías de localidades y las normas del recinto. El Movistar Arena, por su parte, anuncia su programación en su propio sitio web. Los precios de referencia son los que figuran en esas páginas.
 
 A mediados de marzo Buenos Aires vive el final del verano, con calor, humedad frecuente y alguna tormenta al caer la tarde. Como el recinto es cubierto, basta con una prenda ligera para el trayecto y la espera en la fila.
 

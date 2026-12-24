@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-foo-fighters-india-tour-bengaluru
-srcHash: 'dd9b0a7b0ac9'
+srcHash: '126022fce929'
 title: 'Gira de Foo Fighters por la India en Bengaluru: fecha, entradas y recinto'
 description: El concierto de Foo Fighters en Bengaluru, dentro de su gira por la India, es el 29 de enero de 2027 en Bengaluru LIVE. BookMyShow (in.bookmyshow.com) publica las entradas y el horario.
 quickAnswer: El concierto de Foo Fighters en Bengaluru, dentro de su gira por la India, es el 29 de enero de 2027 en Bengaluru LIVE. BookMyShow (in.bookmyshow.com) publica las entradas y el horario. De los dos conciertos del grupo en la India, el de Bengaluru es el primero; el de Bombay (Mumbai) es el 31 de enero de 2027.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: BookMyShow es a la vez la plataforma de venta y la organizadora. En in.bookmyshow.com y en la aplicación de BookMyShow figuran la página del evento, las categorías de entrada y los precios vigentes.
   - q: ¿Cuánto suele durar un concierto de Foo Fighters?
-    a: El grupo es conocido por sus actuaciones largas, que a menudo superan las dos horas. El repertorio exacto no se da a conocer de antemano.
+    a: El grupo es conocido por sus actuaciones largas, que a menudo superan las dos horas.
   - q: ¿Qué tiempo hace en Bengaluru a finales de enero?
     a: A finales de enero el clima es seco y templado. Por la noche la temperatura suele bajar a unos 15 grados, así que el público acostumbra a llevar una prenda ligera de abrigo.
   - q: ¿Cómo vuelve la gente a casa después de los grandes conciertos en Bengaluru?
@@ -40,11 +40,11 @@ Estos son algunos aspectos que el público indio suele tener en cuenta:
 - **Leer con atención el nombre de cada categoría.** En los conciertos multitudinarios de la India es habitual dividir la pista en varias zonas de pie escalonadas, y el nombre de la zona importa más que el precio.
 - **Conservar la confirmación en la aplicación.** En la entrada, el personal suele escanear el código desde ahí o desde la copia recibida por correo electrónico.
 
-Los precios y los detalles de cada categoría aparecen en la página del evento de BookMyShow, por lo que no se reproducen aquí.
+Los precios y los detalles de cada categoría aparecen en la página del evento de BookMyShow.
 
 ## Cómo suena una noche de Foo Fighters
 
-Tras la disolución de Nirvana, Dave Grohl fundó Foo Fighters en 1994. Desde entonces, el grupo ha llenado estadios con canciones que durante la década de 2000 sonaron en todas las residencias universitarias de la India. Aunque nadie conoce de antemano el repertorio de la noche, es fácil citar sus temas más célebres:
+Tras la disolución de Nirvana, Dave Grohl fundó Foo Fighters en 1994. Desde entonces, el grupo ha llenado estadios con canciones que durante la década de 2000 sonaron en todas las residencias universitarias de la India. Entre sus temas más célebres destacan los siguientes:
 
 - "Everlong"
 - "My Hero"

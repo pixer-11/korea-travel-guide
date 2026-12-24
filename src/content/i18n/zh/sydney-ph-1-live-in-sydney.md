@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: sydney-ph-1-live-in-sydney
-srcHash: 'fa2d89042b99'
+srcHash: '6d0df85226c8'
 title: pH-1悉尼演唱会：日期、门票与场地（悉尼）
 description: pH-1悉尼演唱会仅此一场，日期为2027年1月15日，地点在悉尼摩尔公园（Moore Park）的Liberty Hall。
-quickAnswer: pH-1悉尼演唱会仅此一场，日期为2027年1月15日，地点在悉尼摩尔公园（Moore Park）的Liberty Hall。场馆位于福克斯制片厂旁的娱乐区（Entertainment Quarter）内，从摩尔公园轻轨站步行过去很近。票务、入场时间和年龄限制等信息都写在演出的售票页面上，本文不涉及票价。
+quickAnswer: pH-1悉尼演唱会仅此一场，日期为2027年1月15日，地点在悉尼摩尔公园（Moore Park）的Liberty Hall。场馆位于福克斯制片厂旁的娱乐区（Entertainment Quarter）内，从摩尔公园轻轨站步行过去很近。票务、入场时间和年龄限制等信息都写在演出的售票页面上。
 faq:
   - q: pH-1悉尼演唱会的时间和地点是什么？
     a: 日期为2027年1月15日，地点是悉尼摩尔公园娱乐区（Entertainment Quarter）内的Liberty Hall。
@@ -22,7 +22,7 @@ faq:
 
 悉尼站的日期为2027年1月15日，场地是Liberty Hall。它位于摩尔公园（Moore Park）的娱乐区（Entertainment Quarter）内，距中央商务区东南方向约几公里。
 
-演出只有一晚，本次行程也没有列入澳大利亚其他城市。对悉尼的韩国嘻哈乐迷来说，这是在俱乐部规模的场地里现场听pH-1的唯一机会。票价、入场时间和年龄规定都公布在演出的售票页面上，本文不作介绍。
+演出只有一晚。对悉尼的韩国嘻哈乐迷来说，这是在俱乐部规模的场地里现场听pH-1的唯一机会。票价、入场时间和年龄规定都公布在演出的售票页面上。
 
 ## 这位说唱歌手是谁
 

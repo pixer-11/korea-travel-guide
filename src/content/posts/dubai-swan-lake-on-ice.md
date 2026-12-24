@@ -30,7 +30,7 @@ faq:
   - q: What are the dates and venue for Swan Lake on Ice in Dubai?
     a: The dates are Thursday January 14 to Sunday January 17, 2027, and the venue is Dubai Opera in the Opera District of Downtown Dubai.
   - q: Where are tickets and show times published?
-    a: Dubai Opera publishes the performance times, seating plan, prices and ticket links on its event page at dubaiopera.com. No figures are given here because the official page is the reliable source.
+    a: Dubai Opera publishes the performance times, seating plan, prices and ticket links on its event page at dubaiopera.com.
   - q: What is the nearest Metro station to Dubai Opera?
     a: Burj Khalifa/Dubai Mall on the Red Line. A covered link bridge leads into The Dubai Mall, then it is a walk along Burj Lake to the Opera. Most people allow 15–20 minutes from the platform.
   - q: Is there a dress code?

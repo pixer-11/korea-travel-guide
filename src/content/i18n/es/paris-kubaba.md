@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-kubaba
-srcHash: '799bdc7ed14f'
+srcHash: '24c445c85e38'
 title: Kubaba en París
 description: Kubaba es un llamativo y nuevo restaurante levantino de Benjamin Cohen y Julien Casbas, del Dalia Group, instalado en una antigua carnicería de 360 metros cuadrados cerca de la Place du Marché Saint-Honoré, en el distrito 1.
 quickAnswer: 'Kubaba es un llamativo y nuevo restaurante levantino de Benjamin Cohen y Julien Casbas, del Dalia Group, instalado en una antigua carnicería de 360 metros cuadrados cerca de la Place du Marché Saint-Honoré, en el distrito 1. Vale la pena ir tanto por la puesta en escena —con alfombra de leopardo y motivos de tienda khaïma— como por platos como el pan malka con mantequilla de cardamomo y pistacho, o la ternera al estilo tanjia. Eso sí, conviene reservar con antelación: es una de las aperturas más comentadas de París en 2026 y las mesas escasean. Antes de ir, confirme directamente con el restaurante los horarios vigentes y su política de reservas.'
@@ -36,7 +36,7 @@ La carta se inspira en la cocina levantina y ya cuenta con un par de platos estr
 
 Más allá de la comida, el propio diseño ya justifica la visita: la ambientación de tienda khaïma y el detalle de la alfombra de leopardo dan a cada una de las tres plantas su propio carácter, así que conviene preguntar al personal si es posible recorrer más allá de la planta asignada, siempre que el restaurante no esté a plena capacidad.
 
-Al tratarse de una apertura reciente que está generando mucha cobertura mediática, algunos detalles concretos —como los horarios exactos, los precios o si ciertos platos forman parte de una carta fija o rotativa— no estaban confirmados en el momento de escribir esta guía. Conviene revisar los canales oficiales del restaurante o una plataforma de reservas como TheFork o Zenchef poco antes de la visita para confirmar los horarios y la carta vigentes.
+El restaurante acaba de abrir y está recibiendo mucha atención de los medios. Conviene revisar los canales oficiales del restaurante o una plataforma de reservas como TheFork o Zenchef poco antes de la visita para confirmar los horarios y la carta vigentes.
 
 ## Cuándo ir y cómo reservar
 

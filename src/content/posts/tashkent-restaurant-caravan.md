@@ -8,7 +8,7 @@ pubDate: '2026-09-09'
 tags:
   - tashkent
   - new & trending
-quickAnswer: Restaurant Caravan is a multi-story Uzbek restaurant in Tashkent known for serving two distinct styles of plov and for a following that includes local celebrities. It's best treated as a proper sit-down meal rather than a quick stop, with both an indoor dining room built around dark wood and a summer terrace for warmer months. Book ahead if you can and confirm current hours before heading over, since this guide can't promise a live schedule.
+quickAnswer: Restaurant Caravan is a multi-story Uzbek restaurant in Tashkent known for serving two distinct styles of plov and for a following that includes local celebrities. It's best treated as a proper sit-down meal rather than a quick stop, with both an indoor dining room built around dark wood and a summer terrace for warmer months. Book ahead if you can and confirm current hours before heading over.
 faq:
   - q: Where is Restaurant Caravan located?
     a: It's in Tashkent, Uzbekistan. Confirm the exact address and neighborhood when booking, as multi-location or updated addresses are common for popular restaurants.

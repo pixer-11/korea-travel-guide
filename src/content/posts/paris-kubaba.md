@@ -47,7 +47,7 @@ The closest metro stations are Pyramides (Line 7) and Tuileries (Line 1), both a
 
 The menu draws on Levantine cooking with a few signature dishes already generating buzz: malka bread served with a cardamom-pistachio butter, and a tanjia-style veal dish referencing the slow-cooked Moroccan tanjia tradition. Expect a menu built around shareable plates and bread-forward starters, in keeping with the communal, tent-camp aesthetic of the room. Beyond the food, the design itself is worth the visit — the khaïma-tent styling and leopard-carpet detailing across three distinct floors give each level its own character, so it's worth asking staff whether you can see more than just your assigned floor if the restaurant isn't at capacity.
 
-Because this is a newly opened restaurant riding a wave of press coverage, specifics like exact opening hours, price points, and whether certain dishes remain on a fixed or rotating menu were not confirmed at the time of writing. Check the restaurant's official channels or a reservation platform like TheFork or Zenchef shortly before your visit to confirm current hours and menu details.
+The restaurant has recently opened and is attracting considerable press coverage. Check the restaurant's official channels or a reservation platform like TheFork or Zenchef shortly before your visit to confirm current hours and menu details.
 
 ## When to go and how to book
 

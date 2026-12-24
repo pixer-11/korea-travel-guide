@@ -103,8 +103,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-10-28'
 ---
-> Facts are pulled from live Google Places data; images are licensed or public domain. See our [editorial policy](/about).
-
 You clear the entrance gate and the traffic noise outside just disappears, replaced by clipped hedges stretching toward a horizon of palm avenues. Nongnooch covers roughly 500 acres, so the scale hits you immediately: this isn't a city park, it's a landscaped estate with its own tram routes.
 
 ## What's actually inside

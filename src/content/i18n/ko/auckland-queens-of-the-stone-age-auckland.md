@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: auckland-queens-of-the-stone-age-auckland
-srcHash: '6857efc81458'
+srcHash: 'f6a30d44b63e'
 title: '퀸스 오브 더 스톤 에이지 오클랜드 공연: 일정, 티켓, 공연장 안내 (오클랜드)'
 description: 퀸스 오브 더 스톤 에이지의 오클랜드 공연 일정은 2026년 12월 20일 일요일 밤이며, 장소는 스파크 아레나입니다.
 quickAnswer: 퀸스 오브 더 스톤 에이지의 오클랜드 공연 일정은 2026년 12월 20일 일요일 밤이고, 장소는 스파크 아레나(Spark Arena)입니다. 스파크 아레나는 오클랜드 도심(CBD) 동쪽 끝자락인 파넬(Parnell)의 마후후 크레센트(Mahuhu Crescent)에 있습니다. 철도와 버스가 모이는 브리토마트(Britomart)에서 걸어서 10분 정도 걸립니다. 스파크 아레나 웹사이트에는 공연장의 행사 목록과 함께 공연별 티켓 판매처가 나와 있습니다.
@@ -28,8 +28,6 @@ faq:
 - 「고 위드 더 플로(Go With the Flow)」
 - 「리틀 시스터(Little Sister)」
 - 「메이크 잇 윗 추(Make It Wit Chu)」
-
-세트리스트와 오프닝 공연자, 입장 시간은 이 글에 적지 않았습니다.
 
 ## 스파크 아레나 내부
 

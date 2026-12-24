@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: val-d-isere-val-d-isere-alpine-ski-world-cup-criterium-de-la-premiere-neige
-srcHash: '88546568de9a'
+srcHash: '346743941f94'
 title: 'Copa del Mundo de Esquí Alpino de Val d''Isère (Critérium de la Première Neige): fechas, entradas y sede (Val d''Isère)'
 description: Las fechas de la Copa del Mundo de Esquí Alpino de Val d'Isère (Critérium de la Première Neige) en su edición de 2026 son el 12 y el 13 de diciembre. El programa incluye un eslalon gigante y un eslalon masculinos en Val d'Isère, en el valle francés de la Tarentaise.
 quickAnswer: Las fechas de la Copa del Mundo de Esquí Alpino de Val d'Isère (Critérium de la Première Neige) en su edición de 2026 son el 12 y el 13 de diciembre. El programa incluye un eslalon gigante y un eslalon masculinos en Val d'Isère, en el valle francés de la Tarentaise. Como la meta está en el propio pueblo, al pie de la Face de Bellevarde, se puede ir andando desde el hotel hasta la zona de llegada. La web oficial del evento y la oficina de turismo de Val d'Isère ofrecen la información sobre entradas y acceso del público.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a Val d'Isère para ver la carrera?
     a: La estación de tren más próxima es la de Bourg-Saint-Maurice, a unos 30 km por la carretera D902. Los principales aeropuertos son los de Ginebra, Lyon y Chambéry, desde los que salen autocares de traslado durante la temporada de esquí. Cuando las condiciones lo exigen, en esta carretera son obligatorios los neumáticos de invierno o las cadenas.
   - q: ¿Dónde se puede consultar la información sobre entradas y espectadores?
-    a: La web oficial del evento y la oficina de turismo de Val d'Isère recogen todo lo relativo a la venta de entradas, el acceso a las gradas y las zonas para el público. En esta guía no figuran precios; esas fuentes ofrecen la información actualizada.
+    a: La web oficial del evento y la oficina de turismo de Val d'Isère recogen todo lo relativo a la venta de entradas, el acceso a las gradas y las zonas para el público.
   - q: ¿Se puede esquiar durante la estancia para ver la carrera?
     a: Sí. La competición suele coincidir con uno de los primeros fines de semana de la temporada en el Espace Killy. Muchos espectadores suben en la telecabina Olympique entre manga y manga, esquían un rato y vuelven a bajar para ver la segunda.
 ---
@@ -46,7 +46,7 @@ Durante el fin de semana de la carrera, el pueblo se llena por completo. Los vis
 
 La zona de llegada es una amplia hondonada nevada, con gradas y espacio para seguir la carrera de pie detrás de las vallas. En una gran pantalla se ve la parte alta del recorrido, de modo que es posible seguir a cada corredor durante todo el descenso. El espacio reservado al líder está junto a la línea de meta, y la reacción del público cada vez que aparece un nuevo mejor tiempo contribuye en gran medida al ambiente.
 
-La web oficial del evento y la oficina de turismo de Val d'Isère detallan las condiciones de venta de entradas, el acceso a las gradas y las zonas destinadas al público. En esta guía no figuran precios; esas fuentes recogen la información actualizada.
+La web oficial del evento y la oficina de turismo de Val d'Isère detallan las condiciones de venta de entradas, el acceso a las gradas y las zonas destinadas al público.
 
 Conviene llevar ropa de montaña adecuada. A mediados de diciembre, el fondo del valle está a unos 1850 m de altitud, y el frío se nota enseguida cuando se permanece quieto a la sombra de la Face. Unas botas con aislamiento térmico son más importantes que una chaqueta de esquí.
 

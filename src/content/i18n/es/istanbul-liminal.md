@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-liminal
-srcHash: '5aba78f8746f'
+srcHash: '53721e77ae12'
 title: 'Liminal: guía de viaje de Estambul'
 description: Liminal es un bar de cócteles de Suadiye, en el lado asiático de Estambul, que abrió a principios de 2026 y se ha convertido rápidamente en uno de los temas de conversación del barrio.
 quickAnswer: Liminal es un bar de cócteles de Suadiye, en el lado asiático de Estambul, que abrió a principios de 2026 y se ha convertido rápidamente en uno de los temas de conversación del barrio. Su propuesta gira en torno a una carta de cócteles de autor dividida en tres partes, encabezada por "Another Perspective", una reinterpretación del Negroni. Conviene ir con calma, pensando en disfrutar de la velada en torno a la copa más que en una parada rápida, y confirmar antes el horario y la posibilidad de reservar, ya que se trata de un local recién inaugurado.
@@ -36,7 +36,7 @@ El resultado más conocido es "Another Perspective", una reinterpretación del N
 
 Suadiye se ubica en el tramo de Kadıköy que da al mar de Mármara, uno de los varios barrios cercanos a la costa que han vivido una gentrificación constante durante la última década sin perder su carácter residencial. Se puede llegar desde el centro de Estambul en la línea de tren Marmaray, o en ferry hasta el propio Kadıköy y luego en taxi o dolmuş (minibús compartido), ya que Suadiye queda un poco más lejos por la costa que la terminal principal de ferris de Kadıköy.
 
-Al tratarse de un local realmente nuevo, no se han publicado con suficiente claridad los horarios exactos de apertura como para indicarlos aquí con certeza. Conviene comprobar el horario actual del local y si es necesario reservar antes de ir, especialmente en fin de semana, ya que las nuevas aperturas en Estambul suelen llenarse rápido durante su primer año mientras se corre la voz.
+El bar acaba de abrir. Conviene comprobar el horario actual del local y si es necesario reservar antes de ir, especialmente en fin de semana, ya que las nuevas aperturas en Estambul suelen llenarse rápido durante su primer año mientras se corre la voz.
 
 ## Por qué forma parte del cambio que vive Suadiye
 

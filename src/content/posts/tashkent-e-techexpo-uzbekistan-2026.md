@@ -34,7 +34,7 @@ faq:
   - q: What does the exhibition cover?
     a: It is the 5th anniversary International Exhibition of Electronics, Electrical Engineering and Innovative Technologies, so expect components, cables, lighting, power equipment, automation and related tech from exhibitors.
   - q: Who handles tickets and visitor registration?
-    a: Tickets and visitor registration go through the event organiser. No price is given here, and any cost is set by the organiser.
+    a: Tickets and visitor registration go through the event organiser. The organiser sets any fees.
   - q: What is there to do near the venue?
     a: The Japanese Garden and Tashkent TV Tower are next door. Amir Timur Square and Chorsu Bazaar are a short metro or taxi ride away.
 aiGenerated: true

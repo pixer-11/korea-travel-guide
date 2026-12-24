@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-jakarta-old-town
-srcHash: 'bb62be0b48bd'
+srcHash: '0c62c140607b'
 title: 'Ciudad Vieja de Yakarta: guía de viaje (4.1★)'
 description: La Ciudad Vieja de Yakarta se encuentra en Jalan Kali Besar Timur, en Pinangsia (Taman Sari, Yakarta Occidental). Tiene una valoración de 4.1★ en 181 reseñas. Aquí encontrará lo que opinan los visitantes, además de horarios y consejos.
 quickAnswer: La Ciudad Vieja de Yakarta se encuentra en Jalan Kali Besar Timur, en Pinangsia (Taman Sari, Yakarta Occidental), y ocupa la orilla del canal de Kota Tua, el antiguo núcleo colonial neerlandés de Batavia. Para llegar, tome la KRL Commuter Line o el Corredor 1 de TransJakarta hasta Kota y luego recorra a pie el paseo del canal hasta la plaza Fatahillah. Conviene reservarle entre dos y tres horas, a ser posible a primera hora de la mañana o al final de la tarde, antes de que apriete el calor.
@@ -20,7 +20,7 @@ faq:
 
 ## El canal sobre el que nació Batavia
 
-El Kali Besar es un canal recto de aguas encauzadas entre muros. En su orilla este, donde se sitúa este lugar, se alinean oficinas coloniales y antiguos almacenes de la época de la Compañía Neerlandesa de las Indias Orientales. Algunos edificios se han restaurado y lucen pintura nueva. En otros siguen las contraventanas cerradas y crecen plantas entre las cornisas.
+El Kali Besar es un canal recto de aguas encauzadas entre muros. En su orilla este se alinean oficinas coloniales y antiguos almacenes de la época de la Compañía Neerlandesa de las Indias Orientales. Algunos edificios se han restaurado y lucen pintura nueva. En otros siguen las contraventanas cerradas y crecen plantas entre las cornisas.
 
 Al reformarse las orillas se convirtieron en un paseo pavimentado con bancos y jardineras, de modo que el trayecto hasta la plaza Fatahillah resulta agradable y no obliga a ir esquivando coches. En la orilla oeste merece la pena buscar Toko Merah, la «Tienda Roja». Esta casa de comerciantes de ladrillo rojo sangre de buey data de la década de 1730 y figura entre los edificios más antiguos que se conservan en la ciudad.
 

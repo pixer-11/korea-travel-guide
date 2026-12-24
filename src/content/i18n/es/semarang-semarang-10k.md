@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: semarang-semarang-10k
-srcHash: '7187233123db'
+srcHash: '49fc69fa8115'
 title: 'Semarang 10K: fechas, inscripción y lugar de la carrera (Semarang)'
 description: La Semarang 10K es el domingo 13 de diciembre de 2026, con salida y meta en el Ayuntamiento de Semarang (Balai Kota Semarang), situado en la calle Jalan Pemuda, en pleno centro de Semarang (Java Central).
 quickAnswer: La Semarang 10K es el domingo 13 de diciembre de 2026, con salida y meta en el Ayuntamiento de Semarang (Balai Kota Semarang), situado en la calle Jalan Pemuda, en pleno centro de Semarang (Java Central). La organización publica en sus canales oficiales la información sobre la inscripción, los horarios de salida y la recogida de dorsales. Los corredores suelen alojarse cerca de Jalan Pemuda o de Simpang Lima para poder llegar a pie a la línea de salida.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es la Semarang 10K?
     a: La carrera es el domingo 13 de diciembre de 2026. La salida y la meta están en el Ayuntamiento de Semarang (Balai Kota Semarang), en la calle Jalan Pemuda, en el centro de la ciudad.
   - q: ¿Dónde se encuentra la información sobre la inscripción y el horario de salida?
-    a: La organización publica en sus canales oficiales todo lo relativo a la inscripción, las categorías, la hora de salida y la recogida de la bolsa del corredor. En esta guía no figuran ni las cuotas ni los horarios.
+    a: La organización publica en sus canales oficiales todo lo relativo a la inscripción, las categorías, la hora de salida y la recogida de la bolsa del corredor.
   - q: ¿Cómo llegan los corredores al Ayuntamiento la mañana de la carrera?
     a: Como las calles cercanas a la salida suelen estar cortadas al tráfico, los conductores de Grab y Gojek dejan a los corredores en el límite de la zona cerrada. Muchos participantes se alojan a poca distancia a pie, en los alrededores de Jalan Pemuda o de Simpang Lima.
   - q: ¿Qué tiempo hace durante la carrera?
@@ -32,11 +32,11 @@ Balai Kota Semarang es la sede del gobierno municipal. Su fachada da a Jalan Pem
 - **Kota Lama**: este barrio neerlandés restaurado, a poca distancia en coche hacia el este, se extiende en torno a la iglesia de cúpula de Gereja Blenduk.
 - **Simpang Lima**: es la gran plaza de cinco calles de la ciudad, con centros comerciales, hoteles y puestos de comida nocturnos.
 
-Esta guía se limita a la salida y la meta. Como el trazado lo fija la organización, aquí no describimos el recorrido.
+La organización fija el recorrido.
 
 ## Fechas, inscripción y dónde está la información
 
-La fecha de la carrera es el 13 de diciembre de 2026. La organización publica en sus canales oficiales la información sobre la inscripción, las categorías, la hora de salida y la recogida de la bolsa del corredor. Allí figura todo lo que esta página no recoge, incluidas las cuotas de inscripción, que no publicamos.
+La fecha de la carrera es el 13 de diciembre de 2026. La organización publica en sus canales oficiales la información sobre la inscripción, las categorías, la hora de salida y la recogida de la bolsa del corredor. Las cuotas de inscripción también figuran en esos canales.
 
 En Indonesia, las carreras urbanas suelen contar con una jornada de recogida de la bolsa del corredor antes de la prueba. En ella cada participante retira su dorsal, el chip de cronometraje y la camiseta oficial; el dorsal es obligatorio el día de la carrera. Esta recogida, que allí se conoce como *pengambilan race pack*, se organiza a menudo en un centro comercial o un hotel próximo a la salida.
 

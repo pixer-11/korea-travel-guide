@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-el-campero
-srcHash: 'c247699f174e'
+srcHash: 'e6cac584e699'
 title: 'El Campero: dónde comer en Madrid'
 description: El Campero, la sede madrileña del especialista en atún de Barbate, se ha instalado en un palacio del siglo XIX del barrio de Salamanca.
 quickAnswer: El Campero, la sede madrileña del especialista en atún de Barbate, se ha instalado en un palacio del siglo XIX del barrio de Salamanca. Aquí, el chef Julio Vázquez trabaja casi la totalidad del atún rojo, desde cortes fríos al estilo sashimi hasta lomo a la plancha y preparaciones cocinadas a fuego lento. Conviene reservar con antelación, ya que se trata de una de las aperturas más comentadas de la ciudad y las mesas escasean; antes de ir, confirme siempre el horario vigente y la política de reservas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué conviene pedir?
     a: El gran atractivo es la variedad de preparaciones de atún rojo, desde cortes crudos al estilo sashimi hasta versiones a la plancha y guisadas. Pregunte al personal por los formatos de degustación para probar varios cortes en una sola visita.
   - q: ¿Cuáles son el horario y los precios?
-    a: En el momento de escribir esta guía aún no estaban confirmados, ya que el local de Madrid abrió recientemente. Antes de ir, consulte los canales oficiales de El Campero o llame con antelación.
+    a: El local de Madrid acaba de abrir, así que conviene consultar el horario y los precios en los canales oficiales de El Campero o llamar antes de ir.
   - q: ¿Qué hay cerca para combinar la visita con turismo?
     a: Salamanca está muy cerca del parque de El Retiro y de las principales calles comerciales de Madrid, por lo que resulta fácil combinar una comida aquí con una tarde de paseo y compras.
 ---
@@ -50,7 +50,7 @@ Algunas notas prácticas:
 - Confirme el horario vigente y la política de reservas el mismo día en que piense ir
 - Pregunte por las opciones tipo degustación si quiere probar varios cortes de atún en lugar de decantarse por un solo plato
 
-Como la composición de la carta y los precios no estaban confirmados en el momento de redactar esta guía, conviene tratar como provisional cualquier nombre de plato o precio que se encuentre en otras fuentes hasta comprobarlo en los canales propios del restaurante.
+Conviene tomar como orientativos los nombres de los platos y los precios que aparezcan en otras fuentes hasta comprobarlos en los canales oficiales del restaurante.
 
 ## Cómo visitarlo como un local
 

@@ -15,7 +15,7 @@ faq:
   - q: Do I need a reservation at Filthy Animal?
     a: 'Plan as if you do. Yelp ranked it the #1 Best New Restaurant in the U.S. for 2026, so demand is high. Check its official website or social channels for the current reservation and walk-in policy and book as early as you can, especially for weekend evenings.'
   - q: What are the opening hours?
-    a: We haven't listed hours because new restaurants change them often. Check the restaurant's official channels or its Google or Yelp listing on the day you plan to go.
+    a: New restaurants often change their opening hours. Check the restaurant's official channels or its Google or Yelp listing on the day you plan to go.
   - q: How do I get to Tempe from Phoenix Sky Harbor Airport?
     a: Sky Harbor borders Tempe to the west, so a car or rideshare gets you there quickly. Valley Metro Rail also runs through Tempe, and the Tempe Streetcar serves downtown and the Mill Avenue area. Check the restaurant's address to choose the best route.
   - q: What can I do nearby before or after dinner?
@@ -51,7 +51,7 @@ The practical result is simple: more people now want a table. A restaurant that 
 
 The theme is jungle. That's a deliberate contrast in a city where the land outside is saguaro country and summer afternoons are among the hottest in the U.S. Stepping into a jungle-themed room from a Tempe street is part of the fun.
 
-This guide doesn't list the menu, the décor or a house specialty. Check the restaurant's own website or social accounts for the current menu. Recent Yelp photos will show you the room as it looks now. Both are better guides than a description that might be out of date by the time you go.
+Check the restaurant's own website or social accounts for the current menu. Recent Yelp photos will show you the room as it looks now. Both are better guides than a description that might be out of date by the time you go.
 
 ## Getting a Table Without the Scramble
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: barcelona-jay-wheeler-concert
-srcHash: '1f2c7808f1d6'
+srcHash: 'b8a99c7766fa'
 title: Jay Wheeler巴塞罗那演唱会：日期、门票与场馆
 description: Jay Wheeler巴塞罗那演唱会的日程为2026年12月19日（星期六），地点是蒙锥克山（Montjuïc）上的奥运场馆圣乔治宫体育馆（Palau Sant Jordi）。
 quickAnswer: Jay Wheeler巴塞罗那演唱会的日程为2026年12月19日（星期六），地点是蒙锥克山（Montjuïc）上的奥运场馆圣乔治宫体育馆（Palau Sant Jordi）。大多数歌迷乘地铁到西班牙广场站（Espanya，L1/L3线），再搭户外自动扶梯上山，或换乘公交车坐一小段路，抵达奥林匹克环（Anella Olímpica）。
@@ -13,7 +13,7 @@ faq:
   - q: 散场后观众怎么回去？
     a: 多数歌迷步行下山回到西班牙广场站。巴塞罗那地铁周六通宵运营，演唱会结束后仍有夜班列车。
   - q: 票价和座位图在哪里查询？
-    a: 该演出所列的售票方公布了当时的票档、座位图和价格。由于价格会变动，本指南不列具体数字。
+    a: 该演出所列的售票方公布了当时的票档、座位图和价格。票价可能会有变动。
   - q: 场馆附近还有哪些去处？
     a: 奥林匹克体育场、蒙锥克通讯塔、加泰罗尼亚国家艺术博物馆、米罗基金会和蒙锥克城堡都在同一座山上。演出前，观众通常会去塞克村（Poble-sec）的布莱街（Carrer de Blai）吃饭。
 ---

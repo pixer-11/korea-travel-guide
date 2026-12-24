@@ -53,7 +53,7 @@ faq:
   - q: What should I order on my first visit?
     a: Khao soi gai (chicken) is the classic starting point — tender chicken in coconut curry broth with soft egg noodles underneath and crispy fried noodles on top. Add lime, pickled mustard greens, and chili oil to taste.
   - q: How much does a bowl cost?
-    a: Prices at Chiang Mai khao soi specialists typically run in the modest street-food-to-casual-restaurant range; exact current prices aren't listed here, so check on arrival or via a delivery app like Grab or LINE MAN.
+    a: Prices at Chiang Mai khao soi specialists typically run in the modest street-food-to-casual-restaurant range. Check current prices on arrival or via a delivery app like Grab or LINE MAN.
   - q: How long should I plan to spend here?
     a: Budget 30-45 minutes for a relaxed sit-down meal, including a possible short wait soon after opening. The shop opens at 4pm on weekdays and 3pm on Saturdays, which is when it tends to be busiest. Note that it's closed on Sundays.
   - q: What else is nearby worth visiting?

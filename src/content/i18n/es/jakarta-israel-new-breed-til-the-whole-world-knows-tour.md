@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-israel-new-breed-til-the-whole-world-knows-tour
-srcHash: 'f593dc7b0e08'
+srcHash: '5b7d78a2154e'
 title: 'Israel & New Breed - Til the Whole World Knows Tour: fechas, entradas y recinto (Yakarta)'
 description: Tal como se había anunciado, el Til the Whole World Knows Tour de Israel & New Breed llega a Yakarta el 15 October 2026. El concierto se celebra en The Kasablanka Hall, dentro del centro comercial Kota Kasablanka, en Tebet (Yakarta Sur).
 quickAnswer: Tal como se había anunciado, el Til the Whole World Knows Tour de Israel & New Breed llega a Yakarta el 15 October 2026. El concierto se celebra en The Kasablanka Hall, dentro del centro comercial Kota Kasablanka, en Tebet (Yakarta Sur). Como la sala ocupa una de las plantas superiores del centro comercial, el público suele aprovechar para cenar allí antes del concierto y recurre a Gojek o Grab para no quedar atrapado en las colas del aparcamiento.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se suele llegar a The Kasablanka Hall?
     a: La mayoría del público se desplaza con Gojek o Grab. Muchos prefieren el mototaxi (ojek), con el que se esquiva mejor el tráfico vespertino de Jalan Casablanca. La estación de tren de cercanías más próxima es KRL Tebet, desde donde casi todos completan el trayecto con un breve viaje en VTC. El centro comercial dispone además de aparcamiento propio, aunque se colapsa tras los grandes eventos.
   - q: ¿Qué canciones esperan escuchar los fans?
-    a: Esta guía no recoge el repertorio de la noche. Lo habitual es que los seguidores del grupo acudan con la ilusión de cantar sus grandes clásicos congregacionales, como «Friend of God», «Again I Say Rejoice», «Moving Forward» y «You Are Good».
+    a: Lo habitual es que los seguidores del grupo acudan con la ilusión de cantar sus grandes clásicos congregacionales, como «Friend of God», «Again I Say Rejoice», «Moving Forward» y «You Are Good».
   - q: ¿Qué ambiente se vive en un concierto de adoración en Yakarta?
     a: Es un ambiente muy participativo. El público permanece de pie, levanta las manos y canta todos los estribillos, e incluso hay quien ora entre canción y canción. Lo normal es vestir de manera informal pero adecuada para una iglesia. Conviene llevar una prenda ligera de abrigo, porque la sala tiene aire acondicionado.
   - q: ¿Dónde se puede comer cerca del recinto?
@@ -35,8 +35,6 @@ La mayoría del público acude por las canciones escritas para la congregación:
 - **«Moving Forward»**: un himno más pausado sobre dejar atrás el pasado.
 - **«You Are Good»**: pensada para que el público la cante de vuelta.
 - **«Jesus at the Center»**: procedente de las grabaciones en directo más recientes del grupo.
-
-Esta guía no recoge el repertorio de la noche de Yakarta. Estos títulos dan una idea del catálogo del grupo, no del orden del concierto.
 
 ## Así es The Kasablanka Hall
 

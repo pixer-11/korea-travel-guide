@@ -42,7 +42,7 @@ draft: false
 
 The 2026 dates are November 1 to December 9. This is the festival's 12th edition. Its eight concerts of baroque music are spread through late autumn instead of being packed into one weekend. A visitor in Tbilisi for a few days usually catches one concert, not the full run.
 
-Baroque covers roughly the 1600s to the mid-1700s, the era of Bach, Handel, Vivaldi, Telemann, Purcell and Corelli. Which composers and performers fill each of the eight evenings is set by the festival's programme. This page doesn't guess at them.
+Baroque covers roughly the 1600s to the mid-1700s, the era of Bach, Handel, Vivaldi, Telemann, Purcell and Corelli. Which composers and performers fill each of the eight evenings is set by the festival's programme.
 
 ## Tickets and the hall
 

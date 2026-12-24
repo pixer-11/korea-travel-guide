@@ -98,7 +98,7 @@ Macau's own currency is the pataca, but Hong Kong dollars are taken almost every
 
 ## Tickets and entry
 
-Tickets and the schedule are published on studiocity-macau.com, Studio City's own events page. Prices, seating plans and door times are set out there, not in this guide.
+Tickets and the schedule are published on studiocity-macau.com, Studio City's own events page. Prices, seating plans and door times are also listed there.
 
 Resort arenas in Macau scan tickets at the door and usually ask for photo ID if a ticket is in your name. Bags are generally searched on the way in. For overseas visitors, the passport you used at immigration covers both checks. Entry to Macau's casino floors is restricted to adults, but the walk to the event centre doesn't require going onto the gaming floor.
 

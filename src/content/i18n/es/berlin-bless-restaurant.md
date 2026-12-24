@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-bless-restaurant
-srcHash: '4a98741b523d'
+srcHash: '47479344fb69'
 title: 'BLESS Restaurant: dónde comer en Berlín (4.8★)'
 description: Muy bien valorado, el restaurante asiático BLESS Restaurant se encuentra en la plaza Hausvogteiplatz, en Berlín-Mitte, a pocos pasos de la estación de Hausvogteiplatz (U2) y a un breve paseo del Gendarmenmarkt.
 quickAnswer: Muy bien valorado, el restaurante asiático BLESS Restaurant se encuentra en la plaza Hausvogteiplatz, en Berlín-Mitte, a pocos pasos de la estación de Hausvogteiplatz (U2) y a un breve paseo del Gendarmenmarkt. Entre semana, la franja más tranquila va de 3pm a 5pm. Los fines de semana conviene evitar el horario de 7pm a 10pm, que es el de mayor afluencia, y reservar con antelación si se desea cenar.
@@ -50,7 +50,7 @@ Quien llegue en plena hora punta sin reserva se arriesga a esperar o a quedarse 
 
 ## Cómo leer la carta y la cuenta
 
-Para los estándares berlineses, es una comida de gama media-alta. Cuente con una velada en toda regla, no con los precios de un bar de fideos. No incluimos aquí ni precios ni platos concretos, porque cambian. El propio restaurante publica su carta y sus precios actualizados, así que, si el presupuesto es importante, consúltelos antes de ir.
+Para los estándares berlineses, es una comida de gama media-alta. Cuente con una velada en toda regla, no con los precios de un bar de fideos. Los platos y los precios pueden variar. El propio restaurante publica su carta y sus precios actualizados, así que, si el presupuesto es importante, consúltelos antes de ir.
 
 Algunas costumbres facilitan el momento de pedir:
 

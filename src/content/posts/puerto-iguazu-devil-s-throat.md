@@ -63,7 +63,7 @@ Water levels change through the year. After heavy rain upriver the Throat turns 
 
 Morning light usually helps, and rainbows show up often in the spray when the sun is out. The park also runs guided full-moon walks to the Throat on a few nights a month. Dates depend on the lunar calendar, so check the official Iguazú National Park site before you plan around one.
 
-Opening hours and train frequency aren't listed here, and they can change. Confirm both on the official site before you travel.
+Opening hours and train frequency can change. Confirm both on the official site before you travel.
 
 ## Working the park's single-track logistics
 

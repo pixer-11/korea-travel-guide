@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-wwe-australia-live-tour-melbourne
-srcHash: '41f13bea1c24'
+srcHash: '3bf8954db6f2'
 title: 'WWE Australia Live Tour en Melbourne: fechas, entradas y recinto'
 description: La parada de Melbourne del WWE Australia Live Tour es el miércoles 9 de diciembre de 2026 en el Rod Laver Arena de Melbourne Park, con las estrellas internacionales de la WWE sobre el cuadrilátero.
 quickAnswer: La parada de Melbourne del WWE Australia Live Tour es el miércoles 9 de diciembre de 2026 en el Rod Laver Arena de Melbourne Park, con las estrellas internacionales de la WWE sobre el cuadrilátero. La página oficial de la WWE recoge la ficha del evento y la venta de entradas. Las estaciones de Richmond y Jolimont, al igual que la línea 70 del tranvía, quedan a pocos minutos a pie del pabellón, así que la mayoría del público llega en tren o en tranvía.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al Rod Laver Arena en transporte público?
     a: 'Desde las estaciones de tren de Richmond y Jolimont se puede ir andando, y la línea 70 del tranvía para junto al pabellón. Otra opción es caminar desde la estación de Flinders Street: el paseo junto al río, atravesando Birrarung Marr, dura unos 15–20 minutos.'
   - q: ¿Qué luchadores participan?
-    a: En la gira participan las estrellas internacionales de la WWE, pero es la propia empresa quien fija la cartelera, y en las giras suele cambiar a menudo. Por eso esta guía no menciona luchadores concretos.
+    a: En la gira participan las estrellas internacionales de la WWE, pero es la propia empresa quien fija la cartelera, y en las giras suele cambiar a menudo.
   - q: ¿Es un espectáculo apto para niños?
     a: A los eventos en directo de la WWE acuden muchas familias. En un recinto cerrado, la pirotecnia y la música de entrada suenan con mucha fuerza, de modo que numerosos padres llevan protectores auditivos para los más pequeños.
 ---
@@ -30,7 +30,7 @@ Con un espectáculo de la WWE, este redondel pensado para el tenis se convierte 
 
 Las localidades de pista son las más cercanas a la acción, aunque quedan a la misma altura que el resto del público. Desde una fila baja o intermedia de la grada inferior suele verse mejor el cuadrilátero entero. El nivel superior, en cambio, ofrece el espectáculo completo de un solo vistazo: la estructura de iluminación, la pirotecnia y unas quince mil personas coreando al unísono.
 
-Tanto la cartelera como la lista de luchadores de la gira dependen de la WWE. Como en las giras los combates cambian con frecuencia, esta guía no menciona nombres.
+Tanto la cartelera como la lista de luchadores de la gira dependen de la WWE. En las giras, los combates cambian con frecuencia.
 
 ## Cómo llegar al recinto de Melbourne Park
 

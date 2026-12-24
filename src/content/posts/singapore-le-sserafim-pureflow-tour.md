@@ -49,7 +49,7 @@ draft: false
 
 The Singapore night of PUREFLOW falls on Saturday, November 28, 2026. It sits within LE SSERAFIM's world tour, and the venue is APEX @ EXPO, on the Singapore EXPO site out by Changi.
 
-The five members are Kim Chaewon, Sakura, Huh Yunjin, Kazuha and Hong Eunchae. They have been one of HYBE's flagship girl groups since debuting under Source Music in 2022. Songs like "ANTIFRAGILE", "UNFORGIVEN", "Perfect Night" and "EASY" built their catalogue, and their fandom goes by FEARNOT. This guide doesn't list a setlist, a start time or support acts.
+The five members are Kim Chaewon, Sakura, Huh Yunjin, Kazuha and Hong Eunchae. They have been one of HYBE's flagship girl groups since debuting under Source Music in 2022. Songs like "ANTIFRAGILE", "UNFORGIVEN", "Perfect Night" and "EASY" built their catalogue, and their fandom goes by FEARNOT.
 
 ## Getting out to Expo
 
@@ -64,7 +64,7 @@ The station's swooping, metal-clad roof is easy to spot. The EXPO halls are a sh
 
 ## Where the tickets live
 
-This guide lists no price, seating plan or ticketing platform. In Singapore, K-pop arena shows usually sell through the promoter's appointed ticketing partner. The seat map and any rules on transfers sit with that partner.
+In Singapore, K-pop arena shows usually sell through the promoter's appointed ticketing partner. The seat map and any rules on transfers sit with that partner.
 
 Fans who get burned are usually the ones who bought through social media resellers or screenshots of QR codes. For big K-pop dates, Singapore promoters often attach the buyer's name to tickets or release e-tickets late. A ticket that arrives any other way carries real risk at the door.
 

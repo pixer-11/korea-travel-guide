@@ -37,7 +37,7 @@ faq:
   - q: Where is the Bangkok show held?
     a: The promoter publishes the venue for the Bangkok date on its official channels, along with the seat map and ticket links.
   - q: What songs does the anniversary tour cover?
-    a: The tour celebrates 25 years of Westlife hits. Their catalogue includes 14 UK No. 1 singles such as "Swear It Again", "Flying Without Wings" and "You Raise Me Up". The exact setlist isn't given here.
+    a: The tour celebrates 25 years of Westlife hits. Their catalogue includes 14 UK No. 1 singles such as "Swear It Again", "Flying Without Wings" and "You Raise Me Up".
   - q: How do people get home after a big Bangkok concert?
     a: Most combine the BTS or MRT with a taxi. Grab and Bolt prices surge as the venue empties, so many attendees walk a few blocks and order a ride from there, or wait out the first rush.
   - q: What is the weather like in Bangkok in late January?
@@ -66,7 +66,7 @@ Southeast Asia has been loyal Westlife territory for decades. Thailand is a regu
 
 ## Venue, tickets and where the details sit
 
-The promoter publishes the venue, seating map and ticket links for the Bangkok show on its official channels. Seat categories and price tiers sit on that ticketing page, not here. No figure in this guide should be read as a price.
+The promoter publishes the venue, seating map and ticket links for the Bangkok show on its official channels. Seat categories and price tiers are listed on the ticketing page.
 
 Large international pop tours in Bangkok usually play indoor arenas or stadiums on the city's edges rather than the centre. Getting home is therefore part of the evening. Thai ticketing platforms commonly ask for photo ID matching the buyer's name, and foreign visitors typically use a passport for this.
 

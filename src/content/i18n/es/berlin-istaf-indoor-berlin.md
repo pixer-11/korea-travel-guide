@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-istaf-indoor-berlin
-srcHash: '386b58e42731'
+srcHash: '30757b7ec5dc'
 title: 'ISTAF Indoor Berlín: fechas, entradas y recinto (Berlín)'
 description: El ISTAF Indoor Berlín es una reunión anual de atletismo en pista cubierta que se celebra en el Uber Arena, en el barrio berlinés de Friedrichshain. La edición de 2027 tiene fecha del 5 de febrero de 2027.
 quickAnswer: El ISTAF Indoor Berlín es una reunión anual de atletismo en pista cubierta que se celebra en el Uber Arena, en el barrio berlinés de Friedrichshain. La edición de 2027 tendrá lugar el 5 de febrero de 2027. El organizador publica en su web oficial tanto las fechas como los enlaces para comprar entradas. Desde la estación de Warschauer Straße (S-Bahn y U1) se llega al pabellón con un breve paseo.
@@ -35,7 +35,7 @@ Los programas en pista cubierta giran en torno a pruebas que caben dentro de un 
 - **Lanzamiento de peso**: se lanza desde un círculo situado en el interior de la pista
 - **Medio fondo**: carreras en un óvalo estrecho, con curvas peraltadas muy cerradas
 
-Los atletas y el programa completo de cada año los da a conocer el organizador, por lo que esta guía no los recoge.
+El organizador da a conocer cada año la lista de atletas y el programa completo.
 
 ## Cómo llegar al Uber Arena
 

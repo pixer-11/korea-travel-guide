@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-vice
-srcHash: '1a6d7e4a48c6'
+srcHash: '99ae824d797f'
 title: VICE en Shanghái
 description: VICE es un nuevo restaurante en Yongjia Lu, en la antigua Concesión Francesa de Shanghái, instalado en una casa de callejón (lane house) restaurada, obra del chef Carlos Sotomayor y Raffe Ibrahamian, de Cantina Agave.
 quickAnswer: VICE es un nuevo restaurante en Yongjia Lu, en la antigua Concesión Francesa de Shanghái, instalado en una casa de callejón (lane house) restaurada, obra del chef Carlos Sotomayor y Raffe Ibrahamian, de Cantina Agave. La cocina combina las raíces peruanas de Sotomayor con influencias asiáticas en una carta de mentalidad global, lo que lo convierte en una de las aperturas de las que más se habla entre quienes recorren la escena gastronómica de la ciudad. Como es un local recién inaugurado y muy comentado, conviene reservar con antelación y confirmar el horario actual antes de ir.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Necesito reservar?
     a: Se recomienda hacerlo. Al tratarse de un local recién abierto y muy comentado, las mesas —sobre todo por la noche y los fines de semana— pueden agotarse rápidamente.
   - q: ¿Qué tipo de comida sirve VICE?
-    a: Una carta de influencia global con raíces en la técnica y los sabores peruanos, con toques asiáticos; no se confirmaron platos ni precios específicos, así que conviene consultar los menús actuales directamente con el restaurante.
+    a: Una carta de influencia global con raíces en la técnica y los sabores peruanos, con toques asiáticos. Conviene consultar la carta y los precios actuales directamente con el restaurante.
   - q: ¿Qué más hay cerca?
     a: Yongjia Lu y los callejones circundantes de la Concesión Francesa, cerca de Wulumuqi Lu y Julu Lu, están llenos de cafés independientes, bares y boutiques, por lo que es fácil planear toda una velada alrededor de la cena.
 ---
@@ -38,7 +38,7 @@ Dado que la dirección corresponde a una casa de callejón reconvertida y no a u
 
 ## Qué esperar en la mesa
 
-Al momento de escribir esta guía no se habían confirmado los detalles del menú propiamente dicho, por lo que conviene tratar cualquier listado de platos concretos que se encuentre en línea como no confirmado hasta consultarlo directamente con el restaurante o con una fuente muy reciente. Lo que sí está establecido es el concepto: una fusión de las raíces culinarias peruanas de Sotomayor —piénsese en las técnicas cítricas, con protagonismo del chile y con un fuerte componente marino asociadas a esa cocina— filtradas a través de ingredientes y una sensibilidad asiáticos, bajo la misma dirección que ha construido una base de seguidores para el enfoque de Cantina Agave hacia la comida latinoamericana en Shanghái.
+Si encuentra una lista de platos en internet, conviene contrastarla con una fuente muy reciente o consultar directamente al restaurante. Lo que sí está establecido es el concepto: una fusión de las raíces culinarias peruanas de Sotomayor —piénsese en las técnicas cítricas, con protagonismo del chile y con un fuerte componente marino asociadas a esa cocina— filtradas a través de ingredientes y una sensibilidad asiáticos, bajo la misma dirección que ha construido una base de seguidores para el enfoque de Cantina Agave hacia la comida latinoamericana en Shanghái.
 
 Quienes vengan con la experiencia de Cantina Agave deben esperar algo relacionado pero distinto: VICE es un concepto propio, no una carta derivada.
 

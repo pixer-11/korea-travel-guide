@@ -29,7 +29,7 @@ faq:
   - q: How do I get to the Turkistan Concert Hall?
     a: The nearest metro stops are Paxtakor (Chilonzor line) and Alisher Navoi (Uzbekistan line), which form one interchange. Yandex Go taxis are the other common choice, and you can pay by card in the app.
   - q: What music is played?
-    a: The programme is anime soundtrack music. This guide doesn't list the setlist or performer names.
+    a: The programme is anime soundtrack music.
   - q: How are tickets usually paid for?
     a: Tickets for Turkiston concerts are usually sold through local online ticketing services and at the venue box office. Uzcard and Humo are accepted, and international cards often are too. The current price is printed on the ticket listing.
   - q: What is the weather like in Tashkent in mid-December?
@@ -43,7 +43,7 @@ eventVerifiedOn: '2026-12-01'
 
 The date is December 13, 2026. The ANIME Soundtrack Concert Tashkent is held at the Turkistan Concert Hall, known locally as Turkiston Saroyi. It is one of the city's main stages for touring shows and large concerts. The night is built around one idea: music from anime series and films, played to a hall full of people who know the scenes behind every cue.
 
-This guide doesn't list the setlist or performer names. What's certain is the genre, the venue and the date. Anime soundtracks run from quiet piano themes to big opening songs, and a concert like this usually mixes the two.
+Anime soundtracks run from quiet piano themes to big opening songs, and a concert like this usually mixes the two.
 
 ## Reaching the Turkistan Concert Hall
 
@@ -59,7 +59,7 @@ December evenings in Tashkent often drop close to freezing. Attendees usually we
 
 Large Uzbek venues follow a few habits, and knowing them makes the night smoother.
 
-- **Tickets:** for concerts at Turkiston, tickets are usually sold online through local ticketing services, which take Uzcard and Humo and often international cards. The venue box office also sells them. The price is printed on the ticket listing, so this guide doesn't quote one.
+- **Tickets:** for concerts at Turkiston, tickets are usually sold online through local ticketing services, which take Uzcard and Humo and often international cards. The venue box office also sells them. The price is printed on the ticket listing.
 - **Paying for extras:** Uzbek som is the currency. Small kiosks and cafés nearby may only take cash or the local payment apps Payme and Click.
 - **Getting in:** security screening at the entrance is normal, and bags may be checked. Concertgoers usually arrive with time to spare so they get through the line and the cloakroom before the music starts.
 - **In the hall:** seats are numbered, and ushers guide people to their rows. Photos during the music are often restricted at seated concerts. Fans tend to save their phones for the curtain call.

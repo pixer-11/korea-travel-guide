@@ -15,7 +15,7 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Aim for right at opening on a weekday or the mid-afternoon window between lunch and dinner. Weekend evenings are when a newly ranked spot like this draws its biggest crowds.
   - q: How much does food cost at Broken Mouth?
-    a: Pricing varies by stall and hasn't been independently confirmed here. Check current menus at the venue or its official channels rather than relying on secondhand price estimates.
+    a: Prices vary by stall. Check current menus at the venue or its official channels rather than relying on secondhand price estimates.
   - q: How long should I plan to stay?
     a: Give it at least an hour to browse multiple stalls, wait in line, and find seating. Longer if you want to sample from more than two vendors.
   - q: Is Broken Mouth easy to get to without a car?

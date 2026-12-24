@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-73rd-macau-grand-prix
-srcHash: 'fcbdd83f4355'
+srcHash: 'a484cc8c3add'
 title: '73.º Gran Premio de Macao: fechas, entradas y sede (Macao)'
 description: El 73.º Gran Premio de Macao se anunció del 19 al 22 de noviembre de 2026 en el Circuito da Guia, el trazado urbano que bordea el Puerto Exterior de Macao y sube por la colina de Guía.
 quickAnswer: Las fechas anunciadas del 73.º Gran Premio de Macao eran del 19 al 22 de noviembre de 2026. La sede era el Circuito da Guia, un trazado urbano que bordea el Puerto Exterior (Outer Harbour) de Macao y sube por la colina de Guía. La carrera principal de la Copa del Mundo FIA de Fórmula Regional (FIA FR World Cup) correspondía a la última jornada, el domingo 22 de noviembre. En su web oficial, el organizador publicaba las fechas, las distintas tribunas y los enlaces para comprar entradas.
@@ -54,7 +54,7 @@ Todas las localidades principales se concentran en el frente marítimo. La mayor
 
 Desde la recta se dominan la parrilla, la salida y el movimiento en boxes. En la curva Lisboa, en cambio, se presencian las frenadas más fuertes y, con frecuencia, los incidentes. Como el tramo de montaña está flanqueado por barreras y vallas, y apenas tiene zonas abiertas al público, el espectador sigue esa parte de la vuelta casi siempre en las pantallas gigantes.
 
-El organizador publicaba en la web oficial del Gran Premio de Macao las categorías de entrada, los planos de asientos y los enlaces de compra. Esta guía no recoge precios: los vigentes para cada tribuna y cada jornada figuraban en la web oficial, y las localidades del domingo suelen ser las más solicitadas.
+El organizador publicaba en la web oficial del Gran Premio de Macao las categorías de entrada, los planos de asientos y los enlaces de compra. Los precios de cada tribuna y cada jornada figuraban en la web oficial, y las localidades del domingo suelen ser las más solicitadas.
 
 ## Cómo llegar con las calles cortadas
 

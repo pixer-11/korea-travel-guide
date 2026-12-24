@@ -36,7 +36,7 @@ faq:
   - q: When and where is Kenan Doğulu - Symphonity in Istanbul?
     a: It takes place on December 30, 2026 at the Turkcell Stage of Zorlu PSM, inside Zorlu Center on Büyükdere Avenue in Beşiktaş, Istanbul.
   - q: Where are tickets and show times listed?
-    a: Zorlu PSM's official website carries the venue's programme, seating plans and ticket links. This guide doesn't list prices or door times.
+    a: Zorlu PSM's official website carries the venue's programme, seating plans and ticket links.
   - q: What is the best way to get to Zorlu PSM?
     a: Take the M2 metro to Gayrettepe station, a short walk from Zorlu Center. The Zincirlikuyu Metrobüs stop is also close. Taxis and private cars face heavy traffic on Büyükdere Avenue in the evening, especially around December 30.
   - q: Do I need to speak Turkish to enjoy the concert?
@@ -57,7 +57,7 @@ Kenan Doğulu brings *Symphonity* to Istanbul on December 30, 2026. The concert 
 
 Zorlu PSM sits inside Zorlu Center, the glass-and-stone complex on Büyükdere Avenue where Beşiktaş meets the Zincirlikuyu business district. You walk past shops, restaurants and hotel lobbies to reach the theatre doors. A night here feels less like a stadium gig and more like dressing up for the theatre.
 
-Zorlu PSM's official website is where the venue keeps its programme, seating plans and ticket links. That is the place to look for anything this guide deliberately leaves out, such as door times and prices.
+Zorlu PSM's official website is where the venue keeps its programme, seating plans and ticket links. The website also lists door times and ticket prices.
 
 ## The man behind "Shake It Up Şekerim"
 
@@ -71,7 +71,7 @@ International audiences mostly know him from Eurovision 2007. He represented Tur
 - "Baş Harfi Ben"
 - "Gel Gelinim"
 
-The show's title runs "symphony" into a single word, which hints at a bigger, more orchestral treatment of the songs. This guide does not list the set list or the musicians on stage.
+The show's title runs "symphony" into a single word, which hints at a bigger, more orchestral treatment of the songs.
 
 ## December 30: the eve of the eve
 

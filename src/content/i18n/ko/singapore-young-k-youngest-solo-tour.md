@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: singapore-young-k-youngest-solo-tour
-srcHash: '72097e1c69bb'
+srcHash: '34f9f3118843'
 title: '영케이 YOUNGEST 솔로 투어 싱가포르 공연: 일정, 티켓, 공연장 안내'
 description: 데이식스 베이시스트 영케이의 첫 솔로 해외 투어 YOUNGEST의 싱가포르 공연 일정은 2027년 1월 23일, 장소는 부오나 비스타의 더 스타 시어터입니다.
 quickAnswer: 데이식스 베이시스트 영케이가 처음 나서는 솔로 해외 투어 YOUNGEST의 싱가포르 공연 일정은 2027년 1월 23일, 장소는 부오나 비스타에 있는 더 스타 시어터(The Star Theatre)입니다. 티켓과 일정은 ticketmaster.sg에 공지되어 있습니다. 가장 가까운 역은 동서선과 순환선이 지나는 부오나 비스타(Buona Vista) MRT역입니다.
@@ -35,7 +35,7 @@ faq:
 - **공연장:** 더 스타 시어터, 더 스타 공연예술센터(The Star Performing Arts Centre), 1 Vista Exchange Green
 - **티켓:** 티켓마스터 싱가포르(ticketmaster.sg)에서 판매
 
-좌석 배치도와 티켓 등급, 입장 조건은 이 안내서가 아니라 ticketmaster.sg에 실려 있습니다. 이 공연의 티켓 양도와 모바일 티켓 발송도 티켓마스터가 맡습니다. 팬들이 피해를 보는 경우는 대개 SNS를 통한 재판매이므로 공식 플랫폼이 안전한 길입니다.
+좌석 배치도와 티켓 등급, 입장 조건은 ticketmaster.sg에 실려 있습니다. 이 공연의 티켓 양도와 모바일 티켓 발송도 티켓마스터가 맡습니다. 팬들이 피해를 보는 경우는 대개 SNS를 통한 재판매이므로 공식 플랫폼이 안전한 길입니다.
 
 ## 부오나 비스타 위에 자리한 세 층의 객석
 

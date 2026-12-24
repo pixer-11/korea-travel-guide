@@ -32,7 +32,7 @@ gallery:
 tags:
   - buenos aires
   - event
-quickAnswer: Jack Johnson in Buenos Aires is on February 5, 2027, at Movistar Arena in the Villa Crespo neighbourhood, one stop on his 2027 South American tour. The arena sits on Calle Humboldt, a walk from the Dorrego and Malabia stations on Subte Line B. Ticket sales and the night's details come from the venue and the tour's official channels, and no price appears here.
+quickAnswer: Jack Johnson in Buenos Aires is on February 5, 2027, at Movistar Arena in the Villa Crespo neighbourhood, one stop on his 2027 South American tour. The arena sits on Calle Humboldt, a walk from the Dorrego and Malabia stations on Subte Line B. Ticket sales and the night's details come from the venue and the tour's official channels.
 faq:
   - q: When and where is Jack Johnson's Buenos Aires concert?
     a: The date is February 5, 2027, and the venue is Movistar Arena on Calle Humboldt in Villa Crespo, Buenos Aires. It is part of his 2027 South American tour.
@@ -61,7 +61,7 @@ His catalogue reaches back to *Brushfire Fairytales* (2001) and the albums that 
 
 The Buenos Aires date is February 5, 2027, and the venue is Movistar Arena. The show is part of his 2027 South American tour dates, which take in other cities on the continent around the same weeks.
 
-Ticket sales for the arena go through its official ticketing partner, and the venue's own site lists its events. Prices, seating maps and door times are published there. This page names no figure, because any figure would be a guess.
+Ticket sales for the arena go through its official ticketing partner, and the venue's own site lists its events. Prices, seating maps and door times are published there.
 
 Fans travelling in from abroad usually treat the concert as the anchor of a few days in the city. February is high summer and peak holiday season for Argentines too, so hotels in Palermo and Villa Crespo fill up.
 

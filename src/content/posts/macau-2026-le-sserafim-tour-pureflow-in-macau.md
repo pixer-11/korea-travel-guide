@@ -109,4 +109,4 @@ Buses and taxis link Cotai to the peninsula over the bridges, and the ride takes
 
 The tour promoter and Galaxy Arena are where you'll find dates, venue information and ticket links for PUREFLOW in Macau. LE SSERAFIM's own channels, run through their label Source Music under HYBE, cover the wider world tour.
 
-Only those official sources set prices and seating plans, so this guide doesn't list either. Tickets for big K-pop shows also get resold unofficially. Fans stick to the official sources because the venue may refuse tickets that didn't come through them.
+Only those official sources set prices and seating plans. Tickets for big K-pop shows also get resold unofficially. Fans stick to the official sources because the venue may refuse tickets that didn't come through them.

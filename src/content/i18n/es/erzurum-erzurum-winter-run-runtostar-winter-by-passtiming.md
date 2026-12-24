@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: erzurum-erzurum-winter-run-runtostar-winter-by-passtiming
-srcHash: '01e33192c160'
+srcHash: 'fe98086ebd45'
 title: 'Carrera de Invierno de Erzurum (RuntoStar Winter by PassTiming): fecha, inscripciones y sede (Erzurum)'
 description: La Carrera de Invierno de Erzurum (RuntoStar Winter by PassTiming) es una prueba invernal en ruta por las calles de Erzurum, en el este de Turquía. La fecha de esta edición es el 16 de enero de 2027.
 quickAnswer: La Carrera de Invierno de Erzurum (RuntoStar Winter by PassTiming) es una prueba invernal en ruta por las calles de Erzurum, en el este de Turquía. La fecha de esta edición es el 16 de enero de 2027. El organizador, PassTiming, publica en passtiming.org las inscripciones, las entradas, el recorrido y el horario de la prueba. Erzurum se encuentra a casi 1900 metros sobre el nivel del mar, de modo que lo que más condiciona la preparación es el frío de mediados de enero en altitud.
@@ -32,7 +32,7 @@ Estos son los datos esenciales, reunidos en un solo lugar.
 - **Organizador:** PassTiming
 - **Inscripciones, entradas, recorrido y horarios:** passtiming.org
 
-Al tratarse de una carrera en ruta, el trazado recorre las calles de la ciudad y no senderos ni pistas de esquí. Las distancias disponibles, las horas de salida y las cuotas de inscripción aparecen en la página del organizador. Esta guía no las reproduce, ya que las cifras copiadas de otras fuentes suelen quedarse anticuadas.
+Al tratarse de una carrera en ruta, el trazado recorre las calles de la ciudad y no senderos ni pistas de esquí. Las distancias disponibles, las horas de salida y las cuotas de inscripción aparecen en la página del organizador.
 
 ## Correr a 1900 metros en pleno enero
 

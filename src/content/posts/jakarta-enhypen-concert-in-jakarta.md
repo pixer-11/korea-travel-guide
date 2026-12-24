@@ -32,7 +32,7 @@ faq:
   - q: When and where is the ENHYPEN concert in Jakarta?
     a: ENHYPEN performs on January 23, 2027 at Jakarta International Stadium (JIS) in Papanggo, Tanjung Priok, North Jakarta.
   - q: Where are tickets and entry rules published?
-    a: The organiser publishes ticket categories, the seat map, bag rules and the wristband redemption process on its official channels and through its ticketing partner. Prices appear there, not in this guide.
+    a: The organiser publishes ticket categories, the seat map, bag rules and the wristband redemption process on its official channels and through its ticketing partner. Prices are also published there.
   - q: What is the best way to get to JIS?
     a: Most fans use Gojek or Grab; the motorbike options are the fastest through traffic. Transjakarta buses also serve the area, and the KRL Commuter Line's Tanjung Priok line runs nearby. Parking near the stadium is limited, so few fans drive.
   - q: Do I need ID to get in?
@@ -68,7 +68,7 @@ The ride home is the harder part. Pickup points get mobbed at the end of the nig
 
 ## Tickets and the wristband system
 
-The organiser publishes ticket categories, the seat map and the ticket terms on its official channels and through its ticketing partner. This guide carries no prices, so the seat map and terms are the place to read them.
+The organiser publishes ticket categories, the seat map and the ticket terms on its official channels and through its ticketing partner. Prices are listed on the seat map and in the ticket terms.
 
 Indonesian promoters commonly make fans swap an e-ticket for a physical wristband before the show. That usually means showing photo ID that matches the name on the booking. Resold tickets and name mismatches can therefore get you turned away at the gate, a costly mistake that hits visitors from abroad more than anyone.
 

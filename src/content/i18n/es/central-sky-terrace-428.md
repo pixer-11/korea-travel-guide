@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-sky-terrace-428
-srcHash: '787f3769ec14'
+srcHash: 'd00a0740e505'
 title: 'Sky Terrace 428: guía de viaje desde Central (4.5★)'
 description: En lo alto de la Peak Tower, en The Peak, sobre el barrio de Central de Hong Kong, se encuentra Sky Terrace 428, un mirador al aire libre situado a 428 metros sobre el nivel del mar. Con una valoración de 4.5★ (4,241 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'Sky Terrace 428 es el mirador al aire libre que corona la Peak Tower, en The Peak. Se alza sobre el barrio de Central de Hong Kong, a 428 metros sobre el nivel del mar. Actualmente abre de 8:30am a 10pm. Lo ideal es llegar a última hora de la tarde: así contemplará el puerto con luz natural y verá después cómo se enciende la ciudad. Desde Central puede subir en el Peak Tram, que sale de Garden Road, o en el autobús 15 si la cola del funicular es muy larga. Antes de ir, consulte en la web oficial las entradas y el horario de este mes.'
@@ -68,7 +68,7 @@ Algunas costumbres prácticas que vale la pena imitar:
 
 - **Suba en autobús o minibús y baje en el funicular.** Así se ahorra la cola de subida, que es la más concurrida, sin renunciar al trayecto
 - **Pague el transporte con la tarjeta Octopus** para no tener que buscar monedas
-- **Consulte las modalidades de entrada en las taquillas de las estaciones o en la web oficial.** Aquí no se indican precios, pero existen entradas combinadas de funicular y mirador
+- **Consulte las modalidades de entrada en las taquillas de las estaciones o en la web oficial.** También hay entradas combinadas de funicular y mirador
 - **Lleve una prenda de abrigo.** En la cumbre hace bastante más fresco y viento que abajo, en Central
 
 En la terraza, la gente se turna para asomarse a la barandilla. Haga sus fotos y apártese después para que el siguiente grupo pueda acercarse al borde.

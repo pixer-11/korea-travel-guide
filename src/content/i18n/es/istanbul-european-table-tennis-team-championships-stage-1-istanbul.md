@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-european-table-tennis-team-championships-stage-1-istanbul
-srcHash: '72bab8878abe'
+srcHash: '7538c01003cd'
 title: 'Campeonato de Europa de Tenis de Mesa por Equipos, Fase 1 (Estambul): fechas, entradas y sede'
 description: Las fechas de la Fase 1 del Campeonato de Europa de Tenis de Mesa por Equipos son del 3 al 7 de febrero de 2027, con sede en el Ata Sporları Merkezi de Estambul (Turquía).
 quickAnswer: Las fechas de la Fase 1 del Campeonato de Europa de Tenis de Mesa por Equipos son del 3 al 7 de febrero de 2027, y su sede es el Ata Sporları Merkezi de Estambul (Turquía). En esta fase, seis selecciones masculinas y seis femeninas consiguen plaza para la Fase Final de Oporto. Las entradas y el calendario de sesiones corresponden a la organizadora, la ETTU.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas de la Fase 1 del Campeonato de Europa de Tenis de Mesa por Equipos en Estambul?
     a: Las fechas son del 3 al 7 de febrero de 2027, y la sede es el Ata Sporları Merkezi de Estambul.
   - q: ¿Quién organiza el campeonato y dónde se encuentran las entradas y el calendario?
-    a: La organizadora es la ETTU, la Unión Europea de Tenis de Mesa, y de ella dependen tanto el calendario de sesiones como la venta de entradas. Aquí no figura ningún precio.
+    a: La organizadora es la ETTU, la Unión Europea de Tenis de Mesa, y de ella dependen tanto el calendario de sesiones como la venta de entradas.
   - q: ¿Qué está en juego en la Fase 1?
     a: Desde Estambul, seis selecciones masculinas y seis femeninas obtienen el pase a la Fase Final de Oporto.
   - q: ¿Cómo suelen desplazarse los visitantes por Estambul durante el campeonato?

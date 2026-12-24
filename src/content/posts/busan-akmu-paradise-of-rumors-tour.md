@@ -50,7 +50,7 @@ Two nights, one city, and a sibling duo who built a career on songs that sound l
 
 AKMU is Lee Chan-hyuk and Lee Su-hyun. They are a brother and sister who first reached a national audience by winning SBS's *K-pop Star 2* in 2013. Chan-hyuk writes and produces their songs. Su-hyun's light, clear voice carries most of the melodies, and the two of them harmonise in a way that is hard to fake.
 
-That balance is the reason people go. Their catalogue runs from the bouncy debut-era "200%" and "Give Love" to the slower heartbreak of "How can I love the heartbreak, you're the one I love". It also includes "Nakka", their duet with IU, and the 2023 single "Love Lee". This guide does not list a setlist, so the songs above are a guide to the catalogue, not a promise of what gets played.
+That balance is the reason people go. Their catalogue runs from the bouncy debut-era "200%" and "Give Love" to the slower heartbreak of "How can I love the heartbreak, you're the one I love". It also includes "Nakka", their duet with IU, and the 2023 single "Love Lee".
 
 ## BEXCO: what the venue actually is
 

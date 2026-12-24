@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-10km-des-champs-elysees
-srcHash: 'c93cc98bfa5d'
+srcHash: 'b70e5a5cc020'
 title: '10km des Champs-Élysées: fechas, dorsales y lugar de salida (París)'
 description: La fecha de la 10km des Champs-Élysées es el domingo 7 de febrero de 2027. La salida es a las 10:30 en la avenida de los Campos Elíseos (Avenue des Champs-Élysées), junto al Pavillon Ledoyen, en el distrito 8 de París.
 quickAnswer: La fecha de la 10km des Champs-Élysées es el domingo 7 de febrero de 2027. La salida es a las 10:30 en la avenida de los Campos Elíseos (Avenue des Champs-Élysées), junto al Pavillon Ledoyen, en el distrito 8 de París. Esta quinta edición de la carrera cuenta con el patrocinio de FULFIL y forma parte del Paris Masters Circuit 2027. La estación de metro más próxima a la salida es Champs-Élysées–Clemenceau (líneas 1 y 13).
@@ -62,7 +62,7 @@ El plano exacto del recorrido corresponde a la organización. Forma parte de la 
 
 ## Dorsales, inscripción y documentos exigidos en Francia
 
-En una carrera de ruta, la «entrada» es el dorsal, que en francés se llama *dossard*. Las plazas se venden a través de los canales oficiales de inscripción de la carrera. Solo allí figura el precio, y esta guía no ofrece ninguna cifra.
+En una carrera de ruta, la «entrada» es el dorsal, que en francés se llama *dossard*. Las plazas se venden a través de los canales oficiales de inscripción de la carrera. El precio solo figura en esos canales.
 
 Los trámites sorprenden a muchos corredores extranjeros. Por lo general, las carreras de ruta francesas piden presentar uno de estos dos documentos:
 

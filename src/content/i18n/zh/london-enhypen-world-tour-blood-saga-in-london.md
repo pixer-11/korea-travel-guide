@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-enhypen-world-tour-blood-saga-in-london
-srcHash: '05e7b33da80e'
+srcHash: '9df4b2ed989a'
 title: ENHYPEN世界巡回演唱会“BLOOD SAGA”伦敦站：日期、门票与场馆（伦敦）
 description: ENHYPEN世界巡回演唱会“BLOOD SAGA”伦敦站的举办地点为格林尼治半岛的O2体育馆（The O2），日期为2027年3月8日和9日。这两晚是本轮巡演英国站的收官场次。
 quickAnswer: ENHYPEN世界巡回演唱会“BLOOD SAGA”伦敦站的举办地点为格林尼治半岛的O2体育馆（The O2），日期为2027年3月8日和9日，共两晚，也是本轮巡演英国站的收官场次。场馆就在朱比利线（Jubilee line）北格林尼治站（North Greenwich）的正上方。每晚的门票、入场时间和箱包规定都公布在O2体育馆官网的活动页面上。
@@ -28,7 +28,7 @@ ENHYPEN的英国站最后两场设在伦敦那座巨大的白色穹顶里。“B
 
 这个名字和组合本身十分契合，毕竟ENHYPEN从出道起就一直带着吸血鬼世界观。他们通过2020年的生存选秀节目《I-LAND》组建，隶属BELIFT LAB。从最早的作品开始，“血”“渴望”与暗黑浪漫的故事线就贯穿在他们的音乐录影带和专辑概念之中。
 
-以“Blood Saga”命名的巡演，正是把这套世界观直接搬上了舞台。粉丝团ENGENE往往会照着主题打扮，常见的是深红色、黑色蕾丝，再配上亲手制作的应援牌。本文不介绍歌单和舞台设计。
+以“Blood Saga”命名的巡演，正是把这套世界观直接搬上了舞台。粉丝团ENGENE往往会照着主题打扮，常见的是深红色、黑色蕾丝，再配上亲手制作的应援牌。
 
 ## 如何前往北格林尼治
 

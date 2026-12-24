@@ -33,18 +33,18 @@ place:
 tags:
   - "beijing"
   - "bookshop"
-quickAnswer: "Wangfujing Bookstore is a big general bookshop on Wangfujing Street in Beijing's Dongcheng district. It stocks a very wide range of Chinese titles and a smaller English section. Get off at Wangfujing Station (Lines 1 and 8), give it about an hour, and check the opening hours before you go, because none are confirmed here."
+quickAnswer: Wangfujing Bookstore is a big general bookshop on Wangfujing Street in Beijing's Dongcheng district. It stocks a very wide range of Chinese titles and a smaller English section. Get off at Wangfujing Station (Lines 1 and 8), give it about an hour, and check the opening hours before you go.
 faq:
-  - q: "How do I get to Wangfujing Bookstore?"
-    a: "Take Beijing Subway Line 1 or Line 8 to Wangfujing Station and follow the signs to Wangfujing Street. The bookstore is on the pedestrian section of the street in Dongcheng district."
-  - q: "Does Wangfujing Bookstore sell English books?"
-    a: "Yes, but the English section is small and most stock is in Chinese. For more English titles, walk along the same street to the Foreign Languages Bookstore."
-  - q: "How long should I spend there?"
-    a: "About an hour gives you time to look through the Chinese-learning, map and art sections. Add more time if you want to walk on to St. Joseph's Church or the Forbidden City, which is roughly a kilometre west."
-  - q: "How do I pay?"
-    a: "Mobile payment through Alipay or WeChat Pay is the norm in Beijing, and both let foreign visitors link an overseas card. Carry some cash as a backup. Tipping isn't expected."
-  - q: "What are the opening hours?"
-    a: "No confirmed hours were available for this guide. Check a current map listing or ask at the shop before you plan your visit around it."
+  - q: How do I get to Wangfujing Bookstore?
+    a: Take Beijing Subway Line 1 or Line 8 to Wangfujing Station and follow the signs to Wangfujing Street. The bookstore is on the pedestrian section of the street in Dongcheng district.
+  - q: Does Wangfujing Bookstore sell English books?
+    a: Yes, but the English section is small and most stock is in Chinese. For more English titles, walk along the same street to the Foreign Languages Bookstore.
+  - q: How long should I spend there?
+    a: About an hour gives you time to look through the Chinese-learning, map and art sections. Add more time if you want to walk on to St. Joseph's Church or the Forbidden City, which is roughly a kilometre west.
+  - q: How do I pay?
+    a: Mobile payment through Alipay or WeChat Pay is the norm in Beijing, and both let foreign visitors link an overseas card. Carry some cash as a backup. Tipping isn't expected.
+  - q: What are the opening hours?
+    a: Check the opening hours on a current map listing or ask at the shop before planning your visit.
 aiGenerated: true
 draft: false
 ---
@@ -83,4 +83,4 @@ Paying is the thing most likely to trip you up. In Beijing, almost everyone pays
 
 Chinese bookshops expect people to linger. Readers often sit on the floor or on steps and work through a whole chapter before buying, and no one will move them on. Do the same if you like, but keep the aisles clear for other shoppers.
 
-To find a section, show staff the Chinese: 英文书 (English books) or 地图 (maps). No hours were confirmed for this guide, so check them on a map app before you set off. Weekday mornings are generally quieter than weekends, when the whole street fills with shoppers.
+To find a section, show staff the Chinese: 英文书 (English books) or 地图 (maps). Check the opening hours on a map app before you set off. Weekday mornings are generally quieter than weekends, when the whole street fills with shoppers.

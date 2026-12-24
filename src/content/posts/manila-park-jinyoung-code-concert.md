@@ -25,14 +25,14 @@ gallery: []
 tags:
   - manila
   - event
-quickAnswer: Park Jinyoung CODE# Concert takes place at the EVM Convention Center in Manila on Saturday, December 5, 2026, with the former GOT7 member performing as a soloist. Ticket tiers, seat maps and prices sit with the concert's promoter, so this guide names no figures. It covers who he is, what a Manila K-pop concert night is usually like, and how fans handle a December Saturday in Metro Manila traffic.
+quickAnswer: Park Jinyoung CODE# Concert takes place at the EVM Convention Center in Manila on Saturday, December 5, 2026, with the former GOT7 member performing as a soloist. The concert's promoter handled ticket tiers, seat maps and prices.
 faq:
   - q: When and where is the Park Jinyoung CODE# Concert in Manila?
     a: It takes place on Saturday, December 5, 2026, at the EVM Convention Center in Manila.
   - q: Who is Park Jinyoung?
     a: He is a South Korean singer and actor, a former member of GOT7 who once performed as Jr. He now works as a soloist and has acted in dramas including He Is Psychometric and Yumi's Cells season 2.
   - q: Where are the ticket tiers and seat maps?
-    a: Seating, tiers and prices sit with the concert's promoter on its own ticketing page. This guide names no figures, and fans generally avoid buying from strangers on social media because of fake or duplicate tickets.
+    a: Seating, tiers and prices sit with the concert's promoter on its own ticketing page. Fans generally avoid buying from strangers on social media because of fake or duplicate tickets.
   - q: How do people usually get to the venue?
     a: Most attendees use Grab or a pre-arranged car. December Saturdays bring some of Metro Manila's heaviest traffic, so fans usually allow far more travel time than a map app suggests. After the show they often walk a few blocks away from the pickup crush and then request a ride.
   - q: What should I expect outside the venue?
@@ -58,8 +58,6 @@ The core facts are short. Here they are in one place:
 - **Performer:** Park Jinyoung, former GOT7 member and soloist
 - **Format:** a solo concert, not a festival or a multi-act bill
 
-Everything beyond that list, from door times to set length, belongs to the promoter. This page leaves it out rather than guess.
-
 ## Who you are actually going to see
 
 It helps to know his range. Fans of the group remember him from his early stage name, Jr., before he switched to performing under his own name. His acting work includes the drama *He Is Psychometric* and the second season of *Yumi's Cells*.
@@ -69,8 +67,6 @@ Between those roles he completed his mandatory military service in South Korea. 
 If you are coming as a plus-one, a few evenings with his solo releases and some GOT7 favourites will cover the songs most likely to get the loudest response. The exact setlist is his team's business, and no guide can promise it.
 
 ## Tickets and where the details live
-
-Money questions have one honest answer here. Seating sections, ticket tiers and prices are set by the concert's promoter and sit on its own ticketing page, and this guide prints no figure for any of them.
 
 Philippine K-pop shows commonly split the room into tiers, with perks such as soundchecks or send-offs attached to some of them. Whether CODE# has any of these is the promoter's call. A screenshot of the seat map is something fans usually keep on their phone, because it makes settling a seating argument in the queue far quicker.
 

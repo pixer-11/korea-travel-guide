@@ -78,7 +78,7 @@ Practical pointers:
 
 This is a neighbourhood space first, so the etiquette is simple. Share benches and keep voices down near the library. The playground belongs to the children, so don't use it as a photo backdrop when kids are playing. Bins are provided; Macau enforces its littering rules.
 
-Google currently lists the garden as open 24 hours. Treat that as the gate, not the facilities. The library and bar keep their own, shorter schedules, which aren't published here, so check on the day before you plan around them. Park hours in Macau can also change for maintenance or public holidays.
+Google currently lists the garden as open 24 hours. Treat that as the gate, not the facilities. The library and bar each have shorter opening hours. Check their hours on the day before planning your visit around them. Park hours in Macau can also change for maintenance or public holidays.
 
 On payment: the bar is likely to take Macau patacas or Hong Kong dollars, which circulate side by side. Many small Macau businesses also take mobile payment such as MPay. Carry a little cash for small purchases anyway. Prices are posted at the counter, and tipping isn't expected.
 

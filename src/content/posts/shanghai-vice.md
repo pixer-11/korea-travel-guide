@@ -26,7 +26,7 @@ faq:
   - q: Do I need a reservation?
     a: It's recommended. As a recently opened, buzzed-about spot, tables (especially in the evening and on weekends) can book up quickly.
   - q: What kind of food does VICE serve?
-    a: A globally-influenced menu rooted in Peruvian technique and flavor with Asian touches; specific dishes and prices weren't confirmed, so check current menus directly with the restaurant.
+    a: A globally-influenced menu rooted in Peruvian technique and flavor with Asian touches. Ask the restaurant directly about the current menu and prices.
   - q: What else is nearby?
     a: Yongjia Lu and the surrounding French Concession lanes near Wulumuqi Lu and Julu Lu are packed with independent cafés, bars, and boutiques, making it easy to build a full evening around the meal.
 aiGenerated: true
@@ -53,7 +53,7 @@ Given the address is inside a converted lane house rather than a street-facing s
 
 ## What to Expect at the Table
 
-Details on the actual menu were not confirmed at the time of writing, so it's best to treat any online rundowns of specific dishes as unconfirmed until you've checked directly with the restaurant or a very recent source. What is established is the concept: a fusion of Sotomayor's Peruvian cooking roots (think the kind of citrus-forward, chile-driven, seafood-savvy techniques associated with that cuisine) filtered through Asian ingredients and sensibility, under the same ownership hand that's built a following for Cantina Agave's approach to Latin American food in Shanghai.
+If you come across a list of dishes online, check it against a recent source or ask the restaurant directly. What is established is the concept: a fusion of Sotomayor's Peruvian cooking roots (think the kind of citrus-forward, chile-driven, seafood-savvy techniques associated with that cuisine) filtered through Asian ingredients and sensibility, under the same ownership hand that's built a following for Cantina Agave's approach to Latin American food in Shanghai.
 
 Diners coming from Cantina Agave should expect a related but distinct experience: VICE is its own concept, not a spinoff menu.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: 'fcf75967a814'
+srcHash: '01311f252ab1'
 title: 'Sombr: You Are the Reason Tour: fechas, entradas y recinto (Ciudad de México)'
 description: La gira You Are the Reason Tour de Sombr llega el 29 de enero de 2027 al Pepsi Center WTC, en la colonia Nápoles de la Ciudad de México.
 quickAnswer: La gira You Are the Reason Tour de Sombr llega el 29 de enero de 2027 al Pepsi Center WTC, en la colonia Nápoles de la Ciudad de México. Esta arena cubierta forma parte del complejo World Trade Center, sobre la avenida Insurgentes Sur. La estación Poliforum de la Línea 1 del Metrobús queda a pocos pasos.
@@ -22,7 +22,7 @@ faq:
 
 La cita es el viernes 29 de enero de 2027. Sombr, el cantautor neoyorquino cuyas desgarradoras canciones de desamor, envueltas en sintetizadores, conquistaron teléfonos y listas de reproducción, trae al Pepsi Center WTC su gira mundial You Are the Reason. Es su única parada en la Ciudad de México.
 
-Lo previsible es una sala repleta de gente que se sabe cada letra. Temas como "back to friends" y "undressed" crecieron al calor de los videos cortos, de modo que el público suele corear los estribillos por encima del propio equipo de sonido. La gira no ha dado a conocer ni el repertorio ni el telonero de esta fecha, y esta guía no pretende adivinar ninguno de los dos.
+Lo previsible es una sala repleta de gente que se sabe cada letra. Temas como "back to friends" y "undressed" crecieron al calor de los videos cortos, de modo que el público suele corear los estribillos por encima del propio equipo de sonido.
 
 ## Dentro del complejo del WTC
 

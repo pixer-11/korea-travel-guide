@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: el-gouna-el-gouna-photo-week
-srcHash: '10bcd708549b'
+srcHash: '1155a347c1b9'
 title: 'El Gouna Photo Week: fechas, entradas y sede (El Gouna)'
 description: Las fechas de la El Gouna Photo Week 2026 son del 3 al 12 de diciembre. Su sede es El Gouna, una localidad turística de nueva planta a orillas del mar Rojo, en la costa egipcia, unos 25 km al norte de Hurghada.
 quickAnswer: Las fechas de la El Gouna Photo Week 2026 son del 3 al 12 de diciembre. Su sede es El Gouna, una localidad turística de nueva planta a orillas del mar Rojo, en la costa egipcia, unos 25 km al norte de Hurghada. Se trata de un festival y exposición de fotografía de diez días. La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Hurghada y se aloja en la propia El Gouna, donde se desplaza en tuk-tuk, en autobús lanzadera o en bicicleta.
@@ -26,9 +26,9 @@ El Gouna se encuentra en la costa egipcia del mar Rojo. Es un complejo turístic
 
 ## Dónde transcurre en El Gouna
 
-El escenario del festival es la propia El Gouna. Esta guía no menciona ninguna dirección concreta de las exposiciones ni plataforma de venta de entradas. Esa información corresponde al organizador del festival.
+El escenario del festival es la propia El Gouna.
 
-Lo que sí podemos describir es la localidad que alberga esos espacios. Su centro se reparte en dos zonas principales:
+El centro de El Gouna se reparte en dos zonas principales:
 
 - **Downtown**: el núcleo más antiguo, con plazas centrales, cafés y tiendas construidos en el estilo local de cúpulas
 - **Abu Tig Marina**: un puerto bordeado de yates, restaurantes y bares, a poca distancia de Downtown

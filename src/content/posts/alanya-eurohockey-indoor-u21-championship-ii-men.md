@@ -28,7 +28,7 @@ faq:
   - q: What are the dates and venue of the EuroHockey Indoor U21 Championship II Men in Alanya?
     a: The dates are January 22-24, 2027, and the venue for all three days is the Alanya Atatürk Spor Salonu in Alanya, Türkiye. The European Hockey Federation (EuroHockey) organises it and publishes the schedule and results on eurohockey.org.
   - q: Where is ticket or entry information for the championship?
-    a: Spectator and entry information sits with the organiser, the European Hockey Federation, on eurohockey.org. No price is given here; any figure would be posted there or at the hall.
+    a: Spectator and entry information sits with the organiser, the European Hockey Federation, on eurohockey.org. Any admission fee would be posted on the website or at the hall.
   - q: Which airport is closest to Alanya?
     a: Gazipaşa-Alanya Airport (GZP) is the closest, about 40 km east of town. Antalya Airport (AYT) is around 120 km west, roughly two hours by road along the coast, and has far more international flights in winter.
   - q: What is the weather like in Alanya in January?

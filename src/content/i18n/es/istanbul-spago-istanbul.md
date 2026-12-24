@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-spago-istanbul
-srcHash: 'df1c84663269'
+srcHash: 'e8dcc4fce006'
 title: 'Spago: guía de viaje de Estambul'
 description: En la azotea del St. Regis Istanbul, en Nişantaşı, Wolfgang Puck tiene su restaurante y lounge Spago, con cocina de fusión californiana y turca, platos como el salmón glaseado con miso o los tacos de cordero y vistas hacia el Bósforo.
 quickAnswer: En la azotea del St. Regis Istanbul, en Nişantaşı, se encuentran el restaurante y el lounge Spago de Wolfgang Puck. Su cocina fusiona California y Turquía en platos como el salmón glaseado con miso o los tacos de cordero, y desde sus mesas se contempla el Bósforo. Es uno de los puntos de encuentro más concurridos de la ciudad, así que conviene reservar con antelación y confirmar el horario vigente directamente con el hotel antes de ir.
@@ -31,7 +31,7 @@ Dos costas se dan cita en la carta. La propia cocina define su estilo como fusi�
 - **Salmón glaseado con miso**, un clásico de Puck que parte de un ingrediente básico de la despensa japonesa
 - **Tacos de cordero**, que llevan la carne predilecta de Anatolia a un formato californiano
 
-Esta guía no recoge la carta completa. Lo previsible es que cambie con las estaciones, de modo que, si piensa organizar su pedido en torno a un plato concreto, consulte antes la versión vigente en la página del propio restaurante.
+Es probable que la carta cambie con las estaciones, de modo que, si piensa organizar su pedido en torno a un plato concreto, consulte antes la versión vigente en la página del propio restaurante.
 
 ## Restaurante y lounge en la azotea
 
@@ -47,7 +47,7 @@ Para la vuelta, sobre todo si es tarde, los taxis y las aplicaciones de transpor
 
 ## Cómo reservar mesa en Spago
 
-Reservar es imprescindible. En una azotea con firma de un chef célebre, presentarse sin reserva es una apuesta arriesgada, sobre todo las noches de fin de semana y si se quiere mesa en la terraza. Haga la reserva a través del St. Regis Istanbul o de los canales oficiales de Spago y aproveche para confirmar el horario. Esta guía no lo indica, y el servicio en la azotea puede variar según la temporada y el tiempo.
+Reservar es imprescindible. En una azotea con firma de un chef célebre, presentarse sin reserva es una apuesta arriesgada, sobre todo las noches de fin de semana y si se quiere mesa en la terraza. Haga la reserva a través del St. Regis Istanbul o de los canales oficiales de Spago y aproveche para confirmar el horario. El servicio en la azotea puede variar según la temporada y el tiempo.
 
 Algunos consejos para que la velada salga redonda:
 

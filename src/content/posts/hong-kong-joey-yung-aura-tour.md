@@ -78,7 +78,7 @@ January is the cool, dry heart of Hong Kong's winter. Evenings at the harbour ed
 
 Tickets for AURA were sold through HK Ticketing, the platform behind many major concerts in the city, and through Damai in mainland China. On 24 December 2026 the sports park's own page listed all six nights as sold out. HK Ticketing is the place to watch for returned seats.
 
-No prices appear here. HK Ticketing posts them by zone on the seating map. Hong Kong concert tickets are usually tied to a named buyer and a specific seat. Resale outside the official channel is a well-known risk, and fans in the city tend to steer clear of unofficial sellers in the days before a big show.
+HK Ticketing posts ticket prices by zone on the seating map. Hong Kong concert tickets are usually tied to a named buyer and a specific seat. Resale outside the official channel is a well-known risk, and fans in the city tend to steer clear of unofficial sellers in the days before a big show.
 
 ## Reaching Kai Tak Stadium by MTR
 
@@ -96,7 +96,7 @@ Taxis and ride-hailing cars do serve the area. However, the roads around a full 
 
 Distance is the big difference from the Coliseum. In Hung Hom, even the back rows feel close to the stage. In a stadium, the upper tiers rely on the big screens, and the view depends on which end of the seating map your section sits at. Fans who care about seeing her face tend to pick the lower tiers or seats close to the stage. People who want the whole light show often prefer the higher sections.
 
-This guide does not list the staging, setlist or guests for AURA. What you can count on is the scale of the crowd. Tens of thousands of people sing along in Cantonese, and a sea of light sticks in the tour's colours stretches across the stands.
+Tens of thousands of people sing along in Cantonese, and a sea of light sticks in the tour's colours stretches across the stands.
 
 ## Getting out after the encore
 

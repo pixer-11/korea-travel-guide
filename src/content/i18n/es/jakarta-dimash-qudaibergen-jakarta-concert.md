@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-dimash-qudaibergen-jakarta-concert
-srcHash: 'a07d42b61e71'
+srcHash: '7ea27f899746'
 title: 'Concierto de Dimash Qudaibergen en Yakarta: fecha, entradas y recinto (Yakarta)'
 description: El concierto de Dimash Qudaibergen en Yakarta estaba programado para el sábado 12 de diciembre de 2026 en el GBK Basket Hall, dentro del complejo deportivo Gelora Bung Karno, en Senayan (Yakarta Central).
 quickAnswer: El concierto de Dimash Qudaibergen en Yakarta estaba programado para el sábado 12 de diciembre de 2026 en el GBK Basket Hall, dentro del complejo deportivo Gelora Bung Karno, en Senayan (Yakarta Central). La forma más sencilla de llegar era la línea Norte–Sur del MRT. Desde las estaciones Istora o Senayan se entraba al complejo tras un breve paseo. Las entradas se vendían a través de los canales oficiales del promotor y no mediante revendedores en redes sociales.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Podía el tiempo ser un problema en diciembre?
     a: El recinto es cubierto y cuenta con aire acondicionado. Aun así, diciembre es temporada de lluvias en Yakarta y los chaparrones al caer la tarde son frecuentes. Por eso los aficionados suelen llevar paraguas o chubasquero para el trayecto a pie desde la estación.
   - q: ¿Qué canciones podía interpretar Dimash?
-    a: No se conocía el repertorio. Entre sus temas más conocidos figuran «SOS d'un terrien en détresse», «Opera 2», «Daididau», «Love of Tired Swans» y «Stranger».
+    a: Entre sus temas más conocidos figuran «SOS d'un terrien en détresse», «Opera 2», «Daididau», «Love of Tired Swans» y «Stranger».
   - q: ¿Dónde se podía comer o alojarse cerca del recinto?
     a: Plaza Senayan, Senayan City y FX Sudirman están junto al complejo GBK. Los visitantes suelen alojarse en el eje Sudirman–Thamrin o en el SCBD, dos zonas bien comunicadas por el MRT.
 ---

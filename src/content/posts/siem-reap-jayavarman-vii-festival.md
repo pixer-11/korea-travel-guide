@@ -16,7 +16,7 @@ eventFactsAsked: true
 tags:
   - siem reap
   - event
-quickAnswer: The Jayavarman VII Festival in Siem Reap is held in December 2026, with cultural performances and traditional dances near the Angkor complex in honour of the king who built Angkor Thom. No festival ticket details are given here. Any time you spend inside the Angkor Archaeological Park itself needs an Angkor Pass, which is sold at the official Angkor Ticket Office in Siem Reap.
+quickAnswer: The Jayavarman VII Festival in Siem Reap is held in December 2026, with cultural performances and traditional dances near the Angkor complex in honour of the king who built Angkor Thom. Any time you spend inside the Angkor Archaeological Park itself needs an Angkor Pass, which is sold at the official Angkor Ticket Office in Siem Reap.
 faq:
   - q: When is the Jayavarman VII Festival held?
     a: It is announced for December 2026 in Siem Reap. December is the dry, cool season and the busiest time of year at Angkor.
@@ -67,7 +67,7 @@ Visitors usually combine the festival with:
 
 ## Festival tickets and the Angkor Pass
 
-These are two separate things. This guide lists no festival ticket details or prices. If you spend any time inside the Angkor Archaeological Park, you need an Angkor Pass. It is issued by Angkor Enterprise at the Angkor Ticket Office on Street 60, and through its official online sales.
+These are two separate things. If you spend any time inside the Angkor Archaeological Park, you need an Angkor Pass. It is issued by Angkor Enterprise at the Angkor Ticket Office on Street 60, and through its official online sales.
 
 Passes come in one-day and multi-day versions and carry your photo. The current prices are posted at the ticket office and on Angkor Enterprise's site. Inspectors check passes at temple entrances, so keep yours on you.
 

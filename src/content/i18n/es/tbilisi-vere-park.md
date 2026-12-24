@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-vere-park
-srcHash: '5466248ee13a'
+srcHash: '1347d11ae6f9'
 title: 'Parque Vere: guía de viaje de Tiflis (4.6★)'
 description: En pleno centro de Tiflis, el Parque Vere (Vere Park) ofrece un respiro verde en la calle Merab Kostava, a pocos minutos a pie de la avenida Rustaveli y de la plaza de los Héroes. Con 4.6★ (3,514 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: En la calle Merab Kostava, en pleno centro de Tiflis (Tbilisi), se encuentra el Parque Vere (Vere Park), un espacio verde urbano a pocos minutos a pie de la avenida Rustaveli y de la plaza de los Héroes. Todos los días de la semana, la franja más tranquila va de las 7:00 a las 10:00. Los fines de semana, entre las 13:00 y las 23:00, se registra la mayor afluencia, así que conviene madrugar si se quiere disfrutar de los senderos en soledad.
@@ -40,7 +40,7 @@ A primera hora reina la calma. De 7:00 a 10:00, tanto entre semana como en fin d
 
 Las tardes de fin de semana el ambiente cambia por completo. Los sábados y domingos, de 13:00 a 23:00, la mayor afluencia se prolonga hasta bien entrada la noche, con familias, grupos de amigos y cochecitos en todos los senderos. Quien busque tranquilidad hará bien en evitar ese horario. En cambio, es el momento perfecto para observar cómo disfrutan los tiflisenses de una tarde de fin de semana al aire libre.
 
-En Tiflis el verano es caluroso, y a primera hora de la mañana un parque con sombra resulta mucho más agradable que esos mismos senderos bajo el calor de la tarde. La primavera y el otoño son más templados a cualquier hora. No hemos podido confirmar un horario oficial de apertura, por lo que conviene informarse in situ antes de planear una visita a última hora.
+En Tiflis el verano es caluroso, y a primera hora de la mañana un parque con sombra resulta mucho más agradable que esos mismos senderos bajo el calor de la tarde. La primavera y el otoño son más templados a cualquier hora. Antes de planear una visita a última hora, conviene consultar el horario del parque en la zona.
 
 ## Normas de cortesía en un parque de Tiflis
 

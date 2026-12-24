@@ -35,7 +35,7 @@ faq:
   - q: Which MRT station is closest to Taipei Dome?
     a: Sun Yat-sen Memorial Hall Station on the Blue (Bannan) Line is the nearest. Taipei City Hall Station, one stop east, is a common choice for leaving after the show because it is less crowded.
   - q: Where are ticket prices and seat maps?
-    a: Price tiers, seat maps and set times sit on the promoter's ticketing page. No figures are given in this guide.
+    a: Price tiers, seat maps and set times sit on the promoter's ticketing page.
   - q: What is near Taipei Dome before the show?
     a: Songshan Cultural and Creative Park shares the same block, the park around Sun Yat-sen Memorial Hall is a short walk south (the hall itself is closed for renovation), and the Xinyi malls around Taipei 101 are a ten-minute walk south-east.
   - q: What is Taipei's weather like in January?
@@ -49,7 +49,7 @@ updatedDate: '2026-12-24'
 
 The Taipei leg covers two nights. The dates are January 9 and 10, 2027, and the venue for both is Taipei Dome. These are the Taiwan stops on YOASOBI's Super Planet world tour.
 
-Ticket tiers, seat maps and set times belong to the promoter's ticketing page. This guide quotes none of them. Fans holding tickets for one night usually treat the other as a backup for merchandise or meet-ups nearby.
+Ticket tiers, seat maps and set times belong to the promoter's ticketing page. Fans holding tickets for one night usually treat the other as a backup for merchandise or meet-ups nearby.
 
 ## The duo behind the songs
 
@@ -62,7 +62,7 @@ Taiwanese audiences know the catalogue well. These are the songs most often sung
 - "Kaibutsu", from the anime *Beastars*
 - "Gunjou" and "Tabun"
 
-Setlists vary by tour, so none is listed here.
+Setlists vary by tour.
 
 ## Reaching the dome in Xinyi
 

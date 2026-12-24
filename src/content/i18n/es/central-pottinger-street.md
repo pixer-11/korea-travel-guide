@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-pottinger-street
-srcHash: 'e04b5b9b2e29'
+srcHash: '206ab67d6348'
 title: 'Pottinger Street: guía de viaje por Central'
 description: Empinada y pavimentada con losas de granito, la calle Pottinger (Pottinger Street), en el barrio de Central de Hong Kong, sube desde Des Voeux Road Central hasta Hollywood Road. A ambos lados se suceden pequeños puestos de disfraces, artículos para fiestas y mercería.
 quickAnswer: Empinada y pavimentada con losas de granito, la calle Pottinger (Pottinger Street), en el barrio de Central de Hong Kong, sube desde Des Voeux Road Central hasta Hollywood Road. A ambos lados se suceden pequeños puestos de disfraces, artículos para fiestas y mercería. Es una vía pública abierta las 24 horas. Partiendo de la estación Central del MTR, su recorrido supone un paseo cómodo de 30 a 45 minutos, y se combina muy bien con Lyndhurst Terrace, Gage Street y la escalera mecánica de Mid-Levels.
@@ -39,7 +39,7 @@ Son los puestos los que dan vida a la calle. A ambos lados, unos estrechos quios
 - complementos para el pelo, cintas y bisutería
 - botones, cremalleras, pasamanería y demás artículos de mercería
 
-La mercancía cambia con el calendario. En Halloween y Navidad, los percheros de disfraces lo invaden todo y los oficinistas suben desde Queen's Road a la hora del almuerzo. Con el Año Nuevo chino llegan el rojo y el dorado. En los meses más tranquilos predominan los útiles de costura y los complementos de uso diario. Como los puestos no anuncian su horario, conviene ir de día si piensa comprar. La mayoría de los quioscos baja la persiana al anochecer, aunque las escaleras nunca cierran.
+La mercancía cambia con el calendario. En Halloween y Navidad, los percheros de disfraces lo invaden todo y los oficinistas suben desde Queen's Road a la hora del almuerzo. Con el Año Nuevo chino llegan el rojo y el dorado. En los meses más tranquilos predominan los útiles de costura y los complementos de uso diario. Si piensa comprar, conviene ir de día. La mayoría de los quioscos baja la persiana al anochecer, aunque las escaleras nunca cierran.
 
 ## Cómo llegar a las losas
 

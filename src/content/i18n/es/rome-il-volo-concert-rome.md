@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-il-volo-concert-rome
-srcHash: '2aaeef8a9dc0'
+srcHash: '2b1763ce9eb7'
 title: 'Concierto de Il Volo en Roma: fechas, entradas y recinto (Roma)'
 description: El concierto de Il Volo en Roma es el 17 de diciembre de 2026, en el Palazzo dello Sport, el pabellón con cúpula del barrio romano del EUR.
 quickAnswer: El concierto de Il Volo en Roma es el 17 de diciembre de 2026, en el Palazzo dello Sport, el pabellón con cúpula del barrio romano del EUR. La parada más cercana es EUR Palasport, en la Línea B del metro. En la web oficial de Il Volo figuran las fechas de la gira y los enlaces a sus vendedores autorizados de entradas.
@@ -25,8 +25,6 @@ Tres voces bajo una cúpula nervada de hormigón. El 17 de diciembre de 2026, Il
 Il Volo lo forman Piero Barone, Ignazio Boschetto y Gianluca Ginoble. Se conocieron siendo adolescentes en 2009, en el concurso de talentos de la televisión italiana *Ti lascio una canzone*. Su estilo fusiona lo clásico y lo popular, con líneas de tenor y barítono superpuestas sobre un pop de corte orquestal.
 
 En 2015 ganaron el Festival de Sanremo con «Grande amore», y con esa misma canción quedaron terceros en Eurovisión. Entre sus proyectos posteriores figuran un homenaje a los Tres Tenores y un disco dedicado a las bandas sonoras de Ennio Morricone. El público romano suele saberse de memoria los clásicos italianos y los canta a coro.
-
-Esta guía no recoge el orden del repertorio, los teloneros ni la hora de apertura de puertas de esta fecha.
 
 ## El Palazzo dello Sport por dentro
 
@@ -75,4 +73,4 @@ En Roma se cena tarde, y la comida previa al concierto suele convertirse en un *
 
 En la web oficial de Il Volo figuran las fechas de la gira y los enlaces a los vendedores autorizados de entradas. Los recintos italianos recurren cada vez más a las entradas nominativas, por lo que a veces el nombre de una entrada de reventa debe coincidir con un documento de identidad. Por eso, en Italia el público suele limitarse a los canales autorizados y evita a los revendedores callejeros que se apostan a las puertas del recinto.
 
-Los precios, los planos de asientos y la hora de comienzo del espectáculo proceden de las páginas de los vendedores de entradas, no de esta guía.
+Los precios, los planos de asientos y la hora de comienzo del espectáculo figuran en las páginas de los vendedores de entradas.

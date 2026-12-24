@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-sankai-by-nagaya
-srcHash: '191e4853616b'
+srcHash: 'f62414d2ca35'
 title: Sankai by Nagaya伊斯坦布尔旅行指南
 description: Sankai by Nagaya是一家藏身于Bebek Hotel by The Stay内部的日式主厨精选料理（omakase）餐厅，坐落在伊斯坦布尔博斯普鲁斯海峡沿岸的贝贝克（Bebek）街区，主理人是米其林星级主厨永山佳纯（Yoshizumi Nagaya）。
 quickAnswer: Sankai by Nagaya是一家藏身于Bebek Hotel by The Stay内部的日式主厨精选料理（omakase）餐厅，坐落在伊斯坦布尔博斯普鲁斯海峡沿岸的贝贝克（Bebek）街区，主理人是米其林星级主厨永山佳纯（Yoshizumi Nagaya）。这里走的是精雕细琢的小型用餐路线，并非随到随吃的餐馆，需要提前预约。由于这一概念仍在磨合完善中，具体营业时间和用餐时段请务必出发前直接向酒店确认。
@@ -11,9 +11,9 @@ faq:
   - q: 需要提前预约吗？
     a: 需要。作为小型吧台式主厨精选料理餐厅，座位十分有限，务必通过Bebek Hotel提前预订，不建议直接上门碰运气。
   - q: 用餐价格是多少？
-    a: 目前官方尚未公布具体价格，计划前往前，请直接联系酒店咨询当下的主厨精选料理定价。
+    a: 安排行程前，请直接联系酒店咨询主厨精选料理的最新价格。
   - q: 营业时间是怎样的？
-    a: 这里暂无法确认具体营业时间，出发前请直接向Bebek Hotel by The Stay核实当前的营业时段。
+    a: 出发前请直接向Bebek Hotel by The Stay核实当前的营业时段。
   - q: 从伊斯坦布尔市中心怎么去贝贝克？
     a: 最方便的方式是打车或使用叫车软件，从贝伊奥卢（Beyoğlu）或历史半岛出发，视路况大约需要30—40分钟。沿杰夫德特帕夏大街（Cevdet Paşa Caddesi）也有博斯普鲁斯沿岸巴士经过此地，不过贝贝克本地并没有直达渡轮码头。
   - q: 附近还有什么值得一去的地方？

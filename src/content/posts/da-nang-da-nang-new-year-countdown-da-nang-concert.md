@@ -32,7 +32,7 @@ faq:
   - q: Where does it take place?
     a: Along Bach Dang pedestrian street on the west bank of the Han River and at Dragon Bridge, in central Da Nang. Han Market is one block inland.
   - q: Who performs at the Da Nang Concert, and does it need tickets?
-    a: This guide doesn't list the performers or the ticketing terms. The organiser's official channels carry both.
+    a: The organiser publishes the lineup and ticketing terms on its official channels.
   - q: How do I get there from the airport?
     a: Da Nang International Airport is about 3km from the riverfront, a short Grab ride. On event nights, traffic restrictions near the bridge approaches mean drop-offs usually end a few blocks away.
   - q: What is nearby for the days after New Year?
@@ -55,7 +55,7 @@ On December 31 the crowd spreads along Bach Dang and onto the bridge approaches.
 
 The Han River Bridge, a short walk north along Bach Dang, gives you a second view back across the water toward the dragon. Han Market sits one block inland from the promenade, and the cafés and street-food stalls in those blocks serve the crowd.
 
-This guide doesn't cover the Da Nang Concert's performers, start time or ticketing terms. The organiser's official channels are the source for all three.
+The organiser publishes the Da Nang Concert's lineup, start time and ticketing terms on its official channels.
 
 ## Reaching Bach Dang and Dragon Bridge
 

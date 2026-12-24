@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-antonio-82major-82club-out-of-control-tour-san-antonio
-srcHash: '4b3ea8ac14d5'
+srcHash: 'a850ef7c8274'
 title: 'Gira [82CLUB: out of control] de 82MAJOR en San Antonio: fecha, entradas y recinto (San Antonio)'
 description: 'La gira [82CLUB: out of control] de 82MAJOR hace parada en San Antonio (Texas) el viernes 11 de diciembre de 2026, en The Rock Box.'
 quickAnswer: 'La gira [82CLUB: out of control] de 82MAJOR hace parada en San Antonio (Texas) el viernes 11 de diciembre de 2026, en The Rock Box. Es la fecha que esta ciudad tiene asignada en la gira de 2026 del grupo de K-pop. Las noticias de la gira y los enlaces de venta de entradas aparecen en las cuentas oficiales del grupo.'
@@ -9,7 +9,7 @@ faq:
   - q: '¿Cuándo y dónde es el concierto de la gira [82CLUB: out of control] de 82MAJOR en San Antonio?'
     a: 'Es el viernes 11 de diciembre de 2026, en The Rock Box de San Antonio (Texas). Se trata de una de las paradas de la gira [82CLUB: out of control] que 82MAJOR realiza en 2026.'
   - q: ¿Dónde se publican las entradas y el horario de apertura de puertas?
-    a: Las noticias de la gira aparecen en las redes sociales oficiales de 82MAJOR, y el anuncio de cada ciudad enlaza con la página de venta de entradas. En esa página figuran los precios, la hora de apertura de puertas y los paquetes que pueda haber. Esta guía no indica ninguna cifra.
+    a: Las noticias de la gira aparecen en las redes sociales oficiales de 82MAJOR, y el anuncio de cada ciudad enlaza con la página de venta de entradas. En esa página figuran los precios, la hora de apertura de puertas y los paquetes que pueda haber.
   - q: ¿Cómo es el espectáculo?
     a: Es un concierto de K-pop en una sala de música, así que cabe esperar un repertorio volcado en la actuación y articulado en torno a la coreografía. El público se sabe los cánticos de los fans y lleva varitas luminosas y pancartas. Lo habitual es que los fans hagan cola tanto para entrar como para comprar los artículos oficiales.
   - q: ¿Cómo se llega a The Rock Box?
@@ -40,11 +40,9 @@ El concierto es en una sala de música, no en un estadio. The Rock Box es un rec
 
 La visibilidad depende, por tanto, del lugar donde uno se coloque y no de un número de butaca. En los conciertos de giras de K-pop en salas de este tipo, los fans suelen llegar con bastante antelación a la apertura de puertas para hacer cola. Para muchos, conseguir un hueco junto a la valla compensa la espera.
 
-Esa noche rigen las normas propias de la sala en cuanto a bolsos, salidas y reentradas y límites de edad. Son competencia de la sala y del promotor, así que esta guía no hace suposiciones al respecto.
+Esa noche rigen las normas propias de la sala en cuanto a bolsos, salidas y reentradas y límites de edad. Son competencia de la sala y del promotor.
 
 ## Dónde se publican los detalles de la gira
-
-Aquí no figura ningún precio de entrada, y es intencionado: una cifra que nadie ha visto no pasaría de ser una conjetura.
 
 El grupo publica las novedades de la gira en las redes sociales oficiales de 82MAJOR, y los enlaces de venta acompañan a los anuncios oficiales de cada ciudad. Los precios, la hora de apertura de puertas y los posibles paquetes VIP o con acceso a la prueba de sonido figuran en la página de venta enlazada desde esos anuncios.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-txt-tomorrow-x-together-world-tour-steal-the-wind
-srcHash: '4d77e15f2e39'
+srcHash: 'a4556ae458df'
 title: 'Gira mundial ''Steal the Wind'' de TXT (Tomorrow X Together) en Kuala Lumpur: fecha, entradas y recinto'
 description: El sábado 13 de marzo de 2027 es la fecha de Kuala Lumpur en la gira mundial 'Steal the Wind' de TXT (Tomorrow X Together). El recinto, las entradas y el calendario de 2027 figuran en la información oficial del organizador.
 quickAnswer: El sábado 13 de marzo de 2027 es la fecha de Kuala Lumpur en la gira mundial 'Steal the Wind' de TXT (Tomorrow X Together). El recinto, las entradas y el calendario de 2027 figuran en la información oficial del organizador. Esta noche en la capital malasia forma parte de la quinta gira mundial del grupo, que pasa también por Kaohsiung y Yakarta.
@@ -34,7 +34,7 @@ La venta de entradas de K-pop en Malasia suele tener algunas particularidades:
 - **Preventa para miembros del club de fans.** Los artistas de Big Hit suelen ofrecer una preventa vinculada a la suscripción de Weverse antes de la venta general.
 - **Comprobación de identidad.** En la región son frecuentes las entradas nominativas y el control del documento de identidad en el acceso, por lo que comprar en la reventa fuera del canal oficial entraña un riesgo real.
 
-Esta guía no recoge precios. Cada categoría de asiento aparece con su precio en la plataforma de venta.
+Cada categoría de asiento aparece con su precio en la plataforma de venta.
 
 ## Dónde vive Kuala Lumpur sus grandes noches de K-pop
 

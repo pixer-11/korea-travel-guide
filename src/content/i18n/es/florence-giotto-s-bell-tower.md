@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-giotto-s-bell-tower
-srcHash: '7b98e39b152e'
+srcHash: '055f7f2ac34a'
 title: 'Campanario de Giotto: guía de viaje de Florencia (4.8★)'
 description: 'Junto a la catedral, en la Piazza del Duomo del centro de Florencia, se alza el Campanario de Giotto: 414 escalones sin ascensor conducen a una terraza casi a la altura de la cúpula de Brunelleschi. 4.8★ (8,152 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Junto a la catedral, en la Piazza del Duomo del centro de Florencia, se alza el Campanario de Giotto. Tras subir 414 escalones (no hay ascensor), se llega a una terraza situada casi a la misma altura que la cúpula de Brunelleschi. En la actualidad abre de 8:15am a 6:45pm, y los fines de semana la franja más tranquila suele ser la de 9am–10am. Esos mismos días conviene evitar las horas de 10am–11am y de 3pm–6pm, cuando la escalera registra la mayor afluencia.
@@ -53,7 +53,7 @@ Una malla protectora rodea la terraza superior, y los fotógrafos suelen acercar
 
 La plaza está abarrotada de la mañana a la noche, y en la escalera de la torre las colas se forman enseguida, pues es uno de los monumentos más visitados de Florencia. En la actualidad las puertas abren a las 8:15am y cierran a las 6:45pm. Como el horario varía según la temporada y en algunos días festivos, consulte en la web oficial del Duomo el de este mes.
 
-Los fines de semana, la franja más tranquila suele ser la de 9am–10am. Procure no llegar entre las 10am y las 11am ni entre las 3pm y las 6pm: a esas horas en la escalera apenas se avanza a pasitos y la terraza se llena de gente que espera su turno junto a la malla. No disponemos de datos fiables sobre los días laborables, pero, sea cual sea el día, lo más seguro es llegar poco después de la apertura.
+Los fines de semana, la franja más tranquila suele ser la de 9am–10am. Procure no llegar entre las 10am y las 11am ni entre las 3pm y las 6pm: a esas horas en la escalera apenas se avanza a pasitos y la terraza se llena de gente que espera su turno junto a la malla. Sea cual sea el día, lo más seguro es llegar poco después de la apertura.
 
 Al caer la tarde, la luz sobre la cúpula se vuelve más cálida; sin embargo, los fines de semana coincide con las horas de mayor afluencia, así que cuente con hacer cola.
 

@@ -60,7 +60,7 @@ Expect stands arranged by region and country. Uzbek regional pavilions usually l
 - photographs of the Registan and the Kalta Minor minaret
 - brochures for pilgrimage routes, mountain resorts around Chimgan and desert yurt camps
 
-Trade fairs of this type are mostly about meetings. The real business happens at stand tables over tea, in short scheduled conversations, rather than in the aisles. Panel sessions and conference programmes, when they run, appear on the organiser's schedule. This guide does not list them.
+Trade fairs of this type are mostly about meetings. The real business happens at stand tables over tea, in short scheduled conversations, rather than in the aisles. Panel sessions and conference programmes, when they run, appear on the organiser's schedule.
 
 ## Doing business at a Tashkent fair
 

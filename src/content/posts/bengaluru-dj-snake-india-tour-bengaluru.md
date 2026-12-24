@@ -31,7 +31,7 @@ gallery:
 tags:
   - bengaluru
   - event
-quickAnswer: DJ Snake India Tour - Bengaluru brings the French DJ and producer to Nice Grounds, Bengaluru, on Friday, December 18, 2026. It's an open-air night show away from the city centre, so getting there and back matters as much as the ticket. Ticket links and timings sit with the tour's promoter and ticketing partner, and no price appears in this guide.
+quickAnswer: DJ Snake India Tour - Bengaluru brings the French DJ and producer to Nice Grounds, Bengaluru, on Friday, December 18, 2026. It's an open-air night show away from the city centre, so getting there and back matters as much as the ticket. The tour's promoter and ticketing partner provided ticket links and timings.
 faq:
   - q: When and where is DJ Snake playing in Bengaluru?
     a: DJ Snake plays Nice Grounds in Bengaluru on Friday, December 18, 2026, as part of his India tour.
@@ -64,7 +64,7 @@ You probably know more of his music than you think. A few tracks that made his n
 - **"Taki Taki"** (2018, with Selena Gomez, Ozuna and Cardi B)
 - **"Magenta Riddim"** (2019), an instrumental that found a huge following in India
 
-This guide doesn't predict a setlist. The night's running order belongs to the artist. His live sets usually move fast, though, cutting between his own records and edits of other people's.
+The night's running order belongs to the artist. His live sets usually move fast, though, cutting between his own records and edits of other people's.
 
 ## Nice Grounds: what the venue is
 
@@ -104,4 +104,4 @@ Regulars at outdoor winter shows here tend to wear layers:
 
 The confirmed basics: DJ Snake plays Nice Grounds, Bengaluru, on December 18, 2026. Ticket categories, gate times, support acts and entry rules are handled by the tour's promoter and its ticketing partner. Ticket links for the Bengaluru date are on their pages.
 
-There's no price anywhere in this guide on purpose. Tier prices and whatever fees apply appear at checkout on the official ticketing page. Big Indian tours sometimes attract resale listings on unofficial channels. Fans who stick to the official ticketing partner avoid the risk of being turned away at the gate with a duplicate QR code.
+Tier prices and whatever fees apply appear at checkout on the official ticketing page. Big Indian tours sometimes attract resale listings on unofficial channels. Fans who stick to the official ticketing partner avoid the risk of being turned away at the gate with a duplicate QR code.

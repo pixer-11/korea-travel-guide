@@ -68,7 +68,7 @@ Mainland Chinese arena shows run on real-name ticketing. Each ticket is linked t
 
 Large concerts in China are mostly sold through domestic platforms such as Damai, which work best with a Chinese phone number and a local payment app. That is why overseas fans often go through a friend in China or an authorised international agent. Resale is tightly restricted under the real-name system, and tickets bought from strangers can fail at the turnstile.
 
-The organiser and its ticketing partner set prices and seating tiers. Neither is guessed at on this page.
+The organiser and its ticketing partner set prices and seating tiers.
 
 ## Getting to Expo Avenue
 

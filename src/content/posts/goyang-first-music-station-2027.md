@@ -71,7 +71,7 @@ When a show ends, the taxi rank outside KINTEX fills fast. Many attendees usuall
 
 ## Tickets and the bill
 
-The organiser publishes ticket links, seating or standing options and current prices on its official site and its ticketing partner's page. No price appears in this guide; that page is where the current figure lives.
+The organiser publishes ticket links, seating or standing options and current prices on its official site and its ticketing partner's page.
 
 Korean concert ticketing usually runs through local platforms with English-language global versions for overseas buyers. Many Korean events tie each ticket to the buyer's name. Gate staff commonly ask for photo ID that matches the booking, so foreign fans typically carry a passport rather than a photocopy.
 

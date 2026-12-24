@@ -79,7 +79,7 @@ All the main seating is around the waterfront. Paying spectators mostly use gran
 
 Seats on the straight give you the grid, the start and the pit activity. Seats at Lisboa Bend give you heavy braking and, often, the incidents. The mountain section is lined with barriers and fencing and has limited public viewing, so most of that part of the lap reaches spectators on the big screens.
 
-The organiser publishes ticket categories, seating maps and purchase links on the official Macau Grand Prix site. No ticket prices appear in this guide. The official site lists the current price for each stand and day, and Sunday seats are usually the most in demand.
+The organiser publishes ticket categories, seating maps and purchase links on the official Macau Grand Prix site. The official site lists the current price for each stand and day, and Sunday seats are usually the most in demand.
 
 ## Getting in when the roads close
 

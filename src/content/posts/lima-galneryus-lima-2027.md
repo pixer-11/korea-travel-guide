@@ -32,7 +32,7 @@ gallery:
 tags:
   - lima
   - event
-quickAnswer: Galneryus Lima 2027 is a single concert by the Japanese power metal band at Centro de Convenciones Barranco in Lima's Barranco district, dated February 12, 2027. Tickets, door times and prices come from the promoter's official sales channels; no figures appear here. Most visiting fans stay in Barranco or neighbouring Miraflores and take an app taxi to the show.
+quickAnswer: Galneryus Lima 2027 is a single concert by the Japanese power metal band at Centro de Convenciones Barranco in Lima's Barranco district, dated February 12, 2027. Tickets, door times and prices are available through the promoter's official sales channels. Most visiting fans stay in Barranco or neighbouring Miraflores and take an app taxi to the show.
 faq:
   - q: When and where is Galneryus playing in Lima?
     a: The date is February 12, 2027, and the venue is Centro de Convenciones Barranco, in the Barranco district on Lima's southern coast.
@@ -80,7 +80,7 @@ That shapes how the evening goes. Before shows, fans usually drift through Barra
 
 ## Tickets and How Lima Concerts Work
 
-Tickets for international rock and metal shows in Lima are sold through the promoter's online partners. That is where the prices, seating sections and door times for this date are published. No figures are printed here, because any number would be a guess.
+Tickets for international rock and metal shows in Lima are sold through the promoter's online partners. That is where the prices, seating sections and door times for this date are published.
 
 A few patterns hold for most Lima concerts:
 

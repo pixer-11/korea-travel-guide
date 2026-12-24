@@ -60,7 +60,7 @@ The giant lantern exhibition period covers December 19, 2026 to January 1, 2027.
 - **Competition night, December 19:** the lanterns light up one after another for the judges, with the full crowd.
 - **The exhibition fortnight:** the finished lanterns are on display through New Year's Day, usually at a slower pace.
 
-The City Government of San Fernando organises the festival. Its tourism office is where gate arrangements, any ticketing and the programme for each edition come from. No price is given here.
+The City Government of San Fernando organises the festival. Its tourism office is where gate arrangements, any ticketing and the programme for each edition come from.
 
 ## How a rotor makes a star dance
 

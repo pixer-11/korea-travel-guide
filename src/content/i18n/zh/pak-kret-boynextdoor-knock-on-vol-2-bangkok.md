@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: pak-kret-boynextdoor-knock-on-vol-2-bangkok
-srcHash: '5ef429544aac'
+srcHash: '919206d4463a'
 title: BOYNEXTDOOR Knock On Vol.2曼谷站：日期、门票与场馆（北革）
 description: BOYNEXTDOOR Knock On Vol.2曼谷站的演出日期为2027年1月30日，场馆为北革（Pak Kret）蒙通他尼（Muang Thong Thani）的IMPACT Arena。这座大型会展演出综合体位于曼谷以北的暖武里府。
 quickAnswer: BOYNEXTDOOR Knock On Vol.2曼谷站的演出日期为2027年1月30日，场馆为北革（Pak Kret）蒙通他尼（Muang Thong Thani）的IMPACT Arena。这座大型会展演出综合体位于曼谷以北的暖武里府。大多数粉丝从市区搭MRT粉红线或打车前往。为了避开散场后的拥堵，不少人干脆住在园区内的酒店或廊曼机场附近。
@@ -61,4 +61,4 @@ IMPACT Arena是一座大型室内场馆，大致呈长方形，内场地面平�
 
 ## 门票与座位
 
-本场演出的票务信息由巡演主办方及其票务合作方负责，与场馆无关。本文不涉及票价、座位分区或演出时间。IMPACT Arena的演出座位通常分为内场站区或坐区，以及对号入座的看台座位。曼谷大型K-pop演出前后，非官方渠道转售门票十分普遍，诈骗也屡见不鲜，所以泰国粉丝一般只认官方渠道。
+本场演出的票务信息由巡演主办方及其票务合作方负责，与场馆无关。IMPACT Arena的演出座位通常分为内场站区或坐区，以及对号入座的看台座位。曼谷大型K-pop演出前后，非官方渠道转售门票十分普遍，诈骗也屡见不鲜，所以泰国粉丝一般只认官方渠道。

@@ -74,7 +74,7 @@ The New Zealand leg is short:
 
 That leaves three days between the shows. South Island fans usually treat Christchurch as their show. It saves the Cook Strait crossing or a domestic flight north. Some committed fans travel to both nights, and Christchurch Airport has frequent flights to Auckland.
 
-Dave Grohl started Foo Fighters in the mid-1990s after Nirvana. The catalogue fans come for includes "Everlong", "My Hero", "Learn to Fly", "Times Like These", "Best of You" and "The Pretender". On past tours their stadium sets have often gone well past two hours, with Grohl talking to the crowd between songs. The night's setlist and any support acts are not listed here, so expect surprises.
+Dave Grohl started Foo Fighters in the mid-1990s after Nirvana. The catalogue fans come for includes "Everlong", "My Hero", "Learn to Fly", "Times Like These", "Best of You" and "The Pretender". On past tours their stadium sets have often gone well past two hours, with Grohl talking to the crowd between songs.
 
 ## Midsummer on the Ōtākaro
 

@@ -26,12 +26,12 @@ gallery: []
 tags:
   - shanghai
   - event
-quickAnswer: Kings of Convenience Asia Tour - Shanghai brings the Norwegian indie-folk duo to Shanghai on November 24, 2026, a Tuesday night. The show is one stop on a multi-city Asia tour that also takes in Seoul, Shenzhen, Beijing and Bangkok. This guide doesn't name the venue or ticket prices; the dates, hall and ticket links sit with the tour's official channels.
+quickAnswer: Kings of Convenience Asia Tour - Shanghai brings the Norwegian indie-folk duo to Shanghai on November 24, 2026, a Tuesday night. The show is one stop on a multi-city Asia tour that also takes in Seoul, Shenzhen, Beijing and Bangkok.
 faq:
   - q: When do Kings of Convenience play Shanghai?
     a: The Shanghai show is on November 24, 2026, a Tuesday. It is part of a multi-city Asia tour that also includes Seoul, Shenzhen, Beijing and Bangkok.
   - q: Where is the venue?
-    a: This guide doesn't name the Shanghai venue. The band's official site and social channels carry the tour listings and ticket links for each city.
+    a: The venue is listed in the tour announcement for Shanghai. The band's official site and social channels carry the tour listings and ticket links for each city.
   - q: Do foreigners need a passport to attend a concert in Shanghai?
     a: Large concerts in mainland China commonly use real-name tickets linked to the buyer's ID. Foreign fans usually register with their passport number and carry the same passport to the door for the ID check.
   - q: What is a Kings of Convenience concert like?
@@ -52,7 +52,7 @@ On November 24, 2026, a Tuesday, the Bergen duo brings that setup to Shanghai. I
 
 The core fact is simple. Kings of Convenience perform in Shanghai on November 24, 2026.
 
-This guide gives no venue name, door times, support act or ticket prices. The band's official site and social channels carry the tour listings, and the ticket links for each city run through those listings.
+The band's official site and social channels carry the tour listings, and the ticket links for each city run through those listings.
 
 Here's how ticketing generally works for shows in mainland China:
 

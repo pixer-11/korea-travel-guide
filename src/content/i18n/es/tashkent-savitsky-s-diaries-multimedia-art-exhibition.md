@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-savitsky-s-diaries-multimedia-art-exhibition
-srcHash: '31f6880eec1e'
+srcHash: 'a77e9223d4e2'
 title: 'Exposición multimedia Los diarios de Savitski: fechas, entradas y sede (Taskent)'
 description: La exposición multimedia Los diarios de Savitski ocupa la segunda planta del Tashkent City Mall, en el nuevo distrito de Tashkent City, en Taskent. Su fecha de cierre es el 24 de enero de 2027.
 quickAnswer: La exposición multimedia Los diarios de Savitski ocupa la segunda planta del Tashkent City Mall, en el nuevo distrito de Tashkent City, en Taskent. Su fecha de cierre es el 24 de enero de 2027. La muestra gira en torno a los diarios de Ígor Savitski, el coleccionista que dio origen al museo de Nukus dedicado a la vanguardia soviética prohibida. La visita dura alrededor de una hora y combina muy bien con un paseo por el parque Tashkent City, situado justo al lado.
@@ -32,7 +32,7 @@ La fecha de cierre es el 24 de enero de 2027. La muestra ocupa la segunda planta
 
 Tashkent City queda al oeste de la plaza Amir Timur, a poca distancia del Teatro Alisher Navoi y de la torre del Hilton. Las paradas de metro más cercanas son Paxtakor y Xalqlar Do'stligi, ambas en la línea Chilonzor. Desde cualquiera de las dos, basta un corto paseo a través del distrito para llegar al centro comercial.
 
-Esta guía no recoge los precios de las entradas ni los horarios diarios de las sesiones. Para cualquier consulta sobre el acceso, el mostrador de la exposición se encuentra en la segunda planta.
+Para cualquier consulta sobre el acceso, el mostrador de la exposición se encuentra en la segunda planta.
 
 ## Cómo moverse y pagar en el centro comercial
 

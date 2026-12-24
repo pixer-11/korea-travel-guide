@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: las-vegas-formula-1-las-vegas-grand-prix
-srcHash: '90c020c18734'
+srcHash: '6d6313975e9c'
 title: 'Gran Premio de Las Vegas de Fórmula 1: fechas, entradas y circuito (Las Vegas)'
 description: Del 19 al 21 de noviembre de 2026, el Gran Premio de Las Vegas de Fórmula 1 se disputa de noche en un circuito urbano trazado sobre el propio Strip de Las Vegas. Las entradas se venden a través de la web oficial del organizador.
 quickAnswer: Del 19 al 21 de noviembre de 2026, el Gran Premio de Las Vegas de Fórmula 1 se disputa de noche en un circuito urbano trazado sobre el propio Strip de Las Vegas. Las entradas se venden a través de la web oficial del organizador. El fin de semana va de jueves a sábado, y la carrera principal se corre el sábado por la noche. Como se cortan las calles cercanas al trazado, la mayoría de los aficionados se aloja en hoteles del Strip y se desplaza a pie o en el Las Vegas Monorail.
@@ -47,7 +47,7 @@ A finales de noviembre, el desierto puede sorprender a quien haya hecho la malet
 
 ## Entradas y lugares desde donde ver la carrera
 
-Se venden entradas generales, de grada y de hospitalidad. El organizador publica en su web oficial las fechas, las categorías de entrada y los planos de asientos, y allí figuran también los precios. Esta guía no incluye ninguno.
+Se venden entradas generales, de grada y de hospitalidad. El organizador publica en su web oficial las fechas, las categorías de entrada y los planos de asientos, y allí figuran también los precios.
 
 En las últimas ediciones, las localidades se han agrupado en zonas distribuidas a lo largo de la vuelta. El edificio de boxes cuenta con su propia grada y con varios niveles de hospitalidad. La zona de la Sphere ocupa la parte norte, la más revirada, y junto al Strip, a la altura del Bellagio y del Caesars Palace, se concentra un conjunto de gradas y clubes.
 

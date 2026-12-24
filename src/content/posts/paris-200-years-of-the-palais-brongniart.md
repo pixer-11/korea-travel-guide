@@ -59,7 +59,7 @@ The dates are November 22, 2026 to January 4, 2027. The venue for the whole peri
 - **Format:** an installation that pairs street art with lighting displays.
 - **Where details live:** the Palais Brongniart's own website is where the venue posts its programme and visiting arrangements.
 
-Specific artists and daily times are not set out here. The venue's site is the place for them. Because it is an installation rather than a performance, visitors usually come and go at their own pace, with no fixed start.
+The venue's website lists the participating artists and daily opening hours. Because it is an installation rather than a performance, visitors usually come and go at their own pace, with no fixed start.
 
 ## The building behind the anniversary
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quezon-city-simple-plan-the-bigger-than-you-think-tour
-srcHash: '86bed14fedad'
+srcHash: '11bac45478a6'
 title: 'Simple Plan, The Bigger Than You Think Tour: fechas, entradas y recinto (Quezon City)'
 description: La gira The Bigger Than You Think Tour de Simple Plan tenía anunciada su fecha en Quezon City para el miércoles 25 de noviembre de 2026, en el Araneta Coliseum de Cubao.
 quickAnswer: La gira The Bigger Than You Think Tour de Simple Plan tenía anunciada su fecha en Quezon City para el miércoles 25 de noviembre de 2026, en el Araneta Coliseum del barrio de Cubao. Por tradición, las entradas de los conciertos del coliseo se venden a través de TicketNet, la ticketera propia del recinto desde hace muchos años. Las estaciones Araneta Center–Cubao de las líneas MRT-3 y LRT-2 quedan a pocos minutos a pie de la cúpula.
@@ -34,7 +34,7 @@ Desde hace décadas, las gradas del Araneta conservan los mismos nombres. De aba
 - **Upper Box**
 - **General Admission**: la grada más alta, justo bajo la cubierta
 
-Las entradas de los conciertos del coliseo suelen venderse a través de TicketNet, la ticketera propia del recinto. Esta página omite deliberadamente los teloneros, la hora de apertura de puertas y las categorías de precios.
+Las entradas de los conciertos del coliseo suelen venderse a través de TicketNet, la ticketera propia del recinto.
 
 ## Cómo llegar a Araneta City
 

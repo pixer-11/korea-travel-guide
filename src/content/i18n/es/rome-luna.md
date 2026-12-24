@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-luna
-srcHash: 'bfdd92feb252'
+srcHash: '59f26d787361'
 title: Luna en Roma
 description: Luna es un local de especialidad de café y brunch abierto en 2025 cerca de Piazza Barberini, creado por el equipo de Faro y Aliena Coffee Roasters, que combina un serio programa de espresso con una panadería propia y una carta lúdica con temática espacial.
 quickAnswer: 'Luna es un local de especialidad de café y brunch abierto en 2025 cerca de Piazza Barberini, creado por el equipo de Faro y Aliena Coffee Roasters, que combina un serio programa de espresso con una panadería propia y una carta lúdica con temática espacial. Lo mejor es verlo como una parada de media mañana o de brunch de fin de semana mientras se explora el centro de Roma: conviene llegar sin esperar un horario fijo y confirmar los horarios actuales antes de ir, ya que las aperturas nuevas suelen ajustar sus horarios con frecuencia durante su primer año.'
@@ -40,7 +40,7 @@ Dada la trayectoria del equipo, se puede esperar un programa de espresso serio: 
 
 El nombre lúdico de la carta con temática espacial es un toque distintivo que se ha convertido en parte de la identidad del local y de su presencia en redes sociales desde su apertura.
 
-Como Luna es una apertura reciente, los platos exactos, los precios y la carta completa no estaban confirmados en el momento de escribir esto. Conviene tratar cualquier detalle que se vea en línea como una foto del momento y no como una garantía, y revisar directamente la carta y los horarios actuales (a través de sus redes sociales o su ficha de Google) antes de convertirlo en el centro de una mañana.
+Luna acaba de abrir. Conviene tratar cualquier detalle que se vea en línea como una foto del momento y no como una garantía, y revisar directamente la carta y los horarios actuales (a través de sus redes sociales o su ficha de Google) antes de convertirlo en el centro de una mañana.
 
 ## Cuándo ir
 

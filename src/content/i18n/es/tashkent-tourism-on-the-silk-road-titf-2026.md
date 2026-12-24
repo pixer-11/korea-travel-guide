@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-tourism-on-the-silk-road-titf-2026
-srcHash: '9b0eaf7dce30'
+srcHash: '8a3d1d29401f'
 title: 'Turismo en la Ruta de la Seda (TITF 2026): fechas, entradas y sede (Taskent)'
 description: Turismo en la Ruta de la Seda (TITF 2026) era la 31.ª edición de la exposición internacional de turismo de Taskent. Las fechas anunciadas eran del 25 al 27 de noviembre de 2026.
 quickAnswer: Turismo en la Ruta de la Seda (TITF 2026) era la 31.ª edición de la exposición internacional de turismo de Taskent, con fechas anunciadas del 25 al 27 de noviembre de 2026. En el sitio oficial de la exposición, el organizador publicaba la sede, la inscripción de visitantes y la información sobre entradas. Muchos delegados aprovechaban los tres días de feria para pasar una o dos veladas en la ciudad vieja, en torno al complejo Hast Imam (Khast Imam) y al bazar Chorsu.
@@ -37,7 +37,7 @@ Los estands solían agruparse por regiones y países. En los pabellones regional
 - fotografías del Registán y del minarete Kalta Minor
 - folletos sobre rutas de peregrinación, estaciones de montaña en los alrededores de Chimgan y campamentos de yurtas en el desierto
 
-En las ferias profesionales de este tipo, lo esencial son las reuniones. Los negocios de verdad no se cierran en los pasillos, sino en las mesas de los estands, con un té de por medio y en conversaciones breves y concertadas. Las mesas redondas y los programas de conferencias, cuando los hubo, figuraban en el calendario del organizador; esta guía no los recoge.
+En las ferias profesionales de este tipo, lo esencial son las reuniones. Los negocios de verdad no se cierran en los pasillos, sino en las mesas de los estands, con un té de por medio y en conversaciones breves y concertadas. Las mesas redondas y los programas de conferencias, cuando los hubo, figuraban en el calendario del organizador.
 
 ## Hacer negocios en una feria de Taskent
 

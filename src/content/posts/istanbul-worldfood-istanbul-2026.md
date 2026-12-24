@@ -58,7 +58,7 @@ Here, hall numbers matter more than they do at a compact venue. Visitors usually
 
 Entry works through registration, not ticket booths. The organiser publishes the dates, venue, exhibitor list and visitor registration on its official WorldFood Istanbul site. The fair is aimed at professionals in food and beverage, and trade visitors typically register online for a badge that is scanned at the entrance.
 
-No entry price is given here. The official site is where the current visitor terms are posted. International visitors usually arrange their Turkish visa or e-visa according to the rules for their nationality, and many carry a printed copy of their registration alongside their passport.
+The official site is where the current visitor terms are posted. International visitors usually arrange their Turkish visa or e-visa according to the rules for their nationality, and many carry a printed copy of their registration alongside their passport.
 
 ## Getting there on the M1A
 

@@ -35,7 +35,7 @@ faq:
   - q: How do I get to Rod Laver Arena?
     a: Walk about 15 minutes from Flinders Street Station through Birrarung Marr and over the William Barak Bridge. Tram Route 70 stops right at the arena, and Richmond and Jolimont stations are short walks away. Parking in the precinct is limited on concert nights.
   - q: Where are tickets and show details listed?
-    a: The Melbourne & Olympic Parks website lists Rod Laver Arena's events, with ticket links and venue rules such as the bag policy. Setlists and set times aren't given here.
+    a: The Melbourne & Olympic Parks website lists Rod Laver Arena's events, with ticket links and venue rules such as the bag policy.
   - q: What's the weather like in Melbourne in late February?
     a: 'It''s late summer, warm to hot, and changeable: a cool southerly can arrive by evening. The arena has a roof, so the weather only matters for queues and the walk to and from the venue. Most locals bring a light layer.'
   - q: Where can I eat near Rod Laver Arena?
@@ -59,7 +59,7 @@ The Melbourne dates are 23, 24 and 25 February 2027, and Rod Laver Arena is the 
 
 KATSEYE is the global girl group that HYBE and Geffen Records put together through their 2023 competition series, *The Debut: Dream Academy*. The members come from several countries. The group pairs K-pop training methods with an American pop sound, and its first release, the 2024 EP *SIS (Soft Is Strong)*, opened with the single "Debut".
 
-The Melbourne shows are part of the group's world tour. No setlist or running order appears here. Fans who follow the tour usually trade setlists from earlier stops on social media, so the crowd tends to know the choreography breaks before the house lights go down.
+The Melbourne shows are part of the group's world tour. Fans who follow the tour usually trade setlists from earlier stops on social media, so the crowd tends to know the choreography breaks before the house lights go down.
 
 ## Rod Laver Arena and the walk from the city
 

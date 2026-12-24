@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: london-catch-the-young-ignite-evolve-europe-tour
-srcHash: 'f3166e4458bf'
+srcHash: '6b9a662debce'
 title: CATCH THE YOUNG「IGNITE EVOLVE」欧洲巡演伦敦站：日期、门票与场馆
 description: CATCH THE YOUNG「IGNITE EVOLVE」欧洲巡演伦敦站的演出日期为2026年11月22日（星期日），场馆The Steel Yard位于伦敦金融城，就在坎农街站（Cannon Street）下方。
-quickAnswer: CATCH THE YOUNG「IGNITE EVOLVE」欧洲巡演伦敦站的演出日期为2026年11月22日（星期日），场馆是伦敦金融城的The Steel Yard，就在坎农街站（Cannon Street）的正下方。离场馆最近的地铁站有坎农街站、纪念碑站（Monument）和银行站（Bank）。伦敦站的购票链接发布在巡演主办方和乐队的官方渠道上，本文不提供票价信息。
+quickAnswer: CATCH THE YOUNG「IGNITE EVOLVE」欧洲巡演伦敦站的演出日期为2026年11月22日（星期日），场馆是伦敦金融城的The Steel Yard，就在坎农街站（Cannon Street）的正下方。离场馆最近的地铁站有坎农街站、纪念碑站（Monument）和银行站（Bank）。伦敦站的购票链接发布在巡演主办方和乐队的官方渠道上。
 faq:
   - q: CATCH THE YOUNG伦敦站的演出时间和地点是什么？
     a: 「IGNITE EVOLVE」欧洲巡演伦敦站的演出日期为2026年11月22日（星期日），场馆为The Steel Yard。场馆位于伦敦金融城的Allhallows Lane，藏身于坎农街站下方的铁路拱洞之中。
@@ -72,7 +72,7 @@ faq:
 
 伦敦站是CATCH THE YOUNG 2026年「IGNITE EVOLVE」欧洲巡演中的一站。本场演出的购票链接与其他欧洲场次一起，发布在巡演主办方和乐队的官方渠道上。
 
-本文不列出票价、开门时间和演出开始时间。在伦敦的小型K-pop演出中，通过非官方网站转售门票是众所周知的风险，因此大多数歌迷只认官方购票链接。
+在伦敦的小型K-pop演出中，通过非官方网站转售门票是众所周知的风险，因此大多数歌迷只认官方购票链接。
 
 ## 演出前后，场馆周边走走
 

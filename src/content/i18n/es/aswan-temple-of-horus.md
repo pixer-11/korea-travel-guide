@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: aswan-temple-of-horus
-srcHash: '453de024507e'
+srcHash: '73d9ff3beac5'
 title: 'Templo de Horus: guía de viaje de Asuán'
 description: El Templo de Horus de Asuán es una ficha de Google situada dentro del conjunto de templos de Filae, en la isla de Agilkia, donde se alza el Templo de Isis. Se llega en lancha motora desde el embarcadero de Shellal, junto a la antigua presa de Asuán.
 quickAnswer: El Templo de Horus de Asuán es una ficha de Google situada dentro del conjunto de templos de Filae, en la isla de Agilkia, donde se alza el Templo de Isis. Se llega en lancha motora desde el embarcadero de Shellal, junto a la antigua presa de Asuán. Con el trayecto en barca incluido, conviene reservar entre dos y tres horas. No debe confundirse con el gran Templo de Horus de Edfu, que exige una excursión aparte hacia el norte, en dirección a Luxor.
 faq:
   - q: ¿Es el mismo templo que el de Horus en Edfu?
-    a: No. Esta ficha corresponde al conjunto de Filae, en la isla de Agilkia, cerca de Asuán, donde Horus aparece en la casa del nacimiento y en un pequeño santuario en ruinas. El gran Templo de Horus, que se conserva intacto, está en Edfu, entre Asuán y Luxor, y requiere una excursión aparte.
+    a: No. Este forma parte del conjunto de Filae, en la isla de Agilkia, cerca de Asuán, donde Horus aparece en la casa del nacimiento y en un pequeño santuario en ruinas. El gran Templo de Horus, que se conserva intacto, está en Edfu, entre Asuán y Luxor, y requiere una excursión aparte.
   - q: ¿Cómo se llega al Templo de Horus de Asuán?
     a: En taxi o en coche con conductor hasta el embarcadero de Shellal, un poco al sur de la antigua presa de Asuán. Allí se compra la entrada al recinto en la taquilla y, después, se acuerda con el barquero el precio de la breve travesía en lancha motora hasta la isla de Agilkia, con la vuelta y el tiempo de espera incluidos.
   - q: ¿Cuánto tiempo conviene dedicarle?

@@ -30,7 +30,7 @@ faq:
   - q: How do I get to the LA Art Show by public transport?
     a: Pico Station, served by Metro's A and E lines, is the closest rail stop and is a few minutes' walk from the convention centre. Many visitors take the train to avoid downtown traffic around the neighbouring arena.
   - q: Where are tickets and opening hours published?
-    a: The LA Art Show's official website carries ticket links, daily hours and the programme of talks and special exhibitions. No prices are given here; the official site lists the current ticket options.
+    a: The LA Art Show's official website carries ticket links, daily hours and the programme of talks and special exhibitions.
   - q: How long should I spend at the fair?
     a: Walking every aisle once takes at least three hours. Visitors who talk to gallerists or revisit booths often stay most of the day, and some come back on a second day.
   - q: What else is near the Los Angeles Convention Center?

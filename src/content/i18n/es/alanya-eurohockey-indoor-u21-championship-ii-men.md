@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alanya-eurohockey-indoor-u21-championship-ii-men
-srcHash: '76496560aac1'
+srcHash: 'db21bfaa2725'
 title: 'Campeonato de Europa Sub-21 de Hockey Sala II masculino: fechas, entradas y sede (Alanya)'
 description: Las fechas del Campeonato de Europa Sub-21 de Hockey Sala II masculino (EuroHockey Indoor U21 Championship II Men) son del 22 al 24 de enero de 2027, en Alanya (Turquía). Las tres jornadas se disputan en el pabellón Alanya Atatürk Spor Salonu.
 quickAnswer: Las fechas del Campeonato de Europa Sub-21 de Hockey Sala II masculino (EuroHockey Indoor U21 Championship II Men) son del 22 al 24 de enero de 2027, en Alanya (Turquía), y la sede de las tres jornadas es el pabellón Alanya Atatürk Spor Salonu. El torneo lo organiza la Federación Europea de Hockey (EuroHockey), que publica en eurohockey.org el calendario de partidos, los resultados y, en su caso, la información sobre entradas o acceso. La mayoría de los visitantes llega en avión a los aeropuertos de Gazipaşa-Alanya o de Antalya y aprovecha la tranquilidad del invierno para combinar los partidos con una visita a la península del castillo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas y la sede del Campeonato de Europa Sub-21 de Hockey Sala II masculino en Alanya?
     a: Las fechas son del 22 al 24 de enero de 2027, y las tres jornadas se disputan en el pabellón Alanya Atatürk Spor Salonu, en Alanya (Turquía). Lo organiza la Federación Europea de Hockey (EuroHockey), que publica el calendario y los resultados en eurohockey.org.
   - q: ¿Dónde se encuentra la información sobre entradas o acceso al campeonato?
-    a: La información para el público y sobre el acceso corresponde al organizador, la Federación Europea de Hockey, y figura en eurohockey.org. Aquí no se indica ningún precio; cualquier importe se publicaría allí o en el propio pabellón.
+    a: La información para el público y sobre el acceso corresponde al organizador, la Federación Europea de Hockey, y figura en eurohockey.org. Si se cobrara entrada, el precio se publicaría en la web o en el propio pabellón.
   - q: ¿Qué aeropuerto queda más cerca de Alanya?
     a: El más cercano es el aeropuerto de Gazipaşa-Alanya (GZP), a unos 40 km al este de la ciudad. El de Antalya (AYT) está a unos 120 km al oeste, a cerca de dos horas por la carretera de la costa, y en invierno ofrece muchos más vuelos internacionales.
   - q: ¿Qué tiempo hace en Alanya en enero?

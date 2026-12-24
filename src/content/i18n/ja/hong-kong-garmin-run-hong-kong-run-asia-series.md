@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: hong-kong-garmin-run-hong-kong-run-asia-series
-srcHash: 'eed569b921c1'
+srcHash: '7a8c3ae00b9c'
 title: ガーミン・ラン香港（Run Asia Series）：日程・エントリー・会場ガイド（香港）
 description: ガーミン・ラン香港（Garmin Run Hong Kong／Run Asia Series）は、香港・新界の馬鞍山（Ma On Shan）を舞台にした3K・10K・21Kのロードレースです。2026年大会の日程は12月20日（日）です。
 quickAnswer: ガーミン・ラン香港（Garmin Run Hong Kong／Run Asia Series）は、香港・新界の馬鞍山（Ma On Shan）を舞台にした3K・10K・21Kのロードレースです。2026年大会の日程は12月20日（日）です。コースやスタート時刻、エントリー窓口は、主催者がGarmin Run Asia Seriesの公式サイトで公開しています。馬鞍山へは、MTR屯馬線（Tuen Ma Line）で向かうランナーがほとんどです。
@@ -32,7 +32,7 @@ Garmin Run Asia Seriesは、アジア各地の都市を転戦するガーミン�
 - **10K：** 普段から走っている人が、気持ちよくスピードに乗ったタイムを狙う定番の距離です。
 - **21K：** ハーフマラソンです。午前中の大半を費やす、走りごたえのある挑戦になります。
 
-各種目のコース、スタート時刻、エントリーの詳細は、主催者がGarmin Run Asia Seriesの公式サイトで公開しています。本ガイドに公式情報以上の内容はありませんので、コースマップや競技規則は公式サイトが情報源です。
+各種目のコース、スタート時刻、エントリーの詳細は、主催者がGarmin Run Asia Seriesの公式サイトで公開しています。コースマップや競技規則も公式サイトに掲載されています。
 
 ## MTRで馬鞍山へ
 

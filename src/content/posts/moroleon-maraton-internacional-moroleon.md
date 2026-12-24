@@ -21,7 +21,7 @@ gallery: []
 tags:
   - moroleón
   - event
-quickAnswer: The Maratón Internacional Moroleón takes place on January 10, 2027, in Moroleón, a textile town in southern Guanajuato, Mexico. Distances run from a 5K up to the full 42K marathon, so it suits first-time road racers as well as marathoners. Registration, the fee and course details come from the race organiser, so no figures are printed here.
+quickAnswer: The Maratón Internacional Moroleón takes place on January 10, 2027, in Moroleón, a textile town in southern Guanajuato, Mexico. Distances run from a 5K up to the full 42K marathon, so it suits first-time road racers as well as marathoners. The race organiser publishes registration information, the entry fee and course details.
 faq:
   - q: When is the Maratón Internacional Moroleón 2027?
     a: The race takes place on January 10, 2027, in Moroleón, Guanajuato. The organiser sets the start times and start location.
@@ -54,7 +54,7 @@ The race covers a ladder of distances, topped by the 42K. That makes it an easy 
 - **Middle distances:** the races between 5K and 42K are for regular runners who want a proper effort without a full marathon block of training.
 - **42K marathon:** the headline event, and the reason the race calls itself international.
 
-The organiser sets the exact course, start location and start times, and those are not given here. The race organiser handles registration and distance categories, and fees are posted on its registration page.
+The organiser sets the exact course, start location and start times. The race organiser handles registration and distance categories, and fees are posted on its registration page.
 
 ## Getting to Moroleón
 

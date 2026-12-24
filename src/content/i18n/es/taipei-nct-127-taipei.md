@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taipei-nct-127-taipei
-srcHash: '99177c015882'
+srcHash: '19c412c3a567'
 title: 'NCT 127 en Taipéi: fecha, entradas y recinto (Taipéi)'
 description: NCT 127 actúa en el Taipei Arena, en el distrito de Songshan de Taipéi, el 2 de enero de 2027. El concierto forma parte de la gira mundial que el grupo tiene en curso.
-quickAnswer: NCT 127 actúa en el Taipei Arena, en el distrito de Songshan de Taipéi, el 2 de enero de 2027. Es una de las paradas de la gira mundial que el grupo tiene en curso. Junto al recinto se encuentra la estación Taipei Arena, de la línea verde del metro (MRT), por lo que la mayoría de los fans llega y se marcha en metro. Los enlaces de venta de entradas y las normas del día del concierto proceden de los canales oficiales del promotor. Esta guía no indica ningún precio.
+quickAnswer: NCT 127 actúa en el Taipei Arena, en el distrito de Songshan de Taipéi, el 2 de enero de 2027. Es una de las paradas de la gira mundial que el grupo tiene en curso. Junto al recinto se encuentra la estación Taipei Arena, de la línea verde del metro (MRT), por lo que la mayoría de los fans llega y se marcha en metro. Los enlaces de venta de entradas y las normas del día del concierto proceden de los canales oficiales del promotor.
 faq:
   - q: ¿Cuándo y dónde actúa NCT 127 en Taipéi?
     a: La fecha es el 2 de enero de 2027 y el recinto es el Taipei Arena, en el cruce de la sección 4 de la avenida Nanjing Este (Nanjing East Road Section 4) con la avenida Dunhua Norte (Dunhua North Road), en el distrito de Songshan. El concierto forma parte de la gira mundial que NCT 127 tiene en curso.
   - q: ¿Cómo se llega al Taipei Arena?
     a: Tome la línea verde del MRT (Songshan–Xindian) hasta la estación Taipei Arena (G16), cuyas salidas desembocan en la explanada del recinto. La estación de Nanjing Fuxing, en las líneas verde y marrón, queda a poca distancia a pie y está menos concurrida al terminar el concierto.
   - q: ¿Dónde se publican las entradas y la información del día del concierto?
-    a: Los enlaces de venta, los planos de asientos y las normas de acceso se publican en los canales oficiales del promotor. Los anuncios de la gira de SM Entertainment también incluyen la fecha de Taipéi. En Taiwán es habitual recoger las entradas en los terminales de las tiendas de conveniencia, como las máquinas ibon de 7-Eleven. Aquí no se indica ningún precio, pues las cifras vigentes figuran en la página oficial de venta.
+    a: Los enlaces de venta, los planos de asientos y las normas de acceso se publican en los canales oficiales del promotor. Los anuncios de la gira de SM Entertainment también incluyen la fecha de Taipéi. En Taiwán es habitual recoger las entradas en los terminales de las tiendas de conveniencia, como las máquinas ibon de 7-Eleven. Los precios vigentes figuran en la página oficial de venta.
   - q: ¿Dónde suelen alojarse los fans que asisten a un concierto en el Taipei Arena?
     a: La mayoría se aloja a lo largo de las líneas verde o marrón del MRT, por la zona de Nanjing Fuxing, Zhongshan o la Estación Central de Taipéi. Desde esta última sale el MRT del Aeropuerto, que la enlaza con Taoyuan.
   - q: ¿Qué se puede hacer cerca del Taipei Arena después del concierto?
@@ -50,7 +50,7 @@ Solo hay una fuente fiable. Los enlaces de venta de entradas, los planos de asie
 
 En Taiwán es habitual recoger las entradas de concierto impresas en los terminales de las tiendas de conveniencia, como las máquinas ibon de 7-Eleven. Muchos sistemas de venta exigen además el registro con nombre real. Los fans que vienen del extranjero suelen gestionar la recogida en Taiwán antes del día del concierto. Si el nombre del pasaporte no coincide con el de la compra, puede haber problemas en la puerta.
 
-En esta página no figura ningún precio. Las cifras vigentes aparecen únicamente en la página oficial de venta.
+Los precios vigentes figuran únicamente en la página oficial de venta de entradas.
 
 ## Barras de luz, regalos y el ritual de la explanada
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-york-city-ci-siamo
-srcHash: '3182aae8aace'
+srcHash: 'cb01ca68b9e8'
 title: 纽约城 Ci Siamo 餐厅
 description: Ci Siamo 是丹尼·梅耶（Danny Meyer）旗下 Union Square Hospitality Group 集团打造的现代意大利餐厅，坐落于曼哈顿哈德逊广场（Hudson Yards）/曼哈顿西区（Manhattan West）一带，招牌菜是烟肉黑椒宽通心粉（Rigatoni Alla Gricia）。
 quickAnswer: Ci Siamo 是丹尼·梅耶（Danny Meyer）旗下 Union Square Hospitality Group 集团打造的现代意大利餐厅，坐落于曼哈顿哈德逊广场（Hudson Yards）/曼哈顿西区（Manhattan West）一带，招牌菜是烟肉黑椒宽通心粉（Rigatoni Alla Gricia）。它在 Yelp「2026年美国百大餐厅」榜单中位列第一，因此想去用餐最难的一关就是订位——请尽早在平台允许的最早时间预订，出发前也务必再次确认营业时间。
@@ -13,7 +13,7 @@ faq:
   - q: 该点什么菜？
     a: 这家餐厅最出名的招牌菜是烟肉黑椒宽通心粉（Rigatoni Alla Gricia），也是大多数食客点评中最推荐必试的一道菜。
   - q: 晚餐大概多少钱？
-    a: 由于菜单和价格会不时调整，这里不列出具体金额，建议在用餐前查询餐厅官网或 Resy 页面上的最新信息。
+    a: 菜单和价格会不时调整，建议在用餐前查询餐厅官网或 Resy 页面上的最新信息。
   - q: 附近还能做些什么？
     a: 用餐之余，可以顺道逛逛哈德逊广场的商场与公共广场，也可以延伸走到几个街区外的高线公园（High Line）。
 ---
@@ -34,7 +34,7 @@ Ci Siamo 坐落在曼哈顿最西端的哈德逊广场（Hudson Yards）/曼哈�
 
 ## 用餐体验预期
 
-这家餐厅走的是意大利地方经典菜的现代演绎路线，而非传统红酱意面那一套，头一次来访值得点的招牌菜正是烟肉黑椒宽通心粉（Rigatoni Alla Gricia）。至于其他菜品——价格、时令菜品轮换、招牌菜之外的其他面型——变动比较频繁，本文不做具体预测。建议在用餐当周查询餐厅官网或 Resy 等订位平台，了解当下的菜单情况，因为 USHG 旗下餐厅一向以按季调整菜单著称。
+这家餐厅走的是意大利地方经典菜的现代演绎路线，而非传统红酱意面那一套，头一次来访值得点的招牌菜正是烟肉黑椒宽通心粉（Rigatoni Alla Gricia）。价格、时令菜品和招牌菜之外的意面种类变动比较频繁。建议在用餐当周查询餐厅官网或 Resy 等订位平台，了解当下的菜单情况，因为 USHG 旗下餐厅一向以按季调整菜单著称。
 
 用餐氛围延续了丹尼·梅耶（Danny Meyer）系餐厅一贯的风格：精致而以服务为导向，周到却不拘谨，把「待客之道」当作核心理念，而非仅仅停留在营销口号上。这样的口碑加上 Yelp 的排名加持，意味着现场排队等位的希望不大，晚餐时段尤其如此。
 

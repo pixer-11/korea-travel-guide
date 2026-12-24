@@ -54,7 +54,7 @@ That simple format is why the event has lasted. It began in 1988 to honour the r
 
 The dates are January 9-10, 2027. The venue for both days is Hnry Stadium in Wellington. The event is a partnership between TEG Sport and WellingtonNZ, the city's tourism and events agency, and forms part of Wellington's summer events programme.
 
-TEG Sport publishes tickets, the schedule and the driver line-up at tegsport.com.au, on the event's own page. Seating categories and prices sit there too, so this guide doesn't repeat them.
+TEG Sport publishes tickets, the schedule and the driver line-up at tegsport.com.au, on the event's own page. The same page lists seating categories and prices.
 
 Over its history, the weekend has usually been split between two competitions:
 

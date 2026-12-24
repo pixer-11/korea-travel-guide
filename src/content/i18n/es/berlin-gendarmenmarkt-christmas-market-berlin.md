@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-gendarmenmarkt-christmas-market-berlin
-srcHash: 'e167cc21c387'
+srcHash: '3b71ed77ff66'
 title: 'Mercado navideño de Gendarmenmarkt en Berlín: fechas, entradas y ubicación'
 description: Las fechas del mercado navideño de Gendarmenmarkt en 2026 son del 23 de noviembre al 31 de diciembre. Se instala en la plaza Gendarmenmarkt, en el distrito berlinés de Mitte, entre la Konzerthaus y las catedrales Francesa y Alemana.
 quickAnswer: Las fechas del mercado navideño de Gendarmenmarkt en 2026 son del 23 de noviembre al 31 de diciembre. Se instala en la plaza Gendarmenmarkt, en el distrito berlinés de Mitte, entre la Konzerthaus y las catedrales Francesa y Alemana. La estación de metro (U-Bahn) más próxima es Stadtmitte (U2, U6). El portal municipal berlin.de lo incluye entre los eventos de diciembre en Berlín.
@@ -34,7 +34,7 @@ Las fechas de la edición de 2026 son **del 23 de noviembre al 31 de diciembre**
 - **Información del evento:** berlin.de, el portal oficial de la ciudad, en su apartado de eventos de diciembre
 - **Acceso:** las condiciones y el posible precio de entrada figuran en los accesos y en los canales del organizador
 
-Esta guía no recoge el horario diario. En los mercados navideños alemanes, los horarios de los días 24, 25 y 31 de diciembre suelen ser distintos, de modo que para esas fechas cuenta más el horario publicado que cualquier pauta general.
+En los mercados navideños alemanes, los horarios de los días 24, 25 y 31 de diciembre suelen ser distintos, de modo que para esas fechas cuenta más el horario publicado que cualquier pauta general.
 
 ## Cómo llegar a Gendarmenmarkt
 

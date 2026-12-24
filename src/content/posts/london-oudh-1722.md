@@ -43,7 +43,7 @@ Aktar Islam is the name to know. His Birmingham restaurant, Opheem, holds two Mi
 
 Oudh 1722 is his London debut, and that alone explains the interest. When a chef with two stars outside the capital opens his first place here, people who follow restaurants want in early.
 
-What we can't tell you yet is how the London room compares with Opheem in format or style. This guide sticks to what is confirmed: the chef, the neighbourhood and the cuisine. For the menu, go to the restaurant's own published version rather than secondhand descriptions.
+For the menu, go to the restaurant's own published version rather than secondhand descriptions.
 
 ## What the name is telling you
 
@@ -74,7 +74,7 @@ Borough is one of the easiest parts of central London to reach. Two Underground 
 - **London Bridge** (Northern and Jubilee lines, plus National Rail services from Kent, Sussex and Gatwick)
 - **Borough** (Northern line, Bank branch)
 
-This guide doesn't list a street address, so look it up on the restaurant's website or a map app before you set off. From the City, walking across London Bridge itself often beats changing trains, and the view down the Thames toward Tower Bridge comes free.
+Look up the street address on the restaurant's website or a map app before you set off. From the City, walking across London Bridge itself often beats changing trains, and the view down the Thames toward Tower Bridge comes free.
 
 Buses run up Borough High Street constantly. Driving in is a poor idea: this side of the river sits inside the Congestion Charge zone and parking is scarce.
 

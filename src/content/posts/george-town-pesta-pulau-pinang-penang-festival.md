@@ -46,7 +46,7 @@ eventCheckedOn: '2026-12-01'
 
 Pesta Pulau Pinang is Penang's biggest civic party. It is a state fair rather than a ticketed concert, and it runs from Friday, December 11 to Sunday, December 13, 2026.
 
-The programme has three strands: cultural performances on stage, food fairs and amusement rides. Expect a mix of Malay, Chinese, Indian and Peranakan traditions, because that blend is what Penang puts forward whenever it celebrates itself. This guide doesn't list the line-up of acts.
+The programme has three strands: cultural performances on stage, food fairs and amusement rides. Expect a mix of Malay, Chinese, Indian and Peranakan traditions, because that blend is what Penang puts forward whenever it celebrates itself.
 
 The fair runs over a Friday and a weekend, and those dates fall in the Malaysian school holidays. Families are a big part of the crowd, and the rides are aimed squarely at them.
 

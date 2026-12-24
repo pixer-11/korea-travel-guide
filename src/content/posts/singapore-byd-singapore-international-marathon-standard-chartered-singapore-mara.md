@@ -21,7 +21,7 @@ faq:
   - q: When is the BYD Singapore International Marathon in 2026?
     a: December 4-6, 2026. The half marathon and the full marathon run on separate days under the new two-day format.
   - q: Where do I get race entries or tickets?
-    a: Entries are sold on the race's official site, which also lists the categories and course information. This guide gives no prices.
+    a: Entries are sold on the race's official site, which also lists the categories and course information.
   - q: Where does the race take place?
     a: It runs on Singapore's city streets. Past editions centred on the Civic District and Marina Bay, around the Padang and the Esplanade. The official site carries the 2026 route maps.
   - q: Which MRT station is closest?
@@ -63,7 +63,7 @@ Road closures across the city centre come with a race of this size. Taxis and ri
 
 ## Entries and the two-day format
 
-Entries work as the event's tickets. The race's official site sells them and lists the category distances. This guide gives no prices for 2026.
+Entries work as the event's tickets. The race's official site sells them and lists the category distances.
 
 Splitting the race over two days has practical effects:
 

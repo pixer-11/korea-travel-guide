@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-gitex-vietnam
-srcHash: 'eb062002fa76'
+srcHash: '609e777e2690'
 title: 'GITEX Vietnam: fechas, entradas y sede (Hanói)'
 description: Las fechas anunciadas de GITEX AI Vietnam eran el 1 y 2 de octubre de 2026, en Hanói. La organizaban el Dubai World Trade Centre y el Centro Nacional de Innovación de Vietnam.
 quickAnswer: GITEX Vietnam, cuyo nombre oficial es GITEX AI Vietnam, estaba programada para el 1 y 2 de octubre de 2026 en Hanói. Pertenecía a la red mundial de exposiciones tecnológicas GITEX y corría a cargo del Dubai World Trade Centre y del Centro Nacional de Innovación de Vietnam. Era la primera vez que la marca llegaba a Hanói. Según el formato anunciado, se trataba de una conferencia y exposición profesional, no de una feria abierta al público, y para entrar hacía falta inscribirse con antelación, sin acceso directo en la puerta.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde estaba la sede?
     a: Para esta edición no se indicó ninguna dirección concreta. Dado que el Centro Nacional de Innovación participaba como coorganizador, lo más probable era que acogiera el evento unas instalaciones vinculadas al NIC en la zona de Hanói.
   - q: ¿Cuánto costaban las entradas?
-    a: No se publicaron los precios de esta edición. Los eventos GITEX suelen ofrecer distintas categorías de pase para visitantes, asistentes a la conferencia y expositores. La inscripción se gestionaba a través de la web oficial de GITEX Vietnam, no mediante vendedores externos.
+    a: Las consultas sobre precios se podían hacer a través de la web oficial de GITEX Vietnam. Los eventos GITEX suelen ofrecer distintas categorías de pase para visitantes, asistentes a la conferencia y expositores. La inscripción se gestionaba a través de la web oficial de GITEX Vietnam, no mediante vendedores externos.
   - q: ¿Estaba abierto al público general?
     a: No. Se concibió como una conferencia y exposición profesional y tecnológica, no como un festival para el público, y el acceso requería inscripción previa en lugar de entrada directa en la puerta.
   - q: ¿Cómo se llega del aeropuerto al centro de Hanói?
@@ -40,7 +40,7 @@ La ubicación importa mucho en esta ciudad. Los distritos céntricos más antigu
 
 ## Entradas e inscripción
 
-Al tratarse de una exposición profesional y tecnológica, y no de un festival para el público, los eventos GITEX suelen funcionar mediante inscripción. Ofrecen pases de visitante, pases de conferencia y paquetes para expositores a precios distintos, a menudo con tarifas reducidas por compra anticipada. Junto con las fechas no se publicaron ni los precios ni las modalidades de pase de esta edición de Hanói.
+Al tratarse de una exposición profesional y tecnológica, y no de un festival para el público, los eventos GITEX suelen funcionar mediante inscripción. Ofrecen pases de visitante, pases de conferencia y paquetes para expositores a precios distintos, a menudo con tarifas reducidas por compra anticipada.
 
 - La inscripción se hacía a través de la web oficial de GITEX Vietnam, no mediante revendedores
 - El acceso a la zona de exposición y el acceso a la conferencia o a las ponencias principales suelen tener tarifas diferentes

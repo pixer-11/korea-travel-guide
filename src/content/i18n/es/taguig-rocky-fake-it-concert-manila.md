@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taguig-rocky-fake-it-concert-manila
-srcHash: 'cac99acf0619'
+srcHash: '1466572951b5'
 title: 'Concierto ''Fake It'' de ROCKY en Manila: fecha, entradas y recinto (Taguig)'
 description: El concierto 'Fake It' de ROCKY en Manila es el 20 de diciembre de 2026, en el Samsung Hall del centro comercial SM Aura, en Bonifacio Global City (Taguig).
 quickAnswer: El concierto 'Fake It' de ROCKY en Manila es el 20 de diciembre de 2026, en el Samsung Hall del centro comercial SM Aura, en Bonifacio Global City (Taguig). Se trata de un concierto para fans del rapero y cantante coreano. Como ninguna línea ferroviaria para en el centro comercial, la mayoría de los seguidores llega en Grab o en el BGC Bus.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Samsung Hall de SM Aura?
     a: Ningún tren para en el centro comercial. La mayoría de los seguidores va en Grab o en taxi, o bien toma el BGC Bus desde la zona de Ayala, en Makati. También se puede ir en yipni o en furgoneta desde la estación Guadalupe del MRT-3 hasta la terminal de Market! Market!, situada justo enfrente, al otro lado de la calle.
   - q: ¿Quién fija las categorías de entradas y la distribución de los asientos?
-    a: Es el organizador del concierto quien determina las categorías, las secciones y los precios. Cada sección tiene un precio distinto, y en esta guía no figura ninguno.
+    a: Es el organizador del concierto quien determina las categorías, las secciones y los precios. Cada sección tiene un precio distinto.
   - q: ¿En qué se diferencia un concierto para fans de un concierto convencional?
     a: En los conciertos para fans del K-pop suelen alternarse las actuaciones en directo con momentos de charla e interacción con el público, y el recinto es más pequeño. Por las dimensiones del Samsung Hall, todo el público queda bastante cerca del escenario.
   - q: ¿Hay dónde comer cerca del recinto?
@@ -45,7 +45,7 @@ En diciembre, el verdadero problema es el tráfico. Durante las semanas previas 
 
 ## Entradas, asientos y qué significa cada categoría
 
-Las categorías y los precios de las entradas los fija el organizador del concierto. El precio varía según la sección; aquí no figura ninguna cifra.
+Las categorías y los precios de las entradas los fija el organizador del concierto. El precio varía según la sección.
 
 En una sala de estas dimensiones, las localidades más codiciadas son las de las secciones delanteras, junto al escenario. En los conciertos para fans del K-pop es habitual que las categorías superiores incluyan ventajas adicionales, como fotos de grupo, despedidas o acceso a la prueba de sonido. Los seguidores suelen atenerse a la descripción de cada categoría para este espectáculo en concreto, en lugar de dar por hecho que se repiten las ventajas de otro.
 

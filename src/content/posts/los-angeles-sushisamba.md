@@ -17,7 +17,7 @@ faq:
   - q: What should I order first?
     a: Start with the Kari Kari spicy tuna, a shareable citrus-forward dish, then move to the Toro tiradito with black truffle, the restaurant's signature fusion plate.
   - q: Is it expensive?
-    a: It sits in the mid-range to pricier bracket typical of the SushiSamba brand, especially with truffle-topped dishes on the menu. Exact prices weren't published at launch, so check the menu directly before booking.
+    a: It sits in the mid-range to pricier bracket typical of the SushiSamba brand, especially with truffle-topped dishes on the menu. Check the menu for prices before booking.
   - q: What's nearby if I want to make a night of it?
     a: The restaurant sits within West Hollywood's dense strip of bars and lounges, making it easy to pair dinner with a rooftop or bar crawl afterward. Plan parking or rideshare pickup given the area's typical weekend congestion.
 aiGenerated: true

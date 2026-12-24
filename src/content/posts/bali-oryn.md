@@ -49,7 +49,7 @@ Given the chef's background at a high-profile bar-and-restaurant concept, expect
 
 ## When to go
 
-As a recently opened venue, ORYn's specific opening hours, peak nights, and reservation system weren't confirmed at the time of writing, treat any hours you see online as provisional and call or check their official channels before you head over, especially if you're planning a group booking or a specific night out. Generally speaking, fire-and-spirits concepts like this tend to hit their stride after dark, so plan for a dinner or late-evening visit rather than a lunch stop.
+ORYn has only recently opened, so treat any hours you see online as provisional. Call or check the venue's official channels before you head over, especially if you're planning a group booking or a visit on a particular night. Generally speaking, fire-and-spirits concepts like this tend to hit their stride after dark, so plan for a dinner or late-evening visit rather than a lunch stop.
 
 Monkey Forest Road gets genuinely busy from late afternoon onward as day-trippers finish at the Monkey Forest and shift into dinner mode, so arriving early in the evening, before that wave peaks, is a reasonable hedge against a wait.
 

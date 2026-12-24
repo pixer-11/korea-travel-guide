@@ -35,16 +35,16 @@ tags:
   - "art gallery"
 quickAnswer: "Londoner Galleries is a small, highly rated art space at The Londoner Macao on the Cotai Strip in Cotai, Macau, and it stays well off most visitors' itineraries. Put its plus code (4HW7+FX) into Google Maps, check the current opening hours and exhibition before you go, and pair it with a walk along the Strip or a short trip to Taipa Village."
 faq:
-  - q: "Where exactly is Londoner Galleries?"
-    a: "It's at The Londoner Macao on the Cotai Strip, Cotai. Its location is listed by the Google plus code 4HW7+FX. Enter that code in Google Maps for a pin, then ask the concierge or an information desk for directions to the right level and wing."
-  - q: "How do I get to The Londoner from the ferry terminals or the border?"
-    a: "The Sands resorts, including The Londoner, run free shuttles from points such as the Macau Outer Harbour Ferry Terminal, Taipa Ferry Terminal and the Border Gate. Check The Londoner's official site for current routes. Taxis are also quick, and you can walk across from The Venetian or The Parisian."
-  - q: "How long should I spend there?"
-    a: "Allow 30 to 60 minutes, plus about ten minutes to find the gallery inside the resort on your first visit. It's best paired with other sights on the Cotai Strip or a trip to Taipa Village."
-  - q: "What are the opening hours?"
-    a: "No fixed hours are published here, and small galleries often change their schedule between exhibitions. Check online or ask the hotel concierge before making a special trip."
-  - q: "What else is nearby?"
-    a: "The Venetian Macao, with its indoor canals and gondolas, and The Parisian Macao, with its half-scale Eiffel Tower, are both close by. Taipa Village, with Rua do Cunha and the Taipa Houses–Museum, is a short taxi ride away."
+  - q: Where exactly is Londoner Galleries?
+    a: It's at The Londoner Macao on the Cotai Strip, Cotai. Its location is listed by the Google plus code 4HW7+FX. Enter that code in Google Maps for a pin, then ask the concierge or an information desk for directions to the right level and wing.
+  - q: How do I get to The Londoner from the ferry terminals or the border?
+    a: The Sands resorts, including The Londoner, run free shuttles from points such as the Macau Outer Harbour Ferry Terminal, Taipa Ferry Terminal and the Border Gate. Check The Londoner's official site for current routes. Taxis are also quick, and you can walk across from The Venetian or The Parisian.
+  - q: How long should I spend there?
+    a: Allow 30 to 60 minutes, plus about ten minutes to find the gallery inside the resort on your first visit. It's best paired with other sights on the Cotai Strip or a trip to Taipa Village.
+  - q: What are the opening hours?
+    a: Small galleries often change their opening hours between exhibitions. Check online or ask the hotel concierge before making a special trip.
+  - q: What else is nearby?
+    a: The Venetian Macao, with its indoor canals and gondolas, and The Parisian Macao, with its half-scale Eiffel Tower, are both close by. Taipa Village, with Rua do Cunha and the Taipa Houses–Museum, is a short taxi ride away.
 aiGenerated: true
 draft: false
 ---

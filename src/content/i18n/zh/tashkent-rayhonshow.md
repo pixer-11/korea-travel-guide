@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tashkent-rayhonshow
-srcHash: '2bb9fc9c83e8'
+srcHash: 'a181a67828d8'
 title: Rayhonshow塔什干演唱会：日程、门票与场馆
 description: Rayhonshow塔什干站的日程为2027年1月18日、19日和20日，三晚演出均在人民友谊宫举行。
 quickAnswer: Rayhonshow塔什干站的日程为2027年1月18日、19日和20日，三晚演出均在人民友谊宫举行。“Rayhon Show 2027”的门票通过iticket.uz发售。离场馆最近的地铁站是奇兰扎尔线（Chilonzor Line）上的本约德科尔站（Bunyodkor），出站步行不远即到。
@@ -22,7 +22,7 @@ faq:
 
 Rayhon在这里连唱三晚。这场个人演唱会以“Rayhon Show 2027”为名，日程为2027年1月18日、19日和20日，三场均在塔什干人民友谊宫举行。
 
-Rayhon是乌兹别克斯坦家喻户晓的流行歌手之一。在全城最大的音乐厅连开数晚个人专场，足以让这场演出跻身冬季乌兹别克语流行乐坛的重头戏之列。曲目单和演出嘉宾均未对外公布，因此本文不作介绍。
+Rayhon是乌兹别克斯坦家喻户晓的流行歌手之一。在全城最大的音乐厅连开数晚个人专场，足以让这场演出跻身冬季乌兹别克语流行乐坛的重头戏之列。
 
 ## 在iticket.uz购票
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chiang-mai-best-khao-soi-chang-mai
-srcHash: '20e91d0c9d06'
+srcHash: '74b64bf35efa'
 title: 清迈最佳咖喱面推荐：Best Khao Soi Chang Mai 探店指南
 description: 想吃地道咖喱面，不妨去帕辛区（Phra Singh）的 Best Khao Soi Chang Mai（地址：1, Tambon Phra Sing, Amphoe Mueang Chiang Mai, 50200）。这是一道泰北特色咖喱面，面上铺着酥脆蛋面，风味十足。
 quickAnswer: 想吃一碗地道咖喱面，可以去帕辛区（Phra Singh）的 Best Khao Soi Chang Mai（地址：1, Tambon Phra Sing, Amphoe Mueang Chiang Mai, 50200）。这道泰北招牌咖喱面上铺满酥脆蛋面，风味浓郁。店铺凭借 252 条评价拿下 4.6 的高分，环境朴素、不讲排场，胜在把这一碗面做得地道扎实。建议傍晚前往：工作日营业时间为下午 4 点到晚上 10 点，周六为下午 3 点到晚上 10 点，周日则不营业。可以点鸡肉版或牛肉版，坐下来吃完一整碗面加配菜，大概需要 30 到 45 分钟。
@@ -11,7 +11,7 @@ faq:
   - q: 第一次去应该点什么？
     a: 经典入门选择是鸡肉咖喱面（khao soi gai）：软嫩鸡肉泡在椰浆咖喱汤里，底下是煮软的蛋面，上面铺着炸得酥脆的面条。可以根据口味加青柠汁、腌芥菜和辣椒油调味。
   - q: 一碗面大概多少钱？
-    a: 清迈专营咖喱面的小店价格一般都在街边小吃到平价餐厅的区间内，具体现价这里没有列出，建议到店时或通过 Grab、LINE MAN 等外卖软件确认。
+    a: 清迈专营咖喱面的小店价格一般都在街边小吃到平价餐厅的区间内，具体价格建议到店时或通过 Grab、LINE MAN 等外卖软件确认。
   - q: 大概要预留多长时间？
     a: 从容坐下吃一顿的话，建议预留 30 到 45 分钟，其中可能包括开门后不久的短暂等位。工作日下午 4 点、周六下午 3 点开门，这两个时间段通常是最忙的。另外要注意，周日不营业。
   - q: 附近还有什么值得一去的地方？

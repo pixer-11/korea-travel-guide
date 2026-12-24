@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-ddp-winter-lights-festival
-srcHash: '0868cbe3c63d'
+srcHash: '2c8f57f3b090'
 title: 'Festival de Luces de Invierno del DDP: fechas, entradas y recinto (Seúl)'
 description: Las fechas de la edición de 2026 del Festival de Luces de Invierno del DDP son del 17 al 31 de diciembre, en el Dongdaemun Design Plaza (Jung-gu, Seúl). Su programa incluye espectáculos de luz y proyecciones sobre la fachada curva de aluminio del edificio.
 quickAnswer: Las fechas de la edición de 2026 del Festival de Luces de Invierno del DDP (DDP Winter Lights Festival) son del 17 al 31 de diciembre, en el Dongdaemun Design Plaza, situado en el distrito de Jung-gu, en Seúl. Sobre la fachada curva de aluminio del edificio se suceden espectáculos de luz y proyecciones. El recinto se encuentra justo encima de la estación Parque de Historia y Cultura de Dongdaemun (Dongdaemun History & Culture Park), donde paran las líneas 2, 4 y 5. La información sobre entradas y espectáculos procede de los canales oficiales del organizador.
@@ -28,7 +28,7 @@ Las proyecciones y las iluminaciones recorren las curvas, de modo que las imáge
 
 - **Fechas:** del 17 al 31 de diciembre de 2026; la última jornada coincide con Nochevieja.
 - **Recinto:** Dongdaemun Design Plaza, 281 Eulji-ro, Jung-gu, Seúl.
-- **Entradas y horarios:** corren a cargo del organizador del festival. Esta guía no tiene constancia de si hace falta entrada para contemplar la fachada, por lo que no incluye precios ni programa.
+- **Entradas y horarios:** corren a cargo del organizador del festival.
 
 El edificio está abierto por todos sus lados y lo rodean explanadas y pasarelas. El Parque de Historia y Cultura de Dongdaemun, que lo envuelve, suma senderos y los cimientos excavados de la antigua muralla de la ciudad. En lugar de apiñarse en un único mirador, el público se reparte por todo este espacio.
 

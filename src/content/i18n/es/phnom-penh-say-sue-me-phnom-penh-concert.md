@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-say-sue-me-phnom-penh-concert
-srcHash: '77ccbd204cd1'
+srcHash: 'c9fa06736e19'
 title: 'Concierto de Say Sue Me en Phnom Penh: fecha, entradas y recinto'
 description: La banda de rock independiente de Busan Say Sue Me ofrece un único concierto en Phnom Penh (Camboya) el 12 de diciembre de 2026, en la sala Wayfarer State motodop.
 quickAnswer: La banda de rock independiente de Busan Say Sue Me ofrece un único concierto en Phnom Penh (Camboya) el 12 de diciembre de 2026, en la sala Wayfarer State motodop. En los conciertos de este tamaño en la ciudad, la venta de entradas y el horario de apertura de puertas suelen gestionarse a través de las redes sociales de la sala y del promotor. Casi todo el público llega en Grab, en PassApp o en tuk-tuk.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto de Say Sue Me en Phnom Penh?
     a: Say Sue Me actúa el 12 de diciembre de 2026 en la sala Wayfarer State motodop de Phnom Penh (Camboya).
   - q: ¿Dónde se venden las entradas?
-    a: En Phnom Penh, la sala y el promotor de los conciertos independientes de este tamaño suelen gestionar la venta de entradas y la información de acceso desde sus propias redes sociales. En algunos conciertos locales también se venden entradas en taquilla. Aquí no figura el precio, de modo que hay que buscarlo en esas páginas.
+    a: En Phnom Penh, la sala y el promotor de los conciertos independientes de este tamaño suelen gestionar la venta de entradas y la información de acceso desde sus propias redes sociales. En algunos conciertos locales también se venden entradas en taquilla. El precio de las entradas suele publicarse en esas mismas redes sociales.
   - q: ¿Cómo suele llegar el público a la sala?
     a: La mayoría reserva un coche, un rickshaw o una moto con Grab o PassApp, y hay quien va en su propio scooter. Los tuk-tuks, conocidos allí como remorks, también son habituales. Para volver, lo normal es pedir el viaje con las aplicaciones desde la misma puerta de la sala.
   - q: ¿Qué tiempo hace en Phnom Penh en diciembre?
@@ -45,7 +45,7 @@ Lo esencial cabe en pocas líneas:
 - **Recinto:** Wayfarer State motodop
 - **Artista:** Say Sue Me, rock independiente de Corea del Sur
 
-Esta guía no especula sobre el horario de apertura de puertas, los teloneros ni el precio de las entradas. En Phnom Penh, la sala y el promotor de los conciertos independientes de este tamaño suelen gestionar las entradas y la información de acceso desde sus propias redes sociales. En algunos conciertos locales también se venden entradas en taquilla.
+En Phnom Penh, la sala y el promotor de los conciertos independientes de este tamaño suelen gestionar las entradas y la información de acceso desde sus propias redes sociales. En algunos conciertos locales también se venden entradas en taquilla.
 
 ## El «motodop» del nombre de la sala
 

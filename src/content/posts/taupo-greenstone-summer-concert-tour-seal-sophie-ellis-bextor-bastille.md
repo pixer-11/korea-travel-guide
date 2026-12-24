@@ -31,12 +31,12 @@ gallery:
 tags:
   - taupo
   - event
-quickAnswer: The Greenstone Summer Concert Tour (Seal, Sophie Ellis-Bextor, Bastille) plays Taupo Amphitheatre in Taupō on Sunday January 31, 2027, the night after the tour's Wānaka show at Three Parks Outdoor Arena on January 30. Seal headlines, with Sophie Ellis-Bextor and Bastille on the same outdoor bill. Ticket links sit with the tour's promoter, and no prices or set times are given here.
+quickAnswer: The Greenstone Summer Concert Tour (Seal, Sophie Ellis-Bextor, Bastille) plays Taupo Amphitheatre in Taupō on Sunday January 31, 2027, the night after the tour's Wānaka show at Three Parks Outdoor Arena on January 30. Seal headlines, with Sophie Ellis-Bextor and Bastille on the same outdoor bill. The tour's promoter provides ticket links.
 faq:
   - q: When and where does the Greenstone Summer Concert Tour play in Taupō?
     a: It plays Taupo Amphitheatre in central Taupō on Sunday January 31, 2027. The night before, January 30, the tour plays Three Parks Outdoor Arena in Wānaka.
   - q: Who is on the line-up?
-    a: Seal headlines, with Sophie Ellis-Bextor and Bastille on the same bill. No running order or stage times beyond Seal headlining are given here.
+    a: Seal headlines, with Sophie Ellis-Bextor and Bastille on the same bill.
   - q: How do I get to Taupō for the concert?
     a: Most people drive. It's about 3.5 hours from Auckland, 4.5–5 hours from Wellington and about an hour from Rotorua. Taupō Airport, just south of town, takes small domestic flights, and InterCity coaches run along SH1. The amphitheatre is within walking distance of most central accommodation.
   - q: Should I go to the Wānaka or the Taupō show?
@@ -63,7 +63,7 @@ The line-up covers three decades of radio. Each act brings songs most of the cro
 - **Sophie Ellis-Bextor** brings disco-pop. "Murder on the Dancefloor" is the one people wait for, and it found a whole new audience in recent years.
 - **Bastille** are the London indie-pop band behind "Pompeii", whose wordless "eh-eh-oh" chant suits an outdoor crowd.
 
-Beyond Seal headlining, this guide gives no running order, set lengths or stage times. Treat any times you see quoted elsewhere with caution unless they come from the promoter.
+Seal headlines. Treat any set times you see with caution unless they come from the promoter.
 
 ## Two Lakes, Two Nights: The Wānaka–Taupō Split
 
@@ -112,4 +112,4 @@ Late January is peak season, so the town fills up. Visitors who can't find a bed
 
 ## Where the Details Live
 
-Prices, seating layouts, door times and age rules belong to the tour's promoter and its ticketing partner. None of those figures appear here. The fixed facts are the ones above: Wānaka on January 30, Taupō on January 31, 2027, with Seal, Sophie Ellis-Bextor and Bastille on the bill.
+Prices, seating layouts, door times and age rules belong to the tour's promoter and its ticketing partner. The fixed facts are the ones above: Wānaka on January 30, Taupō on January 31, 2027, with Seal, Sophie Ellis-Bextor and Bastille on the bill.

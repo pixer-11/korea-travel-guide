@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-fkj-hong-kong-concert
-srcHash: '70ae11662c55'
+srcHash: 'c793f9655164'
 title: 'Concierto de FKJ en Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: La fecha del concierto de FKJ en Hong Kong es el 3 de diciembre de 2026, en el pabellón 10 de AsiaWorld-Expo (Hall 10), junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.
 quickAnswer: La fecha del concierto de FKJ en Hong Kong es el 3 de diciembre de 2026, en el pabellón 10 de AsiaWorld-Expo (Hall 10), junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar, el público suele tomar el Airport Express desde la estación de Hong Kong (Hong Kong Station) o la de Kowloon (Kowloon Station) hasta su última parada, AsiaWorld-Expo, que está pegada a los pabellones. En la ficha de este concierto en la plataforma de venta figuran los enlaces de compra de entradas y el horario de apertura de puertas.
@@ -35,7 +35,7 @@ Algunas canciones que cualquier seguidor veterano suele conocer:
 - **«Skyline»**: un cálido instrumental con el que arrancan las listas de reproducción de muchos fans
 - **«Die With A Smile»**: un tema más breve, construido en torno a su voz
 
-El cartel, los horarios y el posible telonero de esta fecha solo constan en la ficha oficial. Esta guía no menciona ninguno de ellos.
+El cartel, los horarios y el posible telonero de esta fecha solo constan en la ficha oficial.
 
 ## En Airport Express hasta Lantau
 

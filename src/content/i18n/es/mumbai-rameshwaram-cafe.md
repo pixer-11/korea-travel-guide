@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-rameshwaram-cafe
-srcHash: 'a73041313556'
+srcHash: '7cff603e2830'
 title: 'Rameshwaram Cafe: guía de viaje de Mumbai'
 description: Rameshwaram Cafe, la cadena surindia nacida en Bengaluru y famosa por sus dosas de benne (mantequilla), ha abierto un local en Mumbai que ya genera colas considerables.
 quickAnswer: Rameshwaram Cafe, la cadena surindia nacida en Bengaluru y famosa por sus dosas de benne (mantequilla), ha abierto un local en Mumbai que ya genera colas considerables. Conviene ir temprano en un día de semana o estar preparado para esperar; antes de acercarse, confirme la dirección exacta, el horario y si se pueden hacer reservas, ya que los datos de un local recién abierto pueden cambiar durante los primeros meses.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar la cola?
     a: A juzgar por el patrón que sigue la cadena en Bengaluru, llegar justo a la hora de apertura en un día de semana ofrece la mejor probabilidad de una espera corta; las mañanas de fin de semana suelen ser las más concurridas.
   - q: ¿Qué debería pedir?
-    a: Empieza por la dosa de benne (mantequilla), el plato por el que la cadena es famosa. Además, es probable encontrar clásicos del desayuno surindio como idli y vada, aunque el menú específico no estaba confirmado en el momento de escribir esta guía.
+    a: Empieza por la dosa de benne (mantequilla), el plato por el que la cadena es famosa. Además, es probable encontrar clásicos del desayuno surindio como idli y vada.
   - q: ¿Necesito reserva?
     a: Los cafés de servicio rápido como este normalmente no aceptan reservas y funcionan con un sistema de cola por orden de llegada. Conviene confirmar directamente con el local si esto ha cambiado desde su apertura.
   - q: ¿Cuánto tiempo debería planear pasar allí?
@@ -28,7 +28,7 @@ La apertura en Mumbai es la apuesta de la cadena por demostrar que su reputació
 
 El plato estrella es la dosa de benne: "benne" significa mantequilla en canarés, y se nota en cada bocado. La masa se extiende fina sobre una plancha ardiente, se le añade mantequilla generosamente por encima y se dobla hasta que la superficie adquiere un tono ámbar intenso y se vuelve ligeramente crujiente en los bordes.
 
-El resto de la carta seguirá probablemente la línea de los clásicos desayunos surindios —idli, vada, café de filtro— preparados con esa misma técnica obsesiva de plancha. Los detalles del menú y los precios no habían sido confirmados de forma independiente en el momento de escribir esta guía, así que cualquier lista de platos que encuentres en internet debe tomarse como orientativa, no como definitiva.
+El resto de la carta seguirá probablemente la línea de los clásicos desayunos surindios —idli, vada, café de filtro— preparados con esa misma técnica obsesiva de plancha. Toma cualquier lista de platos que encuentres en internet como una referencia orientativa.
 
 ## Cómo llegar
 

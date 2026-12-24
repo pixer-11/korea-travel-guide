@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: batumi-splin-batumi
-srcHash: 'd8533acc9799'
+srcHash: 'ba4c65552e4c'
 title: 'Splin en Batumi: fechas, entradas y recinto (Batumi)'
 description: Splin Batumi es el concierto que el grupo de rock ruso Splin ofrece en el Circus Arena de Batumi (Georgia) el 30 de noviembre de 2026.
 quickAnswer: Splin Batumi es el concierto que el grupo de rock ruso Splin ofrece en el Circus Arena de Batumi (Georgia) el 30 de noviembre de 2026. Las entradas y la distribución de asientos las publica el promotor del concierto. La mayoría de los seguidores que llegan de fuera se alojan junto al paseo marítimo o en el casco antiguo de Batumi y van al recinto en taxi.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Batumi a finales de noviembre?
     a: Es templado, pero a menudo lluvioso. Batumi es una de las ciudades más húmedas de Georgia, por lo que los seguidores suelen llevar una prenda impermeable.
   - q: ¿Por qué canciones es conocido Splin?
-    a: Entre los temas más conocidos del grupo figuran "Выхода нет", "Романс" y "Моё сердце". El repertorio de este concierto no se ha hecho público.
+    a: Entre los temas más conocidos del grupo figuran "Выхода нет", "Романс" y "Моё сердце".
 ---
 
 ## Una noche de noviembre a orillas del mar Negro

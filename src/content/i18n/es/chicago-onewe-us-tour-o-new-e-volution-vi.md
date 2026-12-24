@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-onewe-us-tour-o-new-e-volution-vi
-srcHash: 'c31cb53480a3'
+srcHash: 'a75a0bbacfdb'
 title: 'Gira de ONEWE por Estados Unidos (O! NEW E!volution VI): fechas, entradas y recinto (Chicago)'
 description: La fecha de Chicago de la gira de ONEWE por Estados Unidos (O! NEW E!volution VI) es el viernes 15 de enero de 2027. El recinto es el Studebaker Theater, situado dentro del Fine Arts Building, en South Michigan Avenue, en pleno Loop.
 quickAnswer: 'La fecha de Chicago de la gira de ONEWE por Estados Unidos (O! NEW E!volution VI) es el viernes 15 de enero de 2027. El recinto es el Studebaker Theater, situado dentro del Fine Arts Building, en South Michigan Avenue, en pleno Loop. En el recorrido de 15 ciudades, Chicago es la parada de principios de enero: llega nueve días después del estreno del 6 de enero en Nueva York y bastante antes del cierre del 4 de febrero en Seattle. Las estaciones del L más cercanas son Adams/Wabash, Harold Washington Library y Jackson.'
@@ -75,7 +75,7 @@ Los conciertos de K-pop tienen sus propias costumbres, y un teatro histórico a�
 - **Normas al grabar.** En una sala con el patio de butacas en pendiente como esta, sostener el móvil en alto durante toda una canción tapa la vista a quienes están detrás. La mayoría de los fans graba uno o dos fragmentos y después guarda el teléfono.
 - **Regalos e intercambios.** Cerca de la entrada es habitual que los fans repartan tarjetas fotográficas y pegatinas gratuitas. Lo educado es aceptar una y dar las gracias.
 
-La página de pago del vendedor de entradas muestra las categorías de precio vigentes y el plano de la sala. En esta guía no se indica ninguna cifra.
+La página de pago del vendedor de entradas muestra las categorías de precio vigentes y el plano de la sala.
 
 ## Antes y después del concierto
 

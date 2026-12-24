@@ -26,7 +26,7 @@ gallery: []
 tags:
   - cologne
   - event
-quickAnswer: 'EVNNE Fan-Concert [One Take] has one Cologne date: Friday, February 19, 2027, at Die Kantine, a concert hall in the north of the city. Tickets for the European dates go through the tour promoter; no price is given here. The Berlin date is two days later, February 21, 2027, and the venue there is Kesselhaus.'
+quickAnswer: 'EVNNE Fan-Concert [One Take] has one Cologne date: Friday, February 19, 2027, at Die Kantine, a concert hall in the north of the city. Tickets for the European dates go through the tour promoter. The Berlin date is two days later, February 21, 2027, and the venue there is Kesselhaus.'
 faq:
   - q: When and where is EVNNE's One Take fan-concert in Cologne?
     a: The date is Friday, February 19, 2027, and the venue is Die Kantine, a club-sized concert hall in the north of Cologne.
@@ -56,11 +56,11 @@ The details fit in one list:
 - **Venue:** Die Kantine, Cologne
 - **Next stop:** Kesselhaus, Berlin, Sunday, February 21, 2027
 
-Die Kantine is an established concert venue in the city's north, well away from the cathedral and the Old Town. Its programme mixes rock, hip-hop and touring international acts. It is a standing venue on the scale of a mid-sized club, not an arena with assigned blocks. Door and show times are not given here; they appear on the ticket and with the promoter.
+Die Kantine is an established concert venue in the city's north, well away from the cathedral and the Old Town. Its programme mixes rock, hip-hop and touring international acts. It is a standing venue on the scale of a mid-sized club, not an arena with assigned blocks. Door and show times appear on the ticket and in the promoter's announcements.
 
 ## Tickets for the Cologne show
 
-Ticket sales for the European leg run through the tour promoter. Die Kantine's own events page is where the venue lists its shows. The price is printed at the point of sale and on the ticket. It is not repeated here, because any figure copied into a guide goes stale.
+Ticket sales for the European leg run through the tour promoter. Die Kantine's own events page is where the venue lists its shows. The price is printed at the point of sale and on the ticket.
 
 K-pop tours in Europe often sell more than one ticket type. Some include extras such as soundcheck access or a group photo, and these usually sell out first. Which benefits apply to this Cologne show is set out in the promoter's ticket listing, and nowhere else. Fans who end up without a ticket generally stick to the official resale route. Screenshots of QR codes passed around on social media are a known scam on European K-pop dates.
 

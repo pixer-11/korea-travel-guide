@@ -51,7 +51,7 @@ The 2027 edition carries the theme "Lost in Translation" and is presented by RAK
 
 The schedule covers January 22 to February 14, 2027. The festival's own website and its social channels are where the programme, opening hours and any ticketing details live.
 
-Nothing about specific artists, performances or prices is given here, because none of it can be stated with certainty. What is certain:
+What is certain:
 
 - **Name:** RAK Art 2027: Lost in Translation
 - **Presenting partner:** RAKBANK

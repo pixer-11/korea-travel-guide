@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chengdu-liu-yu-cosmic-poet-tour-chengdu
-srcHash: '7d7e159499b0'
+srcHash: '163d462c7245'
 title: 'Gira «Poeta cósmico» de Liu Yu en Chengdu: fechas, entradas y recinto'
 description: La gira «Poeta cósmico» de Liu Yu pasa por Chengdu el 1 y el 2 de enero de 2027. Ambas noches tienen lugar en el Pabellón Polideportivo del Centro Cultural y Deportivo Wuliangye de Chengdu (成都五粮液文化体育中心综合体育馆).
-quickAnswer: La gira «Poeta cósmico» de Liu Yu pasa por Chengdu el 1 y el 2 de enero de 2027. Ambas noches tienen lugar en el Pabellón Polideportivo del Centro Cultural y Deportivo Wuliangye de Chengdu (成都五粮液文化体育中心综合体育馆). Con estos dos conciertos de Año Nuevo, la gira recibe el año. Las entradas y los horarios se publican en los canales oficiales del organizador, y en esta página no figura ningún precio.
+quickAnswer: La gira «Poeta cósmico» de Liu Yu pasa por Chengdu el 1 y el 2 de enero de 2027. Ambas noches tienen lugar en el Pabellón Polideportivo del Centro Cultural y Deportivo Wuliangye de Chengdu (成都五粮液文化体育中心综合体育馆). Con estos dos conciertos de Año Nuevo, la gira recibe el año. Las entradas y los horarios se publican en los canales oficiales del organizador.
 faq:
   - q: ¿En qué fechas actúa Liu Yu en Chengdu con la gira «Poeta cósmico»?
     a: La gira pasa por Chengdu el 1 y el 2 de enero de 2027. Ambas noches se anuncian como los conciertos de Año Nuevo de la gira.

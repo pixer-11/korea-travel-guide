@@ -29,7 +29,7 @@ faq:
   - q: Where is Wonderfruit held?
     a: At Siam Country Club, a golf estate in Bang Lamung district, Chonburi, a short drive east of central Pattaya and roughly 150 km from Bangkok via Motorway 7.
   - q: Where are Wonderfruit tickets sold?
-    a: The organiser publishes ticket types, prices and venue information on Wonderfruit's official website. This guide does not list prices.
+    a: The organiser publishes ticket types, prices and venue information on Wonderfruit's official website.
   - q: How do people get to Wonderfruit from Bangkok?
     a: Most travel by road on Motorway 7, about two hours depending on traffic, using a private car, taxi or shared ride. Public transport does not run usefully to the gate. Visitors staying in Pattaya often use Grab or Bolt for the inland stretch.
   - q: What is there besides music?
@@ -63,7 +63,7 @@ The 2026 edition runs Thursday 3 December to Monday 7 December. That covers a fu
 
 The organiser publishes the dates, ticket types and venue information on Wonderfruit's official website. Ticket prices are posted there and nowhere in this guide. Passes at multi-day festivals of this kind usually come in full-festival and shorter formats, with camping and accommodation sold separately. The official site sets out which applies to this edition.
 
-The lineup is not covered here either. Music is one strand of five, and the workshop and wellness programme is often as much of a draw.
+Music is one strand of five, and the workshop and wellness programme is often as much of a draw.
 
 ## The farm at the festival's centre
 

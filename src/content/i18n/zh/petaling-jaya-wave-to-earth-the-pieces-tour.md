@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: petaling-jaya-wave-to-earth-the-pieces-tour
-srcHash: 'e25b48a975cd'
+srcHash: '9ab68684628a'
 title: wave to earth「the pieces tour」八打灵再也站：日期、门票与场馆
 description: wave to earth「the pieces tour」八打灵再也站的演出日期为2026年11月22日，场馆是Idea Live Arena。这支韩国独立乐队三人组借此重返马来西亚。
-quickAnswer: wave to earth「the pieces tour」八打灵再也（Petaling Jaya）站的演出日期为2026年11月22日，地点为Idea Live Arena，这支韩国独立乐队三人组借此重返马来西亚。门票、座位分区和入场时间均由巡演主办方公布，本页不列票价，也不列演出时间。大多数歌迷搭Grab或巴生谷轨道交通前往，出行时也会考虑到11月下旬傍晚常有的降雨。
+quickAnswer: wave to earth「the pieces tour」八打灵再也（Petaling Jaya）站的演出日期为2026年11月22日，地点为Idea Live Arena，这支韩国独立乐队三人组借此重返马来西亚。门票信息、座位分区和入场时间均由巡演主办方公布。大多数歌迷搭Grab或巴生谷轨道交通前往，出行时也会考虑到11月下旬傍晚常有的降雨。
 faq:
   - q: wave to earth「the pieces tour」马来西亚站的时间和地点是？
     a: wave to earth – the pieces tour马来西亚站的演出日期为2026年11月22日，地点为雪兰莪州八打灵再也的Idea Live Arena。
@@ -39,7 +39,7 @@ wave to earth的歌都很小巧。这支韩国三人乐队的声音介于波萨�
 
 ## 门票与座位
 
-票价和分区以主办方公布为准，本页不提供任何数字。二手渠道流传的金额，若不是出自官方售票方，便只是猜测。
+票价和分区以主办方公布的信息为准。二手渠道流传的金额，若不是出自官方售票方，便只是猜测。
 
 在巴生谷，韩国独立乐队的演出门票一旦售罄，转售就成了常见的风险。通过非官方渠道买票的歌迷，有时到了入口才发现电子票二维码早已被人扫过。多数老歌迷只信官方平台，如果平台自带转让功能，也只用这一种方式转票。
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-meltdown-lullaby-anyma-at-cairo-jazz-club
-srcHash: '392d18d2fe89'
+srcHash: '87f9b034d233'
 title: 'Meltdown Lullaby (Anyma) en Cairo Jazz Club: fechas, entradas y recinto (El Cairo)'
 description: Meltdown Lullaby (Anyma) en Cairo Jazz Club es una actuación de Anyma de una sola noche en Cairo Jazz Club 610, con fecha del sábado 9 de enero de 2027.
 quickAnswer: Meltdown Lullaby (Anyma) en Cairo Jazz Club es una actuación de Anyma de una sola noche en Cairo Jazz Club 610, con fecha del sábado 9 de enero de 2027. Las entradas y los detalles de la velada aparecen en la web oficial y en las redes sociales de Cairo Jazz Club. Como el metro no llega hasta allí, la mayoría del público va a 610 en Uber o Careem.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Cairo Jazz Club 610?
     a: Casi todo el mundo va en Uber o Careem, porque el metro de El Cairo no llega a la zona de Sheikh Zayed. Desde Zamalek o el centro, el trayecto cruza el Nilo y avanza hacia el oeste por el corredor 26 de Julio.
   - q: ¿Dónde se publican las entradas y los detalles de la noche?
-    a: Cairo Jazz Club anuncia sus sesiones y los enlaces de venta en su web oficial y en sus redes sociales, mientras que los canales de Anyma recogen las fechas de su gira. Los precios figuran allí, no en esta página.
+    a: Cairo Jazz Club anuncia sus sesiones y los enlaces de venta en su web oficial y en sus redes sociales, mientras que los canales de Anyma recogen las fechas de su gira. Los precios también figuran allí.
   - q: ¿Qué cabe esperar de un espectáculo de Anyma?
     a: Techno melódico al estilo Afterlife, acompañado de grandes proyecciones con figuras cromadas y robóticas. Más que una simple sesión de DJ, es un espectáculo en el que manda la producción.
   - q: ¿Qué suele llevar la gente a Cairo Jazz Club?
@@ -21,8 +21,6 @@ faq:
 ## Una sola noche, un solo nombre en el cartel
 
 La fecha es el sábado 9 de enero de 2027. La velada se anuncia con el nombre de Meltdown Lullaby, con Anyma como protagonista y Cairo Jazz Club 610 como escenario. El título une la imagen de un derrumbe con la de una canción de cuna, algo muy apropiado para un artista conocido por un techno melódico que crece poco a poco hasta desembocar en caídas enormes y catárticas.
-
-Esta página recoge lo que se sabe: quién actúa, cómo es la sala y cómo llegar. Los horarios y los teloneros no figuran aquí, así que no se ofrecen suposiciones.
 
 ## A quién va a bailar
 

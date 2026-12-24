@@ -68,7 +68,7 @@ The organiser posts the exact opening dates and daily lighting hours on the fest
 
 Cheonggyecheon is a public walkway. You reach it by the open staircases and ramps that come down from the bridges and streets along its length. In past editions, walking the lantern route has not needed a timed ticket in the way a concert does.
 
-Any ticketed extras, such as workshops or special programmes, are set by the organiser and listed on the festival's official site. No price appears in this guide.
+Any ticketed extras, such as workshops or special programmes, are set by the organiser and listed on the festival's official site.
 
 ## Getting to Cheonggye Plaza
 

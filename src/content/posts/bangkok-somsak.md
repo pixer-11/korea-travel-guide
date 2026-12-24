@@ -76,7 +76,7 @@ Given the area's soi (side-street) layout, it's worth using a map pin or ride-ha
 
 Isaan food is the cuisine of Thailand's northeast, bold, sour, spicy, and often grilled or fermented. At a restaurant with this concept, expect the format to hit the genre's classics: som tam (green papaya salad), larb (minced meat salad with herbs and toasted rice), grilled meats like moo yang or gai yang, and sticky rice as the staple carb alongside everything.
 
-Because specific menu items and prices for Somsak weren't independently confirmed at the time of writing, treat any dish names you see online as a guide rather than gospel, and check the current menu on arrival or through the restaurant's own channels before building expectations around particular plates.
+Treat dish names you see online as a rough guide. If you have a particular dish in mind, check Somsak's current menu when you arrive or through the restaurant's own channels.
 
 ## The atmosphere: dinner as theater
 

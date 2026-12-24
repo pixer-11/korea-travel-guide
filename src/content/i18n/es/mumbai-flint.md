@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-flint
-srcHash: 'ab377a99661d'
+srcHash: 'a8166fba0bf5'
 title: 'Flint: guía de viaje de Mumbai'
 description: Flint es el café de fuego y humo, abierto todo el día, de los chefs Rahul Akerkar y Jaydeep Mukherjee, ubicado dentro del complejo del NCPA en Nariman Point, Mumbai.
 quickAnswer: Flint es el café de fuego y humo, abierto todo el día, de los chefs Rahul Akerkar y Jaydeep Mukherjee, ubicado dentro del complejo del NCPA en Nariman Point, Mumbai. La recomendación es pedir los Flint Eggs Benny sobre pastelitos de cangrejo picantes y acompañarlos con un cóctel Picante elaborado con hojas de ambada. Al tratarse de una apertura reciente y muy solicitada, conviene confirmar el horario y reservar mesa antes de ir, sobre todo si se combina la comida con alguna función del NCPA.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el plato estrella para pedir?
     a: 'El plato del que todos hablan son los Flint Eggs Benny: huevos escalfados servidos sobre pastelitos de cangrejo picantes en lugar del clásico muffin.'
   - q: ¿Hace falta reservar?
-    a: Al momento de escribir esta guía no se habían confirmado las políticas de reserva, pero tratándose de un local nuevo y muy solicitado, es más seguro llamar antes o consultar disponibilidad, especialmente en los horarios cercanos a las funciones del NCPA.
+    a: Como es un local nuevo y muy solicitado, conviene llamar antes para preguntar si hace falta reservar, sobre todo cerca de las horas de las funciones del NCPA.
   - q: ¿Se puede combinar la visita con una función del NCPA?
     a: 'Sí, y esa es una de las mejores razones para ir: Flint se encuentra dentro del mismo complejo que el Tata Theatre y el Jamshed Bhabha Theatre, por lo que funciona muy bien como comida previa o posterior al espectáculo.'
   - q: ¿Cómo llegar sin auto?
@@ -44,7 +44,7 @@ Para quienes vienen desde los suburbios, la terminal de trenes de larga distanci
 
 Al tratarse de un café pensado para funcionar todo el día, Flint está diseñado para el desayuno, una pausa de café a media mañana y la cena por igual, no solo para un horario específico.
 
-Dicho esto, el horario exacto de apertura no ha sido confirmado, y un local nuevo y de moda como este puede modificar su programación durante los primeros meses. Conviene verificar el horario actual de Flint y si exige reserva antes de planear la visita, en particular si se busca coordinarla con alguna función del NCPA.
+Un local nuevo y de moda como este puede cambiar su horario durante los primeros meses. Conviene verificar el horario actual de Flint y si exige reserva antes de planear la visita, en particular si se busca coordinarla con alguna función del NCPA.
 
 Las noches cercanas al horario de las funciones parecen, razonablemente, el momento de mayor afluencia, dado que comparte el tránsito de público con los teatros vecinos.
 

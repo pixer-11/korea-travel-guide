@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: muntinlupa-yves-2026-tour
-srcHash: '3047f8fb013c'
+srcHash: '9db2973226d1'
 title: Yves 2026巡演：日期、门票与场馆（蒙廷卢帕）
 description: 本月少女（LOONA）成员Yves的2026巡演蒙廷卢帕站日程为2026年11月9日，个人专场的地点是阿拉邦菲林维斯特城的The Filinvest Tent。
-quickAnswer: 本月少女（LOONA）成员Yves的2026巡演蒙廷卢帕站日程为2026年11月9日，个人专场的地点是阿拉邦菲林维斯特城（Filinvest City）的The Filinvest Tent。购票链接、座位图和入场时间都发布在巡演主办方和票务合作方的官方页面上，本文不作转载。多数歌迷当时都是自驾或打Grab沿南吕宋高速公路（SLEX）南下，散场后就近在隔壁的Festival Mall吃饭。
+quickAnswer: 本月少女（LOONA）成员Yves的2026巡演蒙廷卢帕站日程为2026年11月9日，个人专场的地点是阿拉邦菲林维斯特城（Filinvest City）的The Filinvest Tent。多数歌迷当时都是自驾或打Grab沿南吕宋高速公路（SLEX）南下，散场后就近在隔壁的Festival Mall吃饭。
 faq:
   - q: Yves 2026巡演马尼拉站的时间和地点是什么？
     a: 演出日期为2026年11月9日，地点是马尼拉大都会南部蒙廷卢帕阿拉邦菲林维斯特城的The Filinvest Tent。
@@ -24,7 +24,7 @@ Yves 2026巡演马尼拉站的日期为2026年11月9日，场馆是位于蒙廷�
 
 Yves本名河秀英，老歌迷对她的了解来自本月少女（LOONA）及其小分队yyxy。2024年，她以《LOOP》开启个人活动，这次巡演则把她的个人事业带到了菲律宾。本场她以独唱歌手身份登台，整个舞台都属于她一个人。
 
-完整日程、座位图和票价档位都发布在巡演主办方的官方渠道和票务合作方的页面上。本文刻意没有写价格和时间。
+完整日程、座位图和票价档位都发布在巡演主办方的官方渠道和票务合作方的页面上。
 
 ## 走进The Filinvest Tent
 

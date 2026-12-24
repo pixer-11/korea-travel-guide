@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lima-dimash-qudaibergen-dimensions-world-tour
-srcHash: '5d5ee53a266a'
+srcHash: '34bac87a53f3'
 title: 迪玛希Dimensions世界巡回演唱会利马站：日期、门票与场馆
 description: 迪玛希（Dimash Qudaibergen）Dimensions世界巡回演唱会利马站演出日期为2026年12月1日，场地为Costa 21。这是这位哈萨克斯坦歌手在秘鲁的首场演唱会。
 quickAnswer: 迪玛希（Dimash Qudaibergen）Dimensions世界巡回演唱会利马站演出日期为2026年12月1日，场地为Costa 21。这是这位哈萨克斯坦歌手在秘鲁的首场演唱会。Costa 21位于圣米格尔区（San Miguel）的绿色海岸（Costa Verde）海滨，是一处露天演出场地，因此2026年持票观众看的是一场太平洋岸边的户外演出。大多数游客住在米拉弗洛雷斯（Miraflores）、巴兰科（Barranco）或圣米格尔，再用网约车软件叫车前往。
@@ -28,7 +28,7 @@ faq:
 
 迪玛希（Dimash Qudaibergen）是哈萨克斯坦歌手，音域从低沉的男中音一直延伸到哨音区，以此闻名。哈萨克斯坦以外的许多观众，最早是在2017年的中国音乐竞技节目《歌手》上看到他的。他在节目中演唱的《SOS d'un terrien en détresse》，影响力远远越出了中国。
 
-他的曲目融合了古典唱法、流行音乐和哈萨克民歌。本文没有列出任何一场演出的歌单，所以不必预设具体曲目。他的歌迷自称"Dears"，这个群体的国际化程度有口皆碑：
+他的曲目融合了古典唱法、流行音乐和哈萨克民歌。他的歌迷自称"Dears"，这个群体的国际化程度有口皆碑：
 
 - 歌迷会专程从邻国赶来，只为看一场演出。
 - 他的演唱会现场，观众手中常常挥舞着各国国旗。

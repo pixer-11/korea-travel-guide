@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-lanyon-homestead
-srcHash: '74ccb5dc317b'
+srcHash: 'e9a793f5bbee'
 title: 'Lanyon Homestead: guía de viaje de Canberra (4.5★)'
 description: A orillas del río Murrumbidgee, junto a Tharwa Drive y cerca del pueblo de Tharwa, Lanyon Homestead queda a una media hora en coche al sur del centro de Canberra. Con 4.5★ (390 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A orillas del río Murrumbidgee, junto a Tharwa Drive y cerca del pueblo de Tharwa, se encuentra Lanyon Homestead, a una media hora en coche al sur del centro de Canberra. Esta hacienda del siglo XIX ofrece praderas de césped, jardines, una cafetería y visitas guiadas a la casa. En la actualidad abre de miércoles a domingo, de 10am a 3pm, y cierra lunes y martes. Conviene llegar antes del mediodía para tener tiempo de hacer la visita guiada y almorzar.
@@ -61,7 +61,7 @@ Ya en el recinto, algunas costumbres facilitan la visita:
 - **En Canberra lo habitual es pagar con tarjeta**, también en la cafetería. En Australia la propina es opcional y nadie la espera.
 - **Compórtese en el interior como en un museo.** No toque los muebles y siga las indicaciones del guía sobre las fotografías.
 - **No se salga de los caminos junto a las dependencias anexas.** Algunas son antiguas y frágiles.
-- **Consulte en la web oficial el precio de la entrada y de las visitas guiadas.** Allí está publicado, por lo que no se repite aquí.
+- **Consulte en la web oficial el precio de la entrada y de las visitas guiadas.**
 
 ## Una jornada completa por la zona de Tharwa
 

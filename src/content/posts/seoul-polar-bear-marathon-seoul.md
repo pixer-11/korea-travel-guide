@@ -23,7 +23,7 @@ gallery: []
 tags:
   - seoul
   - event
-quickAnswer: The Polar Bear Marathon Seoul is a winter half marathon, 10K and 5K. The 2027 date is Saturday, January 23, 2027, with a 09:00 start from Yeongrongi Eokssae Field under Sinjeong Bridge on the Anyangcheon stream in southwest Seoul. Entry fees, cut-off times and the course map are on the organiser's registration page, and this guide prints none of them.
+quickAnswer: The Polar Bear Marathon Seoul is a winter half marathon, 10K and 5K. The 2027 date is Saturday, January 23, 2027, with a 09:00 start from Yeongrongi Eokssae Field under Sinjeong Bridge on the Anyangcheon stream in southwest Seoul. Entry fees, cut-off times and the course map are on the organiser's registration page.
 faq:
   - q: When is the 2027 Polar Bear Marathon Seoul?
     a: The date is Saturday, January 23, 2027, and the start time is 09:00.
@@ -72,7 +72,7 @@ There are three distances, so the choice depends on your training and how long y
 - **10K:** the popular middle option, long enough to warm up properly
 - **5K:** a short, sociable run, and the usual choice for first-timers and people running with friends
 
-Entry fees, cut-off times, bib collection and the exact course route are on the organiser's registration page. This guide doesn't reproduce them.
+Entry fees, cut-off times, bib collection and the exact course route are on the organiser's registration page.
 
 ## Reaching the riverbank
 

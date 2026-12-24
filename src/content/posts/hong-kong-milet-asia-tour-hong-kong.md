@@ -33,7 +33,7 @@ faq:
   - q: How do I get to AsiaWorld-Arena from Central?
     a: Take the Airport Express from Hong Kong Station. On event days, trains continue one stop past Airport station to AsiaWorld-Expo station, which opens into the complex. The ride takes about half an hour. A cheaper option is the MTR Tung Chung Line to Tung Chung, then a bus or taxi.
   - q: Where are tickets sold?
-    a: Through the local ticketing partner named in the tour announcement. Its page lists the seating plan, ticket categories and entry rules. milet's official X account carries her tour news, and no prices are given here.
+    a: Through the local ticketing partner named in the tour announcement. Its page lists the seating plan, ticket categories and entry rules. milet's official X account carries her tour news.
   - q: Where do concertgoers usually stay?
     a: 'Visitors flying in often choose the airport hotels: Hong Kong SkyCity Marriott sits beside AsiaWorld-Expo, and the Regal Airport Hotel connects to Terminal 1. Others stay in Tung Chung, or ride back to Kowloon or Central on the Airport Express.'
   - q: Which songs might milet perform?

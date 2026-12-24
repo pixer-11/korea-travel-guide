@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chennai-koyambedu-market
-srcHash: '7d1b45bf8a4b'
+srcHash: 'f0dd279719e7'
 title: 'Mercado de Koyambedu: Guía de Viaje de Chennai (4,1★)'
 description: 'El mercado de Koyambedu es el enorme mercado mayorista de verduras, frutas y flores de Chennai, situado en Koyambedu, junto a la terminal de autobuses CMBT y a poca distancia a pie de la estación de metro Koyambedu, en la Línea Verde. 4,1★ (8.410 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado de Koyambedu es el enorme mercado mayorista de verduras, frutas y flores de Chennai, situado en Koyambedu, junto a la terminal de autobuses CMBT y a poca distancia a pie de la estación de metro Koyambedu, en la Línea Verde. Figura como abierto las 24 horas todos los días. El comercio mayorista alcanza su punto más intenso en las horas oscuras previas al amanecer, cuando los camiones nocturnos descargan la mercancía, así que conviene ir temprano para ver el espectáculo completo, o a última hora de la mañana si se prefiere más espacio para caminar.
@@ -31,7 +31,7 @@ Además, es muy conocido. Los habitantes de Chennai compran aquí al por mayor, 
 El nombre oficial es Koyambedu Wholesale Market Complex. Abrió en la década de 1990 para trasladar el comercio mayorista fuera de las callejuelas congestionadas cerca de George Town, y a menudo se lo describe como uno de los mercados de productos perecederos más grandes de Asia. Se divide en zonas bien diferenciadas, y conviene saber cuál se quiere visitar:
 
 - **Mercado de verduras:** la parte más grande, con hileras de puestos repletos de cebollas, tomates, drumsticks, calabazas, verduras de hoja y chiles, vendidos sobre todo en sacos y cajas.
-- **Mercado de frutas:** el bloque conocido como Anna Fruit Market, donde se ubica el marcador de Google de esta ficha (T/A-118). Los plátanos cuelgan en racimos enteros y la fruta de temporada llega en cartones y canastas.
+- **Mercado de frutas:** el bloque conocido como Anna Fruit Market, donde se ubica el marcador de Google Maps (T/A-118). Los plátanos cuelgan en racimos enteros y la fruta de temporada llega en cartones y canastas.
 - **Mercado de flores:** la sección más fotografiada, con montañas de flores sueltas que se venden por peso para templos, bodas y guirnaldas.
 
 Conviene reservar entre hora y media y dos horas para recorrer las tres zonas sin prisa. Si solo se dispone de tiempo para una, la elección debería ser el mercado de flores.

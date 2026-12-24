@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-astana-indoor-meeting
-srcHash: '4865acd03a2a'
+srcHash: 'fe8872d2b603'
 title: 'Mitin de Pista Cubierta de Astaná: fechas, entradas y sede (Astaná)'
 description: El Mitin de Pista Cubierta de Astaná, cuya denominación oficial es IV Mitin de Pista Cubierta de Astaná por los Premios Amin Tuyakov, figura en el calendario de World Athletics con fecha del 30 de enero de 2027.
 quickAnswer: El Mitin de Pista Cubierta de Astaná, cuya denominación oficial es IV Mitin de Pista Cubierta de Astaná por los Premios Amin Tuyakov, figura en el calendario de World Athletics con fecha del 30 de enero de 2027. La sede es el complejo de atletismo QAZAQSTAN (Track & Field complex QAZAQSTAN), en Astaná (Kazajistán). Al tratarse de una competición de una sola jornada en pleno invierno kazajo, la mayoría de los visitantes combina el abrigo del pabellón con un breve recorrido por los monumentos de la margen izquierda de la capital.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se disputa el Mitin de Pista Cubierta de Astaná?
     a: La sede es el complejo de atletismo QAZAQSTAN (Track & Field complex QAZAQSTAN), un pabellón dedicado exclusivamente al atletismo en pista cubierta, situado en Astaná (Kazajistán). En lugar de esperar el autobús a la intemperie, la mayoría de los visitantes llega en un taxi pedido a través de Yandex Go.
   - q: ¿Quién vende las entradas del mitin?
-    a: La venta de entradas corresponde a los organizadores locales del mitin, no a World Athletics. El calendario de World Athletics recoge la fecha y la sede, pero no el precio, por lo que esta guía tampoco lo indica.
+    a: La venta de entradas corresponde a los organizadores locales del mitin, no a World Athletics. El calendario de World Athletics recoge la fecha y la sede.
   - q: ¿Qué frío hace en Astaná a finales de enero?
     a: Muchísimo. Astaná es una de las capitales más frías del mundo y, a finales de enero, las temperaturas suelen quedarse muy por debajo de cero, a lo que se suma el viento. Lo habitual es ir con ropa de invierno completa y dejarla en el guardarropa del pabellón.
   - q: ¿Qué más se puede visitar en Astaná durante los días del mitin?
@@ -30,7 +30,7 @@ El programa ocupa una sola jornada en pista cubierta, una modalidad concebida pa
 - **El óvalo de 200 m**, cuyas curvas peraltadas obligan a los mediofondistas a pasar una y otra vez por delante de las gradas.
 - **Saltos y lanzamientos** en la zona central, tan cerca del público que pueden distinguirse las marcas de carrera de cada atleta.
 
-Las pruebas y las listas de inscritos son competencia de los organizadores. Como la ficha de World Athletics no menciona a ningún atleta, esta guía tampoco lo hace.
+Las pruebas y las listas de inscritos son competencia de los organizadores.
 
 ## El complejo de atletismo QAZAQSTAN por dentro
 
@@ -76,6 +76,6 @@ A finales de enero los días son cortos. Lo habitual es hacer turismo por la ma�
 
 ## Dónde se encuentra la información
 
-El mitin figura en el calendario de competiciones de World Athletics, que recoge su nombre, su fecha y su sede. La venta de entradas y el horario de las pruebas corresponden a los organizadores locales, no a World Athletics. La ficha del calendario no indica ningún precio, y esta guía tampoco.
+El mitin figura en el calendario de competiciones de World Athletics, que recoge su nombre, su fecha y su sede. La venta de entradas y el horario de las pruebas corresponden a los organizadores locales, no a World Athletics.
 
 Tradicionalmente, los mítines kazajos en pista cubierta atraen a aficionados locales, familias y atletas de clubes, con un ambiente más cercano que el de un gran estadio. La cuarta edición traslada ese formato a 2027 bajo el nombre de Amin Tuyakov.

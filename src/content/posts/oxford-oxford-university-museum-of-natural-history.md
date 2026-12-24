@@ -153,7 +153,7 @@ Afterwards, walk into the University Parks for a stroll along the River Cherwell
 
 It's calmest between 10am and 5pm on weekdays, so a weekday morning is the easy choice. On weekends, avoid 12pm to 4pm. That's the busiest window, when families fill the court and the touch tables get crowded. The same 10am to 5pm weekend window can still be comfortable if you come at either end of it.
 
-Opening hours were not confirmed for this guide, and university museums change them for holidays and events. Check the museum's official website before you go.
+University museums sometimes change their opening hours for holidays and events. Check the museum's official website before you go.
 
 General admission has long been free, and you don't need to book. Donation boxes sit near the entrance, and a contribution is the usual way to say thanks. Special exhibitions or events may work differently, so check the official site for current details.
 

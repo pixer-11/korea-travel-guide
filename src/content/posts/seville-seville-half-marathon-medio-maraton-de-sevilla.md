@@ -55,7 +55,7 @@ The race date is the one fixed point: Sunday, 13 December 2026. The rest lives o
 - bib collection details
 - the course map and the rules on bag drop and timing chips
 
-No entry price is quoted here. The registration page states the current fee. Half marathon entries in Spain usually include a timing chip and a finisher's bag, but the race page lists exactly what this one includes.
+The registration page states the current fee. Half marathon entries in Spain usually include a timing chip and a finisher's bag, but the race page lists exactly what this one includes.
 
 If you're coming to watch, there's nothing to buy. Spectators line the course for free. People usually gather along the busier central stretches and near the finish.
 

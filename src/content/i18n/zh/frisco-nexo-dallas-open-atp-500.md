@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: frisco-nexo-dallas-open-atp-500
-srcHash: '8c3dd1b0e0a5'
+srcHash: 'dd0ee73b1cbc'
 title: Nexo达拉斯公开赛（ATP 500）：赛期、门票与场馆（弗里斯科）
 description: 2027年Nexo达拉斯公开赛（ATP 500）赛期为2027年2月6日至14日，比赛场馆是得克萨斯州弗里斯科的星城福特中心（Ford Center at The Star），单场次门票在dallasopen.com发售。
 quickAnswer: 2027年Nexo达拉斯公开赛（ATP 500）赛期为2027年2月6日至14日，比赛场馆是得克萨斯州弗里斯科的星城福特中心（Ford Center at The Star），单场次门票在dallasopen.com发售。2月6日（周六）的全美经典表演赛（All-American Classic）为整周赛事拉开序幕，2月14日（周日）进行决赛。卫冕冠军本·谢尔顿、泰勒·弗里茨和弗朗西斯·蒂亚福均已确认参赛。
@@ -38,7 +38,7 @@ faq:
 
 ## 在dallasopen.com购买场次门票
 
-门票按单场次在赛事官网dallasopen.com发售，官网上同时公布赛程和赛期。本文不列具体票价，各场次的价格都标注在dallasopen.com上对应场次的旁边。
+门票按单场次在赛事官网dallasopen.com发售，官网上同时公布赛程和赛期。dallasopen.com上每个场次旁都标有相应的票价。
 
 大多数球迷会根据一周赛程的节奏来安排观赛：
 

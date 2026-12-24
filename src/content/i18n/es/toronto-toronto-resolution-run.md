@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-toronto-resolution-run
-srcHash: 'ca92d5d09a16'
+srcHash: '6925afce647c'
 title: 'Toronto Resolution Run: fechas, inscripciones y sede (Toronto)'
 description: La Toronto Resolution Run es una carrera de 5K en ruta del día de Año Nuevo, el 1 de enero de 2027. Su sede es Exhibition Place, el recinto ferial junto al lago, al oeste del centro de Toronto.
 quickAnswer: La Toronto Resolution Run es una carrera de 5K en ruta del día de Año Nuevo, y su fecha en esta edición es el 1 de enero de 2027. La sede es Exhibition Place, el recinto ferial a orillas del lago, al oeste del centro de Toronto. En la página oficial de la prueba, el organizador publica la inscripción (que en una carrera hace las veces de entrada), los datos de la salida y el mapa del recorrido. La mayoría de los corredores llega en el tranvía de la TTC hasta Exhibition Loop o en el tren GO hasta la estación Exhibition.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a Exhibition Place en transporte público?
     a: Hasta Exhibition Loop llegan el tranvía 509 Harbourfront, que sale de Union Station, y el 511 Bathurst, que parte de la estación Bathurst. La línea Lakeshore West de GO Transit para en la estación Exhibition, a una parada de Union. El día de Año Nuevo, ambos servicios funcionan con horario de festivo.
   - q: ¿Dónde se encuentran los datos de inscripción y la información del recorrido?
-    a: El organizador publica la inscripción, los horarios de salida y los detalles del recorrido en la página oficial de la carrera. Allí figuran también las cuotas, por lo que esta guía no recoge ninguna cifra.
+    a: El organizador publica la inscripción, los horarios de salida y los detalles del recorrido en la página oficial de la carrera. Allí figuran también las cuotas de inscripción.
   - q: ¿Qué ropa conviene llevar para una carrera en enero junto al lago, en Toronto?
     a: Lo previsible son temperaturas bajo cero y el viento que sopla desde el lago Ontario. Los corredores suelen llevar una primera capa transpirable, un cortavientos, guantes, algo que cubra las orejas y calzado con buen agarre. Al terminar, recurren a la ropa seca que han guardado en una bolsa.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Con la Toronto Resolution Run, 2027 empieza al trote. Se trata de una carrera de 5K en ruta con sede en Exhibition Place, y su fecha es el 1 de enero de 2027. A esa hora de la mañana casi toda la ciudad sigue durmiendo, y precisamente de eso se trata: convertir un buen propósito en un tiempo oficial antes de la hora de comer.
 
-La distancia encaja con el día. Los corredores con experiencia pueden apretar en busca de una marca, mientras que quienes se inician la completan a un ritmo cómodo. Incluso quienes caminan terminan la vuelta. La distancia y la fecha son lo único fijo. El organizador publica la inscripción, los horarios de salida y los detalles del recorrido en la página oficial de la carrera, de modo que esta guía se limita a lo que sigue siendo válido en cualquier caso.
+La distancia encaja con el día. Los corredores con experiencia pueden apretar en busca de una marca, mientras que quienes se inician la completan a un ritmo cómodo. Incluso quienes caminan terminan la vuelta. La distancia y la fecha son lo único fijo. El organizador publica la información sobre la inscripción, los horarios de salida y los detalles del recorrido en la página oficial de la carrera.
 
 ## Exhibition Place en pleno invierno
 

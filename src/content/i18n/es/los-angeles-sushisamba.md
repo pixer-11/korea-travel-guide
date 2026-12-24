@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-sushisamba
-srcHash: '1a8118bdbd6d'
+srcHash: '83942026199a'
 title: 'SushiSamba: guía de viaje de Los Ángeles'
 description: En marzo de 2026, SushiSamba abrió sus puertas en West Hollywood.
 quickAnswer: En marzo de 2026, SushiSamba abrió sus puertas en West Hollywood. Su enorme azotea de varios niveles trae la fusión japonesa, peruana y brasileña a la zona del Strip, donde hoy se libra la batalla más reciente por conseguir mesa. No deje de probar el atún picante Kari Kari ni el tiradito de toro con trufa negra. Conviene reservar con mucha antelación, porque se trata de una de las aperturas más comentadas del año en la ciudad. Antes de ir, consulte directamente con el restaurante los horarios vigentes y los plazos de reserva.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué conviene pedir primero?
     a: Empiece por el atún picante Kari Kari, un plato para compartir de marcado carácter cítrico. Después pase al tiradito de toro con trufa negra, el plato de fusión emblemático de la casa.
   - q: ¿Es caro?
-    a: Se sitúa en la franja de precios media a alta propia de la marca SushiSamba, sobre todo porque la carta incluye platos con trufa. Los precios exactos no se publicaron en la inauguración, así que consulte la carta directamente antes de reservar.
+    a: Se sitúa en la franja de precios media a alta propia de la marca SushiSamba, sobre todo porque la carta incluye platos con trufa. Consulte los precios en la carta antes de reservar.
   - q: ¿Qué hay cerca para alargar la noche?
     a: El restaurante está en plena franja de bares y salones de West Hollywood, por lo que resulta fácil completar la cena con una azotea o una ruta de bares. Dada la congestión habitual de la zona los fines de semana, organice con tiempo el aparcamiento o la recogida en coche con conductor.
 ---

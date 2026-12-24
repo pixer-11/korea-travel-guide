@@ -30,16 +30,16 @@ tags:
   - "historic site"
 quickAnswer: "Amarbayasgalant Monastery is a Qing-era Buddhist complex founded in 1727, set in the remote Iven Valley of Selenge Province and usually reached by road from Darkhan. Plan a full day or an overnight: the last stretch is unpaved, and the courtyards are emptiest early and late. Check opening and ceremony times locally before you go, because none are posted here."
 faq:
-  - q: "How do I get to Amarbayasgalant Monastery from Darkhan?"
-    a: "Go by road with a hired driver, ideally in a 4x4. Part of the route is paved highway, but the final approach across the Iven Valley is a long unpaved track with minimal signage."
-  - q: "How long should I spend there?"
-    a: "Allow two to three hours for the temples and the climb to the hillside stupa. Add travel time on rough roads, though. Many visitors stay overnight at a nearby ger camp instead of rushing back."
-  - q: "When is the best time to visit?"
-    a: "Summer, June to August, when the tracks are passable. A major religious festival is held here each summer on a lunar-calendar date, so confirm it locally."
-  - q: "Can I take photos inside the temples?"
-    a: "Often not. Ask before photographing inside any hall or taking pictures of monks. The courtyards and the hillside viewpoint are fine for photography."
-  - q: "What are the opening hours?"
-    a: "No reliable hours are published here, and ritual schedules affect which halls are open. Check with your driver, guesthouse or the monastery before you set off."
+  - q: How do I get to Amarbayasgalant Monastery from Darkhan?
+    a: Go by road with a hired driver, ideally in a 4x4. Part of the route is paved highway, but the final approach across the Iven Valley is a long unpaved track with minimal signage.
+  - q: How long should I spend there?
+    a: Allow two to three hours for the temples and the climb to the hillside stupa. Add travel time on rough roads, though. Many visitors stay overnight at a nearby ger camp instead of rushing back.
+  - q: When is the best time to visit?
+    a: Summer, June to August, when the tracks are passable. A major religious festival is held here each summer on a lunar-calendar date, so confirm it locally.
+  - q: Can I take photos inside the temples?
+    a: Often not. Ask before photographing inside any hall or taking pictures of monks. The courtyards and the hillside viewpoint are fine for photography.
+  - q: What are the opening hours?
+    a: Ritual schedules affect which halls are open. Check with your driver, guesthouse or the monastery before you set off.
 aiGenerated: true
 draft: false
 ---

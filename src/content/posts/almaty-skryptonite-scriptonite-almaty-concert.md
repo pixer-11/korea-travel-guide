@@ -60,7 +60,7 @@ These are the fixed points:
 - **Venue:** Almaty Arena
 - **Tickets and event page:** kino.kz, the Kazakh cinema and events ticketing site
 
-Seating plans, ticket categories and any door time are listed on the kino.kz event page. The setlist and support acts are not part of the published details, so this guide leaves them out.
+Seating plans, ticket categories and any door time are listed on the kino.kz event page.
 
 The concert falls on a Sunday night, so most of the crowd has work or classes on Monday morning. Out-of-town fans usually book their return trip for Monday or later. Late-evening flights and trains leave little margin after an arena show.
 

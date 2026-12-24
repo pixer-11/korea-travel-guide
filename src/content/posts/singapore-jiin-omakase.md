@@ -17,7 +17,7 @@ faq:
   - q: What kind of food does Jiin serve?
     a: Japanese omakase built around premium seafood, with the menu changing according to Japan's micro-seasons rather than a fixed year-round list.
   - q: What are the opening hours?
-    a: Not firmly established at time of writing since the restaurant only opened in May 2026. Confirm current hours and seating times directly before you plan your visit.
+    a: The restaurant opened in May 2026, so its hours may still change. Confirm current hours and seating times directly before you plan your visit.
   - q: What's nearby if I arrive early?
     a: Scotts Square and Royal Plaza on Scotts are right next door, and ION Orchard is a few minutes' walk further down Orchard Road if you want to browse before your seating.
 aiGenerated: true

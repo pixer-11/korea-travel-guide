@@ -60,7 +60,7 @@ Expect a crowd that knows the hooks word for word. His songs are mid-tempo and b
 
 ## Date, tickets and where the details sit
 
-The show takes place on Thursday, December 17, 2026. The tour organiser publishes the Mumbai venue, gate times and ticket links on its official channels. Those listings are the only source for seating maps and age rules. This guide doesn't name a support act or set time.
+The show takes place on Thursday, December 17, 2026. The tour organiser publishes the Mumbai venue, gate times and ticket links on its official channels. Those listings are the only source for seating maps and age rules.
 
 Mumbai's big international shows usually go to a handful of large sites:
 

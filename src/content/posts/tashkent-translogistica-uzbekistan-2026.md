@@ -58,7 +58,7 @@ Many out-of-town attendees stay around Amir Temur Square or along Amir Temur Ave
 
 ## Tickets, registration and timing
 
-Visitor registration and tickets were handled by the organiser, which also compiled the exhibitor list and the conference programme. No prices or daily hours were given here.
+Visitor registration and tickets were handled by the organiser, which also compiled the exhibitor list and the conference programme.
 
 Three days is enough for most trade visitors. Buyers tend to cover the halls on day one and come back for meetings on day two. The last day of a trade fair is often quieter, and stands sometimes start packing up before closing.
 

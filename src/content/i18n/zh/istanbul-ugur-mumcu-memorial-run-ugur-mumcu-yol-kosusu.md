@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu
-srcHash: '48b5732c6288'
+srcHash: '0929b10229d8'
 title: 乌乌尔·蒙朱纪念路跑（Uğur Mumcu Yol Koşusu）：日期、报名与场地（伊斯坦布尔）
 description: 第16届乌乌尔·蒙朱纪念路跑（Uğur Mumcu Yol Koşusu）在伊斯坦布尔卡尔塔尔区举行，比赛日期为2027年1月24日。起终点均设在亚洲一侧马尔马拉海岸边的卡尔塔尔海滨广场（Kartal Sahil Meydanı）。
 quickAnswer: 第16届乌乌尔·蒙朱纪念路跑（Uğur Mumcu Yol Koşusu）在伊斯坦布尔卡尔塔尔区举行，比赛日期为2027年1月24日。起点和终点都在亚洲一侧马尔马拉海岸边的卡尔塔尔海滨广场（Kartal Sahil Meydanı）。赛事由卡尔塔尔市政府与Team Kronos共同主办，报名、计时和成绩发布统一由PassTiming负责，网址为passtiming.org。
@@ -53,4 +53,4 @@ faq:
 - 冲线后留下来参加终点附近的仪式。比赛恰逢忌日，这个早晨既是竞技也是纪念，在悼念环节保持安静、肃穆是常态。
 - 赛后到卡尔塔尔海滨的茶园和咖啡馆暖暖身子，这里的*çay*（红茶）用小巧的郁金香杯盛装。
 
-卡尔塔尔的咖啡馆普遍可以刷卡，海边的小摊贩则往往更喜欢收现金，或者用卡快速感应支付。各参赛组别的报名费以PassTiming赛事页面公布的为准，本文不再列出。
+卡尔塔尔的咖啡馆普遍可以刷卡，海边的小摊贩则往往更喜欢收现金，或者用卡快速感应支付。各参赛组别的报名费以PassTiming赛事页面公布的为准。

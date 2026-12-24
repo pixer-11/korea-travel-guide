@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: abu-dhabi-andrea-bocelli-yasalam-classics
-srcHash: '036d643a5388'
+srcHash: '6116c3db64fd'
 title: 安德烈·波切利 Yasalam Classics 音乐会：日期、门票与场馆（阿布扎比）
 description: 2026年12月2日，男高音歌唱家安德烈·波切利（Andrea Bocelli）的“《浪漫》30周年世界巡演”来到阿布扎比，在亚斯岛阿提哈德竞技场（Etihad Arena）献上 Yasalam Classics 音乐会。
 quickAnswer: 2026年12月2日，男高音歌唱家安德烈·波切利（Andrea Bocelli）的“《浪漫》30周年世界巡演”来到阿布扎比，在亚斯岛（Yas Island）阿提哈德竞技场（Etihad Arena）举行 Yasalam Classics 音乐会。这场演出隶属于阿布扎比大奖赛周期间的 Yasalam Classics 系列活动。阿提哈德竞技场的演出门票通过场馆官方渠道发售。需要注意的是，那一周亚斯岛的住宿会很快被订满。
@@ -28,7 +28,7 @@ faq:
 
 巡演以那张让波切利扬名全球的专辑命名。1996年发行的《浪漫》（Romanza）收录了他早期的录音，其中就有《我将与你同行》（Con te partirò）。后来他与莎拉·布莱曼合唱了这首歌，取名《告别时刻》（Time to Say Goodbye），听众范围由此大大扩展。
 
-既是三十周年巡演，曲目自然围绕这批作品展开。本文不罗列阿布扎比站的完整曲目、演出嘉宾和乐团阵容。可以期待的，是波切利一贯的演出风格：
+既是三十周年巡演，曲目自然围绕这批作品展开。波切利一贯的演出风格如下：
 
 - 宏大的管弦乐声充满偌大的室内场馆
 - 歌剧咏叹调与他的跨界歌曲交替登场

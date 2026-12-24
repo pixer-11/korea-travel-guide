@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-robbie-williams-concert
-srcHash: '390c747a1117'
+srcHash: '7ec70ecf2b7d'
 title: 'Concierto de Robbie Williams en Lima: fecha, entradas y recinto'
 description: El concierto de Robbie Williams en Lima estaba programado para el sábado 12 de diciembre de 2026 en el Estadio San Marcos. El recinto se encuentra en la Ciudad Universitaria de la Universidad Nacional Mayor de San Marcos, en el Cercado de Lima.
 quickAnswer: El concierto de Robbie Williams en Lima estaba programado para el sábado 12 de diciembre de 2026 en el Estadio San Marcos, situado en la Ciudad Universitaria de la Universidad Nacional Mayor de San Marcos, en el Cercado de Lima. La venta de entradas, los planos de ubicación y los horarios de apertura de puertas dependían de la promotora oficial del espectáculo y de su plataforma de venta. La mayoría de los visitantes se aloja en Miraflores o San Isidro y cruza la ciudad en taxi o con aplicaciones de transporte.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tiempo hace en Lima en diciembre?
     a: En Lima, diciembre marca el inicio del verano. Para entonces, la neblina gris de los meses de invierno, la llamada garúa, ya se ha disipado en buena parte, y por el clima de desierto costero rara vez llueve. Cerca del Pacífico refresca por la noche, así que el público suele llevar una prenda ligera.
   - q: ¿Dónde se publicaban las entradas y los horarios de apertura de puertas?
-    a: La promotora oficial del espectáculo y su plataforma de venta eran las encargadas de la venta de entradas y de informar sobre los sectores, los precios y los horarios de apertura de puertas. Esta guía no los incluye.
+    a: La promotora oficial del espectáculo y su plataforma de venta eran las encargadas de la venta de entradas y de informar sobre los sectores, los precios y los horarios de apertura de puertas.
   - q: ¿Qué hay cerca del estadio?
     a: Muy cerca, en San Miguel, se encuentra el Parque de las Leyendas, que reúne un zoológico y un parque arqueológico. El centro histórico de Lima, con la Plaza Mayor, la Catedral y el Convento de San Francisco, queda a un corto trayecto hacia el este.
 ---
@@ -38,7 +38,7 @@ Estas son las canciones que buena parte del estadio se sabía de memoria:
 
 En 2024 se estrenó *Better Man*, una película biográfica en la que aparece como un chimpancé creado digitalmente. El filme acercó su historia a un público más joven. De ahí la mezcla que se anticipaba en las gradas: los seguidores que compraron sus sencillos en CD y, junto a ellos, sus hijos, que lo descubrieron gracias a la película.
 
-Williams conversa sin parar con el público entre canción y canción, y esas bromas son parte esencial del espectáculo. El repertorio para Lima no se había publicado. Los éxitos de la lista son, sencillamente, el núcleo de sus directos desde hace muchos años.
+Williams conversa sin parar con el público entre canción y canción, y esas bromas son parte esencial del espectáculo. Los éxitos de la lista son, sencillamente, el núcleo de sus directos desde hace muchos años.
 
 ## El Estadio San Marcos y la Ciudad Universitaria
 

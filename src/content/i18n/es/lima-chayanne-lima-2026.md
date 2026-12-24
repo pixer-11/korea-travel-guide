@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-chayanne-lima-2026
-srcHash: '68d3f70ac0cb'
+srcHash: 'b21084e79da8'
 title: 'Chayanne en Lima 2026: fechas, entradas y recinto'
 description: El concierto de Chayanne en Lima 2026 es el miércoles 2 de diciembre de 2026, en el Estadio Nacional, situado en la zona limeña de Santa Beatriz.
 quickAnswer: El concierto de Chayanne en Lima 2026 es el miércoles 2 de diciembre de 2026, en el Estadio Nacional, situado en la zona limeña de Santa Beatriz. La venta de entradas corre a cargo de la boletera autorizada del espectáculo. Para llegar al estadio, lo más sencillo es tomar el Metropolitano hasta la estación Estadio Nacional, en la Vía Expresa, o pedir un taxi por aplicación. Al tratarse de un día laborable, los seguidores suelen salir con bastante antelación para sortear la hora punta de la tarde limeña.
@@ -49,7 +49,7 @@ Que el concierto caiga entre semana condiciona también el final de la noche. Mu
 
 ## Entradas y elección de zona
 
-La venta de entradas para este concierto corre a cargo de su boletera autorizada. Los precios dependen de la zona y figuran actualizados en la página de la boletera; esta guía no recoge ninguno. Los conciertos en estadios peruanos suelen dividirse en varias categorías, desde los sectores de campo preferentes, los más cercanos al escenario, hasta las tribunas altas.
+La venta de entradas para este concierto corre a cargo de su boletera autorizada. Los precios variaban según la zona y figuraban en la página de la boletera. Los conciertos en estadios peruanos suelen dividirse en varias categorías, desde los sectores de campo preferentes, los más cercanos al escenario, hasta las tribunas altas.
 
 Lo que suele implicar cada opción en la práctica:
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: singapore-eric-moo-our-journey-through-40-years-concert
-srcHash: 'f42c53e89875'
+srcHash: '1a1508f8d6a8'
 title: 'Concierto Our Journey Through 40 Years de Eric Moo en Singapur: fecha, entradas y recinto'
 description: El concierto Our Journey Through 40 Years de Eric Moo en Singapur es el domingo 3 de enero de 2027, a las 8 p. m. El recinto es el Resorts World Ballroom, dentro del Resorts World Convention Centre de Sentosa.
-quickAnswer: El concierto Our Journey Through 40 Years de Eric Moo en Singapur es el domingo 3 de enero de 2027, a las 8 p. m. El recinto es el Resorts World Ballroom, dentro del Resorts World Convention Centre de Sentosa. Para llegar, lo más directo es ir en MRT hasta HarbourFront, entrar en VivoCity y tomar allí el Sentosa Express hasta Resorts World Station. Los precios de las entradas y el plano de asientos dependen del promotor del concierto, por lo que aquí no figura ninguna cifra.
+quickAnswer: El concierto Our Journey Through 40 Years de Eric Moo en Singapur es el domingo 3 de enero de 2027, a las 8 p. m. El recinto es el Resorts World Ballroom, dentro del Resorts World Convention Centre de Sentosa. Para llegar, lo más directo es ir en MRT hasta HarbourFront, entrar en VivoCity y tomar allí el Sentosa Express hasta Resorts World Station. El promotor del concierto facilita los precios de las entradas y el plano de asientos.
 faq:
   - q: ¿Cuándo y dónde es el concierto de los 40 años de Eric Moo en Singapur?
     a: La fecha es el domingo 3 de enero de 2027, y el espectáculo empieza a las 8 p. m. El recinto es el Resorts World Ballroom, situado dentro del Resorts World Convention Centre, en Resorts World Sentosa.
@@ -30,7 +30,7 @@ Eric Moo es un cantautor nacido en Malasia. A finales de los años ochenta y dur
 
 Sus canciones más célebres son lentas y desgarradas, pensadas para un gran estribillo coreado. «太傻» (Tai Sha) es la que la mayoría del público acabará cantando por lo bajo. «思念谁» es otra que suele arrastrar a la sala a cantar.
 
-El propio título, Our Journey Through 40 Years, anticipa el carácter de la noche: más que la presentación de un trabajo nuevo, se trata de un repaso a toda una carrera. No se ha publicado ningún repertorio, y aquí tampoco se promete ninguno. Aun así, quienes lo siguen desde hace tiempo pueden contar con los éxitos que le dieron fama.
+El propio título, Our Journey Through 40 Years, anticipa el carácter de la noche: más que la presentación de un trabajo nuevo, se trata de un repaso a toda una carrera. Quienes lo siguen desde hace tiempo pueden esperar los éxitos que le dieron fama.
 
 ## Dentro del Resorts World Ballroom
 

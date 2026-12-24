@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-iifa-awards-2027
-srcHash: 'bff3e0017ae6'
+srcHash: '86cefdb4fc75'
 title: 'Premios IIFA 2027: fechas, entradas y sede (Abu Dabi)'
 description: Las fechas de los Premios IIFA 2027 son el 22 y el 23 de enero de 2027, y la sede es el Etihad Arena, en la isla de Yas (Abu Dabi).
 quickAnswer: Las fechas de los Premios IIFA 2027 son el 22 y el 23 de enero de 2027, y la sede es el Etihad Arena, en la isla de Yas (Yas Island), en Abu Dabi. Ese fin de semana reúne los IIFA Digital Awards y la gala principal de los Premios IIFA. Tanto las entradas como el orden del programa dependen del organizador, la IIFA.
@@ -31,7 +31,7 @@ Las fechas son el 22 y el 23 de enero de 2027, y ambas noches comparten sede en 
 - **IIFA Digital Awards**, que distinguen películas y series de plataformas de streaming
 - **Premios IIFA**, la gran noche del cine, con actuaciones de las estrellas
 
-Muchos aficionados compran entrada para las dos noches; otros se quedan solo con la gala principal. La IIFA, como organizadora, es quien determina el orden de las noches, los horarios de inicio y el cartel de artistas, y quien facilita los enlaces de venta. Esta guía no menciona artistas ni precios, ya que el organizador es la única fuente fiable de ambos datos.
+Muchos aficionados compran entrada para las dos noches; otros se quedan solo con la gala principal. La IIFA, como organizadora, es quien determina el orden de las noches, los horarios de inicio y el cartel de artistas, y quien facilita los enlaces de venta. La organización es la única fuente fiable sobre el cartel de artistas y los precios de las entradas.
 
 ## El Etihad Arena por dentro y por fuera
 

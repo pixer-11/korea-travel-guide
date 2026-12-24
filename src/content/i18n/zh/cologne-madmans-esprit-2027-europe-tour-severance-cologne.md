@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cologne-madmans-esprit-2027-europe-tour-severance-cologne
-srcHash: 'b32576f09405'
+srcHash: 'fd7998973447'
 title: Madmans Esprit 2027欧洲巡演Severance科隆站：日期、门票与场地（科隆）
 description: Madmans Esprit 2027欧洲巡演Severance科隆站的演出日期为2027年2月2日（星期二），地点是米尔海姆区的Club Volta。
 quickAnswer: Madmans Esprit 2027欧洲巡演Severance科隆站的演出日期为2027年2月2日（星期二），地点是米尔海姆区的Club Volta。SEVERANCE巡演共走12座城市，1月25日在赫尔辛基开场，2月14日在布加勒斯特收官。
@@ -40,7 +40,7 @@ Keupstraße街上土耳其面包房、烤肉店和咖啡馆林立，不少乐迷
 
 ## 门票与时间安排
 
-本场演出的购票链接和入场时间，可在乐队发布的巡演公告以及Club Volta的活动页面上找到。本文不涉及暖场嘉宾和演出时刻表。
+本场演出的购票链接和入场时间，可在乐队发布的巡演公告以及Club Volta的活动页面上找到。
 
 这一天恰好在科隆街头狂欢节开幕前夕。2027年的女人狂欢节（Weiberfastnacht）为2月4日星期四，玫瑰星期一（Rosenmontag）为2月8日。那一周市中心的酒店通常房源紧张、价格上涨。外地来的观众往往选择住在道依茨（Deutz）或米尔海姆，两处离场馆都只有很短的车程。
 

@@ -33,7 +33,7 @@ faq:
   - q: How do I get to Rizal Memorial Tennis Center by train?
     a: Take LRT Line 1 to Vito Cruz station on Taft Avenue. The sports complex is a few minutes' walk east of the station.
   - q: Which players took part in the first edition?
-    a: The inaugural tournament drew players from Hong Kong, China, Taiwan and Thailand. No 2027 entry list is given in this guide.
+    a: The inaugural tournament drew players from Hong Kong, China, Taiwan and Thailand.
   - q: What is the weather like for a January tournament in Manila?
     a: January is in the dry season, so rain is rare. Afternoons on the outdoor courts are still hot, so day-session spectators usually bring hats, sunscreen and water.
 aiGenerated: true
@@ -45,7 +45,7 @@ eventVerifiedOn: '2026-12-01'
 
 This is the country's first WTA Tour event. The inaugural edition ran in January 2026 and gave Filipino fans professional women's tennis on home soil for the first time.
 
-That first draw had a strongly regional flavour, with players from Hong Kong, China, Taiwan and Thailand. The second edition takes place in January 2027 in Manila. Dates, ticket links and the order of play come from the tournament organiser, and no lineup details are given here.
+That first draw had a strongly regional flavour, with players from Hong Kong, China, Taiwan and Thailand. The second edition takes place in January 2027 in Manila. Dates, ticket links and the order of play come from the tournament organiser.
 
 ## Rizal Memorial and getting to Malate
 

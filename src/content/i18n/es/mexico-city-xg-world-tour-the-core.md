@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-xg-world-tour-the-core
-srcHash: 'fd1e0a212718'
+srcHash: 'e59a7b27353a'
 title: 'XG World Tour: The Core en Ciudad de México: fecha, boletos y recinto'
 description: 'El domingo 22 de noviembre de 2026, XG World Tour: The Core llega a la Arena CDMX, en la alcaldía Azcapotzalco de Ciudad de México, con el concierto que cierra la etapa norteamericana de la gira.'
 quickAnswer: 'El domingo 22 de noviembre de 2026, XG World Tour: The Core llega a la Arena CDMX, en la alcaldía Azcapotzalco de Ciudad de México, con el concierto que cierra la etapa norteamericana de la gira. Junto al recinto se encuentra la estación Ferrería/Arena Ciudad de México, de la Línea 6 del Metro. Los enlaces para comprar boletos aparecen en el sitio oficial del organizador.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿La Arena CDMX y la Arena México son el mismo lugar?
     a: No. La Arena México es el recinto de lucha libre de la colonia Doctores. La Arena CDMX es otro edificio, mucho más grande, que se encuentra en la Avenida de las Granjas, en Azcapotzalco, unos 10 km más al norte.
   - q: ¿Dónde se consiguen los boletos para el concierto?
-    a: Los enlaces de venta aparecen en el sitio oficial del organizador. En esta guía no se indican precios ni detalles sobre la distribución de los asientos.
+    a: Los enlaces de venta aparecen en el sitio oficial del organizador.
   - q: ¿Dónde conviene alojarse para un concierto en la Arena CDMX?
     a: La mayoría de los visitantes se hospeda en la Roma Norte, la Condesa, la Juárez, Polanco o el Centro Histórico y se desplaza hacia el norte el día del concierto. De estas zonas, el Centro y Polanco son las más prácticas para volver en Metro.
 ---
@@ -32,7 +32,7 @@ Los datos son sencillos: habrá una sola función, en un único recinto, el 22 d
 - **Recinto:** Arena CDMX, Azcapotzalco, Ciudad de México
 - **Boletos:** los enlaces de venta aparecen en el sitio oficial del organizador
 
-No incluimos aquí precios, horario de apertura de puertas ni lista de canciones. Entre los temas del repertorio de XG figuran "Shooting Star", "Left Right", "Woke Up" y "Mascara", aunque nadie ajeno a la producción sabe qué canciones sonarán en una noche concreta.
+Entre los temas del repertorio de XG figuran "Shooting Star", "Left Right", "Woke Up" y "Mascara".
 
 ## La Arena CDMX no es la Arena México
 

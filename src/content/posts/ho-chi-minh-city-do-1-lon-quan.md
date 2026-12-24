@@ -71,4 +71,4 @@ Trains do not run to your schedule. Settle in with a few snacks, and one will us
 
 Keep well back from the tracks and keep an eye on children; the railway is live and right next to the seating.
 
-Opening hours are not published consistently, so check the latest details before you go.
+Check the current opening hours before you go.

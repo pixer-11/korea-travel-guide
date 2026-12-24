@@ -111,6 +111,6 @@ New Year's Day is a holiday in Korea. Some smaller restaurants close or shorten 
 
 ## Where the details live
 
-SEOULCon's dates are December 29, 2026 to January 1, 2027, at Dongdaemun Design Plaza. The programme, session times and ticketing sit with the organiser on SEOULCon's own channels. This guide does not list a lineup or prices.
+SEOULCon's dates are December 29, 2026 to January 1, 2027, at Dongdaemun Design Plaza. The programme, session times and ticketing sit with the organiser on SEOULCon's own channels.
 
 Visitors who want the shortest trip home usually stay near Dongdaemun, Euljiro or Myeongdong. All three sit within a few subway stops or a walk of the venue.

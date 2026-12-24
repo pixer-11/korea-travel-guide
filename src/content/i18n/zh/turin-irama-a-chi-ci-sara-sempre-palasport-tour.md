@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: turin-irama-a-chi-ci-sara-sempre-palasport-tour
-srcHash: '951f5722036e'
+srcHash: 'eff5e17fd9a5'
 title: Irama“A chi ci sarà sempre”体育馆巡演都灵站：日期、门票与场馆
 description: Irama“A chi ci sarà sempre”体育馆巡演（Palasport Tour）都灵站的演出日期为2026年12月21日，地点为都灵Inalpi体育馆（Inalpi Arena），是其2026年巡演的体育馆场次之一。门票由巡演授权售票方发售。
 quickAnswer: Irama“A chi ci sarà sempre”体育馆巡演（Palasport Tour）都灵站的演出日期为2026年12月21日，地点为都灵Inalpi体育馆（Inalpi Arena），是其2026年巡演的体育馆场次之一。门票由巡演授权售票方发售。场馆位于市中心西南方向，紧邻大都灵奥林匹克体育场（Stadio Olimpico Grande Torino）和阅兵广场公园（Piazza d'Armi）。大多数歌迷搭乘GTT有轨电车、公交车或出租车前往。
@@ -22,7 +22,7 @@ faq:
 
 Irama的体育馆巡演都灵站日程为2026年12月21日（周一）。这是一场室内体育馆演出，距圣诞节仅剩四天，正值节前的热闹时节。
 
-这位歌手本名Filippo Maria Fanti，出道于选秀节目《Amici》，并在2018年夺得冠军。圣雷莫音乐节的观众对他并不陌生，《La genesi del tuo colore》《Ovunque sarai》等参赛作品都出自他手。巡演名称“A chi ci sarà sempre”大意是“献给永远都在的人”。演出曲目单并未公开，因此本页不列出任何演唱曲目。
+这位歌手本名Filippo Maria Fanti，出道于选秀节目《Amici》，并在2018年夺得冠军。圣雷莫音乐节的观众对他并不陌生，《La genesi del tuo colore》《Ovunque sarai》等参赛作品都出自他手。巡演名称“A chi ci sarà sempre”大意是“献给永远都在的人”。
 
 ## 走进Inalpi体育馆
 

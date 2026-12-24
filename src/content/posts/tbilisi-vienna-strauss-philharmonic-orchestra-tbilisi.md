@@ -32,7 +32,7 @@ faq:
   - q: When and where is the Vienna Strauss Philharmonic Orchestra concert in Tbilisi?
     a: It takes place on Saturday, December 5, 2026, at the Jansug Kakhidze Tbilisi Music & Cultural Center, the home stage of the Tbilisi Symphony Orchestra.
   - q: What kind of music will the orchestra play?
-    a: 'The orchestra is built around the Viennese Strauss repertoire: waltzes, polkas and marches in the style of Johann Strauss II. This guide doesn''t list the detailed programme for this date. Strauss evenings often close with the Radetzky March, which audiences clap along to.'
+    a: 'The orchestra is built around the Viennese Strauss repertoire: waltzes, polkas and marches in the style of Johann Strauss II. Strauss evenings often close with the Radetzky March, which audiences clap along to.'
   - q: How do visitors get to the venue?
     a: Most visitors take a Bolt ride-hailing car, the most common way to get around Tbilisi in the evening. After the concert, people usually order the car from inside the foyer so they don't wait outside in the December cold.
   - q: What should I wear, and what happens with my coat?
@@ -55,7 +55,7 @@ Tbilisi is cold in early December. Nights hover around freezing, the trees along
 
 The orchestra's name says what it's built around. The Strauss family, above all Johann Strauss II, wrote the waltzes, polkas and marches people mean when they say "Viennese music". *The Blue Danube* and *Tales from the Vienna Woods* are the best-known examples.
 
-This guide doesn't list the evening's programme or soloists. Concerts in this tradition tend to share a few habits, though:
+Concerts in this tradition tend to share a few habits:
 
 - **Short pieces.** Most waltzes and polkas run a few minutes each, so the evening moves quickly.
 - **Lighter mood.** Touring Strauss ensembles often play up the humour of the polkas.
@@ -69,7 +69,7 @@ So a visiting Viennese orchestra plays a room made for symphonic sound, and that
 
 ## Dates, tickets and where the information sits
 
-The date is **December 5, 2026**, a Saturday. The concert is held at the Jansug Kakhidze Tbilisi Music & Cultural Center in Tbilisi. The start time, seating plan and ticket categories belong to the organiser and the venue. This guide doesn't print them.
+The date is **December 5, 2026**, a Saturday. The concert is held at the Jansug Kakhidze Tbilisi Music & Cultural Center in Tbilisi. The start time, seating plan and ticket categories belong to the organiser and the venue.
 
 Classical concerts in Georgia are usually sold through local online ticketing platforms and the venue's own box office. Prices are shown in Georgian lari on the sales page and at the box office window. Visitors from abroad typically buy online with an international card, which these platforms generally accept.
 

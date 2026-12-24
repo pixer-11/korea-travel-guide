@@ -53,7 +53,7 @@ At a club this size you are close to the stage, not watching a video wall from t
 
 MCND is a five-member group. Castle J, BIC, Huijun, Minjae and Win came out of TOP Media, the agency behind Teen Top and UP10TION. The group's style is self-produced and dance-heavy.
 
-This page doesn't list a setlist or a support act. The organiser publishes ticket links and show details on its own channels, and those are the sources for times and ticket types. We name no price here.
+The organiser publishes ticket links and show details on its own channels, and those are the sources for times and ticket types.
 
 ## Getting to Hole 44
 

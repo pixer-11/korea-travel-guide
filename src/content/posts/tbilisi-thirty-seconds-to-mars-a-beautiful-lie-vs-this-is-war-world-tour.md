@@ -53,7 +53,7 @@ The tour is built around two records. *A Beautiful Lie* (2005) was the breakout 
 
 *This Is War* (2009) went bigger: stadium choruses, gang vocals and "Kings and Queens", "Closer to the Edge" and "Hurricane". Pairing them on one bill is a nod to the era when the band's crowds learned to sing back every "oh-oh" refrain.
 
-The Tbilisi date is May 27, 2027. The venue is Rustavi International Motorpark. No running order or support act appears here because none has been set out, and the setlist is the band's to reveal on the night.
+The Tbilisi date is May 27, 2027. The venue is Rustavi International Motorpark. The band reveals the setlist on the night.
 
 ## The venue: a race track on the steppe
 
@@ -73,7 +73,7 @@ Card payment works almost everywhere in Tbilisi, but on-site bars and food stall
 
 ## Tickets and where to stay
 
-Prices, ticket tiers and gate times live on the promoter's ticketing page; this guide does not print figures. Resale through unofficial social-media sellers is common for big Tbilisi shows, and tickets bought that way carry the usual risk of duplicates.
+The promoter's ticketing page lists prices, ticket tiers and gate times. Resale through unofficial social-media sellers is common for big Tbilisi shows, and tickets bought that way carry the usual risk of duplicates.
 
 Most visitors stay in Tbilisi rather than Rustavi. The city has far more hotels, and Old Tbilisi, Sololaki and Vera put you near restaurants and the sulphur baths at Abanotubani. Neighbourhoods on the southeastern side, around Isani and Samgori, shorten the ride to the circuit.
 

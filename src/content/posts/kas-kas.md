@@ -18,37 +18,23 @@ gallery: []
 place:
   id: ChIJYz08T1fawRQRRN_d1RVyXSQ
   name: Kaş
-  address: 'Andifli, Atatürk Blv. No:17, 07580 Kaş/Antalya, Türkiye'
+  address: Andifli, Atatürk Blv. No:17, 07580 Kaş/Antalya, Türkiye
   rating: 4.8
   userRatingsTotal: 211
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=2620375996307464004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=2620375996307464004&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.200013
   lng: 29.639339000000003
-  openingHours:
-    - 'Monday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
-    - 'Tuesday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
-    - 'Wednesday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
-    - 'Thursday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
-    - 'Friday: 9:00 AM – 12:30 PM, 1:00 – 5:00 PM'
-    - 'Saturday: Closed'
-    - 'Sunday: Closed'
+  hoursOmitted: Kaş is a town; Google files the hours of a municipal office at this address
 tags:
   - kas
   - park
-quickAnswer: >-
-  Kaş is a whitewashed harbor town on Turkey's Turquoise Coast, built on a rocky
-  peninsula facing the Greek island of Meis (Kastellorizo). Come for quiet
-  cobbled lanes, a Hellenistic rock-cut tomb above the town, and swimming off
-  smooth limestone platforms rather than sand. Visit on weekday mornings when
-  the harbor is calmest and the municipal office listed here (9am–12:30pm,
-  1–5pm, closed weekends) is actually open.
+quickAnswer: Kaş is a whitewashed harbor town on Turkey's Turquoise Coast, built on a rocky peninsula facing the Greek island of Meis (Kastellorizo). Come for quiet cobbled lanes, a Lycian rock-cut tomb above the town, and swimming off smooth limestone platforms rather than sand. The harbor is calmest on weekday mornings.
 faq:
   - q: How do you get to Kaş from Antalya?
-    a: By car or intercity bus/dolmuş along the coastal highway, roughly 1.5 hours. There's no train or airport in Kaş itself — fly into Antalya first.
-  - q: What are the opening hours for the municipal office on Atatürk Bulvarı?
-    a: Weekdays 9:00 AM–12:30 PM and 1:00–5:00 PM. It's closed Saturday and Sunday, so plan any official visit for a weekday.
+    a: By car it is about 185 km and roughly three hours on the winding coast road; the direct bus takes about four. There's no train or airport in Kaş itself, so most people fly into Antalya first.
+  - q: Which day is the market in Kaş?
+    a: Friday. Farmers from the surrounding villages bring fruit, vegetables, cheese, olives and honey, and shoppers come over from the Greek island of Meis.
   - q: Is Kaş good for beaches?
     a: There's no sandy beach in town. Swimming is off smooth limestone platforms at spots like Küçük Çakıl and Büyükçakıl, a short walk from the harbor.
   - q: When is Kaş least crowded?
@@ -57,7 +43,7 @@ faq:
     a: At least two nights. It's a slow, walkable town, and a single-night stopover doesn't give you time for a Kekova boat trip or the quieter evening pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 
@@ -67,7 +53,7 @@ The town center is Andifli, a tight grid of whitewashed houses and bougainvillea
 
 ## Getting there
 
-Kaş sits on Atatürk Bulvarı, the road that wraps the harbor, about 1.5 hours west of Antalya by car or dolmuş minibus. There's no train and no airport in town, most visitors fly into Antalya and either rent a car or take an intercity bus (otobüs) toward Kalkan/Fethiye and get off at Kaş.
+Kaş sits on Atatürk Bulvarı, the road that wraps the harbor, about 185 km southwest of Antalya: roughly three hours by car on the winding coast road, or about four on the bus. There's no train and no airport in town, most visitors fly into Antalya and either rent a car or take an intercity bus (otobüs) toward Kalkan/Fethiye and get off at Kaş.
 
 Once you're there, the town itself is entirely walkable. Antalya's otogar runs regular coaches; ask for Kaş specifically, since some services stop at Kalkan first.
 
@@ -80,23 +66,19 @@ Beyond that, the pleasure of Kaş is mostly unstructured:
 - Wander the old quarter's narrow streets, thick with jasmine in warmer months
 - Swim off the rock platforms at Küçük Çakıl or Büyükçakıl, both walkable from the harbor
 - Take a boat trip to the sunken city ruins near Kekova, a half-day excursion sold from the harborfront
-- Browse the small Saturday market if your dates line up (check locally, as timing shifts seasonally)
+- Go to the Friday market, when farmers from the surrounding villages bring in fruit, vegetables, cheese, olives and honey
 
 The harbor itself is worth an unhurried hour, fishing boats, gulets, and the low murmur of tea glasses being set down on café tables.
 
 ## Practical details on the ground
 
-The address tied to this listing, Atatürk Blv. No:17, is a municipal/park-type office in Andifli, and its hours are worth knowing if your visit depends on it.
-
-It runs weekday mornings and afternoons (9am to 12:30pm, then 1 to 5pm), and is closed both Saturday and Sunday. Plan any official business for a weekday, not the weekend.
-
-Outside of that specific stop, Kaş overall runs on relaxed Mediterranean time: shops and restaurants stay open into the evening, especially in high season.
+Kaş runs on relaxed Mediterranean time: shops and restaurants stay open into the evening, especially in high season.
 
 ## When to go
 
 Late spring (May–June) and early autumn (September) give you warm sea temperatures without the peak-August crowds and heat. July and August are busiest, with day-trippers arriving from Kalkan and larger resort towns.
 
-Because this particular site is under-the-radar rather than a major tourist draw, weekday mornings tend to be genuinely quiet, no lines, no crowd management needed, just you and the harbor light.
+Weekday mornings tend to be quiet, before the day-trippers arrive.
 
 ## How to visit like a local
 
@@ -104,7 +86,6 @@ Go slow, Kaş rewards wandering more than checklist-ticking. Locals tend to eat 
 
 Cash still helps for small harborside stalls and market vendors, though cards are widely accepted in cafés and shops. Boat trip prices are usually negotiable in the off-season, less so in July–August.
 
-- Confirm any official office hours before a special trip, this listing's site is closed weekends
 - Say "merhaba" and a little patience goes further than rushing
 - Skip the tourist-menu restaurants directly on the main harbor row; walk two streets back for better value
 - If swimming off the rocks, water shoes make the limestone entry far more comfortable

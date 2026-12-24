@@ -55,7 +55,7 @@ The arena is no ordinary concert hall. It is a full rugby stadium under a roof, 
 
 ## Tickets and seating
 
-The arena's website lists its event calendar and links to the authorised sellers for each show. Setlist, opening act and door times are not covered here. Anything about the running order comes from the promoter and the arena.
+The arena's website lists its event calendar and links to the authorised sellers for each show. Anything about the running order comes from the promoter and the arena.
 
 A few things to know about the layout:
 

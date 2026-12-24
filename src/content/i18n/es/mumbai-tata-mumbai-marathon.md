@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-tata-mumbai-marathon
-srcHash: 'a452757fc4e7'
+srcHash: 'a28a39360b24'
 title: 'Maratón Tata de Bombay: fechas, inscripciones y sede (Bombay)'
 description: El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon). Las pruebas principales salen y llegan al sur de la ciudad, en torno a la estación Chhatrapati Shivaji Maharaj Terminus (CSMT) y al Azad Maidan.
 quickAnswer: 'El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon). Las pruebas principales salen y llegan al sur de la ciudad, en torno a la estación Chhatrapati Shivaji Maharaj Terminus (CSMT) y al Azad Maidan. No se venden entradas: para correr hay que inscribirse en la web oficial de la carrera, gestionada por la organizadora Procam International. Seguir la prueba desde la calle es gratis, y el lugar clásico para hacerlo es Marine Drive.'
@@ -34,7 +34,7 @@ La organizadora, Procam International, publica en la web oficial del Maratón Ta
 - Carrera para mayores (Senior Citizens' Run)
 - Carrera para deportistas con discapacidad (Champions with Disability)
 
-La prueba cuenta con una etiqueta de World Athletics. Gracias a ella, en cabeza de la salida se sitúan atletas de élite del este de África y de la India, seguidos por decenas de miles de corredores aficionados. Las cuotas de inscripción se consultan en la web oficial; esta guía no indica ninguna cifra.
+La prueba cuenta con una etiqueta de World Athletics. Gracias a ella, en cabeza de la salida se sitúan atletas de élite del este de África y de la India, seguidos por decenas de miles de corredores aficionados. Las cuotas de inscripción figuran en la web oficial.
 
 ## Dónde ponerse y cómo llegar
 

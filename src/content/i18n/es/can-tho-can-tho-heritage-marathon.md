@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: can-tho-can-tho-heritage-marathon
-srcHash: '95892246b5ed'
+srcHash: '7df305cbf81c'
 title: 'Maratón del Patrimonio de Can Tho: fechas, inscripciones y sede (Can Tho)'
 description: El Maratón del Patrimonio de Can Tho es una carrera internacional en ruta que se celebra cada año en Can Tho, la mayor ciudad del delta del Mekong, en Vietnam. Para esta edición, la fecha anunciada era el 20 de diciembre de 2026.
 quickAnswer: El Maratón del Patrimonio de Can Tho (Can Tho Heritage Marathon) es una carrera internacional en ruta que se celebra cada año en Can Tho, la mayor ciudad del delta del Mekong, en Vietnam. Para esta edición, la fecha anunciada era el 20 de diciembre de 2026. En su página oficial, el organizador publicaba las distancias, la zona de salida y los enlaces de inscripción. Diciembre coincide con la estación seca del delta, de modo que el fin de semana de la carrera caía en la época más fresca y menos lluviosa del año.
@@ -36,7 +36,7 @@ Los visitantes solían alojarse en el distrito de Ninh Kieu, el núcleo ribereñ
 
 ## Salidas y recorrido
 
-En su página oficial de la carrera, el organizador publicaba la ubicación de la salida, las categorías por distancia, los tiempos de corte y los datos para recoger la bolsa del corredor. La inscripción también se tramitaba a través de esa página. Como estos detalles dependían del organizador, esta guía no se aventura a suponerlos.
+En su página oficial de la carrera, el organizador publicaba la ubicación de la salida, las categorías por distancia, los tiempos de corte y los datos para recoger la bolsa del corredor. La inscripción también se tramitaba a través de esa página.
 
 Lo que sí se mantiene es la pauta general. En el sur de Vietnam, las carreras en ruta empiezan muy temprano para esquivar el calor, y el recorrido se cierra a media mañana. Los corredores suelen recoger el dorsal uno o dos días antes. La mayoría se aloja a poca distancia de la salida, porque los cortes de tráfico ralentizan los desplazamientos antes del amanecer.
 

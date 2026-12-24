@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: barcelona-osteria-condal
-srcHash: '521f4d7f70dd'
+srcHash: '1d6c2b253834'
 title: 巴塞罗那吃什么：Osteria Condal
 description: Osteria Condal是巴塞罗那圣安东尼（Sant Antoni）街区2026年新开的一家餐厅。
 quickAnswer: Osteria Condal是巴塞罗那圣安东尼（Sant Antoni）街区2026年新开的一家餐厅，店址就是当年Tickets和Teatro所在的地方。主厨Paolo Casagrande在Lasarte手握米其林三星。餐厅刚开业，一位难求，出发前请务必通过官方渠道确认最新营业时间并提前订位。
@@ -30,7 +30,7 @@ faq:
 
 有这样的履历，难怪这家新店备受期待。不过，两家店最好分开来看：Lasarte是品鉴菜单的殿堂，而单看osteria这个名字，就知道这里走的是更随性的路线。
 
-本文没有列出餐厅的菜单。在对某道菜抱有期待之前，请先到官方渠道看看实际供应什么。
+在对某道菜抱有期待之前，请先到官方渠道看看实际供应什么。
 
 ## 在平行大道上找到餐厅
 

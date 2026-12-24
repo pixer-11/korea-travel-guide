@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-nom
-srcHash: 'f37d9d4e3b55'
+srcHash: '2a1608dcc543'
 title: 'NÔM: Dónde comer en Ho Chi Minh City'
 description: NÔM es un restaurante Michelin Selected en Ho Chi Minh City dirigido por el chef Chris Fong, nombrado Apertura del Año en la Guía MICHELIN Vietnam 2026.
 quickAnswer: NÔM es un restaurante Michelin Selected en Ho Chi Minh City dirigido por el chef Chris Fong, nombrado Apertura del Año en la Guía MICHELIN Vietnam 2026. Es un destino serio que exige reserva previa, dedicado a la cocina vietnamita moderna, más que una parada informal de comida callejera, así que reserva con antelación y confirma el horario actual antes de ir.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a NÔM en Ho Chi Minh City?
     a: El taxi o una app de transporte como Grab es la forma más sencilla de llegar a la mayoría de los restaurantes del centro de Saigón, incluidos los de apertura reciente. Confirma la dirección exacta al reservar, ya que los detalles pueden cambiar durante el primer año de un restaurante.
   - q: ¿Están confirmados los horarios y los precios?
-    a: No en esta guía — al tratarse de un restaurante de apertura muy reciente, el horario, el aforo y los precios todavía pueden estar cambiando. Verifícalo directamente con NÔM o con tu plataforma de reservas antes de cerrar tus planes.
+    a: Como el restaurante acaba de abrir, el horario, el aforo y los precios aún pueden cambiar. Verifícalo directamente con NÔM o con tu plataforma de reservas antes de cerrar tus planes.
   - q: ¿Es NÔM adecuado para una ocasión especial?
     a: Dado su reconocimiento Michelin y su debut premiado, se presta más a una velada en torno a la cual construir un viaje que a una comida casual e improvisada.
 ---

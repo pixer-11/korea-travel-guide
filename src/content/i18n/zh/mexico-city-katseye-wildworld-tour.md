@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-katseye-wildworld-tour
-srcHash: '6f46e9a31805'
+srcHash: '7a77d094d8c2'
 title: KATSEYE Wildworld巡演墨西哥城站：日期、门票与场馆
 description: KATSEYE Wildworld巡演的收官站落在墨西哥城体育宫（Palacio de los Deportes），连演两晚，日程为2026年11月27日和28日。
 quickAnswer: KATSEYE Wildworld巡演的收官站落在墨西哥城体育宫（Palacio de los Deportes），连演两晚，日程为2026年11月27日和28日。体育宫位于伊斯塔卡尔科区（Iztacalco）的玛格达莱纳·米什瓦卡体育城（Ciudad Deportiva Magdalena Mixhuca）内，进出最方便的是地铁9号线，可在Velódromo站或Ciudad Deportiva站上下车。
@@ -30,7 +30,7 @@ faq:
 
 KATSEYE是一支全球化女团，诞生于HYBE与格芬唱片（Geffen Records）联手打造的选秀节目《The Debut: Dream Academy》。六名成员分别来自美国、菲律宾、瑞士和韩国，这种多元背景也反映在台下：观众手里自制的应援牌往往用好几种语言写成。
 
-多数歌迷是通过《Touch》《Gnarly》《Gabriela》等歌曲认识这个组合的，其中《Gabriela》在西班牙语城市自然格外有号召力。本文不涉及巡演曲目和暖场嘉宾，只梳理演出日期和场馆方面已知的信息。
+多数歌迷是通过《Touch》《Gnarly》《Gabriela》等歌曲认识这个组合的，其中《Gabriela》在西班牙语城市自然格外有号召力。
 
 ## 日期、门票与座位
 
@@ -40,7 +40,7 @@ KATSEYE是一支全球化女团，诞生于HYBE与格芬唱片（Geffen Records�
 - **场馆**：墨西哥城伊斯塔卡尔科区玛格达莱纳·米什瓦卡体育城内的体育宫（Palacio de los Deportes, Ciudad Deportiva Magdalena Mixhuca, Iztacalco, Mexico City）
 - **巡演情况**：这两场是Wildworld巡演的最后两站
 
-体育宫的演唱会由墨西哥最大的演出主办方OCESA运营，其场馆演出的门票一般通过Ticketmaster México发售，场馆售票处则称为*taquilla*。各区票价在售票页面上均有标示，本文不再列出。
+体育宫的演唱会由墨西哥最大的演出主办方OCESA运营，其场馆演出的门票一般通过Ticketmaster México发售，场馆售票处则称为*taquilla*。各区票价在售票页面上均有标示。
 
 在内场，观演体验取决于能挤到多靠前的位置。而在看台，得益于弧形屋顶，高处几排离舞台的距离比同等规模的多数场馆都要近。
 

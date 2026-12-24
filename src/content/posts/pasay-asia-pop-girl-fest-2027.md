@@ -81,6 +81,6 @@ Leaving is the slow part. Many attendees head west to the Seaside Boulevard bay 
 
 ## Tickets and where the details live
 
-ABS-CBN is the organiser and the official source for tickets, seat plans and entry rules for the Pasay show. This guide gives no prices; those belong to the official sale. Fans usually treat resale posts on social media with caution and buy only through the organiser's official outlets.
+ABS-CBN is the organiser and the official source for tickets, seat plans and entry rules for the Pasay show. Ticket prices are published through the official sales channels. Fans usually treat resale posts on social media with caution and buy only through the organiser's official outlets.
 
 Visitors from abroad often stay in the Bay City hotels around the complex. From there the arena is a walk, so no ride home is needed when the last encore ends.

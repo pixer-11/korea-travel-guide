@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toraja-lovely-december-toraja
-srcHash: 'bf17b130e0a0'
+srcHash: '93230f7b4716'
 title: 'Lovely December Toraja: fechas, entradas y sede (Toraja)'
 description: Las fechas de Lovely December Toraja son del 1 al 31 de diciembre de 2026, en Toraja (Sulawesi Meridional, Indonesia). Más que un espectáculo con un único recinto y una sola entrada, es un festival cultural que dedica un mes entero a las tradiciones toraja.
 quickAnswer: Las fechas de Lovely December Toraja son del 1 al 31 de diciembre de 2026, en Toraja (Sulawesi Meridional, Indonesia). No se trata de un espectáculo con un único recinto y una sola entrada, sino de un festival cultural que dedica un mes entero a las tradiciones toraja. La mayoría de los visitantes se aloja en Rantepao y alterna los actos del festival con las cercanas aldeas de tongkonan tallados y las tumbas excavadas en los acantilados.
@@ -65,6 +65,6 @@ Fuera de Rantepao lo normal es pagar en efectivo, en rupias, y en las aldeas ape
 
 ## Fechas, entradas y duración de la estancia
 
-Las fechas del festival son del 1 al 31 de diciembre de 2026. Como Lovely December se reparte por toda la región, esta guía no indica ningún recinto ni ninguna entrada únicos. Lugares como Kete Kesu, Londa y Lemo cobran su propia entrada en el acceso.
+Las fechas del festival son del 1 al 31 de diciembre de 2026. Lovely December se celebra en distintos puntos de la región. Lugares como Kete Kesu, Londa y Lemo cobran su propia entrada en el acceso.
 
 La mayoría de los visitantes pasa entre tres y cinco días en Toraja. Es tiempo suficiente para ver las principales tumbas y aldeas, asistir a una ceremonia y disfrutar de algunos actos del festival sin prisas. Quienes llegan en torno a Navidad y Año Nuevo suelen encontrarse con el ambiente más animado, pero también con la mayor demanda de habitaciones en Rantepao.

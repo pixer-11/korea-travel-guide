@@ -13,7 +13,7 @@ faq:
   - q: Where is Mabou in Istanbul?
     a: Mabou is in Beyoğlu, the district around İstiklal Avenue and Galata Tower. The nearest metro stops are Şişhane and Taksim on the M2 line. Confirm the exact street address when you make your reservation, because lanes in the area can be hard to find.
   - q: Do I need a reservation at Mabou?
-    a: Yes, in practice. The restaurant has only five tables and serves a single tasting menu, so walk-in seats are unlikely. Book as early as you can, and confirm the current service days and hours directly. This guide doesn't list them.
+    a: Yes, in practice. The restaurant has only five tables and serves a single tasting menu, so walk-in seats are unlikely. Book as early as you can, and confirm the current service days and hours directly.
   - q: What kind of food does Mabou serve?
     a: It serves a tasting menu from a German chef who cooks Turkish ingredients with French technique. The courses are set by the kitchen, not ordered à la carte, so tell them about allergies or dietary needs when you book.
   - q: How long should I allow for dinner?
@@ -39,7 +39,7 @@ Mabou sits in Beyoğlu, the hilly district above the Golden Horn that holds İst
 
 A tasting menu takes the decisions away from you. You don't pick dishes. You sit down, and the kitchen sends a sequence of courses it has thought through from start to finish. At a place with five tables, the chef is cooking for a room small enough to keep track of every plate.
 
-This guide won't list dishes. The menu isn't published here, and tasting menus usually change with what the market has that week. What stays the same is the format: several small courses in a fixed order, served at a pace that fills an evening, not a quick meal.
+Tasting menus usually change with what's available at the market each week. What stays the same is the format: several small courses in a fixed order, served at a pace that fills an evening, not a quick meal.
 
 ## Turkish produce, French grammar
 
@@ -53,7 +53,7 @@ Booking is the hard part, so plan it before you plan anything else. A few things
 
 - **Reserve as early as your dates allow.** With five tables, a single good review can fill weeks of bookings.
 - **Mention dietary needs when you book, not at the table.** A fixed menu means the kitchen has to prepare substitutions ahead of time.
-- **Confirm the address and hours directly.** Mabou opened recently. Details like service nights can change, and this guide does not list them.
+- **Confirm the address and hours directly.** Mabou opened recently. Details like service nights can change.
 - **Arrive on time.** In a small room working through one menu, a late table holds up the whole sequence of courses.
 - **If plans change, cancel early.** Someone on a waiting list can use that table, and small kitchens buy produce based on covers.
 

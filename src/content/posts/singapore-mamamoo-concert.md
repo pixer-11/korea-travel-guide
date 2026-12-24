@@ -26,7 +26,7 @@ faq:
   - q: Is 31 July 2026 confirmed?
     a: That was the date announced for this show at the Singapore Indoor Stadium, and it was the date carried in the tour listings.
   - q: How do I buy tickets?
-    a: Major concerts here are typically sold via platforms like SISTIC, sometimes with a fan-club presale before general sale. Pricing and on-sale dates for this show were not published in the announcement.
+    a: Major concerts here are typically sold via platforms like SISTIC, sometimes with a fan-club presale before general sale.
   - q: How early should I arrive?
     a: Doors for arena concerts here usually open a couple of hours before showtime, which leaves time to clear security, visit merch booths, and find a seat or pit spot before the opening act or intro VCR.
   - q: What else can I do nearby before or after the show?

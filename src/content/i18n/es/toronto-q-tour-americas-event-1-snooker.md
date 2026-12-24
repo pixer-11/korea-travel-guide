@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-q-tour-americas-event-1-snooker
-srcHash: 'e474df2162c5'
+srcHash: '2a4df0f4e1d6'
 title: 'Q Tour Americas Event 1 (snooker): fechas, entradas y sede en Toronto'
 description: Las fechas del Q Tour Americas Event 1 (snooker) en Toronto son del 22 al 24 de enero de 2027, con sede en The Corner Bank. El calendario, el cuadro y cualquier información sobre entradas los publica la WPBSA en wpbsa.com.
 quickAnswer: Las fechas del Q Tour Americas Event 1 (snooker) en Toronto son del 22 al 24 de enero de 2027, con sede en The Corner Bank. El calendario, el cuadro y cualquier información sobre entradas los publica la WPBSA en wpbsa.com. Se trata de la primera parada de 2027 del tramo americano del World Snooker Q Tour, un circuito clasificatorio en el que los aficionados aspiran a dar el salto al profesionalismo.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está la sede?
     a: Las tres jornadas tienen lugar en The Corner Bank, una sala de billar de Toronto donde el público se sienta muy cerca de las mesas.
   - q: ¿Dónde se publica la información sobre entradas y acceso?
-    a: La entidad organizadora, la World Professional Billiards and Snooker Association, publica en wpbsa.com la información sobre entradas y acceso. Esta guía no indica ningún precio.
+    a: La entidad organizadora, la World Professional Billiards and Snooker Association, publica en wpbsa.com la información sobre entradas y acceso.
   - q: ¿Qué normas de comportamiento conviene conocer como espectador?
     a: El teléfono permanece en silencio y el flash, apagado. Mientras un jugador prepara un tiro, el público se queda quieto y callado, y solo cambia de mesa cuando el tiro ya se ha ejecutado. Se aplauden las buenas bolas entroneradas y los frames ganados, pero nunca el fallo de un rival.
   - q: ¿Cómo moverse por Toronto durante el torneo?

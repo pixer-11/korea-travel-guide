@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: lorne-lorne-pier-to-pub-mountain-to-surf-running-events
-srcHash: 'dad5ebb1ed37'
+srcHash: 'ba99327c4054'
 title: 'Pier to Pub y Mountain to Surf de Lorne: fechas, entradas y sede (Lorne)'
 description: Las pruebas Pier to Pub y Mountain to Surf tienen como escenario Lorne, en el estado de Victoria, junto a la Great Ocean Road. La carrera popular de 8 km Powercor Lorne Mountain to Surf corresponde al viernes 8 de enero de 2027.
-quickAnswer: Las pruebas Pier to Pub y Mountain to Surf tienen como escenario Lorne, en el estado de Victoria, junto a la Great Ocean Road. La fecha de la carrera popular de 8 km Powercor Lorne Mountain to Surf en la edición de 2027 es el viernes 8 de enero de 2027. La salida está en el pueblo de Lorne y la meta, en el club de salvamento y socorrismo de la playa (Lorne Surf Life Saving Club). Las inscripciones y los detalles del recorrido corresponden a los canales oficiales del organizador. Aquí no figura ningún precio de entrada.
+quickAnswer: Las pruebas Pier to Pub y Mountain to Surf tienen como escenario Lorne, en el estado de Victoria, junto a la Great Ocean Road. La fecha de la carrera popular de 8 km Powercor Lorne Mountain to Surf en la edición de 2027 es el viernes 8 de enero de 2027. La salida está en el pueblo de Lorne y la meta, en el club de salvamento y socorrismo de la playa (Lorne Surf Life Saving Club). Las inscripciones y los detalles del recorrido corresponden a los canales oficiales del organizador.
 faq:
   - q: ¿Qué día es la Mountain to Surf de Lorne en 2027?
     a: En la edición de 2027, la carrera popular de 8 km Powercor Lorne Mountain to Surf es el viernes 8 de enero de 2027, en Lorne (Victoria).

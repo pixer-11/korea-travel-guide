@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-iza-rosewood-phnom-penh
-srcHash: 'd1aa02d8dc2d'
+srcHash: '7b451d7dcf23'
 title: 'Iza (Rosewood Phnom Penh): dónde comer'
 description: Iza es el restaurante japonés de alta cocina del Rosewood Phnom Penh, situado en lo más alto de la Vattanac Capital Tower, en el bulevar Monivong.
 quickAnswer: Iza es el restaurante japonés de alta cocina del Rosewood Phnom Penh, situado en lo más alto de la Vattanac Capital Tower, en el bulevar Monivong. Todo gira en torno a un chef con un dominio serio de la técnica japonesa, lo que ha convertido a Iza en una de las mesas de lujo más destacadas de la capital, más que en un sitio de paso informal. Conviene reservar con antelación a través del hotel y confirmar el horario y la disponibilidad de mesa antes de ir, ya que los horarios de los restaurantes de alta cocina de los hoteles Rosewood cambian según la temporada.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de comida sirve Iza?
     a: Alta cocina japonesa a cargo de un chef reconocido por su dominio auténtico de la técnica japonesa, lo que lo sitúa como una opción de lujo y no como un local informal de sushi o ramen.
   - q: ¿Es caro Iza?
-    a: Se ubica en el segmento alto de la oferta gastronómica de Phnom Penh, al tratarse de un restaurante de alta cocina de hotel, aunque aquí no se detallan precios exactos; conviene consultar con el hotel la carta y los precios vigentes al reservar.
+    a: Como restaurante de alta cocina de hotel, se sitúa en el segmento alto de la oferta gastronómica de Phnom Penh. Conviene consultar con el hotel la carta y los precios vigentes al reservar.
   - q: ¿Cómo llego sin coche?
     a: Lo más sencillo es ir en tuk-tuk o con una aplicación de transporte. Es mejor decirle al conductor 'Rosewood Phnom Penh' en lugar del nombre propio de la torre, ya que es la referencia que reconocen la mayoría de los conductores y el personal de seguridad del edificio.
 ---
@@ -41,7 +41,7 @@ Hay que tratarlo como cualquier restaurante de alta cocina de hotel: la reserva 
 
 - Llame o escriba directamente al Rosewood Phnom Penh para reservar
 - Pregunte por el código de vestimenta, ya que la alta cocina del hotel en la torre tiende a un estilo entre smart-casual y formal
-- Confirme antes de ir los días de apertura y los horarios de mesa vigentes; los horarios de los restaurantes de hotel cambian según la temporada y el personal, y no se detallan aquí para no ofrecer información desactualizada
+- Confirme antes de ir los días de apertura y los horarios de mesa vigentes, ya que los horarios de los restaurantes de hotel cambian según la temporada y la disponibilidad de personal
 - Si tiene restricciones alimentarias, menciónelas al reservar y no en la mesa, algo habitual en las cartas japonesas de formato degustación
 
 ## Cómo llegar a la Vattanac Capital Tower

@@ -73,7 +73,7 @@ If you'd rather not spend on the restaurant, the deck alone is enough. Plan on 1
 
 The view depends entirely on the air. Beijing's haze can flatten everything past a few kilometres into grey. The clearest days usually come after a strong north wind, most often in autumn and in winter. Check an air-quality app on the morning you plan to go. If the index is high, go somewhere else and come back another day.
 
-Late afternoon is a popular time. You see the city in daylight, then the lights come on along the ring roads. Opening hours are not listed here and can change, so check the current times with the tower or a recent listing before you set out.
+Late afternoon is a popular time. You see the city in daylight, then the lights come on along the ring roads. Opening hours can change, so check the current times with the tower or a recent listing before you set out.
 
 ## Tickets, passports and paying at the tower
 

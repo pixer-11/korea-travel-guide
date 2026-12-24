@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-taemin-berlin-2026
-srcHash: '77c178977a51'
+srcHash: 'a3884ecb7b8a'
 title: TAEMIN 柏林 2026：日期、门票与场馆（柏林）
 description: TAEMIN 柏林 2026 是 SHINee 成员泰民（TAEMIN）的个人演唱会，场地为柏林弗里德里希斯海因区的 Uber Eats Music Hall，日程为2026年11月18日。
 quickAnswer: TAEMIN 柏林 2026 是 SHINee 成员泰民（TAEMIN）的个人演唱会，日程为2026年11月18日，场地是柏林弗里德里希斯海因区（Friedrichshain）的 Uber Eats Music Hall。场馆位于梅赛德斯广场（Mercedes-Platz），从城铁和 U1 线的华沙大街站（Warschauer Straße）步行过去很近。门票与座位信息由主办方及场馆官网发布。
@@ -22,7 +22,7 @@ faq:
 
 泰民的柏林站演出日期为2026年11月18日。他于2008年随 SHINee 出道，2014年凭《Danger》开启个人活动。此后，从《Move》《Criminal》到《Guilty》，他的名字始终与以编舞为核心的舞台表现紧密相连。
 
-这是泰民的个人演唱会，并非 SHINee 团体公演。本指南不列出歌单、嘉宾和开演时间。
+这是泰民的个人演唱会，并非 SHINee 团体公演。
 
 ## 走进 Uber Eats Music Hall
 

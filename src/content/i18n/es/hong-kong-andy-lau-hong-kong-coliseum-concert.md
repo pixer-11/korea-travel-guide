@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-andy-lau-hong-kong-coliseum-concert
-srcHash: '1be359660a6f'
+srcHash: 'd6b2b4f4e89e'
 title: 'Concierto de Andy Lau en el Hong Kong Coliseum: fechas, entradas y recinto (Hong Kong)'
 description: 'El concierto de Andy Lau en el Hong Kong Coliseum es la etapa hongkonesa de su gira «About Life»: 20 funciones en el Hong Kong Coliseum de Hung Hom entre el 18 de diciembre de 2026 y el 10 de enero de 2027.'
 quickAnswer: El concierto de Andy Lau en el Hong Kong Coliseum es la etapa hongkonesa de su gira «About Life», con 20 funciones en el Hong Kong Coliseum de Hung Hom entre el 18 de diciembre de 2026 y el 10 de enero de 2027. Por lo general, las funciones empiezan a las 8:15 PM, salvo la de Nochevieja, el 31 de diciembre, que comienza a las 9:30 PM. El recinto está pegado a la estación de Hung Hom del MTR, por lo que la mayoría del público va y vuelve en tren.
@@ -41,7 +41,7 @@ Visto desde fuera, el Hong Kong Coliseum es una pirámide de hormigón que se so
 
 En la mayoría de los conciertos de pop cantonés se instala un escenario central, rodeado en sus cuatro lados por gradas muy empinadas. Al no haber pared de fondo, apenas existen localidades realmente malas. Desde las filas altas se abarcan el escenario entero y toda la estructura de luces. En la pista y en los sectores bajos, en cambio, el artista queda a pocas filas cuando el escenario gira o cuando él recorre sus bordes.
 
-El recinto lo gestiona el Departamento de Servicios Culturales y de Ocio de Hong Kong (Leisure and Cultural Services Department). Los precios, el plano de asientos y las normas de reventa dependen de la plataforma de venta de entradas que utiliza el promotor para esta gira, y en esta página no figura ninguno de esos datos.
+El recinto lo gestiona el Departamento de Servicios Culturales y de Ocio de Hong Kong (Leisure and Cultural Services Department). Los precios, el plano de asientos y las normas de reventa figuran en la plataforma de venta de entradas que utiliza el promotor para esta gira.
 
 ## Cómo llegar a Hung Hom
 

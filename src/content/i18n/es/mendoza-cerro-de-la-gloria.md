@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mendoza-cerro-de-la-gloria
-srcHash: '7bcb0a485a61'
+srcHash: '60b3c635d702'
 title: 'Cerro de la Gloria: guía de viaje de Mendoza (4.7★)'
 description: En el límite oeste de la ciudad de Mendoza, dentro del Parque General San Martín, se alza el Cerro de la Gloria, coronado por el Monumento al Ejército de los Andes, de bronce. Con una valoración de 4.7★ (3,051 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el límite oeste de la ciudad de Mendoza, dentro del Parque General San Martín, se alza el Cerro de la Gloria, en cuya cima se levanta el Monumento al Ejército de los Andes, de bronce. Se puede subir en taxi, en bus turístico, en bicicleta o a pie, con una larga caminata cuesta arriba por el parque. Conviene ir una mañana despejada, ya que es entonces cuando hay más posibilidades de ver la cordillera detrás de las esculturas.
@@ -45,7 +45,7 @@ Casi todos los visitantes parten de los Portones del Parque, las ornamentadas pu
 - **En taxi o coche de aplicación:** es la opción más rápida y lo deja cerca de la terraza de la cima.
 - **En el bus turístico de Mendoza:** su recorrido urbano suele incluir el cerro. Antes de comprar el billete, compruebe cuál es el itinerario vigente.
 
-No ha sido posible confirmar los horarios del camino de subida ni del monumento, que además pueden variar según la temporada. Consulte con la oficina de turismo de Mendoza antes de ir, sobre todo si piensa subir a última hora del día.
+Los horarios del camino de subida y del monumento pueden variar según la temporada. Consulte con la oficina de turismo de Mendoza antes de ir, sobre todo si piensa subir a última hora del día.
 
 ## Ciclistas y mateadas en el camino
 

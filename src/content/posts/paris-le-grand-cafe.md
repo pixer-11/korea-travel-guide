@@ -46,7 +46,7 @@ Expect the crowd to skew dressed-up and camera-ready. This is a place people cho
 
 The cocktail bar draws its own crowd separate from the dinner service, built around creative, seasonally shifting drinks rather than a fixed classics list. It works well as a standalone stop if you only want a drink and a look at the room without committing to a full meal.
 
-Because the venue is new, exact hours, seating policy and menu details weren't confirmed at time of writing. Check Le Grand Café's own booking channel or the Paris Society site before you go, and reconfirm the same day if you can, since recently opened venues often adjust hours in the first months.
+Le Grand Café is newly opened. Check its booking channel or the Paris Society site for hours, seating policy and menu details before you go, and reconfirm the same day if you can, since recently opened venues often adjust hours in the first months.
 
 ## Booking a table without the scramble
 

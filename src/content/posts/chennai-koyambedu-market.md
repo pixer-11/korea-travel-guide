@@ -70,7 +70,7 @@ It is also very well known. Chennai residents shop here in bulk, photographers c
 The official name is the Koyambedu Wholesale Market Complex. It opened in the 1990s to take the wholesale trade out of the congested lanes near George Town, and it is often described as one of the largest perishable-goods markets in Asia. It splits into distinct zones, and it helps to know which one you want:
 
 - **Vegetable market:** the largest part, with rows of stalls stacked with onions, tomatoes, drumsticks, gourds, greens and chillies, sold mostly in sacks and crates.
-- **Fruit market:** the Anna Fruit Market block, where the Google pin for this listing sits (T/A-118). Bananas hang in whole bunches and seasonal fruit arrives in cartons and baskets.
+- **Fruit market:** the Anna Fruit Market block, where the Google Maps pin sits (T/A-118). Bananas hang in whole bunches and seasonal fruit arrives in cartons and baskets.
 - **Flower market:** the most photographed section, piled with loose blooms sold by weight for temples, weddings and garlands.
 
 Give yourself one and a half to two hours to walk all three without rushing. If you only have time for one, pick the flower market.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tokyo-itf-world-tennis-masters-tour-world-team-individual-championships
-srcHash: '84726938ab4c'
+srcHash: '3c254da7fe01'
 title: 'ITF World Tennis Masters Tour (Campeonatos Mundiales por Equipos e Individuales): fechas, entradas y sede (Tokio)'
 description: Las fechas anunciadas para el ITF World Tennis Masters Tour (Campeonatos Mundiales por Equipos e Individuales) eran del 11 al 15 de noviembre de 2026, en el Parque del Bosque de Tenis de Ariake, en el distrito tokiota de Ariake. Habría cuadros para las categorías de 30 y 35 años.
-quickAnswer: Las fechas anunciadas para el ITF World Tennis Masters Tour (Campeonatos Mundiales por Equipos e Individuales) eran del 11 al 15 de noviembre de 2026. La sede era el Parque del Bosque de Tenis de Ariake (Ariake Tennis Forest Park), en el distrito tokiota de Ariake, con cuadros para las categorías de 30 y 35 años. La estación más cercana era Ariake-tennis-no-mori, de la línea Yurikamome, a pocos minutos a pie de las pistas. La ITF, que gestiona el circuito Masters, era la fuente de los cuadros, los resultados y la información para el público. Esta guía no recoge precios.
+quickAnswer: Las fechas anunciadas para el ITF World Tennis Masters Tour (Campeonatos Mundiales por Equipos e Individuales) eran del 11 al 15 de noviembre de 2026. La sede era el Parque del Bosque de Tenis de Ariake (Ariake Tennis Forest Park), en el distrito tokiota de Ariake, con cuadros para las categorías de 30 y 35 años. La estación más cercana era Ariake-tennis-no-mori, de la línea Yurikamome, a pocos minutos a pie de las pistas. La ITF, que gestiona el circuito Masters, era la fuente de los cuadros, los resultados y la información para el público.
 faq:
   - q: ¿Cuándo y dónde se celebraban los Campeonatos Mundiales del ITF World Tennis Masters Tour en Tokio?
     a: Las fechas anunciadas eran del 11 al 15 de noviembre de 2026, en el Parque del Bosque de Tenis de Ariake, situado en el distrito de Ariake (barrio de Kōtō), frente a la bahía de Tokio.
@@ -81,6 +81,6 @@ Quienes viajaban con el tenis como objetivo principal solían alojarse en Toyosu
 
 ## Dónde se publicaban fechas, cuadros y resultados
 
-La Federación Internacional de Tenis (ITF) organiza el World Tennis Masters Tour. En sus páginas del circuito Masters figuraban los cuadros y los resultados del torneo, además de la información de inscripción para los jugadores. Las fechas eran del 11 al 15 de noviembre de 2026, en el Parque del Bosque de Tenis de Ariake. Los horarios de cada jornada y la asignación de pistas correspondían al organizador, no a esta guía.
+La Federación Internacional de Tenis (ITF) organiza el World Tennis Masters Tour. En sus páginas del circuito Masters figuraban los cuadros y los resultados del torneo, además de la información de inscripción para los jugadores. Las fechas eran del 11 al 15 de noviembre de 2026, en el Parque del Bosque de Tenis de Ariake. Los horarios de cada jornada y la asignación de pistas correspondían al organizador.
 
 El uso del Coliseum y de las pistas exteriores podía variar de un día a otro. Por eso, quienes seguían a un jugador o a un país concreto solían acudir, nada más llegar al parque, al mostrador del torneo o al orden de juego expuesto.

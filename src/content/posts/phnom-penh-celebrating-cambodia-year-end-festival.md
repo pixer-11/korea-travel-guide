@@ -24,12 +24,12 @@ gallery: []
 tags:
   - phnom penh
   - event
-quickAnswer: Celebrating Cambodia (Year-End Festival) takes place in Phnom Penh on December 31, 2026, as the capital's year-end festivities and performance event. It is an annual fixture on Cambodia's official December events calendar. This guide does not name a venue, a lineup or a ticket seller.
+quickAnswer: Celebrating Cambodia (Year-End Festival) takes place in Phnom Penh on December 31, 2026, as the capital's year-end festivities and performance event. It is an annual fixture on Cambodia's official December events calendar.
 faq:
   - q: When is Celebrating Cambodia (Year-End Festival) in 2026?
     a: It takes place on December 31, 2026, in Phnom Penh, as the city's annual year-end festivities and performance event. It is an evening event that marks the international New Year.
   - q: Where is the festival held?
-    a: This guide does not name a venue for this edition. The organiser sets it. Big public gatherings in Phnom Penh commonly use Sisowath Quay on the riverfront, Koh Pich (Diamond Island) and the area around Independence Monument.
+    a: The organiser decides the venue for this edition. Big public gatherings in Phnom Penh commonly use Sisowath Quay on the riverfront, Koh Pich (Diamond Island) and the area around Independence Monument.
   - q: How do people get around on the night?
     a: Most use tuk-tuks or the PassApp and Grab ride-hailing apps, which show the fare up front. After big events, people usually walk a couple of blocks away from the crowd before requesting a ride.
   - q: What is the weather like in Phnom Penh on December 31?
@@ -50,13 +50,13 @@ The festival is an annual year-end event of festivities and performances. It sit
 
 ## What the night is built around
 
-The event is about performance and celebration. No acts are named here. Think of the night as a public send-off for the year, with a stage as its focus, not a ticketed concert by one headliner.
+The event is about performance and celebration. Think of the night as a public send-off for the year, with a stage as its focus, not a ticketed concert by one headliner.
 
 The December setting matters too. This is the dry season, and evenings are the coolest and least humid of the Phnom Penh year. Standing outdoors at night is comfortable in a way it is not in April or during the summer monsoon. Light cotton clothing and a thin layer for after midnight suit most visitors.
 
 ## Venue and tickets: what is known
 
-This guide names neither a venue nor a ticketing platform for this edition. The organiser sets both. Cambodia's official events calendar is the public listing the festival sits on.
+The organiser chooses the venue and ticketing platform for this edition. Cambodia's official events calendar is the public listing the festival sits on.
 
 For context, large public gatherings in central Phnom Penh tend to use a small set of open spaces:
 

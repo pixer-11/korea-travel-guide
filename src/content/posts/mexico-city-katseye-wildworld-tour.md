@@ -54,7 +54,7 @@ KATSEYE's Wildworld Tour finishes here, with shows on November 27 and 28, 2026, 
 
 KATSEYE is a global girl group. It was formed through *The Debut: Dream Academy*, the audition series HYBE and Geffen Records made together. Its six members come from the United States, the Philippines, Switzerland and South Korea, and that mix shows in a crowd full of homemade signs in several languages.
 
-Most fans know the group from songs like "Touch", "Gnarly" and "Gabriela". "Gabriela" has an obvious pull in a Spanish-speaking city. The tour's setlist and any support acts aren't covered here. This guide sticks to what's known about the dates and the venue.
+Most fans know the group from songs like "Touch", "Gnarly" and "Gabriela". "Gabriela" has an obvious pull in a Spanish-speaking city.
 
 ## Dates, tickets and seating
 
@@ -64,7 +64,7 @@ The facts are short:
 - **Venue:** Palacio de los Deportes, Ciudad Deportiva Magdalena Mixhuca, Iztacalco, Mexico City
 - **Tour status:** these are the final dates of the Wildworld Tour
 
-Concerts at the Palacio are run by OCESA, Mexico's largest promoter. Its arena shows are generally sold through Ticketmaster México, and the venue box office is called the *taquilla*. Prices for each zone appear on the ticketing page, so this guide doesn't list them.
+Concerts at the Palacio are run by OCESA, Mexico's largest promoter. Its arena shows are generally sold through Ticketmaster México, and the venue box office is called the *taquilla*. Prices for each zone appear on the ticketing page.
 
 On the floor, the experience depends on how far forward you get. In the *gradas*, the curved roof keeps the upper rows closer to the stage than at most arenas this size.
 

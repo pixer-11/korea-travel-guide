@@ -88,7 +88,7 @@ These are things locals know and visitors often miss:
 
 - **Arrive by 10am or soon after.** With only three hours each day, a noon arrival leaves little time. Don't plan this for Sunday.
 - **Ask questions.** These are guided tours and the volunteers and staff usually know the house well. Ask about louvre angles or the cyclone and you will get much more out of the visit.
-- **Check the payment details first.** No price is printed here. The current admission and how to pay are listed on the National Trust site and at the door.
+- **Check the payment details first.** The current admission and how to pay are listed on the National Trust site and at the door.
 - **Dress for the tropics.** It is a house built for airflow, not air conditioning. Wear light clothes and bring water, especially between November and April when the wet season makes the air heavy.
 
 ## Best season to see it

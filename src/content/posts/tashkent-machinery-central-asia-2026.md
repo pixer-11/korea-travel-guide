@@ -51,7 +51,7 @@ The audience is mostly engineers, plant managers, procurement teams and distribu
 
 The dates as announced are **Tuesday 10 to Thursday 12 November 2026**. That puts the show squarely in the working week, which suits a business crowd. Most visitors spread their meetings across the first two days and keep the last one for follow-ups.
 
-Industrial exhibitions like this usually admit trade visitors through registration rather than a box-office ticket. You collect a printed badge at the entrance and wear it in the halls. The organiser's official site carries the registration form, exhibitor list and any ticket details. Daily opening times appear there as well; this guide does not repeat them.
+Industrial exhibitions like this usually admit trade visitors through registration rather than a box-office ticket. You collect a printed badge at the entrance and wear it in the halls. The organiser's official site carries the registration form, exhibitor list and any ticket details. Daily opening times appear there as well.
 
 Some things visitors usually carry:
 

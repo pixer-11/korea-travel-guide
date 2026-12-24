@@ -54,7 +54,7 @@ A single date makes this a compact trip. Fans flying in from Hong Kong, mainland
 
 ## The December 4 ticket sale
 
-Ticket sales open on December 4. Seating plans, price tiers and purchase limits come from the ticket seller, and this page prints no prices. The official tour listing is the one source for every figure.
+Ticket sales open on December 4. Seating plans, price tiers and purchase limits come from the ticket seller. The official tour listing is the one source for every figure.
 
 K-pop sales in Macau tend to work the way they do elsewhere in Asia. The main points:
 
@@ -64,7 +64,7 @@ K-pop sales in Macau tend to work the way they do elsewhere in Asia. The main po
 
 ## Where Macau puts its arena shows
 
-This guide does not name the hall. The ticket listing names it. In practice, though, large K-pop concerts in Macau almost always play one of the Cotai arenas. That is the reclaimed strip between Taipa and Coloane, lined with integrated resorts.
+The ticket listing names the venue. In practice, though, large K-pop concerts in Macau almost always play one of the Cotai arenas. That is the reclaimed strip between Taipa and Coloane, lined with integrated resorts.
 
 Galaxy Arena sits inside Galaxy Macau, and Cotai Arena is inside The Venetian Macao. Both are indoor halls built into casino resorts. Fans walk to the doors past hotel lobbies, shopping arcades and food courts rather than along a street. The older Macao Forum, on the peninsula near the Outer Harbour, hosts smaller-scale events.
 

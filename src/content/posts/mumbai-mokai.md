@@ -15,7 +15,7 @@ faq:
   - q: What is Mokai known for?
     a: It's known for a nine-foot origami wave installation suspended over the seating area and India's first floating matcha bar, blending a café concept with gallery-style art.
   - q: Do I need a reservation?
-    a: This wasn't confirmed at time of writing since Mokai is a very recent opening. Check its Instagram or Google listing, or call ahead, especially for weekend visits.
+    a: Mokai has only just opened, so check its Instagram or Google listing or call ahead to find out whether you need a reservation, especially at weekends.
   - q: When is the best time to visit to avoid crowds?
     a: As a newly trending spot, it's likely busiest on weekend afternoons once photos circulate online. Arriving on a weekday shortly after opening is a safer bet for a quieter visit.
   - q: What else is nearby?
@@ -51,7 +51,7 @@ This isn't a café with some art on the walls; it's built around the idea that t
 
 Pali Hill is one of Mumbai's most design-conscious neighbourhoods, tucked between Bandra West's shopping lanes and the older bungalow streets that give the area its quieter, leafy character. Mokai fits right into that pattern of boutique openings that treat the space itself as the attraction.
 
-Because it's a new opening, exact hours and whether reservations are required weren't confirmed at the time of writing. Before heading over:
+The restaurant has just opened, so check its hours and whether you need a reservation. Before heading over:
 
 - Check Mokai's Instagram or Google listing for current opening hours
 - Call ahead if you're planning a specific time, especially weekend afternoons

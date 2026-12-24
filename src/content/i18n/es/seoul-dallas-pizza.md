@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-dallas-pizza
-srcHash: 'c1dfa9763f66'
+srcHash: '43b0dfcdc852'
 title: 'Dallas Pizza en Seúl: guía para visitantes'
 description: 'Dallas Pizza en Seúl, Corea del Sur — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
 quickAnswer: Dallas Pizza es una pizzería solo con reserva, escondida en un callejón estrecho junto a un taller de metalurgia en funcionamiento en Mullae-dong (문래동), el antiguo distrito industrial de Seúl que hoy es un imán para artistas y pequeños negocios creativos. Reserva con antelación —ir sin reserva es poco fiable dada la demanda— y confirma el horario actual antes de ir, ya que el local es nuevo y los detalles pueden cambiar. Combina la visita con un paseo por los talleres cubiertos de murales de Mullae Art Village para vivir la experiencia completa del barrio.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Dallas Pizza?
     a: Toma la Línea 2 del metro de Seúl hasta la estación Mullae (Mullae Station), y luego camina hacia el distrito de talleres de Mullae-dong. La pizzería está en un callejón estrecho junto a un taller de metalurgia en funcionamiento, así que usa Naver Map o Kakao Map para el tramo final en lugar de fiarte de la señalización de las calles.
   - q: ¿Cuánto debería esperar pagar?
-    a: 'No hay precios exactos publicados ni lo suficientemente estables como para citarlos con fiabilidad: confirma el menú y los precios actuales a través de la página de reservas del restaurante o contactando directamente con ellos antes de tu visita.'
+    a: Los precios pueden cambiar, así que confirma el menú y los precios actuales en la página de reservas del restaurante o contacta directamente con el local antes de tu visita.
   - q: ¿Qué más vale la pena hacer cerca?
     a: 'Combina tu comida con un paseo por Mullae Art Village, el conjunto circundante de estudios de artistas, murales y galerías instalados en antiguos espacios de metalurgia: es el contexto del barrio lo que le da sentido al entorno de Dallas Pizza.'
   - q: ¿Cuál es el mejor momento para visitar?

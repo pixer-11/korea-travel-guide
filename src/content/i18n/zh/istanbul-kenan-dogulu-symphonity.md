@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-kenan-dogulu-symphonity
-srcHash: 'a860cc42ea37'
+srcHash: '8fa6db10072b'
 title: Kenan Doğulu《Symphonity》伊斯坦布尔演唱会：日期、门票与场馆
 description: Kenan Doğulu《Symphonity》演唱会的演出日期为2026年12月30日，地点是伊斯坦布尔贝西克塔什区佐鲁中心内的Zorlu PSM Turkcell舞台。
 quickAnswer: Kenan Doğulu《Symphonity》演唱会的演出日期为2026年12月30日，地点是伊斯坦布尔贝西克塔什区佐鲁中心（Zorlu Center）内的Zorlu PSM Turkcell舞台（Turkcell Stage）。门票和场馆演出日程都发布在Zorlu PSM官网上。离场馆最近的地铁站是M2线的盖雷特泰佩站（Gayrettepe），步行过去不远。
@@ -9,7 +9,7 @@ faq:
   - q: Kenan Doğulu《Symphonity》伊斯坦布尔演唱会在什么时间、什么地点举行？
     a: 演出日期为2026年12月30日，地点是伊斯坦布尔贝西克塔什区比于克德雷大道（Büyükdere Avenue）佐鲁中心内的Zorlu PSM Turkcell舞台。
   - q: 门票和演出时间在哪里查看？
-    a: 场馆的演出日程、座位图和购票链接都发布在Zorlu PSM官网上。本指南不列出票价和入场时间。
+    a: 场馆的演出日程、座位图和购票链接都发布在Zorlu PSM官网上。
   - q: 去Zorlu PSM怎么走最方便？
     a: 乘M2线地铁到盖雷特泰佩站（Gayrettepe），从那里步行到佐鲁中心不远。济恩吉尔利库尤（Zincirlikuyu）的快速公交（Metrobüs）站也在附近。比于克德雷大道晚间交通十分拥堵，乘出租车或自驾都容易堵在路上，12月30日前后尤其如此。
   - q: 不会土耳其语能享受这场演唱会吗？
@@ -24,7 +24,7 @@ Kenan Doğulu的《Symphonity》伊斯坦布尔场，演出日期为2026年12月
 
 Zorlu PSM位于佐鲁中心（Zorlu Center）内。这座玻璃与石材构成的综合体坐落在比于克德雷大道（Büyükdere Avenue）上，正处于贝西克塔什区与济恩吉尔利库尤（Zincirlikuyu）商务区的交界处。走到剧场门口之前，要先穿过一路的商铺、餐厅和酒店大堂。在这里看演出，不像去体育场听演唱会，倒更像盛装出席一场剧院之夜。
 
-场馆的演出日程、座位图和购票链接都发布在Zorlu PSM官网上。入场时间、票价等本指南特意没有写进来的信息，都可以在那里找到。
+场馆的演出日程、座位图和购票链接都发布在Zorlu PSM官网上。入场时间和票价也在官网上公布。
 
 ## 唱红《Shake It Up Şekerim》的那个人
 
@@ -38,7 +38,7 @@ Zorlu PSM位于佐鲁中心（Zorlu Center）内。这座玻璃与石材构成�
 - 《Baş Harfi Ben》
 - 《Gel Gelinim》
 
-演出名把“symphony”融进了一个词里，暗示这些歌会以更宏大、更具交响色彩的方式呈现。至于曲目单和台上的乐手阵容，本指南不作列出。
+演出名把“symphony”融进了一个词里，暗示这些歌会以更宏大、更具交响色彩的方式呈现。
 
 ## 12月30日：跨年夜的前一晚
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sihanoukville-sea-festival-2026
-srcHash: 'ac66395831f5'
+srcHash: 'bb88802c9321'
 title: 'Festival del Mar 2026: fechas, entradas y sede (Sihanoukville)'
 description: Del 18 al 20 de diciembre de 2026, Sihanoukville (Camboya) acoge el Festival del Mar, con conciertos, gastronomía y actividades de playa a lo largo de su costa.
 quickAnswer: Del 18 al 20 de diciembre de 2026, la ciudad camboyana de Sihanoukville acoge el Festival del Mar, con conciertos, gastronomía y actividades de playa a lo largo de su litoral. Cada año el festival cambia de provincia costera, y en esta edición le toca a Sihanoukville. La mayoría de los visitantes llega por la autopista Phnom Penh–Sihanoukville o en avión hasta el Aeropuerto Internacional de Sihanoukville.
@@ -32,13 +32,13 @@ Esta guía abarca tres partes del programa:
 - **Gastronomía:** cocina de la costa camboyana, con el marisco y el pescado como principal reclamo.
 - **Actividades de playa:** propuestas en la arena y a la orilla del agua.
 
-Esta guía no se aventura a adivinar quiénes encabezarán los conciertos ni a qué hora actuarán. Lo que sí está garantizado es la cocina playera camboyana en su mejor versión. En esta costa nunca faltan las brochetas de calamar a la parrilla, el cangrejo, el amok de pescado cocido al vapor en hoja de plátano ni los cocos frescos.
+La cocina playera camboyana está garantizada en su mejor versión. En esta costa nunca faltan las brochetas de calamar a la parrilla, el cangrejo, el amok de pescado cocido al vapor en hoja de plátano ni los cocos frescos.
 
 ## Fechas, entradas y la cuestión de la sede
 
 El festival tiene lugar del 18 al 20 de diciembre de 2026. No se trata de un evento comercial con acceso cerrado, sino de una iniciativa de promoción del turismo costero respaldada por el Gobierno. Las ediciones anteriores se han organizado como celebraciones públicas que ocupaban toda la franja litoral de la ciudad.
 
-En Sihanoukville hay varias playas que podrían servir de sede. Las de Ochheuteal y Serendipity se encuentran en el lado sur de la ciudad. Independence Beach y Victory Beach miran al oeste, mientras que Otres se extiende más al sur, en dirección a Ream. Esta guía se limita a mencionar las playas, sin indicar el recinto exacto.
+En Sihanoukville hay varias playas que podrían servir de sede. Las de Ochheuteal y Serendipity se encuentran en el lado sur de la ciudad. Independence Beach y Victory Beach miran al oeste, mientras que Otres se extiende más al sur, en dirección a Ream.
 
 ## Cómo llegar a Sihanoukville
 

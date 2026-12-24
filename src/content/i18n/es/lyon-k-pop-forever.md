@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-k-pop-forever
-srcHash: '113ded9c9106'
+srcHash: 'f8fc135825c1'
 title: 'K-Pop Forever en Lyon: fecha, entradas y recinto'
 description: El 27 de diciembre de 2026, K-Pop Forever sube al escenario del LDLC Arena de Lyon-Décines. Las entradas para esta fecha corresponden a un pabellón con asientos situado en Décines-Charpieu, al este del centro de Lyon.
 quickAnswer: El 27 de diciembre de 2026, K-Pop Forever sube al escenario del LDLC Arena de Lyon-Décines. Las entradas para esta fecha de 2026 corresponden a un pabellón con asientos situado en Décines-Charpieu, al este del centro de Lyon. No se trata del concierto de un grupo original, sino de un espectáculo de homenaje en gira que repasa los grandes éxitos del K-pop. La mayoría del público llega al pabellón en tranvía, enlazando desde la red de metro de Lyon.
@@ -28,7 +28,7 @@ K-Pop Forever es un espectáculo de homenaje en gira dedicado a los éxitos del 
 
 Al tratarse de una producción de homenaje, la noche tiene un carácter propio. El público acude por las canciones y las coreografías del género, interpretadas en directo en un gran pabellón cubierto. Lo atractivo es escuchar en una sola noche toda una sucesión de éxitos, en lugar del repertorio de un único grupo.
 
-Los materiales del espectáculo no mencionan a los artistas ni las canciones del repertorio, y por eso esta guía tampoco lo hace. El recinto es un pabellón cubierto moderno, con una pista de pie frente al escenario y gradas escalonadas a su alrededor. Está pensado precisamente para espectáculos amplificados como este.
+El recinto es un pabellón cubierto moderno, con una pista de pie frente al escenario y gradas escalonadas a su alrededor. Está pensado precisamente para espectáculos amplificados como este.
 
 ## Entradas y vocabulario francés de las localidades
 

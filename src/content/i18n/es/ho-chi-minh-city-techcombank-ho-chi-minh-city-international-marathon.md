@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-techcombank-ho-chi-minh-city-international-marathon
-srcHash: '18ea4f16af68'
+srcHash: 'd637f7c7fb09'
 title: 'Maratón Internacional Techcombank de Ciudad Ho Chi Minh: fechas, inscripción y lugar de salida'
 description: El Maratón Internacional Techcombank de Ciudad Ho Chi Minh tenía fecha el 6 de diciembre de 2026. La salida estaba en la esquina de Le Duan con Nguyen Binh Khiem, en pleno Distrito 1 de Ciudad Ho Chi Minh (Vietnam).
 quickAnswer: El Maratón Internacional Techcombank de Ciudad Ho Chi Minh tenía fecha el 6 de diciembre de 2026, en Ciudad Ho Chi Minh (Vietnam). La salida estaba en la esquina de Le Duan con Nguyen Binh Khiem, en el corazón del Distrito 1. Era la 9.ª edición de la mayor prueba de atletismo popular de Vietnam, con un recorrido que pasaba junto a los monumentos más conocidos de Saigón. La web oficial de la carrera recogía la inscripción, las distancias y el plano del recorrido.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo llegaban los corredores a la salida a una hora tan temprana?
     a: La mayoría se alojaba en hoteles del Distrito 1 desde los que se podía ir a pie, o recurría a aplicaciones de transporte como Grab. La línea 1 del metro tiene paradas en Opera House y Ba Son, ambas cerca de la zona de salida, pero, como las calles estaban cortadas, los conductores solían dejar a los corredores en alguna calle lateral.
   - q: ¿Dónde se publicaban las distancias, la inscripción y las cuotas?
-    a: En la web oficial de la carrera aparecían las distancias, los enlaces de inscripción, el plano del recorrido y las cuotas vigentes. Aquí no se indica ningún precio.
+    a: En la web oficial de la carrera aparecían las distancias, los enlaces de inscripción, el plano del recorrido y las cuotas vigentes.
   - q: ¿Qué había para ver cerca de la salida después de la carrera?
     a: El Palacio de la Independencia, la Catedral Basílica de Notre-Dame, la Oficina Central de Correos de Saigón, la Calle de los Libros y el Zoológico y Jardín Botánico de Saigón quedaban todos a un corto paseo de Le Duan.
 ---
@@ -49,7 +49,7 @@ Diciembre es el mes más agradable para las largas distancias en la ciudad: las 
 
 Las distancias, las categorías y los enlaces de inscripción se publicaban en la web de la carrera. En ediciones anteriores hubo un maratón completo junto a pruebas más cortas, de modo que en el pelotón convivían atletas de élite y aficionados exigentes con debutantes y grupos de compañeros de trabajo.
 
-En las grandes carreras de Saigón, los dorsales suelen recogerse en una feria del corredor durante los días previos. Los participantes extranjeros acostumbran a llegar al menos un par de días antes, tanto para recoger la bolsa del corredor como para aclimatarse a la humedad. Aquí no figuran precios; las cuotas vigentes aparecían en la página oficial de inscripción.
+En las grandes carreras de Saigón, los dorsales suelen recogerse en una feria del corredor durante los días previos. Los participantes extranjeros acostumbran a llegar al menos un par de días antes, tanto para recoger la bolsa del corredor como para aclimatarse a la humedad. Las cuotas vigentes aparecían en la página oficial de inscripción.
 
 ## Llegar a la esquina antes de que despierte la ciudad
 

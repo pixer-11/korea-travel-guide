@@ -19,7 +19,7 @@ faq:
   - q: How long should I set aside for dinner?
     a: Tasting menus run longer than an à la carte meal, so plan for a full evening and don't book anything else tightly after it.
   - q: What are Fukagawa's opening hours?
-    a: Hours were not confirmed when this was written, and new restaurants often adjust them. Check Fukagawa's official website or booking page before you visit.
+    a: New restaurants often adjust their opening hours. Check Fukagawa's official website or booking page before you visit.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/119391558_iCSShaZyz11MbtqsD8namZ9jep5KatrnPt5ODi52xjM.jpg
@@ -48,7 +48,7 @@ Arrive expecting a set progression, not a menu you order from line by line. That
 - **Appetite:** the courses are small, but they add up. Skip the pre-dinner Döner.
 - **Drinks:** ask whether a pairing is offered. Don't assume one exists.
 
-This guide doesn't list the current menu or prices, and both are likely to change while the restaurant is new. Check Fukagawa's own website or booking page for what is being served right now.
+The restaurant is new, so the menu and prices are likely to change. Check Fukagawa's own website or booking page for what is being served right now.
 
 ## Booking and the table: Berlin habits
 
@@ -59,7 +59,7 @@ Book ahead. A new tasting-menu restaurant with word-of-mouth momentum is not a w
 - **Getting the bill:** staff won't bring it unprompted. Ask for "die Rechnung, bitte".
 - **Cancelling:** if your plans change, cancel properly. Small set-menu kitchens feel no-shows hard, and many take card details to cover them.
 
-Hours have not been confirmed, so check the restaurant's official channels before you set out.
+Check the restaurant's official channels for opening hours before you set out.
 
 ## Getting to Kreuzberg and making a night of it
 

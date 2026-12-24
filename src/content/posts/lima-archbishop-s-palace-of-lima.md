@@ -32,7 +32,7 @@ place:
 tags:
   - "lima"
   - "old quarter"
-quickAnswer: "The Archbishop's Palace of Lima stands on the Plaza Mayor in Lima's Historic Centre, right beside the Cathedral, and its main entrance is on Jirón Carabaya. It is a baroque-style palace that serves as headquarters of the Archdiocese of Lima, with museum rooms open to visitors. Most people take 45–60 minutes inside, and it gets far less traffic than the Cathedral next door. Hours are not confirmed, so check them before you go."
+quickAnswer: The Archbishop's Palace of Lima stands on the Plaza Mayor in Lima's Historic Centre, right beside the Cathedral, and its main entrance is on Jirón Carabaya. It is a baroque-style palace that serves as headquarters of the Archdiocese of Lima, with museum rooms open to visitors. Most people take 45–60 minutes inside, and it gets far less traffic than the Cathedral next door. Check opening hours before you go.
 faq:
   - q: "Where exactly is the Archbishop's Palace of Lima?"
     a: "It is on the Plaza Mayor in Lima's historic centre, on the east side of the square right beside Lima Cathedral. The address is Jirón Carabaya, Lima 15001."

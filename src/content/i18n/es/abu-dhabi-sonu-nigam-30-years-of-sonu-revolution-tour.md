@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-sonu-nigam-30-years-of-sonu-revolution-tour
-srcHash: '9698b2a8ff6c'
+srcHash: 'd8d5f11b59ef'
 title: 'Sonu Nigam - 30 Years of Sonu (Revolution Tour): fechas, entradas y recinto (Abu Dabi)'
 description: El concierto de Sonu Nigam "30 Years of Sonu" (Revolution Tour) estaba previsto para el 21 de agosto de 2026 en el Etihad Arena de Abu Dabi, noche de lanzamiento mundial de la gira.
 quickAnswer: La gira "30 Years of Sonu" (Revolution Tour) de Sonu Nigam tenía previsto su estreno en el Etihad Arena de Yas Island, Abu Dabi, el 21 de agosto de 2026, fecha de lanzamiento mundial de una serie de conciertos internacionales que celebraban sus tres décadas de carrera. Las entradas y los horarios se gestionaban a través del sitio oficial del Etihad Arena y los canales verificados de Sonu Nigam. Las vías de acceso a Yas Island se saturan rápido en las noches de concierto.
@@ -42,7 +42,7 @@ El repertorio exacto, los teloneros y la duración del espectáculo no se especi
 
 ## Entradas y cómo comprarlas
 
-Esta guía no recoge las categorías de entrada, los precios ni las fechas de salida a la venta, y los precios de los conciertos en recintos de Yas Island varían mucho según la categoría del asiento.
+Los precios de los conciertos en recintos de Yas Island varían mucho según la categoría del asiento.
 
 - Las entradas se vendían a través del Etihad Arena y sus socios de venta autorizados.
 - Es habitual que existan periodos de preventa o entradas anticipadas para lanzamientos de gira de alta demanda.

@@ -28,7 +28,7 @@ gallery: []
 tags:
   - jakarta
   - event
-quickAnswer: 'N.Flying Asia Tour ''&CON5: into REM'' in Jakarta has one date, January 10, 2027, and the venue is GBK Basket Hall in the Gelora Bung Karno complex, Senayan. The tour''s local ticketing partner handles tickets and door times for the 2027 show, and no prices appear here. The Indonesian leg also includes Surabaya on January 8, 2027.'
+quickAnswer: 'N.Flying Asia Tour ''&CON5: into REM'' in Jakarta has one date, January 10, 2027, and the venue is GBK Basket Hall in the Gelora Bung Karno complex, Senayan. The tour''s local ticketing partner handles tickets and door times for the 2027 show. The Indonesian leg also includes Surabaya on January 8, 2027.'
 faq:
   - q: 'When and where is N.Flying''s &CON5: into REM concert in Jakarta?'
     a: The Jakarta date is January 10, 2027, and the venue is GBK Basket Hall in the Gelora Bung Karno complex, Senayan, Central Jakarta.
@@ -51,7 +51,7 @@ eventOrganizer:
 
 The Jakarta date is January 10, 2027. The full title is '2027 N.Flying LIVE &CON5: into REM', and the Jakarta show is a stop on N.Flying's Asia tour. Surabaya gets the other Indonesian date, January 8, 2027. That leaves two days between the shows, so some fans attend both.
 
-N.Flying are a Korean band under FNC Entertainment. They play their own instruments: guitars, bass and drums, not backing tracks. They first broke through at home with "Rooftop", a song that climbed the Korean charts long after its release. The &CON shows are their recurring concert series. This guide doesn't list a setlist or show length.
+N.Flying are a Korean band under FNC Entertainment. They play their own instruments: guitars, bass and drums, not backing tracks. They first broke through at home with "Rooftop", a song that climbed the Korean charts long after its release. The &CON shows are their recurring concert series.
 
 ## GBK Basket Hall, Senayan
 

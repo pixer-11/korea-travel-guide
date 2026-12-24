@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: quezon-city-doh-kyung-soo-concert-tour-day-off-in-manila
-srcHash: 'dd1292520d63'
+srcHash: '54574ccc4128'
 title: 都暻秀D.O.巡回演唱会[DAY OFF]马尼拉站：日期、门票与场馆（奎松市）
 description: 都暻秀巡回演唱会[DAY OFF]马尼拉站的演出日期为2027年1月23日（星期六），地点为奎松市Cubao区的阿拉内塔体育馆（Smart Araneta Coliseum）。
 quickAnswer: 都暻秀巡回演唱会[DAY OFF]马尼拉站的演出日期为2027年1月23日（星期六），地点为奎松市Cubao区的阿拉内塔体育馆（Smart Araneta Coliseum）。场馆位于阿拉内塔城（Araneta City）内，MRT-3和LRT-2两条线路的Araneta Center-Cubao站都在步行可达的范围内。周六晚上，大多数歌迷都靠这两条轨道交通往返。
@@ -11,7 +11,7 @@ faq:
   - q: 乘火车怎么去阿拉内塔体育馆？
     a: 搭乘MRT-3或LRT-2，在Araneta Center-Cubao站下车即可。两座车站都能穿过Gateway Mall步行到达体育馆，可以避开EDSA大道上的拥堵。
   - q: 门票信息和座位图在哪里看？
-    a: 各档票价、入场时间和座位图均由主办方在官网及售票页面上发布。本文不列出票价。
+    a: 各档票价、入场时间和座位图均由主办方在官网及售票页面上发布。
   - q: 演出前在场馆附近哪里吃饭？
     a: Gateway Mall和阿里商场（Ali Mall）里都有美食广场和连锁餐厅，农夫市场（Farmers Market）则有烤海鲜和菲律宾家常菜。这几处都在阿拉内塔城内，走路就能到体育馆。
   - q: 散场后歌迷一般怎么回去？
@@ -43,7 +43,7 @@ EXO的D.O.来到了“大圆顶”。都暻秀自2012年随EXO出道起就担任
 - **日期**：2027年1月23日（星期六）
 - **场馆**：奎松市Cubao区阿拉内塔城，阿拉内塔体育馆（Smart Araneta Coliseum）
 
-各档票价、入场时间和座位图均由主办方在官网及售票页面上发布。本文不列出票价和时间。
+各档票价、入场时间和座位图均由主办方在官网及售票页面上发布。
 
 ## 如何前往阿拉内塔城
 

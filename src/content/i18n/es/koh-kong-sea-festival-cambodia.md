@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-kong-sea-festival-cambodia
-srcHash: '2d6399078f7e'
+srcHash: 'b1f5bb3398d9'
 title: 'Festival del Mar (Camboya): fechas, entradas y sede (Koh Kong)'
 description: Las fechas del Festival del Mar de Camboya en su edición de 2026 son del 2 al 14 de diciembre, y la sede es Koh Kong, la provincia del suroeste que linda con Tailandia.
 quickAnswer: Las fechas del Festival del Mar de Camboya en su edición de 2026 son del 2 al 14 de diciembre, y la sede es Koh Kong, la provincia del suroeste que linda con Tailandia. Cada año el festival cambia de provincia costera, y Kep y Kampot figuran entre sus anfitrionas, de modo que esta vez le corresponde a Koh Kong. La mayoría de los visitantes aprovecha para conocer también los manglares de Peam Krasop, las islas cercanas a la costa o las estribaciones de los Cardamomos.
@@ -36,11 +36,11 @@ Esa geografía explica la relevancia de esta edición. Kep tiene fama por sus ca
 
 ## Fechas, sede y la cuestión de las entradas
 
-Lo que se sabe es lo siguiente. Las fechas del Festival del Mar de 2026 son del 2 al 14 de diciembre, y su centro es la provincia de Koh Kong. Más allá de la provincia, esta guía no señala un recinto concreto. Tampoco recoge cartel, programa ni plataforma de venta de entradas.
+Las fechas del Festival del Mar de 2026 son del 2 al 14 de diciembre, y su centro es la provincia de Koh Kong.
 
 Por lo general, los festivales camboyanos de turismo costero han sido eventos públicos y al aire libre, organizados en torno a la ciudad anfitriona, y no conciertos con acceso restringido. Es un dato de contexto, no una garantía sobre las condiciones de acceso de esta edición.
 
-Cualquier detalle más preciso, como los horarios de los escenarios o el programa, procede de los organizadores del festival y de los canales turísticos de Camboya, no de esta página. Aquí no vamos a hacer conjeturas al respecto.
+Los horarios de los escenarios y los detalles del programa proceden de los organizadores del festival y de los canales turísticos de Camboya.
 
 ## Cómo llegar a Koh Kong
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-meo-brighton
-srcHash: 'aa4214888efd'
+srcHash: 'aa3e8472e5a8'
 title: 'MEO Brighton: guía de viaje (4.7★)'
 description: En el número 39 de St James's St, en pleno Kemptown y a cinco minutos a pie al este del Palace Pier, se encuentra MEO Brighton, un restaurante de brunch de precio medio que mantiene siempre muy buenas valoraciones.
 quickAnswer: En el número 39 de St James's St, en pleno Kemptown y a cinco minutos a pie al este del Palace Pier, se encuentra MEO Brighton, un restaurante de brunch de precio medio que mantiene siempre muy buenas valoraciones. Abre todos los días a las 8:30am. De domingo a miércoles cierra a las 4pm, mientras que de jueves a sábado no cierra hasta las 9pm. Las mañanas entre semana son el mejor momento para encontrar mesa libre.
@@ -38,7 +38,7 @@ Entre semana, por la mañana, es más fácil conseguir mesa. Los sábados y domi
 
 En Brighton se acepta el pago con tarjeta y sin contacto prácticamente en todas partes, también con el móvil. Antes de dejar propina, compruebe si la cuenta incluye un cargo por servicio opcional. Si no lo incluye, en el Reino Unido se suele dejar entre un 10 y un 12.5 por ciento cuando se sirve en mesa. Al sentarse, pregunte si toman nota en la mesa o si hay que pedir en la barra, ya que los locales de brunch de Brighton funcionan de ambas maneras.
 
-Esta guía no recoge precios. Para conocer los vigentes, consulte la propia carta, expuesta en el escaparate o en la barra.
+Para conocer los precios actuales, consulte la propia carta, expuesta en el escaparate o en la barra.
 
 ## Cómo encajarlo en un día por Kemptown
 

@@ -45,7 +45,7 @@ draft: false
 
 Tomorrow X Together take STEAL THE WIND to Macau for three nights. The dates are November 20, 21 and 22, 2026, all at Galaxy Arena. For a single city on a world tour, that is a long run. It reflects how many fans from Hong Kong, mainland China and across Southeast Asia can reach Macau in an afternoon.
 
-All five members are on this tour: Soobin, Yeonjun, Beomgyu, Taehyun and Hueningkai. TXT's label, BIGHIT MUSIC, posts tour notices through the group's Weverse community. That is where fans usually look for show-day rules and set details. This page does not invent a setlist or start times.
+All five members are on this tour: Soobin, Yeonjun, Beomgyu, Taehyun and Hueningkai. TXT's label, BIGHIT MUSIC, posts tour notices through the group's Weverse community. That is where fans usually look for show-day rules and set details.
 
 ## The arena itself
 

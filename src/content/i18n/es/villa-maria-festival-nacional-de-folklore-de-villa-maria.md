@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: villa-maria-festival-nacional-de-folklore-de-villa-maria
-srcHash: '0775da341eac'
+srcHash: 'a27fb0fded89'
 title: 'Festival Nacional de Folklore de Villa María: fechas, entradas y sede (Villa María)'
 description: En su 59.ª edición, el Festival Nacional de Folklore de Villa María lleva el nombre de Festival Internacional de Peñas. Son cinco noches en el Anfiteatro Municipal Centenario de Villa María, en la provincia de Córdoba, del jueves 11 al lunes 15 de febrero de 2027.
 quickAnswer: En su 59.ª edición, el Festival Nacional de Folklore de Villa María lleva el nombre de Festival Internacional de Peñas. Son cinco noches en el Anfiteatro Municipal Centenario de Villa María, en la provincia de Córdoba, del jueves 11 al lunes 15 de febrero de 2027. Las entradas y la programación están en feverup.com.
@@ -35,7 +35,7 @@ A mediados de febrero, el centro de Córdoba está en pleno verano. Las noches s
 
 ## Entradas y programación
 
-Las entradas para la edición de 2027 se venden en feverup.com, la página oficial de venta. Allí figuran también la programación de cada noche, los precios y las distintas ubicaciones. Esta guía no incluye precios, ya que la página de venta muestra los importes vigentes.
+Las entradas para la edición de 2027 se venden en feverup.com, la página oficial de venta. Allí figuran también la programación de cada noche, los precios y las distintas ubicaciones. La página de venta muestra los precios vigentes.
 
 Como cada noche tiene su propia cartelera, lo habitual es comprar la entrada para la noche de los artistas que uno quiere ver, en lugar de para el festival completo. En Argentina, las noches de festival empiezan tarde y terminan tarde. Los artistas principales suelen salir a escena bastante después de la medianoche, y el público acostumbra a organizar la velada en función de ello.
 

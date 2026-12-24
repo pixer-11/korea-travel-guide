@@ -71,9 +71,9 @@ Many guests stay at Atlantis or at a hotel on the crescent so they never have to
 
 ## Tickets and the shape of the night
 
-Atlantis, The Palm handles the show and sells its New Year's Eve access through its own channels. Prices are not given here. The resort's official site and booking pages carry the current tiers and what each one includes.
+Atlantis, The Palm handles the show and sells its New Year's Eve access through its own channels. The resort's official site and booking pages carry the current tiers and what each one includes.
 
-Resort New Year's events in Dubai are usually built as a whole evening. That tends to mean a gala dinner or a drinks package, then the headline performance, then midnight fireworks. The performance times and the dress code come with the ticket, not in this guide.
+Resort New Year's events in Dubai are usually built as a whole evening. That tends to mean a gala dinner or a drinks package, then the headline performance, then midnight fireworks. The performance times and the dress code come with the ticket.
 
 December evenings on the Palm are mild and get breezy near the water, so a light layer helps outdoors.
 

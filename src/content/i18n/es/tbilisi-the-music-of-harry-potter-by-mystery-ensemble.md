@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-the-music-of-harry-potter-by-mystery-ensemble
-srcHash: 'f62ca3aea49b'
+srcHash: 'dde0df8723dd'
 title: 'The Music of Harry Potter por Mystery Ensemble: fechas, entradas y sede (Tiflis)'
 description: El concierto The Music of Harry Potter, a cargo del Mystery Ensemble, es el sábado 12 de diciembre de 2026 en la Sala de Conciertos Vakhtang Salaridze de Tiflis. Las entradas se venden a través de la página oficial del evento.
 quickAnswer: El concierto The Music of Harry Potter, a cargo del Mystery Ensemble, es el sábado 12 de diciembre de 2026 en la Sala de Conciertos Vakhtang Salaridze de Tiflis, y las entradas se venden a través de la página oficial del evento. Se trata de un concierto homenaje multimedia que gira en torno a las bandas sonoras de la saga. Consta de una única velada dentro de la temporada de conciertos que la capital georgiana ofrece en diciembre.
@@ -22,7 +22,7 @@ faq:
 
 Pocas melodías de celesta de los últimos 25 años resultan tan reconocibles como el tema de Hedwig. El sábado 12 de diciembre de 2026, el Mystery Ensemble rinde homenaje a la música de las películas de Harry Potter con un espectáculo multimedia en la Sala de Conciertos Vakhtang Salaridze (Vakhtang Salaridze Concert Hall) de Tiflis (Tbilisi).
 
-El formato es el de un concierto homenaje. No hay proyección de la película con orquesta en directo ni se trata de una producción oficial del estudio. Lo que el público encontrará es la música interpretada en vivo, acompañada de un componente visual. Como el programa y el orden de las piezas corresponden al conjunto, esta guía no incluye el repertorio.
+El formato es el de un concierto homenaje. No hay proyección de la película con orquesta en directo ni se trata de una producción oficial del estudio. Lo que el público encontrará es la música interpretada en vivo, acompañada de un componente visual. El conjunto decide el programa y el orden de las piezas.
 
 ## Las bandas sonoras que inspiran el programa
 

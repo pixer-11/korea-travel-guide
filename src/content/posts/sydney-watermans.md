@@ -43,7 +43,7 @@ Levantine cooking covers the eastern Mediterranean: Lebanon, Syria, Jordan, Pale
 - Salads sharp with herbs, lemon and sumac
 - Plates sized for sharing
 
-This guide won't list exact dishes or prices, because a new kitchen changes its menu quickly. Read the current menu on the restaurant's own channels before you choose your night.
+Menus change quickly at newly opened restaurants. Read the current menu on the restaurant's own channels before you choose your night.
 
 ## Getting to Barangaroo
 

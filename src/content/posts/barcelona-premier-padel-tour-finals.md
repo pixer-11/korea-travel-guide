@@ -34,7 +34,7 @@ faq:
   - q: Who plays in the Finals?
     a: Only the top eight pairs in the world ranking qualify, so every match is between pairs from the top of the season's standings.
   - q: Where can I find tickets?
-    a: The organiser, Premier Padel, publishes the session schedule and ticket links on its official site. Prices are listed there, not in this guide.
+    a: The organiser, Premier Padel, publishes the session schedule and ticket links on its official site. Prices are listed there too.
   - q: What is there to do nearby?
     a: Montjuïc has the MNAC, the Fundació Joan Miró, Poble Espanyol and the Magic Fountain. For dinner after a session, the pintxo bars on Carrer de Blai in Poble-sec and the tapas bars of Sant Antoni are just down the hill.
 aiGenerated: true
@@ -57,7 +57,7 @@ Outside, the plaza in front of the entrance holds Aiko Miyawaki's *Utsurohi*, a 
 
 ## Tickets and how the week is sold
 
-The organiser, Premier Padel, publishes the dates, session schedule and ticket links on its official site. That's the place to look for prices too; this guide doesn't print any.
+The organiser, Premier Padel, publishes the dates, session schedule and ticket links on its official site. The official site also lists ticket prices.
 
 Events at the Palau Sant Jordi are usually sold by session rather than as one pass for all four days. Fans typically weigh it like this:
 

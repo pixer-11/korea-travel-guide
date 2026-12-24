@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cologne-madmans-esprit-2027-europe-tour-severance-cologne
-srcHash: 'b32576f09405'
+srcHash: 'fd7998973447'
 title: 'Madmans Esprit 2027 Europe Tour Severance - Cologne: fechas, entradas y recinto (Colonia)'
 description: Madmans Esprit 2027 Europe Tour Severance - Cologne es la parada del grupo en Colonia, el martes 2 de febrero de 2027, en el Club Volta del barrio de Mülheim.
 quickAnswer: Madmans Esprit 2027 Europe Tour Severance - Cologne es la parada del grupo en Colonia, el martes 2 de febrero de 2027, en el Club Volta del barrio de Mülheim. Colonia figura entre las 12 ciudades de la gira SEVERANCE, que arranca en Helsinki el 25 de enero y termina en Bucarest el 14 de febrero.
@@ -40,7 +40,7 @@ En la Keupstraße se suceden panaderías, asadores y cafés turcos. Muchos asist
 
 ## Entradas y horarios
 
-Los enlaces de venta y el horario de apertura de puertas de este concierto aparecen en los anuncios de la gira del grupo y en la ficha del evento del Club Volta. Esta guía no recoge teloneros ni horarios de actuación.
+Los enlaces de venta y el horario de apertura de puertas de este concierto aparecen en los anuncios de la gira del grupo y en la ficha del evento del Club Volta.
 
 La fecha coincide con los días previos al carnaval callejero de Colonia. El jueves 4 de febrero de 2027 es la Weiberfastnacht y el 8 de febrero, el Rosenmontag. Esa semana los hoteles del centro suelen llenarse y subir de precio. Quienes llegan de fuera se alojan a menudo en Deutz o en Mülheim, dos barrios a poca distancia del recinto.
 

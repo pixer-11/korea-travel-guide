@@ -89,4 +89,4 @@ A few practical habits are normal here:
 
 ## Tickets and seating
 
-Ticket details for this date sit with the tour's promoter and its ticketing partner, not with the venue. This guide makes no claim about prices, seat zones or showtimes. Seating at IMPACT Arena shows usually splits into standing or seated floor zones plus numbered tier seats. Resale through unofficial sellers is common around big K-pop dates in Bangkok, and so are scams, which is why Thai fans tend to stick to official channels.
+Ticket details for this date sit with the tour's promoter and its ticketing partner, not with the venue. Seating at IMPACT Arena shows usually splits into standing or seated floor zones plus numbered tier seats. Resale through unofficial sellers is common around big K-pop dates in Bangkok, and so are scams, which is why Thai fans tend to stick to official channels.

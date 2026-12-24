@@ -55,7 +55,7 @@ These are the core facts in one place.
 - **Organiser:** PassTiming
 - **Registration, tickets, course and timings:** passtiming.org
 
-The event is billed as a road run, so the course is on the city's streets rather than on trails or ski slopes. Distance options, start times and entry fees all live on the organiser's page. This guide doesn't repeat them, because figures copied from elsewhere tend to go out of date.
+The event is billed as a road run, so the course is on the city's streets rather than on trails or ski slopes. Distance options, start times and entry fees all live on the organiser's page.
 
 ## Running at 1,900 metres in January
 

@@ -61,7 +61,7 @@ The format is a festival rather than a single concert. Several groups share the 
 
 Weverse is where this event lives. HYBE runs its fan memberships, notices and much of its ticketing through the Weverse app. Fans of TXT, ENHYPEN and LE SSERAFIM usually already follow those artist communities there, and that is where the festival's notices appear.
 
-Two-day events of this type normally sell tickets for each day separately. Each day's bill can differ, so fans with one favourite group usually choose the day that group plays. No prices appear in this guide. The official ticketing page shows the current categories and costs.
+Two-day events of this type normally sell tickets for each day separately. Each day's bill can differ, so fans with one favourite group usually choose the day that group plays. The official ticketing page shows the current categories and costs.
 
 ## Getting to New Delhi and around it
 

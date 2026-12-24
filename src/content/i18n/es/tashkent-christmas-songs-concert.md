@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-christmas-songs-concert
-srcHash: '840dd9bfdc66'
+srcHash: '6771d7b80bb1'
 title: 'Concierto de Canciones de Navidad en Taskent: fecha, entradas y sede'
 description: El Concierto de Canciones de Navidad de Taskent es el 25 de diciembre de 2026 en el Palacio de Conciertos Turkistán. Las entradas se venden en la propia sala y a través de vendedores locales.
 quickAnswer: El Concierto de Canciones de Navidad de Taskent es el 25 de diciembre de 2026 en el Palacio de Conciertos Turkistán, y sus entradas se venden en la propia sala y a través de vendedores locales. Se trata de un programa musical de temática navideña en pleno centro de Taskent. Al llegar, el público suele dejar el abrigo en el guardarropa, y lo habitual es pagar en som uzbeko con tarjeta local o mediante una aplicación.
@@ -42,7 +42,7 @@ Los conciertos de Taskent tienen sus propias costumbres, heredadas en su mayorí
 - **El pago.** Los precios están en som uzbeko. Las tarjetas locales Uzcard y Humo, así como las aplicaciones Payme y Click, se aceptan en todas partes. Las Visa y Mastercard extranjeras no siempre funcionan, por lo que muchos visitantes llevan algo de efectivo en som.
 - **Las flores.** Es habitual que el público lleve ramos para entregárselos a los intérpretes al final. Cerca de las salas de conciertos de la ciudad abundan los quioscos que venden rosas sueltas.
 
-Los precios de las entradas figuran en la kassa y en la página del vendedor; aquí no se indica ninguna cifra.
+Los precios de las entradas figuran en la kassa y en la página del vendedor.
 
 ## La Navidad en una ciudad de Año Nuevo
 

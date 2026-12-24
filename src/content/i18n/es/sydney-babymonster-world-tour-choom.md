@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-babymonster-world-tour-choom
-srcHash: '935ffbc2d8e3'
+srcHash: 'd856c2b95b37'
 title: 'BABYMONSTER World Tour: CHOOM en Sídney: fechas, entradas y recinto'
 description: 'La gira BABYMONSTER World Tour: CHOOM llega al Afterpay Arena de Sídney el domingo 13 de diciembre de 2026. Será dos noches después de su debut australiano, el viernes 11 de diciembre en el Rod Laver Arena de Melbourne.'
 quickAnswer: 'La gira BABYMONSTER World Tour: CHOOM pasará por el Afterpay Arena de Sídney el domingo 13 de diciembre de 2026, dos noches después de estrenarse en Australia con el concierto del viernes 11 de diciembre en el Rod Laver Arena de Melbourne. Los planos de asientos, los enlaces de venta y las normas de acceso se publican en los canales oficiales de la gira y en la web de su ticketera asociada. En esta guía encontrará información sobre el recinto y el viaje entre ambas ciudades, además de una idea de cómo suelen vivirse en Australia las noches de K-pop en grandes pabellones.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hay alguna otra fecha en Australia?
     a: Sí. Dos días antes del concierto de Sídney, el viernes 11 de diciembre de 2026, la gira pasará por el Rod Laver Arena de Melbourne.
   - q: ¿Dónde se publican las entradas y los planos de asientos?
-    a: En la página oficial de venta de entradas de la gira encontrará los enlaces de compra, el plano de asientos y las normas de acceso. Las normas generales del recinto, como las relativas a bolsos o a accesibilidad, figuran en la web del Afterpay Arena. En esta guía no se indican ni precios ni horarios de actuación.
+    a: En la página oficial de venta de entradas de la gira encontrará los enlaces de compra, el plano de asientos y las normas de acceso. Las normas generales del recinto, como las relativas a bolsos o a accesibilidad, figuran en la web del Afterpay Arena.
   - q: ¿Cómo se llega al pabellón?
     a: La mayoría de los seguidores utiliza el transporte público de Sídney, en el que se valida al entrar y al salir con la tarjeta Opal, con una tarjeta bancaria sin contacto o con el móvil. Al terminar el concierto, cuente con hacer cola en la estación.
   - q: ¿Los seguidores llevan bastones luminosos y regalos?

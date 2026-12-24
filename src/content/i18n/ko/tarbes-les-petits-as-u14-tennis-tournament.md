@@ -1,10 +1,10 @@
 ---
 lang: ko
 slug: tarbes-les-petits-as-u14-tennis-tournament
-srcHash: 'b112d60219bf'
+srcHash: '9fa558ce8976'
 title: '레 프티 자(14세 이하 테니스 대회): 일정, 티켓, 경기장 안내 (타르브)'
 description: 타르브의 14세 이하 테니스 대회 레 프티 자(Les Petits As)의 2027년 일정은 1월 21~31일이며, 장소는 타르브 전시장(Parc des Expositions de Tarbes)입니다.
-quickAnswer: 타르브의 14세 이하 테니스 대회 레 프티 자(Les Petits As)의 2027년 일정은 1월 21~31일이며, 장소는 타르브 전시장(Parc des Expositions de Tarbes)입니다. 1월 21일 국내 예선으로 일정이 시작되고, 본선 결승 일정은 1월 31일입니다. 경기 순서와 티켓 정보는 주최 측 웹사이트에 나와 있으며, 이 글에서는 가격을 다루지 않습니다.
+quickAnswer: 타르브의 14세 이하 테니스 대회 레 프티 자(Les Petits As)의 2027년 일정은 1월 21~31일이며, 장소는 타르브 전시장(Parc des Expositions de Tarbes)입니다. 1월 21일 국내 예선으로 일정이 시작되고, 본선 결승 일정은 1월 31일입니다. 경기 순서와 티켓 정보는 주최 측 웹사이트에 나와 있습니다.
 faq:
   - q: 레 프티 자 2027의 일정은 어떻게 되나요?
     a: 제45회 대회의 일정은 2027년 1월 21~31일입니다. 1월 21일 국내 예선으로 시작되며, 본선 결승 일정은 1월 31일입니다.

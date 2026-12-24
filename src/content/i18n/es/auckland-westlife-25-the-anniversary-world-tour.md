@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-westlife-25-the-anniversary-world-tour
-srcHash: '15865bbf28d9'
+srcHash: '7bfd1f216800'
 title: 'Westlife 25: The Anniversary World Tour en Auckland: fechas, entradas y recinto'
 description: 'En noviembre de 2026, Westlife 25: The Anniversary World Tour llega al Spark Arena de Auckland. Las entradas se venden por los canales oficiales de la gira y del recinto.'
 quickAnswer: 'En noviembre de 2026, Westlife 25: The Anniversary World Tour llega al Spark Arena de Auckland. Las entradas se venden por los canales oficiales de la gira y del recinto. El pabellón está en Quay Park, en el extremo oriental del centro, a pocos minutos a pie de Britomart, el gran nudo de trenes y transbordadores. Por eso la mayoría de los seguidores prescinde del coche.'
@@ -48,7 +48,7 @@ Al acabar la noche salen miles de personas a la vez. El tramo más concurrido es
 
 La fecha de Auckland es en noviembre de 2026. En la web oficial de la gira figura el itinerario mundial completo con los enlaces de venta, y la página de eventos del propio Spark Arena recoge el concierto de Auckland.
 
-En el pabellón, las categorías de entrada suelen dividirse entre la pista, de pie o con asientos, y las gradas. Aquí no se indican precios: las cifras vigentes aparecen en la página oficial de venta en el momento de la compra.
+En el pabellón, las categorías de entrada suelen dividirse entre la pista, de pie o con asientos, y las gradas.
 
 Quienes llegan en avión suelen comprar únicamente a través de los vendedores oficiales. La reventa de entradas para conciertos pop en pabellones de Nueva Zelanda atrae estafas, y el socio de venta del recinto es el único canal que el pabellón reconoce en la puerta.
 

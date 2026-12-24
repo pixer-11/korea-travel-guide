@@ -103,7 +103,7 @@ Expect the menu in Russian, and sometimes in Kazakh too. Don't count on an Engli
 - **Tip:** many Kazakh restaurants add a service charge to the bill automatically. Read the bill before you leave anything extra.
 - **Book:** on weekend evenings, ask your hotel reception to call ahead, especially for a group.
 
-Menu prices aren't listed here. They're printed on the menu at the table.
+Prices are printed on the menu at the table.
 
 ## Getting there and the city around it
 

@@ -28,7 +28,7 @@ gallery: []
 tags:
   - lima
   - event
-quickAnswer: Hellripper Lima is a one-night show by the Scottish extreme metal act Hellripper, dated Thursday, January 21, 2027, at Vichama Conciertos in Lima, Peru. Tickets and door times come from the promoter's own announcements, and no prices are given here. Most fans going across the city use a ride-hailing app at night, because Lima's traffic is slow and the show falls in the city's warm, dry summer.
+quickAnswer: Hellripper Lima is a one-night show by the Scottish extreme metal act Hellripper, dated Thursday, January 21, 2027, at Vichama Conciertos in Lima, Peru. The promoter announces ticket details and door times. Most fans going across the city use a ride-hailing app at night, because Lima's traffic is slow and the show falls in the city's warm, dry summer.
 faq:
   - q: When and where is Hellripper's Lima show?
     a: The date is Thursday, January 21, 2027, and the venue is Vichama Conciertos in Lima, Peru.
@@ -39,7 +39,7 @@ faq:
   - q: What is the weather like in Lima in January?
     a: January is summer on the Peruvian coast. It's warm and humid with almost no rain, and the evenings are mild. Indoors, a packed show gets hot quickly.
   - q: Who are the opening acts and what time do doors open?
-    a: Support acts and door times are not listed here. That information comes from the show's promoter and Vichama Conciertos. Lima metal bills often include local bands before the headliner.
+    a: The show's promoter and Vichama Conciertos announce the support acts and door times. Lima metal bills often include local bands before the headliner.
 aiGenerated: true
 draft: false
 ---
@@ -64,7 +64,7 @@ If you only know one record, the choruses from *The Affair of the Poisons* tend 
 
 Here are the facts in one place. The date is Thursday, January 21, 2027, a weeknight show in the middle of Lima's summer. The venue is Vichama Conciertos, a concert space in Lima. The performer is Hellripper, the headline act.
 
-The promoter's announcements and the venue's own channels carry the ticket links, door times and any support acts. No opening bands or set times are listed here. Lima metal bills often put local bands before the headliner, but who opens on this night is not covered here.
+The promoter's announcements and the venue's own channels carry the ticket links, door times and any support acts. Lima metal bills often put local bands before the headliner.
 
 ## Speed metal in a Lima January
 
@@ -104,6 +104,6 @@ Food is the other reason to stretch the trip. Before a show, ceviche at lunch is
 
 ## Where the details live
 
-Ticket links, door times and support acts all come from the show's promoter and from Vichama Conciertos. Prices are not listed on this page.
+Ticket links, door times and support acts all come from the show's promoter and from Vichama Conciertos.
 
 Those official sources are where the exact door time and any age restriction appear. Everything above about getting around, the weather and how the door works holds for this show whatever the final running order turns out to be.

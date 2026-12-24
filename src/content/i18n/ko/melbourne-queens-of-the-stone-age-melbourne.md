@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: melbourne-queens-of-the-stone-age-melbourne
-srcHash: '6e287283eb10'
+srcHash: '220b2081d2dc'
 title: '퀸스 오브 더 스톤 에이지 멜버른 공연: 일정, 티켓, 공연장 안내 (멜버른)'
 description: 퀸스 오브 더 스톤 에이지(Queens of the Stone Age) 멜버른 공연 일정은 2026년 12월 13일 일요일이고, 장소는 멜버른 파크(Melbourne Park)의 로드 레이버 아레나(Rod Laver Arena)입니다. 멜버른 파크는 시내 중심부(CBD)에서 동쪽으로 조금만 걸으면 닿는 테니스·공연 지구입니다.
 quickAnswer: 퀸스 오브 더 스톤 에이지(Queens of the Stone Age) 멜버른 공연 일정은 2026년 12월 13일 일요일이고, 장소는 멜버른 파크(Melbourne Park)의 로드 레이버 아레나(Rod Laver Arena)입니다. 멜버른 파크는 시내 중심부(CBD)에서 동쪽으로 조금만 걸으면 닿는 테니스·공연 지구입니다. 티켓은 아레나가 공식 인정한 판매처에서 판매합니다. 관객은 대부분 올림픽 불러바드(Olympic Boulevard)를 지나는 트램을 타거나, 플린더스 스트리트(Flinders Street)에서 비라룽 마(Birrarung Marr) 공원을 가로질러 걸어서 옵니다.
@@ -32,7 +32,7 @@ faq:
 
 쌓아 온 디스코그래피도 탄탄합니다. 2000년 작 *Rated R*에서는 "Feel Good Hit of the Summer"가 나왔고, 2002년 작 *Songs for the Deaf*에는 "No One Knows"와 "Go With the Flow"가 실렸습니다. 2013년 작 *...Like Clockwork*에서는 한층 어둡고 느린 면모를 드러냈고, 2017년 작 *Villains*에서는 스윙과 그루브 쪽으로 무게를 옮겼습니다.
 
-"No One Knows", "Little Sister", "Make It Wit Chu" 같은 곡은 오래전부터 라이브 무대의 단골 레퍼토리였습니다. 다만 이 글에서는 이번 공연의 세트리스트를 다루지 않으므로, 이 곡들은 확정된 목록이 아니라 지금까지의 기록으로 보시기 바랍니다. 곡 사이사이 무심한 말투로 관객에게 말을 건네는 옴 특유의 무대 매너도 팬들이 다시 공연장을 찾는 이유 중 하나입니다.
+"No One Knows", "Little Sister", "Make It Wit Chu" 같은 곡은 오래전부터 라이브 무대의 단골 레퍼토리였습니다. 곡 사이사이 무심한 말투로 관객에게 말을 건네는 옴 특유의 무대 매너도 팬들이 다시 공연장을 찾는 이유 중 하나입니다.
 
 ## 플로어냐 좌석이냐, 어디서 볼 것인가
 

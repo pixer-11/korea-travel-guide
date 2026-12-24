@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-cairo-steps-and-basem-darwisch-concert
-srcHash: 'a350d93f3985'
+srcHash: '0793bbaa5f0d'
 title: 'Concierto de Cairo Steps y Basem Darwisch: fecha, entradas y recinto (El Cairo)'
 description: El concierto de Cairo Steps y Basem Darwisch está programado para el 17 de diciembre de 2026 en la Ópera de El Cairo, en la isla de Gezira. Las entradas para los conciertos de la Ópera se venden en su propia taquilla y en su sitio web.
 quickAnswer: El concierto de Cairo Steps y Basem Darwisch está programado para el 17 de diciembre de 2026 en la Ópera de El Cairo, situada en la isla de Gezira. La propia Ópera vende las entradas de sus conciertos en su taquilla y en su sitio web. Al recinto se llega en metro hasta la estación de Opera (línea 2). Antes de elegir qué ponerse conviene saber que en esta casa se suele vestir con cierta formalidad.
@@ -26,7 +26,7 @@ El recinto, rodeado de muros, reúne cúpulas, arcos y paseos bordeados de palme
 
 Lo esencial cabe en pocas líneas. El concierto está programado para el **17 de diciembre de 2026** en la **Ópera de El Cairo**, en Gezira (El Cairo).
 
-En un mismo recinto, la Ópera gestiona varios espacios escénicos. Su programación indica la sala y la hora de inicio de cada actuación, y su taquilla se encarga de la venta de entradas para los conciertos propios de la casa. Aquí no figuran precios ni horarios. Esa información está en la programación y en la taquilla de la Ópera.
+En un mismo recinto, la Ópera gestiona varios espacios escénicos. Su programación indica la sala y la hora de inicio de cada actuación, y su taquilla se encarga de la venta de entradas para los conciertos propios de la casa. Los precios y horarios se podían consultar en la programación y en la taquilla de la Ópera.
 
 ## El oud como protagonista: así suena Cairo Steps
 

@@ -77,4 +77,4 @@ What participants usually do:
 - Stay for the ceremony around the finish. Because of the anniversary, the morning is commemorative as well as competitive, and a quiet, respectful tone near any memorial moment is normal.
 - Warm up afterwards at the tea gardens and cafés along the Kartal seafront, where *çay* comes in the small tulip glass.
 
-Cards are widely accepted in Kartal's cafés. Small vendors on the shore often prefer cash or a quick card tap. Prices for entry categories are on the PassTiming event page, not printed here.
+Cards are widely accepted in Kartal's cafés. Small vendors on the shore often prefer cash or a quick card tap. Entry fees for each category are on the PassTiming event page.

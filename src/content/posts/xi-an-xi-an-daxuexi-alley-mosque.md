@@ -28,7 +28,7 @@ place:
 tags:
   - "xi'an"
   - "old quarter"
-quickAnswer: "Xi'an Daxuexi Alley Mosque sits at 94 Daxuexi Xiang in the Muslim Quarter, a short walk west of the Drum Tower off West Street (Xi Dajie). It is a working mosque built in Chinese courtyard style, and it sees far fewer visitors than the Great Mosque on Huajue Lane. Plan on 30 to 45 minutes, dress modestly, and check opening times locally before you go, because none are published here."
+quickAnswer: Xi'an Daxuexi Alley Mosque sits at 94 Daxuexi Xiang in the Muslim Quarter, a short walk west of the Drum Tower off West Street (Xi Dajie). It is a working mosque built in Chinese courtyard style, and it sees far fewer visitors than the Great Mosque on Huajue Lane. Plan on 30 to 45 minutes, dress modestly, and check opening times locally before you go.
 faq:
   - q: "Where exactly is Xi'an Daxuexi Alley Mosque?"
     a: "At 94 Da Xue Xi Xiang in Lianhu District, a narrow lane running north off West Street (Xi Dajie), just west of the Drum Tower in the Muslim Quarter."

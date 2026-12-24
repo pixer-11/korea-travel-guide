@@ -47,7 +47,7 @@ The gap is the story here. BIGBANG's 20th anniversary world tour is their first 
 
 The group debuted under YG Entertainment in 2006. Since T.O.P left in 2023, the active line-up has been G-Dragon, Taeyang and Daesung. For many fans in the UK this is the first time they can see them in their own country rather than in Seoul or on a European arena date.
 
-The back catalogue built up over those twenty years is why a crowd this size turns out. "Haru Haru", "Lies", "Fantastic Baby" and "Bang Bang Bang" are the songs most people outside K-pop circles recognise. No setlist is given here, so treat those as the group's best-known songs rather than a promise of the night's running order.
+The back catalogue built up over those twenty years is why a crowd this size turns out. "Haru Haru", "Lies", "Fantastic Baby" and "Bang Bang Bang" are the songs most people outside K-pop circles recognise.
 
 ## The stadium on the High Road
 

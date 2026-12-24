@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kuala-lumpur-boynextdoor-knock-on-vol-2
-srcHash: '4c2c01841891'
+srcHash: '31081da694ae'
 title: 'BOYNEXTDOOR KNOCK ON Vol.2 en Kuala Lumpur: fechas, entradas y recinto'
 description: La cita de BOYNEXTDOOR KNOCK ON Vol.2 en Kuala Lumpur es el 26 de diciembre de 2026 en el Unifi Arena de Bukit Jalil. Este pabellón cubierto forma parte del Complejo Deportivo Nacional, al sur del centro de la ciudad.
-quickAnswer: La cita de BOYNEXTDOOR KNOCK ON Vol.2 en Kuala Lumpur es el 26 de diciembre de 2026 en el Unifi Arena de Bukit Jalil. Este pabellón cubierto se encuentra dentro del Complejo Deportivo Nacional, al sur del centro de la ciudad. Lo habitual es llegar en la línea Sri Petaling del LRT hasta la estación de Bukit Jalil y cruzar después a pie el recinto deportivo. Las categorías de entradas y la distribución de asientos dependen del promotor del espectáculo, y aquí no figura ningún precio.
+quickAnswer: La cita de BOYNEXTDOOR KNOCK ON Vol.2 en Kuala Lumpur es el 26 de diciembre de 2026 en el Unifi Arena de Bukit Jalil. Este pabellón cubierto se encuentra dentro del Complejo Deportivo Nacional, al sur del centro de la ciudad. Lo habitual es llegar en la línea Sri Petaling del LRT hasta la estación de Bukit Jalil y cruzar después a pie el recinto deportivo. Las categorías de entradas y la distribución de asientos dependen del promotor del espectáculo.
 faq:
   - q: ¿Cuándo y dónde es el BOYNEXTDOOR KNOCK ON Vol.2 de Kuala Lumpur?
     a: Es el sábado 26 de diciembre de 2026, en el Unifi Arena del Complejo Deportivo Nacional de Bukit Jalil, al sur del centro de Kuala Lumpur. Muchos vecinos siguen llamando al recinto por su antiguo nombre, Axiata Arena.
@@ -42,7 +42,7 @@ El billete de tren se paga en los tornos con la tarjeta Touch 'n Go o con una ta
 
 ## Entradas, categorías y plano de asientos
 
-Las categorías y el plano de asientos corresponden al promotor del espectáculo y a su socio de venta de entradas. Esta guía no incluye precios. Cualquier cifra que circule por ahí sin fuente es una mera suposición.
+Las categorías y el plano de asientos corresponden al promotor del espectáculo y a su socio de venta de entradas. Cualquier cifra que circule por ahí sin fuente es una mera suposición.
 
 En conciertos con asientos como este, el pabellón suele distribuirse así:
 

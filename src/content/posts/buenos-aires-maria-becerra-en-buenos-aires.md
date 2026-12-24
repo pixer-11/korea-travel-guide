@@ -53,7 +53,7 @@ There are two nights in this run, both at the same arena. The dates are February
 
 February 7 is the second night, added on top of the original show. If you are travelling in for the concert, check the official ticket links to see which date still has seats to sell.
 
-Movistar Arena's own website keeps its event calendar, with the shows it hosts and the ticket links for each one. Seat maps and prices sit there too, so no figure appears in this guide.
+Movistar Arena's own website keeps its event calendar, with the shows it hosts and the ticket links for each one. Seat maps and prices are listed there too.
 
 ## The girl from Quilmes
 

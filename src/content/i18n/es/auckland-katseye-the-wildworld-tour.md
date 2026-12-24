@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-katseye-the-wildworld-tour
-srcHash: 'c1f0adc283f2'
+srcHash: 'a33b7e7cfb76'
 title: 'KATSEYE: The Wildworld Tour en Auckland: fechas, entradas y recinto'
 description: The Wildworld Tour de KATSEYE tiene dos fechas en Auckland, el 5 y el 6 de marzo de 2027. Ambos conciertos son en el Spark Arena de Mahuhu Crescent, a poca distancia a pie al este de Britomart.
 quickAnswer: 'The Wildworld Tour de KATSEYE tiene dos fechas en Auckland: el 5 y el 6 de marzo de 2027. Los dos conciertos son en el Spark Arena, situado en Mahuhu Crescent, a un corto paseo al este de Britomart. La promotora es Live Nation New Zealand, y tanto la venta de entradas como los horarios se gestionan a través de ticketmaster.co.nz.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo son los conciertos de KATSEYE en Auckland?
     a: Las fechas de Auckland son el 5 y el 6 de marzo de 2027. Ambos conciertos forman parte de The Wildworld Tour y son en el Spark Arena.
   - q: ¿Dónde se venden las entradas?
-    a: La página oficial de venta es ticketmaster.co.nz, y Live Nation New Zealand actúa como promotora. Como Ticketmaster publica los precios, las zonas de asientos y los horarios de cada noche, aquí no se ofrecen cifras.
+    a: La página oficial de venta es ticketmaster.co.nz, y Live Nation New Zealand actúa como promotora. Ticketmaster publica los precios, las zonas de asientos y los horarios de cada noche.
   - q: ¿Cómo se llega al Spark Arena?
     a: La mayoría del público va en transporte público. Britomart, el principal nudo de trenes, autobuses y ferris, queda a unos 10 minutos a pie hacia el oeste por Quay Street y Beach Road. En las noches de concierto, los aparcamientos de los alrededores de Quay Park se llenan enseguida.
   - q: ¿La pista es de pie o con asientos?
@@ -22,7 +22,7 @@ faq:
 
 Las fechas de KATSEYE en Auckland son el 5 y el 6 de marzo de 2027. En ambas noches el grupo encabeza el cartel con un concierto completo en el Spark Arena. Es su primera parada en Nueva Zelanda dentro de The Wildworld Tour, y la promotora es Live Nation New Zealand.
 
-KATSEYE nació de un concurso de telerrealidad de HYBE y Geffen, cuyo proceso siguió a sus integrantes en un documental de Netflix. El grupo canta en inglés, pero su formación y sus coreografías siguen el modelo del K-pop. Sus seguidores lo conocen por «Touch» y «Gnarly», dos temas en los que el baile pesa tanto como la voz. Esta guía no recoge ni el repertorio ni el telonero.
+KATSEYE nació de un concurso de telerrealidad de HYBE y Geffen, cuyo proceso siguió a sus integrantes en un documental de Netflix. El grupo canta en inglés, pero su formación y sus coreografías siguen el modelo del K-pop. Sus seguidores lo conocen por «Touch» y «Gnarly», dos temas en los que el baile pesa tanto como la voz.
 
 ## Entradas: dónde se venden
 

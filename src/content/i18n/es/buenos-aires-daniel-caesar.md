@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-daniel-caesar
-srcHash: '125daf10bb90'
+srcHash: '31716cc4abca'
 title: 'Daniel Caesar en Buenos Aires: fecha, entradas y recinto'
 description: El 5 de diciembre de 2026 es la fecha de Daniel Caesar en el Estadio Obras Sanitarias de Buenos Aires, sobre la avenida del Libertador, en el barrio ribereño de Núñez.
 quickAnswer: El 5 de diciembre de 2026 es la fecha de Daniel Caesar en el Estadio Obras Sanitarias de Buenos Aires, sobre la avenida del Libertador, en el barrio ribereño de Núñez. Se trata de un estadio cubierto, conocido en la ciudad como «el Templo del Rock» y mucho más pequeño que los grandes estadios de los alrededores. Para llegar, el público suele tomar el Tren Mitre hasta la estación Núñez o algún colectivo que circule por Libertador.
@@ -34,7 +34,7 @@ En sus discos posteriores fue más allá:
 - ***NEVER ENOUGH*** (2023): incluye «Always» y «Let Me Go».
 - **Colaboraciones**: con «Peaches», junto a Justin Bieber y Giveon, llegó a un público pop mucho más amplio.
 
-Aquí no se detalla el repertorio. Cabe esperar un concierto con aires de góspel, centrado en su voz y en una guitarra más que en una gran puesta en escena bailable.
+Cabe esperar un concierto con aires de góspel, centrado en su voz y en una guitarra más que en una gran puesta en escena bailable.
 
 ## Dentro del Templo del Rock
 

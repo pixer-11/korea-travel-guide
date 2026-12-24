@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adana-adana-half-marathon-17-adana-yar-maratonu
-srcHash: '32fbab879bde'
+srcHash: '1f4c9307f2e4'
 title: 'Media Maratón de Adana (17. Adana Yarı Maratonu): fechas, inscripciones y sede (Adana)'
 description: La Media Maratón de Adana (17. Adana Yarı Maratonu) es el 10 de enero de 2027 en Adana (Turquía), sobre la distancia oficial de 21.1 km en ruta.
 quickAnswer: La Media Maratón de Adana (17. Adana Yarı Maratonu) es el 10 de enero de 2027 en Adana (Turquía), sobre la distancia oficial de 21.1 km en ruta. Forma parte del circuito invernal de carreras en ruta de Turquía, y su gran atractivo es correr una mañana templada de enero en una ciudad donde el calor del verano impide competir. La zona de salida, el mapa del recorrido y las condiciones de inscripción figuran en la página oficial que publica la organización.
@@ -34,7 +34,7 @@ Estos son los datos básicos disponibles:
 - **Edición:** la decimoséptima
 - **Lugar en el calendario:** forma parte de la temporada invernal de carreras en ruta de Turquía
 
-La zona de salida, el recorrido, las categorías y las cuotas de inscripción figuran en la página oficial que publica la organización. Esta guía no incluye precios ni horarios de salida.
+La zona de salida, el recorrido, las categorías y las cuotas de inscripción figuran en la página oficial que publica la organización.
 
 ## Por qué Adana corre en enero
 
@@ -46,7 +46,7 @@ En el invierno mediterráneo puede llover, aunque rara vez durante todo el día.
 
 ## Recorrido, zona de salida e inscripciones
 
-Esta guía no indica la línea de salida ni el trazado. El mapa del recorrido, la ubicación de la salida y la meta y la información sobre la inscripción aparecen en la página oficial de la organización.
+El mapa del recorrido, la ubicación de la salida y la meta y la información sobre la inscripción aparecen en la página oficial de la organización.
 
 Lo que sí puede decirse de Adana en general es que es llana. El centro se extiende por terrenos bajos a ambas orillas del Seyhan, por lo que sus carreras en ruta suelen favorecer a quien busca una buena marca. Los paseos ribereños, el Puente de Piedra (Taşköprü) y la Mezquita Central Sabancı son las referencias que usan casi todos los corredores para orientarse.
 

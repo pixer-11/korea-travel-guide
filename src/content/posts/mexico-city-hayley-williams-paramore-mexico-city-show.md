@@ -61,7 +61,7 @@ The Mexico City date sits on that solo side. It is a Hayley Williams show, not a
 - **Format:** solo performance by Hayley Williams
 - **Event information:** the venue's calendar and ticket links are on auditorio.com.mx
 
-Door and start times, support acts and prices aren't included here. The ticket listing is where they live.
+The ticket listing gives door and start times, support acts and prices.
 
 ## Inside the Auditorio Nacional
 

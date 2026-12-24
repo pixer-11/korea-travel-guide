@@ -32,18 +32,18 @@ place:
 tags:
   - "mong kok"
   - "bookshop"
-quickAnswer: "一拳書館 Book Punch is an independent upstairs bookshop on the 3rd floor of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in the Tong Mi corner of Mong Kok, Kowloon. It's a short walk from Prince Edward MTR station. Hours aren't published here, so check them before you go. Pair it with a walk along Tai Nan Street toward Sham Shui Po."
+quickAnswer: 一拳書館 Book Punch is an independent upstairs bookshop on the 3rd floor of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in the Tong Mi corner of Mong Kok, Kowloon. It's a short walk from Prince Edward MTR station. Check the opening hours before you go. Pair it with a walk along Tai Nan Street toward Sham Shui Po.
 faq:
-  - q: "Where exactly is Book Punch in Mong Kok?"
-    a: "It's on the 3rd floor (3/F) of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in the Tong Mi area where Mong Kok runs into Tai Kok Tsui. Look for 一拳書館 on the lobby directory."
-  - q: "Which MTR station is closest?"
-    a: "Prince Edward station (Tsuen Wan and Kwun Tong lines) is the usual approach, about 10–15 minutes' walk west. Olympic station on the Tung Chung line is a similar walk from the south-west."
-  - q: "What are the opening hours?"
-    a: "This guide doesn't list opening hours. Upstairs independent bookshops can keep irregular schedules, so check the shop's Google listing or social pages on the day you plan to go."
-  - q: "How long should I spend there?"
-    a: "Around 30–60 minutes for a browse. It works best as one stop on a half-day walk with the Flower Market, the Bird Garden and Tai Nan Street toward Sham Shui Po."
-  - q: "What else is nearby?"
-    a: "The leather craft shops and cafés along Tai Nan Street, Yuen Po Street Bird Garden, the Flower Market Road stalls, and the fabric streets and Apliu Street market in Sham Shui Po."
+  - q: Where exactly is Book Punch in Mong Kok?
+    a: It's on the 3rd floor (3/F) of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in the Tong Mi area where Mong Kok runs into Tai Kok Tsui. Look for 一拳書館 on the lobby directory.
+  - q: Which MTR station is closest?
+    a: Prince Edward station (Tsuen Wan and Kwun Tong lines) is the usual approach, about 10–15 minutes' walk west. Olympic station on the Tung Chung line is a similar walk from the south-west.
+  - q: What are the opening hours?
+    a: Upstairs independent bookshops can keep irregular schedules, so check the shop's Google listing or social pages on the day you plan to go.
+  - q: How long should I spend there?
+    a: Around 30–60 minutes for a browse. It works best as one stop on a half-day walk with the Flower Market, the Bird Garden and Tai Nan Street toward Sham Shui Po.
+  - q: What else is nearby?
+    a: The leather craft shops and cafés along Tai Nan Street, Yuen Po Street Bird Garden, the Flower Market Road stalls, and the fabric streets and Apliu Street market in Sham Shui Po.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
@@ -90,7 +90,7 @@ A small upstairs bookshop behaves more like someone's front room than a chain st
 
 On payment, Hong Kong runs on the Octopus card, cash and, more and more, mobile wallets. What a small independent shop takes is its own decision, so carry some cash as a fallback and ask at the counter. Tipping isn't expected in Hong Kong shops.
 
-The hours of upstairs bookshops can be irregular, and no schedule is listed here. Check the shop's own social pages or Google listing the same day, because the climb up three floors feels long when the door at the top is shut.
+The hours of upstairs bookshops can be irregular. Check the shop's own social pages or Google listing the same day, because the climb up three floors feels long when the door at the top is shut.
 
 ## Pairing it with the street below
 

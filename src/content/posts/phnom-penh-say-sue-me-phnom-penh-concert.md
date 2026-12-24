@@ -32,7 +32,7 @@ faq:
   - q: When and where is the Say Sue Me Phnom Penh concert?
     a: Say Sue Me plays Wayfarer State motodop in Phnom Penh, Cambodia, on December 12, 2026.
   - q: Where are tickets for the show sold?
-    a: For independent gigs of this size in Phnom Penh, the venue and promoter usually handle ticketing and door details through their own social media pages. Some local shows also sell at the door. No price is given here, so look for it on those pages.
+    a: For independent gigs of this size in Phnom Penh, the venue and promoter usually handle ticketing and door details through their own social media pages. Some local shows also sell at the door. Ticket prices are usually posted on those social media pages.
   - q: How do people usually get to the venue?
     a: Most people use Grab or PassApp to book a car, rickshaw or motorbike, or ride their own scooter. Tuk-tuks (remorks) are common as well. For the ride home, people usually book through the apps from the venue door.
   - q: What is the weather like in Phnom Penh in December?
@@ -71,7 +71,7 @@ The essentials are short:
 - **Venue:** Wayfarer State motodop
 - **Act:** Say Sue Me, South Korean indie rock
 
-This guide doesn't guess at door times, support acts or ticket prices. For independent gigs of this size in Phnom Penh, the venue and the promoter usually handle tickets and door details through their own social media pages. Some local shows also sell at the door.
+For independent gigs of this size in Phnom Penh, the venue and the promoter usually handle tickets and door details through their own social media pages. Some local shows also sell at the door.
 
 ## The "motodop" in the venue's name
 

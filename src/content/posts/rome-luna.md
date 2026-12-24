@@ -104,7 +104,7 @@ Given the pedigree of the team, expect a proper espresso program: quality beans 
 
 The space-themed menu naming is a playful touch that's become part of the shop's identity and social media presence since opening.
 
-Because Luna is a recent opening, exact dishes, prices, and the full menu lineup weren't confirmed at the time of writing, treat any specifics you see online as a snapshot rather than a guarantee, and check the current menu and hours directly (via their social channels or Google listing) before making it the centerpiece of a morning.
+Luna opened recently, so treat any dishes and prices you see online as a snapshot rather than a guarantee. Check the current menu and hours on Luna's social channels or Google listing before making it the centerpiece of a morning.
 
 ## When to go
 

@@ -59,7 +59,7 @@ Turkcell Sahnesi is a proper raked theatre auditorium, not a standing-room club.
 
 A tribute show sits somewhere between a concert and a stage revue. The cast of 12 performs songs and dance routines from across the genre. The draw is the choreography: a dozen bodies hitting the same angle on the same beat, the format K-pop fans spend hours learning from practice videos.
 
-The exact setlist is not published here, and neither is the running time. The production describes itself as international, so expect a touring show built to travel, not something made only for Istanbul.
+The production describes itself as international, so expect a touring show built to travel, not something made only for Istanbul.
 
 Who goes? Tribute shows like this usually pull in a mix of people:
 

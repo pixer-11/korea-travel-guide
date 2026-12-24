@@ -42,7 +42,7 @@ faq:
   - q: When is it closed?
     a: The sign on the wall says it closes on the full moon day and the first day of every lunar month, the 15th and the 1st on the lunar calendar. Those dates move on the regular calendar.
   - q: What are the opening hours?
-    a: We could not confirm them from an official source, and online listings disagree on the details. Check a map app on the day.
+    a: Online listings give different opening hours. Check a map app on the day.
   - q: What is the seating like?
     a: Steel tables and low plastic stools under a tarp beside the cooking station. It is street-side eating, so expect heat and bustle.
 aiGenerated: true
@@ -72,7 +72,7 @@ The easiest way is a Grab car or bike to the address. Look for the orange wall s
 
 Check the lunar calendar. The sign on the wall says the stall closes on the full moon day (rằm) and the first day (mùng 1) of every lunar month.
 
-We could not confirm opening hours from an official source, so look them up in a map app on the day you plan to go.
+Check the opening hours in a map app on the day you plan to go.
 
 This is street seating, so dress for the heat.
 

@@ -17,7 +17,7 @@ faq:
   - q: Do I need a reservation at Trü?
     a: Booking is strongly advised. It is one of 2026's most talked-about Barcelona openings, so reserve through whichever channel the restaurant lists and confirm the day before.
   - q: What are Trü's opening hours?
-    a: This guide doesn't list opening hours, and new restaurants often change theirs in the first months. Confirm them on the restaurant's own channels before you visit.
+    a: New restaurants often change their opening hours in the first few months. Confirm them on the restaurant's own channels before you visit.
   - q: How is Trü different from Aürt?
     a: Aürt is Martínez's starred fine-dining restaurant at the Hilton Diagonal Mar. Trü is the informal version, a more casual meal from the same chef without the format of a long tasting menu.
 aiGenerated: true
@@ -53,11 +53,11 @@ The name follows the habit Martínez already had with Aürt: a short word with a
 
 Barcelona regulars will know the building as Palo Verde, and that is part of the appeal. When a chef with a star moves into a space the neighbourhood already knows, people come back to see what has changed. The menu, the room and the clientele are all being worked out again.
 
-We haven't been able to confirm the details of the new fit-out, so we won't describe it. If you knew the old Palo Verde, the comparison is half the fun of a first visit. Check the restaurant's own channels for the exact address and directions before you set off.
+If you knew the old Palo Verde, the comparison is half the fun of a first visit. Check the restaurant's own channels for the exact address and directions before you set off.
 
 ## What "informal" means on the plate
 
-We won't invent the dishes. The menu has not been published in a form we could verify, and it is likely to change a lot during the first months. New restaurants nearly always cut and rework dishes once real diners arrive.
+The menu is likely to change considerably during the first few months. New restaurants nearly always cut and rework dishes once real diners arrive.
 
 You can still set your expectations. A casual offshoot from a starred chef usually keeps the technique and drops the formality: fewer courses, more choice, and less waiting between plates. Read the current menu online or at the door. Ask your server which dishes are new, because in a restaurant this young that list changes often.
 
@@ -66,7 +66,7 @@ You can still set your expectations. A casual offshoot from a starred chef usual
 Talk about a new opening tends to fill the bookings before most visitors catch up. Plan around that.
 
 - **Book ahead.** Use whichever booking channel the restaurant lists on its official site or social accounts, and confirm the day before.
-- **Confirm the hours yourself.** This guide doesn't list them, and new places often change their days in the first season.
+- **Confirm the hours yourself.** New restaurants often change their opening days during their first season.
 - **Try for a seat at the opening hour.** Rooms are usually easiest to get into before the main service fills up.
 - **Pay by card.** Card and contactless payment are standard in Barcelona restaurants, and nobody will expect cash.
 - **Tip lightly.** Service isn't treated the way it is in the US. People round up or leave a small extra for good service, and that is entirely optional.

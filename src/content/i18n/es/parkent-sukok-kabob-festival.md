@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: parkent-sukok-kabob-festival
-srcHash: '1ec322e3b489'
+srcHash: '6cea9dbd797b'
 title: 'Festival Sukok Kabob: fechas, entradas y recinto (Parkent)'
 description: La edición de 2026 del Festival Sukok Kabob es el 10 de diciembre, en las montañas que dominan Parkent, en la región uzbeka de Taskent.
 quickAnswer: La edición de 2026 del Festival Sukok Kabob es el 10 de diciembre, en las montañas que dominan Parkent, en la región uzbeka de Taskent. Este encuentro invernal en las estribaciones del Tian Shan Occidental gira en torno a la parrilla tradicional del sukok kabob, las hogueras al aire libre y la música en directo. La mayoría de los visitantes sube por carretera desde Taskent para pasar el día, y tanto el acceso como la venta de entradas corren a cargo de la organización del festival.
@@ -28,7 +28,7 @@ En Uzbekistán, el kabob se asa en un *mangal*, una estrecha artesa de carbón s
 
 La fecha de la edición de 2026 es el **10 de diciembre de 2026**. El escenario son las montañas que se alzan sobre Parkent, una ciudad cabeza de distrito situada al pie de la cordillera de Chatkal, a unos 50 km al este del centro de Taskent.
 
-Esta guía no indica la ubicación exacta en la ladera, el precio de las entradas ni el canal de venta. Como el acceso depende de la organización del festival, esa información está en sus manos. Por eso tampoco figura aquí ninguna tarifa.
+La organización del festival gestiona el acceso y dispone de los datos sobre la ubicación exacta en la ladera, el precio de las entradas y el canal de venta.
 
 ## La subida desde Taskent
 

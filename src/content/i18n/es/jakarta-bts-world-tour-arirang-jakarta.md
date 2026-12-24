@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-bts-world-tour-arirang-jakarta
-srcHash: '677c2e215aac'
+srcHash: 'a15358e1535e'
 title: 'BTS World Tour ARIRANG en Yakarta: fechas, entradas y recinto'
 description: Los días 26, 27 y 29 de diciembre de 2026, BTS actúa en el estadio principal Gelora Bung Karno de Yakarta con el ARIRANG World Tour. Es la primera gira como cabezas de cartel desde que sus siete integrantes terminaron el servicio militar.
 quickAnswer: 'El ARIRANG World Tour de BTS tiene tres conciertos en Yakarta: el 26, el 27 y el 29 de diciembre de 2026, en el estadio principal Gelora Bung Karno, en Senayan. El día 28 no hay concierto. Según el horario de la promotora, las tres noches el acceso general abre a las 16:30 y el concierto empieza a las 19:00. Lo más cómodo es ir en el MRT Jakarta hasta Istora Mandiri o Senayan. Las lluvias de la estación húmeda y el tráfico de las fiestas afectan a las tres noches.'
@@ -32,8 +32,8 @@ La información de la gira procede de BigHit Music, el sello del grupo dentro de
 
 Los datos prácticos:
 
-- **Precios:** figuran en la página oficial de venta, por lo que aquí no se publica ninguna cifra.
-- **Horarios:** el horario de la promotora es el mismo los tres días. Los accesos al recinto y la zona de productos oficiales abren a las 11:00, el acceso general a las 16:30 y el concierto empieza a las 19:00, hora de Yakarta. No se indica la duración.
+- **Precios:** figuran en la página oficial de venta.
+- **Horarios:** el horario de la promotora es el mismo los tres días. Los accesos al recinto y la zona de productos oficiales abren a las 11:00, el acceso general a las 16:30 y el concierto empieza a las 19:00, hora de Yakarta.
 - **Reventa:** entre los fans son habituales los avisos sobre entradas falsas que circulan por las redes sociales y los grupos de mensajería. Los promotores indonesios suelen vincular cada entrada al nombre y al documento de identidad del comprador.
 
 ## El recinto: estadio principal Gelora Bung Karno

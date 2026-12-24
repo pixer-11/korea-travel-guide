@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: manila-park-jinyoung-code-concert
-srcHash: '4395f3606400'
+srcHash: '3aab604b1323'
 title: 'Concierto CODE# de Park Jinyoung en Manila: fecha, entradas y recinto'
 description: La fecha anunciada para el concierto CODE# de Park Jinyoung era el sábado 5 de diciembre de 2026, en el EVM Convention Center de Manila. El antiguo integrante de GOT7 actuaba allí como solista.
-quickAnswer: La fecha anunciada para el concierto CODE# de Park Jinyoung era el sábado 5 de diciembre de 2026, en el EVM Convention Center de Manila. El antiguo integrante de GOT7 se presentaba allí como solista. Las categorías de entradas, los planos de asientos y los precios dependían del promotor del concierto, por lo que esta guía no recoge ninguna cifra. Repasa quién es el artista, cómo suele vivirse una noche de concierto de K-pop en Manila y cómo se las arreglaban los fans con el tráfico de un sábado de diciembre en la Gran Manila.
+quickAnswer: La fecha anunciada para el concierto CODE# de Park Jinyoung era el sábado 5 de diciembre de 2026, en el EVM Convention Center de Manila. El antiguo integrante de GOT7 se presentaba allí como solista. Las categorías de entradas, los planos de asientos y los precios dependían del promotor del concierto.
 faq:
   - q: ¿Cuándo y dónde era el concierto CODE# de Park Jinyoung en Manila?
     a: La fecha anunciada era el sábado 5 de diciembre de 2026, y el recinto, el EVM Convention Center de Manila.
   - q: ¿Quién es Park Jinyoung?
     a: Es un cantante y actor surcoreano que formó parte de GOT7, grupo en el que actuaba con el nombre artístico de Jr. Hoy desarrolla una carrera en solitario y ha participado como actor en series como He Is Psychometric y en la segunda temporada de Yumi's Cells.
   - q: ¿Dónde se encontraban las categorías de entradas y los planos de asientos?
-    a: La distribución de asientos, las categorías y los precios figuraban en la página de venta del propio promotor del concierto. Esta guía no recoge cifras. Por lo general, los fans evitaban comprar a desconocidos en las redes sociales por el riesgo de entradas falsas o duplicadas.
+    a: La distribución de asientos, las categorías y los precios figuraban en la página de venta del propio promotor del concierto. Por lo general, los fans evitaban comprar a desconocidos en las redes sociales por el riesgo de entradas falsas o duplicadas.
   - q: ¿Cómo solía llegar el público al recinto?
     a: La mayoría de los asistentes recurría a Grab o a un coche contratado de antemano. Los sábados de diciembre se cuentan entre los días de tráfico más intenso de la Gran Manila, así que los fans solían calcular mucho más tiempo de trayecto del que indicaban las aplicaciones de mapas. Al terminar el espectáculo, era habitual alejarse unas cuantas calles de la aglomeración de recogida antes de pedir un vehículo.
   - q: ¿Qué ambiente había a las puertas del recinto?
@@ -34,8 +34,6 @@ Los datos fundamentales caben en pocas líneas:
 - **Artista:** Park Jinyoung, antiguo integrante de GOT7 y solista
 - **Formato:** concierto en solitario; no era un festival ni un cartel compartido
 
-Todo lo demás, desde la hora de apertura de puertas hasta la duración del espectáculo, quedaba en manos del promotor. Esta página prefiere omitirlo antes que hacer conjeturas.
-
 ## Quién era el protagonista de la noche
 
 Conviene conocer su trayectoria. Los seguidores del grupo lo recuerdan por su primer nombre artístico, Jr., que abandonó más tarde para actuar con su nombre real. Como actor ha trabajado en la serie *He Is Psychometric* y en la segunda temporada de *Yumi's Cells*.
@@ -45,8 +43,6 @@ Entre ambos papeles cumplió el servicio militar obligatorio en Corea del Sur. T
 Para quien acudía como acompañante, bastaban unas cuantas tardes escuchando sus trabajos en solitario y algunos clásicos de GOT7 para conocer los temas que con más probabilidad iban a desatar la mayor ovación. El repertorio exacto era cosa de su equipo, y ninguna guía podía garantizarlo.
 
 ## Las entradas y dónde estaba la información
-
-En cuestión de dinero, la única respuesta honesta es esta: las zonas de asientos, las categorías de entradas y los precios los fijaba el promotor del concierto y aparecían en su propia página de venta. Esta guía no publica ninguna cifra al respecto.
 
 En Filipinas, los conciertos de K-pop suelen dividir el aforo en categorías, y algunas de ellas incluyen ventajas como el acceso a la prueba de sonido o a la despedida del artista. Si CODE# ofrecía alguna de ellas era decisión del promotor. Los fans acostumbran a guardar en el móvil una captura del plano de asientos, porque así cualquier discusión sobre las localidades se zanja mucho antes en la cola.
 

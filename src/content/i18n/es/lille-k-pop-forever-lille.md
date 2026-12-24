@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lille-k-pop-forever-lille
-srcHash: 'b6aed6489020'
+srcHash: 'ec16a8b8d4be'
 title: 'K-Pop Forever! (Lille): fechas, entradas y recinto (Lille)'
 description: K-Pop Forever! (Lille) es un espectáculo tributo al K-pop programado para el 22 de diciembre de 2026 en el Zénith de Lille, en el barrio de Euralille. Las entradas se venden a través de la organizadora, Indigo Productions, y de sus distribuidores autorizados.
 quickAnswer: K-Pop Forever! (Lille) es un espectáculo tributo al K-pop programado para el 22 de diciembre de 2026 en el Zénith de Lille, en el barrio de Euralille. Las entradas se venden a través de la organizadora, Indigo Productions, y de sus distribuidores autorizados. El recinto está junto a la estación de metro Lille Grand Palais (línea 2), a pocos minutos a pie de las estaciones de tren Lille Europe y Lille Flandres.
@@ -20,7 +20,7 @@ faq:
 
 ## Un tributo construido sobre los estribillos
 
-Esta noche, las protagonistas son las canciones. K-Pop Forever! es una producción de tributo en gira: sus intérpretes no se presentan como los grupos originales, sino que recrean los éxitos que dieron fama a las grandes formaciones del K-pop. Cabe esperar coreografías sincronizadas y esos estribillos pegadizos que el público corea a pleno pulmón. La compañía de la gira publica por su cuenta el elenco y el repertorio, que no figuran en esta página.
+Esta noche, las protagonistas son las canciones. K-Pop Forever! es una producción de tributo en gira: sus intérpretes no se presentan como los grupos originales, sino que recrean los éxitos que dieron fama a las grandes formaciones del K-pop. Cabe esperar coreografías sincronizadas y esos estribillos pegadizos que el público corea a pleno pulmón. La compañía de la gira publica por su cuenta el elenco y el repertorio.
 
 La fecha de Lille es el martes 22 de diciembre de 2026, y el recinto es el Zénith de Lille. La organización corre a cargo de Indigo Productions, en cuyo sitio web se encuentran los enlaces de venta y la hora de inicio del espectáculo.
 

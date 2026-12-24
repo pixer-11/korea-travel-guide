@@ -54,7 +54,7 @@ The date is January 29, 2027, and the game is part of the regular season. Eurole
 
 The fixture is listed for January 29, 2027, at Ülker Sports and Event Hall. Euroleague Basketball publishes the full schedule, tip-off times and ticket links on euroleaguebasketball.net. That site is also where any schedule change for the round appears.
 
-Pricing changes with the seat category and the opponent, so this page gives no figures. The ticketing pages linked from euroleaguebasketball.net show current prices. For a visit from Real Madrid, the lower bowl behind the baskets usually goes to Fenerbahçe's most committed supporters. Neutral visitors tend to pick seats along the sidelines.
+Ticket prices vary by seat category and opponent. The ticketing pages linked from euroleaguebasketball.net show current prices. For a visit from Real Madrid, the lower bowl behind the baskets usually goes to Fenerbahçe's most committed supporters. Neutral visitors tend to pick seats along the sidelines.
 
 ## Getting to Ülker Sports and Event Hall
 

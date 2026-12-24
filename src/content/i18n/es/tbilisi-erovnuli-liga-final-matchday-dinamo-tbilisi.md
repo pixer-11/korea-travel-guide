@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-erovnuli-liga-final-matchday-dinamo-tbilisi
-srcHash: 'ceecff485de2'
+srcHash: '36aa7b2ed4ec'
 title: 'Última jornada de la Erovnuli Liga (Dinamo de Tiflis): fechas, entradas y estadio en Tiflis'
 description: La última jornada de la Erovnuli Liga de 2026 es el 5 de diciembre, en Tiflis, y el Dinamo de Tiflis la disputa como líder y en su propio estadio.
 quickAnswer: La fecha de la última jornada de la Erovnuli Liga en la edición de 2026 es el 5 de diciembre, en Tiflis (Tbilisi). El Dinamo de Tiflis (Dinamo Tbilisi) la afronta como líder y juega en casa, en la capital. Su feudo es el Boris Paichadze Dinamo Arena, situado en la margen izquierda del río Kurá (Mtkvari), a poca distancia del centro en metro o en taxi. La información sobre entradas y hora de inicio aparece en los canales oficiales del club.
@@ -38,7 +38,7 @@ Se encuentra en la margen izquierda del río Kurá (Mtkvari), al norte del casco
 
 La hora de inicio, el rival y la venta de entradas de la última jornada los anuncian el Dinamo de Tiflis y la liga. En la liga georgiana, las entradas suelen venderse por sectores, y para el visitante neutral lo más sencillo son las tribunas laterales. Por lo general, la asistencia a los partidos de liga queda muy por debajo del aforo del estadio. La excepción es un partido en casa en el que se decide el título, capaz de movilizar a toda la ciudad.
 
-La mayoría de los asientos no están cubiertos, y las filas, altas y abiertas, quedan expuestas al viento. A principios de diciembre, las noches de Tiflis rozan a menudo los cero grados, así que los vecinos acuden con abrigos gruesos, gorros y guantes. Esta guía no recoge los precios; los vigentes figuran en la página de entradas del club y en la taquilla.
+La mayoría de los asientos no están cubiertos, y las filas, altas y abiertas, quedan expuestas al viento. A principios de diciembre, las noches de Tiflis rozan a menudo los cero grados, así que los vecinos acuden con abrigos gruesos, gorros y guantes. Los precios figuran en la página de entradas del club y en la taquilla.
 
 ## En la grada con la afición del Dinamo
 

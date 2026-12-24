@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: macau-nct-wish-2nd-concert-tour-into-the-wish-in-macau
-srcHash: 'b792792cc584'
+srcHash: '54bf689de32b'
 title: NCT WISH第二次巡回演唱会“INTO THE WISH”澳门站：日期、门票与场馆（澳门）
 description: NCT WISH第二次巡回演唱会“INTO THE WISH”澳门站共三场，日程为2027年3月26日至28日，场馆是路氹澳门银河度假城内的银河综艺馆（Galaxy Arena）。
 quickAnswer: NCT WISH第二次巡回演唱会“INTO THE WISH”澳门站共三场，日程为2027年3月26日至28日，场馆是路氹澳门银河度假城内的银河综艺馆（Galaxy Arena）。门票与演出日程均由主办方在其官网galaxymacau.com的票务活动列表中公布。
@@ -30,7 +30,7 @@ faq:
 
 NCT WISH是SM娱乐旗下以韩国和日本为活动据点的NCT小分队，成员为Sion、Riku、Yushi、Jaehee、Ryo和Sakuya。他们的歌曲以明快活泼见长，舞台风格则带着校园少年的青春成长气息。
 
-从巡演名称“INTO THE WISH: Face Our WISH”可以看出，这是一次完整的第二轮演唱会巡演，而非见面会。本文不涉及歌单与演出时长，各场次的官方演出信息以澳门银河票务页面为准。
+从巡演名称“INTO THE WISH: Face Our WISH”可以看出，这是一次完整的第二轮演唱会巡演，而非见面会。各场次的官方演出信息以澳门银河票务页面为准。
 
 ## 门票与官方页面
 

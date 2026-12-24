@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-shrek-run-guadalajara
-srcHash: 'ccd6db79e579'
+srcHash: 'ced47c49ffea'
 title: 'Shrek Run Guadalajara: fechas, inscripciones y sede (Guadalajara)'
 description: Shrek Run Guadalajara es una carrera de 5K y 15K organizada por Asdeporte en Guadalajara, México. En esta ciudad, la fecha es el domingo 17 de enero de 2027.
 quickAnswer: Shrek Run Guadalajara es una carrera de 5K y 15K organizada por Asdeporte en Guadalajara, México. En esta ciudad, la fecha es el domingo 17 de enero de 2027. Con la edición de 2027, la carrera amplía su presencia y también llega a la CDMX y a Monterrey. Los enlaces de inscripción, el punto de salida y los detalles del día de la carrera se publican en los canales oficiales de Asdeporte.
@@ -31,7 +31,7 @@ En el corral de salida predomina el verde: caras pintadas, orejas de fieltro, tu
 
 ## Salida, inscripción y paquete del corredor
 
-Asdeporte publica en su sitio oficial y en sus redes sociales la inscripción, la ubicación de la salida y la meta, y la ruta. Todo lo que esta página no detalla, como los horarios de salida o los precios, se encuentra en esos canales.
+Asdeporte publica en su sitio oficial y en sus redes sociales la inscripción, la ubicación de la salida y la meta, y la ruta. En esos mismos canales se publican los horarios de salida y las cuotas de inscripción.
 
 En las carreras de Asdeporte suele haber una *entrega de kits* durante los días previos. Allí cada participante recoge su número de competidor y, por lo general, también la playera oficial. La mayoría se lo prende en la parte delantera del disfraz para que tanto los fotógrafos como los tapetes de cronometraje puedan registrarlo.
 

@@ -61,7 +61,7 @@ His catalogue mixes piano ballads with big, bright pop. Songs that Italian audie
 - "Nessuno vuole essere Robin"
 - "Buon viaggio (Share the Love)"
 
-No setlist is given here, because none has been published for these nights. Expect a crowd that sings, though. Italian arena audiences treat a familiar chorus as a shared duty, not a private pleasure.
+Expect a crowd that sings. Italian arena audiences treat a familiar chorus as a shared duty, not a private pleasure.
 
 ## The Unipol Forum in Assago
 

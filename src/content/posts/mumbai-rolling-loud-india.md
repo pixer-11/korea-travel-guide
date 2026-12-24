@@ -59,7 +59,7 @@ Because the festival spans a full weekend, most out-of-town fans treat it as a t
 
 ## Tickets, venue and the official source
 
-One rule covers all of it. The organiser publishes the venue, gate times, set times and ticket links through the official Rolling Loud website, app and social accounts. Prices, ticket tiers and the stage layout all live there, and this guide prints none of them.
+One rule covers all of it. The organiser publishes the venue, gate times, set times and ticket links through the official Rolling Loud website, app and social accounts. Prices, ticket tiers and the stage layout were also published through those channels.
 
 Fans who have attended Rolling Loud editions elsewhere know the pattern. Passes are usually sold as single-day or full-weekend options, with upgraded tiers that add viewing areas or faster entry. Resale through unofficial sellers is where people most often get burned, so regular festival-goers stick to the official links.
 

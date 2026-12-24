@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-erre-urrechu
-srcHash: 'c0ae970ef530'
+srcHash: '3fc671c6f1fd'
 title: ERRE & URRECHU：雅加达餐厅探店指南
 description: ERRE & URRECHU坐落于南雅加达古宁安（Kuningan）的雅加达大美丽酒店（Gran Melia Jakarta）内，是西班牙名厨伊尼戈·乌雷丘（Iñigo Urrechu）明火烤肉概念餐厅在亚洲开设的首家分店。
 quickAnswer: ERRE & URRECHU坐落于南雅加达古宁安（Kuningan）的雅加达大美丽酒店（Gran Melia Jakarta）内，是西班牙名厨伊尼戈·乌雷丘（Iñigo Urrechu）明火烤肉概念餐厅在亚洲开设的首家分店。这里的看点在于巴斯克风格的传统炭烤（asador）手法，以及由西班牙CMV建筑事务所（CMV Architects Spain）操刀设计的玻璃屋用餐空间。由于餐厅刚刚开业，前往之前请务必确认好营业时间并提前订位。
@@ -33,7 +33,7 @@ ERRE & URRECHU是西班牙名厨伊尼戈·乌雷丘旗下餐厅集团在亚洲�
 - 招牌手法：巴斯克风格明火炭烤
 - 主厨：伊尼戈·乌雷丘，亲自坐镇品牌亚洲首店
 
-由于开业时间尚短，具体的桌位配置和可容纳人数目前还没有太多公开信息。不过可以预期这里会是一处正式、适合特殊场合的用餐空间，而非随意小坐的休闲酒吧。
+餐厅开业不久。可以预期这里会是一处正式、适合特殊场合的用餐空间，而非随意小坐的休闲酒吧。
 
 ## 交通方式与出发前须知
 

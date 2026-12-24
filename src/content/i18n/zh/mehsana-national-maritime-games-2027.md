@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mehsana-national-maritime-games-2027
-srcHash: '2478edf4a2fd'
+srcHash: 'fd9c06ebe0da'
 title: 2027年全国海事运动会：日期、门票与场地（梅赫萨纳）
 description: 2027年全国海事运动会的日程为2027年1月5日至12日，场地位于古吉拉特邦梅赫萨纳附近的甘帕特大学校园。
 quickAnswer: 2027年全国海事运动会的日程为2027年1月5日至12日，场地设在古吉拉特邦梅赫萨纳附近的甘帕特大学校园。本届为首届赛事，共设28个大项，来自印度海事领域各方的参赛者超过5,000人。门票与赛程由主办方在nationalmaritimegames.org上公布。
@@ -77,6 +77,6 @@ faq:
 
 主办方在官网nationalmaritimegames.org上公布门票信息和赛事日程。哪个项目在哪一天举行、观众如何入场，都以该网站为唯一信息来源。
 
-本文不列出票价，观众适用的各项票价均以nationalmaritimegames.org上公布的为准。
+观众票价以nationalmaritimegames.org上公布的信息为准。
 
 参赛者超过5,000人，比赛持续八天，开幕和最后几天校园里人最多。想在各场地之间从容闲逛的观众，通常会选择周中的场次。

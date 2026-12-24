@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: lima-hellripper-lima
-srcHash: 'd3206fa840f1'
+srcHash: '98bd836f540b'
 title: 'Hellripper en Lima: fechas, entradas y recinto'
 description: Hellripper, la banda escocesa de metal extremo, ofrece en Lima (Perú) un único concierto con fecha del jueves 21 de enero de 2027 en Vichama Conciertos.
-quickAnswer: Hellripper, la banda escocesa de metal extremo, ofrece en Lima (Perú) un único concierto con fecha del jueves 21 de enero de 2027 en Vichama Conciertos. Las entradas y la hora de apertura de puertas se conocen por los anuncios del propio promotor; en esta página no figuran precios. Para cruzar la ciudad de noche, la mayoría del público recurre a una aplicación de transporte, ya que el tráfico limeño es lento y el concierto coincide con el verano cálido y seco de la capital.
+quickAnswer: Hellripper, la banda escocesa de metal extremo, ofrece en Lima (Perú) un único concierto con fecha del jueves 21 de enero de 2027 en Vichama Conciertos. El propio promotor anuncia los detalles de las entradas y la hora de apertura de puertas. Para cruzar la ciudad de noche, la mayoría del público recurre a una aplicación de transporte, ya que el tráfico limeño es lento y el concierto coincide con el verano cálido y seco de la capital.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Hellripper en Lima?
     a: La fecha es el jueves 21 de enero de 2027 y el recinto es Vichama Conciertos, en Lima (Perú).
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Lima en enero?
     a: 'En enero es verano en la costa peruana: hace calor, el ambiente es húmedo, casi no llueve y las noches son templadas. En un local cerrado y lleno, la temperatura sube enseguida.'
   - q: ¿Quiénes son los teloneros y a qué hora abren las puertas?
-    a: En esta página no figuran ni los grupos de apoyo ni el horario de puertas; esa información procede del promotor del concierto y de Vichama Conciertos. En los carteles metaleros de Lima es frecuente que toquen bandas locales antes del grupo principal.
+    a: El promotor del concierto y Vichama Conciertos anuncian los grupos teloneros y la hora de apertura de puertas. En los carteles metaleros de Lima es frecuente que toquen bandas locales antes del grupo principal.
 ---
 
 Imagine un escenario bañado en luz roja, una muralla de chalecos cubiertos de parches delante y una guitarra que corre más deprisa de lo que nadie en la sala es capaz de sacudir la cabeza. Así es un concierto de Hellripper: speed metal ennegrecido, con canciones pensadas para desatar el pogo desde el principio y no dejar que se apague. La cita limeña tiene fecha del **jueves 21 de enero de 2027**, y el recinto es **Vichama Conciertos**.
@@ -38,7 +38,7 @@ Si solo conoce un disco, sepa que los estribillos de *The Affair of the Poisons*
 
 Estos son los datos esenciales. La fecha es el jueves 21 de enero de 2027: un concierto entre semana en pleno verano limeño. El recinto es Vichama Conciertos, una sala de conciertos de Lima. El cabeza de cartel es Hellripper.
 
-Los enlaces de venta de entradas, el horario de apertura de puertas y los posibles grupos de apoyo se difunden a través de los anuncios del promotor y de los canales del propio recinto. Aquí no figuran ni teloneros ni horarios de actuación. En Lima es habitual que bandas locales toquen antes del grupo principal, pero esta guía no recoge quién abrirá esa noche.
+Los enlaces de venta de entradas, el horario de apertura de puertas y los posibles grupos de apoyo se difunden a través de los anuncios del promotor y de los canales del propio recinto. En Lima es habitual que bandas locales toquen antes del grupo principal.
 
 ## Speed metal en el enero limeño
 
@@ -78,6 +78,6 @@ La comida es el otro motivo para alargar el viaje. Antes del concierto, la tradi
 
 ## Dónde se publican los detalles
 
-Los enlaces de venta, el horario de puertas y los grupos de apoyo proceden del promotor del concierto y de Vichama Conciertos. En esta página no figuran precios.
+Los enlaces de venta, el horario de puertas y los grupos de apoyo proceden del promotor del concierto y de Vichama Conciertos.
 
 Es en esas fuentes oficiales donde aparecen la hora exacta de apertura y cualquier restricción de edad. Todo lo anterior sobre desplazamientos, clima y funcionamiento de la entrada sigue siendo válido para este concierto, sea cual sea el orden definitivo de las actuaciones.

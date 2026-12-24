@@ -37,7 +37,7 @@ Impala is built around a fire. At the centre of the restaurant is an open grill,
 
 It is the newest opening from Super 8, one of the restaurant groups that has shaped how central London eats over the past decade. People were talking about it before the doors opened. Plenty of London's food crowd now call 2026 its breakout year.
 
-This guide sticks to what is confirmed. The menu, prices and opening times are not covered here, because a new restaurant changes them often and we would rather not guess. Check the official site or the group's social channels before you go.
+New restaurants often change their menus, prices and opening hours. Check the official site or the group's social channels before you go.
 
 ## Cairo, by way of the grill
 

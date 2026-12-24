@@ -39,7 +39,7 @@ faq:
   - q: Is the venue indoors or outdoors?
     a: It's outdoors. The amphitheatre is open-air with tiered seating. November evenings in Dubai are usually mild, and many people bring a light layer for later in the night.
   - q: Where are ticket prices listed?
-    a: Seat categories and prices are held by the tour's ticket seller. This guide doesn't give any figures.
+    a: Seat categories and prices are held by the tour's ticket seller.
   - q: What else is there to see at Expo City Dubai?
     a: Al Wasl Plaza and its projection dome, the Surreal water feature and the Garden in the Sky observation tower are all on the site. There are cafés and restaurants along the main walkways too.
 aiGenerated: true
@@ -51,7 +51,7 @@ Dubai gets one night of this tour. Indian singer-songwriter Anuv Jain brings his
 
 *Dastakhat* is the Hindi and Urdu word for a signature, and it suits a songwriter whose name has become shorthand for a certain kind of song: quiet, handwritten and built around one guitar. Expect a crowd that already knows every word.
 
-The tour's ticket seller holds the seat categories and prices. This guide doesn't print figures it can't stand behind.
+The tour's ticket seller holds the seat categories and prices.
 
 ## The voice behind "Baarishein"
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lima-eros-ramazzotti-una-historia-importante-world-tour
-srcHash: 'f16bbbfdddd6'
+srcHash: '065d8b15b764'
 title: 埃罗斯·拉马佐蒂“Una Historia Importante”世界巡演利马站：日期、门票与场馆
 description: 埃罗斯·拉马佐蒂“Una Historia Importante”世界巡演利马站日期为2026年11月24日，地点为Arena 1。这是这位意大利歌手世界巡演在秘鲁的唯一一晚。
 quickAnswer: 埃罗斯·拉马佐蒂“Una Historia Importante”世界巡演利马站日期为2026年11月24日，地点为Arena 1。这是这位意大利歌手世界巡演在秘鲁的唯一一晚。Arena 1是一处露天场地，位于圣米格尔（San Miguel）区的绿色海岸（Costa Verde）。大多数乐迷沿滨海公路打车或用网约车前往。
@@ -31,8 +31,6 @@ faq:
 - “La cosa más bella”
 - “Otra como tú”
 - “Si bastasen un par de canciones”
-
-本指南不列出曲目单、暖场嘉宾和演出时间。
 
 ## Arena 1与交通
 

@@ -50,7 +50,7 @@ aiGenerated: true
 
 Taksim Square is Istanbul's busiest open space. One whole side of it belongs to the Atatürk Cultural Centre, the city's flagship performing-arts house, which everyone calls AKM. On December 1-2, 2026, the Chinese pianist Lang Lang shares its stage with young musicians.
 
-That pairing fits him. Lang Lang has spent years championing young players, including through his own music foundation. A concert built around him and a younger generation of performers is a familiar format in his career. This guide sticks to the dates, the venue and the practical side of the evening, and doesn't list a programme or performers.
+That pairing fits him. Lang Lang has spent years championing young players, including through his own music foundation. A concert built around him and a younger generation of performers is a familiar format in his career.
 
 ## The pianist at the centre of it
 

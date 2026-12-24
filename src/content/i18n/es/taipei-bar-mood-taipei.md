@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taipei-bar-mood-taipei
-srcHash: '0ebba45b02e1'
+srcHash: '652cbf80e74c'
 title: 'Bar Mood Taipei (吧沐): guía de viaje'
 description: Bar Mood Taipei (吧沐) es una coctelería de Taipéi incluida en 2026 en la lista Asia's 50 Best Bars. Su fama se debe a unos cócteles elaborados con ingredientes taiwaneses, como la ginebra lavada con mantequilla o el whisky de crisantemo.
-quickAnswer: Bar Mood Taipei (吧沐) es una coctelería de Taipéi incluida en 2026 en la lista Asia's 50 Best Bars. Su fama se debe a unos cócteles elaborados con ingredientes taiwaneses, como la ginebra lavada con mantequilla o el whisky de crisantemo. Conviene reservar con antelación. Antes de ir, compruebe en los canales oficiales del bar la dirección, el horario y la política de reservas vigentes, ya que ninguno de esos datos pudo confirmarse para esta guía.
+quickAnswer: Bar Mood Taipei (吧沐) es una coctelería de Taipéi incluida en 2026 en la lista Asia's 50 Best Bars. Su fama se debe a unos cócteles elaborados con ingredientes taiwaneses, como la ginebra lavada con mantequilla o el whisky de crisantemo. Conviene reservar con antelación. Antes de ir, compruebe en los canales oficiales del bar la dirección, el horario y la política de reservas vigentes.
 faq:
   - q: ¿Hace falta reservar en Bar Mood Taipei?
     a: Sí, conviene reservar con antelación. La demanda de mesas ha aumentado desde que el bar entró en 2026 en la lista Asia's 50 Best Bars. Reserve mediante el enlace oficial del bar o a través de sus redes sociales, y consulte allí la política de reservas vigente.
   - q: ¿Por qué es conocido Bar Mood?
     a: 'Por sus cócteles creativos a base de ingredientes taiwaneses. Entre sus infusiones más célebres destacan dos: la ginebra lavada con mantequilla, que se elabora con la técnica del «fat-washing», y el whisky infusionado con crisantemo.'
   - q: ¿Cuál es el horario?
-    a: No pudo confirmarse para esta guía. Consulte los canales oficiales del bar antes de ir, porque los bares que acaban de entrar en una clasificación suelen cambiar de horario con frecuencia.
+    a: Consulte los canales oficiales del bar antes de ir, porque los bares que acaban de entrar en una clasificación suelen cambiar de horario con frecuencia.
   - q: ¿Hay que dejar propina en Bar Mood?
     a: En Taiwán no se acostumbra a dejar propina, y muchas coctelerías de Taipéi incluyen un cargo por servicio en la cuenta. Revise la cuenta antes de dejar nada más.
   - q: ¿Cómo se vuelve a casa a altas horas de la noche?
@@ -31,14 +31,14 @@ Quienes describen el bar mencionan una y otra vez dos infusiones:
 
 La carta no gira en torno a los clásicos, sino en torno a ideas. Cada cóctel está vinculado a un ingrediente concreto, y los bartenders saben explicar por qué está ahí. Antes de pedir, pregunte en qué se basa cada bebida: en una carta como esta, el nombre rara vez revela lo que hay en la copa.
 
-Esta guía no recoge la carta ni los precios, así que tome con cautela lo que lea de segunda mano. Las redes sociales del propio bar son la fuente más fiable para consultar la carta vigente. También se publican allí los precios, que además figuran en la carta una vez sentado. Visitar un bar después de que aparezca en una lista como Asia's 50 Best supone dedicar la velada a los cócteles; no lo plantee como una parada rápida para tomar una cerveza.
+Tome con cautela la información de segunda mano sobre la carta y los precios. Las redes sociales del propio bar son la fuente más fiable para consultar la carta vigente. También se publican allí los precios, que además figuran en la carta una vez sentado. Visitar un bar después de que aparezca en una lista como Asia's 50 Best supone dedicar la velada a los cócteles; no lo plantee como una parada rápida para tomar una cerveza.
 
 ## Reservas, pago y cuenta
 
 En Taipéi, los bares que figuran en las clasificaciones regionales de los mejores del continente se llenan enseguida en cuanto se anuncia el ranking. Reservar debe ser lo habitual, no un plan de emergencia.
 
 - **Reserve con antelación** mediante el enlace oficial del bar o a través de sus redes sociales. Tenga pensada otra noche por si acaso.
-- **Confirme la dirección y el horario** en esos mismos canales. Ninguno de los dos datos pudo verificarse para esta guía, y los bares nuevos o recién encumbrados suelen cambiar ambos con frecuencia.
+- **Confirme la dirección y el horario** en esos mismos canales. Los bares nuevos o que acaban de hacerse famosos suelen cambiar ambos con frecuencia.
 - **En Taiwán no es costumbre dejar propina.** Muchas coctelerías de Taipéi incluyen un cargo por servicio en la cuenta, así que léala antes de añadir nada.
 - **Las tarjetas** se aceptan en la mayoría de las coctelerías de Taipéi. Aun así, si solo lleva un medio de pago, compruébelo al reservar.
 - **La edad legal para beber alcohol** en Taiwán es de 18 años. Lleve consigo un documento de identidad.

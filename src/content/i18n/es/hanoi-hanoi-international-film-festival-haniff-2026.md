@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-hanoi-international-film-festival-haniff-2026
-srcHash: '31cc327891ad'
+srcHash: 'd2422a58044d'
 title: 'Festival Internacional de Cine de Hanói (HANIFF 2026): fechas, entradas y sede'
 description: Las fechas del Festival Internacional de Cine de Hanói (HANIFF 2026) son del 28 de noviembre al 2 de diciembre de 2026. Sus ceremonias de inauguración y clausura corresponden al Centro Nacional de Convenciones de Vietnam, en la zona de My Dinh, al oeste de la ciudad.
 quickAnswer: Las fechas del Festival Internacional de Cine de Hanói (HANIFF 2026) son del 28 de noviembre al 2 de diciembre de 2026. Tanto la ceremonia de inauguración como la de clausura corresponden al Centro Nacional de Convenciones de Vietnam (Vietnam National Convention Center), situado en My Dinh, en el oeste de Hanói. Se trata de la 8.ª edición del certamen. Las fechas, las sedes y la información sobre entradas proceden de los canales oficiales del festival.
@@ -32,7 +32,7 @@ El calendario arranca y termina con dos citas fijas. La ceremonia de inauguraci�
 
 Los días intermedios se dedican por completo al cine. En ediciones pasadas, varios cines de la ciudad proyectaban películas de forma simultánea desde la mañana hasta la noche. En paralelo se celebraban mesas redondas y charlas profesionales con cineastas invitados.
 
-Es el propio festival quien publica la lista completa de películas y el calendario de proyecciones. Esta guía no recoge títulos ni horarios.
+Es el propio festival quien publica la lista completa de películas y el calendario de proyecciones.
 
 ## El Centro Nacional de Convenciones de Vietnam
 

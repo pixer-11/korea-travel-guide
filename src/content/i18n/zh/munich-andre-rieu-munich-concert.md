@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: munich-andre-rieu-munich-concert
-srcHash: 'f898ffa90df5'
+srcHash: '27cb9c8cb1b4'
 title: 安德烈·瑞欧慕尼黑音乐会：日期、门票与场馆（慕尼黑）
 description: 安德烈·瑞欧慕尼黑音乐会的日期为2027年1月15日（星期五），地点在市中心以北奥林匹克公园内的慕尼黑奥林匹克体育馆（Olympiahalle München）。
 quickAnswer: 安德烈·瑞欧慕尼黑音乐会的日期为2027年1月15日（星期五），地点在市中心以北奥林匹克公园内的慕尼黑奥林匹克体育馆（Olympiahalle München）。主办方在press.andrerieu.com公布巡演日程和购票链接。从地铁U3线奥林匹克中心站（Olympiazentrum）出来，步行不远就到。
@@ -28,7 +28,7 @@ faq:
 
 慕尼黑场的日期为2027年1月15日（星期五），场馆是慕尼黑奥林匹克体育馆（Olympiahalle München），即位于城北奥林匹克公园内的室内体育馆。
 
-主办方在press.andrerieu.com公布巡演日程和购票链接。开演时间和座位图都随购票信息一同列出，本文不再赘述；各座位等级的票价也可在该网站查到。
+主办方在press.andrerieu.com公布巡演日程和购票链接。开演时间、座位图和各座位等级的票价都随购票信息一同列出。
 
 购票者挑座位时，通常会考虑以下几点：
 

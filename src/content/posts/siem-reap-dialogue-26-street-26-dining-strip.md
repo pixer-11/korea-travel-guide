@@ -15,7 +15,7 @@ faq:
   - q: Is Dialogue 26 a café or a bar?
     a: Both, at different times. It runs as a café and brunch spot during the day and switches to a speakeasy-style cocktail bar in the evening.
   - q: Do I need a reservation?
-    a: Not confirmed either way, but speakeasy-format bars often limit seating, so it's worth checking their current hours and booking policy before heading over, especially for evening visits.
+    a: Speakeasy-style bars often limit seating, so it's worth checking the bar's current hours and booking policy before heading over, especially in the evening.
   - q: What's the best time to visit?
     a: Go by day for a slow brunch and coffee, or in the evening for the cocktail-bar version. Since it's a newer opening, confirm the day's operating hours before you set out.
   - q: What else is nearby on Street 26?

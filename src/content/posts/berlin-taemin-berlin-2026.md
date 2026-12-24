@@ -46,7 +46,7 @@ heroImage:
 
 TAEMIN plays Berlin on November 18, 2026. He debuted with SHINee in 2008 and went solo in 2014 with "Danger". Since then his name has been tied to choreography-led stagecraft, on tracks like "Move", "Criminal" and "Guilty".
 
-This is a solo concert, not a SHINee group show. This guide doesn't name a setlist, support act or start time.
+This is a solo concert, not a SHINee group show.
 
 ## Inside Uber Eats Music Hall
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: shanghai-st-vincent-shanghai-concert
-srcHash: 'e48a07c21f2f'
+srcHash: '5f43dd01c1c4'
 title: 圣文森特（St. Vincent）上海演唱会：日期、门票与场馆（上海）
 description: 圣文森特（St. Vincent）上海演唱会日期为2027年1月20日（星期三），地点为上海Echoland，特邀嘉宾为陈婧霏（Jingfei）。
 quickAnswer: 圣文森特（St. Vincent）上海演唱会日期为2027年1月20日（星期三），地点为上海Echoland，特邀嘉宾为陈婧霏（Jingfei）。门票及巡演日程均发布在圣文森特的官方巡演页面ilovestvincent.com上。
@@ -28,13 +28,13 @@ faq:
 
 ## 门票去哪里买
 
-官方渠道是ilovestvincent.com的巡演页面。上海场与整轮巡演的其他场次一同列在页面上，并附有Echoland场的购票链接。本文不列票价，因为目前尚无值得转述的公开数字，最新价格以购票链接为准。
+官方渠道是ilovestvincent.com的巡演页面。上海场与整轮巡演的其他场次一同列在页面上，并附有Echoland场的购票链接。最新票价以购票链接为准。
 
 以下几点会影响当晚的体验：
 
 - **开场嘉宾**：海报上的特邀嘉宾为陈婧霏（Jingfei）。
 - **演出日**：当天是周三，大部分观众都是下班后直接赶来。
-- **时间安排**：入场和开演时间随购票信息一并公布，本文不作列出。
+- **时间安排**：入场和开演时间随购票信息一并公布。
 
 ## Echoland入场须知
 

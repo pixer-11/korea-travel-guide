@@ -15,7 +15,7 @@ faq:
   - q: How do I get to Kurarie?
     a: It's on Eonju-ro in Apgujeong, Gangnam. The closest subway stops are Apgujeong Station or Apgujeong Rodeo Station, both a short walk away. Confirm the exact address on a map app since it's a recent opening.
   - q: Do I need a reservation?
-    a: Not confirmed publicly yet, but as a trending new dessert cafe it's wise to check for a booking system or expect a wait, especially on weekends.
+    a: This new dessert cafe is popular, so check whether it takes reservations or be prepared to wait, especially on weekends.
   - q: What's the best time to visit?
     a: Weekday afternoons tend to be calmer. Weekends in Apgujeong get busy with shopping and cafe-hopping crowds, so arrive earlier in the day if you can.
   - q: How long should I plan to stay?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pattaya-wonderfruit-festival
-srcHash: '4e8d743b4db4'
+srcHash: '7191770acc7c'
 title: 'Wonderfruit Festival: fechas, entradas y recinto (Pattaya)'
 description: Las fechas anunciadas del Wonderfruit Festival eran del 3 al 7 de diciembre de 2026, en el Siam Country Club, una finca de golf situada en las colinas al este de Pattaya, en la provincia de Chonburi.
 quickAnswer: Las fechas anunciadas del Wonderfruit Festival eran del 3 al 7 de diciembre de 2026, en el Siam Country Club, una finca de golf situada en las colinas al este de Pattaya, en la provincia de Chonburi. Se trataba de un festival de cinco días que giraba en torno a la música, una granja en funcionamiento, instalaciones artísticas, talleres y sesiones de bienestar. La organización publicó en su web oficial las modalidades de entrada y los detalles del recinto.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde tenía lugar Wonderfruit?
     a: En el Siam Country Club, una finca de golf del distrito de Bang Lamung (Chonburi), a poca distancia en coche al este del centro de Pattaya y a unos 150 km de Bangkok por la autopista 7 (Motorway 7).
   - q: ¿Dónde se vendían las entradas de Wonderfruit?
-    a: La organización publicó los tipos de entrada, los precios y la información del recinto en la web oficial de Wonderfruit. Esta guía no recoge los precios.
+    a: La organización publicó los tipos de entrada, los precios y la información del recinto en la web oficial de Wonderfruit.
   - q: ¿Cómo se llegaba a Wonderfruit desde Bangkok?
     a: La mayoría viajaba por carretera por la autopista 7, en coche particular, taxi o trayecto compartido; según el tráfico, se tardaba unas dos horas. El transporte público no llega a la entrada de forma práctica. Quienes se alojaban en Pattaya solían recurrir a Grab o Bolt para el tramo hacia el interior.
   - q: ¿Qué había además de música?
@@ -43,7 +43,7 @@ La edición de 2026 iba del jueves 3 de diciembre al lunes 7 de diciembre: un fi
 
 La organización publicó las fechas, los tipos de entrada y la información del recinto en la web oficial de Wonderfruit. Los precios figuraban allí; en esta guía no aparecen. En los festivales de varios días como este, los abonos suelen ofrecerse para el festival completo o en formatos más cortos, y la acampada y el alojamiento se venden aparte. La web oficial detallaba qué opciones correspondían a esta edición.
 
-Tampoco se repasa aquí el cartel. La música era solo una de las cinco vertientes del festival, y el programa de talleres y bienestar atraía a menudo tanto como ella.
+La música era solo una de las cinco vertientes del festival, y el programa de talleres y bienestar atraía a menudo tanto como ella.
 
 ## La granja, corazón del festival
 

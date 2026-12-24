@@ -54,7 +54,7 @@ Set your expectations by the format. K-Pop Forever! celebrates other artists' hi
 
 That changes the night in useful ways. The setlist spans several fandoms at once, so a Twice fan and an ARMY can both get their songs. Nobody has to choose a group, and parents can bring a child whose favourite band will never tour a mid-sized British city.
 
-The organiser hasn't named the individual performers anywhere we can rely on, so this guide doesn't name them either. The tour's official pages carry the current running order and venue details.
+The tour's official pages carry the current running order and venue details.
 
 ## Where the Demon Hunters crowd comes in
 
@@ -72,7 +72,7 @@ Fans at these shows usually dress for it. You'll see group merch, stage-inspired
 
 The Cardiff date is fixed: **12 December 2026**, one stop on a UK-wide tour. The tour's official site lists the full run of dates, the Cardiff venue and the ticket links in one place.
 
-This guide doesn't quote prices or door times. Ticket tiers and any age policies are set by the venue and the organiser and shown on the ticketing page.
+Ticket tiers and any age policies are set by the venue and the organiser and shown on the ticketing page.
 
 A December Saturday in Cardiff is also a busy shopping and rugby-season weekend. Hotel rooms in the centre can go fast. Out-of-town fans often stay near Cardiff Central or around the Bay, where there are more rooms.
 

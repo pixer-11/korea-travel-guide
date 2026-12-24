@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-2026-le-sserafim-tour-pureflow-in-macau
-srcHash: 'f8895fe38e26'
+srcHash: 'f1c1b4437dda'
 title: 'Gira 2026 de LE SSERAFIM «PUREFLOW» en Macao: fechas, entradas y recinto (Macao)'
 description: La gira 2026 de LE SSERAFIM «PUREFLOW» recala el 7 y el 8 de noviembre de 2026 en el Galaxy Arena, situado dentro del complejo Galaxy Macau, en Cotai.
 quickAnswer: La gira 2026 de LE SSERAFIM «PUREFLOW» pasa por Macao el 7 y el 8 de noviembre de 2026, con dos conciertos en el Galaxy Arena, que se encuentra dentro del complejo Galaxy Macau, en Cotai. Estas dos noches corresponden a la etapa macaense de la segunda gira mundial del grupo, con la que presentan su nuevo álbum. De la información sobre entradas se ocupan el promotor de la gira y el propio recinto. La mayoría de los fans aprovecha para pasar un fin de semana corto en el Cotai Strip.
@@ -85,4 +85,4 @@ Los autobuses y taxis que cruzan los puentes entre Cotai y la península tardan 
 
 Las fechas, los datos del recinto y los enlaces de venta de entradas de PUREFLOW en Macao se encuentran en los canales del promotor de la gira y del Galaxy Arena. Para la gira mundial en su conjunto, conviene consultar los canales oficiales de LE SSERAFIM, gestionados por su discográfica, Source Music, que pertenece a HYBE.
 
-Esta guía no incluye precios ni planos de asientos, ya que solo esas fuentes oficiales los fijan. Las entradas de los grandes conciertos de K-pop también circulan en la reventa no oficial, pero los fans recurren únicamente a los canales oficiales, porque el recinto puede rechazar las entradas adquiridas por otras vías.
+Solo esas fuentes oficiales fijan los precios y la distribución de los asientos. Las entradas de los grandes conciertos de K-pop también circulan en la reventa no oficial, pero los fans recurren únicamente a los canales oficiales, porque el recinto puede rechazar las entradas adquiridas por otras vías.

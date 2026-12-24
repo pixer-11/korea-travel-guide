@@ -51,7 +51,7 @@ eventOrganizer:
 
 Irama brings his Palasport tour to Turin on Monday, December 21, 2026. It is an indoor arena date in the run-up to Christmas, four days before the holiday.
 
-The singer, born Filippo Maria Fanti, came through the talent show *Amici* and won it in 2018. Sanremo audiences know him from entries such as "La genesi del tuo colore" and "Ovunque sarai". The tour title, *A chi ci sarà sempre*, roughly means "to whoever will always be there". The running order is not public, so this page names no songs from the show.
+The singer, born Filippo Maria Fanti, came through the talent show *Amici* and won it in 2018. Sanremo audiences know him from entries such as "La genesi del tuo colore" and "Ovunque sarai". The tour title, *A chi ci sarà sempre*, roughly means "to whoever will always be there".
 
 ## Inside the Inalpi Arena
 

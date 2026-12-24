@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-blossom
-srcHash: 'c846d9d00003'
+srcHash: '6340d3780768'
 title: 'Blossom: dónde comer en Shanghái'
 description: Blossom es un nuevo restaurante de cocina chaoshan situado en las plantas superiores de Plaza 66, en Jing'an (Shanghái). Funciona como la versión informal de Amazing Chinese Cuisine, distinguido con una estrella Michelin.
 quickAnswer: En las plantas superiores de Plaza 66, en el distrito shanghainés de Jing'an, ha abierto Blossom, un restaurante de cocina chaoshan concebido como la versión informal de Amazing Chinese Cuisine, que tiene una estrella Michelin. Merece la pena por las dos especialidades que comparte con la casa madre, la olla de casquería de ternera al estilo chaoshan y el mero con mostaza encurtida, con precios más asequibles que los del restaurante original. Como es nuevo y atrae a mucha gente, conviene confirmar el horario y reservar antes de ir.
@@ -59,7 +59,7 @@ Una vez dentro, tenga en cuenta que Blossom no está a pie de calle, sino en las
 
 Los restaurantes nuevos de Shanghái se llenan enseguida, y quien llega sin reserva en plena hora punta puede tener que esperar. Algunas costumbres ayudan a que la velada transcurra sin contratiempos.
 
-- **Reserve con antelación.** Los residentes suelen reservar a través de Dianping (大众点评) o de la cuenta de WeChat del restaurante. Si no puede usar ninguna de las dos, pida al conserje del hotel que llame. Aproveche para confirmar el horario, ya que no estaba disponible cuando lo consultamos.
+- **Reserve con antelación.** Los residentes suelen reservar a través de Dianping (大众点评) o de la cuenta de WeChat del restaurante. Si no puede usar ninguna de las dos, pida al conserje del hotel que llame. Aproveche para confirmar el horario.
 - **Configure el pago móvil.** En Shanghái todo se paga con Alipay y WeChat Pay. Ambas aplicaciones admiten ya muchas tarjetas internacionales, así que vincule la suya antes del viaje. Los grandes centros comerciales suelen aceptar también tarjetas bancarias, pero es mejor no confiar en ello.
 - **No deje propina.** En los restaurantes de China continental no es costumbre.
 - **Pida para compartir.** Los platos se colocan en el centro de la mesa para todos. Pida uno o dos platos menos que el número de comensales, además de un acompañamiento básico como el arroz, y añada más cuando haya visto las raciones.

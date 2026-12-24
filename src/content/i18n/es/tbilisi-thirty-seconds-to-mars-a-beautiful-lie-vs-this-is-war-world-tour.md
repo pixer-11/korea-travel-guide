@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-thirty-seconds-to-mars-a-beautiful-lie-vs-this-is-war-world-tour
-srcHash: 'eda343a777f7'
+srcHash: '44c62758f37a'
 title: 'Thirty Seconds to Mars en Tiflis con A Beautiful Lie vs This Is War World Tour: fecha, entradas y recinto'
 description: La gira A Beautiful Lie vs This Is War World Tour de Thirty Seconds to Mars tiene fecha en Tiflis (Tbilisi) el 27 de mayo de 2027. El escenario es el Rustavi International Motorpark, un circuito de carreras situado a las afueras de la ciudad de Rustavi, a unos 25km al sureste del centro de Tiflis.
 quickAnswer: La gira A Beautiful Lie vs This Is War World Tour de Thirty Seconds to Mars tiene fecha en Tiflis (Tbilisi) el 27 de mayo de 2027. El escenario es el Rustavi International Motorpark, un circuito de carreras situado a las afueras de la ciudad de Rustavi, a unos 25km al sureste del centro de Tiflis. Las entradas y sus precios figuran en la página de venta del promotor, y la mayoría del público se desplaza desde Tiflis en taxi por aplicación o en microbús.
@@ -24,7 +24,7 @@ La gira gira en torno a dos discos. Con *A Beautiful Lie* (2005) llegó el gran 
 
 *This Is War* (2009) apostó por algo aún más grande: estribillos pensados para estadios, coros multitudinarios y temas como "Kings and Queens", "Closer to the Edge" y "Hurricane". Reunir ambos discos en un mismo concierto es un guiño a aquella época en la que el público aprendió a corear cada estribillo de "oh-oh".
 
-La fecha en Tiflis es el 27 de mayo de 2027, y el recinto, el Rustavi International Motorpark. Aquí no figuran horarios ni teloneros porque no se ha anunciado ninguno; el repertorio, por su parte, es cosa del grupo y se descubre esa misma noche.
+La fecha en Tiflis es el 27 de mayo de 2027, y el recinto, el Rustavi International Motorpark. El grupo desvela el repertorio esa misma noche.
 
 ## El recinto: un circuito de carreras en plena estepa
 
@@ -44,7 +44,7 @@ En Tiflis se puede pagar con tarjeta casi en cualquier parte, aunque en los reci
 
 ## Entradas y alojamiento
 
-Los precios, las categorías de entrada y el horario de apertura de puertas figuran en la página de venta del promotor; esta guía no publica cifras. En los grandes conciertos de Tiflis abunda la reventa a través de vendedores no oficiales en redes sociales, y las entradas compradas por esa vía conllevan el riesgo habitual de duplicados.
+Los precios, las categorías de entrada y el horario de apertura de puertas figuran en la página de venta del promotor. En los grandes conciertos de Tiflis abunda la reventa a través de vendedores no oficiales en redes sociales, y las entradas compradas por esa vía conllevan el riesgo habitual de duplicados.
 
 La mayoría de los visitantes se aloja en Tiflis y no en Rustavi, ya que la capital cuenta con muchísimos más hoteles. El casco antiguo (Old Tbilisi), Sololaki y Vera quedan cerca de restaurantes y de los baños de azufre de Abanotubani. Los barrios del sureste, en torno a Isani y Samgori, acortan el trayecto hasta el circuito.
 

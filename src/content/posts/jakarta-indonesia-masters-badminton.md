@@ -94,7 +94,7 @@ Fans who want quantity usually come midweek, when courts run side by side and yo
 
 ## Tickets and official information
 
-PBSI, the Badminton Association of Indonesia, organises the tournament and handles ticketing through its official channels. Session structure and seating categories come from the organiser, as do prices. This guide quotes none of them.
+PBSI, the Badminton Association of Indonesia, organises the tournament and handles ticketing through its official channels. Session structure and seating categories come from the organiser, as do prices.
 
 Order of play is set by the tournament each day once results come in. The BWF tournament software shows draws and results as matches finish. Fans often follow it on their phones between sessions to see which courts are worth watching.
 

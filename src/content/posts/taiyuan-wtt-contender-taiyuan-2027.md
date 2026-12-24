@@ -31,7 +31,7 @@ faq:
   - q: When and where is WTT Contender Taiyuan 2027?
     a: The dates are March 2-7, 2027, and the venue is the Taiyuan Binhe Sports Center in Taiyuan, Shanxi Province, China. World Table Tennis (WTT) is the organiser.
   - q: Where are tickets and the match schedule published?
-    a: World Table Tennis publishes ticket information, draws and the daily order of play on its official site, worldtabletennis.com. Prices are listed there too; this guide does not quote them.
+    a: World Table Tennis publishes ticket information, draws and the daily order of play on its official site, worldtabletennis.com. Prices are listed there too.
   - q: How do international visitors get to Taiyuan?
     a: Most fly into Taiyuan Wusu International Airport or arrive by high-speed train at Taiyuan South Railway Station, on the line that links the city with Beijing and Xi'an. From either one, taxis and ride-hailing apps cover the trip to the Binhe Sports Center.
   - q: Which days are best for spectators?

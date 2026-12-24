@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-milet-asia-tour-hong-kong
-srcHash: 'c4d52d84c4fd'
+srcHash: '1dac3955f3e7'
 title: 'milet Asia Tour en Hong Kong: fecha, entradas y recinto'
 description: La fecha de la milet Asia Tour en Hong Kong es el domingo 24 de enero de 2027, y el recinto es el AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.
 quickAnswer: La fecha de la milet Asia Tour en Hong Kong es el domingo 24 de enero de 2027, y el recinto es el AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Desde la ciudad, lo habitual es tomar el Airport Express, que los días de evento prolonga su recorrido una parada más allá del aeropuerto, hasta la estación AsiaWorld-Expo. Las novedades de la gira las publica la propia milet en su cuenta oficial de X.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al AsiaWorld-Arena desde Central?
     a: En el Airport Express, desde la estación de Hong Kong (Hong Kong Station). Los días de evento, los trenes continúan una parada más allá de la estación del aeropuerto, hasta la estación AsiaWorld-Expo, que da directamente al complejo. El trayecto dura una media hora. Una opción más económica es la línea Tung Chung del MTR hasta Tung Chung y, desde allí, autobús o taxi.
   - q: ¿Dónde se venden las entradas?
-    a: A través de la empresa local de venta de entradas mencionada en el anuncio de la gira, en cuya página figuran el plano de asientos, las categorías de entrada y las normas de acceso. Las novedades de la gira aparecen en la cuenta oficial de milet en X; en esta guía no se indican precios.
+    a: A través de la empresa local de venta de entradas mencionada en el anuncio de la gira, en cuya página figuran el plano de asientos, las categorías de entrada y las normas de acceso. Las novedades de la gira aparecen en la cuenta oficial de milet en X.
   - q: ¿Dónde suelen alojarse los asistentes?
     a: 'Quienes llegan en avión eligen a menudo los hoteles del aeropuerto: el Hong Kong SkyCity Marriott está junto al AsiaWorld-Expo, y el Regal Airport Hotel conecta con la Terminal 1. Otros se alojan en Tung Chung o regresan a Kowloon o a Central en el Airport Express.'
   - q: ¿Qué canciones podría interpretar milet?

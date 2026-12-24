@@ -27,7 +27,7 @@ faq:
   - q: What time should I arrive on the night?
     a: At this venue, audiences generally allow 45-60 minutes before curtain, which covers security screening and finding a seat.
   - q: How long is the show?
-    a: This guide doesn't list an exact runtime. Byrne's comparable theatrical tours, like American Utopia, have typically run around 100-110 minutes without an opener.
+    a: Byrne's comparable theatrical tours, like American Utopia, have typically run around 100-110 minutes without an opener.
   - q: What's nearby if I want to make a night of it?
     a: VivoCity mall sits right next to the venue with dining and shopping, and Sentosa Island's attractions (beaches, Universal Studios Singapore, the cable car) are a short ride away.
 aiGenerated: true

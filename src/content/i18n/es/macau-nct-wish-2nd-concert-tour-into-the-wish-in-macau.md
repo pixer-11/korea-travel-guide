@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-nct-wish-2nd-concert-tour-into-the-wish-in-macau
-srcHash: 'b792792cc584'
+srcHash: '54bf689de32b'
 title: 'NCT WISH 2nd Concert Tour ''INTO THE WISH'' en Macao: fechas, entradas y recinto'
 description: La etapa de Macao del NCT WISH 2nd Concert Tour 'INTO THE WISH' consta de tres fechas, del 26 al 28 de marzo de 2027. El recinto es el Galaxy Arena, dentro del complejo Galaxy Macau, en Cotai.
 quickAnswer: La etapa de Macao del NCT WISH 2nd Concert Tour 'INTO THE WISH' consta de tres fechas, del 26 al 28 de marzo de 2027, y el recinto es el Galaxy Arena, dentro del complejo Galaxy Macau, en Cotai. El organizador publica las entradas y el calendario de los conciertos en la lista de eventos de la sección de venta de entradas de su web, galaxymacau.com.
@@ -30,7 +30,7 @@ Al haber tres noches seguidas, muchos fans asisten a más de un concierto. Unos 
 
 NCT WISH es la unidad de NCT que SM Entertainment tiene con base en Corea y Japón. La forman Sion, Riku, Yushi, Jaehee, Ryo y Sakuya. Sus canciones tienden a ser luminosas y alegres, y su puesta en escena transmite un aire colegial, de paso a la madurez.
 
-El título, 'INTO THE WISH: Face Our WISH', deja claro que se trata de su segunda gira completa de conciertos y no de un encuentro con fans. Aquí no se indican ni el repertorio ni la duración. La información oficial de cada fecha figura en las páginas de venta de entradas de Galaxy Macau.
+El título, 'INTO THE WISH: Face Our WISH', deja claro que se trata de su segunda gira completa de conciertos y no de un encuentro con fans. La información oficial de cada fecha figura en las páginas de venta de entradas de Galaxy Macau.
 
 ## Entradas y páginas oficiales
 

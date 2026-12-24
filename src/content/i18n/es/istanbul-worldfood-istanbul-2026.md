@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-worldfood-istanbul-2026
-srcHash: 'b9cd56a412aa'
+srcHash: '85b559012d5f'
 title: 'WorldFood Istanbul 2026: fechas, entradas y recinto (Estambul)'
 description: Las fechas de WorldFood Istanbul 2026 son del 15 al 18 de diciembre de 2026, en el Istanbul Expo Center (İstanbul Fuar Merkezi) de Yeşilköy, en la orilla europea de Estambul.
 quickAnswer: Las fechas de WorldFood Istanbul 2026 son del 15 al 18 de diciembre de 2026, y su sede es el Istanbul Expo Center (İstanbul Fuar Merkezi), en el barrio de Yeşilköy, en la orilla europea de Estambul. Es la 34.ª edición de esta feria comercial internacional de la industria alimentaria. En la web oficial de WorldFood Istanbul, el organizador publica el registro de visitantes y las condiciones de acceso. El metro M1A para justo al lado del recinto.
@@ -34,7 +34,7 @@ Por eso, el número de pabellón importa aquí más que en un recinto pequeño. 
 
 El acceso no se gestiona en taquilla, sino mediante registro. En su web oficial de WorldFood Istanbul, el organizador publica las fechas, el recinto, la lista de expositores y el registro de visitantes. La feria está pensada para profesionales de la alimentación y las bebidas. Lo habitual es que los visitantes profesionales se registren en línea para obtener una acreditación, que se escanea en la entrada.
 
-Esta guía no recoge ningún precio de entrada. Las condiciones vigentes para visitantes figuran en la web oficial. Los visitantes extranjeros suelen tramitar el visado turco o el visado electrónico según las normas que correspondan a su nacionalidad. Muchos llevan, junto al pasaporte, una copia impresa de su registro.
+Las condiciones vigentes para visitantes figuran en la web oficial. Los visitantes extranjeros suelen tramitar el visado turco o el visado electrónico según las normas que correspondan a su nacionalidad. Muchos llevan, junto al pasaporte, una copia impresa de su registro.
 
 ## Cómo llegar en la M1A
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: buenos-aires-slayer-buenos-aires-2026
-srcHash: 'b11dbd5b2d47'
+srcHash: '275d2928c10c'
 title: 'Slayer en Buenos Aires 2026: fecha, entradas y estadio (Buenos Aires)'
 description: El concierto de Slayer en Buenos Aires 2026 es el lunes 14 de diciembre de 2026, en el Movistar Arena de Villa Crespo, Buenos Aires.
-quickAnswer: El concierto de Slayer en Buenos Aires 2026 es el lunes 14 de diciembre de 2026, en el Movistar Arena de Villa Crespo, Buenos Aires. Hasta este estadio cubierto se llega a pie desde las estaciones Dorrego y Malabia de la línea B del Subte. El recinto publica las entradas y el horario de apertura de puertas en la página del evento. Esta guía no menciona ningún telonero.
+quickAnswer: El concierto de Slayer en Buenos Aires 2026 es el lunes 14 de diciembre de 2026, en el Movistar Arena de Villa Crespo, Buenos Aires. Hasta este estadio cubierto se llega a pie desde las estaciones Dorrego y Malabia de la línea B del Subte. El recinto publica las entradas y el horario de apertura de puertas en la página del evento.
 faq:
   - q: ¿Cuándo y dónde toca Slayer en Buenos Aires en 2026?
     a: Slayer toca el lunes 14 de diciembre de 2026 en el Movistar Arena de Villa Crespo, Buenos Aires.

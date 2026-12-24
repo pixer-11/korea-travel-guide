@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-txt-tomorrow-x-together-world-tour-steal-the-wind
-srcHash: '4d77e15f2e39'
+srcHash: 'a4556ae458df'
 title: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站：日期、门票与场馆
 description: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站的演出日期为2027年3月13日（星期六）。2027年的日期、场馆和门票信息以巡演主办方的官方公告为准。
 quickAnswer: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站的演出日期为2027年3月13日（星期六）。2027年的日期、场馆和门票信息以巡演主办方的官方公告为准。这是该团第五次世界巡演，吉隆坡是其中一站，同一轮巡演还包括高雄和雅加达。
@@ -34,7 +34,7 @@ faq:
 - **粉丝会优先购票**。Big Hit旗下艺人通常会在公开发售前安排会员优先购票，资格与Weverse会员绑定。
 - **实名核验**。在这一地区，K-pop演出普遍采用实名票，入场时还会查验证件，因此从官方渠道以外转手购票，风险不容小觑。
 
-本文不提供票价。各档座位及其价格均列在售票平台上。
+各档座位及其价格均列在售票平台上。
 
 ## 吉隆坡的大型K-pop演出场地
 

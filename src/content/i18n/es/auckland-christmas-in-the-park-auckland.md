@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-christmas-in-the-park-auckland
-srcHash: '9b0d0d2838ea'
+srcHash: 'c9d8d4c68643'
 title: 'Christmas in the Park Auckland: fechas, entradas y recinto (Auckland)'
 description: La fecha anunciada para Coca-Cola Christmas in the Park Auckland era el sábado 12 de diciembre de 2026. El escenario era Auckland Domain, el gran parque que linda con el centro de la ciudad, cerca de Parnell y Grafton.
 quickAnswer: La fecha anunciada para Coca-Cola Christmas in the Park Auckland era el sábado 12 de diciembre de 2026. El escenario era Auckland Domain, el gran parque que linda con el centro de la ciudad, cerca de Parnell y Grafton. No se cobraba entrada al césped principal del concierto y el público podía llegar a las 250,000 personas. Por eso la mayoría acudía en tren o a pie con su manta de pícnic y se quedaba hasta el final.
@@ -26,7 +26,7 @@ Como el terreno desciende suavemente hacia el escenario, incluso desde las últi
 
 ## En qué consistía la velada
 
-El formato apenas ha variado en años: un concierto largo de villancicos y éxitos populares, pensado para toda la familia. Las ediciones anteriores terminaron con fuegos artificiales sobre el Domain. El cartel, el orden de actuaciones y el plano del recinto se publicaban en la web oficial del organizador, y esta guía no recoge ni artistas ni horarios.
+El formato apenas ha variado en años: un concierto largo de villancicos y éxitos populares, pensado para toda la familia. Las ediciones anteriores terminaron con fuegos artificiales sobre el Domain. El cartel, el orden de actuaciones y el plano del recinto se publicaban en la web oficial del organizador.
 
 El espectáculo siempre se ha concebido tanto para la televisión como para el público del césped, de ahí su gran despliegue escénico y sus pantallas. Ese montaje se adaptaba bien a una multitud tan numerosa. Quien estaba a media ladera miraba las pantallas tanto como el escenario, sin que por ello se perdiera la sensación de acontecimiento compartido.
 

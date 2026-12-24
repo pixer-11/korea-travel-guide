@@ -42,7 +42,7 @@ faq:
   - q: Where are tickets sold?
     a: BookMyShow is the ticketing platform and organiser. The event page, ticket categories and current prices are on in.bookmyshow.com and in the BookMyShow app.
   - q: How long does a Foo Fighters show usually last?
-    a: The band is known for long sets that regularly run past two hours. The exact setlist is not published in advance.
+    a: The band is known for long sets that regularly run past two hours.
   - q: What is the weather like in Bengaluru in late January?
     a: Late January is dry and mild. Evenings often cool into the mid-teens Celsius, so concert-goers usually bring a light layer.
   - q: How do people get home after big concerts in Bengaluru?
@@ -73,11 +73,11 @@ A few things Indian concert-goers usually keep in mind:
 - **Read the category names closely.** Large shows in India often split the floor into tiered standing zones, and the zone names matter more than the price.
 - **Keep the confirmation in the app.** Gate staff usually scan the code there or on the emailed copy.
 
-Prices and category details appear on the BookMyShow event page. They are not repeated here.
+Prices and category details appear on the BookMyShow event page.
 
 ## What a Foo Fighters night sounds like
 
-Dave Grohl started Foo Fighters in 1994 after Nirvana ended. Since then the band has filled stadiums with songs that reached every college hostel in India through the 2000s. The night's actual setlist is not known in advance, but the band's best-known songs are easy to name:
+Dave Grohl started Foo Fighters in 1994 after Nirvana ended. Since then the band has filled stadiums with songs that reached every college hostel in India through the 2000s. The band's best-known songs include:
 
 - "Everlong"
 - "My Hero"

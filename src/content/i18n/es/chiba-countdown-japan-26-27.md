@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiba-countdown-japan-26-27
-srcHash: '7e58f1e44bbb'
+srcHash: 'e2573bfd399c'
 title: 'Countdown Japan 26/27: fechas, entradas y recinto (Chiba)'
 description: Las fechas de Countdown Japan 26/27 en Makuhari Messe (Chiba) son del 26 al 31 de diciembre de 2026. El 28 de diciembre no hay programación, así que el festival suma cinco jornadas y 179 artistas.
 quickAnswer: Las fechas de Countdown Japan 26/27 en Makuhari Messe (Chiba) son del 26 al 31 de diciembre de 2026. El 28 de diciembre no hay programación, así que el festival suma cinco jornadas y 179 artistas. La última jornada es la de Nochevieja. El recinto queda a un corto paseo de la estación de Kaihin-Makuhari, en la línea JR Keiyo, a una media hora de la estación de Tokio. El organizador publica las entradas y los horarios en su web oficial.
@@ -56,7 +56,7 @@ Pasada la medianoche del 31, la principal preocupación son los trenes. En Noche
 
 El festival lo organiza rockin'on, la editorial musical japonesa que también produce el Rock in Japan Festival. En la web oficial de Countdown Japan figuran las fechas, el cartel de cada día, los horarios y la información sobre entradas, que se venden tanto para un solo día como para varios.
 
-El día del festival, lo habitual es canjear la entrada por una pulsera en el acceso. Hay que llevarla durante toda la visita, ya que permite volver a entrar. Los precios y los canales de venta aparecen en la web oficial. Esta guía no incluye cifras.
+El día del festival, lo habitual es canjear la entrada por una pulsera en el acceso. Hay que llevarla durante toda la visita, ya que permite volver a entrar. Los precios y los canales de venta aparecen en la web oficial.
 
 ## Normas de convivencia en los pabellones
 

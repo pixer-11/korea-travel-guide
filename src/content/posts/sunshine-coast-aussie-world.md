@@ -37,7 +37,7 @@ place:
 tags:
   - "sunshine coast"
   - "hidden gem"
-quickAnswer: "Aussie World is a long-running family theme park at 1 Downunder Dr, Palmview, on the Sunshine Coast just off the Bruce Highway. It has a mix of rides, shops and casual food, and suits families with younger kids better than thrill-seekers. Plan on half a day to a full day, and check opening days and ticket prices on the official site before you drive out, since hours aren't listed here."
+quickAnswer: Aussie World is a long-running family theme park at 1 Downunder Dr, Palmview, on the Sunshine Coast just off the Bruce Highway. It has a mix of rides, shops and casual food, and suits families with younger kids better than thrill-seekers. Plan on half a day to a full day, and check opening days and ticket prices on the official site before you drive out.
 faq:
   - q: "Where is Aussie World and how do I get there?"
     a: "It's at 1 Downunder Dr, Palmview, beside the Bruce Highway (M1) on the southern Sunshine Coast. Driving is easiest: roughly an hour north of Brisbane, and a short run inland from Mooloolaba or Maroochydore. Public transport to the site is limited."

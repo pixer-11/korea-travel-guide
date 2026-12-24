@@ -49,7 +49,7 @@ The half marathon is the standard 21.1 km. The fun run suits walkers, families a
 
 ## Registration on runlah.com
 
-Entries go through one site. Registration, race categories and the event schedule are published on runlah.com, on the TSR2027 page. Start times, kit collection details and entry fees appear there, so this guide doesn't repeat them.
+Entries go through one site. Registration, race categories and the event schedule are published on runlah.com, on the TSR2027 page. Start times, kit collection details and entry fees also appear there.
 
 Bangkok road races usually start before sunrise to beat the heat. Runners typically plan their journey around a pre-dawn start. Bib and kit collection at Thai races normally happens on set days before the race, and those days are listed on the registration platform.
 

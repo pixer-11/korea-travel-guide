@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-byd-singapore-international-marathon-standard-chartered-singapore-mara
-srcHash: '359d2e029ae9'
+srcHash: 'b954023baea5'
 title: 'Maratón Internacional BYD de Singapur (Standard Chartered Singapore Marathon): fechas, inscripciones y recorrido (Singapur)'
 description: Las fechas anunciadas del Maratón Internacional BYD de Singapur (Standard Chartered Singapore Marathon) eran del 4 al 6 de diciembre de 2026. Esa edición estrenaba un formato de dos jornadas, con el medio maratón y el maratón en días distintos.
 quickAnswer: Las fechas anunciadas del Maratón Internacional BYD de Singapur (BYD Singapore International Marathon), también llamado Standard Chartered Singapore Marathon, eran del 4 al 6 de diciembre de 2026. La gran novedad era un formato de dos jornadas, con el medio maratón y el maratón completo en días distintos. La prueba reunía a más de 55,000 corredores. En la web oficial de la carrera se encontraban las inscripciones, que hacían las veces de entradas, y toda la información sobre el recorrido.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo era el Maratón Internacional BYD de Singapur en 2026?
     a: Las fechas anunciadas eran del 4 al 6 de diciembre de 2026. Con el nuevo formato de dos jornadas, el medio maratón y el maratón completo se corrían en días distintos.
   - q: ¿Dónde se conseguían las inscripciones o entradas?
-    a: Las inscripciones se vendían en la web oficial de la carrera, que también detallaba las categorías y el recorrido. Esta guía no recoge precios.
+    a: Las inscripciones se vendían en la web oficial de la carrera, que también detallaba las categorías y el recorrido.
   - q: ¿Dónde se disputaba la carrera?
     a: Por las calles de Singapur. En ediciones anteriores, el recorrido se centraba en el Distrito Cívico (Civic District) y en Marina Bay, en torno al Padang y al Esplanade. Los planos del recorrido de 2026 figuraban en la web oficial.
   - q: ¿Qué estación de MRT quedaba más cerca?
@@ -40,7 +40,7 @@ Una carrera de estas dimensiones conlleva cortes de calles en todo el centro. Lo
 
 ## Inscripciones y formato de dos jornadas
 
-Las inscripciones cumplían la función de entradas. Se vendían en la web oficial de la carrera, donde también se detallaban las distancias de cada categoría. Esta guía no recoge precios para 2026.
+Las inscripciones cumplían la función de entradas. Se vendían en la web oficial de la carrera, donde también se detallaban las distancias de cada categoría.
 
 Repartir la prueba en dos días tenía consecuencias prácticas:
 

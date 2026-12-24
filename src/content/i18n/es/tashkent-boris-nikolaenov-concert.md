@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-boris-nikolaenov-concert
-srcHash: '570d226646be'
+srcHash: 'e9bd4b19ef97'
 title: 'Concierto de Boris Nikolaenov en Taskent: fechas, entradas y recinto'
 description: El concierto de Boris Nikolaenov en Taskent es el 15 de enero de 2027 en el Complejo Deportivo Yunusabad, situado en Yunusobod, distrito del norte de la ciudad.
 quickAnswer: El concierto de Boris Nikolaenov en Taskent es el 15 de enero de 2027 en el Complejo Deportivo Yunusabad, situado en Yunusobod, distrito del norte de la ciudad. Las entradas y el plano de asientos corren a cargo del organizador, que es quien informa de los precios y los horarios de inicio. Para llegar en una fría noche de enero, la mayoría del público toma la línea Yunusobod del metro o pide un taxi por aplicación.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Complejo Deportivo Yunusabad?
     a: La línea Yunusobod del metro sube hacia el norte hasta el distrito, y en el centro se puede hacer transbordo a ella en la estación Amir Temur Xiyoboni. La otra opción habitual son los taxis de Yandex Go, que muestran la tarifa por adelantado.
   - q: ¿Dónde se publican las entradas y los horarios?
-    a: El plano de asientos, los precios y los horarios de apertura de puertas y de inicio están en manos del organizador del concierto y de sus canales de venta. Esta guía no los recoge porque varían de un espectáculo a otro.
+    a: El plano de asientos, los precios y los horarios de apertura de puertas y de inicio están en manos del organizador del concierto y de sus canales de venta. Estos datos varían de un espectáculo a otro.
   - q: ¿Qué tiempo hace en Taskent a mediados de enero?
     a: Es la época más fría del año. De noche las temperaturas suelen bajar de cero y puede nevar, así que casi todo el mundo va con un abrigo grueso y lo deja en el guardarropa del recinto.
   - q: ¿Hace falta hablar ruso para disfrutar del concierto?
@@ -30,7 +30,7 @@ El concierto se resume en tres datos fijos.
 - **Cuándo:** 15 de enero de 2027
 - **Dónde:** Complejo Deportivo Yunusabad (Yunusobod Sport Majmuasi), distrito de Yunusobod, Taskent
 
-Los detalles que cambian de un espectáculo a otro, como la apertura de puertas, la hora de inicio, las zonas de asientos y los precios, dependen del organizador. Aquí no figura ninguno, porque cualquier cifra que publicáramos sería una suposición. La venta de entradas y el plano de asientos del recinto corren a cargo del organizador y de sus canales de venta.
+Los detalles que cambian de un espectáculo a otro, como la apertura de puertas, la hora de inicio, las zonas de asientos y los precios, dependen del organizador. La venta de entradas y el plano de asientos del recinto corren a cargo del organizador y de sus canales de venta.
 
 ## Por qué un concierto en ruso llena un pabellón en Taskent
 

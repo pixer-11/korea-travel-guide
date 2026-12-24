@@ -62,7 +62,7 @@ That's the reason to come here. The Gori Ethnographic Museum sits at number 12, 
 
 Expect a museum about how people lived, not about who ruled them. Ethnographic collections in Georgia usually cover village life in a region. In Gori's case that region is Shida Kartli, the farming heartland of the Mtkvari valley around the town.
 
-We can't give you a reliable inventory of the rooms, and we won't make one up. What you can do is go in with questions. These are the threads worth pulling in any Georgian folk collection:
+Go in with a few questions in mind. These are the threads worth pulling in any Georgian folk collection:
 
 - **Wine and the qvevri**, the clay vessel buried in the ground that Georgians have used for millennia
 - **Costume and textiles**, and how they differed from one valley to the next

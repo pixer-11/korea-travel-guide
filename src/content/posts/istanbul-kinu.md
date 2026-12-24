@@ -52,7 +52,7 @@ faq:
   - q: What makes kinu different from a regular Istanbul café?
     a: It's a dedicated matcha bar rather than a general café, with a Japanese-minimalist interior of stainless steel, timber, and concrete, built by lifestyle platform Illusory Superiority specifically around matcha culture.
   - q: Do I need a reservation?
-    a: This isn't confirmed publicly yet since kinu is a recent opening. Check their current social media or call ahead to confirm whether they take reservations or operate walk-in only.
+    a: Check their current social media or call ahead to confirm whether they take reservations or operate walk-in only.
   - q: When is the best time to visit to avoid crowds?
     a: Weekday mornings or early afternoons are typically calmer than late afternoon and evening, when Beyoğlu's café crowd peaks.
   - q: How much should I budget, and what's on the menu?

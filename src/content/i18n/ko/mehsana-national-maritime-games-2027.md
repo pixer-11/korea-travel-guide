@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: mehsana-national-maritime-games-2027
-srcHash: '2478edf4a2fd'
+srcHash: 'fd9c06ebe0da'
 title: '2027 전국 해양 경기대회: 일정, 티켓, 장소 안내(메사나)'
 description: 2027 전국 해양 경기대회의 일정은 2027년 1월 5~12일이며, 장소는 구자라트주 메사나 인근의 간팟 대학교 캠퍼스입니다.
 quickAnswer: 2027 전국 해양 경기대회(National Maritime Games 2027)의 일정은 2027년 1월 5~12일이며, 장소는 구자라트주 메사나(Mehsana) 인근의 간팟 대학교 캠퍼스(Ganpat University Campus)입니다. 첫 대회인 이번 대회에는 28개 종목이 마련되어 있고, 인도 해양 부문 전역에서 모인 참가자는 5,000명이 넘습니다. 티켓과 일정은 주최 측이 nationalmaritimegames.org에 공개합니다.
@@ -77,6 +77,6 @@ faq:
 
 주최 측은 공식 사이트 nationalmaritimegames.org에 티켓 정보와 경기 일정을 공개합니다. 어느 날 어떤 종목이 열리는지, 관람객은 어떻게 입장하는지에 관한 유일한 공식 정보처가 이곳입니다.
 
-이 글에서는 티켓 가격을 다루지 않습니다. 관람객에게 적용되는 요금은 nationalmaritimegames.org에 안내되어 있습니다.
+관람객에게 적용되는 요금은 nationalmaritimegames.org에 안내되어 있습니다.
 
 참가자가 5,000명이 넘고 경기 일정이 8일에 이르는 만큼, 캠퍼스는 개막 무렵과 마지막 며칠에 가장 붐빕니다. 운동장 사이를 좀 더 여유롭게 거닐고 싶은 사람에게는 대개 주 중반 경기가 잘 맞습니다.

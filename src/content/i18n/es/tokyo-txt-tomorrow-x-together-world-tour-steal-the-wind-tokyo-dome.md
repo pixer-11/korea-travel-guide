@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-txt-tomorrow-x-together-world-tour-steal-the-wind-tokyo-dome
-srcHash: '52ad58e80b94'
+srcHash: '0885a4562929'
 title: 'TXT (Tomorrow X Together) World Tour: Steal the Wind - Tokyo Dome: fechas, entradas y recinto (Tokio)'
 description: 'Las fechas en Tokio de TXT (Tomorrow X Together) World Tour: Steal the Wind - Tokyo Dome son el 7 y el 8 de enero de 2027, en el Tokyo Dome, situado en el barrio tokiota de Bunkyo.'
 quickAnswer: 'Las fechas en Tokio de TXT (Tomorrow X Together) World Tour: Steal the Wind - Tokyo Dome son el 7 y el 8 de enero de 2027, en el Tokyo Dome, situado en el barrio tokiota de Bunkyo. El organizador publica la información sobre las entradas. En Japón, las entradas de conciertos suelen adjudicarse por sorteo, son nominativas y se comprueba la identidad en el acceso. La mayoría de los fans llega en tren hasta la estación de Suidobashi (línea JR Chuo-Sobu o línea Toei Mita) o hasta la de Korakuen (líneas Marunouchi y Namboku).'
@@ -24,7 +24,7 @@ El Tokyo Dome es un estadio coronado por un suave techo blanco. Los tokiotas lo 
 
 Dentro de la gira mundial Steal the Wind de Tomorrow X Together, las fechas en Tokio son el 7 y el 8 de enero de 2027, y el Tokyo Dome es el recinto de ambas noches. Soobin, Yeonjun, Beomgyu, Taehyun y Hueningkai debutaron con Big Hit en 2019. Actuar en este estadio sitúa al grupo en el reducido círculo de artistas de K-pop capaces de llenar dos veces la sala de conciertos más célebre de Japón.
 
-El organizador da a conocer el repertorio, los horarios de inicio y los enlaces de venta de entradas, que no se reproducen en esta guía.
+El organizador da a conocer el repertorio, los horarios de inicio y los enlaces de venta de entradas.
 
 ## Así funcionan las entradas japonesas para TXT
 

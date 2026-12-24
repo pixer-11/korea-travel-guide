@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-firstborn
-srcHash: '0e24e7f26f36'
+srcHash: '1d76e4460eae'
 title: 'Firstborn: dónde comer en Los Ángeles'
 description: En el barrio chino de Los Ángeles, el chef y propietario Anthony Wang dirige Firstborn, un restaurante chino-estadounidense de menú degustación de temporada que ocupó el puesto n.º 2 en la lista de Yelp de los mejores restaurantes nuevos de 2026.
 quickAnswer: En el barrio chino de Los Ángeles, el chef y propietario Anthony Wang dirige Firstborn, un restaurante chino-estadounidense de menú degustación de temporada que ocupó el puesto n.º 2 en la lista de Yelp de los mejores restaurantes nuevos de 2026. Conviene reservar con antelación y, antes de ir, consultar directamente con el restaurante el horario vigente y las condiciones de la reserva. Si llega en la línea A del metro hasta la estación de Chinatown, se ahorrará la búsqueda de aparcamiento.
@@ -26,7 +26,7 @@ Pese a ser una incorporación reciente al barrio chino, ya figura en una lista d
 
 Aquí no se elige de una carta, sino que uno se compromete con una secuencia de platos, y ese formato condiciona toda la noche. La cena ocupa un bloque de tiempo fijo, los pases llegan al ritmo que marca la cocina y nadie pierde la velada discutiendo qué platos compartir.
 
-Como Firstborn renueva su menú con cada estación, preferimos no enumerar platos: cualquiera que mencionáramos podría haber desaparecido ya. Lo mejor es aceptar el menú tal como se presente esa noche.
+Firstborn renueva su menú con cada estación. Lo mejor es aceptar el menú tal como se presente esa noche.
 
 El entorno forma parte del atractivo. El barrio chino de Los Ángeles se extiende justo al norte del centro, al pie de Elysian Park y de la colina donde se alza el Dodger Stadium. En sus manzanas conviven restaurantes y panaderías de toda la vida con un número creciente de locales nuevos dirigidos por chefs, y Firstborn es uno de estos recién llegados.
 
@@ -67,7 +67,7 @@ Un menú degustación no funciona como un restaurante de barrio, y algunas costu
 - **Infórmese sobre las propinas.** En Estados Unidos, lo habitual en los restaurantes con servicio de mesa es dejar entre un 18 y un 22 por ciento. Algunos menús degustación incluyen en su lugar un cargo por servicio, así que revise la cuenta antes de añadir propina.
 - **Cuente con pagar con tarjeta.** Es la norma en los restaurantes de este nivel en Los Ángeles.
 
-No podemos confirmar el precio, de modo que consulte la página de reservas o el sitio web del restaurante para conocer la tarifa vigente. Dé por hecho que un menú degustación de varios pases costará más que una cena a la carta en el mismo barrio.
+Consulte la página de reservas o el sitio web del restaurante para conocer la tarifa vigente. Dé por hecho que un menú degustación de varios pases costará más que una cena a la carta en el mismo barrio.
 
 ## Antes y después de la cena
 

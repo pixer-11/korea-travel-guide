@@ -58,7 +58,7 @@ The date is Sunday 17 January 2027, and the venue is Co-op Live. The organiser i
 
 The NBA publishes ticket links and event information at **nbaevents.nba.com/manchester**, and that page is also the official ticket page for the game. International games draw fans from across Britain and continental Europe. Supporters usually use the league's own page as their starting point, because it links to the authorised sellers.
 
-Tip-off time and seat prices are on that page. They are not repeated here.
+Tip-off time and seat prices are on that page.
 
 ## Co-op Live and the Etihad Campus
 

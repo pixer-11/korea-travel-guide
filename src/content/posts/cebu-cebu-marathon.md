@@ -62,7 +62,7 @@ The course is **AIMS-certified**. That means the Association of International Ma
 
 ## Registration, route and race kit
 
-The organiser publishes registration links, the route map, the start and finish area and the race-kit collection details on its official site. Those pages are the source for entry categories and fees too. This guide prints no prices, because any figure here would be a guess.
+The organiser publishes registration links, the route map, the start and finish area and the race-kit collection details on its official site. Those pages are the source for entry categories and fees too.
 
 Entrants in big Philippine road races usually pick up their kits in the days before race day. That leaves a gap of a day or two in the city, and most out-of-town runners fill it with an easy shakeout jog and a slow walk around the old downtown.
 

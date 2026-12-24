@@ -56,7 +56,7 @@ The 2027 festival takes place in late January in Ulaanbaatar. The 2026 edition r
 
 Chinggis Khaany Khuree is a heritage-themed complex, not a stadium in the city centre. Visitors usually get there by taxi from central Ulaanbaatar rather than on foot.
 
-The organiser sets the start times and ticket arrangements. This guide names no ticketing platform and lists no programme details or prices.
+The organiser sets the start times and ticket arrangements.
 
 ## Surviving a Ulaanbaatar January
 

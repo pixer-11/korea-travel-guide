@@ -25,7 +25,7 @@ faq:
   - q: How do I get to Val d'Isère for the race?
     a: Bourg-Saint-Maurice is the nearest train station, about 30 km away by road on the D902. Geneva, Lyon and Chambéry are the main airports, with transfer coaches running in the ski season. Winter tyres or chains are required on the road when conditions call for them.
   - q: Where are tickets and spectator information available?
-    a: Ticketing, grandstand access and spectator zones are on the event's official site and with the Val d'Isère tourist office. This guide gives no prices; those sources carry the current details.
+    a: Ticketing, grandstand access and spectator zones are on the event's official site and with the Val d'Isère tourist office.
   - q: Can I ski while I'm there for the race?
     a: Yes. The race is usually on one of the first open weekends of the Espace Killy season. Many spectators ride the Olympique gondola up between runs, ski, and come back down for the second run.
 aiGenerated: true
@@ -67,7 +67,7 @@ On race weekend the whole village fills up. Visitors usually stay in Val d'Isèr
 
 The finish area is a wide snow bowl with grandstand seating and standing room behind the barriers. A big screen shows the top of the course, so you can follow each racer all the way down. The leader's box sits right by the line, and the reaction when a time drops to first is a large part of the atmosphere.
 
-Ticket arrangements, grandstand access and spectator zones are set out on the event's official site and by the Val d'Isère tourist office. No prices are given here, so use those sources for current details.
+Ticket arrangements, grandstand access and spectator zones are set out on the event's official site and by the Val d'Isère tourist office.
 
 Bring proper mountain clothing. In mid-December the valley floor sits at about 1,850 m, and standing still in the shadow of the Face gets cold quickly. Insulated boots matter more than a ski jacket.
 

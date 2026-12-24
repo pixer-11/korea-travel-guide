@@ -66,7 +66,7 @@ Fans in the stands usually know the words to the crossover hits, including:
 - "Sabor Fresa"
 - "Harley Quinn", recorded with Marshmello
 
-The setlist and any guest appearances for these dates are not known, so treat the list above as the catalogue people sing, not a running order.
+The list above includes songs the crowd sings along to and does not indicate the running order.
 
 ## Palacio de los Deportes, the "Domo de Cobre"
 

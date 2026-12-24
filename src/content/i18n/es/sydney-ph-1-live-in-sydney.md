@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: sydney-ph-1-live-in-sydney
-srcHash: 'fa2d89042b99'
+srcHash: '6d0df85226c8'
 title: 'pH-1 Live in Sydney: fecha, entradas y recinto (Sídney)'
 description: pH-1 Live in Sydney es un concierto único en el Liberty Hall de Moore Park, en Sídney, con fecha del 15 de enero de 2027.
-quickAnswer: pH-1 Live in Sydney es un concierto único en el Liberty Hall de Moore Park, en Sídney, con fecha del 15 de enero de 2027. El recinto forma parte del Entertainment Quarter, junto a Fox Studios, y queda a pocos minutos a pie de la parada de tren ligero de Moore Park. Los datos sobre entradas, apertura de puertas y edad mínima figuran en la página de venta del concierto; en esta guía no se indica ningún precio.
+quickAnswer: pH-1 Live in Sydney es un concierto único en el Liberty Hall de Moore Park, en Sídney, con fecha del 15 de enero de 2027. El recinto forma parte del Entertainment Quarter, junto a Fox Studios, y queda a pocos minutos a pie de la parada de tren ligero de Moore Park. Los datos sobre entradas, apertura de puertas y edad mínima figuran en la página de venta del concierto.
 faq:
   - q: ¿Cuándo y dónde es pH-1 Live in Sydney?
     a: La fecha es el 15 de enero de 2027 y el recinto es el Liberty Hall, en el Entertainment Quarter de Moore Park, en Sídney.
@@ -22,7 +22,7 @@ faq:
 
 La fecha de Sídney es el 15 de enero de 2027. El escenario es el Liberty Hall, situado dentro del Entertainment Quarter de Moore Park, a pocos kilómetros al sureste del centro financiero de la ciudad.
 
-Se trata de una sola noche, ya que este anuncio no incluye ninguna otra fecha en Australia. Para el público aficionado al hip-hop coreano de Sídney es, por tanto, la única oportunidad de escuchar a pH-1 en directo en una sala pensada para conciertos de formato club. El precio de las entradas, la hora de apertura de puertas y la política de edad aparecen en la página de venta del concierto, no en esta guía.
+Se trata de una sola noche. Para el público aficionado al hip-hop coreano de Sídney es, por tanto, la única oportunidad de escuchar a pH-1 en directo en una sala pensada para conciertos de formato club. El precio de las entradas, la hora de apertura de puertas y la política de edad aparecen en la página de venta del concierto.
 
 ## El rapero detrás del nombre
 

@@ -45,7 +45,7 @@ draft: false
 
 This staging has a single night. TAMERLANO Opera is dated Sunday, January 31, 2027, and the venue is Peoples' Friendship Palace in Tashkent. Tickets and the schedule for the evening are on iticket.uz, the city's main online box office for concerts and theatre.
 
-Start time, cast and running time belong to the event listing, so they are not repeated here. With one performance, the whole audience comes in through the same doors on the same evening. That shapes everything from the metro platform to the cloakroom queue.
+The event listing gives the start time, cast and running time. With one performance, the whole audience comes in through the same doors on the same evening. That shapes everything from the metro platform to the cloakroom queue.
 
 ## Which Tamerlano, and why it lands differently here
 

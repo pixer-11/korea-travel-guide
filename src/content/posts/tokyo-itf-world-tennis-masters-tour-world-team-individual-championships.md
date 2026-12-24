@@ -25,7 +25,7 @@ gallery: []
 tags:
   - tokyo
   - event
-quickAnswer: The ITF World Tennis Masters Tour (World Team & Individual Championships) runs November 11-15, 2026 at Ariake Tennis Forest Park in Tokyo's Ariake district, with draws for the 30 and 35 age categories. The nearest station is Ariake-tennis-no-mori on the Yurikamome line, a short walk from the courts. The ITF, which runs the Masters Tour, is the source for draws, results and spectator details. No prices are given here.
+quickAnswer: The ITF World Tennis Masters Tour (World Team & Individual Championships) runs November 11-15, 2026 at Ariake Tennis Forest Park in Tokyo's Ariake district, with draws for the 30 and 35 age categories. The nearest station is Ariake-tennis-no-mori on the Yurikamome line, a short walk from the courts. The ITF, which runs the Masters Tour, is the source for draws, results and spectator details.
 faq:
   - q: When and where is the ITF World Tennis Masters Tour World Championships in Tokyo?
     a: It runs November 11-15, 2026 at Ariake Tennis Forest Park, in Tokyo's Ariake district (Kōtō ward), on the Tokyo Bay waterfront.
@@ -104,6 +104,6 @@ Visitors on a tennis-focused trip usually stay in Toyosu or Shiodome. Both are o
 
 ## Where dates, draws and results live
 
-The International Tennis Federation organises the World Tennis Masters Tour. Its Masters Tour pages carry the tournament's draws and results, along with entry details for players. The tournament runs November 11-15, 2026 at Ariake Tennis Forest Park. Day-by-day schedules and court assignments come from the organiser, not from this guide.
+The International Tennis Federation organises the World Tennis Masters Tour. Its Masters Tour pages carry the tournament's draws and results, along with entry details for players. The tournament runs November 11-15, 2026 at Ariake Tennis Forest Park. The organiser was responsible for daily schedules and court assignments.
 
 The Coliseum and the outer courts can be used differently from one day to the next. Spectators following a particular player or nation usually start at the tournament desk or the posted order of play when they reach the park.

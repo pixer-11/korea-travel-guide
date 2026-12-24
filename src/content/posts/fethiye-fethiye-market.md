@@ -32,18 +32,18 @@ place:
 tags:
   - "fethiye"
   - "local market"
-quickAnswer: "Fethiye Market is a neighbourhood grocery store at Ölüdeniz Caddesi No:22 in Taşyaka, Fethiye, on the main road that climbs out of town towards Hisarönü and Ölüdeniz. It works best as a supply stop for self-caterers staying on that side of town. It is not the big weekly Tuesday bazaar in the town centre, and no opening hours are published here, so check before you go."
+quickAnswer: Fethiye Market is a neighbourhood grocery store at Ölüdeniz Caddesi No:22 in Taşyaka, Fethiye, on the main road that climbs out of town towards Hisarönü and Ölüdeniz. It works best as a supply stop for self-caterers staying on that side of town. It is not the big weekly Tuesday bazaar in the town centre. Check opening hours before you go.
 faq:
-  - q: "Is Fethiye Market the same as the Fethiye Tuesday market?"
-    a: "No. Fethiye Market is a fixed grocery store at Ölüdeniz Caddesi No:22 in Taşyaka. The Tuesday market is a separate weekly street bazaar held beside the canal in central Fethiye."
-  - q: "How do I get to Fethiye Market in Taşyaka?"
-    a: "Take a dolmuş (shared minibus) running along Ölüdeniz Caddesi between central Fethiye and Hisarönü or Ölüdeniz, and ask to get off in Taşyaka. By car, follow the Ölüdeniz road out of the town centre; the store is on the main road."
-  - q: "What are the opening hours?"
-    a: "This guide doesn't list opening hours for this store. Check its current map listing before going, especially if you're making a special trip."
-  - q: "Can I pay by card?"
-    a: "Card and contactless payment are widely used in Turkish shops. Carry some Turkish lira as a backup, and bring your own bag, because plastic bags are charged for at the till."
-  - q: "What's nearby?"
-    a: "Central Fethiye, with the harbour, the Lycian rock tombs and the fish market area, is downhill. Hisarönü and Ölüdeniz's lagoon are uphill along the same road."
+  - q: Is Fethiye Market the same as the Fethiye Tuesday market?
+    a: No. Fethiye Market is a fixed grocery store at Ölüdeniz Caddesi No:22 in Taşyaka. The Tuesday market is a separate weekly street bazaar held beside the canal in central Fethiye.
+  - q: How do I get to Fethiye Market in Taşyaka?
+    a: Take a dolmuş (shared minibus) running along Ölüdeniz Caddesi between central Fethiye and Hisarönü or Ölüdeniz, and ask to get off in Taşyaka. By car, follow the Ölüdeniz road out of the town centre; the store is on the main road.
+  - q: What are the opening hours?
+    a: Check the store's current opening hours on its map listing before going, especially if you're making a special trip.
+  - q: Can I pay by card?
+    a: Card and contactless payment are widely used in Turkish shops. Carry some Turkish lira as a backup, and bring your own bag, because plastic bags are charged for at the till.
+  - q: What's nearby?
+    a: Central Fethiye, with the harbour, the Lycian rock tombs and the fish market area, is downhill. Hisarönü and Ölüdeniz's lagoon are uphill along the same road.
 aiGenerated: true
 draft: false
 ---
@@ -60,7 +60,7 @@ It stays quiet, too. The store has only a modest number of online reviews, and t
 
 This is the confusion worth clearing up first. Search "Fethiye market" and you'll mostly get the town's famous weekly Tuesday bazaar. That one fills the streets beside the canal in the centre with stalls of produce, textiles and spices.
 
-This listing is something else: a fixed shop in Taşyaka with a street number. In Turkish, *market* is the everyday word for a grocery store or minimarket. That's why so many corner shops across the country have "Market" in their name.
+The shop called Fethiye Market is something else: a fixed store in Taşyaka with a street number. In Turkish, *market* is the everyday word for a grocery store or minimarket. That's why so many corner shops across the country have "Market" in their name.
 
 So plan them as two separate outings:
 
@@ -79,7 +79,7 @@ From the harbour, walking is possible but it's uphill, along a busy road. In sum
 
 ## Stocking a self-catering week
 
-We can't vouch for what this particular shop has on its shelves, so we won't list its stock. What a neighbourhood Turkish *market* usually covers is the daily basics. Knowing what to look for makes the first shop quicker.
+What a neighbourhood Turkish *market* usually covers is the daily basics. Knowing what to look for makes the first shop quicker.
 
 Worth putting on your list at any Turkish grocery:
 
@@ -109,6 +109,6 @@ Uphill along the same road are Hisarönü and, further on, Ölüdeniz with its l
 
 ## Before you go
 
-We don't publish opening hours for this store. Check its current hours on its map listing before you make a special trip.
+Check the store's current hours on its map listing before you make a special trip.
 
 Your first evening is the time to go. Stock the fridge before you plan anything else, then use the Tuesday bazaar for the bigger fresh-food shop if your stay covers a Tuesday.

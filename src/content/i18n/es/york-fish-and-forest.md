@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-fish-and-forest
-srcHash: '959b763b4a02'
+srcHash: '91bfac8069d2'
 title: 'Fish and Forest: dónde comer en York (4.7★)'
 description: En el número 13 de Grape Lane, en pleno centro de York y a pocos minutos a pie de la catedral (York Minster), Fish and Forest es un pequeño restaurante de pescado sostenible y caza que mantiene siempre muy buenas valoraciones.
 quickAnswer: En el número 13 de Grape Lane, en pleno centro de York y a pocos minutos a pie de la catedral (York Minster), Fish and Forest es un pequeño restaurante de pescado sostenible y caza que mantiene siempre muy buenas valoraciones. Abre de miércoles a sábado, de 10:00 a 23:00, y cierra domingos, lunes y martes. Conviene organizar los días en York teniendo en cuenta este horario y reservar con antelación si piensa cenar un viernes o un sábado.
@@ -63,7 +63,7 @@ Algunas costumbres útiles en un restaurante británico:
 - **Propina:** si no se ha incluido ningún recargo, lo normal por un buen servicio ronda entre el 10 y el 12.5 por ciento
 - **Necesidades alimentarias:** al tratarse de una cocina centrada en el pescado y la caza, indique si es vegetariano o tiene alguna alergia en el momento de reservar, no al sentarse a la mesa
 
-Esta guía no recoge precios. Si el presupuesto le preocupa, consulte la carta actualizada del restaurante antes de ir.
+Si el presupuesto le preocupa, consulte la carta actualizada del restaurante antes de ir.
 
 ## Antes y después de comer
 

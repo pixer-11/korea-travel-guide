@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: erzurum-erzurum-winter-run-runtostar-winter-by-passtiming
-srcHash: '01e33192c160'
+srcHash: 'fe98086ebd45'
 title: 埃尔祖鲁姆冬季跑（RuntoStar Winter by PassTiming）：日期、报名与场地（埃尔祖鲁姆）
 description: 埃尔祖鲁姆冬季跑（RuntoStar Winter by PassTiming）是在土耳其东部城市埃尔祖鲁姆举办的冬季路跑赛事，比赛日期为2027年1月16日。
 quickAnswer: 埃尔祖鲁姆冬季跑（RuntoStar Winter by PassTiming）是在土耳其东部城市埃尔祖鲁姆举办的冬季路跑赛事，比赛日期为2027年1月16日。报名、门票、赛道和赛程均由主办方PassTiming在官网passtiming.org上发布。埃尔祖鲁姆海拔接近1,900米，安排行程时首先要考虑的，就是1月中旬高原上的严寒。
@@ -32,7 +32,7 @@ faq:
 - **主办方**：PassTiming
 - **报名、门票、赛道及时间安排**：passtiming.org
 
-赛事定位为路跑，赛道设在城市街道上，而非山野小径或滑雪道。可选距离、起跑时间和报名费用均以主办方页面为准。本文不再转述这些数字，因为从别处抄来的数据往往很快就会过时。
+赛事定位为路跑，赛道设在城市街道上，而非山野小径或滑雪道。可选距离、起跑时间和报名费用均以主办方页面为准。
 
 ## 1月，在1,900米海拔上奔跑
 

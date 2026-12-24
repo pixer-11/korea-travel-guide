@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genoa-porta-dei-vacca
-srcHash: '9d96c41c6d57'
+srcHash: '139b23940c5c'
 title: 'Porta dei Vacca: guía de viaje de Génova (4.3★)'
 description: 'En el extremo occidental de Via del Campo, en pleno casco antiguo de Génova, se alza Porta dei Vacca, una puerta de la muralla del siglo XII a poca distancia a pie del Porto Antico y de la estación de Genova Principe. 4.3★ (281 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el extremo occidental de Via del Campo, en pleno casco antiguo de Génova, se alza Porta dei Vacca, una puerta de la muralla del siglo XII a poca distancia a pie del Porto Antico y de la estación de Genova Principe. Según el horario publicado, abre los domingos y los lunes de 9:00 a 17:00 y permanece cerrada de martes a sábado, así que conviene reservar uno de esos dos días para visitarla con calma. La puerta en sí requiere entre 20 y 30 minutos; si además recorre Via del Campo y Via Prè, calcule una hora.
@@ -52,7 +52,7 @@ Los admiradores de De André dejan notas y pequeños tributos a lo largo de la c
 
 El horario es poco habitual y conviene tenerlo en cuenta. Según la información publicada, la puerta abre los **domingos y los lunes, de 9:00 a 17:00**, y permanece cerrada el resto de la semana. Organice la visita para uno de esos dos días y llegue con tiempo de sobra antes de las 17:00, para disfrutar de buena luz y recorrer la zona sin prisas.
 
-Es el único horario que hemos podido confirmar. Si pasa por Génova entre semana, deje el paseo por el casco antiguo para el fin de semana e incluya aquí una parada. Vuelva a consultar la información poco antes de ir, porque los lugares patrimoniales de la ciudad modifican a veces sus condiciones de acceso.
+Si pasa por Génova entre semana, deje el paseo por el casco antiguo para el fin de semana e incluya aquí una parada. Vuelva a consultar la información poco antes de ir, porque los lugares patrimoniales de la ciudad modifican a veces sus condiciones de acceso.
 
 ## Cómo llegar desde el puerto y desde Principe
 

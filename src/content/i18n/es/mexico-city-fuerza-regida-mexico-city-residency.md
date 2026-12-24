@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-fuerza-regida-mexico-city-residency
-srcHash: '11988407c29e'
+srcHash: 'fc9765e0195e'
 title: 'Residencia de Fuerza Regida en Ciudad de México: fechas, boletos y recinto'
 description: Las fechas de la residencia de Fuerza Regida en Ciudad de México son el 28, 29, 30 y 31 de enero y el 1, 3, 4, 5, 6 y 7 de febrero de 2027. Todas las funciones son en el Palacio de los Deportes, en Iztacalco.
 quickAnswer: Las fechas de la residencia de Fuerza Regida en Ciudad de México son el 28, 29, 30 y 31 de enero y el 1, 3, 4, 5, 6 y 7 de febrero de 2027. Todas las funciones son en el Palacio de los Deportes, en Iztacalco. Son diez noches dentro de la gira This Is Our Dream Tour, y el único día de descanso es el 2 de febrero. Para llegar a la arena de la cúpula de cobre, la mayoría de los asistentes utiliza la Línea 9 del Metro, con las estaciones Velódromo y Ciudad Deportiva.
@@ -35,7 +35,7 @@ En las gradas, el público suele saberse de memoria los éxitos que cruzaron fro
 - "Sabor Fresa"
 - "Harley Quinn", grabada junto a Marshmello
 
-No se conocen el repertorio ni los posibles invitados de estas fechas, así que la lista anterior refleja el catálogo que canta la gente y no el orden del concierto.
+La lista anterior recoge las canciones que canta el público y no indica el orden del concierto.
 
 ## El Palacio de los Deportes, el "Domo de Cobre"
 

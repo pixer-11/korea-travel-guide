@@ -57,7 +57,7 @@ The Eixample is dense with restaurants and modernist facades, so Chambacú sits 
 
 The kitchen's stated inspirations are Colombian, Peruvian, Mexican and Venezuelan, which as a group share a pantry: corn, plantain, native chilies, citrus-cured fish, slow-built stews. What differs is technique and emphasis.
 
-Expect the Colombian thread to be the spine, given the restaurant's name and the chef's background, with the other three cuisines used to season and expand rather than dilute it. Since no set menu has been published here, treat any dish names you see online as a snapshot, not a guarantee. Ask your server which country a dish is drawing from if it isn't obvious. It's a useful way into a menu that's deliberately cross-referencing four culinary traditions rather than sticking to one.
+Expect the Colombian thread to be the spine, given the restaurant's name and the chef's background, with the other three cuisines used to season and expand rather than dilute it. Treat any dish names you see online as a snapshot of the menu at the time, not a guarantee of what's available when you visit. Ask your server which country a dish is drawing from if it isn't obvious. It's a useful way into a menu that's deliberately cross-referencing four culinary traditions rather than sticking to one.
 
 ## Choosing courtyard, counter or tasting room
 

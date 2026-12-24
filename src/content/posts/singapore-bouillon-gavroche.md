@@ -57,28 +57,15 @@ quickAnswer: >-
   openings.
 faq:
   - q: Where exactly is Bouillon Gavroche located?
-    a: >-
-      Inside Mandarin Gallery, the shopping podium next to Mandarin Orchard
-      Singapore on Orchard Road.
+    a: Inside Mandarin Gallery, the shopping podium next to the Hilton Singapore Orchard (formerly the Mandarin Orchard) on Orchard Road.
   - q: What's the nearest MRT station?
-    a: >-
-      Orchard Station (Thomson-East Coast Line / North-South Line) or Somerset
-      Station (North-South Line), both a short walk from Mandarin Gallery.
+    a: Orchard Station (Thomson-East Coast Line / North-South Line) or Somerset Station (North-South Line), both a short walk from Mandarin Gallery.
   - q: Do I need a reservation?
-    a: >-
-      As a newly opened, trending spot it may have queues; check the
-      restaurant's official channels for current reservation options before
-      visiting.
+    a: As a newly opened, trending spot it may have queues; check the restaurant's official channels for current reservation options before visiting.
   - q: What kind of food does it serve?
-    a: >-
-      It follows the traditional Parisian 'bouillon' format — affordable,
-      fast-served French comfort classics like braises, roasts, and soups —
-      though the exact menu should be confirmed directly as it's a new opening.
+    a: It follows the traditional Parisian 'bouillon' format — affordable, fast-served French comfort classics like braises, roasts, and soups — though the exact menu should be confirmed directly as it's a new opening.
   - q: What's a good time to visit to avoid crowds?
-    a: >-
-      Try just before or after standard lunch (12-2pm) and dinner (7-9pm) peaks,
-      and weekdays over weekends, since it's currently a buzzed-about new
-      opening.
+    a: Try just before or after standard lunch (12-2pm) and dinner (7-9pm) peaks, and weekdays over weekends, since it's currently a buzzed-about new opening.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-18'
@@ -92,7 +79,7 @@ Bouillon Gavroche is being positioned as the first restaurant to bring that spec
 
 ## Where it is and getting there
 
-The restaurant is located at Mandarin Gallery, the retail podium attached to Mandarin Orchard Singapore on Orchard Road, one of the most central and easily reached shopping strips in the city. Orchard Road is served by two MRT stations that bookend the strip: Orchard Station (Thomson-East Coast Line and North-South Line) and Somerset Station (North-South Line), both within a short walk of Mandarin Gallery.
+The restaurant is located at Mandarin Gallery, the retail podium attached to the Hilton Singapore Orchard (the Mandarin Orchard until 2022) on Orchard Road, one of the most central and easily reached shopping strips in the city. Orchard Road is served by two MRT stations that bookend the strip: Orchard Station (Thomson-East Coast Line and North-South Line) and Somerset Station (North-South Line), both within a short walk of Mandarin Gallery.
 
 If arriving from the airport or elsewhere on the MRT network, the North-South Line is the most direct route to either stop. Mandarin Gallery itself is a multi-level mall known for a mix of fashion boutiques and dining concepts, so the bouillon slots into a building visitors are likely passing through anyway rather than requiring a special detour.
 

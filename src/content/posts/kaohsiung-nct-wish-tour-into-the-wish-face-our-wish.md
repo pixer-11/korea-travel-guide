@@ -48,7 +48,7 @@ draft: false
 
 The Kaohsiung date is Saturday, January 23, 2027. NCT WISH are SM Entertainment's six-member unit, with members from Korea and Japan: Sion, Riku, Yushi, Jaehee, Ryo and Sakuya. *INTO THE WISH: Face Our WISH* is the group's second world tour, and Kaohsiung Arena is the venue for this stop.
 
-Locals call the arena 高雄巨蛋, "the Kaohsiung Dome." Its oval roof is easy to spot from Bo'ai Road. Inside, the bowl wraps tightly around the floor, so upper-tier seats still sit fairly close to the stage. The setlist, door times and ticket tiers come from the promoter, so they aren't covered here.
+Locals call the arena 高雄巨蛋, "the Kaohsiung Dome." Its oval roof is easy to spot from Bo'ai Road. Inside, the bowl wraps tightly around the floor, so upper-tier seats still sit fairly close to the stage. The promoter announces the setlist, door times and ticket tiers.
 
 ## Reaching Zuoying
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-andrea-bocelli-yasalam-classics
-srcHash: '036d643a5388'
+srcHash: '6116c3db64fd'
 title: 'Andrea Bocelli en Yasalam Classics: fecha, entradas y recinto (Abu Dabi)'
 description: 'El 2 de diciembre de 2026, el Etihad Arena de la isla de Yas, en Abu Dabi, acoge Andrea Bocelli: Yasalam Classics, una de las paradas de la gira mundial con la que el tenor celebra el 30.º aniversario de Romanza.'
 quickAnswer: 'El 2 de diciembre de 2026, Andrea Bocelli lleva al Etihad Arena de la isla de Yas (Yas Island), en Abu Dabi, la gira mundial con la que celebra el 30.º aniversario de Romanza. El concierto, titulado Andrea Bocelli: Yasalam Classics, forma parte del ciclo Yasalam Classics, que se organiza durante la semana del Gran Premio de Abu Dabi. Las entradas para los espectáculos del Etihad Arena se venden a través de los canales oficiales del recinto. Conviene reservar pronto, porque esa semana la isla de Yas se llena enseguida.'
@@ -28,7 +28,7 @@ La fecha no se eligió al azar. Yasalam Classics forma parte de la programación
 
 La gira debe su nombre al disco que dio a conocer a Bocelli en todo el mundo. *Romanza* salió a la venta en 1996 y reunía sus primeras grabaciones, entre ellas «Con te partirò». Esta canción llegó a un público muchísimo más amplio en su versión a dúo con Sarah Brightman, «Time to Say Goodbye».
 
-Una gira de trigésimo aniversario gira en torno a ese repertorio. Esta guía no detalla el programa completo, los artistas invitados ni la orquesta de la cita de Abu Dabi. Lo que sí cabe esperar es el formato por el que Bocelli es conocido:
+Una gira de trigésimo aniversario gira en torno a ese repertorio. Los conciertos de Bocelli suelen seguir este formato:
 
 - un gran sonido orquestal que llena un amplio pabellón cubierto
 - una combinación de arias de ópera y temas de su repertorio *crossover*

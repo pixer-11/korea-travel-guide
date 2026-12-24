@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-oxford-university-museum-of-natural-history
-srcHash: '6a860623eb59'
+srcHash: '65114b9dc73a'
 title: 'Museo de Historia Natural de la Universidad de Oxford: guía de viaje'
 description: 'En pleno centro de Oxford, sobre Parks Road, junto a los University Parks y a pocos minutos a pie al norte de Broad Street, se alza el Museo de Historia Natural de la Universidad de Oxford. 4.8★ (11,549 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Oxford, sobre Parks Road, se encuentra el Museo de Historia Natural de la Universidad de Oxford (Oxford University Museum of Natural History), junto a los University Parks y a un breve paseo al norte de Broad Street. Merece la visita por el dodo, por los huesos de megalosaurio y por su gran patio de hierro y cristal; desde el fondo se pasa directamente al Museo Pitt Rivers. Los días laborables, la mayor tranquilidad se da entre las 10am y las 5pm. En fin de semana, conviene no llegar entre las 12pm y las 4pm.
@@ -75,7 +75,7 @@ Al terminar, puede adentrarse en los University Parks y pasear a orillas del rí
 
 Entre semana, la franja más tranquila va de las 10am a las 5pm, así que una mañana laborable es la opción más sencilla. En fin de semana, evite el intervalo de 12pm a 4pm: es el de mayor afluencia, con el patio lleno de familias y las mesas táctiles abarrotadas. Dentro de esa misma franja de 10am a 5pm, el fin de semana puede resultar cómodo si llega al principio o al final.
 
-Para esta guía no se han podido confirmar los horarios de apertura, y los museos universitarios suelen modificarlos en vacaciones y con motivo de actos especiales. Consulte la web oficial del museo antes de ir.
+Los museos universitarios suelen modificar sus horarios de apertura en vacaciones y con motivo de actos especiales. Consulte la web oficial del museo antes de ir.
 
 La entrada general es gratuita desde hace mucho tiempo y no requiere reserva. Junto a la entrada hay huchas para donativos, y dejar una aportación es la forma habitual de dar las gracias. Las exposiciones temporales o los actos especiales pueden funcionar de otra manera, de modo que conviene consultar la información actualizada en la web oficial.
 

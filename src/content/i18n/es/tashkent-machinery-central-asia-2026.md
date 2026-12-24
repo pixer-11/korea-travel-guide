@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-machinery-central-asia-2026
-srcHash: 'cf12f54314af'
+srcHash: 'd4bb05ff0263'
 title: 'Machinery Central Asia 2026: fechas, entradas y sede (Taskent)'
 description: Del 10 al 12 de noviembre de 2026, Machinery Central Asia 2026 se celebra en Uzexpocentre, el principal recinto ferial de Uzbekistán, situado en la avenida Amir Temur de Taskent.
 quickAnswer: Del 10 al 12 de noviembre de 2026, Machinery Central Asia 2026 se celebra en Uzexpocentre, el principal recinto ferial de Uzbekistán, situado en la avenida Amir Temur de Taskent. Esta 18.ª edición gira en torno a la fabricación inteligente, la automatización y la Industria 4.0. Para registrarse como visitante o consultar las entradas, hay que acudir a la web oficial del organizador.
@@ -28,7 +28,7 @@ El público está formado sobre todo por ingenieros, directores de planta, equip
 
 Según el calendario anunciado, la feria se celebra **del martes 10 al jueves 12 de noviembre de 2026**. Al caer en plena semana laborable, resulta muy cómoda para un público de negocios. La mayoría de los visitantes reparte sus reuniones entre los dos primeros días y reserva el último para cerrar asuntos pendientes.
 
-En las exposiciones industriales de este tipo no suele haber taquilla: los visitantes profesionales acceden mediante registro previo. En la entrada se recoge una acreditación impresa que debe llevarse visible en los pabellones. En la web oficial del organizador están el formulario de registro, la lista de expositores y, en su caso, la información sobre entradas. Allí se publican también los horarios de cada jornada, que esta guía no reproduce.
+En las exposiciones industriales de este tipo no suele haber taquilla: los visitantes profesionales acceden mediante registro previo. En la entrada se recoge una acreditación impresa que debe llevarse visible en los pabellones. En la web oficial del organizador están el formulario de registro, la lista de expositores y, en su caso, la información sobre entradas. Allí se publican también los horarios de cada jornada.
 
 Esto es lo que suelen llevar los visitantes:
 

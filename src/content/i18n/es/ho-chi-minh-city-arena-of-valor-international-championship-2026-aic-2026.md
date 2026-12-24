@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ho-chi-minh-city-arena-of-valor-international-championship-2026-aic-2026
-srcHash: '05bcc19d76e6'
+srcHash: 'a93e8b4a0098'
 title: 'Campeonato Internacional de Arena of Valor 2026 (AIC 2026): fechas, entradas y sede en Ciudad Ho Chi Minh'
 description: Las fechas del Campeonato Internacional de Arena of Valor 2026 (AIC 2026) son del 3 al 27 de diciembre de 2026, en Ciudad Ho Chi Minh (Vietnam), país donde el juego se conoce como Liên Quân Mobile.
-quickAnswer: Las fechas del Campeonato Internacional de Arena of Valor 2026 (AIC 2026) son del 3 al 27 de diciembre de 2026, en Ciudad Ho Chi Minh (Vietnam), país donde el juego se conoce como Liên Quân Mobile. La sede, el calendario de partidas y los enlaces de venta de entradas figuran en los canales del organizador; esta guía no incluye precios.
+quickAnswer: Las fechas del Campeonato Internacional de Arena of Valor 2026 (AIC 2026) son del 3 al 27 de diciembre de 2026, en Ciudad Ho Chi Minh (Vietnam), país donde el juego se conoce como Liên Quân Mobile. La sede, el calendario de partidas y los enlaces de venta de entradas figuran en los canales del organizador.
 faq:
   - q: ¿Cuáles son las fechas del AIC 2026?
     a: Las fechas son del 3 al 27 de diciembre de 2026, y todo el torneo transcurre en Ciudad Ho Chi Minh (Vietnam). El calendario diario de partidas figura en los canales oficiales de Liên Quân Mobile del organizador.
   - q: ¿Dónde se publican las entradas y la sede del AIC 2026?
-    a: En Vietnam, Garena gestiona Arena of Valor con el nombre de Liên Quân Mobile, y en sus páginas oficiales aparecen tanto los datos de la sede como los enlaces de venta de entradas. Esta guía no recoge precios.
+    a: En Vietnam, Garena gestiona Arena of Valor con el nombre de Liên Quân Mobile, y en sus páginas oficiales aparecen tanto los datos de la sede como los enlaces de venta de entradas.
   - q: ¿A qué fase del torneo suelen asistir los aficionados que viajan?
     a: En una competición de casi cuatro semanas, las eliminatorias y la final suelen concentrarse en el tramo final, antes del 27 de diciembre. Quienes solo quieren ver los encuentros decisivos acostumbran a hacer coincidir su viaje con esos días.
   - q: ¿Cómo se llega del aeropuerto al centro de Ciudad Ho Chi Minh?
@@ -30,11 +30,11 @@ Las fechas del AIC 2026 son del 3 al 27 de diciembre de 2026, y toda la competic
 
 Los torneos largos de deportes electrónicos suelen arrancar con una fase de grupos o de liga para después reducirse a rondas eliminatorias. Por eso los enfrentamientos de mayor peso se acumulan hacia el final. Los aficionados que llegan del extranjero con la idea de ver solo las series decisivas suelen apuntar a los últimos días antes del 27 de diciembre. Los seguidores de un equipo concreto, en cambio, se guían por el cuadro.
 
-El orden diario de las partidas y el formato dependen del organizador, que los publica en sus canales oficiales. En esta guía no figuran ni los participantes ni los horarios de inicio.
+El orden diario de las partidas y el formato dependen del organizador, que los publica en sus canales oficiales.
 
 ## Entradas y sede
 
-Tradicionalmente, los eventos del AIC han corrido a cargo de Garena, la distribuidora del juego en Vietnam. La sede, el calendario y los enlaces de venta de entradas se encuentran en las páginas oficiales vietnamitas de Liên Quân, y aquí no se reproducen esos datos.
+Tradicionalmente, los eventos del AIC han corrido a cargo de Garena, la distribuidora del juego en Vietnam. La sede, el calendario y los enlaces de venta de entradas se encuentran en las páginas oficiales vietnamitas de Liên Quân.
 
 Esos mismos canales ofrecen la transmisión en directo. Muchos aficionados vietnamitas siguen por internet las primeras jornadas y reservan el desplazamiento para los encuentros que más les importan. Quien viaje y no consiga entrar al recinto puede ver igualmente todas las partidas por esa vía, con narración en vietnamita y en inglés en las plataformas habituales.
 

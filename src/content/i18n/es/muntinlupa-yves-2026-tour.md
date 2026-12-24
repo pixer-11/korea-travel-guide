@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: muntinlupa-yves-2026-tour
-srcHash: '3047f8fb013c'
+srcHash: '9db2973226d1'
 title: 'Gira 2026 de Yves: fechas, entradas y recinto (Muntinlupa)'
 description: La gira 2026 de Yves anunció su paso por Muntinlupa el 9 de noviembre de 2026. Ese día, la integrante de LOONA ofrecería su concierto en solitario en The Filinvest Tent, en Filinvest City (Alabang).
-quickAnswer: La fecha anunciada para la parada de la gira 2026 de Yves en Muntinlupa era el 9 de noviembre de 2026. Ese día, la integrante de LOONA tenía programado su concierto en solitario en The Filinvest Tent, en Filinvest City (Alabang). Los enlaces de venta, el plano de asientos y el horario de apertura de puertas figuraban en las páginas oficiales del organizador de la gira y de la plataforma de venta de entradas, y esta guía no los reproduce. La mayoría de los fans llegaba en coche o en Grab por la SLEX y después comía en Festival Mall, justo al lado.
+quickAnswer: La fecha anunciada para la parada de la gira 2026 de Yves en Muntinlupa era el 9 de noviembre de 2026. Ese día, la integrante de LOONA tenía programado su concierto en solitario en The Filinvest Tent, en Filinvest City (Alabang). La mayoría de los fans llegaba en coche o en Grab por la SLEX y después comía en Festival Mall, justo al lado.
 faq:
   - q: ¿Cuándo y dónde era el concierto de la gira 2026 de Yves en Manila?
     a: La fecha era el 9 de noviembre de 2026. El concierto se iba a celebrar en The Filinvest Tent, en Filinvest City (Alabang, Muntinlupa), al sur de la Gran Manila.
@@ -24,7 +24,7 @@ La parada de Manila de la gira 2026 de Yves tenía fecha el 9 de noviembre de 20
 
 Detrás del nombre de Yves está Ha Sooyoung, a quien sus seguidores más veteranos conocen por LOONA y por su subunidad yyxy. Su carrera en solitario arrancó en 2024 con «LOOP», y esta gira la llevaba hasta Filipinas. Como actuaba sola, todo el escenario era suyo.
 
-El calendario completo, el plano de asientos y las categorías de entradas se publicaban en los canales oficiales del organizador de la gira y en la página de la plataforma de venta. Esta guía omite deliberadamente precios y horarios.
+El calendario completo, el plano de asientos y las categorías de entradas se publicaban en los canales oficiales del organizador de la gira y en la página de la plataforma de venta.
 
 ## Así era The Filinvest Tent
 

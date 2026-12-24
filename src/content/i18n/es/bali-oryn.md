@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-oryn
-srcHash: '9653bb6f8369'
+srcHash: '37756ab04d81'
 title: 'ORYn: dónde comer en Bali'
 description: ORYn es un restaurante y bar recién inaugurado en Monkey Forest Road, en Ubud, construido en torno a una cocina a fuego abierto y liderado por Danial Fitri Yap, exchef de CÉ LA VI.
 quickAnswer: 'ORYn es un restaurante y bar recién inaugurado en Monkey Forest Road, en Ubud, construido en torno a una cocina a fuego abierto y liderado por Danial Fitri Yap, exchef de CÉ LA VI. Vale la pena ir por su cocina de humo y especias, como el ceviche de pez rey (kingfish) y las langostinos tigre al estilo mongol, y conviene reservar con antelación, ya que los horarios exactos y la política de reservas todavía se están definiendo: confirma ambos directamente antes de ir.'
@@ -38,7 +38,7 @@ El ceviche de pez rey (kingfish) sugiere una cocina segura con mariscos crudos y
 
 ## Cuándo ir
 
-Al tratarse de un local recién inaugurado, los horarios específicos, las noches de mayor afluencia y el sistema de reservas de ORYn no estaban confirmados al momento de escribir esto: trata cualquier horario que veas en internet como provisional, y llama o consulta sus canales oficiales antes de ir, especialmente si planeas una reserva de grupo o una salida en una noche concreta.
+ORYn acaba de abrir, así que considera provisional cualquier horario que veas en internet. Llama o consulta sus canales oficiales antes de ir, especialmente si planeas una reserva de grupo o una salida en una noche concreta.
 
 En general, los conceptos centrados en el fuego y los licores como este suelen tomar impulso después del anochecer, así que conviene planear una visita para la cena o a última hora de la noche en lugar de una parada de almuerzo. Monkey Forest Road se vuelve realmente animada desde media tarde en adelante, a medida que los visitantes de un día terminan su recorrido por el Monkey Forest y cambian al modo cena, así que llegar temprano por la noche, antes de que esa oleada llegue a su punto máximo, es una apuesta razonable para evitar la espera.
 

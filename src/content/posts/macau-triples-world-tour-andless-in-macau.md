@@ -51,7 +51,7 @@ draft: false
 
 The Macau date is October 24, 2026. tripleS is the Modhaus girl group that fans help shape through app voting, and its fandom is called WAV. The <ANDLESS> world tour stops at the Broadway Theatre for this single show.
 
-The theatre is an indoor, seated hall. It is not an arena, so even the back rows sit fairly close to the stage, which matters for a group whose show runs on choreography. This guide doesn't say which members appear on this leg, or the doors or start times.
+The theatre is an indoor, seated hall. It is not an arena, so even the back rows sit fairly close to the stage, which matters for a group whose show runs on choreography.
 
 ## Finding Broadway Macau
 

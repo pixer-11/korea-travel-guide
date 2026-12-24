@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: beijing-kim-ji-won-fan-meeting-beyond-the-wonederland-beijing
-srcHash: 'd478899e00d3'
+srcHash: 'a4bd4181a779'
 title: 金智媛“Beyond the Wonederland”北京见面会：日期、票务与场馆（北京）
 description: 金智媛“Beyond the Wonederland”北京见面会的日期为2027年1月16日，门票通过UUTIX和微信发售。
-quickAnswer: 金智媛“Beyond the Wonederland”北京见面会的日期为2027年1月16日，门票通过UUTIX和微信发售。北京场由HighZium Studio主办，此前金智媛已以同名巡演走过亚洲7座城市。场馆名称、座位图和票价档位均以票务渠道公布的信息为准，本文不作列出。
+quickAnswer: 金智媛“Beyond the Wonederland”北京见面会的日期为2027年1月16日，门票通过UUTIX和微信发售。北京场由HighZium Studio主办，此前金智媛已以同名巡演走过亚洲7座城市。场馆名称、座位图和票价档位均由票务渠道公布。
 faq:
   - q: 金智媛“Beyond the Wonederland”北京见面会是哪一天？
     a: 北京场的日期为2027年1月16日，星期六。此前她已以同一名称完成7城亚洲巡演。
@@ -33,7 +33,7 @@ faq:
 - **主办方**：HighZium Studio
 - **票务渠道**：UUTIX和微信
 
-场馆、座位图、开场时间和票价档位均由票务渠道公布，本文对此不提供任何数字。凡是UUTIX和微信以外渠道售出的门票，都不属于官方销售。
+场馆、座位图、开场时间和票价档位均由票务渠道公布。凡是UUTIX和微信以外渠道售出的门票，都不属于官方销售。
 
 ## 现场有什么
 

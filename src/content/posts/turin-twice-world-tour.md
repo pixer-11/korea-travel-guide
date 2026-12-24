@@ -21,7 +21,7 @@ faq:
   - q: When and where did TWICE play in Turin?
     a: TWICE performed at Inalpi Arena in Turin on May 20, 2026, as part of their world tour. The arena is the former Palasport Olimpico in the Santa Rita district, next to Stadio Olimpico Grande Torino.
   - q: Where are tickets and show details published?
-    a: The concert organiser publishes ticket links, door times and entry rules for the Turin date on its official site. This guide does not list prices or times.
+    a: The concert organiser publishes ticket links, door times and entry rules for the Turin date on its official site.
   - q: How do I get to Inalpi Arena from the train station?
     a: The arena is about 3 km south-west of Torino Porta Nuova. GTT trams and buses run from the centre to the stadium area, taxis wait at Porta Nuova and Porta Susa, and the walk through Crocetta takes around 40 minutes.
   - q: What do fans bring to a TWICE concert?
@@ -46,7 +46,7 @@ heroImage:
 
 K-pop girl group TWICE plays one night in Turin. The date is May 20, 2026, and the venue is Inalpi Arena, a stop on the group's world tour. TWICE are signed to JYP Entertainment and debuted in Seoul in 2015. Their fandom calls itself ONCE.
 
-The organiser publishes the setlist details, door times and ticket links on its official site. This page sticks to the venue, the city and how the night usually runs.
+The organiser publishes the setlist details, door times and ticket links on its official site.
 
 ## Inside Inalpi Arena
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-procaccini
-srcHash: '7f88e4fdbd9e'
+srcHash: 'de94247241d4'
 title: 'Procaccini: dónde comer en Milán'
 description: En Procaccini, un restaurante milanés de reciente apertura y ya con estrella Michelin, el chef Emin Haziri firma una cocina contemporánea y muy personal mientras un pianista toca en directo cada noche.
 quickAnswer: En Procaccini, un restaurante milanés de reciente apertura y ya con estrella Michelin, el chef Emin Haziri firma una cocina contemporánea y muy personal mientras un pianista toca en directo cada noche. Conviene reservar con mucha antelación y confirmar con el propio restaurante la dirección, el horario y las condiciones de la reserva. Más que de una comida rápida, se trata de una cena larga que pide disfrutarse sin prisas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay música en directo en Procaccini?
     a: Sí. Cada noche toca un pianista en directo, y por eso reservar para cenar es la mejor manera de aprovechar la visita.
   - q: ¿Cuál es el horario de Procaccini?
-    a: No hemos podido confirmar los días ni el horario actuales. Consúltelos con el restaurante al reservar y aproveche para confirmar también la dirección que figure en la reserva.
+    a: Al reservar, consulte con el restaurante los días y el horario de apertura y confirme también la dirección que figure en la reserva.
   - q: ¿Hay que dejar propina en Procaccini?
     a: En Italia la propina no se espera como en Norteamérica. Compruebe si el servicio ya está incluido y tenga en cuenta que en la cuenta aparecerá el coperto (suplemento por cubierto). Dejar algo más por un servicio excelente es opcional.
 ---
@@ -26,7 +26,7 @@ Se trata de uno de los restaurantes más recientes de la ciudad, y la estrella M
 
 ## Qué significa «cocina personal» en el plato
 
-En los restaurantes milaneses de este nivel, el formato suele importar tanto como la comida. Buena parte de las cocinas con estrella de la ciudad articulan la cena como una sucesión de pases, y algunas ofrecen además platos a la carta. No hemos podido confirmar que Procaccini haya publicado un formato fijo, así que lo mejor es preguntarlo al reservar.
+En los restaurantes milaneses de este nivel, el formato suele importar tanto como la comida. Buena parte de las cocinas con estrella de la ciudad articulan la cena como una sucesión de pases, y algunas ofrecen además platos a la carta. Al reservar en Procaccini, conviene preguntar por el formato del menú.
 
 Antes de ir, merece la pena plantear al restaurante algunas cuestiones:
 
@@ -41,7 +41,7 @@ Aquí no encontrará ningún plato de los que ya ha visto en cien cartas de trat
 
 Nada llena tan rápido un restaurante milanés como una estrella Michelin recién estrenada. Las mesas de la noche son las primeras en agotarse, y los fines de semana se completan antes que los días laborables. Si sus fechas ya están cerradas, reserve antes de emprender el viaje. No cuente con conseguir mesa sin reserva.
 
-Esta guía no indica los días ni el horario de apertura, así que confírmelos al hacer la reserva. Compruebe también la dirección que figure en la confirmación. Aunque el nombre del local evoca la Via Procaccini, una larga calle de la ciudad, guíese por la dirección que le facilite el restaurante y no por su nombre.
+Confirme los días y el horario de apertura al hacer la reserva. Compruebe también la dirección que figure en la confirmación. Aunque el nombre del local evoca la Via Procaccini, una larga calle de la ciudad, guíese por la dirección que le facilite el restaurante y no por su nombre.
 
 Por la noche, el metro, los tranvías y las aplicaciones de taxi de Milán llegan sin dificultad a la mayoría de los barrios con buena oferta gastronómica. Cuando tenga la dirección, planifique el trayecto y deje algo de margen. Llegar con prisas y nervios no es el mejor comienzo para una cena que invita a escuchar con calma.
 

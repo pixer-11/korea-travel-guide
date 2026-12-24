@@ -117,4 +117,4 @@ Large woven pieces reward slow looking, and it's worth changing how you move thr
 - **Ask about photos at the entrance.** Rules can differ between the permanent collection and visiting exhibitions.
 - **Read the titles.** Many pieces are named after Andean ideas or festivals, and a title often explains the imagery.
 
-Prices aren't published here. Admission details are posted at the entrance, and spending some Peruvian soles in small notes makes paying simple anywhere in the historic centre. If the weavings leave you wanting to know how Andean weaving is done, Cusco has textile centres where weavers demonstrate backstrap looms. Pairing one of those with this museum shows you the tradition and one artist's contemporary version of it.
+Admission details are posted at the entrance, and spending some Peruvian soles in small notes makes paying simple anywhere in the historic centre. If the weavings leave you wanting to know how Andean weaving is done, Cusco has textile centres where weavers demonstrate backstrap looms. Pairing one of those with this museum shows you the tradition and one artist's contemporary version of it.

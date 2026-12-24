@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bahia-blanca-circuito-de-reyes-bahia-blanca
-srcHash: '8a495c72c13f'
+srcHash: '0841be84e0b6'
 title: 'Circuito de Reyes (Bahía Blanca): fechas, entradas y lugar (Bahía Blanca)'
 description: El Circuito de Reyes es una carrera nocturna de Bahía Blanca. Su 69.ª edición corresponde al 5 de enero de 2027, víspera del Día de Reyes en la Argentina.
 quickAnswer: El Circuito de Reyes es una carrera nocturna que recorre las calles de Bahía Blanca. La fecha de su 69.ª edición es el 5 de enero de 2027, víspera del Día de Reyes en la Argentina. No hay una distancia única, sino varias categorías. Se puede correr como participante o mirar gratis desde la vereda, así que no hace falta comprar ninguna entrada.
@@ -28,7 +28,7 @@ El Circuito de Reyes se corre justamente esa noche. Bahía Blanca mantiene la tr
 
 Los datos son sencillos. La carrera corresponde a la noche del 5 de enero de 2027, en Bahía Blanca, y se divide en varias categorías.
 
-Esa estructura importa a la hora de decidir si participar. Una carrera nocturna con varias categorías suele contemplar distintas edades y niveles, de modo que no está reservada a los atletas federados. Las categorías, las distancias, los horarios de largada y el recorrido exactos los define el organizador, y es él quien los da a conocer. Esta guía no hace suposiciones sobre ninguno de esos datos.
+Esa estructura importa a la hora de decidir si participar. Una carrera nocturna con varias categorías suele contemplar distintas edades y niveles, de modo que no está reservada a los atletas federados. Las categorías, las distancias, los horarios de largada y el recorrido exactos los define el organizador, y es él quien los da a conocer.
 
 La palabra «circuito» sugiere un trazado en vuelta, y ese tipo de carreras suele resultar muy cómodo para el público. Como los corredores pasan más de una vez por el mismo tramo, desde un solo punto de la vereda es posible verlos varias veces.
 
@@ -49,7 +49,7 @@ Correr bajo el alumbrado público también modifica lo que conviene llevar, tant
 
 Aunque la mayoría de las búsquedas mencionen entradas, no se trata de un espectáculo con boletería. En la Argentina, ver una carrera callejera no cuesta nada: basta con pararse en la vereda y alentar.
 
-Participar es otra cosa. Los corredores se inscriben en una categoría a través del organizador, y de ese trámite dependen el arancel, si lo hay, el lugar de retiro del kit y la fecha de cierre de inscripciones. Aquí no figura ninguna cifra. La fuente autorizada sobre costos y plazos es la información de inscripción del propio organizador.
+Participar es otra cosa. Los corredores se inscriben en una categoría a través del organizador, y de ese trámite dependen el arancel, si lo hay, el lugar de retiro del kit y la fecha de cierre de inscripciones. La fuente autorizada sobre costos y plazos es la información de inscripción del propio organizador.
 
 Para los corredores locales, el retiro del kit suele ser parte del evento. Allí se entregan los dorsales y los chips de cronometraje, y allí también se comenta qué calles se cortan y a qué hora.
 

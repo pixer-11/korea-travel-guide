@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-lei
-srcHash: 'acd7e4b16514'
+srcHash: '006a9335a7f3'
 title: 'Lei: Guía de viaje de Nueva York'
 description: Lei es un bar de vinos con cocina casera china en el Chinatown de Manhattan que se llevó un premio James Beard y un lugar entre los mejores restaurantes nuevos de 2026 según Bon Appétit, así que cada vez es más difícil conseguir mesa.
 quickAnswer: Lei es un bar de vinos con cocina casera china en el Chinatown de Manhattan que se llevó un premio James Beard y un lugar entre los mejores restaurantes nuevos de 2026 según Bon Appétit, así que cada vez es más difícil conseguir mesa. Es un local pequeño, todavía poco conocido entre los turistas si se compara con las grandes instituciones del barrio chino, por lo que conviene ir con reserva o con la idea de esperar en la barra. Vale la pena por la carta de vinos, pensada para acompañar platos que parecen salidos de la cocina de una abuela china antes que de un menú para llevar.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de comida sirve Lei?
     a: Cocina casera china acompañada de una carta de vinos propia, una combinación poco habitual en Chinatown, donde la mayoría de los restaurantes no ofrece un programa serio de vinos junto con platos caseros.
   - q: ¿Cuánto cuesta cenar ahí?
-    a: El menú y los precios todavía no se han publicado ampliamente, así que conviene consultar directamente con el restaurante antes de la visita en lugar de fiarse de estimaciones de terceros.
+    a: Antes de la visita, conviene consultar directamente con el restaurante la carta y los precios de la cena en lugar de fiarse de estimaciones de terceros.
   - q: ¿Qué hay cerca para llegar temprano o esperar?
     a: Las calles principales de Chinatown, Mott, Mulberry y Grand, están a poca distancia caminando y llenas de panaderías, tiendas de té y mercados que vale la pena recorrer mientras se libera la mesa.
 ---
@@ -36,7 +36,7 @@ Hay que esperar un local pequeño, discreto desde la calle, fácil de pasar por 
 
 La cocina apuesta por platos que se sienten cocinados de verdad y no simplemente emplatados para impresionar: cocina casera china, del tipo que se sirve en la mesa familiar y no en un restaurante. La carta de vinos está pensada específicamente para acompañar esa comida, no ajustada después como si fuera un añadido de último momento.
 
-Esta guía no recoge el menú ni los precios, así que no hay que esperar un listado de platos ni cifras concretas. Conviene consultar directamente con el restaurante el menú actual y el rango de precios antes de ir, ya que una cocina tan recién celebrada tiende a ajustar ambas cosas mientras se asienta.
+Conviene consultar directamente con el restaurante el menú actual y el rango de precios antes de ir, ya que una cocina tan recién celebrada tiende a ajustar ambas cosas mientras se asienta.
 
 ## Cómo reservar mesa sin frustrarse
 

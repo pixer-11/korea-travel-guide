@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-socials
-srcHash: '1b65d80c75c4'
+srcHash: '33fa9e922abc'
 title: 'Socials: guía de viaje de Taskent'
 description: Socials es una cafetería de Taskent abierta todo el día, pensada tanto para la cámara como para el apetito, célebre por sus platos completos y sus elaborados postres que circulan sin parar por el Instagram local.
 quickAnswer: Socials es una cafetería de Taskent abierta todo el día, pensada tanto para la cámara como para el apetito, célebre por sus platos completos y sus elaborados postres que circulan sin parar por el Instagram local. Atrae a una mezcla de habituales de Taskent y viajeros de paso que buscan un lugar de encuentro social más que un café rápido. Conviene ir a almorzar o a tomar postre entre semana si se quiere mesa sin espera; antes de acudir, conviene confirmar el horario actual y si se aceptan reservas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ir y evitar la espera?
     a: Por lo general, la opción más segura es almorzar entre semana, antes de que llegue el público que sale del trabajo. Las tardes de fin de semana registran el mayor tráfico de clientes en busca de postre.
   - q: ¿Qué pedir en Socials?
-    a: 'Los postres son lo más destacado: elaborados y pensados para compartir, por lo que conviene pedir uno junto con el plato principal en lugar de dejarlo para el final. Aquí no se detallan platos concretos de la carta, así que lo mejor es preguntar al personal por las especialidades del momento.'
+    a: 'Los postres son lo más destacado: elaborados y pensados para compartir, por lo que conviene pedir uno junto con el plato principal en lugar de dejarlo para el final. Pregunte al personal por las especialidades del momento.'
   - q: ¿Cómo se paga y se espera dejar propina?
     a: El pago con tarjeta es lo habitual, aunque conviene llevar algo de efectivo (som) por si acaso. La propina no es obligatoria, pero redondear la cuenta o dejar una pequeña cantidad se agradece.
 ---

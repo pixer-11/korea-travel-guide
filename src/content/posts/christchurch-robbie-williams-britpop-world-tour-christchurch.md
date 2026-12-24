@@ -71,7 +71,7 @@ The songs most fans associate with him come from the years that followed:
 - "Millennium" and "Rock DJ"
 - "Feel" and "She's the One"
 
-The setlist for Christchurch belongs to the artist, and this guide does not predict it. Robbie built his live reputation on talking to the crowd as much as singing to it, and his stadium shows lean on that. The support act and stage times are set by the tour.
+The artist chooses the setlist for Christchurch. Robbie built his live reputation on talking to the crowd as much as singing to it, and his stadium shows lean on that. The support act and stage times are set by the tour.
 
 ## Tickets and where the dates live
 
@@ -79,7 +79,7 @@ The core facts are fixed: Robbie Williams, One New Zealand Stadium, Christchurch
 
 Resale is where people get burned. New Zealand law restricts reselling tickets to major events above face value. Fans who buy from strangers on social media are the ones most often turned away at the gate with a duplicated barcode. Authorised resale through the original seller is the safe route.
 
-Pricing sits with the seller, so this guide prints no figures. The ticketing page lists each section's price.
+The seller set the prices. The ticketing page lists each section's price.
 
 ## Walking in from the central city
 

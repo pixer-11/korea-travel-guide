@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: santa-clara-stray-kids-world-tour-run-it-santa-clara
-srcHash: '80f99c63a5ed'
+srcHash: '9b65cacbc54f'
 title: 'Stray Kids World Tour [RUN IT] - Santa Clara: fechas, entradas y recinto (Santa Clara)'
 description: El Levi's Stadium de Santa Clara (California) acoge el concierto de estadio Stray Kids World Tour [RUN IT] - Santa Clara, con fecha del 22 de mayo de 2027.
 quickAnswer: El Levi's Stadium de Santa Clara (California) acoge el concierto de estadio Stray Kids World Tour [RUN IT] - Santa Clara, con fecha del 22 de mayo de 2027. Las entradas y toda la información del evento figuran en la página de Live Nation, en livenation.com. Para llegar, la mayoría del público toma el tren ligero de la VTA o los trenes regionales hasta las paradas de Great America, contiguas al estadio.
@@ -28,7 +28,7 @@ El Levi's Stadium es la casa de los San Francisco 49ers. No está en la propia S
 
 Live Nation es la empresa encargada de la venta de entradas. En su página del evento, en livenation.com, se reúnen los enlaces de compra, las opciones de asiento y la información del recinto para esta fecha. Entre los STAY, como se conoce al público del grupo, es habitual tomarla como única referencia para este concierto.
 
-En los grandes conciertos de K-pop en estadios, los precios de reventa oscilan muchísimo. Las entradas más seguras son las que se adquieren a través de la página oficial de livenation.com o de los canales del propio estadio enlazados desde ella. Allí se publican los precios, que esta guía no reproduce.
+En los grandes conciertos de K-pop en estadios, los precios de reventa oscilan muchísimo. Las entradas más seguras son las que se adquieren a través de la página oficial de livenation.com o de los canales del propio estadio enlazados desde ella. Allí se publican los precios.
 
 ## Cómo llegar al Levi's Stadium
 

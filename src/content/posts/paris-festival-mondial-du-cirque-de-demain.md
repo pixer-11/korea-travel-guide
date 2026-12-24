@@ -30,7 +30,7 @@ faq:
   - q: How do I get to Cirque Phénix by Métro?
     a: Take Line 8 to Porte Dorée, the stop most attendees use, or to Liberté, one stop further out. Tram T3a also stops at Porte Dorée. From either station it is a short walk across the edge of the park to the tent.
   - q: Where are tickets sold?
-    a: The festival organisation sells tickets and publishes the session schedule on its official website. Prices and seating categories are listed there; none are given in this guide.
+    a: The festival organisation sells tickets and publishes the session schedule on its official website. Prices and seating categories are also listed there.
   - q: Is the show suitable for children and non-French speakers?
     a: Yes. Circus acts need little language, and families make up a large share of the audience, especially at weekend matinées. Announcements are mainly in French.
   - q: What is there to do nearby before a show?
@@ -61,7 +61,7 @@ Many performers who later joined big touring companies, Cirque du Soleil among t
 
 The dates for this edition are January 21–24, 2027. The venue for all four days is Cirque Phénix in the 12th arrondissement. The festival organisation sells tickets and publishes the session schedule on its official website.
 
-The competition is usually spread over several sessions rather than one repeated show. In past editions, different sessions have featured different groups of competitors. The line-up of acts and the exact performance times are not given here, so the festival's own programme is the reference for both.
+The competition is usually spread over several sessions rather than one repeated show. In past editions, different sessions have featured different groups of competitors. The festival's official programme lists the acts and exact performance times.
 
 ## Under the big top at the Pelouse de Reuilly
 

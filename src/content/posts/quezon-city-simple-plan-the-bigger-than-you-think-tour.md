@@ -59,7 +59,7 @@ Araneta's seating has used the same tier names for decades. From the floor up:
 - **Upper Box**
 - **General Admission**, the highest tier, under the roof
 
-Concerts here are usually ticketed through TicketNet, the coliseum's own ticketing arm. This page leaves out the support acts, door times and price tiers on purpose.
+Concerts here are usually ticketed through TicketNet, the coliseum's own ticketing arm.
 
 ## Getting to Araneta City
 

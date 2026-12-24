@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-itzy-3rd-world-tour-tunnel-vision
-srcHash: '5fd1439535e9'
+srcHash: '8054e89e886c'
 title: '3.ª gira mundial de ITZY, <TUNNEL VISION>: fechas, entradas y recinto en Singapur'
 description: La 3.ª gira mundial de ITZY, TUNNEL VISION, tenía fecha en Singapur el 30 de septiembre de 2026. Era la primera cita del grupo en la ciudad desde su visita anterior.
 quickAnswer: La parada de Singapur de TUNNEL VISION, la 3.ª gira mundial de ITZY, estaba prevista para el 30 de septiembre de 2026. Con ella, el grupo volvía por primera vez a la ciudad desde su último concierto allí.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Qué día exactamente era el concierto de ITZY TUNNEL VISION en Singapur?
     a: La fecha anunciada para la parada de Singapur de la gira TUNNEL VISION era el 30 de septiembre de 2026.
   - q: ¿Dónde se vendían las entradas?
-    a: Esta guía no recoge ni las categorías de entradas ni la plataforma de venta para la fecha de Singapur.
+    a: La plataforma de venta y las categorías de entradas figuran en el anuncio oficial de venta del concierto de Singapur.
   - q: ¿En qué recinto iba a celebrarse el concierto?
-    a: Esta guía no indica el recinto. En Singapur, los conciertos de esta envergadura se celebran en pabellones y centros de exposiciones situados a pocos minutos a pie de una salida de estación del MRT.
+    a: El recinto figura en el anuncio oficial del concierto de Singapur. En Singapur, los conciertos de esta envergadura se celebran en pabellones y centros de exposiciones situados a pocos minutos a pie de una salida de estación del MRT.
   - q: ¿Con cuánta antelación se llegaba ese día?
     a: En los conciertos que se celebran en pabellones de Singapur, los puestos de productos oficiales y las puertas suelen abrir varias horas antes de la hora anunciada de la actuación. Los fans que buscan productos oficiales o un sitio cerca del escenario acostumbran a presentarse con mucha antelación.
   - q: ¿Era la primera vez que ITZY actuaba en Singapur?

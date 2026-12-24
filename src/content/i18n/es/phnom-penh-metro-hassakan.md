@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: phnom-penh-metro-hassakan
-srcHash: '008656b22b07'
+srcHash: '63a3531a36c6'
 title: 'Metro Hassakan: guía de viaje de Nom Pen'
 description: Metro Hassakan es un restaurante-bar situado en la zona de Riverside, en Nom Pen. De día sirve tapas de fusión asiática; por la noche se convierte en una coctelería famosa por sus combinados, su selección de vinos y sus vistas al skyline.
-quickAnswer: Metro Hassakan es un restaurante-bar situado en la zona de Riverside, en Nom Pen. De día sirve tapas de fusión asiática; por la noche se convierte en una coctelería famosa por sus combinados, su selección de vinos y sus vistas al skyline. Lo ideal es llegar a última hora de la tarde para compartir unos platos y quedarse después a tomar algo. Ni el horario ni la política de reservas han podido confirmarse para esta guía, así que conviene consultar ambos antes de ir.
+quickAnswer: Metro Hassakan es un restaurante-bar situado en la zona de Riverside, en Nom Pen. De día sirve tapas de fusión asiática; por la noche se convierte en una coctelería famosa por sus combinados, su selección de vinos y sus vistas al skyline. Lo ideal es llegar a última hora de la tarde para compartir unos platos y quedarse después a tomar algo. Conviene consultar el horario y la política de reservas antes de ir.
 faq:
   - q: ¿Dónde se encuentra Metro Hassakan en Nom Pen?
     a: En la zona de Riverside, sobre el muelle Sisowath, a orillas del Tonlé Sap. El Palacio Real, el Museo Nacional y Wat Ounalom quedan a poca distancia a pie.
   - q: ¿Metro Hassakan es un restaurante o un bar?
     a: Ambas cosas. De día sirve tapas de fusión asiática y, por la noche, funciona como coctelería famosa por sus cócteles, su selección de vinos y sus vistas al skyline.
   - q: ¿Hace falta reservar?
-    a: La política de reservas no ha podido confirmarse para esta guía. Antes de ir por la noche, póngase en contacto con el local, sobre todo si es fin de semana o va en grupo, y consulte también el horario de apertura vigente.
+    a: Antes de ir por la noche, pregunte al local si hace falta reservar, sobre todo si es fin de semana o va en grupo, y consulte también el horario de apertura vigente.
   - q: ¿Cómo se llega?
     a: Reserve un tuk-tuk o un coche a través de PassApp o Grab para que la tarifa quede fijada antes de salir. Si se aloja en Riverside, puede ir a pie por el paseo del muelle Sisowath.
   - q: ¿Qué ropa conviene llevar?
@@ -38,7 +38,7 @@ Algunos consejos prácticos para la mesa:
 - **Pregunte por las novedades.** Se trata de un local de moda, y en sitios así las cartas de fusión suelen cambiar. El personal le indicará qué se ofrece en ese momento.
 - **Marida sobre la marcha.** Con una carta de vinos tan sólida, es mejor pedir una copa adecuada para la siguiente ronda que decidirse demasiado pronto por una botella.
 
-Esta guía no recoge platos ni precios, ya que ninguno de los dos datos ha podido confirmarse. La única fuente fiable para ambos es la carta del propio local.
+La carta del propio local es la única fuente fiable para conocer los platos y sus precios.
 
 ## Cuando manda el bar
 
@@ -57,7 +57,7 @@ El barrio permite completar bien la velada. A poca distancia hacia el sur se enc
 
 ## Reservas, pagos y vestimenta en Metro Hassakan
 
-**Para ir de noche, mejor planificar.** Los bares tan concurridos de Riverside pueden llenarse los fines de semana. Si desea una mesa concreta o va con un grupo numeroso, póngase antes en contacto con el local. El horario de apertura no ha podido confirmarse para esta guía, por lo que conviene consultarlo antes de salir.
+**Para ir de noche, mejor planificar.** Los bares tan concurridos de Riverside pueden llenarse los fines de semana. Si desea una mesa concreta o va con un grupo numeroso, póngase antes en contacto con el local. Conviene consultar el horario de apertura antes de salir.
 
 Así suele transcurrir una noche aquí:
 

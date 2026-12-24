@@ -1,10 +1,10 @@
 ---
 lang: ko
 slug: cologne-ntx-2027-europe-tour-x-connect-cologne
-srcHash: '7a8c11d896f0'
+srcHash: 'd851844650dd'
 title: 'NTX 2027 유럽 투어 X:CONNECT 쾰른 공연: 일정, 티켓, 공연장 안내 (쾰른)'
 description: NTX 2027 유럽 투어 X:CONNECT 쾰른 공연의 일정은 2027년 1월 15일이며, 장소는 쾰른 북부의 공연장 칸티네(Kantine)입니다.
-quickAnswer: NTX 2027 유럽 투어 X:CONNECT 쾰른 공연의 일정은 2027년 1월 15일이며, 장소는 쾰른 북부의 공연장 칸티네(Kantine)입니다. 이번 쾰른 공연은 K팝 보이그룹 NTX의 X:Connect 유럽 투어에 포함된 독일 공연 가운데 하나이며, 또 다른 독일 개최 도시는 뮌헨입니다. 티켓과 시간 정보는 투어 프로모터와 공연장 자체 이벤트 목록을 통해 공개되므로 이 가이드에서는 가격을 따로 적지 않았습니다.
+quickAnswer: NTX 2027 유럽 투어 X:CONNECT 쾰른 공연의 일정은 2027년 1월 15일이며, 장소는 쾰른 북부의 공연장 칸티네(Kantine)입니다. 이번 쾰른 공연은 K팝 보이그룹 NTX의 X:Connect 유럽 투어에 포함된 독일 공연 가운데 하나이며, 또 다른 독일 개최 도시는 뮌헨입니다. 티켓 정보와 공연 시간은 투어 프로모터와 공연장의 공연 안내 페이지에 공개됩니다.
 faq:
   - q: NTX X:CONNECT 쾰른 공연은 언제, 어디서 하나요?
     a: 쾰른 공연 일정은 2027년 1월 15일이며, 장소는 도시 북부 노이서 란트슈트라세(Neusser Landstraße)에 있는 공연장 칸티네(Kantine)입니다.

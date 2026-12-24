@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-evo-singapore-2027-with-tekken-world-tour-global-finals
-srcHash: '7cdd199a0a58'
+srcHash: 'dc514ae59313'
 title: 'Evo Singapore 2027 (con las TEKKEN World Tour Global Finals): fechas, entradas y sede en Singapur'
 description: Las fechas de Evo Singapore 2027, sede también de las TEKKEN World Tour Global Finals, son del 15 al 17 de enero de 2027. La sede es el Marina Bay Sands Expo and Convention Centre, en el barrio singapurense de Marina Bay.
 quickAnswer: Las fechas de Evo Singapore 2027, sede también de las TEKKEN World Tour Global Finals, son del 15 al 17 de enero de 2027. La sede es el Marina Bay Sands Expo and Convention Centre, en el barrio singapurense de Marina Bay. RTS, la organizadora, publica las entradas y el programa en evosingapore.gg/tickets. Bayfront, en las líneas Circle y Downtown, es la parada de MRT más cercana.
@@ -40,7 +40,7 @@ Lo esencial cabe en una lista breve:
 - **Entradas:** publicadas en evosingapore.gg/tickets
 - **Programa y lista de juegos:** evosingapore.gg
 
-En Evo siempre ha habido dos formas de entrar. El pase de competidor da acceso a los torneos y el de espectador permite ver las partidas. En la página de entradas se detallan las modalidades disponibles, lo que incluye cada una y sus precios vigentes. Aquí no se indica ninguna cifra, ya que solo la página de la organización tiene validez oficial.
+En Evo siempre ha habido dos formas de entrar. El pase de competidor da acceso a los torneos y el de espectador permite ver las partidas. En la página de entradas se detallan las modalidades disponibles, lo que incluye cada una y sus precios vigentes. La página de la organización es la única fuente oficial de precios.
 
 ## Dentro de los pabellones de Marina Bay Sands
 

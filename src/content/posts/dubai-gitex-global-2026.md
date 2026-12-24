@@ -57,7 +57,7 @@ Taxis and ride-hailing queue at the main gates, but Sheikh Zayed Road jams at ru
 
 ## Passes and badges
 
-GITEX sells several visitor and conference pass tiers. Each one gives different access to the show floor and conference stages. The organiser publishes pass names, inclusions and prices on its official site, and this guide quotes no figure.
+GITEX sells several visitor and conference pass tiers. Each one gives different access to the show floor and conference stages. The organiser publishes pass names, inclusions and prices on its official site.
 
 Registration is online. Visitors normally collect a printed badge or show a QR code at entry. Security screening sits at the hall entrances, so morning lines form around the opening hour. The organiser publishes each day's opening times in the official event app and on its website.
 

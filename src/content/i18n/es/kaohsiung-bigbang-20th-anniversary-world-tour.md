@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaohsiung-bigbang-20th-anniversary-world-tour
-srcHash: '0c4431791fe2'
+srcHash: '64b51dedb3fb'
 title: 'Gira mundial del 20.º aniversario de BIGBANG: fechas, entradas y recinto (Kaohsiung)'
 description: 'La gira mundial del 20.º aniversario de BIGBANG (<XX : COSMOS>) llega al Estadio Nacional de Kaohsiung (Kaohsiung National Stadium), en el distrito de Zuoying, el 27 y el 28 de febrero de 2027.'
 quickAnswer: 'La gira mundial del 20.º aniversario de BIGBANG (<XX : COSMOS>) tiene programadas dos fechas en el Estadio Nacional de Kaohsiung (Kaohsiung National Stadium), en el distrito de Zuoying: el 27 y el 28 de febrero de 2027. Con estos dos conciertos se cierra la gira. YG Entertainment recoge la información de entradas de 2027 para ambas noches en su página de la gira mundial de BIGBANG, en ygfamily.com. Desde la estación World Games del MRT, en la Línea Roja, hasta el estadio hay un paseo corto.'
@@ -30,7 +30,7 @@ Ese carácter de despedida le da al fin de semana un ambiente propio. Muchos seg
 
 Para esta gira solo hay una fuente fiable. YG Entertainment recoge la información sobre la venta de entradas en su página de la gira mundial de BIGBANG, en ygfamily.com. Allí figuran las fechas de la gira y los enlaces de venta de cada ciudad, Kaohsiung incluida.
 
-Esta guía no incluye precios, ya que cualquier cifra sería una suposición. Las categorías de localidades, las fechas de venta y los posibles límites por persona aparecen en la página de YG y en la plataforma de venta a la que esta remite. Lo que se vende por otros canales queda fuera de esa cadena oficial.
+Las categorías de localidades, las fechas de venta y los posibles límites por persona aparecen en la página de YG y en la plataforma de venta a la que esta remite. Lo que se vende por otros canales queda fuera de esa cadena oficial.
 
 ## El Estadio Nacional de Kaohsiung, el dragón de Zuoying
 

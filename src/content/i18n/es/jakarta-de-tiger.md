@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-de-tiger
-srcHash: '9f7fbe1eb35f'
+srcHash: 'a346b89755a7'
 title: 'De Tiger: guía de viaje de Yakarta'
 description: En el interior de House of Tugu, en Kota Tua, el antiguo barrio colonial neerlandés de Yakarta, se esconde De Tiger, un bar inspirado en la época en que Batavia figuraba entre los puertos con más tráfico del mundo.
 quickAnswer: En el interior de House of Tugu, en Kota Tua, el antiguo barrio colonial neerlandés de Yakarta, se esconde De Tiger, un bar inspirado en la época en que Batavia figuraba entre los puertos con más tráfico del mundo. Lo ideal es combinarlo con un paseo a última hora de la tarde por la plaza Fatahillah. Como el bar abrió hace poco, conviene confirmar directamente con House of Tugu el horario y la necesidad de reservar antes de ir.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a De Tiger en transporte público?
     a: Tome la KRL Commuterline hasta la estación de Jakarta Kota o el corredor 1 de TransJakarta hasta Kota y, desde allí, adéntrese a pie en el casco antiguo. Para regresar de noche, lo más cómodo es recurrir a Grab o Gojek.
   - q: ¿Hace falta reservar? ¿Cuál es el horario?
-    a: El bar abrió hace poco y no ha sido posible confirmar su horario para esta guía. Antes de ir, consulte directamente con House of Tugu el horario y las reservas.
+    a: El bar abrió hace poco. Antes de ir, consulte directamente con House of Tugu el horario y las reservas.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: En el bar, una o dos horas. Añada un par de horas previas para recorrer la plaza Fatahillah, el Museo de Historia de Yakarta y el Museo Wayang.
   - q: ¿Qué más hay cerca?
@@ -52,4 +52,4 @@ En un bar escondido, un poco de planificación siempre compensa. De Tiger abrió
 - **Pregunte por las formas de pago.** En la ciudad están muy extendidos los pagos con tarjeta y con el sistema móvil QRIS, pero confírmelo en el bar.
 - **Disfrute de la temática.** El personal suele conocer las historias de Batavia que inspiran el local, y preguntar por ellas forma parte de la experiencia.
 
-Calcule una o dos horas dentro, o más si además cena. Los precios no se publican de antemano, así que consulte la carta en el propio bar para conocer las tarifas vigentes.
+Calcule una o dos horas dentro, o más si además cena. Consulte la carta en el propio bar para conocer los precios vigentes.

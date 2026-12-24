@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-gummy-tour-concert-2026-love
-srcHash: 'b58660ccfa8d'
+srcHash: 'd2676016e84b'
 title: 'GUMMY Tour Concert 2026: Love: fechas, entradas y recinto (Seúl)'
 description: 'Las fechas de GUMMY Tour Concert 2026: Love en Seúl son el 12 y el 13 de diciembre de 2026, en el Jangchung Arena.'
 quickAnswer: 'Las fechas de GUMMY Tour Concert 2026: Love en Seúl son el 12 y el 13 de diciembre de 2026, en el Jangchung Arena. El pabellón se encuentra en Jangchung-dong, en el distrito de Jung-gu, a un corto paseo de la estación Universidad Dongguk (Dongguk University Station, línea 3). En lugar de un estadio, estas dos noches reúnen en una sala cubierta de tamaño medio a una de las voces más conocidas del R&B y la balada coreanos.'
@@ -24,7 +24,7 @@ Gummy actúa en el Jangchung Arena el 12 y el 13 de diciembre de 2026. Son las d
 
 Debutó en 2003 y debe su prestigio a la voz: controlada, ronca en el registro grave y capaz de sostener sin esfuerzo la nota larga de una balada. Buena parte del público coreano la conoce por las bandas sonoras de series. Tanto «You Are My Everything», de *Descendientes del sol*, como «Remember Me», de *Hotel del Luna*, llegaron mucho más allá de sus seguidores del R&B.
 
-Con un nombre como *Love*, cabe imaginar un repertorio construido en torno a esos temas lentos que van creciendo, aunque la lista de canciones no se ha hecho pública. Lo primero es la voz y el espectáculo queda en segundo plano. A eso viene el público.
+Con un nombre como *Love*, cabe imaginar un repertorio construido en torno a esos temas lentos que van creciendo. Lo primero es la voz y el espectáculo queda en segundo plano. A eso viene el público.
 
 ## Dentro del Jangchung Arena
 
@@ -82,4 +82,4 @@ El organizador publica las fechas, la distribución de asientos y los enlaces de
 
 En los conciertos coreanos más solicitados, la reventa fuera de los canales oficiales es habitual, y las estafas también. Por lo general, los fans compran únicamente a los vendedores oficiales.
 
-Los horarios y los precios no figuran aquí. Ambos aparecen en la ficha oficial de venta de cada noche.
+Los horarios y los precios figuran en la ficha oficial de venta de cada noche.

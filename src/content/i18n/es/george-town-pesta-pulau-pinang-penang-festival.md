@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: george-town-pesta-pulau-pinang-penang-festival
-srcHash: '4721be80eb5f'
+srcHash: '6a8371c4dc76'
 title: 'Pesta Pulau Pinang (Festival de Penang): fechas, entradas y recinto (George Town)'
 description: Las fechas de la edición de 2026 del Pesta Pulau Pinang (Festival de Penang) son del 11 al 13 de diciembre, de viernes a domingo, en el recinto Tapak Ekspo Seberang Jaya.
 quickAnswer: Las fechas de la edición de 2026 del Pesta Pulau Pinang (Festival de Penang) son del 11 al 13 de diciembre, de viernes a domingo, y el recinto es Tapak Ekspo Seberang Jaya. Este se encuentra en la parte continental de Penang, al otro lado del canal que la separa de George Town, y no en la isla. Se trata de la mayor fiesta cívica anual del estado, con espectáculos culturales, ferias gastronómicas y atracciones mecánicas. Quienes se alojan en George Town suelen cruzar en ferri o en Grab.
@@ -22,7 +22,7 @@ faq:
 
 El Pesta Pulau Pinang es la gran fiesta cívica de Penang. Más que un concierto con entrada, es una feria estatal, y las fechas de la edición de 2026 van del viernes 11 al domingo 13 de diciembre de 2026.
 
-El programa se articula en tres ejes: actuaciones culturales sobre el escenario, ferias gastronómicas y atracciones mecánicas. Cabe esperar una mezcla de tradiciones malayas, chinas, indias y peranakan, ya que Penang siempre exhibe esa fusión cuando se celebra a sí misma. Esta guía no recoge el cartel de artistas.
+El programa se articula en tres ejes: actuaciones culturales sobre el escenario, ferias gastronómicas y atracciones mecánicas. Cabe esperar una mezcla de tradiciones malayas, chinas, indias y peranakan, ya que Penang siempre exhibe esa fusión cuando se celebra a sí misma.
 
 La feria ocupa un viernes y el fin de semana siguiente, en pleno periodo de vacaciones escolares de Malasia. Por eso las familias son una parte importante del público, y las atracciones están pensadas claramente para ellas.
 

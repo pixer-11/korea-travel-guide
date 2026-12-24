@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-seoulcon
-srcHash: 'cd3fc96a2a81'
+srcHash: 'aa3e963a55ff'
 title: 'SEOULCon: fechas, entradas y sede (Seúl)'
 description: Las fechas de SEOULCon van del 29 de diciembre de 2026 al 1 de enero de 2027. Su sede es el Dongdaemun Design Plaza (DDP), en el distrito seulense de Dongdaemun, y la noche de la cuenta atrás de Nochevieja es su gran momento.
 quickAnswer: Las fechas de SEOULCon van del 29 de diciembre de 2026 al 1 de enero de 2027. Su sede es el Dongdaemun Design Plaza (DDP), en el distrito seulense de Dongdaemun, y su gran momento es la noche de la cuenta atrás de Nochevieja. El recinto se alza justo encima de la estación Parque de Historia y Cultura de Dongdaemun (Dongdaemun History & Culture Park), por donde pasan las líneas 2, 4 y 5. De las entradas, el programa y los horarios se ocupa el organizador a través de los canales oficiales de SEOULCon.
@@ -85,6 +85,6 @@ El día de Año Nuevo es festivo en Corea. Algunos restaurantes pequeños cierra
 
 ## Dónde encontrar los detalles
 
-Las fechas de SEOULCon van del 29 de diciembre de 2026 al 1 de enero de 2027, en el Dongdaemun Design Plaza. El programa, los horarios de las sesiones y la venta de entradas corren a cargo del organizador, en los canales propios de SEOULCon. Esta guía no incluye cartel ni precios.
+Las fechas de SEOULCon van del 29 de diciembre de 2026 al 1 de enero de 2027, en el Dongdaemun Design Plaza. El programa, los horarios de las sesiones y la venta de entradas corren a cargo del organizador, en los canales propios de SEOULCon.
 
 Quienes quieren tener la vuelta a casa lo más corta posible suelen alojarse en Dongdaemun, Euljiro o Myeongdong, tres zonas situadas a pocas paradas de metro o a un paseo del recinto.

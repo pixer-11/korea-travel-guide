@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-jiin-omakase
-srcHash: '055e565ccb66'
+srcHash: '3b78c6a81291'
 title: Jiin Omakase：新加坡吃什么
 description: Jiin Omakase是一家位于乌节路（Orchard Road）绍氏大厦（Shaw Centre）内的日式吧台餐厅，由乐檬集团（Les Amis Group）于2026年5月开设。
 quickAnswer: Jiin Omakase是一家位于乌节路（Orchard Road）绍氏大厦（Shaw Centre）内的日式吧台餐厅，由乐檬集团（Les Amis Group）于2026年5月开设。餐厅以"御持て成し"（omotenashi）待客之道为核心，菜单会随日本的"微季"变化，因此6月吃到的菜式和11月的会完全不同。建议提前通过乐檬集团一贯的预订渠道订位，出发前再确认好用餐时段，毕竟这样一家刚开业的吧台餐厅，一旦口碑传开位子很快就会订满。
@@ -13,7 +13,7 @@ faq:
   - q: Jiin供应什么样的料理？
     a: 以优质海鲜为核心的日式omakase，菜单会随日本的微季变化，而不是全年固定不变的菜单。
   - q: 营业时间是怎样的？
-    a: 截至本文撰写时尚未完全确定，因为餐厅是2026年5月才开业的。计划前往前，请直接向餐厅确认最新营业时间和用餐时段。
+    a: 餐厅于2026年5月才开业，营业时间仍有可能调整。计划前往前，请直接向餐厅确认最新营业时间和用餐时段。
   - q: 如果提前到达，附近有什么可以逛的？
     a: 思考士广场（Scotts Square）和思考士皇家广场（Royal Plaza on Scotts）就在隔壁，沿乌节路再走几分钟还能到ION Orchard，用餐前可以先去逛逛。
 ---

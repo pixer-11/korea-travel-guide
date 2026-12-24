@@ -74,7 +74,7 @@ updatedDate: '2026-10-04'
 
 ## The canal Batavia was built on
 
-Kali Besar is a straight, walled channel of water. Its east bank, where this listing sits, is lined with colonial office blocks and godowns from the Dutch East India Company era. Some have been restored and painted. Others still have shuttered windows and plants growing out of the cornices.
+Kali Besar is a straight, walled channel of water. Its east bank is lined with colonial office blocks and godowns from the Dutch East India Company era. Some have been restored and painted. Others still have shuttered windows and plants growing out of the cornices.
 
 The banks were redone as a paved promenade with benches and planting. That makes the walk to Fatahillah Square a pleasant stretch rather than a traffic dodge. On the west bank, look for Toko Merah, the "Red Shop". This oxblood-brick merchant's house dates from the 1730s and is one of the oldest surviving buildings in the city.
 

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: los-angeles-xg-the-core-world-tour
-srcHash: 'b2fa089148af'
+srcHash: 'bc65d8ae2d6d'
 title: XG「The Core World Tour」ロサンゼルス公演：日程・チケット・会場ガイド
 description: XG「The Core World Tour」のロサンゼルス公演は2026年11月5日（木）、会場はダウンタウンのクリプト・ドットコム・アリーナです。
 quickAnswer: XG「The Core World Tour」のロサンゼルス公演は2026年11月5日（木）、会場はダウンタウンにあるクリプト・ドットコム・アリーナ（Crypto.com Arena）です。アリーナの所在地はサウスパーク地区の1111 South Figueroa Streetで、メトロAライン・Eラインのピコ駅（Pico）から歩いてすぐです。チケットのリンクは主催者がXGの公式サイトに掲載しており、アリーナのイベントチケットはAXSで販売されています。
@@ -28,7 +28,7 @@ faq:
 
 XGは、ジュリン、チサ、ヒナタ、ハーヴィー、ジュリア、マヤ、ココナの7人からなる日本発のグループです。JAKOPSの名で活動するプロデューサーのサイモンが立ち上げたレーベルXGALXから、2022年に「Tippy Toes」でデビューしました。楽曲の大半は英語で歌い、ラップしています。明るいアイドルポップというより、ヒップホップやR&Bに近い音楽性です。
 
-ファンの呼び名はALPHAZです。グループの評価を築いた代表曲には「Shooting Star」「Left Right」「Woke Up」「Puppet Show」などがあります。こうした曲のラップ主体のパフォーマンスこそ、彼女たちのライブが話題になる理由です。今回の公演のセットリストは公表されていないため、このガイドでは推測を控えています。
+ファンの呼び名はALPHAZです。グループの評価を築いた代表曲には「Shooting Star」「Left Right」「Woke Up」「Puppet Show」などがあります。こうした曲のラップ主体のパフォーマンスこそ、彼女たちのライブが話題になる理由です。
 
 ## かつてのステープルズ・センター、その内部
 

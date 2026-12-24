@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-kinu
-srcHash: '2f1f2c0da2d0'
+srcHash: 'c4a348d32671'
 title: kinu en Estambul
 description: 'kinu en Estambul, Turquía — un local nuevo y en auge: qué es, dónde está y cómo visitarlo.'
 quickAnswer: kinu es un bar de matcha minimalista en Beyoğlu, Estambul, inaugurado en 2026 por la plataforma local de arte y estilo de vida Illusory Superiority, que se ha convertido rápidamente en uno de los lugares más comentados de la ciudad entre los aficionados al matcha. Conviene ir un día laborable por la mañana o a primera hora de la tarde para evitar la mayor afluencia de público, y confirmar antes de acercarse el horario vigente y si es necesario reservar, ya que en los locales recién abiertos estos detalles cambian con rapidez.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué diferencia a kinu de un café convencional de Estambul?
     a: Es un bar dedicado exclusivamente al matcha, no un café cualquiera que además lo sirva, con un interior de estética minimalista japonesa en acero inoxidable, madera y hormigón, creado por la plataforma de estilo de vida Illusory Superiority específicamente en torno a la cultura del matcha.
   - q: ¿Hace falta reservar?
-    a: 'Esto todavía no está confirmado públicamente, ya que kinu es un local de apertura reciente: conviene revisar sus redes sociales actuales o llamar con antelación para saber si aceptan reservas o funcionan solo por orden de llegada.'
+    a: Conviene consultar las últimas publicaciones de kinu en redes sociales o llamar con antelación para saber si aceptan reservas o funcionan solo por orden de llegada.
   - q: ¿Cuál es el mejor momento para ir y evitar aglomeraciones?
     a: Las mañanas o primeras horas de la tarde de los días laborables suelen ser más tranquilas que la última hora de la tarde y el anochecer, cuando se concentra el público de los cafés de Beyoğlu.
   - q: ¿Cuánto presupuesto debo prever y qué hay en la carta?

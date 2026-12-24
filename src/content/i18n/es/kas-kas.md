@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kas-kas
-srcHash: '7d636c516b6d'
+srcHash: '16510465056a'
 title: 'Kaş: guía de viaje (4,8★)'
 description: 'Kaş es un pueblo portuario de casas encaladas en la Costa Turquesa de Turquía, construido sobre una península rocosa frente a la isla griega de Meis (Kastellórizo). 4,8★ (211 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Kaş es un pueblo portuario de casas encaladas en la Costa Turquesa de Turquía, construido sobre una península rocosa frente a la isla griega de Meis (Kastellórizo). Merece la pena por sus tranquilas calles empedradas, una tumba helenística excavada en la roca sobre el pueblo y unos baños que se toman desde plataformas lisas de piedra caliza en lugar de arena. Lo ideal es visitarlo entre semana por la mañana, cuando el puerto está más tranquilo y la oficina municipal indicada aquí (9:00-12:30 h y 13:00-17:00 h, cerrada los fines de semana) realmente está abierta.
+quickAnswer: Kaş es un pueblo portuario de casas encaladas en la Costa Turquesa de Turquía, construido sobre una península rocosa frente a la isla griega de Meis (Kastellórizo). Merece la pena por sus tranquilas calles empedradas, una tumba licia excavada en la roca sobre el pueblo y unos baños que se toman desde plataformas lisas de piedra caliza en lugar de arena. El puerto está más tranquilo entre semana por la mañana.
 faq:
   - q: ¿Cómo se llega a Kaş desde Antalya?
-    a: 'En coche o en autobús interurbano/dolmuş por la carretera costera, un trayecto de aproximadamente hora y media. Kaş no tiene tren ni aeropuerto propio: primero hay que volar hasta Antalya.'
-  - q: ¿Cuál es el horario de la oficina municipal en Atatürk Bulvarı?
-    a: Entre semana, de 9:00 a 12:30 h y de 13:00 a 17:00 h. Permanece cerrada los sábados y domingos, así que conviene planear cualquier visita oficial para un día laborable.
+    a: En coche son unos 185 km y alrededor de tres horas por la sinuosa carretera de la costa; el autobús directo tarda unas cuatro. Kaş no tiene tren ni aeropuerto, así que la mayoría de los viajeros vuela primero a Antalya.
+  - q: ¿Qué día hay mercado en Kaş?
+    a: Los viernes. Los agricultores de los pueblos de alrededor llevan fruta, verdura, queso, aceitunas y miel, y también cruzan compradores desde la isla griega de Meis.
   - q: ¿Es Kaş un buen destino de playas?
     a: 'El pueblo no tiene playa de arena: se nada desde plataformas lisas de piedra caliza en lugares como Küçük Çakıl y Büyükçakıl, a poca distancia a pie del puerto.'
   - q: ¿Cuándo hay menos aglomeraciones en Kaş?
@@ -26,7 +26,7 @@ El centro del pueblo es Andifli, una apretada cuadrícula de casas encaladas con
 
 ## Cómo llegar
 
-Kaş se encuentra en Atatürk Bulvarı, la calle que bordea el puerto, a una hora y media al oeste de Antalya en coche o en minibús dolmuş. El pueblo no tiene tren ni aeropuerto: la mayoría de los visitantes vuela hasta Antalya y luego alquila un coche o toma un autobús interurbano (otobüs) en dirección a Kalkan/Fethiye, bajándose en Kaş.
+Kaş se encuentra en Atatürk Bulvarı, la calle que bordea el puerto, a unos 185 km al suroeste de Antalya: alrededor de tres horas en coche por la sinuosa carretera de la costa, o unas cuatro en autobús. El pueblo no tiene tren ni aeropuerto: la mayoría de los visitantes vuela hasta Antalya y luego alquila un coche o toma un autobús interurbano (otobüs) en dirección a Kalkan/Fethiye, bajándose en Kaş.
 
 Una vez allí, el pueblo se recorre por completo a pie. Desde el otogar de Antalya salen autocares con regularidad; conviene pedir específicamente uno con destino a Kaş, ya que algunos servicios paran antes en Kalkan.
 
@@ -39,23 +39,19 @@ Más allá de eso, el placer de Kaş consiste sobre todo en no seguir un plan fi
 - Pasear por las estrechas calles del casco antiguo, cargadas de jazmín en los meses cálidos
 - Bañarse en las plataformas rocosas de Küçük Çakıl o Büyükçakıl, ambas a poca distancia a pie del puerto
 - Hacer una excursión en barco hasta las ruinas de la ciudad sumergida cerca de Kekova, una salida de medio día que se vende desde el paseo del puerto
-- Visitar el pequeño mercado de los sábados si las fechas coinciden (conviene confirmarlo localmente, ya que el horario cambia según la temporada)
+- Acercarse al mercado de los viernes, al que los agricultores de los pueblos de alrededor llevan fruta, verdura, queso, aceitunas y miel
 
 El propio puerto merece una hora sin prisas: barcos de pesca, gulets y el murmullo constante de los vasos de té posándose sobre las mesas de las cafeterías.
 
 ## Detalles prácticos sobre el terreno
 
-La dirección vinculada a esta ficha, Atatürk Blv. No:17, corresponde a una oficina municipal o de parques en Andifli, y conviene conocer su horario si la visita depende de ello.
-
-Abre las mañanas y tardes entre semana —de 9:00 a 12:30 h y de 13:00 a 17:00 h— y permanece cerrada tanto los sábados como los domingos. Cualquier gestión oficial conviene planearla para un día laborable, no para el fin de semana.
-
-Fuera de ese punto en concreto, Kaş en general funciona con el ritmo relajado propio del Mediterráneo: las tiendas y restaurantes permanecen abiertos hasta bien entrada la noche, sobre todo en temporada alta.
+Kaş funciona con el ritmo relajado propio del Mediterráneo: las tiendas y restaurantes permanecen abiertos hasta bien entrada la noche, sobre todo en temporada alta.
 
 ## Cuándo ir
 
 Finales de primavera (mayo-junio) y principios de otoño (septiembre) ofrecen temperaturas cálidas del mar sin las aglomeraciones ni el calor propios de pleno agosto. Julio y agosto son los meses de mayor afluencia, con visitantes de un solo día que llegan desde Kalkan y otras localidades turísticas más grandes.
 
-Como este lugar en concreto pasa bastante desapercibido y no es una gran atracción turística, las mañanas entre semana suelen ser realmente tranquilas: sin colas, sin necesidad de gestionar multitudes, solo uno mismo y la luz del puerto.
+Las mañanas entre semana suelen ser tranquilas, antes de que lleguen los visitantes de un día.
 
 ## Cómo visitarlo como un local
 
@@ -63,7 +59,6 @@ Conviene ir con calma: Kaş premia más el paseo sin rumbo que cumplir una lista
 
 El efectivo sigue siendo útil en los pequeños puestos junto al puerto y con los vendedores del mercado, aunque en cafés y tiendas se aceptan tarjetas ampliamente. Los precios de las excursiones en barco suelen negociarse en temporada baja, algo menos en julio y agosto.
 
-- Conviene confirmar el horario de cualquier oficina oficial antes de hacer un viaje especial: la de esta ficha cierra los fines de semana
 - Decir "merhaba" y tener un poco de paciencia funciona mejor que ir con prisas
 - Es mejor evitar los restaurantes con menú turístico justo en la fila principal del puerto y caminar dos calles hacia atrás para encontrar mejores precios
 - Para bañarse en las rocas, unos escarpines hacen que la entrada por la piedra caliza sea mucho más cómoda

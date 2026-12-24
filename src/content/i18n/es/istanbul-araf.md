@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-araf
-srcHash: 'b6fa99f74646'
+srcHash: 'dbd5cb51035b'
 title: 'Araf: dónde comer en Estambul'
 description: En Kozyatağı, en la orilla asiática de Estambul, los chefs Kenan Çetinkaya y Pınar Korgan Çetinkaya cocinan al fuego vivo en Araf, un diminuto restaurante de barra.
 quickAnswer: En Kozyatağı, en la orilla asiática de Estambul, se encuentra Araf, un diminuto restaurante de barra donde los chefs Kenan Çetinkaya y Pınar Korgan Çetinkaya cocinan al fuego vivo. Su cocina turca pura, articulada en torno a las brasas, le valió su primera estrella Michelin en 2026. Como hay pocas plazas, conviene informarse sobre las reservas y el horario vigente antes de cruzar el Bósforo.
@@ -44,9 +44,9 @@ Desde la orilla europea, cuente con alrededor de una hora de trayecto puerta a p
 
 Conviene planificar con antelación. Un comedor diminuto que acaba de recibir una estrella dispone de pocas plazas, y presentarse sin reserva es una apuesta arriesgada. Algunos consejos prácticos:
 
-- **Reserve con tiempo** a través de los canales oficiales del restaurante y, antes de organizar la velada, compruebe qué días y en qué horario abre, ya que estos datos no estaban disponibles cuando se redactó esta guía.
+- **Reserve con tiempo** a través de los canales oficiales del restaurante y, antes de organizar la velada, compruebe qué días y en qué horario abre.
 - **Indique sus necesidades alimentarias al reservar.** Una cocina de barra que trabaja al fuego planifica el servicio con mucho cuidado, por lo que los cambios de última hora resultan más complicados.
 - **Sea puntual.** En la barra, el servicio suele seguir un ritmo común, y basta con que un grupo llegue tarde para retrasar a todos los demás.
 - **Pago:** la mayoría de los restaurantes de Estambul aceptan tarjeta. En Turquía es costumbre dejar una propina de alrededor del 10 por ciento cuando el servicio ha sido bueno, a menudo en efectivo aunque la cuenta se pague con tarjeta.
 
-Esta guía no recoge los precios, así que consúltelos en la web del propio restaurante o pregunte al hacer la reserva. Desde la barra podrá seguir de cerca la elaboración y charlar con los chefs cuando dispongan de un momento: aproveche para preguntarles qué tienen en las brasas.
+Consulte los precios en la web del propio restaurante o pregunte al hacer la reserva. Desde la barra podrá seguir de cerca la elaboración y charlar con los chefs cuando dispongan de un momento: aproveche para preguntarles qué tienen en las brasas.

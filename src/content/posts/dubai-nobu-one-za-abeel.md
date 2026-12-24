@@ -79,7 +79,7 @@ Given the venue's height and security/lobby procedures typical of towers like th
 
 Expect the signature Nobu playbook rather than a radically different menu: black cod with miso is the dish the brand is built on, a sweet-savoury, butter-soft fish that's become a template copied citywide, and yellowtail jalapeño, thin-sliced yellowtail with jalapeño and a citrusy soy dressing, is the other essential order for anyone new to the restaurant. Beyond these two anchors, expect the broader Japanese-Peruvian format Nobu is known for: cold and hot appetizers meant for sharing, tiraditos and ceviche-style dishes, robata-grilled items, and a sushi/sashimi selection.
 
-Because this is a newly opened branch, exact menu pricing and any Dubai-specific dishes hadn't been widely documented at launch, treat the core dishes above as the reliable starting point and ask staff about branch-specific specials on arrival.
+This branch has only recently opened. Start with the core dishes above and ask staff about any Dubai-specific specials when you arrive.
 
 ## When to go
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-watermans
-srcHash: 'ccbb4e8f3217'
+srcHash: '568682fd251e'
 title: 'Watermans: guía de viaje de Sídney'
 description: Watermans es el nuevo restaurante levantino que Bentley Restaurant Group ha abierto en Barangaroo, frente al agua en el extremo occidental del centro de Sídney. Al frente de la cocina está el chef Darryl Martin.
 quickAnswer: Watermans es el nuevo restaurante levantino que Bentley Restaurant Group ha abierto en Barangaroo, frente al agua en el extremo occidental del centro de Sídney. La cocina está a cargo del chef Darryl Martin, y muchos ya lo señalan como una de las grandes aperturas del verano en la ciudad. Lo ideal es pedir para compartir y no perderse el pez de San Pedro (John Dory) asado entero. Antes de ir, compruebe el horario y reserve mesa.
@@ -35,7 +35,7 @@ La cocina levantina abarca el Mediterráneo oriental: Líbano, Siria, Jordania y
 - Ensaladas de sabor vivo, con hierbas frescas, limón y zumaque
 - Raciones pensadas para compartir
 
-Esta guía no detalla platos ni precios concretos, ya que la carta de una cocina recién estrenada cambia con rapidez. Antes de elegir la fecha, consulte la carta actual en los canales del propio restaurante.
+La carta de un restaurante recién abierto cambia con rapidez. Antes de elegir la fecha, consulte la carta actual en los canales del propio restaurante.
 
 ## Cómo llegar a Barangaroo
 

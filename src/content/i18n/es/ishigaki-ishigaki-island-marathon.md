@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ishigaki-ishigaki-island-marathon
-srcHash: 'f2fdc9e1bad8'
+srcHash: '68ae524a84f3'
 title: 'Maratón de la Isla de Ishigaki: fechas, inscripciones y sede (Ishigaki)'
 description: La fecha del Maratón de la Isla de Ishigaki es el domingo 17 de enero de 2027. Su sede es el estadio de atletismo del Parque Deportivo Central de Ishigaki, en la isla de Ishigaki, dentro del archipiélago okinawense de Yaeyama.
 quickAnswer: 'La fecha del Maratón de la Isla de Ishigaki es el domingo 17 de enero de 2027. Su sede es el estadio de atletismo del Parque Deportivo Central de Ishigaki (Ishigaki Central Sports Park Athletic Field), en la isla de Ishigaki, dentro del archipiélago okinawense de Yaeyama. Esta 24.ª edición ofrece tres pruebas: maratón, media maratón y 10 km. Las inscripciones, que hacen las veces de entradas, y los horarios de salida corresponden a la web oficial de la organización.'
@@ -34,7 +34,7 @@ Con veintitrés ediciones anteriores a sus espaldas, no se trata de ningún expe
 
 El centro neurálgico de la edición de 2027 es el estadio de atletismo del Parque Deportivo Central de Ishigaki (Ishigaki Central Sports Park Athletic Field). Se trata del principal recinto de atletismo del parque deportivo municipal, con pista, gradas y una amplia explanada de césped. La mañana de la carrera, ese espacio se llena de guardarropas, corredores calentando y familias.
 
-La organización publica en su web oficial el mapa del recorrido, los horarios de salida y los tiempos de corte. Aquí no se reproducen esos datos, ya que corresponden a la organización. En Japón, las carreras en ruta suelen ceñirse con rigor al horario publicado.
+La organización publica en su web oficial el mapa del recorrido, los horarios de salida y los tiempos de corte. En Japón, las carreras en ruta suelen ceñirse con rigor al horario publicado.
 
 ## Cómo llegar a Ishigaki en enero
 

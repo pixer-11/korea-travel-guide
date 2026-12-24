@@ -17,14 +17,14 @@ gallery: []
 tags:
   - lyon
   - new & trending
-quickAnswer: Lello is an Italian restaurant, caterer and fine-food shop inside the Halles de Lyon Paul Bocuse, the covered market on Cours Lafayette in Lyon's 3rd arrondissement. It opened on March 31, 2026 under local chef Antonello Cabras, and it is one of the newest places to eat in Lyon that people are watching. Hours and booking policy were not available when we wrote this, so check both before you go.
+quickAnswer: Lello is an Italian restaurant, caterer and fine-food shop inside the Halles de Lyon Paul Bocuse, the covered market on Cours Lafayette in Lyon's 3rd arrondissement. It opened on March 31, 2026 under local chef Antonello Cabras, and it is one of the newest places to eat in Lyon that people are watching. Check the opening hours and booking policy before you go.
 faq:
   - q: Where exactly is Lello in Lyon?
     a: Lello is inside the Halles de Lyon Paul Bocuse at 102 Cours Lafayette in the 3rd arrondissement. It's a short walk from Place Guichard – Bourse du Travail metro station (Line B) and about ten minutes on foot from Lyon Part-Dieu station.
   - q: What kind of food does Lello serve?
     a: Italian food from chef Antonello Cabras, who describes it as sincere and convivial. Lello is a restaurant, a caterer and a fine-food shop, so you can eat there, buy Italian products to take away or ask about catering.
   - q: Do I need to book a table at Lello?
-    a: Confirm before you go. Lello opened on March 31, 2026, it is already getting attention, and its booking policy and hours weren't confirmed when we wrote this. Check the restaurant's listing or call ahead.
+    a: Confirm before you go. Lello opened on March 31, 2026, and is already getting attention. Check the restaurant's listing or call ahead.
   - q: How long should I plan for a visit?
     a: Allow about an hour for a meal. Add another hour if you want to walk the rest of the Halles, including the cheese, charcuterie, oyster and pastry counters.
   - q: What else is nearby?
@@ -57,7 +57,7 @@ Once you're inside, walk the aisles slowly. Stalls are packed closely together, 
 
 Lello's three-in-one setup is the most useful thing to understand before you go. You don't have to come for a full sit-down meal. Because it is also a fine-food shop, you can go in just to buy Italian products and take them home or back to your hotel.
 
-The catering side is aimed at people in Lyon planning a gathering. If you're staying in an apartment or hosting a group, ask about it directly. This guide doesn't list the menu or the products. The counter itself shows you what's available that day.
+The catering side is aimed at people in Lyon planning a gathering. If you're staying in an apartment or hosting a group, ask about it directly. The counter itself shows you what's available that day.
 
 This kind of flexibility fits the Halles well. Lyonnais come here to shop for food, and they often stay for a plate and a glass of wine. A place where you can do both suits that habit.
 

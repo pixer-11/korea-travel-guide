@@ -22,9 +22,9 @@ faq:
   - q: Where exactly is Goodbai Cafe located?
     a: It's in Jing'an District, Shanghai. Because it's a newly viral spot, confirm the current pinned location on Xiaohongshu, Dianping, or Amap (Gaode Maps) before heading out, as details can shift.
   - q: Do I need a reservation?
-    a: Not confirmed either way, but given its viral popularity, check the cafe's official Xiaohongshu or WeChat account for any booking system or entry policy shortly before visiting.
+    a: Given the cafe's popularity on social media, check its official Xiaohongshu or WeChat account for booking and entry requirements shortly before visiting.
   - q: What's the signature drink?
-    a: The Goodbai Latte is the standout item that's driven much of the cafe's social media buzz; other menu specifics haven't been confirmed, so check in person or on official accounts.
+    a: The Goodbai Latte is the standout item that's driven much of the cafe's social media buzz. Check the rest of the menu in person or on the cafe's official accounts.
   - q: What's the best time to avoid crowds?
     a: Weekday mornings are typically the quietest time at viral Shanghai cafes; weekends and afternoons tend to draw the heaviest Xiaohongshu-driven foot traffic.
   - q: What else can I do nearby?

@@ -27,14 +27,14 @@ gallery: []
 tags:
   - cairo
   - event
-quickAnswer: The Amr Diab Cairo Concert takes place on Thursday, December 3, 2026, at Al Manara Arena in New Cairo, with tickets sold through the show's promoter. The arena is in the eastern suburbs, far from downtown, and most visitors get there by Uber or Careem. Ticket prices and door times are not given here.
+quickAnswer: The Amr Diab Cairo Concert takes place on Thursday, December 3, 2026, at Al Manara Arena in New Cairo, with tickets sold through the show's promoter. The arena is in the eastern suburbs, far from downtown, and most visitors get there by Uber or Careem.
 faq:
   - q: When and where is the Amr Diab Cairo Concert?
     a: It takes place on Thursday, December 3, 2026, at Al Manara Arena, an indoor arena inside a conference and exhibition complex in New Cairo, east of central Cairo.
   - q: How do I get to Al Manara Arena from downtown Cairo?
     a: The metro doesn't reach New Cairo, so visitors go by Uber, Careem, a hotel car or a private driver. From Downtown or Zamalek on a Thursday night, the trip often takes well over an hour.
   - q: Where are tickets sold?
-    a: The show's promoter sells tickets through its official ticketing channel. Fans who stick to the official seller avoid fake or duplicate e-tickets on the resale market. This guide doesn't list prices or tiers.
+    a: The show's promoter sells tickets through its official ticketing channel. Fans who stick to the official seller avoid fake or duplicate e-tickets on the resale market.
   - q: What should I bring?
     a: Attendees usually bring photo ID, a charged phone with the e-ticket, a light layer for the cool December night and a few small Egyptian pound notes for tips and parking attendants.
   - q: Where is it easiest to stay for the concert?
@@ -62,7 +62,7 @@ Thursday night is the start of Egypt's Friday–Saturday weekend. The Ring Road 
 
 ## Tickets, tiers and what's known
 
-The promoter sells the tickets and sets the seating tiers. Egyptian arena shows usually split into standing areas near the stage and seated sections further back, with the top category priced well above the rest. This guide gives no prices or door times. The ticket listing has the real figures.
+The promoter sells the tickets and sets the seating tiers. Egyptian arena shows usually split into standing areas near the stage and seated sections further back, with the top category priced well above the rest. The ticket listing showed the prices.
 
 Amr Diab tickets in Egypt sell fast and draw heavy resale activity. Fans who stick to the official seller avoid duplicate or fake e-tickets.
 

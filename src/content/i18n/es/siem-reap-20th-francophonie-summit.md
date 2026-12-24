@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-20th-francophonie-summit
-srcHash: '49397a3939db'
+srcHash: '8e924bbe700b'
 title: 'XX Cumbre de la Francofonía: fechas, entradas y sede (Siem Reap)'
 description: Siem Reap (Camboya) acogerá la XX Cumbre de la Francofonía, una reunión de jefes de Estado anunciada para el 14 de noviembre de 2026 y sin entradas a la venta para el público.
 quickAnswer: Siem Reap (Camboya) acogerá la XX Cumbre de la Francofonía, una reunión de jefes de Estado anunciada para el 14 de noviembre de 2026 y sin entradas a la venta para el público. A sus sesiones solo acceden las delegaciones acreditadas, los observadores y la prensa. Quien no tenga acreditación puede disfrutar igualmente de la ciudad, sus templos y sus mercados, cuya vida cotidiana sigue su curso en paralelo al ir y venir diplomático.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Puede el público comprar entradas para la cumbre?
     a: No. Se trata de una reunión de jefes de Estado y de Gobierno, y a las sesiones principales solo asisten delegaciones, observadores y periodistas acreditados. La acreditación se tramita a través de la OIF y del Gobierno camboyano, como anfitrión.
   - q: ¿En qué lugar de Siem Reap se celebra?
-    a: Esta guía indica que Siem Reap es la ciudad anfitriona, pero no señala ninguna sede concreta. En las cumbres de este tipo suele haber cordones de seguridad y comitivas oficiales en torno a los recintos oficiales y en la carretera del aeropuerto.
+    a: La organización de la cumbre es la fuente de información sobre la sede en Siem Reap. En las cumbres de este tipo suele haber cordones de seguridad y comitivas oficiales en torno a los recintos oficiales y en la carretera del aeropuerto.
   - q: ¿Cómo se llega a Siem Reap?
     a: La mayoría de los viajeros internacionales llegan en avión al Aeropuerto Internacional de Siem Reap-Angkor. Inaugurado en 2023, se encuentra a aproximadamente una hora en coche al este del centro, un trayecto que suele hacerse en taxi o con una aplicación de transporte.
   - q: ¿Se puede visitar Angkor Wat durante la cumbre?
@@ -32,7 +32,7 @@ No hay taquilla. Las sesiones plenarias y las reuniones a puerta cerrada están 
 - periodistas acreditados
 - invitados institucionales y de la sociedad civil
 
-La acreditación se gestiona a través de la OIF y del Gobierno anfitrión. La OIF publica la información sobre la cumbre en su web oficial, francophonie.org. Esta página señala Siem Reap como ciudad anfitriona, pero no indica ningún recinto concreto. En cumbres como esta suele haber algunos actos paralelos, como programas culturales o foros, y algunos pueden ser más abiertos que las sesiones principales.
+La acreditación se gestiona a través de la OIF y del Gobierno anfitrión. La OIF publica la información sobre la cumbre en su web oficial, francophonie.org. Siem Reap fue la ciudad anfitriona. En cumbres como esta suele haber algunos actos paralelos, como programas culturales o foros, y algunos pueden ser más abiertos que las sesiones principales.
 
 ## Siem Reap a mediados de noviembre
 

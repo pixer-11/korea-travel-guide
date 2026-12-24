@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-skryptonite-scriptonite-almaty-concert
-srcHash: '89fbbda2585d'
+srcHash: '44fec127543f'
 title: 'Concierto de Skryptonite (Scriptonite) en Almaty: fechas, entradas y recinto (Almaty)'
 description: El concierto de Skryptonite (Scriptonite) en Almaty es el 21 de febrero de 2027, en el Almaty Arena del distrito de Alatau.
 quickAnswer: El concierto de Skryptonite (Scriptonite) en Almaty es el 21 de febrero de 2027, en el Almaty Arena del distrito de Alatau. Forma parte de los conciertos con los que el rapero regresa a los escenarios de Kazajistán tras una larga pausa. Las entradas y los detalles del evento se publican en kino.kz.
@@ -34,7 +34,7 @@ Estos son los datos confirmados:
 - **Recinto:** Almaty Arena
 - **Entradas y página del evento:** kino.kz, la plataforma kazaja de venta de entradas para cine y espectáculos
 
-En la página del evento en kino.kz figuran los planos de la sala, las categorías de entrada y, en su caso, la hora de apertura de puertas. Entre los datos publicados no aparecen ni el repertorio ni los teloneros, de modo que esta guía no los menciona.
+En la página del evento en kino.kz figuran los planos de la sala, las categorías de entrada y, en su caso, la hora de apertura de puertas.
 
 Como el concierto cae en domingo por la noche, buena parte del público tiene trabajo o clases el lunes por la mañana. Quienes vienen de fuera suelen programar la vuelta para el lunes o más adelante, ya que los vuelos y trenes de última hora de la noche dejan muy poco margen después de un concierto en un pabellón.
 

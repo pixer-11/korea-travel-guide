@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: garmisch-partenkirchen-garmisch-partenkirchen-christmas-market
-srcHash: '02ef3d40e701'
+srcHash: 'aeefa8f9375f'
 title: 'Mercado navideño de Garmisch-Partenkirchen: fechas, entradas y ubicación (Garmisch-Partenkirchen)'
 description: El mercado navideño de Garmisch-Partenkirchen ocupa el Michael-Ende-Kurpark, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027.
 quickAnswer: El mercado navideño de Garmisch-Partenkirchen ocupa el Michael-Ende-Kurpark, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027. Abre a diario de 12:00 a 21:00, con una pista de hielo e instalaciones de luz en el mismo parque. El recinto queda a un corto paseo de la estación de Garmisch-Partenkirchen, a la que llegan trenes regionales directos desde la estación central de Múnich (München Hauptbahnhof), de modo que la excursión de un día resulta sencilla. Sus puestos permanecen abiertos mucho después de Navidad, hasta la víspera del Día de Reyes.
@@ -30,7 +30,7 @@ Antes, los puestos se instalaban en la plaza que lleva el nombre de Richard Stra
 
 ## Qué ofrecen los puestos
 
-Lo que aquí se encuentra es la oferta clásica de un mercado navideño bávaro, no un centro comercial de recuerdos. Esta guía no detalla los vendedores, pero esto es lo que suelen servir los mercados de la región:
+Lo que aquí se encuentra es la oferta clásica de un mercado navideño bávaro, no un centro comercial de recuerdos. Esto es lo que suelen servir los mercados de la región:
 
 - **Glühwein**, vino caliente especiado, además de ponche de frutas y ponche infantil (Kinderpunsch)
 - **Bratwurst** dentro de un panecillo, que se come de pie en una mesa alta

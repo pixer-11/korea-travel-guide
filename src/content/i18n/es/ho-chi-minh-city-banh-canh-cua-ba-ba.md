@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-banh-canh-cua-ba-ba
-srcHash: '9440edffbc0d'
+srcHash: '749e231ee5f9'
 title: 'Bánh Canh Cua Bà Ba: dónde comer en Ciudad Ho Chi Minh'
 description: En el antiguo Distrito 5 de Ciudad Ho Chi Minh, bajo una lona y con taburetes de plástico, Bánh Canh Cua Bà Ba sirve fideos con cangrejo en un ambiente auténticamente local. Nuestro editor lo visitó en persona.
 quickAnswer: En el número 84/6 de Nguyễn Biểu, en el antiguo Distrito 5 de Ciudad Ho Chi Minh, se encuentra Bánh Canh Cua Bà Ba, un puesto callejero especializado en sopa de fideos con cangrejo. A nuestro editor le pareció delicioso y de ambiente muy local. Si quiere probar auténtica comida callejera vietnamita, merece la pena acercarse. Según el cartel de la pared, cierra los días 1 y 15 de cada mes lunar, así que conviene revisar la fecha antes de ir.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué días cierra?
     a: Según el cartel de la pared, cierra el día de luna llena y el primer día de cada mes lunar, es decir, los días 15 y 1 del calendario lunar. En el calendario gregoriano, esas fechas varían.
   - q: ¿Cuál es el horario?
-    a: No hemos podido confirmarlo en ninguna fuente oficial, y los datos que aparecen en internet no coinciden. Consúltelo en una aplicación de mapas el mismo día.
+    a: El horario varía según la fuente que se consulte en internet. Consúltelo en una aplicación de mapas el mismo día.
   - q: ¿Cómo son los asientos?
     a: Mesas de acero y taburetes bajos de plástico bajo una lona, junto a la zona de cocina. Se come en plena calle, así que cuente con calor y bullicio.
 ---
@@ -42,7 +42,7 @@ Lo más cómodo es pedir un coche o una moto por Grab hasta la dirección. Busqu
 
 Consulte el calendario lunar. Según el cartel de la pared, el puesto cierra el día de luna llena (rằm) y el primer día (mùng 1) de cada mes lunar.
 
-No hemos podido confirmar el horario en ninguna fuente oficial, de modo que le recomendamos comprobarlo en una aplicación de mapas el mismo día de la visita.
+Consulte el horario en una aplicación de mapas el mismo día de la visita.
 
 Al tratarse de un puesto en plena calle, conviene vestir ropa adecuada para el calor.
 

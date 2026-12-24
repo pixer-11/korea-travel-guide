@@ -58,7 +58,7 @@ If you're coming from the Panier district, it's an easy downhill stroll past the
 
 Given the sourcing, this is a place to go for fish rather than meat-heavy Provençal cooking. Think simply grilled or roasted whole fish, classic Mediterranean preparations that let the freshness carry the dish, and likely a nod to bouillabaisse-adjacent traditions the port is famous for.
 
-Because the exact menu and prices weren't confirmed at the time of writing, treat any specific dish names you see online as a snapshot rather than a guarantee. Fish restaurants built on daily catch tend to shift their offering with the season and with what the boats bring in.
+Treat any dishes you see online as a snapshot of what was on offer at the time. Fish restaurants built on daily catch tend to shift their offering with the season and with what the boats bring in.
 
 ## How to visit like a local
 

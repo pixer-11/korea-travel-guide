@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alanya-alanya-seyir-terasi
-srcHash: 'e8af48c77e28'
+srcHash: '12a51a467f45'
 title: 'ALANYA SEYİR TERASI: guía de viaje (4.6★)'
 description: En lo alto de las colinas que se alzan detrás de Alanya, en la calle Bektaş Caddesi del barrio de Büyükhasbahçe, se encuentra el mirador ALANYA SEYİR TERASI. Con una valoración de 4.6★ (321 reseñas), aquí encontrará las opiniones de los visitantes, información sobre el horario y consejos prácticos.
 quickAnswer: ALANYA SEYİR TERASI es un mirador situado en la calle Bektaş Caddesi, en el barrio de Büyükhasbahçe, en lo alto de las colinas que dominan Alanya. Desde allí se contemplan los tejados de la ciudad, la península del castillo y la bahía. Lo más cómodo es subir en taxi y dedicarle entre 30 y 45 minutos. La luz más suave llega al final de la tarde. Como no hay horario publicado, conviene consultar Google Maps antes de ponerse en camino.
@@ -40,7 +40,7 @@ Aquí la hora de la visita influye más que en la mayoría de los miradores. A m
 
 Al final de la tarde el panorama mejora. El sol bajo realza las murallas y las torres de la península, y el mar pasa del reflejo cegador a un azul intenso. Si se queda hasta el anochecer, verá cómo se encienden las luces de la ciudad y dibujan la carretera de la costa a lo largo de la bahía.
 
-En primavera y en otoño el aire suele estar más limpio que en pleno verano, y el paseo desde donde le deje el taxi resulta también más llevadero. No hay horario publicado, así que consulte Google Maps antes de planear una visita al atardecer.
+En primavera y en otoño el aire suele estar más limpio que en pleno verano, y el paseo desde donde le deje el taxi resulta también más llevadero. Consulte el horario en Google Maps antes de planear una visita al atardecer.
 
 ## Cómo subir y cómo volver
 

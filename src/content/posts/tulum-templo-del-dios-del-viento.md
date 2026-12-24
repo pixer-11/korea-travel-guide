@@ -66,7 +66,7 @@ Inside, the loop path follows the old city wall to the cliff edge. The temple is
 
 ## Reading the ruins without a crowd
 
-Compared with the main ruins, this listing gets few reviews, and the temple's viewpoint stays calmer than the El Castillo terrace. That calm depends on timing. Coaches from the Riviera Maya usually arrive mid-morning, so getting through the gate at opening gives you an empty bluff and soft, low light on the stone.
+The temple's viewpoint stays calmer than the El Castillo terrace. That calm depends on timing. Coaches from the Riviera Maya usually arrive mid-morning, so getting through the gate at opening gives you an empty bluff and soft, low light on the stone.
 
 Shade is scarce once you are past the entrance. Bring:
 

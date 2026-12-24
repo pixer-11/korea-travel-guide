@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hac-sa-na-tcha-temple
-srcHash: '5404bb34dc4e'
+srcHash: '7c7d40f54a9e'
 title: 'Templo de Na Tcha: guía de viaje de la península de Macao (4.2★)'
 description: En la península de Macao, junto a las Ruinas de San Pablo, se alza el Templo de Na Tcha. Con 4.2★ (190 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El Templo de Na Tcha se encuentra en la península de Macao, pegado a las Ruinas de San Pablo y a unos 10 minutos cuesta arriba desde la Plaza del Senado (Senado Square). La visita dura entre 15 y 20 minutos, a los que conviene sumar la antigua muralla de la ciudad y la Sala de Exposiciones de Na Tcha, situada al lado. Antes de ir, confirme los horarios en el lugar.
@@ -38,7 +38,7 @@ Junto al templo encontrará:
 
 Lo mejor es ir andando. Desde la Plaza del Senado (Senado Square), suba por las calles empedradas de la Rua de São Domingos y la Rua de São Paulo. Por el camino pasará junto a tiendas de galletas de almendra y de cecina, hasta llegar al pie de la escalinata de las Ruinas. Súbala y rodee la fachada por la izquierda.
 
-El recorrido completo, con el templo, la muralla, la sala de exposiciones y San Pablo, lleva aproximadamente una hora. Esta guía no recoge el horario del templo ni el de la sala, así que, antes de organizar el día en torno a ellos, confírmelo en el lugar o en los listados de la Dirección de los Servicios de Turismo de Macao.
+El recorrido completo, con el templo, la muralla, la sala de exposiciones y San Pablo, lleva aproximadamente una hora. Antes de organizar el día en torno al templo y la sala de exposiciones, confirme sus horarios en el lugar o en los listados de la Dirección de los Servicios de Turismo de Macao.
 
 ## Dentro de un santuario en activo
 

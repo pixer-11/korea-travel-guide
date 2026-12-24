@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-atp-hong-kong-tennis-open
-srcHash: 'c22f57f15789'
+srcHash: 'f94842341eec'
 title: 'Torneo ATP de Hong Kong: fechas, entradas y sede (Hong Kong)'
 description: Las fechas del torneo ATP de Hong Kong son del 3 al 10 de enero de 2027, y su sede es el estadio de tenis de Victoria Park, en Causeway Bay (isla de Hong Kong).
 quickAnswer: Las fechas del torneo ATP de Hong Kong son del 3 al 10 de enero de 2027, y su sede es el estadio de tenis de Victoria Park (Victoria Park Tennis Stadium), en Causeway Bay, en la isla de Hong Kong. Este ATP 250, cuyo nombre oficial es Bank of China Hong Kong Tennis Open, figura entre las primeras paradas del circuito en la temporada. En la web oficial del torneo se encuentran los enlaces de venta de entradas y el orden de juego.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la estación de metro más cercana?
     a: La estación Tin Hau de la línea Island (Island Line), con la salida A2, queda a pocos minutos a pie. También sirve la salida E de la estación Causeway Bay, aunque desde allí hay que cruzar el parque y el paseo es más largo.
   - q: ¿Dónde se venden las entradas?
-    a: La web oficial del torneo reúne los enlaces de venta de entradas y el orden de juego de cada día. En esta página no figuran precios.
+    a: La web oficial del torneo reúne los enlaces de venta de entradas y el orden de juego de cada día.
   - q: ¿Qué tiempo hace en enero para ver los partidos?
     a: Enero coincide con la estación seca de Hong Kong, de días templados y frescos. Como la pista central está al aire libre, en las sesiones nocturnas puede hacer fresco, y por eso el público suele llevar alguna prenda ligera de abrigo.
 ---

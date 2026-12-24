@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-translogistica-uzbekistan-2026
-srcHash: '2c296766fa7d'
+srcHash: 'a8ee3ddc8358'
 title: 'TransLogistica Uzbekistan 2026: fechas, entradas y sede (Taskent)'
 description: Las fechas anunciadas de TransLogistica Uzbekistan 2026 eran del 10 al 12 de noviembre de 2026. La sede era Uzexpocentre NEC, el principal recinto ferial de Taskent, situado en la avenida Amir Temur.
 quickAnswer: Las fechas anunciadas de TransLogistica Uzbekistan 2026 eran del 10 al 12 de noviembre de 2026. La sede era Uzexpocentre NEC, el principal recinto ferial de Taskent, en la avenida Amir Temur. El certamen se presentaba como la 22.ª Exposición Internacional de Transporte y Logística, una feria profesional para empresas regionales e internacionales de carga, almacenaje y transporte. Del registro de visitantes y de las entradas se encargaba el organizador.
@@ -36,7 +36,7 @@ Muchos asistentes de fuera se alojan en los alrededores de la plaza Amir Temur o
 
 ## Entradas, registro y horarios
 
-Del registro de visitantes y de las entradas se encargaba el organizador, que también elaboró la lista de expositores y el programa de conferencias. Aquí no figuraban ni precios ni horarios diarios.
+Del registro de visitantes y de las entradas se encargaba el organizador, que también elaboró la lista de expositores y el programa de conferencias.
 
 A la mayoría de los visitantes profesionales les bastan tres días. Los compradores suelen recorrer los pabellones el primer día y volver el segundo para mantener reuniones. En una feria comercial, la última jornada acostumbra a ser más tranquila, y a veces los expositores empiezan a desmontar antes del cierre.
 

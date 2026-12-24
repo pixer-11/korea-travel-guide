@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaiwaka-northern-bass-festival
-srcHash: '0fe6412885c4'
+srcHash: 'e2a84e0753b1'
 title: 'Northern Bass Festival: fechas, entradas y recinto (Kaiwaka)'
 description: Las fechas del Northern Bass Festival son el 30 y el 31 de diciembre de 2026, en Worsfold Farm (Kaiwaka, Northland). La granja queda a una hora y media en coche al norte de Auckland por la State Highway 1.
 quickAnswer: Las fechas del Northern Bass Festival son el 30 y el 31 de diciembre de 2026. El recinto es Worsfold Farm, en Kaiwaka (Northland), a una hora y media en coche al norte de Auckland por la State Highway 1. Se trata de un festival de música electrónica de baile dedicado a la Nochevieja, y esta edición coincide con su 15.º aniversario. La organización publica en la web oficial de Northern Bass las entradas, la información del recinto y el cartel.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Kaiwaka desde Auckland?
     a: Kaiwaka está junto a la State Highway 1. Sin atascos, el trayecto en coche desde Auckland, hacia el norte, dura alrededor de una hora y media. En Año Nuevo la carretera soporta un tráfico vacacional muy denso, sobre todo a la altura de Warkworth y Wellsford, de modo que los asistentes suelen calcular más tiempo para el viaje.
   - q: ¿Dónde se pueden consultar las entradas y el cartel?
-    a: La organización publica en la web oficial de Northern Bass las modalidades de entrada, el cartel, los horarios de las actuaciones y la información del recinto. Esta guía no recoge ni precios ni artistas.
+    a: La organización publica en la web oficial de Northern Bass las modalidades de entrada, el cartel, los horarios de las actuaciones y la información del recinto.
   - q: ¿Qué tipo de música suena en Northern Bass?
     a: Northern Bass es conocido por el drum and bass y por otros estilos electrónicos en los que los graves mandan, que suenan durante dos días en grandes equipos de sonido. La última noche va creciendo hasta la cuenta atrás de Nochevieja a medianoche.
   - q: ¿Qué se puede hacer cerca de Kaiwaka después del festival?
@@ -41,7 +41,7 @@ Al norte de Auckland, la SH1 es en su mayor parte una carretera de dos carriles.
 
 Las fechas son el 30 y el 31 de diciembre de 2026. En la web oficial de Northern Bass, la organización publica las modalidades de entrada, los planos del recinto, los horarios de las actuaciones y el cartel. Esa página es la referencia para las condiciones de acceso y para saber qué se puede llevar.
 
-En lo musical, Northern Bass es conocido por el drum and bass y por la gran familia de la música de graves. Cabe esperar equipos enormes, sesiones largas y un público que acude por la potencia de los bajos, no por los éxitos de las listas. Los artistas de 2026 figuran en las páginas de la propia organización, y esta guía no pretende adivinarlos.
+En lo musical, Northern Bass es conocido por el drum and bass y por la gran familia de la música de graves. Cabe esperar equipos enormes, sesiones largas y un público que acude por la potencia de los bajos, no por los éxitos de las listas. Los artistas de 2026 figuran en las páginas de la propia organización.
 
 ## Dos días en un campo de Northland
 

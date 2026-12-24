@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mar-del-plata-catedral-mar-del-plata
-srcHash: '451cdb6ab209'
+srcHash: 'e47377ba1523'
 title: 'Catedral de Mar del Plata: guía de viaje (4.7★)'
 description: Frente a la Plaza San Martín, en pleno centro de Mar del Plata, se alza la neogótica Catedral de los Santos Pedro y Cecilia, a pocas cuadras de Playa Bristol y la Rambla. Con 4.7★ (198 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno centro de Mar del Plata, frente a la Plaza San Martín y a pocas cuadras de Playa Bristol y la Rambla, se encuentra la Catedral de los Santos Pedro y Cecilia, de estilo neogótico. Bastan entre 20 y 40 minutos para recorrerla. Antes de ir, conviene consultar los horarios vigentes de la parroquia. Si quiere moverse con libertad por la nave, procure visitarla cuando no haya misa.
@@ -59,11 +59,11 @@ La dirección oficial es Pasaje Catedral, el breve pasaje que bordea el edificio
 
 Ante todo, esta es una catedral en pleno funcionamiento. Conviene comportarse como en cualquier parroquia un domingo por la mañana, y no como en un museo.
 
-- **Consulte antes los horarios.** Para esta guía no se pudieron confirmar los horarios de apertura, que varían según la temporada y el calendario litúrgico. Revise la información actualizada de la diócesis o de la parroquia, o bien el tablón de anuncios junto a la puerta.
+- **Consulte antes los horarios.** Los horarios de apertura varían según la temporada y el calendario litúrgico. Revise la información actualizada de la diócesis o de la parroquia, o bien el tablón de anuncios junto a la puerta.
 - **Si hay misa,** siéntese en los bancos del fondo o vuelva más tarde. Pasearse por las naves con la cámara en plena celebración es lo único que de verdad llama la atención aquí.
 - **Vista con recato.** ¿Llega directamente de la playa? Póngase una camisa sobre el traje de baño y quítese el sombrero al entrar.
 - **Fotografía:** fuera de las celebraciones suelen aceptarse las fotos discretas y sin flash. Preste atención a cualquier cartel que indique lo contrario.
-- **Donativos:** el acceso depende de la parroquia; no hay boletería. Cualquier aporte se deposita en la alcancía de las ofrendas. Para esta guía no se pudo confirmar que se cobre entrada.
+- **Donativos:** el acceso depende de la parroquia; no hay boletería. Cualquier aporte se deposita en la alcancía de las ofrendas.
 
 Algunas frases resultan útiles: «¿A qué hora es la misa?» sirve para averiguar el horario de la celebración y «¿Se puede pasar?», para preguntar si es posible entrar. Un discreto «permiso» basta cuando necesite pasar junto a alguien sentado en un banco.
 

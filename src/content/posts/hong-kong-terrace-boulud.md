@@ -41,7 +41,7 @@ That location shapes everything about the place. You are eating above Chater Roa
 
 Boulud is one of the best-known French chefs working today. His flagship, Daniel, made his name in New York. Café Boulud, Bar Boulud and DB Bistro Moderne carried his cooking to other cities: seasonal French food grounded in Lyonnais tradition, served with American polish.
 
-A Boulud restaurant in Central was always going to draw attention. Opening it in SEVVA's old space made it one of the most talked-about restaurant openings of 2026. The menu is still new, so we won't guess at dishes. Check the restaurant's own channels for what's being served this season.
+A Boulud restaurant in Central was always going to draw attention. Opening it in SEVVA's old space made it one of the most talked-about restaurant openings of 2026. The menu is still new. Check the restaurant's own channels for what's being served this season.
 
 ## The SEVVA Inheritance
 

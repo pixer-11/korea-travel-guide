@@ -25,7 +25,7 @@ gallery: []
 tags:
   - london
   - event
-quickAnswer: CATCH THE YOUNG Ignite Evolve Europe Tour plays London on Sunday 22 November 2026 at The Steel Yard, a venue in the City of London beneath Cannon Street station. The nearest Tube stops are Cannon Street, Monument and Bank. Ticket links for the London date are on the tour promoter's and the band's official channels, and no price is given here.
+quickAnswer: CATCH THE YOUNG Ignite Evolve Europe Tour plays London on Sunday 22 November 2026 at The Steel Yard, a venue in the City of London beneath Cannon Street station. The nearest Tube stops are Cannon Street, Monument and Bank. Ticket links for the London date are on the tour promoter's and the band's official channels.
 faq:
   - q: When and where is CATCH THE YOUNG playing in London?
     a: The IGNITE EVOLVE Europe Tour plays The Steel Yard on Sunday 22 November 2026. The venue is in the railway arches beneath Cannon Street station, on Allhallows Lane in the City of London.
@@ -95,7 +95,7 @@ London venues run on card. Bars and merch desks here routinely take contactless,
 
 The London date is one stop on CATCH THE YOUNG's 2026 IGNITE EVOLVE Europe Tour. Ticket links for this show are on the tour promoter's and the band's official channels, alongside the rest of the European dates.
 
-This guide does not list prices, door times or set times. Resale through unofficial sites is a known risk at small K-pop shows in London. Most fans stick to the official ticket link for that reason.
+Resale through unofficial sites is a known risk at small K-pop shows in London. Most fans stick to the official ticket link for that reason.
 
 ## Around the venue, before or after
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: atlanta-evnne-one-take-tour
-srcHash: 'a15100178269'
+srcHash: '334cdc3dde11'
 title: 'Gira ONE TAKE de EVNNE en Atlanta: fechas, entradas y recinto'
 description: El viernes 29 de enero de 2027 es la fecha de Atlanta de la gira ONE TAKE de EVNNE. Es una de las paradas del recorrido norteamericano que el grupo de K-pop hace ese mes por varias ciudades de Estados Unidos.
 quickAnswer: El viernes 29 de enero de 2027 es la fecha de Atlanta de la gira ONE TAKE de EVNNE. Es una de las paradas del recorrido norteamericano que el grupo de K-pop hace ese mes por varias ciudades de Estados Unidos. En su web oficial, el organizador de la gira publica el recinto, el horario de apertura de puertas y los enlaces para comprar entradas. Muchos aficionados aprovechan para pasar la tarde fuera y, antes del concierto, comen cocina coreana en Buford Highway o en Duluth.
@@ -28,7 +28,7 @@ Para el público del sureste del país, esta es la parada más cercana. En lugar
 
 EVNNE es un grupo masculino de la agencia Jellyfish Entertainment. Sus integrantes salieron del programa de supervivencia *Boys Planet*, emitido en 2023, y en septiembre de ese mismo año el grupo debutó con el EP *Target: Me*.
 
-Su fama sobre el escenario se apoya en coreografías precisas y llenas de energía, durante las cuales cantan buena parte del tiempo. Es justo lo que sugiere el nombre «ONE TAKE»: una actuación pensada para salir redonda a la primera. Como el repertorio exacto y la formación varían de una gira a otra, esta guía no detalla quién canta cada parte.
+Su fama sobre el escenario se apoya en coreografías precisas y llenas de energía, durante las cuales cantan buena parte del tiempo. Es justo lo que sugiere el nombre «ONE TAKE»: una actuación pensada para salir redonda a la primera. El repertorio y la formación varían de una gira a otra.
 
 ## Entradas, recinto y dónde encontrar la información
 

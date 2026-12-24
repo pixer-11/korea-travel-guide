@@ -52,7 +52,7 @@ Come hungry for something theatrical. The draw here isn't a sprawling menu. It's
 
 Expect the kind of open-concept, interactive dining format yakiniku is known for, grilling happens at or near your table, so there's a live, sensory element to the meal rather than everything arriving pre-plated from a hidden kitchen.
 
-This guide doesn't list exact menu items, portion sizes or prices, so treat any specific dish list you see online as provisional until you're seated. Ask your server what's freshest that day, especially if the seafood sourcing rotates.
+Treat any list of dishes you see online as provisional until you're seated. Ask your server what's freshest that day, especially if the seafood sourcing rotates.
 
 ## When to go
 

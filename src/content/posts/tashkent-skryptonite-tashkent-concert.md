@@ -53,7 +53,7 @@ Skryptonite comes from Pavlodar, in northern Kazakhstan. He broke through in the
 
 His sound is slow and smoky. He leans on low, half-sung vocals and heavy bass, and he often produces his own beats. Lyrics are almost entirely in Russian. In Tashkent that is no barrier, because Russian is widely spoken in the capital, especially by younger people.
 
-There is no published setlist here. Expect his catalogue to dominate, with tracks such as "Положение" among the songs fans across the region know by heart.
+Expect his catalogue to dominate, with tracks such as "Положение" among the songs fans across the region know by heart.
 
 ## Inside Humo Arena
 
@@ -75,7 +75,7 @@ The Tashkent Metro is the city's other workhorse, known for its ornately decorat
 
 ## Tickets, doors and seating
 
-No price or start time is printed in this guide. Seat prices, the seating plan and door times are on the promoter's ticket listing and at the Humo Arena box office. That is also where any age rules are posted.
+Seat prices, the seating plan and door times are on the promoter's ticket listing and at the Humo Arena box office. That is also where any age rules are posted.
 
 Visitors from abroad should know that local ticket sites often take Uzbek bank cards (Uzcard and Humo) more smoothly than foreign Visa or Mastercard. Travellers often find buying in person at the box office simpler. Print or save the ticket on your phone, because entry is by scanned code.
 

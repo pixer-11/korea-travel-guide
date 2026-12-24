@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-festival-lotus
-srcHash: '59787e04f114'
+srcHash: '22b8110a8e75'
 title: 'Festival Lotus: fechas, entradas y sede (Siem Reap)'
 description: Las fechas anunciadas del Festival Lotus eran del 7 al 25 de noviembre de 2026, en la Lotus Silk Farm de Siem Reap, en paralelo a la Cumbre de la Francofonía que Camboya acogía en 2026.
 quickAnswer: Las fechas anunciadas del Festival Lotus eran del 7 al 25 de noviembre de 2026, en la Lotus Silk Farm de Siem Reap. Su programa reunía en un mismo recinto a artesanos, músicos y cocineros camboyanos y franceses, y coincidía con la Cumbre de la Francofonía que Camboya acogía ese año. A la granja se llegaba desde el centro de Siem Reap en tuk-tuk o mediante aplicaciones de vehículos con conductor. Una visita de este tipo suele caber en una tarde entre dos jornadas de templos.
@@ -30,7 +30,7 @@ El calendario respondía a la diplomacia. El festival se hizo coincidir con la C
 
 Noviembre abre la estación seca. Las lluvias amainan y la humedad baja, por lo que es uno de los meses más agradables para recorrer Angkor. Las semanas de cumbre suelen traer delegaciones, prensa y un refuerzo de la seguridad. Los hoteles del centro tienden a llenarse y algunas calles pueden cerrarse con poca antelación.
 
-## Entradas, sesiones y lo que esta guía no recoge
+## Entradas y sesiones
 
 Con casi tres semanas en el calendario, el festival se concibió menos como un concierto puntual que como un lugar al que acercarse en cualquier momento. El anuncio no giraba en torno a ninguna noche estelar.
 

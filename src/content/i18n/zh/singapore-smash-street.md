@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: singapore-smash-street
-srcHash: 'd7c854709120'
+srcHash: '28c7956c28ff'
 title: 新加坡Smash Street探店指南：汉堡推荐、营业时间与避开排队的窍门（4.6★）
 description: Scarpetta团队打造的重击牛肉汉堡新店：该点什么、营业时间，以及不用排队就能轻松入座的冷门时段。4.6★（445条评价）。
 quickAnswer: Smash Street是爆红意面吧Scarpetta团队推出的全新重击汉堡（smash-burger）概念店，牛肉饼经过煎烤后边缘焦脆、口感浓郁，夹在手工马铃薯面包（potato bun）中呈现。餐厅于2026年4月3日开业，很快就成为新加坡最受热议的休闲餐饮话题之一。由于才刚开业不久，各项细节仍在调整中，出发前建议先确认最新营业时间、具体地址，以及是否需要预约。
 faq:
   - q: 去Smash Street需要预约吗？
-    a: 目前尚未确定是否强制要求预约，不过参考姐妹餐厅Scarpetta当初爆红的盛况，提前订位（或是开门时间准时抵达）会是比较稳妥的做法，尤其是周末用餐时段。
+    a: 考虑到姐妹餐厅Scarpetta当初的人气，提前订位或赶在开门时到店比较稳妥，尤其是周末用餐时段。
   - q: Smash Street最出名的是什么？
     a: 这里主打重击汉堡（smash-burger）：将薄薄的牛肉饼用力压在滚烫的铁板上煎制，形成焦脆浓郁的外壳，再夹入手工马铃薯面包中，出自打造爆红意面吧Scarpetta的同一团队之手。
   - q: Smash Street是什么时候开业的？

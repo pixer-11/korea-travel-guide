@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-le-jardin
-srcHash: '32ccd0d6e691'
+srcHash: '3a4de69066e5'
 title: 'Le Jardin: guía de viaje de Cotai'
 description: En la Estrada do Istmo de Cotai (Macao), la avenida que flanquean los grandes resorts del Strip, se encuentra Le Jardin, un pequeño parque.
 quickAnswer: En la Estrada do Istmo de Cotai (Macao), la avenida que flanquean los grandes resorts del Strip, se encuentra Le Jardin, un pequeño parque. Entre casino y casino, ofrece un rincón tranquilo al aire libre. Actualmente abre todos los días de 10am–8pm, y basta con dedicarle entre 20–45 minutos.
@@ -52,6 +52,6 @@ Lo ideal es encajar el parque entre otras actividades. Lo habitual es visitar un
 - **En verano, no olvide el paraguas.** Los chaparrones de la tarde y las tormentas de la temporada de tifones llegan de repente. El refugio más cercano son las entradas cubiertas de los resorts.
 - **Hable en voz baja.** La gente acude aquí para huir del ruido de las salas de juego.
 - **Pague en dólares de Hong Kong o en patacas.** Ambas monedas se aceptan en todo Cotai, y en los resorts se puede pagar con tarjeta. Los pequeños comercios y los taxis suelen preferir el efectivo o monederos electrónicos locales como MPay.
-- **Consulte la información oficial** si desea saber si hay eventos, cierres o algún precio de entrada. Esta guía no los recoge.
+- **Consulte la información oficial** si desea saber si hay eventos, cierres o algún precio de entrada.
 
 Al terminar, vuelva a cruzar hacia los resorts. En la misma avenida se alzan la Torre Eiffel a media escala de The Parisian y la fachada de The Londoner, que recrea el estilo de Westminster, de modo que puede cerrar la parada contemplando la arquitectura más escenográfica del Strip.

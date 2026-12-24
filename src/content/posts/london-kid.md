@@ -41,7 +41,7 @@ Charcoal is the heart of the kitchen, and that shapes everything else. Cooking o
 
 The pairing with British produce is the interesting part. Turkish grill cooking in London has long leaned on imported staples and familiar formulas. Here the technique comes from Anatolia and the ingredients come from much closer to home.
 
-This guide doesn't list dishes or prices. Read the current menu on the restaurant's own channels before you go, since a new kitchen often changes things in its first months.
+Read the current menu on the restaurant's own channels before you go, since a new kitchen often changes things in its first months.
 
 ## Two names behind the pass
 
@@ -67,7 +67,7 @@ None of these is a promise of what KID serves. They are the regional vocabulary 
 A restaurant this new, with this much critical praise, fills up fast. Here's how to give yourself the best chance:
 
 - **Book ahead.** Go through the restaurant's official booking channel and treat it as a reservation-first place until you know otherwise.
-- **Check the hours before setting out.** This guide doesn't list opening times, and new restaurants often adjust their schedules in the first season.
+- **Check the hours before setting out.** New restaurants often adjust their schedules in the first season.
 - **Ask about walk-ins.** Some Soho restaurants hold back bar seats or counter space for people without a booking. Check KID's policy rather than assuming.
 - **Go in a small group.** Tables for two are usually easier to find in central London than tables for six.
 - **Order to share.** Anatolian and grill-led Turkish meals are usually shared across the table, so order a spread rather than one main each.
@@ -76,7 +76,7 @@ On paying, London restaurants take cards and contactless almost everywhere. A di
 
 ## Getting into Soho
 
-Soho is small and best reached on foot from the Tube stations around its edges. This guide doesn't list KID's exact address, so check it on the booking confirmation and plan your last few minutes from there.
+Soho is small and best reached on foot from the Tube stations around its edges. Check KID's exact address on your booking confirmation and use it to plan the last few minutes of your walk.
 
 - **Tottenham Court Road** (Elizabeth, Central and Northern lines) sits at the north-east corner, near Soho Square.
 - **Oxford Circus** (Central, Victoria and Bakerloo lines) is at the north-west edge.

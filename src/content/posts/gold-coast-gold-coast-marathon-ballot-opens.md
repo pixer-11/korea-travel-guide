@@ -53,7 +53,7 @@ Two sets of dates matter here. The ballot for the 2027 race is open from Decembe
 
 The race weekend is July 3-4, 2027. Events Management Queensland organises the event. Its official site, goldcoastmarathon.com.au, carries the entry page at goldcoastmarathon.com.au/enter/, along with the event information.
 
-Entry fees for each distance appear on that same site. This guide doesn't quote them because they change from year to year.
+Entry fees for each distance appear on that same site. Entry fees vary from year to year.
 
 ## Broadwater Parklands, Southport
 

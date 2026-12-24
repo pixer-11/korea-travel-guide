@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-tangga
-srcHash: 'da00fe221789'
+srcHash: '02e5abc9c30f'
 title: 'Tangga: guía de viaje de Kuala Lumpur'
 description: Tangga es un café de Bukit Bintang, en Kuala Lumpur. Ocupa la planta superior de Bar Pahit, en un edificio de 100 años, y se accede a él por una escalera de mano de madera.
 quickAnswer: Tangga es un café de Bukit Bintang, en Kuala Lumpur. Ocupa la planta superior de Bar Pahit, en un edificio de 100 años, y se sube a él por una escalera de mano de madera. Merece la visita por sus interiores restaurados y por sus estanterías de libros de segunda mano cuidadosamente seleccionados. Como ha abierto hace poco, conviene confirmar el horario y si hace falta reservar antes de ir.
@@ -57,7 +57,7 @@ Aquí es claramente habitual fotografiar la escalera y la sala. Aun así, no se 
 
 ## Cuándo ir
 
-Los locales nuevos de Kuala Lumpur suelen llenarse los fines de semana, que es cuando sale el público aficionado a los cafés. Si quiere curiosear las estanterías con calma, es preferible ir entre semana o llegar poco después de la apertura, antes de que aparezcan los visitantes atraídos por el boca a boca. Esta guía no recoge el horario, así que consulte las redes sociales de Tangga o su ficha en el mapa el mismo día que piense ir.
+Los locales nuevos de Kuala Lumpur suelen llenarse los fines de semana, que es cuando sale el público aficionado a los cafés. Si quiere curiosear las estanterías con calma, es preferible ir entre semana o llegar poco después de la apertura, antes de que aparezcan los visitantes atraídos por el boca a boca. Consulte el horario en las redes sociales de Tangga o en su ficha del mapa el mismo día que piense ir.
 
 Reserve aproximadamente una hora. Es tiempo suficiente para tomar algo, hojear los libros sin prisa y contemplar con detenimiento el interior restaurado. Si solo busca la foto, la subida no requiere tanto, pero si encuentra algo interesante en las estanterías, se le quedará corta.
 

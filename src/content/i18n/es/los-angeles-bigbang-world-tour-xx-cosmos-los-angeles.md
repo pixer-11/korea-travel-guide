@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-bigbang-world-tour-xx-cosmos-los-angeles
-srcHash: '04a71cdccae7'
+srcHash: 'b18922aba462'
 title: 'BIGBANG World Tour XX : COSMOS en Los Ángeles: fechas, entradas y recinto (Los Ángeles)'
 description: 'El concierto de BIGBANG World Tour XX : COSMOS en Los Ángeles es el sábado 13 de marzo de 2027, en el SoFi Stadium de Inglewood. Es la última parada de la gira en Estados Unidos.'
 quickAnswer: 'El concierto de BIGBANG World Tour XX : COSMOS en Los Ángeles es el sábado 13 de marzo de 2027, en el SoFi Stadium de Inglewood. Con él termina el recorrido estadounidense de la gira 2026-2027. Las entradas se venden a través de Ticketmaster (ticketmaster.com).'
@@ -28,7 +28,7 @@ Con este concierto se cierra el paso por Estados Unidos de la 2026-2027 WORLD TO
 
 Todo gira en torno al número romano. BIGBANG debutó con YG Entertainment en 2006, de modo que el XX del título conmemora los veinte años del grupo. Para los seguidores veteranos, actuar en un estadio tiene un peso especial: en las giras estadounidenses anteriores, el grupo llenaba recintos del tamaño de un pabellón, como el Honda Center de Anaheim.
 
-La comunidad de fans se hace llamar VIP y su emblema es el bastón luminoso amarillo con forma de corona. Dentro de un estadio, miles de esas coronas tiñen de dorado las gradas entre canción y canción. El público se sabe de memoria un repertorio que abarca desde «Haru Haru» hasta «Fantastic Baby» y «Bang Bang Bang». Aun así, el orden de las canciones es cosa de la propia noche, y aquí no se publica ninguno.
+La comunidad de fans se hace llamar VIP y su emblema es el bastón luminoso amarillo con forma de corona. Dentro de un estadio, miles de esas coronas tiñen de dorado las gradas entre canción y canción. El público se sabe de memoria un repertorio que abarca desde «Haru Haru» hasta «Fantastic Baby» y «Bang Bang Bang». El orden de las canciones depende de la noche.
 
 ## Por dentro del SoFi Stadium
 

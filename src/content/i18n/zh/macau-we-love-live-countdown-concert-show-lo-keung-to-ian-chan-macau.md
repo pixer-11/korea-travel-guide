@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: macau-we-love-live-countdown-concert-show-lo-keung-to-ian-chan-macau
-srcHash: '7f8308e5512b'
+srcHash: 'e9d98f9269a4'
 title: WE LOVE LIVE跨年演唱会（罗志祥、姜涛、陈卓贤）澳门站：日期、门票与场馆
 description: WE LOVE LIVE跨年演唱会（罗志祥、姜涛、陈卓贤）澳门站的日程为2026年12月31日及2027年1月1日，场馆是澳门路氹的新濠影汇综艺馆（Studio City Event Centre）。
 quickAnswer: WE LOVE LIVE跨年演唱会（罗志祥、姜涛、陈卓贤）澳门站的日程为2026年12月31日及2027年1月1日，场馆是澳门路氹的新濠影汇综艺馆（Studio City Event Centre）。罗志祥与姜涛领衔，陈卓贤、ROVER和Jacky Fan同台演出。门票及活动日程公布于studiocity-macau.com。
@@ -71,7 +71,7 @@ faq:
 
 ## 门票与入场
 
-门票和日程公布于新濠影汇自己的活动页面studiocity-macau.com。票价、座位图和开门时间都以该页面为准，本文不作列明。
+门票和日程公布于新濠影汇自己的活动页面studiocity-macau.com。票价、座位图和开门时间也都公布在该页面上。
 
 澳门度假村场馆在入口验票，如门票为实名制，通常还会要求出示带照片的身份证件，入场时一般也会检查随身包袋。海外访客入境时使用的护照即可同时应付这两项查验。澳门娱乐场仅限成年人进入，但前往综艺馆的路线无须经过娱乐场。
 

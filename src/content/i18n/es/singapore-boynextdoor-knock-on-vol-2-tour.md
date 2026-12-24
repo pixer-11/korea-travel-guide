@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-boynextdoor-knock-on-vol-2-tour
-srcHash: 'c4487b162637'
+srcHash: '699a69853542'
 title: 'Gira ''Knock On Vol.2'' de BoyNextDoor en Singapur: fecha, entradas y recinto'
 description: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang.
 quickAnswer: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang. El pabellón forma parte del complejo Singapore Sports Hub y queda a un breve paseo cubierto de la estación Stadium, en la línea Circle del MRT, por lo que la mayoría del público llega y se marcha en tren.
@@ -26,7 +26,7 @@ La cita consiste en un único concierto en sábado, y eso condiciona todo lo que
 
 BoyNextDoor es un grupo de seis integrantes que debutó en 2023 bajo KOZ Entertainment, sello de HYBE. Lo forman Sungho, Riwoo, Jaehyun, Taesan, Leehan y Woonhak. Su sonido es luminoso y cercano, con canciones que parecen mensajes escritos a un amigo más que himnos para estadios. El «Vol.2» del nombre indica que esta gira continúa una etapa anterior de Knock On.
 
-Esta guía no pretende adivinar el repertorio, el telonero ni la hora de inicio. Lo que sí está fijado es la ciudad, el recinto y la noche.
+La ciudad, el recinto y la fecha del concierto están confirmados.
 
 ## Dentro del Indoor Stadium
 

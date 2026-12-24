@@ -17,7 +17,7 @@ faq:
   - q: What kind of food does Jacaranda serve?
     a: Seasonal fare with a relaxed, dinner-party style presentation rather than a formal tasting menu. Exact dishes shift with the season, so ask your server what's current.
   - q: What are the hours?
-    a: Hours aren't confirmed here since the restaurant is newly opened and still settling in. Check Resy or call ahead before you go.
+    a: The restaurant has only just opened, so its hours may still change. Check Resy or call ahead before you go.
   - q: Is parking available nearby?
     a: Street parking on Melrose is metered and can be tight, especially on weekends. Check side streets north and south of Melrose, or ask about valet when booking.
 aiGenerated: true
@@ -60,6 +60,6 @@ If you're coming from Hollywood or West Hollywood, Melrose runs roughly parallel
 
 Treat Jacaranda as one stop on a stretch that rewards walking. Arriving a little early lets you browse nearby vintage and design storefronts before your table's ready, rather than waiting curbside.
 
-Dress code isn't published, but the dinner-party framing suggests smart-casual is safer than overdressing. Since this is a new, in-demand kitchen, service pacing may still be finding its rhythm, so build slack into your evening rather than stacking a second reservation right after.
+The dinner-party atmosphere suggests smart-casual is a safer choice than overdressing. Since this is a new, in-demand kitchen, service pacing may still be finding its rhythm, so build slack into your evening rather than stacking a second reservation right after.
 
 Ask your server about the seasonal rotation when you sit down. It's the most reliable way to know what's actually being served that week, given how new and fluid the menu is likely to be.

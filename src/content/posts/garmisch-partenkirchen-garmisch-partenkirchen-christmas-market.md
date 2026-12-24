@@ -57,7 +57,7 @@ The stalls used to stand on the square named after Richard Strauss, the composer
 
 ## What fills the stalls
 
-Expect the classic Bavarian Christmas market spread rather than a souvenir mall. This guide does not list individual vendors, but markets in this region typically serve the following:
+Expect the classic Bavarian Christmas market spread rather than a souvenir mall. Markets in this region typically serve the following:
 
 - **Glühwein**, hot spiced wine, plus fruit punch and children's punch (Kinderpunsch)
 - **Bratwurst** in a bread roll, eaten standing at a high table

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-eluveitie-concert
-srcHash: '74b7dcc1bdd3'
+srcHash: '1241a80a5947'
 title: 'Concierto de Eluveitie en Barcelona: fechas, entradas y sala'
 description: Eluveitie actuará en Barcelona el 2 de diciembre de 2026 en Razzmatazz, el club de varias salas del barrio de Poblenou, con PAIN y Wolfheart como teloneros.
 quickAnswer: Eluveitie actuará en Barcelona el 2 de diciembre de 2026 en Razzmatazz, el club de varias salas del barrio de Poblenou, con PAIN y Wolfheart como teloneros. Las entradas para los conciertos de Razzmatazz se venden en la web de la propia sala, y las paradas de metro más cercanas son Marina (L1) y Bogatell (L4).
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto de Eluveitie en Barcelona?
     a: Eluveitie actúa en Razzmatazz, en el barrio barcelonés de Poblenou, el miércoles 2 de diciembre de 2026. Los teloneros son PAIN y Wolfheart.
   - q: ¿Dónde se venden las entradas?
-    a: Razzmatazz vende las entradas de sus conciertos en su propia web, donde figura el precio; esta guía no indica ninguno.
+    a: Razzmatazz vende las entradas de sus conciertos en su propia web, donde figura el precio.
   - q: ¿Cómo se llega a Razzmatazz en metro?
     a: Tanto Marina, en la línea roja L1, como Bogatell, en la línea amarilla L4, quedan a unos cinco minutos a pie. Llacuna (L4) también es una buena opción. Entre semana el metro cierra hacia la medianoche, por lo que quienes salen tarde suelen volver en NitBus o en taxi.
   - q: ¿Cómo es la sala por dentro?

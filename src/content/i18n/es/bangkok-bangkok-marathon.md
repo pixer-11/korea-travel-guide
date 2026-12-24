@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-bangkok-marathon
-srcHash: '5a9b9f65ce00'
+srcHash: '0d8f16b188f4'
 title: 'Maratón de Bangkok: fechas, inscripciones y sede (Bangkok)'
 description: La fecha de la 37.ª edición del Maratón de Bangkok es el 10 de enero de 2027. La carrera tiene su base en la calle Sanam Chai, junto al Gran Palacio, en el antiguo barrio de Rattanakosin.
 quickAnswer: 'La fecha de la 37.ª edición del Maratón de Bangkok es el 10 de enero de 2027. La carrera tiene su base en la calle Sanam Chai (Sanam Chai Road), junto al Gran Palacio (Grand Palace), en el antiguo barrio de Rattanakosin. Hay cuatro distancias: Maratón, Medio Maratón, Minimaratón y Micromaratón. En su web oficial, el organizador publica la información sobre inscripciones, cuotas y horarios del día de la carrera.'
@@ -31,7 +31,7 @@ Al haber cuatro distancias, pueden participar tanto los corredores más exigente
 - **Minimaratón**, la opción lúdica de distancia intermedia
 - **Micromaratón**, la prueba más corta, muy apreciada por quienes debutan y por los corredores más jóvenes
 
-Las inscripciones, las cuotas, el reglamento de cada categoría y los tiempos de corte aparecen en la web oficial del organizador. Aquí no se indican cifras, ya que varían de una edición a otra.
+Las inscripciones, las cuotas, el reglamento de cada categoría y los tiempos de corte aparecen en la web oficial del organizador. Las cuotas y los tiempos de corte varían de una edición a otra.
 
 ## La calle Sanam Chai y la ciudad antigua
 

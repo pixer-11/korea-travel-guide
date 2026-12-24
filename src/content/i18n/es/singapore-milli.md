@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-milli
-srcHash: '0c355cd384c8'
+srcHash: '629875c53bb2'
 title: 'Milli: Guía de viaje de Singapur'
 description: Milli es un restaurante, bar y lounge en la azotea de dos pisos ubicado sobre el National Gallery Singapore, en el Civic District, que ofrece vistas panorámicas del Padang, Marina Bay y el perfil urbano de la época colonial.
 quickAnswer: Milli es un restaurante, bar y lounge en la azotea de dos pisos ubicado sobre el National Gallery Singapore, en el Civic District, que ofrece vistas panorámicas del Padang, Marina Bay y el perfil urbano de la época colonial. Abrió a finales de mayo de 2026 y ya es una de las reservas más codiciadas de la ciudad, así que conviene reservar con antelación y confirmar el horario vigente antes de ir. Espera un público más elegante, tragos centrados en la coctelería y, si llegas a la hora dorada, la mejor luz sobre el skyline.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Necesito reserva?
     a: 'Sí: al tratarse de una azotea recién inaugurada en una ubicación privilegiada y muy visible, es poco probable que quienes llegan sin reserva consigan una mesa con vista, especialmente por la noche. Reserva con antelación a través de los canales propios de Milli.'
   - q: ¿Cuál es el horario de Milli?
-    a: El horario aún no estaba del todo definido públicamente al momento de escribir esto, ya que el local recién abrió a finales de mayo de 2026. Confirma el horario actual directamente con Milli o a través de su plataforma de reservas antes de ir.
+    a: Milli abrió a finales de mayo de 2026 y su horario aún puede cambiar. Confirma el horario actual directamente con Milli o a través de su plataforma de reservas antes de ir.
   - q: ¿Milli forma parte de la entrada al museo del National Gallery?
     a: 'No: Milli funciona como un restaurante, bar y lounge independiente encima del edificio del National Gallery, con su propia entrada y horario, separados de la admisión al museo.'
   - q: ¿Cuál es el mejor momento del día para visitarlo?
@@ -32,7 +32,7 @@ Las estaciones Raffles Place y Esplanade también quedan lo bastante cerca —un
 
 ## Qué esperar una vez arriba
 
-Al ser un local nuevo, Milli todavía no ha publicado un menú definitivo que valga la pena detallar aquí, y los precios en locales de azotea de esta categoría suelen situarse en el rango más alto de la oferta gastronómica de Singapur: piensa más en un sitio para una ocasión especial que en una cena informal entre semana. Lo que sí puedes dar por seguro es la doble personalidad del espacio: un piso de restaurante propiamente dicho para una comida sentada, y un nivel de bar/lounge encima, claramente pensado para tomar algo por la noche y contemplar el skyline, más que para visitas rápidas de paso.
+Milli acaba de abrir. Los locales de azotea de esta categoría suelen estar entre los más caros de Singapur. Piensa más en un sitio para una ocasión especial que en una cena informal entre semana. Lo que sí puedes dar por seguro es la doble personalidad del espacio: un piso de restaurante propiamente dicho para una comida sentada, y un nivel de bar/lounge encima, claramente pensado para tomar algo por la noche y contemplar el skyline, más que para visitas rápidas de paso.
 
 Viste acorde a la ocasión: los locales en azotea vinculados a un monumento nacional en esta zona de la ciudad suelen inclinarse hacia lo smart-casual o incluso más elegante, especialmente después del anochecer. Dada la arquitectura neoclásica de la Gallery, cabe esperar que el diseño juegue con ese contraste: arquitectura colonial en el suelo, cultura de bar contemporánea en lo alto.
 

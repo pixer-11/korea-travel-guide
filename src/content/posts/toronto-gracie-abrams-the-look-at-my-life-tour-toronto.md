@@ -37,7 +37,7 @@ faq:
   - q: Where is Scotiabank Arena and how do people get there?
     a: Scotiabank Arena is at 40 Bay Street in downtown Toronto, next to Union Station. Union is served by TTC Line 1, GO Transit trains and the UP Express from Pearson Airport. A covered PATH walkway connects the station to the arena.
   - q: Where are tickets and show details published?
-    a: Scotiabank Arena's event calendar and Gracie Abrams' official channels carry the ticket links and show details. Prices are posted there; no figure is given here.
+    a: Scotiabank Arena's event calendar and Gracie Abrams' official channels carry the ticket links and show details. Prices are posted there too.
   - q: What should I wear to a February concert there?
     a: Layers work best. Toronto is well below freezing in February, but the arena is warm once full. Arriving through the indoor PATH from Union Station means fans can often skip the heaviest coat.
   - q: What is there to do near the arena before the show?

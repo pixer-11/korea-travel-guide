@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-marco-mengoni-concert-residency
-srcHash: '79bf1df26ede'
+srcHash: '0211098a8778'
 title: 'Residencia de conciertos de Marco Mengoni en Milán: fechas, entradas y recinto'
 description: Del 1 al 17 de diciembre de 2026, Marco Mengoni ofrece en el Teatro Principe de Milán una serie de conciertos dentro de su residencia en la ciudad.
 quickAnswer: Las fechas de la residencia de conciertos de Marco Mengoni en Milán van del 1 al 17 de diciembre de 2026. Durante ese periodo, el artista ofrece una serie de actuaciones en el Teatro Principe. Las entradas se venden a través de los canales oficiales del cantante y de los vendedores italianos autorizados. El teatro está en Viale Bligny, al sur del centro de la ciudad.
@@ -34,7 +34,7 @@ El Teatro Principe se alza en Viale Bligny, una amplia avenida de la parte sur d
 - **Tranvías y autobuses:** ATM, la empresa de transporte público de Milán, tiene líneas de superficie por las avenidas que rodean el teatro. En su aplicación oficial se consultan los recorridos y se compran los billetes.
 - **Taxis:** al terminar los bises se forman colas en las paradas cercanas a las plazas principales. Muchos asistentes prefieren ir andando hasta el metro.
 
-Esta guía no indica los horarios de inicio de estos conciertos. La hora figura impresa en cada entrada.
+La hora de inicio figura impresa en cada entrada.
 
 ## Una noche de teatro a la milanesa
 

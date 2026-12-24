@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: assago-cesare-cremonini-concerts-milan
-srcHash: '4dfa4906ad48'
+srcHash: 'f4c139eb8dde'
 title: 切萨雷·克雷莫尼尼米兰演唱会：日期、门票与场馆（阿萨戈）
 description: 切萨雷·克雷莫尼尼米兰连场演唱会的举办地点是米兰西南郊阿萨戈的Unipol Forum，日程为2026年12月15日至19日。
 quickAnswer: 切萨雷·克雷莫尼尼（Cesare Cremonini）米兰连场演唱会的举办地点是Unipol Forum。场馆位于米兰西南郊的阿萨戈（Assago），日程为2026年12月15日至19日。地铁M2绿线的Assago Milanofiori Forum站离场馆只有几步路，大多数歌迷都乘地铁往返。演出日期和购票链接发布在克雷莫尼尼的官方渠道以及Unipol Forum的活动日历上。
@@ -35,7 +35,7 @@ faq:
 - “Nessuno vuole essere Robin”
 - “Buon viaggio (Share the Love)”
 
-这几场演出的曲目单尚未公布，因此本文不作列举。不过可以肯定，现场观众一定会跟着唱。在意大利的体育馆里，熟悉的副歌不是一个人私下享受的，而是全场共同的“义务”。
+可以肯定，现场观众一定会跟着唱。在意大利的体育馆里，熟悉的副歌不是一个人私下享受的，而是全场共同的“义务”。
 
 ## 阿萨戈的Unipol Forum
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-exo-kase-silent-city-in-jakarta
-srcHash: '041a6e2abe47'
+srcHash: 'df0b8366db16'
 title: EXO-KASE 'SILENT CITY' 雅加达站：日期、门票与场馆（雅加达）
 description: EXO-KASE 'SILENT CITY' 雅加达站是KAI与世勋在印度尼西亚的首场粉丝演唱会，日期为2027年1月30日，地点为北雅加达安佐（Ancol）的海滩城国际体育馆（Beach City International Stadium）。
 quickAnswer: EXO-KASE 'SILENT CITY' 雅加达站是KAI与世勋在印度尼西亚的首场粉丝演唱会，日期为2027年1月30日，地点为北雅加达安佐（Ancol）的海滩城国际体育馆（Beach City International Stadium）。门票和座位图都发布在主办方的官方票务页面上，现行票价也一并公布在那里。大多数粉丝会用网约车App或搭乘雅加达快速公交（Transjakarta）前往安佐，从安佐园区大门进入后再走到场馆。
@@ -22,7 +22,7 @@ faq:
 
 这是一场粉丝演唱会，并非EXO完整团体的演出。EXO-KaSe是KAI和世勋组成的二人小分队，'SILENT CITY'则是他们这轮粉丝演唱会巡演的名称。雅加达站的日期为2027年1月30日（星期六），也是两人在印度尼西亚的首个巡演站。
 
-粉丝演唱会的形式通常与常规演唱会不同。除了表演环节，中间还会穿插访谈、游戏以及围绕观众设计的互动时刻。对于一路关注KAI个人作品和世勋各类企划的EXO-L来说，最大的看点就是两人同台。本文介绍的是演出形式，不列具体曲目。
+粉丝演唱会的形式通常与常规演唱会不同。除了表演环节，中间还会穿插访谈、游戏以及围绕观众设计的互动时刻。对于一路关注KAI个人作品和世勋各类企划的EXO-L来说，最大的看点就是两人同台。
 
 ## 海滩城国际体育馆
 

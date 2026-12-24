@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-do-kyungsoo-concert-tour-day-off-hong-kong
-srcHash: 'e1a8e8c45a3f'
+srcHash: '1b41a986ee82'
 title: 'DO KYUNGSOO Concert Tour Day Off Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: DO KYUNGSOO Concert Tour Day Off Hong Kong es el concierto en solitario de D.O., miembro de EXO, en el Hall 10 de AsiaWorld-Expo. El recinto está en la isla de Lantau, junto al Aeropuerto Internacional de Hong Kong, y la fecha del concierto es el 16 de enero de 2027.
 quickAnswer: DO KYUNGSOO Concert Tour Day Off Hong Kong es el concierto en solitario de D.O., miembro de EXO, en el Hall 10 de AsiaWorld-Expo. El recinto se encuentra en la isla de Lantau, junto al Aeropuerto Internacional de Hong Kong, y la fecha es el 16 de enero de 2027. Las entradas y la información de esta fecha figuran en la página del evento en asiaworld-expo.com. La organización corre a cargo de Sunny Side Up Entertainment. El Airport Express termina su recorrido en la estación AsiaWorld-Expo, pegada a los pabellones.
@@ -22,7 +22,7 @@ faq:
 
 La gira *Day Off* de D.O. tiene en Hong Kong una única fecha: el 16 de enero de 2027. Do Kyungsoo debutó en 2012 con EXO, donde figura entre los vocalistas principales del grupo. Desde entonces ha desarrollado además una carrera como actor en el cine y las series coreanas.
 
-*Day Off* es su gira en solitario y no forma parte de los conciertos de EXO como grupo. La organización de la cita de Hong Kong corre a cargo de Sunny Side Up Entertainment. Esta guía no recoge el repertorio ni el orden de las canciones. Las entradas y la información del evento figuran en la página correspondiente de AsiaWorld-Expo, en asiaworld-expo.com.
+*Day Off* es su gira en solitario y no forma parte de los conciertos de EXO como grupo. La organización de la cita de Hong Kong corre a cargo de Sunny Side Up Entertainment. Las entradas y la información del evento figuran en la página correspondiente de AsiaWorld-Expo, en asiaworld-expo.com.
 
 ## El Hall 10 de AsiaWorld-Expo
 

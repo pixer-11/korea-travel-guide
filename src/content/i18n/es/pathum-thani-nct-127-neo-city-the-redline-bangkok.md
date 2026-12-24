@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: pathum-thani-nct-127-neo-city-the-redline-bangkok
-srcHash: 'aa61784b4be1'
+srcHash: 'f482e74b1925'
 title: 'NCT 127 NEO CITY: THE REDLINE en Bangkok: fechas, entradas y recinto (Pathum Thani)'
 description: 'Las fechas anunciadas de NCT 127 NEO CITY: THE REDLINE en Bangkok eran el 31 de octubre y el 1 de noviembre de 2026, en el Estadio Thammasat (Thammasat Stadium) de Pathum Thani, dentro del campus Rangsit de la Universidad Thammasat, al norte del centro de Bangkok.'
-quickAnswer: 'Las fechas anunciadas de NCT 127 NEO CITY: THE REDLINE en Bangkok eran el 31 de octubre y el 1 de noviembre de 2026, en el Estadio Thammasat (Thammasat Stadium) de Pathum Thani, dentro del campus Rangsit de la Universidad Thammasat, al norte del centro de Bangkok. La mayoría de los fans llegaba al recinto por carretera. El tren de cercanías de la Línea Roja de la SRT solo llega hasta Rangsit, y desde allí quedaba un trayecto en taxi o en Grab hacia el norte por Phahonyothin Road. Esta guía no recoge ni los precios de las entradas ni los horarios.'
+quickAnswer: 'Las fechas anunciadas de NCT 127 NEO CITY: THE REDLINE en Bangkok eran el 31 de octubre y el 1 de noviembre de 2026, en el Estadio Thammasat (Thammasat Stadium) de Pathum Thani, dentro del campus Rangsit de la Universidad Thammasat, al norte del centro de Bangkok. La mayoría de los fans llegaba al recinto por carretera. El tren de cercanías de la Línea Roja de la SRT solo llega hasta Rangsit, y desde allí quedaba un trayecto en taxi o en Grab hacia el norte por Phahonyothin Road.'
 faq:
   - q: '¿Cuándo y dónde era NCT 127 NEO CITY: THE REDLINE en Bangkok?'
     a: Los conciertos estaban anunciados para el 31 de octubre y el 1 de noviembre de 2026 en el Estadio Thammasat. El estadio se encuentra en el campus Rangsit de la Universidad Thammasat, en el distrito de Khlong Luang (Pathum Thani), al norte del centro de Bangkok.
@@ -46,7 +46,7 @@ Muchos fans prescindían del tren. Pedir un coche por aplicación directamente d
 
 Al tratarse de un estadio al aire libre, la fecha de finales de octubre tenía su importancia. La estación de lluvias de Bangkok está entonces terminando, pero los chaparrones vespertinos siguen siendo posibles, y solo la tribuna principal tiene techo. En las gradas descubiertas y en la pista, los fans solían llevar un chubasquero fino en lugar de paraguas, porque estos tapan la vista y el personal del estadio a menudo no los permite.
 
-Incluso de noche, el ambiente sigue siendo cálido y húmedo. Los pequeños ventiladores de mano, las toallas refrescantes y las botellas de agua reutilizables forman parte del equipo habitual del público tailandés, siempre que las normas del recinto lo permitan. La distribución de asientos, la asignación de puertas y las normas sobre bolsos dependen del montaje del escenario de cada gira; esa información figuraba en la entrada y en las instrucciones de acceso del promotor, no en esta guía.
+Incluso de noche, el ambiente sigue siendo cálido y húmedo. Los pequeños ventiladores de mano, las toallas refrescantes y las botellas de agua reutilizables forman parte del equipo habitual del público tailandés, siempre que las normas del recinto lo permitan. La distribución de asientos, la asignación de puertas y las normas sobre bolsos dependen del montaje del escenario de cada gira. Esa información figuraba en la entrada y en las instrucciones de acceso del promotor.
 
 Al apagarse las luces, las gradas se teñían de verde. Los NCTzens llevaban el bastón luminoso oficial de NCT, y los modelos sincronizados cambiaban de color a la vez en todo el estadio durante el espectáculo.
 

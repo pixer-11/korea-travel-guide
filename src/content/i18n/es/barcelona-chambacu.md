@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-chambacu
-srcHash: '7c6f8e113ddf'
+srcHash: '9eeeb98c7b40'
 title: 'Chambacú: dónde comer en Barcelona'
 description: Chambacú es un restaurante latinoamericano de raíz colombiana situado en la calle Muntaner, en el distrito del Eixample de Barcelona, obra del chef Santiago Sánchez Arango.
 quickAnswer: Chambacú es un restaurante latinoamericano de raíz colombiana situado en la calle Muntaner, en el distrito del Eixample de Barcelona, obra del chef Santiago Sánchez Arango. El local se reparte en un patio, una barra de cócteles y una sala independiente dedicada al menú degustación, con propuestas que beben de las cocinas colombiana, peruana, mexicana y venezolana. Al tratarse de una apertura reciente que ya genera mucho interés, conviene confirmar el horario vigente y reservar con antelación.
@@ -44,7 +44,7 @@ El Eixample está repleto de restaurantes y fachadas modernistas, así que Chamb
 
 Las inspiraciones declaradas de la cocina son la colombiana, la peruana, la mexicana y la venezolana, tradiciones que comparten una despensa común: maíz, plátano, chiles autóctonos, pescado curado en cítricos, guisos de cocción lenta. Lo que cambia entre ellas es la técnica y el énfasis.
 
-Es de esperar que el hilo conductor sea la cocina colombiana, tanto por el nombre del restaurante como por el origen del chef, y que las otras tres tradiciones se usen para sazonar y ampliar esa base, no para diluirla. Como no se ha publicado una carta fija, cualquier nombre de plato que se encuentre en internet debe tomarse como una instantánea puntual, no como una garantía.
+Es de esperar que el hilo conductor sea la cocina colombiana, tanto por el nombre del restaurante como por el origen del chef, y que las otras tres tradiciones se usen para sazonar y ampliar esa base, no para diluirla. Los platos que aparecen en internet reflejan la carta de un momento concreto y pueden no estar disponibles el día de la visita.
 
 Si no queda claro de qué país procede un plato, lo mejor es preguntar al camarero: es una buena manera de orientarse en una carta que cruza deliberadamente cuatro tradiciones culinarias en lugar de ceñirse a una sola.
 

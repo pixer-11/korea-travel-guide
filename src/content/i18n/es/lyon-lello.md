@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: lyon-lello
-srcHash: '0d5535042850'
+srcHash: '12cd191d1d21'
 title: 'Lello: dónde comer en Lyon'
 description: En pleno mercado cubierto de las Halles de Lyon Paul Bocuse, en el Cours Lafayette del 3.er distrito de Lyon, Lello reúne restaurante italiano, servicio de catering y tienda de productos gourmet.
-quickAnswer: Dentro de las Halles de Lyon Paul Bocuse, el mercado cubierto del Cours Lafayette en el 3.er distrito, Lello funciona a la vez como restaurante italiano, servicio de catering y tienda de productos gourmet. Lo dirige el chef lionés Antonello Cabras y abrió sus puertas el 31 de marzo de 2026. Desde entonces figura entre las novedades gastronómicas de Lyon que más interés despiertan. Cuando redactamos esta guía aún no se conocían ni el horario ni la política de reservas, así que conviene confirmar ambos antes de ir.
+quickAnswer: Dentro de las Halles de Lyon Paul Bocuse, el mercado cubierto del Cours Lafayette en el 3.er distrito, Lello funciona a la vez como restaurante italiano, servicio de catering y tienda de productos gourmet. Lo dirige el chef lionés Antonello Cabras y abrió sus puertas el 31 de marzo de 2026. Desde entonces figura entre las novedades gastronómicas de Lyon que más interés despiertan. Conviene confirmar el horario y la política de reservas antes de ir.
 faq:
   - q: ¿Dónde se encuentra exactamente Lello en Lyon?
     a: Lello está dentro de las Halles de Lyon Paul Bocuse, en el 102 Cours Lafayette, en el 3.er distrito. Desde la estación de metro Place Guichard – Bourse du Travail (línea B) se llega en un corto paseo, y la estación de Lyon Part-Dieu queda a unos diez minutos a pie.
   - q: ¿Qué tipo de cocina ofrece Lello?
     a: 'Cocina italiana firmada por el chef Antonello Cabras, que la define como sincera y cercana. Lello es a la vez restaurante, servicio de catering y tienda gourmet: puede comer allí, llevarse productos italianos o informarse sobre el catering.'
   - q: ¿Hace falta reservar mesa en Lello?
-    a: Mejor confirmarlo antes de ir. Lello abrió el 31 de marzo de 2026 y ya está dando que hablar, pero cuando redactamos esta guía todavía no se habían confirmado ni su política de reservas ni su horario. Consulte la ficha del restaurante o llame con antelación.
+    a: Mejor confirmarlo antes de ir. Lello abrió el 31 de marzo de 2026 y ya está dando que hablar. Consulte la ficha del restaurante o llame con antelación.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Para comer, calcule aproximadamente una hora. Si además quiere recorrer el resto de las Halles, con sus puestos de quesos, embutidos, ostras y pastelería, añada otra hora.
   - q: ¿Qué más hay en los alrededores?
@@ -42,7 +42,7 @@ Ya dentro, recorra los pasillos sin prisa. Los puestos están muy juntos, y el d
 
 Antes de ir, lo más útil es entender que Lello reúne tres negocios en uno. No es imprescindible sentarse a comer: como también es tienda gourmet, puede entrar simplemente a comprar productos italianos para llevárselos a casa o al hotel.
 
-El servicio de catering está pensado para quienes organizan una reunión en Lyon. Si se aloja en un apartamento o recibe a un grupo, pregunte directamente por él. Esta guía no recoge ni la carta ni la lista de productos; el propio mostrador le mostrará lo que hay disponible cada día.
+El servicio de catering está pensado para quienes organizan una reunión en Lyon. Si se aloja en un apartamento o recibe a un grupo, pregunte directamente por él. En el mostrador puede ver qué hay disponible ese día.
 
 Esta versatilidad encaja muy bien con el espíritu de las Halles. Los lioneses acuden aquí a hacer la compra y a menudo se quedan a tomar un plato con una copa de vino, así que un lugar donde se pueden hacer ambas cosas responde perfectamente a esa costumbre.
 

@@ -60,7 +60,7 @@ The name is northern slang: "pa'l norte" is short for "para el norte", meaning "
 
 One opening-day act stands out for K-pop fans. RIIZE, the SM Entertainment boy group, is the only K-pop act on the line-up, and it is billed for Friday, March 26. That makes the first day the one to watch for anyone travelling in from elsewhere in Latin America.
 
-Pa'l Norte has always mixed its bill. In past editions, Mexican rock, regional Mexican music, Latin pop, international headliners and electronic sets have all shared the weekend. The full day-by-day line-up and stage times sit on the official ticket page, so no other names or set times appear here.
+Pa'l Norte has always mixed its bill. In past editions, Mexican rock, regional Mexican music, Latin pop, international headliners and electronic sets have all shared the weekend. The official ticket page lists the full day-by-day line-up and stage times.
 
 ## Inside Parque Fundidora
 

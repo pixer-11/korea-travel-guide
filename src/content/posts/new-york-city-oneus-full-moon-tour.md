@@ -63,7 +63,7 @@ ONEUS debuted in January 2019 under the Seoul label RBW with "Valkyrie." They bu
 
 That same year they released "LIT," a track that mixes traditional Korean instruments with electronic production. It became the song people still name when they explain the group to friends. Fans call themselves To Moon, so a tour named "FULL MOON" is a nod to the fandom as much as a title.
 
-This guide does not name a setlist or who performs on the night. K-pop rosters change.
+K-pop rosters change.
 
 ## Reaching Palladium Times Square
 
@@ -100,6 +100,6 @@ Times Square in mid-December is among the most crowded places in the city. Sidew
 
 ## Tickets and the tour schedule
 
-Prices, seat or floor sections and door times belong to the tour's ticket seller. They do not appear here, because any figure would be a guess.
+Prices, seat or floor sections and door times belong to the tour's ticket seller.
 
 What is fixed is simple. The New York date is December 16, 2026, at Palladium Times Square, as one stop on the wider "FULL MOON" tour. Fans travelling in usually stay in Midtown or near Port Authority, so the walk back after the encore is short.

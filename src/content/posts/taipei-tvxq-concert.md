@@ -32,7 +32,7 @@ gallery:
 tags:
   - taipei
   - event
-quickAnswer: 'The TVXQ Concert in Taipei is a solo show by member Max Changmin, "Max Changmin Live Session: Resonance," and the Taipei date is January 23, 2027, at Legacy TERA. It follows a Macao stop on January 9 and comes between his Seoul shows and a Japan tour. Ticket links and venue details are published by the venue and the promoter, and no price appears in this guide.'
+quickAnswer: 'The TVXQ Concert in Taipei is a solo show by member Max Changmin, "Max Changmin Live Session: Resonance," and the Taipei date is January 23, 2027, at Legacy TERA. It follows a Macao stop on January 9 and comes between his Seoul shows and a Japan tour. The venue and the promoter publish ticket links and venue details.'
 faq:
   - q: Is this a full TVXQ concert with both members?
     a: 'No. It''s a solo show by TVXQ member Max Changmin, billed as "Max Changmin Live Session: Resonance." Yunho isn''t on the bill.'
@@ -84,7 +84,7 @@ A few habits of the Taiwanese market help visitors:
 - **Kiosk pickup is common.** Many buyers print tickets at an ibon machine in any 7-Eleven, using a code from the platform.
 - **Resale is policed.** Taiwan has cracked down on scalping, and real-name ticketing comes up for high-demand shows. Unofficial resellers are a real risk.
 
-Prices aren't given here. The official sales page lists every tier.
+The official sales page lists prices for every ticket tier.
 
 ## Pearl red and the Cassiopeia rules
 

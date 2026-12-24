@@ -38,7 +38,7 @@ faq:
   - q: What is the nearest metro station to Volkswagen Arena?
     a: İTÜ–Ayazağa on the M2 line. It's a short walk to the arena, and the M2 runs directly from Taksim, Şişhane and Levent with no change.
   - q: Where are tickets listed?
-    a: The band's official website has a tour page with the Istanbul date and ticket links. Prices aren't given here; they appear at the point of sale.
+    a: The band's official website has a tour page with the Istanbul date and ticket links. Prices are shown at the point of sale.
   - q: What kind of music does Altın Gün play?
     a: Psychedelic rock built on Anatolian folk. They rework songs by artists like Neşet Ertaş and Aşık Veysel, using electric bağlama, organ, fuzz bass and drums. Their album Gece was nominated for a Grammy for Best World Music Album.
   - q: Where do people eat or stay around the concert?

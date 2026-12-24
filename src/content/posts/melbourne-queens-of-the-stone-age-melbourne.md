@@ -62,7 +62,7 @@ Queens of the Stone Age came out of Palm Desert, California. Homme formed the ba
 
 The catalogue runs deep. *Rated R* (2000) gave the world "Feel Good Hit of the Summer". *Songs for the Deaf* (2002) carried "No One Knows" and "Go With the Flow". *...Like Clockwork* (2013) showed a darker, slower side, and *Villains* (2017) leaned into swing and groove.
 
-Songs like "No One Knows", "Little Sister" and "Make It Wit Chu" have long been fixtures of their live sets. No setlist for this show is given here, so treat those as history rather than a promise. Homme's own stage presence, dry and conversational between songs, is part of what people come back for.
+Songs like "No One Knows", "Little Sister" and "Make It Wit Chu" have long been fixtures of their live sets. Homme's own stage presence, dry and conversational between songs, is part of what people come back for.
 
 ## Floor or tiers: picking your view
 

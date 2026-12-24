@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-rayhonshow
-srcHash: '2bb9fc9c83e8'
+srcHash: 'a181a67828d8'
 title: 'Rayhonshow en Taskent: fechas, entradas y recinto'
 description: Rayhonshow llega a Taskent el 18, el 19 y el 20 de enero de 2027. Las tres noches tienen lugar en el Palacio de la Amistad de los Pueblos.
 quickAnswer: Las fechas de Rayhonshow en Taskent son el 18, el 19 y el 20 de enero de 2027, y el Palacio de la Amistad de los Pueblos (Peoples' Friendship Palace) acoge las tres noches. Las entradas de «Rayhon Show 2027» se venden en iticket.uz. La parada de metro más cercana es Bunyodkor, en la línea Chilonzor, a poca distancia a pie de la sala.
@@ -22,7 +22,7 @@ faq:
 
 Rayhon tiene tres noches en Taskent. Su concierto en solitario, anunciado como «Rayhon Show 2027», tiene como fechas el 18, el 19 y el 20 de enero de 2027. Las tres se desarrollan en el Palacio de la Amistad de los Pueblos (Peoples' Friendship Palace).
 
-Rayhon es una de las voces más conocidas del pop uzbeko. Un espectáculo en solitario durante noches consecutivas en la mayor sala de conciertos de la ciudad lo sitúa entre los grandes acontecimientos del pop en lengua uzbeka de la temporada invernal. Esta guía no incluye el repertorio ni los artistas invitados, ya que ninguno de esos datos se ha hecho público.
+Rayhon es una de las voces más conocidas del pop uzbeko. Un espectáculo en solitario durante noches consecutivas en la mayor sala de conciertos de la ciudad lo sitúa entre los grandes acontecimientos del pop en lengua uzbeka de la temporada invernal.
 
 ## Entradas en iticket.uz
 

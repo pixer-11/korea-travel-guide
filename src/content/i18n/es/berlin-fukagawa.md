@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-fukagawa
-srcHash: 'b968b72c739f'
+srcHash: 'ec9ae7de860f'
 title: 'Fukagawa: dónde comer en Berlín'
 description: En pleno barrio berlinés de Kreuzberg acaba de abrir Fukagawa, un restaurante japonés de menú degustación. Lo lleva el mismo equipo que está detrás de algunas de las casas de ramen más populares de la ciudad.
 quickAnswer: 'En pleno barrio berlinés de Kreuzberg acaba de abrir Fukagawa, un restaurante japonés de menú degustación. Lo lleva el mismo equipo que está detrás de algunas de las casas de ramen más populares de la ciudad. No espere un cuenco de fideos rápido: aquí se sirve una cena refinada de varios pases con influencia francesa. Antes de ir, compruebe el horario vigente y reserve con antelación.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para la cena?
     a: Un menú degustación dura más que una comida a la carta, así que cuente con dedicarle toda la noche y no programe nada justo después.
   - q: ¿Cuál es el horario de Fukagawa?
-    a: Cuando se redactó esta guía, el horario no estaba confirmado, y los restaurantes recién abiertos suelen ajustarlo. Consulte la web oficial de Fukagawa o su página de reservas antes de la visita.
+    a: Los restaurantes recién abiertos suelen ajustar sus horarios. Consulte la web oficial de Fukagawa o su página de reservas antes de la visita.
 ---
 
 ## De la barra de ramen al menú degustación
@@ -35,7 +35,7 @@ No llegue pensando en pedir de la carta plato a plato: lo que le espera es una p
 - **Apetito:** aunque los pases son pequeños, al final suman. Mejor prescindir del döner previo a la cena.
 - **Bebidas:** pregunte si ofrecen maridaje en lugar de darlo por hecho.
 
-Esta guía no recoge la carta ni los precios actuales, y es probable que ambos cambien mientras el restaurante siga siendo una novedad. Para saber qué se sirve en este momento, consulte la web o la página de reservas de Fukagawa.
+Como el restaurante acaba de abrir, es probable que cambien tanto la carta como los precios. Para saber qué se sirve en este momento, consulte la web o la página de reservas de Fukagawa.
 
 ## Reservas y costumbres berlinesas en la mesa
 
@@ -46,7 +46,7 @@ Reserve con antelación. Un restaurante de degustación recién abierto y del qu
 - **La cuenta:** el personal no la trae si no se la pide. Solicítela con un «die Rechnung, bitte».
 - **Cancelaciones:** si cambian sus planes, cancele como es debido. Las cocinas pequeñas de menú cerrado sufren mucho cuando un cliente no se presenta, y muchas piden los datos de la tarjeta para cubrirse.
 
-Como el horario no está confirmado, consulte los canales oficiales del restaurante antes de salir.
+Consulte el horario en los canales oficiales del restaurante antes de salir.
 
 ## Cómo llegar a Kreuzberg y aprovechar la noche
 

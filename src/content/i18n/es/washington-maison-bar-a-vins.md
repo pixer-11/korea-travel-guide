@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: washington-maison-bar-a-vins
-srcHash: 'ceb1978b7885'
+srcHash: '14730b7d6327'
 title: 'Maison Bar à Vins: guía de viaje de Washington'
 description: Maison Bar à Vins es un bar de vinos de estilo europeo situado en Adams Morgan, Washington, D.C., dentro de una casa histórica de tres plantas en el borde residencial del barrio.
 quickAnswer: Maison Bar à Vins es un bar de vinos de estilo europeo situado en Adams Morgan, Washington, D.C., dentro de una casa histórica de tres plantas en el borde residencial del barrio. Es el proyecto del chef Matt Conroy junto con The Popal Group, construido alrededor de una carta de más de 1.000 vinos orgánicos y naturales, y quedó entre los finalistas de los James Beard Award 2026 en la categoría de Mejor Restaurante Nuevo. Conviene reservar con antelación, ya que un reconocimiento Beard tan reciente suele llenar el local rápidamente.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Quién está detrás de Maison Bar à Vins?
     a: El chef Matt Conroy lo desarrolló junto con The Popal Group, combinando una cocina con identidad propia con un concepto centrado en el vino.
   - q: ¿La comida es una carta completa o más bien una selección de aperitivos para acompañar el vino?
-    a: Esta guía no detalla la carta, pero, dado el concepto de cocina de autor centrado en el vino, es de esperar que la comida esté pensada para acompañar los vinos. Conviene revisar la carta actual directamente antes de la visita.
+    a: Dado el concepto de cocina de autor centrado en el vino, es de esperar que los platos estén pensados para acompañar los vinos. Conviene revisar la carta actual directamente antes de la visita.
 ---
 
 Adams Morgan es conocido por sus bares de noche que se desbordan hacia la calle 18 (18th Street), no precisamente por cartas con mil botellas de vino. Maison Bar à Vins se mantiene ligeramente al margen de esa escena, instalado en una casa histórica de tres plantas que existía ya un siglo o más antes de que el barrio adquiriera su fama más bulliciosa. Entrar aquí se parece menos a empezar una ronda de bares y más a llegar a casa de un amigo con una bodega extraordinaria.

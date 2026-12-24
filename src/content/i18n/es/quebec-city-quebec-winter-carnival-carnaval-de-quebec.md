@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-quebec-winter-carnival-carnaval-de-quebec
-srcHash: '065d47e8358c'
+srcHash: 'f8b2b9a0e08b'
 title: 'Carnaval de Invierno de Quebec (Carnaval de Québec): fechas, entradas y recinto (ciudad de Quebec)'
 description: Las fechas de la edición de 2027 del Carnaval de Invierno de Quebec (Carnaval de Québec) son del 5 al 14 de febrero, en la ciudad de Quebec.
 quickAnswer: Las fechas de la edición de 2027 del Carnaval de Invierno de Quebec (Carnaval de Québec) son del 5 al 14 de febrero, en la ciudad de Quebec. Esta 73.ª edición se concentra en las Llanuras de Abraham (Plaines d'Abraham) y en el entorno del Edificio del Parlamento, justo al otro lado de las murallas del Viejo Quebec (Vieux-Québec). Para acceder a los recintos principales se usa la efigie de Bonhomme, un pequeño pase que se engancha al abrigo. Durante esos diez días, la ciudad se llena de esculturas de hielo, desfiles nocturnos y de Bonhomme Carnaval, el muñeco de nieve que hace de mascota.
@@ -43,7 +43,7 @@ Quienes vienen de fuera suelen llegar por el Aeropuerto Internacional Jean Lesag
 
 En el carnaval no hay entradas de papel. El pase es la **efigie de Bonhomme**, una pequeña figura de plástico de la mascota que se engancha a la chaqueta. Con ella se accede a los recintos de pago durante todo el festival, y el personal comprueba en la entrada que esté a la vista.
 
-La organización del Carnaval de Québec publica en su web oficial las fechas, los planos de los recintos, el programa y los puntos de venta de las efigies. Allí figura también el precio, que esta guía no indica. Algunos actos al aire libre, como los desfiles por la vía pública, son abiertos a todo el mundo, se lleve efigie o no.
+La organización del Carnaval de Québec publica en su web oficial las fechas, los planos de los recintos, el programa y los puntos de venta de las efigies. Allí figura también el precio. Algunos actos al aire libre, como los desfiles por la vía pública, son abiertos a todo el mundo, se lleve efigie o no.
 
 ## La efigie por fuera y muchas capas
 

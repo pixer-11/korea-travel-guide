@@ -1,10 +1,10 @@
 ---
 lang: ja
 slug: cologne-ntx-2027-europe-tour-x-connect-cologne
-srcHash: '7a8c11d896f0'
+srcHash: 'd851844650dd'
 title: NTX 2027 Europe Tour X:CONNECT ケルン公演の日程・チケット・会場ガイド（ケルン）
 description: NTX 2027 Europe Tour X:CONNECT のケルン公演は2027年1月15日です。会場はケルン市北部のライブハウス、カンティーネ（Kantine）です。
-quickAnswer: NTX 2027 Europe Tour X:CONNECT のケルン公演は2027年1月15日です。会場はケルン市北部にあるライブハウス、カンティーネ（Kantine）です。K-POPボーイズグループNTXのヨーロッパツアー「X:Connect」では、ドイツ国内の公演地がケルンとミュンヘンの2都市です。チケットや開演時刻はツアーのプロモーターと会場がそれぞれのイベント情報で公開しています。そのため、本ガイドでは料金を記載していません。
+quickAnswer: NTX 2027 Europe Tour X:CONNECT のケルン公演は2027年1月15日です。会場はケルン市北部にあるライブハウス、カンティーネ（Kantine）です。K-POPボーイズグループNTXのヨーロッパツアー「X:Connect」では、ドイツ国内の公演地がケルンとミュンヘンの2都市です。チケットや開演時刻はツアーのプロモーターと会場がそれぞれのイベント情報で公開しています。
 faq:
   - q: NTX X:CONNECTのケルン公演はいつ、どこでありますか？
     a: ケルン公演は2027年1月15日です。会場は市北部のノイサー・ラントシュトラーセ（Neusser Landstraße）沿いにあるライブハウス、カンティーネ（Kantine）です。

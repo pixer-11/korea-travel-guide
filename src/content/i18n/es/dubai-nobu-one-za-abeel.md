@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-nobu-one-za-abeel
-srcHash: 'b953e561cd71'
+srcHash: 'c8482d4c3cbe'
 title: Nobu (One Za'abeel) en Dubái
 description: La nueva sede de Nobu en Dubái se encuentra dentro de The Link, el puente aéreo que conecta las dos torres de One Za'abeel, a unos 230 metros sobre la ciudad, lo que la convierte posiblemente en el Nobu situado a mayor altitud del planeta.
 quickAnswer: 'La nueva sede de Nobu en Dubái se encuentra dentro de The Link, el puente aéreo que conecta las dos torres de One Za''abeel, a unos 230 metros sobre la ciudad, lo que la convierte posiblemente en el Nobu situado a mayor altitud del planeta. Inaugurado el 17 de enero de 2026, ofrece el repertorio japonés-peruano habitual de la marca (bacalao negro con miso, hamachi con jalapeño) con un telón de fondo del skyline de Dubái a través de ventanales de altura completa. Reserva con mucha antelación: al ser una de las mesas más difíciles de conseguir en la ciudad ahora mismo, no es un lugar para presentarse sin reserva.'
@@ -34,7 +34,7 @@ Los taxis y las apps de transporte son la opción más sencilla para la mayoría
 
 Puedes esperar el repertorio clásico de Nobu más que un menú radicalmente distinto: el bacalao negro con miso es el plato sobre el que se ha construido la marca, un pescado dulce-salado y de textura suave como mantequilla que se ha convertido en una plantilla copiada por toda la ciudad, y el hamachi con jalapeño —yellowtail cortado en láminas finas con jalapeño y un aderezo de soja cítrico— es el otro pedido imprescindible para quien visita el restaurante por primera vez.
 
-Más allá de estos dos pilares, encontrarás el formato japonés-peruano más amplio por el que Nobu es conocido: entrantes fríos y calientes pensados para compartir, tiraditos y platos estilo ceviche, elaboraciones a la parrilla robata y una selección de sushi y sashimi. Al tratarse de una sucursal recién inaugurada, los precios exactos del menú y posibles platos exclusivos de Dubái no estaban ampliamente documentados en el momento de la apertura; toma los platos mencionados como punto de partida fiable y pregunta al personal por las especialidades propias del local al llegar.
+Más allá de estos dos pilares, encontrarás el formato japonés-peruano más amplio por el que Nobu es conocido: entrantes fríos y calientes pensados para compartir, tiraditos y platos estilo ceviche, elaboraciones a la parrilla robata y una selección de sushi y sashimi. Esta sucursal acaba de abrir. Toma los platos mencionados como punto de partida y pregunta al personal por las especialidades propias del local al llegar.
 
 ## Cuándo ir
 

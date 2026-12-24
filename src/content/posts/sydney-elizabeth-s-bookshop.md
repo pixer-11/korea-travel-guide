@@ -91,7 +91,7 @@ The train is the easiest way in. Newtown station, on the T2 Inner West line, ope
 
 You get the best visit by picking your hour on purpose. On weekends, BestTime's forecast says the shop is usually quietest from 3pm to 6pm. That's when you get space to crouch at the bottom shelves and pull books out without bumping anyone.
 
-Try not to arrive between 10am and 12pm or between 2pm and 3pm on a weekend. Those are the forecast peaks, when the narrow aisles of a King Street shopfront fill up quickly. We don't have a weekday forecast. Still, the 10:30pm close gives you a long weekday evening that most visitors never think to use.
+Try not to arrive between 10am and 12pm or between 2pm and 3pm on a weekend. Those are the forecast peaks, when the narrow aisles of a King Street shopfront fill up quickly. The 10:30pm close gives you a long weekday evening that most visitors never think to use.
 
 A few habits help in any bookshop of this kind:
 

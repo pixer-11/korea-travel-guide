@@ -37,7 +37,7 @@ faq:
   - q: Who is in Boyz II Men now?
     a: 'The group tours as a trio: Nathan Morris, Wanya Morris and Shawn Stockman. Founding member Michael McCary left in the early 2000s.'
   - q: What songs are Boyz II Men known for?
-    a: They are best known for "End of the Road", "I'll Make Love to You", "On Bended Knee", "One Sweet Day" with Mariah Carey, and "Motownphilly". No setlist for the Auckland date is given here.
+    a: They are best known for "End of the Road", "I'll Make Love to You", "On Bended Knee", "One Sweet Day" with Mariah Carey, and "Motownphilly".
   - q: What is Auckland like in December?
     a: It is early summer, with sunset around 8:30pm and weather that can change quickly. It is also peak season, so hotels in the CBD, Parnell and Ponsonby fill up.
   - q: How do people get home after a concert in Auckland?
@@ -68,7 +68,7 @@ The catalogue is the draw. Boyz II Men hold some of the longest runs at No. 1 in
 - "Motownphilly", the uptempo debut single
 - "It's So Hard to Say Goodbye to Yesterday"
 
-No setlist for this date appears here, so treat this as the songs the group is known for, not a promise. Audiences at their shows tend to skew towards people who bought these songs on cassette. A crowd that knows every harmony part tends to sing along loudly at the big ballads.
+These are some of the group's best-known songs. Audiences at their shows tend to skew towards people who bought these songs on cassette. A crowd that knows every harmony part tends to sing along loudly at the big ballads.
 
 ## Auckland in December
 

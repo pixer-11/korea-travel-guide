@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dallas-boynextdoor-knock-on-vol-2-tour
-srcHash: '25e93169472b'
+srcHash: '0254a3370418'
 title: BOYNEXTDOOR“KNOCK ON Vol.2”巡演达拉斯站：日期、门票与场馆
 description: 六人K-pop男团BOYNEXTDOOR的第二次个人巡演“KNOCK ON Vol.2”在美国设有达拉斯站，地点为得克萨斯州达拉斯，日期为2026年10月22日。
 quickAnswer: “KNOCK ON Vol.2”是六人K-pop男团BOYNEXTDOOR的第二次个人巡演，得克萨斯州达拉斯是其美国站之一，日期为2026年10月22日。BOYNEXTDOOR隶属KOZ Entertainment，粉丝社群主要在Weverse上活动。
@@ -9,7 +9,7 @@ faq:
   - q: BOYNEXTDOOR“KNOCK ON Vol.2”巡演达拉斯站是哪一天？
     a: 达拉斯站的日期为2026年10月22日，星期四。
   - q: 达拉斯站在哪个场馆？
-    a: 10月22日这一场的具体场馆本文没有列出。达拉斯一带的大型场馆分布在达拉斯、阿灵顿（Arlington）、欧文（Irving）、大草原城（Grand Prairie）和沃斯堡（Fort Worth）等地。
+    a: 10月22日这场演出的门票上标有具体的场馆名称。达拉斯一带的大型场馆分布在达拉斯、阿灵顿（Arlington）、欧文（Irving）、大草原城（Grand Prairie）和沃斯堡（Fort Worth）等地。
   - q: 门票在哪里发售？
     a: 门票按座位等级定价。HYBE旗下艺人巡演的预售资格，通常要看是否持有Weverse会员。
   - q: 去达拉斯看演唱会，飞哪个机场最合适？

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kunming-kunming-marathon
-srcHash: '6d7db215d57d'
+srcHash: '3ebcb1ae0f41'
 title: 'Maratón de Kunming: fechas, inscripciones y sede (Kunming)'
 description: La fecha del Maratón de Kunming es el 6 de diciembre de 2026, con salida y meta en el Auditorio Haigeng de Yunnan (云南海埂会堂), a orillas del lago Dianchi. La organización publica en sco-marathon.com las inscripciones de 2026 y la guía de la carrera.
 quickAnswer: 'La fecha del Maratón de Kunming es el 6 de diciembre de 2026. La salida y la meta están en el Auditorio Haigeng de Yunnan (云南海埂会堂), a orillas del lago Dianchi, en Kunming. La organización publica en sco-marathon.com las inscripciones de 2026 y la guía de la carrera. El XI Maratón SCO de Kunming cuenta con 20,000 plazas: 8,000 corresponden al maratón y 12,000 al medio maratón.'
@@ -42,7 +42,7 @@ En diciembre regresan al Dianchi las gaviotas reidoras y las de pico rojo. Estas
 
 En esta prueba, las «entradas» son las inscripciones. La organización publica la guía de la carrera, el reglamento de inscripción y los detalles de participación en sco-marathon.com, concretamente en la página sco-marathon.com/html/zhinan.html.
 
-Como la web está en chino, el traductor del navegador resulta de gran ayuda. En los grandes maratones urbanos de China es habitual adjudicar las plazas por sorteo y no por orden de llegada, con sorteos separados para el maratón y el medio maratón. Las cuotas, los tiempos de corte, los horarios de salida y el calendario de recogida de dorsales figuran en las páginas de la organización. Esta guía no los reproduce porque aquí no se ha publicado ninguna de esas cifras.
+Como la web está en chino, el traductor del navegador resulta de gran ayuda. En los grandes maratones urbanos de China es habitual adjudicar las plazas por sorteo y no por orden de llegada, con sorteos separados para el maratón y el medio maratón. Las cuotas, los tiempos de corte, los horarios de salida y el calendario de recogida de dorsales figuran en las páginas de la organización.
 
 ## Correr a 1,890 metros
 

@@ -70,7 +70,7 @@ Metro stops at each end:
 
 ## Entries, bibs and what spectators need
 
-Running needs an official entry. The organiser publishes registration, wave allocations and bib collection details on the race's official website. Entries are in high demand, and the website also posts the current entry price, so it isn't repeated here.
+Running needs an official entry. The organiser publishes registration, wave allocations and bib collection details on the race's official website. Entries are in high demand, and the website also lists the current entry fee.
 
 Watching needs nothing. No ticket, no fee, and no fenced viewing zones you have to pay for. People usually stand along Paseo del Prado or on the Albufera climb, where the runners are moving slowly enough to pick out a friend's costume.
 

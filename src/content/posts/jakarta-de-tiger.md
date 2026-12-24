@@ -15,7 +15,7 @@ faq:
   - q: How do I get to De Tiger by public transport?
     a: Take the KRL Commuterline to Jakarta Kota Station or TransJakarta Corridor 1 to Kota, then walk into the old town. Grab and Gojek are easiest for getting home at night.
   - q: Do I need a reservation, and what are the opening hours?
-    a: The bar is recently opened and its hours were not confirmed for this guide. Check with House of Tugu directly about hours and reservations before you go.
+    a: The bar opened recently. Check with House of Tugu directly about hours and reservations before you go.
   - q: How long should I plan for?
     a: An hour or two at the bar. Add a couple of hours beforehand for Fatahillah Square, the Jakarta History Museum and the Wayang Museum.
   - q: What else is nearby?
@@ -58,4 +58,4 @@ A hidden bar rewards a little planning. De Tiger is recently opened, and hours, 
 - **Ask about payment.** Cards and QRIS mobile payments are widespread in the city, but confirm at the bar.
 - **Respect the theme.** Staff can usually tell you the Batavia stories behind the place; asking is part of the experience.
 
-Allow an hour or two inside, longer if you pair it with dinner. Prices are not published in advance, so see the menu at the bar for current costs.
+Allow an hour or two inside, longer if you pair it with dinner. See the menu at the bar for current prices.

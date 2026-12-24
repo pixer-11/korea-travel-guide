@@ -38,7 +38,7 @@ faq:
   - q: Which MRT station is nearest the Singapore Indoor Stadium?
     a: Stadium MRT (CC6) on the Circle Line, connected to the arena by covered walkways past Kallang Wave Mall. Kallang (EW10) and Mountbatten (CC7) are walkable alternatives after the show.
   - q: Where are the tour dates and ticket links listed?
-    a: SM Entertainment's official NCT 127 channels carry the tour itinerary and ticket links. This guide does not quote prices.
+    a: SM Entertainment's official NCT 127 channels carry the tour itinerary and ticket links.
   - q: Can I bring a camera into the concert?
     a: Professional and detachable-lens cameras are normally refused at Singapore Indoor Stadium concerts. Most fans use their phones.
   - q: Where can fans eat and wait before the show?
@@ -51,7 +51,7 @@ draft: false
 
 One date, one arena. NCT 127, the SM Entertainment group, brings its *Neo City: The Redline* world tour to the Singapore Indoor Stadium on 18 October 2026. The Neo City name has run through the group's concert tours since their first, and The Redline is the newest chapter.
 
-SM Entertainment's official NCT 127 channels carry the tour's itinerary and ticket links. This guide does not list a setlist, prices or show times.
+SM Entertainment's official NCT 127 channels carry the tour's itinerary and ticket links.
 
 ## Inside the Singapore Indoor Stadium
 

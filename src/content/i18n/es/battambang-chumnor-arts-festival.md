@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: battambang-chumnor-arts-festival
-srcHash: '679a94c5c7a8'
+srcHash: 'cd6f6df26403'
 title: 'Festival de las Artes Chumnor: fechas, entradas y sede (Battambang)'
 description: Las fechas de la edición de 2026 del Festival de las Artes Chumnor, en Battambang (Camboya), son del 15 al 17 de diciembre. Se trata de un festival anual de carácter comunitario y artístico dedicado a la cultura jemer.
 quickAnswer: Las fechas de la edición de 2026 del Festival de las Artes Chumnor, en Battambang (Camboya), son del 15 al 17 de diciembre. Este festival anual de carácter comunitario y artístico está dedicado a la cultura jemer. Los organizadores se encargan de la sede, del programa y de la información sobre las entradas. La mayoría de los visitantes se aloja en el casco antiguo, a orillas del río y cerca de Psar Nat.
@@ -30,7 +30,7 @@ Battambang encaja a la perfección con la propuesta. En las afueras de la ciudad
 - **Ciudad:** Battambang, en el noroeste de Camboya, a orillas del río Sangker
 - **Temática:** actividades comunitarias y artes jemeres
 
-La información sobre la sede, el programa y el acceso está en manos de los organizadores. En esta página no repetimos datos que no podamos respaldar. Por eso no encontrará aquí ni un cartel inventado, ni horarios, ni precios.
+La información sobre la sede, el programa y el acceso está en manos de los organizadores.
 
 Diciembre cae en plena estación fresca y seca de Camboya. Apenas llueve, los días son cálidos y las noches al aire libre resultan agradables. No es un detalle menor en un festival cuyas actividades comunitarias suelen extenderse a espacios abiertos.
 

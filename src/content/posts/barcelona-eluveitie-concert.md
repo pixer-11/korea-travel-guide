@@ -36,7 +36,7 @@ faq:
   - q: When and where is the Eluveitie concert in Barcelona?
     a: Eluveitie plays Razzmatazz in Barcelona's Poblenou district on December 2, 2026, a Wednesday. PAIN and Wolfheart are the support acts.
   - q: Where are tickets sold?
-    a: Razzmatazz sells tickets for its concerts through its own website. The price is listed there; this guide doesn't quote one.
+    a: Razzmatazz sells tickets for its concerts through its own website. The website also lists ticket prices.
   - q: How do I get to Razzmatazz by metro?
     a: Marina on the L1 red line and Bogatell on the L4 yellow line are both about five minutes' walk away. Llacuna (L4) also works. The metro closes around midnight on weeknights, so late leavers usually take the NitBus or a taxi.
   - q: What is the venue like inside?

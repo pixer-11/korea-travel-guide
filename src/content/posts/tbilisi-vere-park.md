@@ -98,7 +98,7 @@ It's quiet first thing. Between 7am and 10am, on weekdays and weekends alike, th
 
 Weekend afternoons are a different place. From 1pm to 11pm on Saturdays and Sundays the busiest period runs straight into the night: families, groups of friends, strollers on every path. If you want quiet, avoid that block. If you'd rather watch how Tbilisi spends a weekend evening outdoors, that's exactly when to come.
 
-Summer in Tbilisi gets hot, and a shaded park in the early morning is far more pleasant than the same paths in the afternoon heat. Spring and autumn are milder at any hour. The park doesn't publish opening hours we can confirm, so check locally before planning a late visit.
+Summer in Tbilisi gets hot, and a shaded park in the early morning is far more pleasant than the same paths in the afternoon heat. Spring and autumn are milder at any hour. Check the park's opening hours locally before planning a late visit.
 
 ## Park manners in Tbilisi
 

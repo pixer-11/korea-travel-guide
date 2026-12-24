@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madonna-di-campiglio-winter-marathon-madonna-di-campiglio-classic-car-rally
-srcHash: 'a9bb70ef2c6b'
+srcHash: 'f8614547eb02'
 title: 'Winter Marathon (rally de coches clásicos de Madonna di Campiglio): fechas, entradas y sede (Madonna di Campiglio)'
 description: Las fechas de la Winter Marathon (rally de coches clásicos de Madonna di Campiglio) son del 21 al 24 de enero de 2027. Esta 39.ª edición tiene su base en Madonna di Campiglio, estación de esquí de las Dolomitas de Brenta, en el Trentino.
 quickAnswer: Las fechas de la Winter Marathon (rally de coches clásicos de Madonna di Campiglio) son del 21 al 24 de enero de 2027. Esta 39.ª edición tiene su base en Madonna di Campiglio, estación de esquí de las Dolomitas de Brenta, en el Trentino. El programa, el recorrido y las condiciones de inscripción los publica la organización en wintermarathon.it. Para el público, el espectáculo está en las carreteras nevadas de montaña y en el centro del pueblo, donde se concentran los vehículos históricos.
@@ -47,6 +47,6 @@ Esto es lo que suelen hacer los vecinos y los seguidores habituales:
 
 ## Programa, entradas y alojamiento
 
-La organización publica en su web oficial, wintermarathon.it, el programa, el recorrido, las condiciones de inscripción y la información que haya para el público. Aquí no se indican precios: los posibles costes de inscripción o de hospitalidad figuran en esa página.
+La organización publica en su web oficial, wintermarathon.it, el programa, el recorrido, las condiciones de inscripción y la información que haya para el público. Los posibles costes de inscripción o de hospitalidad figuran en esa página.
 
 El rally coincide con la temporada alta de esquí, así que los hoteles de Madonna di Campiglio también se llenan de esquiadores. Quienes encuentran la estación completa suelen alojarse valle abajo, en Pinzolo, conectado por remontes y por carretera, o al otro lado del puerto, en Folgarida y Marilleva, en el Val di Sole. Son muchos los aficionados que aprovechan para pasar unos días en las pistas de Skiarea Campiglio Dolomiti di Brenta: de día, esquí; por la noche, coches.

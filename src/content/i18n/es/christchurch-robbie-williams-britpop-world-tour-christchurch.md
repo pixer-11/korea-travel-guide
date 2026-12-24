@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-robbie-williams-britpop-world-tour-christchurch
-srcHash: 'db4f51a01322'
+srcHash: '5eab9dd62826'
 title: 'Robbie Williams BRITPOP World Tour en Christchurch: fechas, entradas y recinto'
 description: El sábado 28 de noviembre de 2026, Robbie Williams lleva la gira BRITPOP World Tour a Christchurch. Actúa en el One New Zealand Stadium (Te Kaha), el nuevo estadio cubierto del centro de la ciudad.
 quickAnswer: El sábado 28 de noviembre de 2026, Robbie Williams lleva la gira BRITPOP World Tour a Christchurch. Actúa en el One New Zealand Stadium (Te Kaha), el nuevo estadio cubierto del centro de la ciudad. Es el primer concierto de un artista internacional en este estadio. Como queda cerca de la mayoría de los hoteles céntricos de Christchurch, muchos asistentes llegan a pie.
@@ -45,7 +45,7 @@ Las canciones que la mayoría de sus seguidores asocian con él pertenecen a los
 - «Millennium» y «Rock DJ»
 - «Feel» y «She's the One»
 
-El repertorio de Christchurch es decisión del artista, y esta guía no se aventura a pronosticarlo. Robbie se forjó su fama en directo tanto hablando con el público como cantándole, y sus conciertos en estadios se apoyan mucho en ello. La gira determina tanto el telonero como los horarios.
+El repertorio de Christchurch lo decide el artista. Robbie se forjó su fama en directo tanto hablando con el público como cantándole, y sus conciertos en estadios se apoyan mucho en ello. La gira determina tanto el telonero como los horarios.
 
 ## Entradas y dónde consultar las fechas
 
@@ -53,7 +53,7 @@ Los datos esenciales no cambian: Robbie Williams, One New Zealand Stadium, Chris
 
 La reventa es donde más gente sale escaldada. La legislación neozelandesa limita la reventa de entradas para grandes eventos por encima de su precio nominal. A quienes compran a desconocidos en las redes sociales son a los que más a menudo se les niega el acceso en la puerta por llevar un código de barras duplicado. La opción segura es la reventa autorizada a través del vendedor original.
 
-Los precios dependen del vendedor, por lo que esta guía no publica cifras. En la página de venta figura el precio de cada sector.
+El vendedor fijó los precios. En la página de venta figura el precio de cada sector.
 
 ## A pie desde el centro
 

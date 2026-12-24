@@ -16,7 +16,7 @@ eventFactsAsked: true
 tags:
   - kuala lumpur
   - event
-quickAnswer: 'NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) takes place on January 9, 2027 at Unifi Arena, still widely called Axiata Arena, inside the National Sports Complex in Bukit Jalil, Kuala Lumpur. The closest rail stop is Bukit Jalil station on the LRT Sri Petaling Line, a short walk from the arena. Ticket categories and prices sit with the show''s official ticketing platform, so this guide names no figures.'
+quickAnswer: 'NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) takes place on January 9, 2027 at Unifi Arena, still widely called Axiata Arena, inside the National Sports Complex in Bukit Jalil, Kuala Lumpur. The closest rail stop is Bukit Jalil station on the LRT Sri Petaling Line, a short walk from the arena. The show''s official ticketing platform lists ticket categories and prices.'
 faq:
   - q: 'When and where is NCT 127''s NEO CITY: THE REDLINE in Kuala Lumpur?'
     a: It takes place on January 9, 2027 at Unifi Arena, also known as Axiata Arena, in the National Sports Complex at Bukit Jalil, Kuala Lumpur.
@@ -74,7 +74,7 @@ A stored-value Touch 'n Go card works on the LRT and Monorail and saves queuing 
 
 ## Where the tickets live
 
-Seating, ticket categories and prices for the Kuala Lumpur show sit with the promoter's official ticketing platform. That is the only place a figure means anything, which is why none appears here.
+Seating, ticket categories and prices for the Kuala Lumpur show sit with the promoter's official ticketing platform. Only prices listed on that platform are authoritative.
 
 K-pop arena shows in Malaysia usually sell on a seating map. Floor standing or seated pens sit nearest the stage, and the tiers rise around them. Fans generally treat unofficial resale with caution, because a mismatched name or a duplicated QR code means you stay outside on the night.
 

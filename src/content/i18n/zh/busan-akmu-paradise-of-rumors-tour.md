@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: busan-akmu-paradise-of-rumors-tour
-srcHash: '64c9f0e0aa41'
+srcHash: 'e42b63a54f46'
 title: 乐童音乐家（AKMU）Paradise of Rumors巡演釜山站：日期、门票与场馆
 description: 乐童音乐家（AKMU）Paradise of Rumors巡演釜山站的日程为2026年12月19日至20日，场馆是位于海云台区的大型会展中心BEXCO。
 quickAnswer: 乐童音乐家（AKMU）Paradise of Rumors巡演釜山站的日程为2026年12月19日至20日，场馆是海云台区的大型会展中心BEXCO。离场馆最近的地铁站是釜山地铁2号线森特姆城站（Centum City）。海云台海水浴场和广安里都只有几站路，开演前后的空闲时间可以去转转。
@@ -24,7 +24,7 @@ faq:
 
 乐童音乐家由李灿赫和李秀贤兄妹组成。2013年，两人夺得SBS选秀节目《K-pop Star 2》冠军，从此被全国观众熟知。词曲和制作由李灿赫负责，大部分旋律则由李秀贤轻盈清亮的嗓音唱出。两人的和声浑然天成，旁人很难模仿。
 
-大家专程去看，图的就是这份默契。他们的作品既有出道时期轻快的《200%》和《Give Love》，也有节奏舒缓、诉说心碎的《How can I love the heartbreak, you're the one I love》，还有与IU合唱的《NAKKA》以及2023年的单曲《Love Lee》。本文没有列出歌单，上面这些歌只是带大家了解他们的代表作，并不代表现场一定会唱。
+大家专程去看，图的就是这份默契。他们的作品既有出道时期轻快的《200%》和《Give Love》，也有节奏舒缓、诉说心碎的《How can I love the heartbreak, you're the one I love》，还有与IU合唱的《NAKKA》以及2023年的单曲《Love Lee》。
 
 ## BEXCO是个什么样的场馆
 

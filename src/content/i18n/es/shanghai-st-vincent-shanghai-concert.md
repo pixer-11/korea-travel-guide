@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-st-vincent-shanghai-concert
-srcHash: 'e48a07c21f2f'
+srcHash: '5f43dd01c1c4'
 title: 'St. Vincent en Shanghái: fecha, entradas y recinto del concierto (Shanghái)'
 description: St. Vincent actúa en Echoland, en Shanghái, el miércoles 20 de enero de 2027. Chen Jingfei (Jingfei) es la invitada especial.
 quickAnswer: St. Vincent actúa en Echoland, en Shanghái, el miércoles 20 de enero de 2027. Chen Jingfei (Jingfei) es la invitada especial. La página oficial de la gira de St. Vincent, en ilovestvincent.com, publica las entradas y el calendario de conciertos.
@@ -28,13 +28,13 @@ La guitarra lleva la voz cantante. Clark toca ella misma las partes solistas, a 
 
 ## Las entradas y dónde encontrarlas
 
-La fuente oficial es la página de la gira en ilovestvincent.com. Allí aparece la fecha de Shanghái junto al resto del recorrido, con el enlace de venta para Echoland. Esta guía no incluye precios, porque no se ha publicado ninguno de forma que merezca la pena reproducir; las cifras vigentes figuran en el enlace de venta.
+La fuente oficial es la página de la gira en ilovestvincent.com. Allí aparece la fecha de Shanghái junto al resto del recorrido, con el enlace de venta para Echoland. Los precios vigentes figuran en el enlace de venta.
 
 Algunos detalles marcan la noche:
 
 - **Telonera:** la invitada especial anunciada es Chen Jingfei (Jingfei).
 - **Día:** al ser miércoles, la mayor parte del público llega directamente del trabajo.
-- **Horarios:** la apertura de puertas y la salida al escenario se indican en la ficha de venta, no en esta guía.
+- **Horarios:** la apertura de puertas y la salida al escenario se indican en la ficha de venta.
 
 ## Cómo es el acceso a Echoland
 

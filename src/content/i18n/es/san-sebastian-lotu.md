@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-lotu
-srcHash: 'f4cb7e01c611'
+srcHash: '2b61a4fc6d6d'
 title: 'Lotu: guía de viaje de San Sebastián'
 description: El equipo de Mugaritz ha abierto en San Sebastián un nuevo restaurante, Lotu, ubicado en el recién inaugurado Hotel Palacio Bellas Artes.
 quickAnswer: El equipo de Mugaritz ha abierto en San Sebastián un nuevo restaurante, Lotu, ubicado en el recién inaugurado Hotel Palacio Bellas Artes. Merece la pena por sus menús de temporada, por una comida pausada al estilo de una casa de campo y por las sesiones de DJ en la terraza. Al tratarse de una apertura reciente, conviene consultar el horario vigente y reservar antes de ir.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de cocina ofrece Lotu?
     a: Menús de temporada servidos con calma, al ritmo de una comida de campo. Como la carta cambia según la estación, es mejor preguntar por la oferta del momento al reservar que fiarse de publicaciones antiguas en internet.
   - q: ¿Cuál es el horario de Lotu?
-    a: El horario no está confirmado en esta guía, y los restaurantes recién abiertos suelen ajustarlo durante los primeros meses. Antes de ir, consúltelo con el propio restaurante o con el Hotel Palacio Bellas Artes, incluidas las fechas de las sesiones de DJ en la terraza.
+    a: Los restaurantes recién abiertos suelen ajustar el horario durante los primeros meses. Antes de ir, consúltelo con el propio restaurante o con el Hotel Palacio Bellas Artes, incluidas las fechas de las sesiones de DJ en la terraza.
   - q: ¿Qué se puede hacer en los alrededores?
     a: La comida puede completarse con un paseo por la bahía de La Concha y el monte Urgull, o bien con una ronda posterior por los bares de pintxos de la Parte Vieja.
 ---
@@ -44,7 +44,7 @@ Algunas costumbres donostiarras le serán útiles:
 - **Adáptese al horario español.** Aquí se suele empezar a comer hacia las 2pm, y rara vez se cena antes de las 9pm. Si reserva temprano, probablemente encuentre el comedor medio vacío.
 - **Sea moderado con la propina.** En España, el servicio ya va incluido en el precio de la comida. Lo habitual es redondear la cuenta o dejar algo más si le han atendido bien; nadie espera propinas en forma de porcentaje elevado.
 - **Aprenda unas palabras en euskera.** En Gipuzkoa se agradece oír *kaixo* (hola) y *eskerrik asko* (gracias), aunque el personal le atenderá en castellano o en inglés.
-- **Pregunte por la terraza.** Las sesiones de DJ siguen su propio calendario, que no figura en esta guía. Si la música es el motivo de su visita, confirme la fecha al reservar.
+- **Pregunte por la terraza.** Las sesiones de DJ siguen su propio calendario. Si la música es el motivo de su visita, confirme la fecha al reservar.
 
 ## Antes y después
 

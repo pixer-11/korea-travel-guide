@@ -76,7 +76,7 @@ Fan chants and banner moments are often organised by Thai fan accounts on X. Fol
 
 ## Where tickets and schedule details live
 
-Ticket links, seating plans and door times sit on the tour organiser's official channels and on Park Jinyoung's agency social accounts. Prices by zone and any age or entry rules are posted there too, not quoted here.
+Ticket links, seating plans and door times sit on the tour organiser's official channels and on Park Jinyoung's agency social accounts. Prices by zone and any age or entry rules are posted there too.
 
 Fans buying tickets from overseas often run into sales that require a Thai phone number or local payment. Resale through unofficial sellers is common around Bangkok K-pop shows, and so are fake tickets. Most attendees stick to the official vendor named on the organiser's posts.
 

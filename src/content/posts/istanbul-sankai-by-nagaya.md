@@ -23,9 +23,9 @@ faq:
   - q: Do I need a reservation?
     a: Yes, as a small counter-style omakase concept, seatings are limited, so book ahead through the Bebek Hotel rather than walking in.
   - q: How much does it cost?
-    a: Pricing hasn't been confirmed publicly at this stage; contact the hotel directly for current omakase pricing before you plan your visit.
+    a: Contact the hotel directly for current omakase pricing before you plan your visit.
   - q: What are the opening hours?
-    a: Hours aren't verified here. Check directly with the Bebek Hotel by The Stay for current service times before heading over.
+    a: Check directly with the Bebek Hotel by The Stay for current service times before heading over.
   - q: How do I get to Bebek from central Istanbul?
     a: Taxi or ride-hail is easiest, taking roughly 30–40 minutes from Beyoğlu or the historic peninsula depending on traffic; Bosphorus-side buses along Cevdet Paşa Caddesi also serve the area, though there's no direct ferry pier at Bebek itself.
   - q: What else is worth doing nearby?

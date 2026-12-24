@@ -33,18 +33,18 @@ place:
 tags:
   - "borjomi"
   - "park"
-quickAnswer: "borjomi-park is a small, consistently well-rated inn at 5 Ketevan Tsamebuli St in Borjomi, Georgia. It suits travellers who want a quiet base for the town's mineral-water park, the sulphur pools up the gorge and Borjomi-Kharagauli National Park. Opening and check-in times aren't published here, so confirm them with the host before you travel."
+quickAnswer: borjomi-park is a small, consistently well-rated inn at 5 Ketevan Tsamebuli St in Borjomi, Georgia. It suits travellers who want a quiet base for the town's mineral-water park, the sulphur pools up the gorge and Borjomi-Kharagauli National Park. Confirm opening and check-in times with the host before you travel.
 faq:
-  - q: "Is borjomi-park the same as Borjomi Central Park?"
-    a: "No. borjomi-park is listed as an inn at 5 Ketevan Tsamebuli St. Borjomi Central Park, also called the Mineral Water Park, is the town's spring and gorge park. Check the map distance between the two before you arrive."
-  - q: "How do I get to Borjomi from Tbilisi?"
-    a: "Most people take a marshrutka from Didube bus station, which takes around 2.5–3 hours. There's also a slower train, or you can hire a taxi or driver for the roughly 160 km trip. From western Georgia, change at Khashuri."
-  - q: "How long should I stay in Borjomi?"
-    a: "Two nights works well. That gives you half a day for the Mineral Water Park and the walk to the sulphur pools, plus a day for the national park, Likani or the Kukushka train to Bakuriani."
-  - q: "What should I bring for the sulphur pools?"
-    a: "Bring swimwear, a towel, a change of clothes and an empty bottle for spring water on the way. The pools are about 3 km up the park path, and their hours vary by season, so check locally first."
-  - q: "What time can I check in?"
-    a: "Check-in times aren't published here. Message the host through your booking platform with your arrival time, especially if you're coming by marshrutka, since there may be no 24-hour desk."
+  - q: Is borjomi-park the same as Borjomi Central Park?
+    a: No. borjomi-park is listed as an inn at 5 Ketevan Tsamebuli St. Borjomi Central Park, also called the Mineral Water Park, is the town's spring and gorge park. Check the map distance between the two before you arrive.
+  - q: How do I get to Borjomi from Tbilisi?
+    a: Most people take a marshrutka from Didube bus station, which takes around 2.5–3 hours. There's also a slower train, or you can hire a taxi or driver for the roughly 160 km trip. From western Georgia, change at Khashuri.
+  - q: How long should I stay in Borjomi?
+    a: Two nights works well. That gives you half a day for the Mineral Water Park and the walk to the sulphur pools, plus a day for the national park, Likani or the Kukushka train to Bakuriani.
+  - q: What should I bring for the sulphur pools?
+    a: Bring swimwear, a towel, a change of clothes and an empty bottle for spring water on the way. The pools are about 3 km up the park path, and their hours vary by season, so check locally first.
+  - q: What time can I check in?
+    a: Ask the host what time you can check in. Message the host through your booking platform with your arrival time, especially if you're coming by marshrutka, since there may be no 24-hour desk.
 aiGenerated: true
 draft: false
 ---
@@ -53,7 +53,7 @@ draft: false
 
 Start with what the name means. Google lists borjomi-park as an inn, not as the town's famous mineral-water park, and its address is 5 Ketevan Tsamebuli St. Searches for "Borjomi park" mix the two up all the time. Make sure you know which one you're looking for.
 
-It's a small place with a modest number of reviews, and guests rate it consistently well. That makes it a quieter find than the bigger hotels along the river. We can't vouch for the rooms, breakfast or facilities, so check the current listing for those. What we can describe is the town you'll wake up in.
+It's a small place with a modest number of reviews, and guests rate it consistently well. That makes it a quieter find than the bigger hotels along the river. Check the current listing for details of the rooms, breakfast and facilities.
 
 ## Borjomi from the doorstep
 

@@ -25,7 +25,7 @@ gallery: []
 tags:
   - los angeles
   - event
-quickAnswer: Frieze Los Angeles 2027 is the eighth edition of the contemporary art fair, and its venue is Santa Monica Airport in Santa Monica, with dates of Thursday, February 25 to Sunday, February 28, 2027. Frieze, the organiser, publishes tickets, the gallery list and the talks programme on its official site, and no price is given here.
+quickAnswer: Frieze Los Angeles 2027 is the eighth edition of the contemporary art fair, and its venue is Santa Monica Airport in Santa Monica, with dates of Thursday, February 25 to Sunday, February 28, 2027. Frieze, the organiser, publishes tickets, the gallery list and the talks programme on its official site.
 faq:
   - q: When and where is Frieze Los Angeles 2027?
     a: The dates are Thursday, February 25 to Sunday, February 28, 2027, and the venue is Santa Monica Airport in Santa Monica. It is the fair's eighth Los Angeles edition.
@@ -49,7 +49,7 @@ The setting is unusual for an art fair. You arrive at a small general-aviation a
 
 ## Tickets and the shape of the week
 
-Frieze publishes ticket types, the participating galleries and the talks schedule on its official site. Treat that page as the source for this edition. Prices are not printed here.
+Frieze publishes ticket types, the participating galleries and the talks schedule on its official site. Treat that page as the source for this edition.
 
 Frieze fairs usually open with an invitation-only preview for collectors and VIP guests. The public days follow. Visitors who come mainly to look, rather than to buy, tend to choose the weekend. Those who want quieter aisles and more time for conversation at the booths often go for the first public day.
 

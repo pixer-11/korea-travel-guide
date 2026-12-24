@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-premier-padel-tour-finals
-srcHash: 'a417f7efcf11'
+srcHash: 'bc0c52920534'
 title: 'Finales del Premier Padel Tour: fechas, entradas y sede (Barcelona)'
 description: Las fechas de las Finales del Premier Padel Tour de 2026 son del 10 al 13 de diciembre de 2026. La sede es el Palau Sant Jordi, en Montjuïc (Barcelona), donde las ocho mejores parejas del ranking mundial se disputan el último título de la temporada.
 quickAnswer: Las fechas de las Finales del Premier Padel Tour de 2026 son del 10 al 13 de diciembre de 2026. La sede es el Palau Sant Jordi, en Montjuïc (Barcelona), y allí las ocho mejores parejas del ranking mundial se disputan el último título de la temporada. Premier Padel, el organizador, publica en su web oficial las entradas y los detalles de cada sesión. La mayoría de los aficionados llega en metro hasta Espanya (L1/L3) y sube la colina por las escaleras mecánicas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Quién juega las Finales?
     a: Solo se clasifican las ocho mejores parejas del ranking mundial, de modo que todos los partidos enfrentan a parejas de lo más alto de la clasificación de la temporada.
   - q: ¿Dónde se consiguen las entradas?
-    a: Premier Padel, el organizador, publica en su web oficial el calendario de sesiones y los enlaces de venta. Los precios figuran allí; esta guía no los incluye.
+    a: Premier Padel, el organizador, publica en su web oficial el calendario de sesiones y los enlaces de venta. Allí figuran también los precios.
   - q: ¿Qué se puede hacer en los alrededores?
     a: En Montjuïc se encuentran el MNAC, la Fundació Joan Miró, el Poble Espanyol y la Fuente Mágica. Para cenar después de una sesión, colina abajo quedan a un paso los bares de pintxos de la calle Blai (Carrer de Blai), en el Poble-sec, y los bares de tapas de Sant Antoni.
 ---
@@ -34,7 +34,7 @@ Ante la entrada, en la explanada, se alza *Utsurohi*, la obra de Aiko Miyawaki: 
 
 ## Entradas y venta por sesiones
 
-Premier Padel, el organizador, publica en su web oficial las fechas, el calendario de sesiones y los enlaces de venta de entradas. También es allí donde figuran los precios, ya que esta guía no los incluye.
+Premier Padel, el organizador, publica en su web oficial las fechas, el calendario de sesiones y los enlaces de venta de entradas. Los precios también figuran en la web oficial.
 
 En el Palau Sant Jordi lo habitual es vender las entradas por sesión, y no como un abono para los cuatro días. Los aficionados suelen planteárselo así:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-le-grand-cafe
-srcHash: '1304402111bf'
+srcHash: 'ad9129521ef9'
 title: 'Le Grand Café: guía de viaje de París'
 description: Le Grand Café se encuentra dentro del recién renovado Grand Palais, cerca del Louvre, y hoy por hoy es una de las mesas más difíciles de conseguir en París sin reservar con antelación.
 quickAnswer: Le Grand Café se encuentra dentro del recién renovado Grand Palais, cerca del Louvre, y hoy por hoy es una de las mesas más difíciles de conseguir en París sin reservar con antelación. Lo dirige Paris Society, el grupo detrás de Loulou, Girafe y Perruche, y combina un comedor pensado para ver y dejarse ver con un bar de cócteles ideal para alargar la noche. Conviene reservar con tiempo, vestir elegante y confirmar el horario directamente, ya que un local tan nuevo puede cambiar de esquema con facilidad.
@@ -32,7 +32,7 @@ Es de esperar un público elegante y preparado para la cámara. Este es un lugar
 
 El bar de cócteles atrae a un público propio, distinto del que acude a cenar, y gira en torno a bebidas creativas que cambian según la temporada, más que a una carta fija de clásicos. Funciona muy bien como parada independiente si solo se busca tomar algo y echar un vistazo a la sala sin comprometerse a una comida completa.
 
-Al tratarse de un local nuevo, el horario exacto, la política de asientos y los detalles de la carta no estaban confirmados en el momento de escribir esta guía. Conviene consultar el canal de reservas propio de Le Grand Café o el sitio web de Paris Society antes de ir, y reconfirmar el mismo día si es posible, ya que los locales recién inaugurados suelen ajustar sus horarios durante los primeros meses.
+Le Grand Café acaba de abrir. Conviene consultar el horario, las condiciones de asignación de mesas y la carta en el canal de reservas del restaurante o en la web de Paris Society antes de ir y volver a comprobarlos el mismo día si es posible, ya que los locales recién inaugurados suelen ajustar sus horarios durante los primeros meses.
 
 ## Cómo reservar mesa sin complicaciones
 

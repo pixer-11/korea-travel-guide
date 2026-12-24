@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-gutalax-tbilisi
-srcHash: '88a87173a96a'
+srcHash: 'e8e39ce1e0f3'
 title: 'Gutalax en Tiflis: fechas, entradas y sala (Tiflis)'
 description: 'La fecha del concierto de Gutalax en Tiflis es el 12 de diciembre de 2026: la banda checa de grindcore toca en Junkyard Club, en Tiflis (Georgia).'
 quickAnswer: 'La fecha del concierto de Gutalax en Tiflis (Tbilisi) es el 12 de diciembre de 2026: la banda checa de grindcore toca en Junkyard Club, en la capital de Georgia. Los enlaces de venta de entradas y la hora de apertura de puertas corresponden al promotor y a la sala. El público habitual de Gutalax acude con monos blancos, escobillas de váter y objetos hinchables, de modo que el pogo resulta en parte concierto y en parte fiesta de disfraces.'
@@ -33,7 +33,7 @@ Lo que suele verse en un concierto típico:
 - **Atrezo:** escobillas, rollos de papel e hinchables de piscina
 - **Movimiento:** un pogo que ocupa casi toda la pista, con zonas más tranquilas al fondo y en los laterales
 
-El cartel, la hora de apertura de puertas y los horarios de las actuaciones los fija el promotor; esta guía no indica ninguno de ellos.
+El cartel, la hora de apertura de puertas y los horarios de las actuaciones los fijaba el promotor.
 
 ## Cómo moverse entre el público de Gutalax
 

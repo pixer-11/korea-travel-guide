@@ -59,7 +59,7 @@ It sits on the left bank of the Mtkvari, north of the old town, in the Chughuret
 
 Kickoff time, the opponent and ticket sales for the final matchday all come from Dinamo Tbilisi and the league. Domestic league tickets are usually sold by section, and the side stands are the easiest choice for neutral visitors. Georgian league crowds are normally much smaller than this stadium's capacity. A title-deciding home game is the exception that brings out the city.
 
-Most seats are uncovered, and the rows are high and open to the wind. Early December evenings in Tbilisi often drop close to freezing, so locals come in heavy coats, hats and gloves. Prices are not covered here. The club's ticket page and the box office show the current ones.
+Most seats are uncovered, and the rows are high and open to the wind. Early December evenings in Tbilisi often drop close to freezing, so locals come in heavy coats, hats and gloves. The club publishes ticket prices on its ticket page and at the box office.
 
 ## In the stands with the Dinamo crowd
 

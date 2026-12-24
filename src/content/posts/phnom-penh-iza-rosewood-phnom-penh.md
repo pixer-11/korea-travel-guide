@@ -17,7 +17,7 @@ faq:
   - q: What kind of food does Iza serve?
     a: Japanese fine dining built around a chef known for genuine command of Japanese technique, positioning it as an upscale option rather than a casual sushi or ramen spot.
   - q: Is Iza expensive?
-    a: It sits at the upscale end of Phnom Penh dining as a hotel fine-dining restaurant, though exact pricing isn't listed here; ask the hotel for current menu and pricing details when booking.
+    a: As a hotel fine-dining restaurant, it sits at the upscale end of Phnom Penh dining. Ask the hotel for the current menu and prices when booking.
   - q: How do I get there without a car?
     a: Tuk-tuk or a ride-hailing app is easiest; give the driver 'Rosewood Phnom Penh' rather than the tower's own name, since that's what most drivers and building security recognize.
 aiGenerated: true
@@ -54,7 +54,7 @@ Treat this like any hotel fine-dining room: reservations are the norm, not an af
 
 - Call or email Rosewood Phnom Penh directly to book
 - Ask about dress code, since hotel fine dining in the tower skews smart-casual to formal
-- Confirm current opening days and seating times before you go; hotel restaurant schedules change with season and staffing, and none are listed here to avoid passing along stale information
+- Confirm current opening days and seating times before you go, as hotel restaurant schedules change with the season and staffing levels
 - If you have dietary restrictions, mention them at booking rather than at the table, standard practice for tasting-format Japanese menus
 
 ## Getting to Vattanac Capital Tower

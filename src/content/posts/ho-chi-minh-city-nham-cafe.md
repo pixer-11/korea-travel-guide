@@ -52,7 +52,7 @@ Thao Dien used to be part of District 2 and now belongs to Thu Duc City. It's a 
 
 From District 1, a Grab car or motorbike crosses the river in one short ride. Traffic on the bridges decides how short. You can also take Metro Line 1, which runs from Ben Thanh to Suoi Tien and stops at Thao Dien and An Phu stations on the Hanoi Highway. From either station it's a quick Grab ride into the side streets.
 
-This guide doesn't list a street address, so check the pin on a map app before you set off. Thao Dien's alleys are easy to confuse.
+Check the pin on a map app before you set off. Thao Dien's alleys are easy to confuse.
 
 ## When to go to a café that never closes
 

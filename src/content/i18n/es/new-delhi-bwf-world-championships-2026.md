@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-bwf-world-championships-2026
-srcHash: '491f034afca4'
+srcHash: 'f7fd05ee0913'
 title: 'Campeonato Mundial de Bádminton BWF 2026: lo que hay que saber (Nueva Delhi)'
 description: El Campeonato Mundial de Bádminton BWF 2026 estaba previsto del 17 al 23 de agosto de 2026 en el Indira Gandhi Arena de Nueva Delhi, la primera vez que India sería sede del torneo en 17 años.
 quickAnswer: El Campeonato Mundial de Bádminton BWF 2026 estaba previsto del 17 al 23 de agosto de 2026 en el Indira Gandhi Arena de Nueva Delhi, la primera vez que India sería sede del torneo en 17 años. Entre los jugadores anunciados figuraban Shi Yu Qi, An Se-young, Lakshya Sen y PV Sindhu. Las sesiones de las finales suelen atraer al público más numeroso durante el fin de semana de clausura.
@@ -12,8 +12,8 @@ faq:
     a: La línea de metro Airport Express conecta el aeropuerto IGI con la estación de tren de Nueva Delhi (New Delhi Railway Station) en unos 20 minutos. Desde allí, la red del Metro de Delhi da acceso al centro de la ciudad, donde se encuentra el estadio.
   - q: ¿Quiénes son las estrellas a seguir?
     a: Entre los jugadores anunciados figuraban el chino Shi Yu Qi, la surcoreana An Se-young y los indios Lakshya Sen y PV Sindhu, además de otros jugadores internacionales de primer nivel.
-  - q: ¿Cómo se vendieron las entradas y cuánto costaban?
-    a: En el momento de redactar esta guía no se habían anunciado ni el precio oficial de las entradas ni las fechas de venta. La página oficial del campeonato de la BWF era la fuente de esta información, y los canales de venta oficiales eran la única vía autorizada.
+  - q: ¿Dónde se vendieron las entradas?
+    a: En BookMyShow, la plataforma oficial de venta del campeonato, desde el 22 de junio de 2026.
   - q: ¿Es agosto una buena época para visitar Delhi en general?
     a: 'Agosto es temporada de monzón en Delhi: calurosa, húmeda y propensa a fuertes chubascos. Es temporada baja para el turismo en general, lo que puede traducirse en mejores tarifas de hotel al margen de la demanda generada por el torneo.'
 ---

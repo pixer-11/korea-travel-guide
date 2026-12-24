@@ -22,7 +22,7 @@ gallery: []
 tags:
   - lorne
   - event
-quickAnswer: The Lorne Pier to Pub / Mountain to Surf running events take place in Lorne, Victoria, on the Great Ocean Road, with the Powercor Lorne Mountain to Surf 8km fun run held on Friday 8 January 2027. It starts in the Lorne township and finishes at the Lorne Surf Life Saving Club on the foreshore. Entries and course details sit with the organiser's official channels; no ticket price is listed here.
+quickAnswer: The Lorne Pier to Pub / Mountain to Surf running events take place in Lorne, Victoria, on the Great Ocean Road, with the Powercor Lorne Mountain to Surf 8km fun run held on Friday 8 January 2027. It starts in the Lorne township and finishes at the Lorne Surf Life Saving Club on the foreshore. The organiser publishes entry and course details through its official channels.
 faq:
   - q: When is the Lorne Mountain to Surf in 2027?
     a: The Powercor Lorne Mountain to Surf 8km fun run takes place on Friday 8 January 2027 in Lorne, Victoria.

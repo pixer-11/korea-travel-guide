@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-urban-paradise
-srcHash: '81bb2a0861fd'
+srcHash: '331267f3c19a'
 title: 'URBAN PARADISE: Guía de viaje de Taipéi'
 description: URBAN PARADISE es un buffet boutique ubicado dentro del centro comercial Breeze Song Gao, en el distrito Xinyi de Taipéi.
 quickAnswer: 'URBAN PARADISE es un buffet boutique ubicado dentro del centro comercial Breeze Song Gao, en el distrito Xinyi de Taipéi. Abrió en 2025 con una idea muy clara: reinventar el concepto de "gastropub-buffet" como un oasis urbano, con vegetación exuberante, barras de estilo bar y estaciones de comida abiertas en lugar de las clásicas bandejas de vapor. Queda a poca distancia a pie de la estación Taipei City Hall (Línea Azul/Línea Bamboo), por lo que es fácil sumarlo a un día de compras en Xinyi o de visita al Taipei 101. Al tratarse de un lugar nuevo y muy popular, conviene reservar con antelación y confirmar directamente con Breeze los horarios vigentes y la política de reservas antes de ir.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Necesito reservar?
     a: Sí, se recomienda encarecidamente. Al ser un buffet boutique de reciente apertura y muy popular, los turnos se llenan rápido, sobre todo por las noches y los fines de semana, así que conviene reservar con anticipación a través de los canales oficiales de Breeze.
   - q: ¿Cuánto cuesta?
-    a: Aquí no se publica un precio exacto, pero los buffets boutique dentro de los centros comerciales de Xinyi suelen situarse en la franja más alta de precios de Taipéi. Antes de ir, conviene consultar las tarifas vigentes directamente con Breeze Song Gao.
+    a: Los buffets boutique de los centros comerciales de Xinyi suelen situarse en la franja más alta de precios de Taipéi. Antes de ir, conviene consultar las tarifas vigentes directamente con Breeze Song Gao.
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
     a: Los almuerzos entre semana o el primer turno tras la apertura suelen ser los momentos más tranquilos, ya que el flujo de gente en los centros comerciales de Xinyi va en aumento desde media tarde hasta la noche, especialmente los fines de semana.
   - q: ¿Qué más puedo hacer cerca?

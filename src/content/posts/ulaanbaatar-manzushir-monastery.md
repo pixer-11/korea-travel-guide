@@ -64,7 +64,7 @@ Most people come on a day trip from Ulaanbaatar:
 - **By public transport:** buses and minibuses run from Ulaanbaatar to Zuunmod. A local taxi covers the last few kilometres.
 - **On foot:** experienced hikers cross Bogd Khan Uul from the city side, starting near Zaisan. It takes a full day, so go with a guide or a GPS track, because the forest trails are poorly marked.
 
-Admission is paid at the gate, and the current price is posted there. No hours are confirmed here, so check before you go, especially outside summer. Allow 2–3 hours. June to September gives you green forest and dry paths. Winter visits are possible, but cold and icy.
+Admission is paid at the gate, and the current price is posted there. Check opening hours before you go, especially outside summer. Allow 2–3 hours. June to September gives you green forest and dry paths. Winter visits are possible, but cold and icy.
 
 ## Walking the site the Mongolian way
 

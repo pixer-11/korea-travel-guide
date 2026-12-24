@@ -32,7 +32,7 @@ faq:
   - q: Where is the championship played?
     a: The previous edition was staged at the Biltmore Hotel Tbilisi on Rustaveli Avenue, the glass tower built behind the former Institute of Marx-Engels-Lenin facade. The Georgian Chess Federation runs the event and handles venue arrangements.
   - q: How do I get tickets or spectator access?
-    a: Spectator access and any ticketing are handled by the Georgian Chess Federation, the national body that organises the championships. This guide does not list a price.
+    a: Spectator access and any ticketing are handled by the Georgian Chess Federation, the national body that organises the championships.
   - q: What is the nearest metro station to the Biltmore Hotel?
     a: Rustaveli station on Line 1 is a few minutes' walk away. Liberty Square station, also on Line 1, is at the other end of Rustaveli Avenue and makes for a longer walk past the Parliament building and the Opera.
   - q: What else is near the venue between rounds?

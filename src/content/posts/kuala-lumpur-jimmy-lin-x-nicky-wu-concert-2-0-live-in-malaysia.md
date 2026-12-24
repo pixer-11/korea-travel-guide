@@ -25,7 +25,7 @@ gallery: []
 tags:
   - kuala lumpur
   - event
-quickAnswer: Jimmy Lin x Nicky Wu Concert 2.0 Live in Malaysia takes place on December 19, 2026 at the Arena of Stars, Resorts World Genting, in Genting Highlands, about an hour's drive from Kuala Lumpur. Tickets, seating plans and prices are handled by the concert organiser and its ticketing partner, and this guide prints no figures. Most fans coming from KL go up the mountain by express bus or the Awana SkyWay cable car and stay the night on the hilltop.
+quickAnswer: Jimmy Lin x Nicky Wu Concert 2.0 Live in Malaysia takes place on December 19, 2026 at the Arena of Stars, Resorts World Genting, in Genting Highlands, about an hour's drive from Kuala Lumpur. The concert organiser and its ticketing partner handled tickets, seating plans and prices. Most fans coming from KL go up the mountain by express bus or the Awana SkyWay cable car and stay the night on the hilltop.
 faq:
   - q: When and where is the Jimmy Lin x Nicky Wu Concert 2.0 in Malaysia?
     a: It takes place on December 19, 2026, at the Arena of Stars, Resorts World Genting, on the summit of Genting Highlands. That is about an hour's drive northeast of Kuala Lumpur.

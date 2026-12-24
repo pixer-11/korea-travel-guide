@@ -73,7 +73,7 @@ After a sold-out show, the crowd leaving matters more than the crowd arriving. P
 
 December falls in Malaysia's wet season. Heavy evening downpours are common in Kuala Lumpur. Fans in floor sections usually carry a light poncho, because the field has no cover. Big stadiums often ban umbrellas inside the bowl.
 
-The organiser and its ticketing partner publish the show times, seat maps and entry rules on their official channels. That is where to find the official version of anything this page doesn't cover.
+The organiser and its ticketing partner publish the show times, seat maps and entry rules on their official channels.
 
 As for hotels, visitors usually stay either right by the stadium or along the train line:
 

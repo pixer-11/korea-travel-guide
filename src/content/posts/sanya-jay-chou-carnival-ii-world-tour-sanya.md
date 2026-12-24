@@ -67,7 +67,7 @@ Tickets for big mainland concerts are usually sold through the organiser's autho
 
 Large concerts in mainland China generally use real-name ticketing. Each ticket is tied to the buyer's identity document, and staff match the two at the gate. International visitors usually buy with their passport details and bring that same passport on the night. A photo or photocopy of it is not enough.
 
-Prices vary by seating section. This guide does not quote figures.
+Prices vary by seating section.
 
 ## Getting to Sanya and getting around
 

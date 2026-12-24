@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline
-srcHash: '0bfa6904abcb'
+srcHash: 'f7b1c92b7338'
 title: 'NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline): fechas, entradas y recinto (Kuala Lumpur)'
 description: 'La fecha de NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) es el 9 de enero de 2027. El escenario es el Unifi Arena, que muchos siguen llamando Axiata Arena, dentro del Complejo Deportivo Nacional (National Sports Complex) de Bukit Jalil, en Kuala Lumpur.'
-quickAnswer: 'La fecha de NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) es el 9 de enero de 2027. El escenario es el Unifi Arena, todavía conocido por muchos como Axiata Arena, situado dentro del Complejo Deportivo Nacional (National Sports Complex) de Bukit Jalil, en Kuala Lumpur. La parada de tren más próxima es la estación Bukit Jalil, de la línea LRT Sri Petaling, a poca distancia a pie del pabellón. Las categorías y los precios de las entradas corresponden a la plataforma oficial de venta del espectáculo, por lo que esta guía no recoge ninguna cifra.'
+quickAnswer: 'La fecha de NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) es el 9 de enero de 2027. El escenario es el Unifi Arena, todavía conocido por muchos como Axiata Arena, situado dentro del Complejo Deportivo Nacional (National Sports Complex) de Bukit Jalil, en Kuala Lumpur. La parada de tren más próxima es la estación Bukit Jalil, de la línea LRT Sri Petaling, a poca distancia a pie del pabellón. Las categorías y los precios de las entradas figuran en la plataforma oficial de venta del espectáculo.'
 faq:
   - q: '¿Cuándo y dónde es NEO CITY: THE REDLINE de NCT 127 en Kuala Lumpur?'
     a: La fecha es el 9 de enero de 2027, en el Unifi Arena, también conocido como Axiata Arena, dentro del Complejo Deportivo Nacional de Bukit Jalil, en Kuala Lumpur.
@@ -44,7 +44,7 @@ Con una tarjeta recargable Touch 'n Go se puede viajar en el LRT y en el monorra
 
 ## Dónde se venden las entradas
 
-La distribución de asientos, las categorías y los precios del concierto de Kuala Lumpur corresponden a la plataforma oficial de venta del promotor. Solo allí tiene sentido cualquier cifra, y por eso esta guía no incluye ninguna.
+La distribución de asientos, las categorías y los precios del concierto de Kuala Lumpur corresponden a la plataforma oficial de venta del promotor. Solo los precios publicados en esa plataforma sirven de referencia.
 
 En Malasia, los conciertos de K-pop en pabellones suelen venderse sobre un plano de asientos. Las zonas de pista, de pie o con asiento, quedan más cerca del escenario, y las gradas se elevan a su alrededor. Los fans suelen desconfiar de la reventa no oficial: basta un nombre que no coincida o un código QR duplicado para quedarse fuera esa noche.
 

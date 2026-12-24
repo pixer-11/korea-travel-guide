@@ -53,7 +53,7 @@ That range is unusual. Most omakase spots pick one mode and stay there.
 
 Progressive omakase built around ingredients, rather than a fixed script of nigiri, means the kitchen is reacting to what's arrived that day, seasonal fish, produce, whatever's peaking. The kaiseki influence suggests a paced procession of small, distinct courses rather than a rapid-fire sushi-only set.
 
-Because Hachi hasn't published a locked menu for this new chapter, don't go in expecting a specific dish list. Go in expecting the format to be dictated by the season and the chef's read on what's best that week, which is really the point of omakase in the first place.
+Don't go in expecting a fixed selection of dishes. Go in expecting the format to be dictated by the season and the chef's read on what's best that week, which is really the point of omakase in the first place.
 
 ## Getting there and what to check first
 

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: istanbul-jethro-tull
-srcHash: 'f32ce89f65c9'
+srcHash: 'b52a53bce989'
 title: '제스로 툴 이스탄불 공연: 일정, 티켓, 공연장 정리'
 description: 제스로 툴(Jethro Tull)의 이스탄불 공연 일정은 2026년 11월 14일이었습니다. 장소는 베식타시(Beşiktaş) 조를루 센터 안의 공연예술센터인 조를루 PSM(Zorlu PSM) 투르크셀 스테이지였습니다.
 quickAnswer: 제스로 툴(Jethro Tull)의 이스탄불 공연 일정은 2026년 11월 14일이었습니다. 무대는 베식타시(Beşiktaş)에 있는 조를루 센터(Zorlu Center)의 공연예술센터, 조를루 PSM(Zorlu PSM)의 투르크셀 스테이지(Turkcell Stage)였습니다. 티켓은 조를루 PSM 공식 웹사이트와 현장 매표소에서 판매했습니다. 공연장은 지하철 M2호선 가이레테페(Gayrettepe)역과 진지를리쿠유(Zincirlikuyu) 메트로뷔스 환승 거점에서 걸어서 금방 닿는 거리에 있습니다.
@@ -28,7 +28,7 @@ faq:
 - 원래 앨범 한 장을 통째로 채우는 한 곡이었던 《식 애즈 어 브릭(Thick as a Brick)》(1972)의 여러 대목
 - 〈리빙 인 더 패스트(Living in the Past)〉와 〈부레(Bourrée)〉
 
-이스탄불 공연 일정은 2026년 11월 14일이었습니다. 이번 공연의 세트리스트와 투어 멤버는 이 가이드에서 따로 소개하지 않습니다.
+이스탄불 공연 일정은 2026년 11월 14일이었습니다.
 
 ## 조를루 PSM 투르크셀 스테이지
 

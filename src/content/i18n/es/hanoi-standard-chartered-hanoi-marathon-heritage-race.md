@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-standard-chartered-hanoi-marathon-heritage-race
-srcHash: 'd4a71c4e0808'
+srcHash: '7a98ce79a0a9'
 title: 'Standard Chartered Hanoi Marathon – Heritage Race: fechas, inscripción y recorrido (Hanói)'
 description: El Standard Chartered Hanoi Marathon – Heritage Race tenía como fecha el 8 de noviembre de 2026 en Hanói, con una feria del corredor del 6 al 8 de noviembre.
 quickAnswer: Las fechas anunciadas para el Standard Chartered Hanoi Marathon – Heritage Race eran el 8 de noviembre de 2026 para la carrera, en Hanói, y del 6 al 8 de noviembre para la feria del corredor. El recorrido anunciado contaba con la homologación de AIMS/World Athletics y atravesaba el Barrio Antiguo de Hanói.
@@ -34,7 +34,7 @@ El fin de semana se organizó en dos partes:
 
 Como en los maratones de las grandes ciudades los dorsales suelen entregarse en la feria, el 7 de noviembre era el último día completo para recogerlos antes de la prueba.
 
-En carreras de este tipo es habitual exigir un documento de identidad con fotografía para retirar el dorsal, y algunas piden además un formulario médico firmado. Esta guía no recoge las distancias, los horarios de salida, el lugar de salida y llegada ni el precio de la inscripción.
+En carreras de este tipo es habitual exigir un documento de identidad con fotografía para retirar el dorsal, y algunas piden además un formulario médico firmado.
 
 ## Correr en Hanói en noviembre
 

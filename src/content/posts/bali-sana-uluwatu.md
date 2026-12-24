@@ -48,7 +48,7 @@ Don't expect a sunset-over-the-ocean view here; SANA's position is Bingin's main
 
 ## The food: Australian-Asian, dessert-led
 
-SANA's kitchen leans on an Australian-Asian menu, blending brunch-friendly Western dishes with Asian flavors and technique across the day's service. Specific dishes and prices weren't confirmed for this guide, so check SANA's own listings or the NUJU hotel site before you go.
+SANA's kitchen leans on an Australian-Asian menu, blending brunch-friendly Western dishes with Asian flavors and technique across the day's service. Check SANA's own listings or the NUJU hotel site for dishes and prices before you go.
 
 What consistently comes up in early reports is dessert. If you're choosing one meal to have here, make it one that ends with pudding rather than a quick coffee stop; the sweets are what's driving repeat visits and photos.
 

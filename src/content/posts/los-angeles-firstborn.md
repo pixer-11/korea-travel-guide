@@ -39,7 +39,7 @@ It is new to Chinatown, and it has already made a national list. Yelp's 2026 Bes
 
 You are signing up for a sequence of courses, not a menu to order from. That format shapes your whole night. You give the evening a fixed block of time, the courses come at the kitchen's pace, and you don't spend the meal arguing over shared plates.
 
-Firstborn changes its menu with the seasons, so we won't list dishes here. Anything we named could already be gone. Take the menu as you find it on the night.
+Firstborn changes its menu with the seasons. Take the menu as you find it on the night.
 
 The setting is part of the appeal. Los Angeles's Chinatown sits just north of Downtown, below Elysian Park and the hill that holds Dodger Stadium. Its older restaurants and bakeries share these blocks with a growing number of newer, chef-led places. Firstborn is one of the newcomers.
 
@@ -80,7 +80,7 @@ A tasting menu works differently from a neighbourhood restaurant, and a few habi
 - **Know how tipping works.** In the US, tipping around 18 to 22 percent is standard at sit-down restaurants. Some tasting menus add a service charge instead, so check your bill before adding a tip on top.
 - **Expect to pay by card.** Cards are the norm in Los Angeles restaurants at this level.
 
-Pricing isn't something we can confirm, so check the restaurant's booking page or website for the current price. Assume a multi-course tasting menu will cost more than an à la carte dinner in the same neighbourhood.
+Check the restaurant's booking page or website for the current price. Assume a multi-course tasting menu will cost more than an à la carte dinner in the same neighbourhood.
 
 ## Before and after dinner
 

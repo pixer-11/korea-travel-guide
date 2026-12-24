@@ -57,7 +57,7 @@ The 2026 edition runs from **November 23 to December 31**. That makes it one of 
 - **Event listing:** berlin.de, the city's official portal, under its December events
 - **Entry:** terms and any admission charge are posted at the gates and on the organiser's channels
 
-Daily opening times are not covered here. Opening times at German Christmas markets often differ on 24, 25 and 31 December, so the posted schedule for those dates matters more than any general pattern.
+Opening times at German Christmas markets often differ on 24, 25 and 31 December, so the posted schedule for those dates matters more than any general pattern.
 
 ## Getting to Gendarmenmarkt
 

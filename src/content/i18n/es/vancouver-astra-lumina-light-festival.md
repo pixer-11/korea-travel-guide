@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: vancouver-astra-lumina-light-festival
-srcHash: 'c978baa0e324'
+srcHash: 'c35286b714a1'
 title: 'Festival de luces Astra Lumina: fechas, entradas y recinto (Vancouver)'
 description: Astra Lumina propone un paseo nocturno iluminado por el bosque de Stanley Park, en Vancouver, y las fechas de su edición de 2026 son del 22 de octubre al 31 de diciembre.
-quickAnswer: Astra Lumina propone un paseo nocturno iluminado por el bosque de Stanley Park, en Vancouver, y las fechas de su edición de 2026 son del 22 de octubre al 31 de diciembre. Las fechas, la venta de entradas y los detalles de acceso los publica el organizador en la web oficial de Astra Lumina; en esta página no figuran precios. La mayoría de los visitantes dedica alrededor de una hora al recorrido y luego cena en el centro o en el West End.
+quickAnswer: Astra Lumina propone un paseo nocturno iluminado por el bosque de Stanley Park, en Vancouver, y las fechas de su edición de 2026 son del 22 de octubre al 31 de diciembre. El organizador publica las fechas, la información sobre la venta de entradas y los detalles de acceso en la web oficial de Astra Lumina. La mayoría de los visitantes dedica alrededor de una hora al recorrido y luego cena en el centro o en el West End.
 faq:
   - q: ¿Cuáles son las fechas de Astra Lumina en Vancouver?
     a: Las fechas de la edición de 2026 en Stanley Park son del 22 de octubre al 31 de diciembre de 2026. Los horarios de acceso de cada noche figuran en la web oficial de Astra Lumina, que gestiona el organizador.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es adecuado para niños y qué ropa conviene llevar?
     a: 'Las familias suelen disfrutarlo, y los cochecitos robustos se desenvuelven bien por los caminos. Como todo el recorrido es al aire libre, conviene ir preparado para el frío y la lluvia: chaqueta impermeable con capucha, calzado con buen agarre y una prenda de abrigo.'
   - q: ¿Dónde puedo consultar el precio de las entradas?
-    a: Los precios no figuran en esta página. La página oficial de venta de Astra Lumina muestra las tarifas vigentes y las franjas de acceso disponibles.
+    a: La página oficial de venta de Astra Lumina muestra las tarifas vigentes y las franjas de acceso disponibles.
 ---
 
 Bajo los cedros y los abetos de Douglas de Stanley Park, a partir de finales de octubre la noche cae temprano. Astra Lumina aprovecha esa oscuridad. Se trata de un paseo nocturno itinerante hecho de luz, sonido y proyecciones, y las fechas de su edición de 2026 en el parque más emblemático de Vancouver, donde ocupa todo un tramo, son del 22 de octubre al 31 de diciembre.
@@ -32,7 +32,7 @@ El espectáculo viaja de ciudad en ciudad, y en esta ocasión su escenario en Va
 
 Las fechas del festival son del 22 de octubre al 31 de diciembre de 2026. Abarca, por tanto, Halloween, las largas tardes de noviembre y toda la temporada navideña, hasta la noche de fin de año.
 
-El organizador publica en la web oficial de Astra Lumina el calendario de cada noche, los horarios de acceso y los enlaces para comprar entradas. Aquí no se indican precios: figuran en la página oficial de venta. En eventos de este tipo, las entradas suelen venderse por franjas horarias, y las que antes se agotan suelen ser las de los fines de semana y las de finales de diciembre.
+El organizador publica en la web oficial de Astra Lumina el calendario de cada noche, los horarios de acceso y los enlaces para comprar entradas. Los precios figuran en la página oficial de venta. En eventos de este tipo, las entradas suelen venderse por franjas horarias, y las que antes se agotan suelen ser las de los fines de semana y las de finales de diciembre.
 
 ## Cómo llegar a Stanley Park de noche
 

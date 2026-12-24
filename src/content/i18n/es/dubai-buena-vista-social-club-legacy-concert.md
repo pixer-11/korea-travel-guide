@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-buena-vista-social-club-legacy-concert
-srcHash: 'ab304f6e0677'
+srcHash: '1e277e1b1127'
 title: 'Concierto de Buena Vista Social Club Legacy en Dubái: fechas, entradas y recinto'
 description: El concierto de Buena Vista Social Club Legacy en Dubái tiene una única fecha, el 24 de enero de 2027, y su escenario es la Dubai Opera, en el centro de Dubái (Downtown Dubai).
 quickAnswer: El concierto de Buena Vista Social Club Legacy en Dubái tiene una única fecha, el 24 de enero de 2027, y su escenario es la Dubai Opera, en el centro de Dubái (Downtown Dubai). Las entradas y la ficha del evento de 2027 figuran en la web oficial del recinto, dubaiopera.com. La mayoría del público llega en taxi o en la Línea Roja (Red Line) del metro hasta la estación Burj Khalifa/Dubai Mall, desde donde continúa a pie por el bulevar.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega en metro a la Dubai Opera?
     a: Hay que tomar la Línea Roja (Red Line) hasta la estación Burj Khalifa/Dubai Mall. Una pasarela cubierta conduce al interior del Dubai Mall; desde allí se bordea el Burj Lake hasta llegar al bulevar. El trayecto dura unos 20 minutos. Los taxis y los coches de Careem dejan a los pasajeros justo en la entrada de la Ópera.
   - q: ¿Qué tipo de música es y sonará «Chan Chan»?
-    a: Es un concierto de son cubano y jazz afrocubano que se apoya en el repertorio del álbum Buena Vista Social Club, de 1997. El repertorio de la noche no se publica aquí. Entre las canciones más conocidas del disco están «Chan Chan», «Dos Gardenias», «El Cuarto de Tula» y «Candela».
+    a: Es un concierto de son cubano y jazz afrocubano que se apoya en el repertorio del álbum Buena Vista Social Club, de 1997. Entre las canciones más conocidas del disco están «Chan Chan», «Dos Gardenias», «El Cuarto de Tula» y «Candela».
   - q: ¿Qué se puede hacer cerca de la Dubai Opera antes del concierto?
     a: A poca distancia a pie se encuentran el Dubai Mall, los restaurantes junto al lago del Souk Al Bahar, el Burj Park y el Burj Khalifa. Por las noches, el espectáculo de la Fuente de Dubái (Dubai Fountain) anima las aguas del Burj Lake.
 ---
@@ -38,7 +38,7 @@ Casi todos los cantantes e instrumentistas originales eran veteranos de La Haban
 - Rubén González al piano
 - Eliades Ochoa a la guitarra, siempre con su característico sombrero vaquero
 
-Varios de aquellos fundadores han fallecido desde entonces, y de ahí el apellido «Legacy»: más que reunir de nuevo a los protagonistas de 1996, el proyecto mantiene vivo su repertorio. La formación de esta cita en Dubái no aparece aquí. Entre las canciones más célebres del álbum figuran «Chan Chan», «El Cuarto de Tula», «Candela» y «Dos Gardenias».
+Varios de aquellos fundadores han fallecido desde entonces, y de ahí el apellido «Legacy»: más que reunir de nuevo a los protagonistas de 1996, el proyecto mantiene vivo su repertorio. Entre las canciones más célebres del álbum figuran «Chan Chan», «El Cuarto de Tula», «Candela» y «Dos Gardenias».
 
 ## El edificio al final del bulevar
 

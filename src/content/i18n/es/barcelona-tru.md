@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-tru
-srcHash: '01f1fff7b77a'
+srcHash: '9cc362c3ed3e'
 title: 'Trü: guía de viaje de Barcelona'
 description: Artur Martínez, el chef con estrella Michelin al frente de Aürt, acaba de abrir en Barcelona Trü, su nuevo restaurante informal, en el local que antes ocupaba Palo Verde.
 quickAnswer: Artur Martínez, el chef con estrella Michelin al frente de Aürt, acaba de abrir en Barcelona Trü, su nuevo restaurante informal, en el local que antes ocupaba Palo Verde. Es la versión desenfadada de su casa de alta cocina y una de las aperturas más comentadas de 2026. Al tratarse de un local tan reciente, conviene consultar el horario vigente y el canal de reservas antes de ir. Es mejor reservar que presentarse sin más.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hace falta reservar en Trü?
     a: Es muy recomendable. Al ser una de las aperturas barcelonesas más comentadas de 2026, lo mejor es reservar por el canal que indique el propio restaurante y confirmar la reserva el día anterior.
   - q: ¿Cuál es el horario de Trü?
-    a: Esta guía no indica el horario, y los restaurantes nuevos suelen modificarlo durante los primeros meses. Confírmelo en los canales oficiales del restaurante antes de su visita.
+    a: Los restaurantes nuevos suelen modificar su horario durante los primeros meses. Confírmelo en los canales oficiales del restaurante antes de su visita.
   - q: ¿En qué se diferencia Trü de Aürt?
     a: 'Aürt es el restaurante de alta cocina con estrella que Martínez dirige en el Hilton Diagonal Mar. Trü es su versión informal: una comida más relajada firmada por el mismo chef, sin el formato de un largo menú degustación.'
 ---
@@ -40,11 +40,11 @@ El nombre sigue la costumbre que Martínez ya inauguró con Aürt: una palabra b
 
 Los habituales de Barcelona conocen el edificio como Palo Verde, y eso forma parte de su atractivo. Cuando un chef con estrella se instala en un espacio que el barrio ya conoce, la gente vuelve para ver qué ha cambiado. Carta, sala y clientela están definiéndose de nuevo.
 
-No hemos podido confirmar los detalles de la nueva reforma, así que no vamos a describirla. Para quien conoció el antiguo Palo Verde, la comparación es buena parte del encanto de una primera visita. Antes de salir, consulte la dirección exacta y cómo llegar en los canales oficiales del restaurante.
+Para quien conoció el antiguo Palo Verde, la comparación es buena parte del encanto de una primera visita. Antes de salir, consulte la dirección exacta y cómo llegar en los canales oficiales del restaurante.
 
 ## Qué significa «informal» en el plato
 
-No vamos a inventarnos los platos. La carta no se ha publicado de forma que hayamos podido verificar, y es probable que cambie mucho en los primeros meses: los restaurantes nuevos casi siempre eliminan o replantean platos en cuanto llegan los primeros comensales.
+Es probable que la carta cambie mucho en los primeros meses. Los restaurantes nuevos casi siempre eliminan o replantean platos en cuanto llegan los primeros comensales.
 
 Aun así, es posible hacerse una idea. La propuesta informal de un chef con estrella suele conservar la técnica y prescindir de la formalidad, con menos pases, más opciones para elegir y menos espera entre plato y plato. Consulte la carta vigente en internet o en la entrada. Pregunte también al personal qué platos son nuevos, ya que en un restaurante tan joven esa lista cambia con frecuencia.
 
@@ -53,7 +53,7 @@ Aun así, es posible hacerse una idea. La propuesta informal de un chef con estr
 El revuelo de una apertura suele llenar el libro de reservas antes de que la mayoría de los visitantes se enteren. Conviene planificarse teniéndolo en cuenta.
 
 - **Reserve con antelación.** Utilice el canal de reservas que indique el restaurante en su web oficial o en sus redes sociales, y confirme el día anterior.
-- **Compruebe usted mismo el horario.** Esta guía no lo indica, y los locales nuevos suelen cambiar sus días de apertura durante la primera temporada.
+- **Compruebe usted mismo el horario.** Los locales nuevos suelen cambiar sus días de apertura durante la primera temporada.
 - **Intente conseguir mesa a la hora de apertura.** Antes de que se llene el servicio principal suele resultar más fácil entrar.
 - **Pague con tarjeta.** En los restaurantes de Barcelona lo habitual es pagar con tarjeta o sin contacto, y nadie esperará que lo haga en efectivo.
 - **Deje una propina modesta.** El servicio no se gratifica como en Estados Unidos. Lo normal es redondear o dejar un pequeño extra si se ha quedado contento, y es totalmente opcional.

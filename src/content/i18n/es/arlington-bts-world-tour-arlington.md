@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: arlington-bts-world-tour-arlington
-srcHash: '71c63b1527fa'
+srcHash: '15c9768a0f9c'
 title: 'Gira mundial de BTS en Arlington: lo esencial'
 description: La cuarta gira mundial de BTS tenía como escenario el AT&T Stadium de Arlington (Texas) los días 15 y 16 de agosto de 2026. Era la primera serie de conciertos en estadios desde que sus integrantes cumplieron el servicio militar obligatorio en Corea del Sur.
 quickAnswer: La cuarta gira mundial de BTS tenía como escenario el AT&T Stadium de Arlington (Texas) los días 15 y 16 de agosto de 2026. Era la primera serie de conciertos en estadios desde que sus integrantes cumplieron el servicio militar obligatorio en Corea del Sur. Las entradas solo se vendieron por los canales oficiales de la gira de BTS y Big Hit Music y por la taquilla verificada de Ticketmaster y el AT&T Stadium.
 faq:
   - q: ¿En qué fechas y a qué hora actuaba BTS en Arlington?
-    a: Las fechas anunciadas eran el 15 y el 16 de agosto de 2026, en el AT&T Stadium. El anuncio de la gira no incluyó los horarios exactos de apertura de puertas ni de actuación; esa información figuraba en las confirmaciones de compra y en la aplicación oficial de la gira.
+    a: Las fechas anunciadas eran el 15 y el 16 de agosto de 2026, en el AT&T Stadium. El inicio estaba previsto a las 20:00 ambos días.
   - q: ¿Cómo se llegaba al AT&T Stadium sin coche?
     a: Arlington no cuenta con transporte ferroviario, así que la mayoría de los fans llegaban al estadio en vehículo de transporte con conductor hasta la zona de bajada habilitada, en los autobuses lanzadera que organizaban los hoteles de la zona o con una plaza de aparcamiento del estadio reservada de antemano. El aeropuerto DFW queda a unos 20 minutos en coche.
   - q: ¿Dónde se vendían las entradas?

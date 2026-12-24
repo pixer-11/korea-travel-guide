@@ -19,7 +19,7 @@ faq:
   - q: Who is behind Maison Bar à Vins?
     a: Chef Matt Conroy developed it together with The Popal Group, pairing a chef-driven kitchen with a wine-first concept.
   - q: Is the food a full menu or more of a wine-pairing snack list?
-    a: This guide doesn't list the menu, but given the chef-driven, wine-first concept, expect food designed to complement the wine list. Check the current menu directly before visiting.
+    a: Given the chef-driven, wine-first concept, expect food designed to complement the wine list. Check the current menu directly before visiting.
 aiGenerated: true
 heroImage:
   url: https://fastly.4sqi.net/img/general/original/34600809_HaizN0C7jgTfQoEN4RXh2WrV7n3Pn2c9QiZ3A_Gjmt0.jpg

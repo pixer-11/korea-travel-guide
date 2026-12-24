@@ -50,7 +50,7 @@ The programme mixes Turkish companies with international productions. That pairi
 
 İKSV is the organiser. The Istanbul Foundation for Culture and Arts is the non-profit behind the city's long-running music, film and jazz festivals and the Istanbul Biennial. Its theatre festival sits alongside those as one of the fixtures of the cultural calendar.
 
-The organiser publishes the dates, the venue for each performance and the ticket links on its official site, iksv.org. That is the single reliable source for the 2026 line-up. Nothing in this guide names specific productions, because the programme is İKSV's to state.
+The organiser publishes the dates, the venue for each performance and the ticket links on its official site, iksv.org. That is the single reliable source for the 2026 line-up. İKSV is responsible for announcing the programme.
 
 İKSV's own base is the Nejat Eczacıbaşı Building in Şişhane, at the top of the slope that drops down to Karaköy. It's a useful landmark if you're getting your bearings in Beyoğlu.
 

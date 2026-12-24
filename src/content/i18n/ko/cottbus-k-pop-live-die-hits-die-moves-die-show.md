@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: cottbus-k-pop-live-die-hits-die-moves-die-show
-srcHash: 'f8eebea3d0c0'
+srcHash: '66dfa51b1b60'
 title: 'K-Pop Live! - Die Hits. Die Moves. Die Show. 코트부스 공연: 일정, 티켓, 공연장 안내'
 description: K-Pop Live! - Die Hits. Die Moves. Die Show.의 코트부스 공연 일정과 티켓, 공연장을 안내합니다.
 quickAnswer: K-Pop Live! - Die Hits. Die Moves. Die Show.의 코트부스 공연 일정은 2027년 1월 20일입니다. 공연장은 시내 중심가 베를리너 플라츠(Berliner Platz)에 자리한 슈타트할레 코트부스(Stadthalle Cottbus)입니다. 스위니 프로덕션(Sweeney Production)이 제작한 순회 트리뷰트 무대로, 블랙핑크와 트와이스 같은 그룹에서 영감을 얻은 히트곡과 안무가 중심입니다. 코트부스 공연 티켓은 berlin.de의 공연 페이지에서 판매합니다.
@@ -22,7 +22,7 @@ faq:
 
 먼저 분명히 해 둘 점이 있습니다. 이 공연은 트리뷰트 작품이므로 블랙핑크나 트와이스 멤버는 무대에 서지 않습니다. 무대를 채우는 것은 순회 공연 출연진이며, 이들은 두 그룹을 비롯한 여러 K-팝 곡과 안무에서 영감을 얻은 무대를 선보입니다. 독일어 부제인 '히트곡, 춤, 그리고 쇼'가 공연의 성격을 그대로 말해 줍니다.
 
-투어 운영은 스위니 프로덕션(Sweeney Production)이 맡고 있으며, 코트부스 공연 일정은 2027년 1월 20일입니다. 출연진 명단과 세트리스트는 이 글에서 다루지 않습니다. 특정 아티스트의 콘서트라기보다는 댄스 무대를 즐기는 저녁으로 생각하시는 편이 좋습니다.
+투어 운영은 스위니 프로덕션(Sweeney Production)이 맡고 있으며, 코트부스 공연 일정은 2027년 1월 20일입니다. 특정 아티스트의 콘서트라기보다는 댄스 무대를 즐기는 저녁으로 생각하시는 편이 좋습니다.
 
 ## 베를리너 플라츠의 슈타트할레 코트부스
 

@@ -84,7 +84,7 @@ After midnight on the 31st the trains are the main concern. Railways in the Toky
 
 The festival is run by rockin'on, the Japanese music publisher that also produces Rock in Japan Festival. Dates, the lineup by day, timetables and ticket information are on the organiser's official Countdown Japan site. Tickets are sold for a single day or for several days.
 
-On the day, tickets are usually exchanged for a wristband at the entrance. You wear it for the whole visit and it gets you back in. Ticket prices and the sales channels are listed on the official site. This guide gives no figures.
+On the day, tickets are usually exchanged for a wristband at the entrance. You wear it for the whole visit and it gets you back in. Ticket prices and the sales channels are listed on the official site.
 
 ## Festival manners inside the halls
 

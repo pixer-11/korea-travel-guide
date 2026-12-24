@@ -58,8 +58,6 @@ The sound is heavy, groove-locked riffing with a dry sense of humour. The single
 - "Little Sister"
 - "Make It Wit Chu"
 
-This guide doesn't list the set list, support act or door times.
-
 ## Inside Spark Arena
 
 The arena is a single enclosed bowl. A flat floor faces the stage and raked tiers of seating wrap around three sides. Floor tickets put you standing in the crush. Tier seats give you a clean view down onto the lights and the band.

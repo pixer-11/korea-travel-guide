@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-georgian-chess-championship-85th-women-s-championship-83rd
-srcHash: '7c9cdbb0189d'
+srcHash: 'e555dc498a5b'
 title: '85.º Campeonato de Ajedrez de Georgia y 83.º Campeonato Femenino: fechas, entradas y sede (Tiflis)'
 description: Las fechas del 85.º Campeonato de Ajedrez de Georgia y del 83.º Campeonato Femenino son del 27 de enero al 5 de febrero de 2027, en Tiflis. Los títulos absoluto y femenino se disputan en paralelo.
 quickAnswer: Las fechas del 85.º Campeonato de Ajedrez de Georgia y del 83.º Campeonato Femenino son del 27 de enero al 5 de febrero de 2027, en Tiflis. Los títulos absoluto y femenino se disputan en paralelo. La edición anterior ocupó esas mismas fechas, del 27 de enero al 5 de febrero, en el Biltmore Hotel de la avenida Rustaveli, a pocos pasos de la estación de metro Rustaveli (Línea 1). La organización corre a cargo de la Federación Georgiana de Ajedrez, a la que corresponden todas las cuestiones sobre el acceso del público y las entradas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se juega el campeonato?
     a: 'La edición anterior se disputó en el Biltmore Hotel Tbilisi, en la avenida Rustaveli: la torre de cristal levantada detrás de la fachada del antiguo Instituto Marx-Engels-Lenin. La Federación Georgiana de Ajedrez organiza la competición y se encarga de todo lo relativo a la sede.'
   - q: ¿Cómo se consiguen entradas o acceso como espectador?
-    a: El acceso del público y la venta de entradas, si la hay, dependen de la Federación Georgiana de Ajedrez, el organismo nacional que organiza los campeonatos. Esta guía no indica ningún precio.
+    a: El acceso del público y la venta de entradas, si la hay, dependen de la Federación Georgiana de Ajedrez, el organismo nacional que organiza los campeonatos.
   - q: ¿Cuál es la estación de metro más cercana al Biltmore Hotel?
     a: La estación Rustaveli, de la Línea 1, está a pocos minutos a pie. La estación Plaza de la Libertad (Liberty Square), también de la Línea 1, se encuentra en el otro extremo de la avenida Rustaveli; desde ella el paseo es más largo y pasa por delante del Parlamento y de la Ópera.
   - q: ¿Qué más hay cerca de la sede para visitar entre ronda y ronda?

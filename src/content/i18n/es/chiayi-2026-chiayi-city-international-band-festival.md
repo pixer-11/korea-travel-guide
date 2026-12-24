@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-2026-chiayi-city-international-band-festival
-srcHash: '8ed3eade2ad8'
+srcHash: 'd538d4ec0c39'
 title: 'Festival Internacional de Bandas de la Ciudad de Chiayi 2026: fechas, entradas y sede (Chiayi)'
 description: Del 18 de diciembre de 2026 al 1 de enero de 2027, las calles de Chiayi (Taiwán) acogen el Festival Internacional de Bandas de 2026, con bandas de música locales y llegadas de fuera que desfilan por toda la ciudad.
 quickAnswer: Las fechas de la edición de 2026 del Festival Internacional de Bandas de la Ciudad de Chiayi, en Taiwán, son del 18 de diciembre de 2026 al 1 de enero de 2027. Durante esos días, bandas de música locales y llegadas de fuera actúan por toda la ciudad. El festival lo organiza el Gobierno de la Ciudad de Chiayi, que publica el programa, las sedes y, en su caso, la información sobre entradas en sus canales oficiales del festival. Como la ciudad se encuentra en las principales líneas de la TRA y del tren de alta velocidad, resulta fácil visitarla en una excursión de un día desde Taipéi o Kaohsiung.
@@ -32,7 +32,7 @@ Lo que se sabe con certeza:
 
 - **Fechas:** del 18 de diciembre de 2026 al 1 de enero de 2027.
 - **Formato:** actuaciones de bandas de música repartidas por toda la ciudad, sin un único recinto cerrado.
-- **Cartel y horarios:** proceden del calendario propio de la organización, por lo que esta guía no los recoge.
+- **Cartel y horarios:** figuran en el calendario que publica la organización.
 
 En ediciones anteriores, los desfiles al aire libre por las calles de la ciudad fueron los que más público atrajeron. Los conciertos en espacios cerrados se organizaron aparte del programa callejero.
 

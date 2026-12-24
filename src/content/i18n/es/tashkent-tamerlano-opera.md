@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-tamerlano-opera
-srcHash: 'cbeaa51f07a2'
+srcHash: 'bd85b7b920e7'
 title: 'Ópera TAMERLANO en Taskent: fecha, entradas y recinto'
 description: La ópera TAMERLANO tiene una única fecha en Taskent, el domingo 31 de enero de 2027, en el Palacio de la Amistad de los Pueblos, junto a la estación de metro Xalqlar Do'stligi.
 quickAnswer: La ópera TAMERLANO tiene una única fecha en Taskent, el domingo 31 de enero de 2027, y su escenario es el Palacio de la Amistad de los Pueblos, situado junto a la estación de metro Xalqlar Do'stligi. En iticket.uz se publican las entradas y el horario de la velada.
@@ -22,7 +22,7 @@ faq:
 
 Esta producción cuenta con una sola noche. La ópera TAMERLANO tiene fecha el domingo 31 de enero de 2027, y su escenario es el Palacio de la Amistad de los Pueblos de Taskent. Tanto las entradas como el horario de la velada figuran en iticket.uz, la principal taquilla en línea de la ciudad para conciertos y teatro.
 
-La hora de inicio, el reparto y la duración forman parte de la ficha del evento, por lo que no se repiten aquí. Al tratarse de una única función, todo el público entra por las mismas puertas la misma noche, algo que lo condiciona todo, desde el andén del metro hasta la cola del guardarropa.
+La hora de inicio, el reparto y la duración figuran en la ficha del evento. Al tratarse de una única función, todo el público entra por las mismas puertas la misma noche, algo que lo condiciona todo, desde el andén del metro hasta la cola del guardarropa.
 
 ## Qué Tamerlano y por qué aquí se vive de otra manera
 

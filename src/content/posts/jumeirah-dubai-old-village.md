@@ -88,7 +88,7 @@ Bring water; there's minimal shade once you're past the alley shadows.
 
 The address is 7865+X46, Al Hamriya, Dubai, best located via GPS or a rideshare app rather than street signage. Taxis and Careem/Uber are the practical options; there's no metro station within easy walking distance.
 
-Go early morning or after 4pm to avoid direct sun, especially outside the winter months (November to March), when midday heat makes lingering uncomfortable. No opening-hours data is confirmed here, so call ahead or check with your hotel concierge before setting out. Combine it with a walk along the nearby Creek or a stop at Jumeirah's beachfront if you're making a half-day of it.
+Go early morning or after 4pm to avoid direct sun, especially outside the winter months (November to March), when midday heat makes lingering uncomfortable. Call ahead or ask your hotel concierge about opening hours before setting out. Combine it with a walk along the nearby Creek or a stop at Jumeirah's beachfront if you're making a half-day of it.
 
 ## Walking it like it's still lived-in
 

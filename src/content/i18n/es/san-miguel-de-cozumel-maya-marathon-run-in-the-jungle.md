@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-miguel-de-cozumel-maya-marathon-run-in-the-jungle
-srcHash: '7a4db9b21fe0'
+srcHash: 'ae591ad88879'
 title: 'Maya Marathon - Run in the Jungle: fechas, inscripción y sede (San Miguel de Cozumel)'
 description: Maya Marathon - Run in the Jungle es un viaje de varios días para corredores con base en San Miguel de Cozumel (México). Las fechas de la edición de 2026 son del 11 al 15 de diciembre, y la carrera es el domingo 13 de diciembre.
 quickAnswer: Maya Marathon - Run in the Jungle es un viaje de varios días para corredores con base en San Miguel de Cozumel (México). Las fechas de la edición de 2026 son del 11 al 15 de diciembre, y la carrera es el domingo 13 de diciembre. Cada corredor elige entre maratón, medio maratón y 10K. El organizador, Wild Marathon, publica en wildmarathon.com/mayamarathon/ los detalles del paquete y la inscripción.
@@ -28,7 +28,7 @@ Ese domingo se corren tres distancias:
 - Medio maratón
 - 10K
 
-Los días previos permiten adaptarse al calor del Caribe, y los posteriores, recuperarse. Wild Marathon, el organizador, publica en wildmarathon.com/mayamarathon/ el itinerario, la inscripción y lo que incluye el paquete. Aquí no figuran precios, ya que solo ese sitio los fija.
+Los días previos permiten adaptarse al calor del Caribe, y los posteriores, recuperarse. Wild Marathon, el organizador, publica en wildmarathon.com/mayamarathon/ el itinerario, la inscripción y lo que incluye el paquete. Los precios se fijan exclusivamente en esa web.
 
 ## Una ciudad isleña como campamento base
 

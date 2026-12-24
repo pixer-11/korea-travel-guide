@@ -30,7 +30,7 @@ faq:
   - q: When is Seoul Light Gwanghwamun 2026?
     a: It runs from December 11, 2026 to January 3, 2027 at Gwanghwamun Square in Jongno, central Seoul. That period covers Christmas, New Year's Eve and the first days of January.
   - q: Do you need tickets for Seoul Light Gwanghwamun?
-    a: The exhibition is held outdoors on a public square, and earlier editions were free to walk through. The organiser publishes the programme and any ticketed elements on its official Seoul Light pages. This guide names no prices.
+    a: The exhibition is held outdoors on a public square, and earlier editions were free to walk through. The organiser publishes the programme and any ticketed elements on its official Seoul Light pages.
   - q: What is the nearest subway station?
     a: Gwanghwamun Station on Line 5. Exits 2 and 9 and the underground Haechi Madang passage come out right by the square. Gyeongbokgung Station (Line 3) serves the north end near the palace gate, and City Hall Station (Lines 1 and 2) is about a ten-minute walk south.
   - q: How long should I spend there, and what time is best?
@@ -55,7 +55,7 @@ The setting does a lot of the work. At the north end, the stone gate of Gwanghwa
 
 This edition runs from **December 11, 2026 to January 3, 2027**. Those dates take in Christmas, the last week of the year and the first days of January.
 
-The exhibition is held outdoors on a public square. Earlier editions were free to walk through, with no gate at the edge of the square. The organiser publishes the dates, programme and any ticketed elements on its official Seoul Light pages. This guide prints no times or prices.
+The exhibition is held outdoors on a public square. Earlier editions were free to walk through, with no gate at the edge of the square. The organiser publishes the dates, programme and any ticketed elements on its official Seoul Light pages.
 
 ## Getting to Gwanghwamun Square
 

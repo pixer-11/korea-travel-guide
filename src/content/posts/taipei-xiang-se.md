@@ -64,7 +64,7 @@ If you're visiting during the event dates, book earlier than you think you need 
 Because this is a small, chef-led restaurant rather than a high-turnover dining room, treat a visit here the way you'd treat a tasting-menu reservation anywhere else in the world.
 
 - Reserve ahead of arrival, ideally as soon as your travel dates are fixed
-- Confirm current opening days and service times directly with the restaurant before you finalize plans, since exact hours weren't published in the material available for this guide
+- Confirm current opening days and service times directly with the restaurant before you finalize plans
 - Ask about any tasting-menu format or seating structure when you book, particularly if you're visiting during Restaurant Week
 - Build in a taxi buffer if you're coming from a hotel outside Zhongzheng, since the street is quiet enough that you won't find a passing cab easily afterward
 

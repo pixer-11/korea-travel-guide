@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taipei-tvxq-concert
-srcHash: '3ef5771ae854'
+srcHash: '865550823782'
 title: 'Concierto de TVXQ en Taipéi: fecha, entradas y recinto'
 description: 'El concierto de TVXQ en Taipéi es en realidad un espectáculo en solitario de Max Changmin, «Max Changmin Live Session: Resonance». La fecha de Taipéi es el 23 de enero de 2027, en Legacy TERA.'
-quickAnswer: 'El concierto de TVXQ en Taipéi es en realidad un espectáculo en solitario de uno de sus miembros, Max Changmin, que lleva por título «Max Changmin Live Session: Resonance». La fecha de Taipéi es el 23 de enero de 2027, en Legacy TERA. Antes pasa por Macao el 9 de enero, y la cita queda entre sus conciertos de Seúl y una gira por Japón. Tanto la sala como la promotora publican los enlaces de venta y la información del recinto. Esta guía no incluye precios.'
+quickAnswer: 'El concierto de TVXQ en Taipéi es en realidad un espectáculo en solitario de uno de sus miembros, Max Changmin, que lleva por título «Max Changmin Live Session: Resonance». La fecha de Taipéi es el 23 de enero de 2027, en Legacy TERA. Antes pasa por Macao el 9 de enero, y la cita queda entre sus conciertos de Seúl y una gira por Japón. Tanto la sala como la promotora publican los enlaces de venta y la información del recinto.'
 faq:
   - q: ¿Se trata de un concierto completo de TVXQ con sus dos miembros?
     a: 'No. Es un espectáculo en solitario de Max Changmin, miembro de TVXQ, anunciado como «Max Changmin Live Session: Resonance». Yunho no figura en el cartel.'
@@ -54,7 +54,7 @@ Algunas costumbres del mercado taiwanés resultan útiles para el visitante:
 - **La recogida en terminal es habitual.** Muchos compradores imprimen sus entradas en una máquina ibon de cualquier 7-Eleven con un código que les facilita la plataforma.
 - **La reventa está perseguida.** Taiwán ha endurecido la lucha contra los revendedores, y en los conciertos con mucha demanda aparecen las entradas nominativas. Comprar a revendedores no oficiales supone un riesgo real.
 
-Esta guía no recoge precios. Todos los tramos aparecen en la página oficial de venta.
+La página oficial de venta muestra los precios de todas las categorías de entrada.
 
 ## El rojo perla y las normas de Cassiopeia
 

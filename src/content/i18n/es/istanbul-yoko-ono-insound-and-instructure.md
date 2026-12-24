@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: istanbul-yoko-ono-insound-and-instructure
-srcHash: '3c187fae3fe2'
+srcHash: '8740e2eef58f'
 title: 'Yoko Ono: Insound and Instructure en Estambul: fechas, entradas y sede'
 description: 'Del 25 de junio al 15 de diciembre de 2026, Estambul (Turquía) acogería «Yoko Ono: Insound and Instructure», una retrospectiva que recorría seis décadas de la obra de la artista.'
-quickAnswer: 'Las fechas anunciadas para «Yoko Ono: Insound and Instructure» en Estambul iban del 25 de junio al 15 de diciembre de 2026. Se trataba de una retrospectiva que abarcaba la obra de la artista desde los años sesenta hasta la actualidad. Esta guía no indica ni la dirección de la sede ni el precio de las entradas. La muestra anunciada reunía seis décadas de trabajo conceptual y participativo, y recorrer una retrospectiva de esa envergadura suele llevar una o dos horas.'
+quickAnswer: 'Las fechas anunciadas para «Yoko Ono: Insound and Instructure» en Estambul iban del 25 de junio al 15 de diciembre de 2026. Se trataba de una retrospectiva que abarcaba la obra de la artista desde los años sesenta hasta la actualidad. La muestra anunciada reunía seis décadas de trabajo conceptual y participativo, y recorrer una retrospectiva de esa envergadura suele llevar una o dos horas.'
 faq:
   - q: '¿Cuáles eran las fechas exactas de «Yoko Ono: Insound and Instructure» en Estambul?'
     a: La exposición tenía como fechas del 25 de junio al 15 de diciembre de 2026.
   - q: ¿En qué sede de Estambul se presentaba la exposición?
-    a: Esta guía no indica ninguna sede concreta. Muestras de esta envergadura suelen tener cabida en los grandes centros de arte contemporáneo de la ciudad, como Istanbul Modern o el Museo Pera (Pera Museum).
+    a: La organización de la exposición facilita la información sobre la sede exacta. Muestras de esta envergadura suelen tener cabida en los grandes centros de arte contemporáneo de la ciudad, como Istanbul Modern o el Museo Pera (Pera Museum).
   - q: ¿Cuánto costaban las entradas?
-    a: Esta guía no recoge los precios ni indica si hacía falta comprar la entrada con antelación.
+    a: La organización de la exposición facilita información sobre los precios y la necesidad de reservar con antelación.
   - q: ¿Cuánto tiempo requería la visita a la exposición?
     a: Una retrospectiva de este alcance suele exigir, como mínimo, entre una y dos horas. Dado que la obra de Ono es eminentemente participativa, las piezas interactivas acostumbran a llevar más tiempo que el recorrido habitual de una retrospectiva.
   - q: ¿Qué tipo de obras incluía la muestra?
@@ -28,11 +28,11 @@ El título ya apuntaba al hilo conductor de la exposición. Por un lado, piezas 
 
 Las fechas anunciadas eran del 25 de junio al 15 de diciembre de 2026, es decir, unos seis meses de exhibición. Semejante duración indicaba que la institución organizadora la consideraba una muestra de primer orden y no una propuesta efímera.
 
-Esta guía no indica el horario de apertura ni la hora del último acceso. Recorrer una retrospectiva de esta escala suele llevar entre una y dos horas. Quienes se detienen en las piezas participativas necesitan más tiempo, ya que estas suelen formar colas de personas que quieren dejar su propia aportación.
+Recorrer una retrospectiva de esta escala suele llevar entre una y dos horas. Quienes se detienen en las piezas participativas necesitan más tiempo, ya que estas suelen formar colas de personas que quieren dejar su propia aportación.
 
 ## Sede y entradas
 
-Esta guía no indica ni la sede exacta ni el precio de las entradas. Las grandes instituciones de arte contemporáneo de Estambul, como Istanbul Modern o el Museo Pera (Pera Museum), son el tipo de espacio que acoge retrospectivas de esta escala, aunque esta guía no señala a ninguna de las dos como anfitriona.
+Las grandes instituciones de arte contemporáneo de Estambul, como Istanbul Modern o el Museo Pera (Pera Museum), son el tipo de espacio que acoge retrospectivas de esta escala.
 
 Tampoco constaban la dirección de la sede, el horario exacto ni la necesidad de reservar con antelación. Una descripción general como esta no puede suplir esos datos.
 

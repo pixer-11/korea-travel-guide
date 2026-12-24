@@ -8,7 +8,7 @@ pubDate: '2026-10-04'
 tags:
   - bangkok
   - new & trending
-quickAnswer: Cherry Olive Cocktail Club is a new cocktail bar on Convent Road in Bangkok's Silom district, a short walk from BTS Sala Daeng and MRT Si Lom. It's split into two concepts, Cherry and Olive, under one retro, rose-gold marble design, and it won Best New Bar at the 2026 B.A.D. Awards. Opening hours and booking policy aren't published here, so check the bar's official channels before you go.
+quickAnswer: Cherry Olive Cocktail Club is a new cocktail bar on Convent Road in Bangkok's Silom district, a short walk from BTS Sala Daeng and MRT Si Lom. It's split into two concepts, Cherry and Olive, under one retro, rose-gold marble design, and it won Best New Bar at the 2026 B.A.D. Awards. Check the bar's official channels for opening hours and booking policy before you go.
 faq:
   - q: Where is Cherry Olive Cocktail Club in Bangkok?
     a: On Convent Road in the Silom district, the street linking Silom Road and Sathorn Road. The nearest stations are BTS Sala Daeng (Silom Line) and MRT Si Lom (Blue Line).
@@ -50,7 +50,7 @@ From either station you reach Convent Road's mouth on Silom on foot. Lumphini Pa
 
 ## Booking, paying and the house rules
 
-You can't count on walking in, so book ahead. The bar is new and award-winning, which makes it unwise to assume a walk-in table on a Friday. Confirm current hours and reservations through its official social media before heading out. Neither has been published here, and new bars often change both in their first year.
+You can't count on walking in, so book ahead. The bar is new and award-winning, which makes it unwise to assume a walk-in table on a Friday. Confirm current hours and reservations through its official social media before heading out. New bars often change both in their first year.
 
 How Bangkok cocktail bars generally work:
 - **Prices are often "++"**: a service charge and VAT are added on top of menu prices, so the total on the bill will be higher than the listed figure. Check the menu's small print.

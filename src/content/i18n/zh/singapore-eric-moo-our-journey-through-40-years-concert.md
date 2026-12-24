@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: singapore-eric-moo-our-journey-through-40-years-concert
-srcHash: 'f42c53e89875'
+srcHash: '1a1508f8d6a8'
 title: 巫启贤《Our Journey Through 40 Years》40周年演唱会新加坡站：日期、门票与场地
 description: 巫启贤40周年演唱会新加坡站的演出时间为2027年1月3日（星期日）晚上8点，场地是圣淘沙名胜世界会议中心内的名胜世界宴会厅。
-quickAnswer: 巫启贤40周年演唱会新加坡站的演出时间为2027年1月3日（星期日）晚上8点，场地是圣淘沙名胜世界会议中心内的名胜世界宴会厅（Resorts World Ballroom）。最便捷的走法是先乘地铁到港湾站（HarbourFront），进入怡丰城（VivoCity），再换乘圣淘沙捷运（Sentosa Express）到名胜世界站（Resorts World Station）。票价和座位图由演唱会主办方掌握，本文不列具体金额。
+quickAnswer: 巫启贤40周年演唱会新加坡站的演出时间为2027年1月3日（星期日）晚上8点，场地是圣淘沙名胜世界会议中心内的名胜世界宴会厅（Resorts World Ballroom）。最便捷的走法是先乘地铁到港湾站（HarbourFront），进入怡丰城（VivoCity），再换乘圣淘沙捷运（Sentosa Express）到名胜世界站（Resorts World Station）。票价和座位图由演唱会主办方提供。
 faq:
   - q: 巫启贤40周年演唱会新加坡站在什么时间、什么地点举行？
     a: 演出日期为2027年1月3日（星期日），晚上8点开演。场地是圣淘沙名胜世界的名胜世界会议中心，具体位于其中的名胜世界宴会厅。
@@ -30,7 +30,7 @@ faq:
 
 他最为人熟知的歌，大多节奏舒缓、情绪揪心，副歌写得格外大气。《太傻》是全场最多人会跟着默唱的一首，《思念谁》也常常引得观众齐声合唱。
 
-从“Our Journey Through 40 Years”这个演唱会名称就能看出这一晚的基调：这是一场生涯回顾，而不是新歌发布。主办方没有公布歌单，本文也不作任何承诺。不过，老歌迷大可期待那些让他成名的经典金曲。
+从“Our Journey Through 40 Years”这个演唱会名称就能看出这一晚的基调：这是一场生涯回顾，而不是新歌发布。老歌迷大可期待那些让他成名的经典金曲。
 
 ## 走进名胜世界宴会厅
 

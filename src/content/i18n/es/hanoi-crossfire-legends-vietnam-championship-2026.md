@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-crossfire-legends-vietnam-championship-2026
-srcHash: 'b9b191a87ec1'
+srcHash: 'ab88abbf43cf'
 title: 'CrossFire Legends Vietnam Championship 2026: fechas, entradas y sede (Hanói)'
 description: El CrossFire Legends Vietnam Championship 2026, torneo nacional de deportes electrónicos dedicado a la versión para móviles de CrossFire, tiene como fecha el lunes 14 de diciembre de 2026, en Hanói.
 quickAnswer: La fecha del CrossFire Legends Vietnam Championship 2026 es el lunes 14 de diciembre de 2026, en Hanói. Se trata de un torneo nacional de deportes electrónicos dedicado a la versión para móviles de CrossFire. La sede y los enlaces de venta de entradas los publica el organizador en sus canales oficiales. Quienes viajan para verlo suelen alojarse cerca del lago Hoan Kiem y del Barrio Antiguo, y se desplazan en Grab.
@@ -34,7 +34,7 @@ Aunque no hable vietnamita, quien asiste por primera vez puede seguir el desarro
 
 ## Entradas, sede y dónde encontrar la información
 
-La sede, los enlaces de venta de entradas y el programa los publica el organizador en sus canales oficiales. Esa página es la única fuente sobre las condiciones de acceso. En esta guía no se indica ni sede ni precio.
+La sede, los enlaces de venta de entradas y el programa los publica el organizador en sus canales oficiales. Esa página es la única fuente sobre las condiciones de acceso.
 
 En Vietnam, los torneos de deportes electrónicos suelen llegar a los aficionados mediante las redes sociales del propio juego y los avisos dentro de la partida, más que a través de las taquillas tradicionales. Es ahí donde los jugadores habituales de CrossFire Legends suelen enterarse antes que nadie de los cambios de horario y de la distribución de los asientos.
 

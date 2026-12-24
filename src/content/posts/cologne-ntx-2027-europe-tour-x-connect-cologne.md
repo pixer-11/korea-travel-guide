@@ -26,7 +26,7 @@ gallery: []
 tags:
   - cologne
   - event
-quickAnswer: NTX 2027 Europe Tour X:CONNECT - Cologne is on January 15, 2027, at Kantine, a concert venue on the north side of Cologne. It is one of the German stops on the K-pop boy group's X:Connect European run, and Munich is the other German city on the tour. Tickets and times come from the tour promoter and the venue's own event listings, so this guide names no price.
+quickAnswer: NTX 2027 Europe Tour X:CONNECT - Cologne is on January 15, 2027, at Kantine, a concert venue on the north side of Cologne. It is one of the German stops on the K-pop boy group's X:Connect European run, and Munich is the other German city on the tour. The tour promoter and the venue publish ticket information and show times in their event listings.
 faq:
   - q: When and where is the NTX X:CONNECT concert in Cologne?
     a: The Cologne date is January 15, 2027, and the venue is Kantine, a concert hall on Neusser Landstraße in the north of the city.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-henry-lau-2026-enjoy-the-show-tour-shanghai
-srcHash: 'e887ad710e7b'
+srcHash: 'b54a55aac958'
 title: 'Henry Lau 2026 Enjoy The Show Tour - Shanghái: fechas, entradas y recinto (Shanghái)'
 description: La gira Henry Lau 2026 Enjoy The Show Tour ofrece en Shanghái dos noches, el 18 y el 19 de diciembre de 2026, en el Mercedes-Benz Arena (梅赛德斯-奔驰文化中心), dentro del parque de la Expo de Pudong.
 quickAnswer: La gira Henry Lau 2026 Enjoy The Show Tour ofrece en Shanghái dos noches, el 18 y el 19 de diciembre de 2026, en el Mercedes-Benz Arena (梅赛德斯-奔驰文化中心), dentro del parque de la Expo de Pudong. Para llegar, los fans suelen tomar la línea 13 del metro hasta la estación Mercedes-Benz Arena o la línea 8 hasta China Art Museum. En la China continental, las entradas para conciertos de esta envergadura suelen ser nominativas, de modo que en el acceso se comprueba el mismo pasaporte con el que se hizo la compra.
@@ -61,7 +61,7 @@ Henry Lau estudió violín de niño en Canadá, y desde entonces sus seguidores 
 
 En la China continental se le conoce por su nombre chino, 刘宪华 (Liu Xianhua). Sus apariciones en programas de variedades y sus papeles como actor lo han acercado a un público que quizá nunca haya comprado un disco de K-pop. Esa variedad se nota en las gradas, donde los seguidores veteranos de Super Junior se sientan junto a quienes lo conocen por la televisión china.
 
-El título de la gira, ENJOY THE SHOW, no da pistas sobre el repertorio. Aquí no se publica el orden de las canciones, y descubrir lo que suena en cada ciudad forma parte del motivo por el que los fans viajan.
+El título de la gira, ENJOY THE SHOW, no da pistas sobre el repertorio. Descubrir qué canciones suenan en cada ciudad es uno de los motivos por los que viajan los fans.
 
 ## La ribera antes y después del concierto
 

@@ -102,7 +102,7 @@ Some habits worth knowing in a British restaurant:
 - **Tipping:** if no charge is added, around 10 to 12.5 percent is normal for good service
 - **Dietary needs:** with a fish-and-game focus, mention vegetarian or allergy requirements when you book, not when you sit down
 
-Prices aren't published here. Check the restaurant's current menu before you go if budget matters.
+Check the restaurant's current menu before you go if budget matters.
 
 ## Before and after your meal
 

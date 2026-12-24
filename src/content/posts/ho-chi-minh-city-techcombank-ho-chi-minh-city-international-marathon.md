@@ -24,7 +24,7 @@ faq:
   - q: How do runners get to the start so early in the morning?
     a: Most stay in District 1 hotels within walking distance or use ride-hailing apps such as Grab. Metro Line 1 stops at Opera House and Ba Son, both near the start area, but road closures mean drivers usually drop runners on a side street.
   - q: Where do I find distances, registration and entry fees?
-    a: The official race website publishes the distances, registration links, course map and current entry fees. No prices are given here.
+    a: The official race website publishes the distances, registration links, course map and current entry fees.
   - q: What is there to see near the start line after the race?
     a: Independence Palace, Notre-Dame Cathedral Basilica, the Saigon Central Post Office, Book Street and the Saigon Zoo and Botanical Gardens are all a short walk from Le Duan.
 aiGenerated: true
@@ -71,7 +71,7 @@ December is the most comfortable month for distance running in the city. The mon
 
 The race website is where the distances, entry categories and registration links are published. Previous editions have offered a full marathon alongside shorter distances, so the field mixes elite and serious amateur runners with first-timers and groups of colleagues.
 
-Bib collection at big Saigon races usually takes place at a race expo in the days before the event. Runners from overseas typically fly in at least a couple of days early, partly to pick up race kits and partly to get used to the humidity. Prices are not listed here; the current entry fees appear on the official registration page.
+Bib collection at big Saigon races usually takes place at a race expo in the days before the event. Runners from overseas typically fly in at least a couple of days early, partly to pick up race kits and partly to get used to the humidity. The current entry fees appear on the official registration page.
 
 ## Getting to the corner before the city wakes
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-asb-classic-auckland-tennis-open
-srcHash: '6aa46b690762'
+srcHash: '97b29d0aa3fd'
 title: 'ASB Classic (Abierto de Tenis de Auckland): fechas, entradas y sede (Auckland)'
 description: El ASB Classic (Abierto de Tenis de Auckland) 2027 se disputará del 4 al 16 de enero en el Manuka Doctor Arena, situado en Stanley Street, en el barrio de Parnell (Auckland). La organización publica en su web oficial las entradas y el orden de juego de cada jornada.
 quickAnswer: El ASB Classic (Abierto de Tenis de Auckland) 2027 se disputará del 4 al 16 de enero en el Manuka Doctor Arena, situado en Stanley Street, en el barrio de Parnell (Auckland). La organización publica en su web oficial las entradas y el orden de juego de cada jornada. En el cuadro de 2027 figuran los vigentes campeones, Jakub Menšík y Elina Svitolina. Desde Britomart y el centro de la ciudad se llega a las pistas a pie.
@@ -73,7 +73,7 @@ Otras visitas fáciles de combinar desde el recinto:
 
 ## Entradas, orden de juego y dónde consultarlo todo
 
-En la web oficial del ASB Classic, la organización publica las fechas de 2027, las modalidades de entrada y el orden de juego de cada día. Allí figuran también la estructura de las sesiones y las normas del recinto. Los precios de las entradas se consultan en esa web; esta guía no los recoge.
+En la web oficial del ASB Classic, la organización publica las fechas de 2027, las modalidades de entrada y el orden de juego de cada día. Allí figuran también la estructura de las sesiones y las normas del recinto. Los precios de las entradas también figuran en esa web.
 
 Muchos aficionados organizan su visita en torno al último fin de semana de cada semana de competición, cuando se disputan las semifinales y las finales. Son las sesiones que más público atraen en toda la quincena. Los primeros días, en cambio, ofrecen más partidos repartidos en más pistas, algo ideal para quien prefiera la cantidad a la emoción.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-gymkhana-dubai
-srcHash: '01d443bf6184'
+srcHash: '8058f77da43c'
 title: 'Gymkhana: guía de viaje de Dubái'
 description: Recién inaugurado, el restaurante indio Gymkhana Dubai se ha convertido en muy poco tiempo en una de las mesas más difíciles de reservar para cenar en la ciudad.
 quickAnswer: Recién inaugurado, el restaurante indio Gymkhana Dubai se ha convertido en muy poco tiempo en una de las mesas más difíciles de reservar para cenar en la ciudad. Su fama se debe a un interiorismo que recuerda a un joyero y a un servicio inspirado en el de un exclusivo club privado. Conviene reservar con mucha antelación y, antes de ir, comprobar en la web oficial el horario vigente y la ubicación exacta.
@@ -30,7 +30,7 @@ El comedor tiene más de estuche de joyería que de sala de banquetes. Sus inter
 
 La otra mitad del atractivo es el servicio. El personal gobierna la sala como lo haría el mayordomo de un club de antaño, con atención, formalidad y un dominio absoluto de la carta. Como se trata de una velada en mesa con servicio completo, cuente con una cena larga y no con un solo plato.
 
-Lo que no podemos ofrecerle es una lista de platos. La carta de Dubái es nueva y preferimos no hacer conjeturas. Consúltela en los canales oficiales del restaurante antes de reservar, sobre todo si sigue alguna dieta especial.
+La carta de Dubái es nueva. Consúltela en los canales oficiales del restaurante antes de reservar, sobre todo si sigue alguna dieta especial.
 
 ## Cómo conseguir mesa en Gymkhana
 

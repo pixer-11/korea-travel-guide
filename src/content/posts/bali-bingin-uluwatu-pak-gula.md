@@ -44,7 +44,7 @@ faq:
   - q: How do I get there without a car?
     a: There's no public transit on the Bukit Peninsula, so most visitors arrive by scooter or a private/hired driver from Canggu, Seminyak, or elsewhere in Uluwatu. Parking near Bingin's center can be limited during peak hours.
   - q: What's the best time to visit?
-    a: Late afternoon into evening, timed around sunset, fits both the restaurant's cocktail-forward vibe and Bingin's scenic cliff-and-surf setting. Confirm current opening hours directly since they weren't independently verified here.
+    a: Late afternoon into evening, timed around sunset, fits both the restaurant's cocktail-forward vibe and Bingin's scenic cliff-and-surf setting. Confirm current opening hours directly with the restaurant.
 aiGenerated: true
 draft: false
 photoless: true
@@ -77,4 +77,4 @@ Bingin's whole rhythm is built around sunset, and a two-storey restaurant with a
 
 Bingin's main appeal beyond the restaurant is the beach itself, reached via a steep set of stairs cut into the cliff, plus a handful of surf breaks that draw both beginners and experienced riders depending on the swell. Pair a visit to Pak Gula with a walk along the clifftop path connecting Bingin to Padang Padang Beach, one of the peninsula's most photographed coves.
 
-Given that Pak Gula is described as already busy, reservations are strongly recommended, especially for dinner or sunset-adjacent time slots. Check whether they take bookings via Instagram or a reservation platform, since exact contact details and opening hours weren't confirmed here and are best verified directly before your visit. As with most of Uluwatu's dining scene, cash and cards are typically both accepted, but confirm on arrival if you're paying by card for a larger group bill.
+Given that Pak Gula is described as already busy, reservations are strongly recommended, especially for dinner or sunset-adjacent time slots. Check whether they take bookings via Instagram or a reservation platform. Confirm contact details and opening hours directly with the restaurant before your visit. As with most of Uluwatu's dining scene, cash and cards are typically both accepted, but confirm on arrival if you're paying by card for a larger group bill.

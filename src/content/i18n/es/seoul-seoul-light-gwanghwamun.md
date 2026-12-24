@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-seoul-light-gwanghwamun
-srcHash: '6e70d733525c'
+srcHash: '01ae640d3ea3'
 title: 'Seoul Light Gwanghwamun: fechas, entradas y ubicación (Seúl)'
 description: Del 11 de diciembre de 2026 al 3 de enero de 2027, Seoul Light Gwanghwamun reparte instalaciones de luz y música por la plaza Gwanghwamun, en pleno centro de Seúl, frente al palacio Gyeongbokgung.
 quickAnswer: Las fechas de Seoul Light Gwanghwamun en esta edición son del 11 de diciembre de 2026 al 3 de enero de 2027. Sus instalaciones de luz y música ocupan la plaza Gwanghwamun, en el centro de Seúl, frente al palacio Gyeongbokgung. Un pasaje subterráneo une la plaza con la estación de Gwanghwamun (línea 5). Como en diciembre anochece pronto, las obras lucen mejor a partir de última hora de la tarde.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es Seoul Light Gwanghwamun 2026?
     a: Las fechas son del 11 de diciembre de 2026 al 3 de enero de 2027, en la plaza Gwanghwamun, en el distrito de Jongno, en el centro de Seúl. El periodo abarca la Navidad, la Nochevieja y los primeros días de enero.
   - q: ¿Hacen falta entradas para Seoul Light Gwanghwamun?
-    a: La exposición ocupa una plaza pública al aire libre, y en ediciones anteriores el recorrido era gratuito. En sus páginas oficiales de Seoul Light, el organizador publica el programa y las actividades que requieren entrada, si las hay. En esta guía no figura ningún precio.
+    a: La exposición ocupa una plaza pública al aire libre, y en ediciones anteriores el recorrido era gratuito. En sus páginas oficiales de Seoul Light, el organizador publica el programa y las actividades que requieren entrada, si las hay.
   - q: ¿Cuál es la estación de metro más cercana?
     a: La de Gwanghwamun, en la línea 5. Tanto las salidas 2 y 9 como el pasaje subterráneo Haechi Madang desembocan junto a la plaza. Para el extremo norte, cerca de la puerta del palacio, conviene la estación de Gyeongbokgung (línea 3). Más al sur, a unos diez minutos a pie, queda la estación del Ayuntamiento (City Hall, líneas 1 y 2).
   - q: ¿Cuánto tiempo conviene dedicarle y cuál es la mejor hora?
@@ -28,7 +28,7 @@ Buena parte del encanto lo pone el propio escenario. Al norte, la puerta de pied
 
 Las fechas de esta edición son del **11 de diciembre de 2026 al 3 de enero de 2027**. Incluyen la Navidad, la última semana del año y los primeros días de enero.
 
-La exposición ocupa una plaza pública al aire libre. En ediciones anteriores el recorrido era gratuito y no había ningún control de acceso en los bordes de la plaza. En sus páginas oficiales de Seoul Light, el organizador publica las fechas, el programa y las actividades que requieren entrada, si las hay. Esta guía no recoge horarios ni precios.
+La exposición ocupa una plaza pública al aire libre. En ediciones anteriores el recorrido era gratuito y no había ningún control de acceso en los bordes de la plaza. En sus páginas oficiales de Seoul Light, el organizador publica las fechas, el programa y las actividades que requieren entrada, si las hay.
 
 ## Cómo llegar a la plaza Gwanghwamun
 

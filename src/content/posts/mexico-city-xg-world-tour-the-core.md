@@ -27,7 +27,7 @@ faq:
   - q: Is Arena CDMX the same as Arena México?
     a: No. Arena México is the lucha libre venue in the Doctores neighbourhood. Arena CDMX is a separate, much larger arena on Avenida de las Granjas in Azcapotzalco, about 10 km further north.
   - q: Where can I find tickets for the show?
-    a: The organiser publishes the ticket links on its official site. This guide does not quote prices or seating details.
+    a: The organiser publishes the ticket links on its official site.
   - q: Where should I stay for a concert at Arena CDMX?
     a: Most visitors stay in Roma Norte, Condesa, Juárez, Polanco or the Centro Histórico and travel north for the show. The Centro and Polanco are the easier of these for getting home by Metro.
 aiGenerated: true
@@ -58,7 +58,7 @@ The facts are simple. There is one show, at one venue, on November 22, 2026, and
 - **Venue:** Arena CDMX, Azcapotzalco, Mexico City
 - **Tickets:** the organiser publishes the ticket links on its official site
 
-This guide does not list prices, door times or a setlist. XG's catalogue includes tracks such as "Shooting Star", "Left Right", "Woke Up" and "Mascara". Nobody outside the production knows which songs a given night will include.
+XG's catalogue includes tracks such as "Shooting Star", "Left Right", "Woke Up" and "Mascara".
 
 ## Arena CDMX is not Arena México
 

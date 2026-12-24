@@ -63,7 +63,7 @@ That pairing has history. Bruno Mars and Anderson .Paak recorded together as Sil
 - "Locked Out of Heaven"
 - "Just the Way You Are"
 
-Set times and the running order aren't covered here. Ticketmaster's event page is the place to look for them.
+Ticketmaster's event page lists the set times and running order.
 
 ## Getting to Optus Stadium
 

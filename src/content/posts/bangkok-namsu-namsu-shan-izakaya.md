@@ -40,7 +40,7 @@ The pairing makes sense. Both kitchens look toward Myanmar. Namsu looks specific
 
 An izakaya runs on drinks first and food second. Small plates arrive a few at a time, the table shares them, and you keep ordering as the night goes on. Chef Honey Rae Zenang runs this format with Shan flavours.
 
-Shan cooking in general leans on a few things: rice noodles, tomato-based relishes, fermented soybean, fresh herbs and a sour edge. It sits close to northern Thai and Yunnanese food without being either of them. This guide doesn't list Namsu's dishes, so read the card on the night rather than arriving set on a particular dish.
+Shan cooking in general leans on a few things: rice noodles, tomato-based relishes, fermented soybean, fresh herbs and a sour edge. It sits close to northern Thai and Yunnanese food without being either of them. Choose from the menu on the night rather than arriving set on a particular dish.
 
 What you can count on is the idea behind it. You get bar food from one end of Asia matched with drinks from the other, built to be eaten slowly over several rounds.
 
@@ -64,7 +64,7 @@ Thong Lor is a long soi and Bangkok evenings are humid. A Grab car or a motorbik
 
 ## Booking, ordering and paying upstairs
 
-An izakaya with a serious sake list and a named chef is the kind of place that fills its tables in the evening. A recent move only adds to the interest. Message or book ahead rather than turning up on spec, and use the same message to confirm the current opening hours. This guide doesn't list them, and new spaces often change their schedules in the first months.
+An izakaya with a serious sake list and a named chef is the kind of place that fills its tables in the evening. A recent move only adds to the interest. Message or book ahead rather than turning up on spec, and use the same message to confirm the current opening hours. New venues often change their opening hours in the first few months.
 
 Once you're seated:
 - **Order in waves.** Start with a drink and two or three plates, then add more. That's how the izakaya format is meant to work, and it stops the table filling with dishes going cold.

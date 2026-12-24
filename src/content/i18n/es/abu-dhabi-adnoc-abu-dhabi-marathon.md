@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-adnoc-abu-dhabi-marathon
-srcHash: 'bf9b774fa61a'
+srcHash: 'e4f3d1bd48e0'
 title: 'Maratón ADNOC de Abu Dabi: fechas, entradas y lugar (Abu Dabi)'
 description: El Maratón ADNOC de Abu Dabi (Emiratos Árabes Unidos) corresponde al sábado 12 de diciembre de 2026, con pruebas de maratón, 10K, 5K y 2.5K.
 quickAnswer: 'El Maratón ADNOC de Abu Dabi (Emiratos Árabes Unidos) tiene fijada su edición de 2026 el sábado 12 de diciembre. Ofrece cuatro distancias: maratón, 10K, 5K y 2.5K. Las inscripciones, el mapa del recorrido y los datos de la salida figuran en la web oficial del organizador. Diciembre es uno de los meses más frescos del año en los Emiratos y, por eso, la ciudad lo aprovecha como su gran temporada de carreras de fondo.'
@@ -43,7 +43,7 @@ El 12 de diciembre de 2026 es sábado. En los Emiratos Árabes Unidos el fin de 
 
 Aquí no hay entradas como las de un concierto. Conseguir un dorsal equivale a inscribirse en una de las cuatro distancias. El organizador publica en su web oficial la inscripción, el mapa del recorrido y la logística del día de la carrera.
 
-En ediciones anteriores, el trazado discurrió por las largas y llanas avenidas del centro de Abu Dabi, con el paseo marítimo de la Corniche como eje. La cuadrícula de calles anchas y rectas de la ciudad se presta a correr rápido. Como el organizador fija el recorrido de cada edición, esta guía no propone uno propio.
+En ediciones anteriores, el trazado discurrió por las largas y llanas avenidas del centro de Abu Dabi, con el paseo marítimo de la Corniche como eje. La cuadrícula de calles anchas y rectas de la ciudad se presta a correr rápido. El organizador fija el recorrido de cada edición.
 
 Los corredores suelen recoger la bolsa del corredor antes del día de la prueba. Quienes van a animar acostumbran a elegir uno o dos puntos del trazado en lugar de seguir toda la carrera.
 

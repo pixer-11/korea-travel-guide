@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-gorillaz-mumbai-2027
-srcHash: '77afccc93a10'
+srcHash: '9255d488962b'
 title: 'Gorillaz en Mumbai 2027: fechas, entradas y recinto (Mumbai)'
 description: Gorillaz ofrece en Mumbai un único concierto el 27 de enero de 2027, en el Jio World Garden del Bandra Kurla Complex (BKC).
 quickAnswer: Gorillaz ofrece en Mumbai un único concierto el 27 de enero de 2027, en el Jio World Garden del Bandra Kurla Complex (BKC). Esta fecha forma parte de la primera gira de la banda por la India, que pasa también por Bengaluru y Guwahati. Las entradas y sus precios figuran en la página oficial de venta del concierto, y el calendario de la gira puede consultarse en gorillaz.com, el sitio de la propia banda.
@@ -26,7 +26,7 @@ Esa combinación de música en directo y animación explica que sus conciertos s
 
 Mumbai cuenta con un único concierto. Gorillaz actúa en el Jio World Garden, en el BKC, el miércoles 27 de enero de 2027, dentro de la primera gira de su historia por la India.
 
-La gira pasa también por Bengaluru y Guwahati. Para muchos seguidores del oeste del país, nunca habían tenido a la banda tan cerca. Gorillaz publica su calendario de conciertos en gorillaz.com, y en la página de venta del concierto aparecen los precios y las categorías de localidades. Aquí no se indica ninguna cifra, ya que los precios corresponden al vendedor.
+La gira pasa también por Bengaluru y Guwahati. Para muchos seguidores del oeste del país, nunca habían tenido a la banda tan cerca. Gorillaz publica su calendario de conciertos en gorillaz.com, y en la página de venta del concierto aparecen los precios y las categorías de localidades. El vendedor fija los precios de las entradas.
 
 El repertorio lo decide la banda, y varía de una gira a otra. En giras anteriores se han alternado los grandes éxitos con los temas del disco del momento. Entre esos éxitos figuran "Clint Eastwood", "Feel Good Inc.", "DARE" y "On Melancholy Hill".
 

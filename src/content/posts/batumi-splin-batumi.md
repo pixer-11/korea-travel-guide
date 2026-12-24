@@ -36,7 +36,7 @@ faq:
   - q: What is the weather like in Batumi at the end of November?
     a: It is mild but often rainy. Batumi is one of Georgia's wettest cities, so fans usually bring a waterproof layer.
   - q: Which songs is Splin known for?
-    a: The band's best-known songs include "Выхода нет", "Романс" and "Моё сердце". The setlist for this show has not been published.
+    a: The band's best-known songs include "Выхода нет", "Романс" and "Моё сердце".
 aiGenerated: true
 draft: false
 ---

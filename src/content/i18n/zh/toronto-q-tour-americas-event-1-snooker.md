@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-q-tour-americas-event-1-snooker
-srcHash: 'e474df2162c5'
+srcHash: '2a4df0f4e1d6'
 title: Q Tour美洲赛第1站（斯诺克）多伦多：日期、门票与场馆
 description: Q Tour美洲赛第1站（斯诺克）在多伦多的The Corner Bank举行，日程为2027年1月22日至24日。赛程、签表及门票信息由WPBSA在wpbsa.com上发布。
 quickAnswer: Q Tour美洲赛第1站（斯诺克）在多伦多的The Corner Bank举行，日程为2027年1月22日至24日。赛程、签表及门票信息由WPBSA在wpbsa.com上发布。世界斯诺克Q Tour是业余球员冲击职业资格的资格赛体系，本站是其美洲赛段2027年的首站。
@@ -11,7 +11,7 @@ faq:
   - q: 比赛场馆在哪里？
     a: 三天赛事都在多伦多的The Corner Bank进行。这是一家台球专业场馆，观众席离球台很近。
   - q: 门票和入场信息在哪里发布？
-    a: 门票与入场信息由主办方世界职业台球与斯诺克协会（WPBSA）在wpbsa.com上发布。本指南不列出票价。
+    a: 门票与入场信息由主办方世界职业台球与斯诺克协会（WPBSA）在wpbsa.com上发布。
   - q: 观赛礼仪有哪些需要了解？
     a: 手机要静音，拍照不开闪光灯。球员出杆时，观众要保持安静、不要走动；要换到别的球台，得等这一杆打完。进了好球、赢下一局时可以鼓掌，但对手失误时绝不喝彩。
   - q: 赛事期间在多伦多怎么出行？

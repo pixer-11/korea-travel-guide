@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-angeles-bigbang-world-tour-xx-cosmos-los-angeles
-srcHash: '04a71cdccae7'
+srcHash: 'b18922aba462'
 title: 'BIGBANG World Tour XX : COSMOS 洛杉矶站：日期、门票与场馆（洛杉矶）'
 description: 'BIGBANG World Tour XX : COSMOS 洛杉矶站的演出日期为2027年3月13日（星期六），地点为英格尔伍德（Inglewood）的SoFi体育场（SoFi Stadium）。这是本轮巡演在美国的最后一站。'
 quickAnswer: 'BIGBANG World Tour XX : COSMOS 洛杉矶站的演出日期为2027年3月13日（星期六），地点为英格尔伍德（Inglewood）的SoFi体育场（SoFi Stadium）。作为2026-2027巡演在美国的最后一站，本场门票通过Ticketmaster（ticketmaster.com）发售。'
@@ -28,7 +28,7 @@ faq:
 
 关键就在这个罗马数字上。BIGBANG于2006年在YG娱乐出道，标题中的XX正是组合成军二十周年的标记。以往的美国巡演都在阿纳海姆（Anaheim）本田中心（Honda Center）这类室内体育馆规模的场地举行，所以对老歌迷而言，这次登上体育场意义非同一般。
 
-BIGBANG的歌迷自称VIP，标志是金黄色的皇冠形应援棒。曲目间隙，体育场看台上成千上万顶“皇冠”同时亮起，整片看台都会被染成金色。从《Haru Haru》到《Fantastic Baby》《Bang Bang Bang》，这些老歌歌迷都能倒背如流。不过具体唱哪些歌要看当晚，本文不公布任何曲目顺序。
+BIGBANG的歌迷自称VIP，标志是金黄色的皇冠形应援棒。曲目间隙，体育场看台上成千上万顶“皇冠”同时亮起，整片看台都会被染成金色。从《Haru Haru》到《Fantastic Baby》《Bang Bang Bang》，这些老歌歌迷都能倒背如流。不过具体唱哪些歌要看当晚。
 
 ## 走进SoFi体育场
 

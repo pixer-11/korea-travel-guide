@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madrid-k-pop-forever-world-tour-spain
-srcHash: '87d453be35e9'
+srcHash: '8c7d72b4fdcc'
 title: K-Pop Forever!世界巡演西班牙站：马德里演出日期、门票与场馆
 description: K-Pop Forever!世界巡演西班牙站日期与门票信息：巡演宣布2026年在马德里加演。
 quickAnswer: K-Pop Forever!世界巡演西班牙站日期与门票信息：巡演宣布2026年在马德里加演。官方只公布了城市和年份，具体日期和场馆尚未确定。在马德里，大型流行音乐巡演通常选在Movistar Arena、维斯塔莱格雷宫（Palacio Vistalegre）或IFEMA举办，三处均可乘地铁抵达。
@@ -22,7 +22,7 @@ faq:
 
 公告内容很简短：K-Pop Forever!世界巡演将在西班牙加演，城市定在马德里，时间为2026年。
 
-具体哪一天、在哪个场馆，公告都没有提及；演出阵容、时长和票价同样没有公布，因此本文对这些信息一概不作列出。更详细的消息请以巡演主办方发布为准，本文不作任何推测。
+演出日期、场馆、阵容、时长和票价均由巡演主办方公布。
 
 ## 马德里的大型演唱会都在哪里办
 

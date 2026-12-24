@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-enhypen-concert-in-jakarta
-srcHash: '4140115b0fee'
+srcHash: 'd3988fa89a53'
 title: 'Concierto de ENHYPEN en Yakarta: fechas, entradas y recinto (Yakarta)'
 description: El concierto de ENHYPEN en Yakarta está programado para el 23 de enero de 2027 en el Jakarta International Stadium (JIS), en Tanjung Priok, al norte de Yakarta.
 quickAnswer: El concierto de ENHYPEN en Yakarta está programado para el 23 de enero de 2027 en el Jakarta International Stadium (JIS), situado en Tanjung Priok, en Yakarta Norte. En sus canales oficiales, el organizador publica los enlaces de venta, los planos de asientos y las normas de acceso. La mayoría de los fans llega al JIS con Gojek o Grab, o bien en los autobuses de Transjakarta. Suelen salir con bastante margen, porque en las noches de grandes eventos las calles de Tanjung Priok quedan colapsadas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto de ENHYPEN en Yakarta?
     a: La actuación de ENHYPEN está programada para el 23 de enero de 2027 en el Jakarta International Stadium (JIS), en Papanggo, Tanjung Priok, Yakarta Norte.
   - q: ¿Dónde se publican las entradas y las normas de acceso?
-    a: El organizador publica en sus canales oficiales, y a través de su plataforma de venta asociada, las categorías de entradas, el plano de asientos, las normas sobre bolsos y el procedimiento de canje de pulseras. Los precios aparecen allí, no en esta guía.
+    a: El organizador publica en sus canales oficiales, y a través de su plataforma de venta asociada, las categorías de entradas, el plano de asientos, las normas sobre bolsos y el procedimiento de canje de pulseras. Los precios también se publican en esos canales.
   - q: ¿Cuál es la mejor manera de llegar al JIS?
     a: La mayoría de los fans recurre a Gojek o Grab, y los mototaxis son la forma más rápida de sortear el tráfico. Los autobuses de Transjakarta también dan servicio a la zona, y la línea Tanjung Priok de la KRL Commuter Line pasa cerca. Como el aparcamiento junto al estadio es escaso, pocos fans van en coche.
   - q: ¿Hace falta documento de identidad para entrar?
@@ -39,7 +39,7 @@ Lo más complicado es la vuelta. Al final de la noche, los puntos de recogida qu
 
 ## Entradas y sistema de pulseras
 
-El organizador publica las categorías de entradas, el plano de asientos y las condiciones de venta en sus canales oficiales y a través de su plataforma de venta asociada. Esta guía no incluye precios; figuran en el plano de asientos y en las condiciones.
+El organizador publica las categorías de entradas, el plano de asientos y las condiciones de venta en sus canales oficiales y a través de su plataforma de venta asociada. Los precios figuran en el plano de asientos y en las condiciones de venta.
 
 Es habitual que los promotores indonesios obliguen a canjear la entrada electrónica por una pulsera física antes del concierto. Para ello suele pedirse un documento de identidad con fotografía cuyo nombre coincida con el de la reserva. En consecuencia, una entrada de reventa o un nombre que no coincide pueden suponer que le nieguen el acceso en la puerta, un error costoso que afecta sobre todo a quienes viajan desde el extranjero.
 

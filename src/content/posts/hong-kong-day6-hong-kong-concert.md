@@ -39,7 +39,7 @@ faq:
   - q: Where is AsiaWorld-Expo Hall 3 and how do I get there?
     a: AsiaWorld-Expo is at Chek Lap Kok on Lantau Island, next to Hong Kong International Airport. Take the MTR Airport Express to its last stop, AsiaWorld-Expo Station, which connects directly to the halls. It is one stop past Airport station.
   - q: Where can I find ticket and seating information?
-    a: The promoter's ticketing listing carries the seat map, ticket tiers and door times. This guide does not quote prices.
+    a: The promoter's ticketing listing carries the seat map, ticket tiers and door times.
   - q: How do people get back to the city after the show?
     a: Most take the Airport Express back to Kowloon or Hong Kong Station. Staff usually manage a queue at AsiaWorld-Expo Station after big concerts. Taxis are the alternative, though the rank is slow on concert nights.
   - q: Where do concertgoers usually stay?
@@ -60,7 +60,7 @@ The full group has played here recently. DAY6 performed at AsiaWorld-Expo on Jan
 
 The date is January 15, 2027, and the venue is AsiaWorld-Expo, Hall 3. AsiaWorld-Expo is a large exhibition and events complex at Chek Lap Kok on Lantau Island, directly next to Hong Kong International Airport.
 
-Hall 3 is one of the complex's exhibition halls, set up as a concert space for shows like this. Expect a long, open room rather than a stadium bowl. Seat maps, ticket tiers and door times sit with the promoter's ticketing listing, and this page names no prices or set times.
+Hall 3 is one of the complex's exhibition halls, set up as a concert space for shows like this. Expect a long, open room rather than a stadium bowl. The promoter's ticketing page lists seat maps, ticket tiers and door times.
 
 Mid-January in Hong Kong is usually cool and dry, often in the mid-teens Celsius in the evening. A light jacket is useful for the wait outside and the open-air walk back to the station.
 

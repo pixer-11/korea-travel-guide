@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-european-women-s-handball-championship-antalya-matches
-srcHash: 'dc37e37f2b8e'
+srcHash: '999dcf0114de'
 title: 'Campeonato de Europa Femenino de Balonmano (partidos en Antalya): fechas, entradas y sede (Antalya)'
 description: Antalya (Turquía) acoge partidos de la fase de grupos del Campeonato de Europa Femenino de Balonmano de 2026, un torneo repartido entre varios países anfitriones cuyas fechas son del 3 al 20 de diciembre.
 quickAnswer: Antalya (Turquía) acoge partidos de la fase de grupos del Campeonato de Europa Femenino de Balonmano de 2026, un torneo repartido entre varios países anfitriones cuyas fechas son del 3 al 20 de diciembre. La organización corre a cargo de la Federación Europea de Balonmano (EHF), que publica en su web oficial del EHF EURO el calendario de partidos, la sede de Antalya y los enlaces para comprar entradas.
@@ -41,7 +41,7 @@ Desde el asiento conviene fijarse en:
 
 La Federación Europea de Balonmano (EHF) es la organizadora del campeonato. En su web oficial del EHF EURO figuran el calendario completo, la sede de Antalya y los enlaces para comprar entradas. En los EHF EURO, las jornadas de la fase de grupos suelen encadenar dos o más partidos en la misma pista. La venta de entradas se ha organizado con frecuencia por sesiones, de modo que una sola entrada sirve para varios encuentros.
 
-Esta guía no recoge precios. Las categorías vigentes aparecen en la página de venta de entradas a la que remite la web de la EHF. La mayoría de los aficionados elige localidades en los laterales largos de la pista, desde donde mejor se sigue la velocidad de los contraataques.
+Las categorías vigentes aparecen en la página de venta de entradas a la que remite la web de la EHF. La mayoría de los aficionados elige localidades en los laterales largos de la pista, desde donde mejor se sigue la velocidad de los contraataques.
 
 ## Cómo llegar a Antalya y moverse por la ciudad
 

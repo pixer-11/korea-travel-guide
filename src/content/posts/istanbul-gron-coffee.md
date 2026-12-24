@@ -13,7 +13,7 @@ faq:
   - q: Where exactly is GRŌN Coffee located?
     a: It's in Kadıköy, on Istanbul's Asian side — a neighborhood reachable by ferry from Eminönü, Karaköy, or Beşiktaş, or via the Marmaray/M4 metro.
   - q: Do I need a reservation?
-    a: It's not confirmed either way given how new the café is. Call or check ahead, especially for weekend visits, since demand has grown quickly.
+    a: Call or check ahead, especially for weekend visits, since demand has grown quickly.
   - q: Is it good for working with a laptop?
     a: Yes, the modern, open layout suits solo visits and lingering, though it's worth confirming with staff if you plan to stay for an extended period during busy hours.
   - q: Can I bring my dog?

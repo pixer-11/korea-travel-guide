@@ -102,7 +102,7 @@ Alternatively, the Tünel funicular (one of the oldest underground lines in the 
 
 ## What to Expect
 
-As a 2026 opening, Sen'den's exact menu, price range, and hours weren't independently confirmed at the time of writing. Avoid trusting any secondhand menu listings online without double-checking. What is established is the concept: a refined, modern dining experience layered into a genuinely historic setting, distinguishing it from the more casual meyhanes and street-food stalls Karaköy is also known for.
+Sen'den opened in 2026. Avoid trusting any secondhand menu listings online without double-checking. What is established is the concept: a refined, modern dining experience layered into a genuinely historic setting, distinguishing it from the more casual meyhanes and street-food stalls Karaköy is also known for.
 
 Expect this to be a reservation-worthy destination rather than a walk-in-anytime spot, particularly given the buzz around new Karaköy openings. Call ahead or book online, and ask specifically about dress code or seating (courtyard vs. interior han spaces), since restored historic buildings often have limited or unusually configured seating.
 

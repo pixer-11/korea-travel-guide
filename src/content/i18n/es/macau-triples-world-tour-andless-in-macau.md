@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-triples-world-tour-andless-in-macau
-srcHash: '52b34c1a07d8'
+srcHash: '4fca26f5fcff'
 title: 'Gira mundial <ANDLESS> de tripleS en Macao: fechas, entradas y recinto (Macao)'
 description: La gira mundial <ANDLESS> de tripleS tenía anunciada en Macao una única noche, el 24 de octubre de 2026, en el Broadway Theatre del complejo Broadway Macau, en Cotai.
 quickAnswer: La gira mundial <ANDLESS> de tripleS tenía anunciada en Macao una única noche, el 24 de octubre de 2026, en el Broadway Theatre del complejo Broadway Macau, en Cotai. El grupo femenino de K-pop recalaba así en un teatro de casino con butacas, contiguo al Galaxy Macau y a un breve trayecto en taxi o en autobús lanzadera de la Terminal Marítima de Taipa (Taipa Ferry Terminal).
@@ -22,7 +22,7 @@ faq:
 
 La fecha anunciada para Macao era el 24 de octubre de 2026. tripleS es el grupo femenino de Modhaus en cuya formación participan los propios fans mediante votaciones en una aplicación, y su comunidad de seguidores se llama WAV. La gira mundial <ANDLESS> hacía escala en el Broadway Theatre para este único concierto.
 
-El teatro es una sala cubierta con butacas. Al no tratarse de un estadio, incluso desde las últimas filas el escenario queda bastante cerca, algo importante en un grupo cuyo espectáculo gira en torno a la coreografía. Esta guía no indica qué integrantes participaban en esta etapa de la gira ni las horas de apertura de puertas o de inicio.
+El teatro es una sala cubierta con butacas. Al no tratarse de un estadio, incluso desde las últimas filas el escenario queda bastante cerca, algo importante en un grupo cuyo espectáculo gira en torno a la coreografía.
 
 ## Cómo llegar a Broadway Macau
 

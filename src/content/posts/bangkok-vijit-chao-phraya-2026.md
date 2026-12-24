@@ -72,7 +72,7 @@ Chao Phraya Express Boats run mostly on commuter hours, and evening service is t
 
 Seeing the displays from mid-river gives a different angle. You see both banks at once, and the bridges pass overhead. Dinner cruises from piers near ICONSIAM, Asiatique and the Sathorn hotels have long worked this stretch. During the festival they route past the lit landmarks.
 
-The Chao Phraya Tourist Boat, marked with a blue flag, is the simpler hop-on option. Cruise operators and the ticketing partners named by the organiser list their festival sailings and prices themselves. No figure appears here.
+The Chao Phraya Tourist Boat, marked with a blue flag, is the simpler hop-on option. Cruise operators and the ticketing partners named by the organiser list their festival sailings and prices themselves.
 
 ## Watching from the bank like a Bangkokian
 

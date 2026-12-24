@@ -50,7 +50,7 @@ These were the announced details:
 - **Place:** Klang, Selangor, about 30km west of central Kuala Lumpur
 - **Distances:** a range of categories, from 5K up to the full marathon
 
-The organiser set the entry fees, category caps and the exact start and finish point, and registration went through its own page. No entry fee appears here.
+The organiser set the entry fees, category caps and the exact start and finish point, and registration went through its own page.
 
 ## Why the start gun fires in the dark
 

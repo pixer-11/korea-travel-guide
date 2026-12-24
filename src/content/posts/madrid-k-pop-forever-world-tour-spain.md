@@ -42,7 +42,7 @@ eventCheckedOn: '2026-12-23'
 
 The announcement is short. It says more shows of the K-Pop Forever! world tour are coming to Spain, with Madrid as the city and 2026 as the year.
 
-It did not name a day or a venue. It also left out a lineup, a running time and a ticket price, so this guide prints none of those. Anything more specific comes from the tour organiser, not from us.
+The tour organiser is the source for the date, venue, lineup, running time and ticket prices.
 
 ## Where Madrid's big concerts happen
 

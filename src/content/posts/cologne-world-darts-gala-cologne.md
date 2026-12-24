@@ -47,7 +47,7 @@ The billing is simple: PDC players, including Luke Littler and Michael van Gerwe
 
 Two names lead the bill. Luke Littler is the English teenager whose rise turned him into the sport's biggest draw almost overnight. Michael van Gerwen, "Mighty Mike" from the Netherlands, is a multiple world champion. His green shirt and fist-pumping celebrations are familiar to anyone who has watched the PDC in the last fifteen years.
 
-The organiser lists the full line-up on its official site, along with the date and ticket links. This guide sticks to two names and doesn't list the rest of the field or the match format.
+The organiser lists the full line-up on its official site, along with the date and ticket links.
 
 ## Under the Henkelmännchen
 

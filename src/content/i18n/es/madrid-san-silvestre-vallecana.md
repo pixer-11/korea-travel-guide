@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-san-silvestre-vallecana
-srcHash: '4d87288edf89'
+srcHash: '24a59eae73f5'
 title: 'San Silvestre Vallecana: fechas, inscripciones y recorrido (Madrid)'
 description: El 31 de diciembre de 2026 se celebra en Madrid la San Silvestre Vallecana, la carrera de Nochevieja de 10 km que baja desde el entorno del Santiago Bernabéu hasta el barrio de Vallecas.
 quickAnswer: El 31 de diciembre de 2026 se celebra en Madrid la San Silvestre Vallecana, la carrera de Nochevieja de 10 km que baja desde el entorno del Santiago Bernabéu hasta el barrio de Vallecas. Para correrla hace falta una inscripción oficial gestionada por la organización. El público, en cambio, no necesita entrada y puede seguirla gratis a lo largo del recorrido.
@@ -43,7 +43,7 @@ Paradas de metro en cada punto:
 
 ## Inscripciones, dorsales y lo que necesita el público
 
-Para correr es imprescindible la inscripción oficial. En la web oficial de la carrera, la organización publica toda la información sobre el registro, la asignación de oleadas y la recogida de dorsales. La demanda es muy alta. El precio vigente de la inscripción también figura en esa web, por lo que no se repite aquí.
+Para correr es imprescindible la inscripción oficial. En la web oficial de la carrera, la organización publica toda la información sobre el registro, la asignación de oleadas y la recogida de dorsales. La demanda es muy alta. El precio vigente de la inscripción también figura en esa web.
 
 Para mirar no hace falta nada: ni entrada, ni pago, ni zonas valladas de pago. Lo habitual es situarse en el paseo del Prado o en la subida de la Albufera, donde los corredores van lo bastante despacio como para reconocer el disfraz de un amigo.
 

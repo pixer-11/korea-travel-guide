@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lima-chayanne-lima-2026
-srcHash: '68d3f70ac0cb'
+srcHash: 'b21084e79da8'
 title: Chayanne 2026利马演唱会：日期、门票与场馆
 description: Chayanne 2026利马演唱会的演出日期为2026年12月2日（星期三），场地是位于利马Santa Beatriz一带的国家体育场（Estadio Nacional）。
 quickAnswer: Chayanne 2026利马演唱会的演出日期为2026年12月2日（星期三），场地是位于利马Santa Beatriz一带的国家体育场（Estadio Nacional）。门票由演出授权售票方发售。前往体育场最方便的方式是乘坐Metropolitano快速公交，在Vía Expresa快速路上的Estadio Nacional站下车，也可以用打车软件叫车。演出恰逢工作日，歌迷通常会为利马的晚高峰预留充足时间。
@@ -49,7 +49,7 @@ Chayanne的魅力跨越了几代人。他本名Elmer Figueroa Arce，出生于�
 
 ## 门票与看区选择
 
-本场演出的门票由授权售票方发售。各区票价不同，售票方页面上列有当前价格，本文不列出具体票价。秘鲁的体育场演唱会通常分成多个档次，从最靠近舞台的高价草坪区，一直到较高处的看台。
+本场演出的门票由授权售票方发售。各区票价不同，售票方页面上列有各区的价格。秘鲁的体育场演唱会通常分成多个档次，从最靠近舞台的高价草坪区，一直到较高处的看台。
 
 各区实际体验大致如下：
 

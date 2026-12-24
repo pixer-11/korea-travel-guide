@@ -84,7 +84,7 @@ The exact course map belongs to the organiser. It is part of the race informatio
 
 ## Bibs, registration and the paperwork French races ask for
 
-At a road race, the "ticket" is a race bib, known in French as a *dossard*. Places are sold through the race's official registration channels. The price is listed there and nowhere else, and this guide prints no figure.
+At a road race, the "ticket" is a race bib, known in French as a *dossard*. Places are sold through the race's official registration channels. The entry fee is listed only through those channels.
 
 Paperwork catches out a lot of foreign runners. French road races generally ask entrants to show one of two documents:
 

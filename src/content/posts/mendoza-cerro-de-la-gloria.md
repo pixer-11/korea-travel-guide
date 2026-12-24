@@ -100,7 +100,7 @@ Most people start at the Portones del Parque, the ornate park gates at the end o
 - **By taxi or ride-hail:** the quickest option, dropping you near the summit terrace.
 - **Mendoza's tourist bus:** its city circuit usually includes the hill. Check the current route before you buy.
 
-Hours for the summit road and monument are not confirmed here. They can also change with the season. Check with the Mendoza tourism office before heading up, especially if you want to go late in the day.
+Opening hours for the summit road and monument can vary with the season. Check with the Mendoza tourism office before heading up, especially if you want to go late in the day.
 
 ## Sharing the road with cyclists and mate drinkers
 

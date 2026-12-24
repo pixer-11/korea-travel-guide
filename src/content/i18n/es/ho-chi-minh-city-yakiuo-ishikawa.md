@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-yakiuo-ishikawa
-srcHash: '5cf55256de61'
+srcHash: 'd5f5024d1c77'
 title: 'Yakiuo Ishikawa: guía de viaje por Ciudad Ho Chi Minh'
 description: 'Yakiuo Ishikawa es un concepto nacido en Tokio que reinventa el yakiniku sin carne de res: en pleno Distrito 1 de Ciudad Ho Chi Minh, se sirve marisco de calidad sashimi —el atún Otoro sellado a la parrilla es la estrella— para recrear la experiencia clásica de una parrillada de Wagyu.'
 quickAnswer: 'Yakiuo Ishikawa es un concepto nacido en Tokio que reinventa el yakiniku sin carne de res: en pleno Distrito 1 de Ciudad Ho Chi Minh, se sirve marisco de calidad sashimi —el atún Otoro sellado a la parrilla es la estrella— para recrear la experiencia clásica de una parrillada de Wagyu. El restaurante se alzó con el Vietcetera Flavors Award al "Concepto del Año" y ahora se expande con un segundo local en Thao Dien. Conviene reservar con antelación, sobre todo para la cena, y confirmar el horario vigente antes de ir, ya que está por abrir una nueva sede.'
@@ -40,7 +40,7 @@ Ve con hambre de algo teatral. El atractivo aquí no es un menú extenso, sino v
 
 Espera el formato interactivo y a la vista de todos que caracteriza al yakiniku: la cocción ocurre en la mesa o muy cerca de ella, así que la comida tiene un componente sensorial y en vivo, en lugar de llegar ya emplatada desde una cocina oculta.
 
-Esta guía no recoge los platos exactos, las porciones ni los precios, así que conviene tomar cualquier lista de platillos que veas en internet como algo provisional hasta que estés sentado a la mesa. Pregunta al mesero qué está más fresco ese día, sobre todo si el abastecimiento de marisco rota con frecuencia.
+Toma cualquier lista de platillos que veas en internet como algo provisional hasta que estés sentado a la mesa. Pregunta al mesero qué está más fresco ese día, sobre todo si el abastecimiento de marisco rota con frecuencia.
 
 ## Cuándo ir
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: samarkand-sirius-restaurant
-srcHash: 'f7130ef0fe9d'
+srcHash: '6b471edff699'
 title: 'Restaurante Sirius: guía de viaje de Samarcanda'
 description: El restaurante Sirius ocupa una azotea de Samarcanda y, desde su apertura, se ha forjado con rapidez una sólida reputación gracias sobre todo a su personal que habla inglés y al ambiente de su terraza.
 quickAnswer: El restaurante Sirius ocupa una azotea de Samarcanda y, desde su apertura, se ha forjado con rapidez una sólida reputación gracias sobre todo a su personal que habla inglés y al ambiente de su terraza. Todavía no hay datos publicados sobre cuál es el mejor momento para ir, así que conviene reservar con antelación y pedir mesa en la terraza para la puesta de sol. Al tratarse de un local nuevo, sus horarios aún pueden cambiar; antes de ir, confirme directamente con el restaurante el horario vigente y su política de reservas.
 faq:
   - q: ¿Dónde está el restaurante Sirius en Samarcanda?
-    a: Es un restaurante de azotea situado en Samarcanda. Como aquí no se han verificado los datos concretos de su ubicación, confirme la dirección exacta y el barrio al hacer la reserva.
+    a: Es un restaurante de azotea situado en Samarcanda. Confirme la dirección exacta y el barrio al hacer la reserva.
   - q: ¿Hace falta reservar en Sirius?
     a: Conviene reservar con antelación, sobre todo si desea sentarse en la terraza de la azotea, ya que la popularidad del restaurante no ha dejado de crecer desde su apertura.
   - q: ¿Puede el personal atender a visitantes que hablan inglés?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para ir a la terraza de la azotea?
     a: Lo ideal es ir al atardecer o por la noche. A esas horas ya ha remitido el calor diurno de Samarcanda y la terraza resulta mucho más agradable.
   - q: ¿Está abierta la terraza todo el año?
-    a: No está confirmado. Antes de organizar la visita en torno a ella, pregunte directamente al restaurante si la azotea funciona durante los meses más fríos.
+    a: Antes de organizar la visita en torno a ella, pregunte directamente al restaurante si la azotea funciona durante los meses más fríos.
 ---
 
 ## Qué es Sirius y por qué de pronto aparece en todas las listas
@@ -41,7 +41,7 @@ Como Sirius ha abierto hace poco, cualquier horario o dato de contacto que encue
 - Confirme si aceptan clientes sin reserva o si es obligatorio reservar, sobre todo para las noches de fin de semana.
 - Si sigue alguna restricción alimentaria, indíquela al hacer la reserva y no al llegar. Aquí resulta más sencillo que en muchos locales de la zona, puesto que el personal habla inglés.
 
-No hay datos confirmados sobre la carta ni los precios, de modo que no llegue con una idea cerrada del gasto. Pregunte esa misma noche o consulte la carta que tengan expuesta en la puerta.
+No llegue con una idea cerrada de lo que va a gastar. Pregunte esa misma noche o consulte la carta que tengan expuesta en la puerta.
 
 ## Cómo sacar partido al servicio de Sirius
 

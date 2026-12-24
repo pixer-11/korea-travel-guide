@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-sole-dxb
-srcHash: '27d369fe13a2'
+srcHash: '4960e3997665'
 title: 'Sole DXB: fechas, entradas y sede (Dubái)'
 description: Las fechas de Sole DXB 2026 son del 11 al 13 de diciembre, en Dubai Design District (d3). Son tres días dedicados a las zapatillas, la moda urbana y la cultura musical en un barrio creativo junto al agua, al lado de Business Bay.
 quickAnswer: Las fechas de Sole DXB 2026 son del 11 al 13 de diciembre, en Dubai Design District (d3). Son tres días dedicados a las zapatillas, la moda urbana y la cultura musical en un barrio creativo junto al agua, al lado de Business Bay. En su web oficial, el organizador publica el programa y los enlaces para comprar entradas. Ninguna línea de metro para dentro del distrito, así que la mayoría de los visitantes llega a d3 en taxi o con una aplicación de transporte.
@@ -28,7 +28,7 @@ Es a la vez festival, feria comercial y desfile de estilo callejero. Su núcleo 
 
 La edición de 2026 va del viernes 11 al domingo 13 de diciembre. Coincide así con el arranque de la temporada turística más intensa de Dubái, poco después del Día Nacional de los Emiratos Árabes Unidos, el 2 de diciembre.
 
-En la web oficial de Sole DXB y en sus redes sociales, el organizador publica el programa diario, las modalidades de acceso y los enlaces para comprar entradas. El cartel, los horarios de las actuaciones y las activaciones de marca cambian en cada edición, por lo que esta guía prefiere omitirlos antes que hacer conjeturas. Las categorías de entrada y sus precios aparecen en esas mismas páginas oficiales.
+En la web oficial de Sole DXB y en sus redes sociales, el organizador publica el programa diario, las modalidades de acceso y los enlaces para comprar entradas. El cartel, los horarios de las actuaciones y las activaciones de marca cambian en cada edición. Las categorías de entrada y sus precios aparecen en esas mismas páginas oficiales.
 
 ## Cómo llegar a Dubai Design District
 

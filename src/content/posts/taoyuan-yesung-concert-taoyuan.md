@@ -70,7 +70,7 @@ From Taipei Main Station (A1), the commuter train is the slower service, so fans
 
 ## Tickets through KKTIX
 
-KKTIX is the ticketing platform for both nights. The official KKTIX event page lists the tour stop, the venue, the two dates and the 18:00 show times. Seating plans and prices are posted there too, so this guide prints no figures.
+KKTIX is the ticketing platform for both nights. The official KKTIX event page lists the tour stop, the venue, the two dates and the 18:00 show times. Seating plans and prices are posted there too.
 
 Taiwanese fans know KKTIX well. It is the same platform used for a large share of K-pop and Mandopop shows on the island. Accounts are tied to a verified phone number, and the purchase flow follows the steps shown on the event page.
 

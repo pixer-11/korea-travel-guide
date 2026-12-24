@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leeds-morrissey-uk-tour
-srcHash: '6c1a0902384e'
+srcHash: '9bda05cbb602'
 title: 'Gira de Morrissey por el Reino Unido: fechas, entradas y recinto (Leeds)'
 description: La fecha de Leeds en la gira de Morrissey por el Reino Unido es el 19 de diciembre de 2026, en el First Direct Bank Arena. Es uno de sus cinco conciertos en pabellones británicos, junto con Brighton, Cardiff, Liverpool y Glasgow.
 quickAnswer: La fecha de Leeds en la gira de Morrissey por el Reino Unido es el 19 de diciembre de 2026, en el First Direct Bank Arena. Es uno de sus cinco conciertos en pabellones británicos, junto con Brighton, Cardiff, Liverpool y Glasgow. El recinto, llamado First Direct Arena hasta 2025, está en el borde norte del centro, a unos 15–20 minutos a pie de la estación de tren de Leeds.
@@ -31,8 +31,6 @@ De todas las fechas, la de Leeds es la única en Yorkshire. Por eso, el público
 La fecha de Leeds es el sábado 19 de diciembre de 2026, la última de las cinco. Los horarios, el plano de asientos y las normas de acceso figuran en la venta oficial de entradas de la gira.
 
 El recinto es el First Direct Bank Arena, en Claypit Lane, en el borde norte del centro. Hasta 2025 se llamaba First Direct Arena. La pista es una explanada llana para el público de pie. Por encima, las gradas forman una herradura alrededor de la sala, de modo que todos los asientos miran al escenario.
-
-Esta guía no recoge los precios, que aparecen en la propia venta de entradas.
 
 ## Cómo llegar a la zona del pabellón
 

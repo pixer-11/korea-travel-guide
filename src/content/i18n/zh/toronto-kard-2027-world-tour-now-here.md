@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-kard-2027-world-tour-now-here
-srcHash: '21662b3e13e3'
+srcHash: '0e76d6207b37'
 title: KARD 2027「Now Here」世界巡演多伦多站：日期、门票与场馆
 description: KARD 2027「Now Here」世界巡演多伦多站的日期为2027年1月14日，场馆是位于多伦多东区皇后东街735号（735 Queen Street East）的The Opera House。
 quickAnswer: KARD 2027「Now Here」世界巡演多伦多站的日期为2027年1月14日，场馆是位于多伦多东区皇后东街735号（735 Queen Street East）的The Opera House。门票和巡演日程公布在envolprod.com上。同一周的加拿大行程还包括卡尔加里和温哥华两站。
@@ -28,7 +28,7 @@ KARD多伦多站的演出日期为2027年1月14日。这支来自DSP Media的四
 - 正式出道曲《Hola Hola》
 - 奠定其舞曲口碑的《Rumor》和《Bomb Bomb》
 
-多伦多站是「Now Here」世界巡演中的一站，同一周内还有卡尔加里和温哥华两站。门票和完整巡演日程公布在envolprod.com上。歌单尚未公开，本文不作介绍。
+多伦多站是「Now Here」世界巡演中的一站，同一周内还有卡尔加里和温哥华两站。门票和完整巡演日程公布在envolprod.com上。
 
 ## The Opera House：一座老杂耍剧场
 

@@ -63,7 +63,7 @@ The basics fit in one line. The Singapore date is January 23, 2027, and the venu
 - **Venue:** The Star Theatre, The Star Performing Arts Centre, 1 Vista Exchange Green
 - **Tickets:** sold through Ticketmaster Singapore at ticketmaster.sg
 
-Seat maps, ticket categories and entry conditions are on ticketmaster.sg, not in this guide. Ticketmaster also handles transfers and delivery of e-tickets for the show. Resale on social media is where fans usually get burned, so the official platform is the safe route.
+Seat maps, ticket categories and entry conditions are on ticketmaster.sg. Ticketmaster also handles transfers and delivery of e-tickets for the show. Resale on social media is where fans usually get burned, so the official platform is the safe route.
 
 ## Three tiers above Buona Vista
 

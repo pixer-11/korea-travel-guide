@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: cologne-ntx-2027-europe-tour-x-connect-cologne
-srcHash: '7a8c11d896f0'
+srcHash: 'd851844650dd'
 title: NTX 2027欧洲巡演X:CONNECT科隆站：日期、门票与场馆（科隆）
 description: NTX 2027欧洲巡演X:CONNECT科隆站的演出日期为2027年1月15日，场馆是位于科隆城北的演出场地Kantine。
-quickAnswer: NTX 2027欧洲巡演X:CONNECT科隆站的演出日期为2027年1月15日，场馆是位于科隆城北的演出场地Kantine。这支韩国流行男团的X:Connect欧洲巡演在德国设有两站，科隆是其中之一，另一站在慕尼黑。门票与演出时间由巡演主办方和场馆官方活动页面发布，因此本指南不列出票价。
+quickAnswer: NTX 2027欧洲巡演X:CONNECT科隆站的演出日期为2027年1月15日，场馆是位于科隆城北的演出场地Kantine。这支韩国流行男团的X:Connect欧洲巡演在德国设有两站，科隆是其中之一，另一站在慕尼黑。巡演主办方和场馆均在各自的官方活动页面发布购票信息和演出时间。
 faq:
   - q: NTX X:CONNECT科隆站演唱会在何时何地举行？
     a: 科隆站的日期为2027年1月15日，场馆是Kantine，一座位于城北Neusser Landstraße的演出厅。

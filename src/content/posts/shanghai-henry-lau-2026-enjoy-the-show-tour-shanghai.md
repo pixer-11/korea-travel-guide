@@ -91,7 +91,7 @@ Henry Lau trained on the violin as a child in Canada. Fans have followed his liv
 
 In mainland China he is known by his Chinese name, 刘宪华 (Liu Xianhua). Variety television and acting roles made him familiar to audiences who might never have bought a K-pop album. That mix of fans shows in the crowd: long-time Super Junior followers sit beside people who know him from Chinese TV.
 
-The tour title, ENJOY THE SHOW, gives no hint of the setlist. The running order is not published here, and each city's set is part of what fans travel to find out.
+The tour title, ENJOY THE SHOW, gives no hint of the setlist. Part of the reason fans travel is to discover which songs he plays in each city.
 
 ## The riverside before and after
 

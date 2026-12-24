@@ -56,7 +56,7 @@ There are four distances, so serious runners and families can both take part:
 - **Mini Marathon**, the mid-length fun-run option
 - **Micro Marathon**, the shortest race, popular with first-timers and younger runners
 
-The organiser publishes registration, entry fees, category rules and cut-off times on its official site. No figures are given here because they change from edition to edition.
+The organiser publishes registration, entry fees, category rules and cut-off times on its official site. Entry fees and cut-off times vary from one edition to the next.
 
 ## Sanam Chai Road and the old city
 

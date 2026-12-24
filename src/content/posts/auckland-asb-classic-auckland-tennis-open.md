@@ -105,7 +105,7 @@ Other easy add-ons from the arena:
 
 ## Tickets, order of play and where it all lives
 
-The organiser publishes the 2027 dates, ticket options and the daily order of play on the ASB Classic's official site. That is also where session structure and venue rules sit. Ticket prices appear there rather than anywhere in this guide.
+The organiser publishes the 2027 dates, ticket options and the daily order of play on the ASB Classic's official site. That is also where session structure and venue rules sit. Ticket prices are also listed on the official site.
 
 Many tennis fans plan around the final weekend of each week, when the semi-finals and finals are played. Those sessions draw the biggest crowds of the fortnight. The early days have more matches across more courts, which suits anyone who wants volume over drama.
 

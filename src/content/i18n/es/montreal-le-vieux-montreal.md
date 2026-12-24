@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: montreal-le-vieux-montreal
-srcHash: '6598e0995cef'
+srcHash: '7b582800dd09'
 title: 'El Viejo Montreal (Le Vieux Montréal): guía de viaje de Montreal (4.7★)'
-description: Esta ficha sitúa el Viejo Montreal (Le Vieux Montréal), el casco antiguo de la ciudad, en la Place d'Armes, la plaza que se abre frente a la Basílica de Notre-Dame. Con 4.7★ (711 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: Esta ficha sitúa el Viejo Montreal (Le Vieux Montréal), el casco antiguo de la ciudad, en la Place d'Armes, la plaza que se abre frente a la Basílica de Notre-Dame. Para llegar, tome la Línea Naranja del metro hasta la estación Place-d'Armes y camine cuesta abajo unos minutos. Recorrer a pie la plaza, la Rue Saint-Paul, la Place Jacques-Cartier y el Viejo Puerto lleva entre dos y cuatro horas.
+description: El mejor punto de partida para recorrer el Viejo Montreal (Le Vieux Montréal), el casco antiguo de la ciudad, es la Place d'Armes, la plaza que se abre frente a la Basílica de Notre-Dame. Con 4.7★ (711 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
+quickAnswer: El mejor punto de partida para recorrer el Viejo Montreal (Le Vieux Montréal), el casco antiguo de la ciudad, es la Place d'Armes, la plaza que se abre frente a la Basílica de Notre-Dame. Para llegar, tome la Línea Naranja del metro hasta la estación Place-d'Armes y camine cuesta abajo unos minutos. Recorrer a pie la plaza, la Rue Saint-Paul, la Place Jacques-Cartier y el Viejo Puerto lleva entre dos y cuatro horas.
 faq:
   - q: ¿Cuál es la estación de metro más cercana al Viejo Montreal, en la Place d'Armes?
     a: La más próxima es la estación Place-d'Armes, de la Línea Naranja (Línea 2). Desde allí, la plaza queda a un corto paseo hacia el sur por la Côte de la Place-d'Armes. Las estaciones Champ-de-Mars y Square-Victoria–OACI, también de la Línea Naranja, dan servicio a los extremos este y oeste del Viejo Montreal.
@@ -18,13 +18,13 @@ faq:
     a: Sí, siempre que se abrigue para un frío de verdad y camine con precaución sobre el empedrado helado. Las calles están más tranquilas que en verano, y lugares cubiertos como la basílica o Pointe-à-Callière ofrecen buenas pausas. Consulte en los sitios oficiales de cada lugar los horarios de temporada vigentes.
 ---
 
-Colóquese en el centro de la Place d'Armes y gire despacio sobre sí mismo. En una sola vuelta abarcará casi tres siglos de arquitectura montrealesa: la fachada neogótica de una iglesia, el muro de un seminario del siglo XVII, un banco neoclásico coronado por una cúpula y dos de los primeros edificios de oficinas en altura. Esta ficha está situada en esa plaza, que es además el mejor punto de partida para descubrir el Viejo Montreal.
+Colóquese en el centro de la Place d'Armes y gire despacio sobre sí mismo. En una sola vuelta abarcará casi tres siglos de arquitectura montrealesa: la fachada neogótica de una iglesia, el muro de un seminario del siglo XVII, un banco neoclásico coronado por una cúpula y dos de los primeros edificios de oficinas en altura. No hay mejor punto de partida para descubrir el Viejo Montreal.
 
 ## Primeros pasos en la Place d'Armes
 
 La plaza es un rectángulo pavimentado en torno a un único monumento de bronce. La estatua representa a Paul de Chomedey de Maisonneuve, fundador en 1642 del asentamiento francés de Ville-Marie, y es obra de Louis-Philippe Hébert, que la esculpió en la década de 1890. Merece la pena observar de cerca las figuras que rodean el pedestal, entre ellas la figura iroquesa que ocupa una de las esquinas.
 
-No se trata de una pieza de museo, sino de una plaza con vida propia. Los oficinistas la atraviesan a toda prisa, en los meses templados las calesas aguardan en sus bordes y la escalinata de la basílica hace las veces de punto de encuentro para todo el mundo. Antes de seguir, siéntese unos minutos en la base del monumento: desde allí se comprende cómo se organiza el resto del barrio.
+No se trata de una pieza de museo, sino de una plaza con vida propia. Los oficinistas la atraviesan a toda prisa y la escalinata de la basílica hace las veces de punto de encuentro para todo el mundo. Antes de seguir, siéntese unos minutos en la base del monumento: desde allí se comprende cómo se organiza el resto del barrio.
 
 ## Los cuatro costados de la plaza
 
@@ -69,12 +69,12 @@ Algunas costumbres prácticas:
 
 ## Las estaciones entre calles de piedra
 
-El ambiente del barrio cambia mucho según el mes. Desde finales de la primavera hasta comienzos del otoño, las terrazas de la Place Jacques-Cartier se llenan, los artistas callejeros actúan en las plazas y el paseo del Viejo Puerto vive su momento de mayor animación. Es también la época en que las calesas se alinean en la Place d'Armes.
+El ambiente del barrio cambia mucho según el mes. Desde finales de la primavera hasta comienzos del otoño, las terrazas de la Place Jacques-Cartier se llenan, los artistas callejeros actúan en las plazas y el paseo del Viejo Puerto vive su momento de mayor animación. Las calesas que aparecen en las fotos antiguas ya no circulan: la ciudad las prohibió a partir de 2020.
 
 En invierno, la ciudad es otra. En Montreal hace un frío intenso y el empedrado puede helarse, así que conviene caminar con cuidado. A cambio, las fachadas de piedra lucen nítidas bajo la nieve y las calles secundarias están mucho más tranquilas. Refugiarse en la basílica o en Pointe-à-Callière es una buena manera de entrar en calor entre paseo y paseo.
 
 Sea cual sea la estación, el momento más tranquilo en la Place d'Armes suele ser primera hora de la mañana, antes de que los grupos de visitas guiadas y los excursionistas se congreguen en la escalinata de la basílica. Las noches también merecen la pena, pues tras el anochecer se iluminan muchas fachadas del casco antiguo.
 
-## El lugar de esta ficha
+## Unas horas o un día entero
 
-Esta ficha cuenta con relativamente pocas reseñas, lo que invita a tomarla como un punto de partida más que como un monumento aislado. Tome la Place d'Armes como referencia, descifre la plaza y deje que la pendiente le lleve hasta el río. En unas pocas horas verá lo esencial; con un día completo podrá añadir un museo y una comida sin prisas en la Rue Saint-Paul.
+Tome la Place d'Armes como referencia, descifre la plaza y deje que la pendiente le lleve hasta el río. En unas pocas horas verá lo esencial; con un día completo podrá añadir un museo y una comida sin prisas en la Rue Saint-Paul.

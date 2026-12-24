@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monterrey-maraton-powerade-monterrey
-srcHash: 'b22395600b97'
+srcHash: '79c5972617bb'
 title: 'Maratón Powerade Monterrey: fechas, entradas y sede (Monterrey)'
 description: El Maratón Powerade Monterrey, uno de los grandes maratones urbanos de México, recorre las calles de Monterrey, Nuevo León. La fecha de la edición de 2026 es el 13 de diciembre de 2026.
 quickAnswer: La fecha de la edición de 2026 del Maratón Powerade Monterrey es el 13 de diciembre de 2026. El recorrido transcurre por las calles de Monterrey, Nuevo León, y la prueba figura entre los grandes maratones urbanos de México. Los corredores necesitan inscribirse, mientras que el público puede verla gratis desde cualquier punto del circuito. En su sitio oficial, el organizador publica el lugar de salida y meta, el mapa del recorrido y los enlaces de inscripción.
@@ -40,7 +40,7 @@ Para un maratón no se compran entradas. Los corredores se inscriben para obtene
 
 La inscripción se gestiona en el sitio oficial del organizador, donde también figuran las marcas mínimas exigidas, si las hay, las normas de edad y el procedimiento para recoger el paquete de corredor. Los grandes maratones mexicanos suelen organizar una exposición en los días previos a la salida. Allí se entregan el dorsal, el chip de cronometraje y la camiseta, y normalmente se pide una identificación con fotografía y el comprobante de inscripción.
 
-Las cuotas las fija el organizador y aparecen junto al formulario de inscripción. Esta guía no recoge cifras, ya que los precios varían según el tramo de tarifas y la edición.
+Las cuotas las fija el organizador y aparecen junto al formulario de inscripción. Los precios varían según el tramo de tarifas y la edición.
 
 ## Diciembre a los pies del Cerro de la Silla
 

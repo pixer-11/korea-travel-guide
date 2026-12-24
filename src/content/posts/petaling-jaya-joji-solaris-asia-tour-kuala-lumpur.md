@@ -34,7 +34,7 @@ faq:
   - q: How do people usually get to the venue?
     a: Most combine rail and Grab. The LRT Kelana Jaya Line and MRT Kajang Line both serve PJ from KL Sentral, and the final stretch is usually done by Grab. Weeknight traffic on the Federal Highway and LDP puts many people off driving.
   - q: What songs does Joji play?
-    a: This guide doesn't list the setlist. His catalogue includes "Slow Dancing in the Dark" from Ballads 1 and "Glimpse of Us" from Smithereens, and his shows are known for quiet, sing-along ballads.
+    a: His catalogue includes "Slow Dancing in the Dark" from Ballads 1 and "Glimpse of Us" from Smithereens, and his shows are known for quiet, sing-along ballads.
   - q: What is the weather like in early December?
     a: December is northeast monsoon season in the Klang Valley, and heavy evening downpours are common. Attendees usually carry a compact umbrella or a light rain jacket and expect slower Grab pickups when it rains after the show.
 aiGenerated: true
@@ -64,7 +64,7 @@ His catalogue includes:
 - **Nectar** (2020)
 - **Smithereens** (2022), which includes "Glimpse of Us"
 
-This guide doesn't list a setlist or a support act. What fans of his earlier tours know is the mood: slow, melancholy songs that thousands of people sing along to quietly, with phones held up during the big ballads.
+What fans of his earlier tours know is the mood: slow, melancholy songs that thousands of people sing along to quietly, with phones held up during the big ballads.
 
 ## Idea Live Arena and Petaling Jaya
 
@@ -82,7 +82,7 @@ Inside the Klang Valley, the usual pattern looks like this:
 - **Grab:** the default ride-hailing app here, and the way most concertgoers cover the final stretch from a station to the venue.
 - **Driving:** possible, but weekday traffic and event-night parking put many people off.
 
-This guide doesn't name the arena's nearest station. Fans normally pin the venue in Google Maps or Grab and let the app route them.
+Fans normally pin the venue in Google Maps or Grab and let the app route them.
 
 ## Queues, Phones and Paying Cashless
 

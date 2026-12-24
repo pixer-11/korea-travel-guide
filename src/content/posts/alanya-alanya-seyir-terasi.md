@@ -70,7 +70,7 @@ Timing makes a bigger difference here than at most viewpoints. At midday the sun
 
 Late afternoon is better. Low sun picks out the walls and towers on the peninsula, and the sea goes from glare to a deep blue. Stay into dusk and the lights come on across the town, tracing the coast road along the bay.
 
-Spring and autumn usually bring clearer air than high summer. They're also kinder for the walk from wherever your taxi drops you. Hours aren't published here, so check Google Maps before planning an evening visit.
+Spring and autumn usually bring clearer air than high summer. They're also kinder for the walk from wherever your taxi drops you. Check Google Maps for the opening hours before planning an evening visit.
 
 ## Riding up and getting back down
 

@@ -112,7 +112,7 @@ You come in through an exhibition ring on the ground floor. Panels, objects and 
 
 The crowd pattern is clear. On weekdays it stays quiet across the whole 10am–5pm window, so a Tuesday or Wednesday morning is the easy choice. On weekends the drum fills between 11am and 4pm, and the tower stairs get crowded. If Saturday or Sunday is your only option, come right at opening, 10am, and get an early stretch to yourself.
 
-Opening hours are not listed here and they change by season. Confirm them on the official website, along with current ticket prices, before you set out. Most visitors book online and show the ticket on their phone at the door. Germany still runs on cash more than many countries do, so carry some euros as a fallback.
+Opening hours change by season. Confirm them on the official website, along with current ticket prices, before you set out. Most visitors book online and show the ticket on their phone at the door. Germany still runs on cash more than many countries do, so carry some euros as a fallback.
 
 A few house habits help. Let people finish their photo before you take the railing spot, and keep your voice down when the lights dim. Families with children come here a lot, so the lower platforms stay busy. If you want stillness, go to the top.
 

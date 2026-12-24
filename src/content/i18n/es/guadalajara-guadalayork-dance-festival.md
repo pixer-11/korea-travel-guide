@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-guadalayork-dance-festival
-srcHash: '030f16888be5'
+srcHash: 'af597a148c7e'
 title: 'Festival de Baile Guadalayork en Guadalajara: fechas, entradas y sede'
 description: Las fechas de la edición de 2027 del Festival de Baile Guadalayork son del 27 al 31 de enero. Los cinco días transcurren en el HMB Hotel Guadalajara.
 quickAnswer: Las fechas de la edición de 2027 del Festival de Baile Guadalayork (Guadalayork Dance Festival) son del 27 al 31 de enero, en Guadalajara. Los cinco días tienen como sede el HMB Hotel Guadalajara. Su programa combina talleres de salsa, bachata, zouk y baile afrocubano con fiestas sociales por la noche. Los organizadores publican en sus propios canales los pases, las entradas y el horario de clases.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué estilos de baile abarca el festival?
     a: Salsa, bachata, zouk y baile afrocubano. Durante el día hay talleres y por la noche, baile social. Los organizadores publican en sus propios canales el horario de clases y la lista de profesores.
   - q: ¿Dónde se consiguen las entradas y los pases?
-    a: Los pases los venden los propios organizadores, que publican en sus canales los enlaces de compra y los tipos de pase vigentes. Aquí no se indican precios.
+    a: Los pases los venden los propios organizadores, que publican en sus canales los enlaces de compra y los tipos de pase vigentes.
   - q: ¿Cómo se llega a Guadalajara para el festival?
     a: La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Guadalajara (GDL), situado al sur de la ciudad. Hasta el hotel se puede ir en taxi autorizado del aeropuerto o con aplicaciones de transporte como Uber y DiDi. Tras las fiestas que terminan tarde, lo habitual es volver en un coche de aplicación.
   - q: ¿Qué se puede hacer cerca entre clase y clase?

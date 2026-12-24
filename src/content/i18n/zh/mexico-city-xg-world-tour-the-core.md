@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-xg-world-tour-the-core
-srcHash: 'fd1e0a212718'
+srcHash: 'e59a7b27353a'
 title: 'XG World Tour: The Core墨西哥城站：日期、门票与场馆'
 description: 'XG World Tour: The Core墨西哥城站的日程为2026年11月22日（星期日），地点为墨西哥城阿斯卡波特萨尔科区（Azcapotzalco）的Arena CDMX，这一场是巡演北美段的收官场。'
 quickAnswer: 'XG World Tour: The Core墨西哥城站的日程为2026年11月22日（星期日），地点为墨西哥城阿斯卡波特萨尔科区（Azcapotzalco）的Arena CDMX，这一场是巡演北美段的收官场。场馆紧邻地铁6号线Ferrería/Arena Ciudad de México站，主办方在官网公布了购票链接。'
@@ -13,7 +13,7 @@ faq:
   - q: Arena CDMX和Arena México是同一个地方吗？
     a: 不是。Arena México是多克托雷斯区的墨西哥摔角馆；Arena CDMX是另一座规模大得多的场馆，位于阿斯卡波特萨尔科区的Avenida de las Granjas，再往北约10公里。
   - q: 演出门票在哪里购买？
-    a: 主办方在官网公布了购票链接。本文不涉及票价和座位信息。
+    a: 主办方在官网公布了购票链接。
   - q: 在Arena CDMX看演出，住在哪里比较合适？
     a: 多数游客住在北罗马区、孔德萨区、华雷斯区、波兰科区或历史中心区，看演出时再北上。其中历史中心区和波兰科区乘地铁返程更方便。
 ---
@@ -32,7 +32,7 @@ XG共有七名成员：Jurin、Chisa、Hinata、Juria、Maya、Harvey和Cocona�
 - **场馆**：Arena CDMX，墨西哥城阿斯卡波特萨尔科区
 - **门票**：主办方在官网公布了购票链接
 
-本文不列举票价、入场时间和歌单。XG的作品包括《Shooting Star》《Left Right》《Woke Up》和《Mascara》等，但某一晚具体唱哪些歌，制作团队以外无人知晓。
+XG的作品包括《Shooting Star》《Left Right》《Woke Up》和《Mascara》等。
 
 ## Arena CDMX不是Arena México
 

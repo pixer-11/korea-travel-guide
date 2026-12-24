@@ -56,16 +56,16 @@ tags:
   - "old quarter"
 quickAnswer: "Machiya Street is a quiet lane of old wooden townhouses in Miyajima's Saiwaicho district (Hatsukaichi, Hiroshima), one block inland from the crowded Omotesando shopping arcade. It's a public street, open at all hours, and a stroll takes 20 to 40 minutes. On weekends, skip 10am–5pm, when the day-trippers are there, and go between 6pm and 8pm, the calmest window."
 faq:
-  - q: "Where exactly is Machiya Street?"
-    a: "It's on Miyajima (Itsukushima Island), in the Saiwaicho district of Hatsukaichi, Hiroshima Prefecture. It runs parallel to the Omotesando shopping arcade, one block inland, between the ferry pier area and the Senjokaku and five-storey pagoda hill above Itsukushima Shrine."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's calmest between 6pm and 8pm. Avoid 10am–5pm on weekends, when the day-trip crowds overflow onto the street. We don't have weekday crowd figures, so no weekday window is given here."
-  - q: "How do I get there from Hiroshima city?"
-    a: "Take the JR Sanyo Line or Hiroden streetcar Line 2 to Miyajimaguchi. Then catch the JR or Matsudai ferry, about 10 minutes, to Miyajima pier and walk toward the shrine, turning one block inland from Omotesando. Check the last ferry times back before planning an evening visit."
-  - q: "How long should I spend there?"
-    a: "The street itself takes 20 to 40 minutes at a slow pace. Add time for a café stop, and walk it on the way to Senjokaku, the pagoda and Itsukushima Shrine at the far end."
-  - q: "Are the houses open to visitors?"
-    a: "The street is public and open 24 hours, but many of the machiya are private homes. Only those that now run as cafés, guesthouses or shops can be entered, during their own business hours. Please don't photograph into residences."
+  - q: Where exactly is Machiya Street?
+    a: It's on Miyajima (Itsukushima Island), in the Saiwaicho district of Hatsukaichi, Hiroshima Prefecture. It runs parallel to the Omotesando shopping arcade, one block inland, between the ferry pier area and the Senjokaku and five-storey pagoda hill above Itsukushima Shrine.
+  - q: When is the quietest time to visit?
+    a: On weekends it's calmest between 6pm and 8pm. Avoid 10am–5pm on weekends, when the day-trip crowds overflow onto the street.
+  - q: How do I get there from Hiroshima city?
+    a: Take the JR Sanyo Line or Hiroden streetcar Line 2 to Miyajimaguchi. Then catch the JR or Matsudai ferry, about 10 minutes, to Miyajima pier and walk toward the shrine, turning one block inland from Omotesando. Check the last ferry times back before planning an evening visit.
+  - q: How long should I spend there?
+    a: The street itself takes 20 to 40 minutes at a slow pace. Add time for a café stop, and walk it on the way to Senjokaku, the pagoda and Itsukushima Shrine at the far end.
+  - q: Are the houses open to visitors?
+    a: The street is public and open 24 hours, but many of the machiya are private homes. Only those that now run as cafés, guesthouses or shops can be entered, during their own business hours. Please don't photograph into residences.
 aiGenerated: true
 draft: false
 ---

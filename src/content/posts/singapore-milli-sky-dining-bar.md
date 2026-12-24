@@ -8,12 +8,12 @@ pubDate: '2026-10-05'
 tags:
   - singapore
   - new & trending
-quickAnswer: 'Milli: Sky Dining & Bar sits on the roof of National Gallery Singapore in the Civic District, a short walk from City Hall MRT. It opened on 31 May 2026 over two storeys, with forward-looking Singaporean food from Chef LG Han, cocktails from Vijay Mudaliar, DJ sets and no cover charge. Book ahead and confirm current hours before you go, since none have been published here.'
+quickAnswer: 'Milli: Sky Dining & Bar sits on the roof of National Gallery Singapore in the Civic District, a short walk from City Hall MRT. It opened on 31 May 2026 over two storeys, with forward-looking Singaporean food from Chef LG Han, cocktails from Vijay Mudaliar, DJ sets and no cover charge. Book ahead and confirm current hours before you go.'
 faq:
   - q: 'How do I get to Milli: Sky Dining & Bar?'
     a: Take the MRT to City Hall on the North-South or East-West line. From there it's about a five-minute walk past the Padang to National Gallery Singapore at 1 St Andrew's Road. Milli is on the gallery's rooftop.
   - q: Is there a cover charge at Milli?
-    a: No. Milli has no cover charge, even when DJs are playing. Check the menu for food and drink prices, because none have been published here.
+    a: No. Milli has no cover charge, even when DJs are playing. Check the menu for food and drink prices.
   - q: What's the best time to go for the view?
     a: Book a table shortly before sunset, which is a little after 7pm all year. You'll see the Padang and Marina Bay in daylight, then dusk, then the lit skyline. Check Milli's official channels for current opening hours first.
   - q: Do I need a reservation?
@@ -66,4 +66,4 @@ Singapore sits almost on the equator, so the sun sets at roughly the same time a
 - **Weather:** afternoon and evening thunderstorms are common, especially in the monsoon months. Ask whether your table is covered, and how the rooftop handles rain, when you book.
 - **Timing:** allow about two hours for dinner, or one for drinks at the bar.
 
-Dress codes on Singapore rooftops tend to be smart casual. Milli hasn't published one, so check when you reserve rather than risk being turned away for wearing flip-flops.
+Dress codes on Singapore rooftops tend to be smart casual. Ask about Milli's dress code when you reserve to avoid being turned away for wearing flip-flops.

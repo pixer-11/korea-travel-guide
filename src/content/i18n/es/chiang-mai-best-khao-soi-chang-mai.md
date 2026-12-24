@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-best-khao-soi-chang-mai
-srcHash: '20e91d0c9d06'
+srcHash: '74b64bf35efa'
 title: 'Mejor Khao Soi en Chiang Mai: Dónde comer en Chiang Mai'
 description: 'Ve a Best Khao Soi Chang Mai, en la zona de Phra Singh (dirección: 1, Tambon Phra Sing, Amphoe Mueang Chiang Mai, 50200), para probar un bol clásico de khao soi, el plato norteño tailandés de curry con fideos coronado con fideos de huevo crocantes.'
 quickAnswer: 'Ve a Best Khao Soi Chang Mai, en la zona de Phra Singh (dirección: 1, Tambon Phra Sing, Amphoe Mueang Chiang Mai, 50200), para probar un bol clásico de khao soi, el plato norteño tailandés de curry con fideos coronado con fideos de huevo crocantes. Tiene una sólida calificación de 4.6 sobre 252 reseñas, así que hay que esperar un local sencillo y sin lujos, enfocado en hacer bien el plato antes que en la decoración. Ve por la noche —abre de 4 a 10 p.m. entre semana, de 3 a 10 p.m. los sábados, y cierra los domingos—, pide la versión de pollo o de res, y calcula entre 30 y 45 minutos para sentarte a disfrutar un bol completo con acompañamientos.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué debería pedir en mi primera visita?
     a: 'El khao soi gai (de pollo) es el punto de partida clásico: pollo tierno en un caldo de curry con coco, con fideos de huevo suaves debajo y fideos fritos crocantes encima. Agrega limón, mostaza china encurtida y aceite de chile al gusto.'
   - q: ¿Cuánto cuesta un bol?
-    a: Los precios en los locales especializados en khao soi de Chiang Mai suelen ubicarse en el rango modesto entre comida de calle y restaurante informal; aquí no se listan precios exactos actuales, así que conviene consultarlos al llegar o a través de una app de delivery como Grab o LINE MAN.
+    a: Los precios en los locales especializados en khao soi de Chiang Mai suelen ubicarse en el rango modesto entre comida de calle y restaurante informal. Conviene consultar los precios actuales al llegar o a través de una app de delivery como Grab o LINE MAN.
   - q: ¿Cuánto tiempo debería planear pasar aquí?
     a: Calcula entre 30 y 45 minutos para una comida tranquila y sentado, incluyendo una posible espera corta poco después de la apertura. El local abre a las 4 p.m. entre semana y a las 3 p.m. los sábados, que es cuando suele haber más gente. Ten en cuenta que cierra los domingos.
   - q: ¿Qué más vale la pena visitar cerca?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: assago-cesare-cremonini-concerts-milan
-srcHash: '4dfa4906ad48'
+srcHash: 'f4c139eb8dde'
 title: 'Conciertos de Cesare Cremonini en Milán: fechas, entradas y recinto (Assago)'
 description: 'Los conciertos de Cesare Cremonini en Milán son en el Unipol Forum de Assago, al suroeste de la ciudad, durante varias noches seguidas: las fechas van del 15 al 19 de diciembre de 2026.'
 quickAnswer: Los conciertos de Cesare Cremonini en Milán son en el Unipol Forum de Assago, una localidad situada justo al suroeste de Milán. Se trata de varias noches seguidas, con fechas del 15 al 19 de diciembre de 2026. El pabellón está a pocos minutos a pie de la estación Assago Milanofiori Forum, en la línea verde M2 del metro, y la mayoría del público va y vuelve por esa vía. Las fechas y los enlaces de venta de entradas figuran en los canales oficiales de Cremonini y en el calendario de eventos del Unipol Forum.
@@ -35,7 +35,7 @@ Su repertorio alterna baladas al piano con un pop luminoso y de gran formato. En
 - "Nessuno vuole essere Robin"
 - "Buon viaggio (Share the Love)"
 
-Aquí no se incluye ningún repertorio, porque no se ha publicado el de estas noches. Lo que sí cabe esperar es un público que canta: en los pabellones italianos, corear un estribillo conocido se vive como una obligación compartida y no como un placer íntimo.
+Cabe esperar un público que canta: en los pabellones italianos, corear un estribillo conocido se vive como una obligación compartida y no como un placer íntimo.
 
 ## El Unipol Forum de Assago
 

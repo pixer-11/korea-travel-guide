@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gudauri-gudauri-ski-tbilisi-wine-culture-week
-srcHash: 'e167dd7e7b38'
+srcHash: '2f57d874239e'
 title: 'Gudauri Ski & Tbilisi Wine Culture Week: fechas, entradas y sede (Gudauri)'
 description: La Gudauri Ski & Tbilisi Wine Culture Week es un viaje guiado de Swallow Don't Spit Wine que combina el esquí en Gudauri con el vino de Tiflis y de la región de Kajetia.
 quickAnswer: 'La Gudauri Ski & Tbilisi Wine Culture Week es un viaje guiado de Swallow Don''t Spit Wine que combina el esquí en Gudauri con el vino de Tiflis y de la región de Kajetia. Las fechas de la edición de 2027 corresponden a dos salidas de una semana cada una: del 6 al 13 de febrero y del 14 al 21 de febrero. Las entradas y el itinerario completo están publicados en swallowdontspitwine.com.'
@@ -86,6 +86,6 @@ La comida llega en oleadas, no por platos. Cabe esperar khachapuri (pan relleno 
 
 ## Dónde encontrar los detalles
 
-Swallow Don't Spit Wine publica en la página del viaje, en swallowdontspitwine.com, el itinerario, lo que incluye cada salida y la compra de entradas. Los precios figuran allí y no se reproducen en esta guía.
+Swallow Don't Spit Wine publica en la página del viaje, en swallowdontspitwine.com, el itinerario, lo que incluye cada salida y la compra de entradas. Los precios también figuran en la página del viaje.
 
 En los viajes de esquí guiados, los participantes suelen llevar sus propias botas y su ropa de abrigo y alquilar los esquís en destino. La mayoría, además, llega a Tiflis con un día de margen, porque en febrero el tiempo en la Carretera Militar Georgiana no siempre respeta los horarios.

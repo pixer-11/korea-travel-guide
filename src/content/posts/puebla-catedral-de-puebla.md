@@ -79,32 +79,15 @@ quickAnswer: >-
   8am–8pm. So for the calmest nave, go on a weekday.
 faq:
   - q: When is the quietest time to visit Catedral de Puebla?
-    a: >-
-      Typical foot-traffic data puts the quietest windows at 7am–8am and
-      8pm–11pm on both weekdays and weekends. Weekends are busiest from 8am–8pm,
-      so a weekday visit is the calmest option.
+    a: Typical foot-traffic data puts the quietest windows at 7am–8am and 8pm–11pm on both weekdays and weekends. Weekends are busiest from 8am–8pm, so a weekday visit is the calmest option.
   - q: How long should I spend inside?
-    a: >-
-      Around 45 minutes to an hour covers the nave, the octagonal high altar,
-      the Altar de los Reyes and the side chapels. Allow longer if you also want
-      to see the Biblioteca Palafoxiana next door.
+    a: Around 45 minutes to an hour covers the nave, the octagonal high altar, the Altar de los Reyes and the side chapels. Allow longer if you also want to see the Biblioteca Palafoxiana next door.
   - q: Can I visit during Mass?
-    a: >-
-      You can attend, but don't sightsee during a service. Sit quietly or come
-      back later, and keep the flash off at all times. Opening and Mass times
-      aren't confirmed here, so check parish notices before you go.
+    a: You can attend, but don't sightsee during a service. Sit quietly or come back later, and keep the flash off at all times. Check parish notices for opening and Mass times before you go.
   - q: How do I get to the cathedral from Mexico City?
-    a: >-
-      Take a long-distance bus to Puebla's CAPU terminal, which takes roughly
-      two hours depending on traffic. Then take a taxi or ride-hail to the
-      Zócalo in the Centro Histórico. The cathedral faces the square on Calle 16
-      de Septiembre.
+    a: Take a long-distance bus to Puebla's CAPU terminal, which takes roughly two hours depending on traffic. Then take a taxi or ride-hail to the Zócalo in the Centro Histórico. The cathedral faces the square on Calle 16 de Septiembre.
   - q: What else is nearby?
-    a: >-
-      The Biblioteca Palafoxiana is right behind the cathedral. The Templo de
-      Santo Domingo and its Capilla del Rosario are a few blocks north on 5 de
-      Mayo. Callejón de los Sapos and the Barrio del Artista are a short walk
-      away.
+    a: The Biblioteca Palafoxiana is right behind the cathedral. The Templo de Santo Domingo and its Capilla del Rosario are a few blocks north on 5 de Mayo. Callejón de los Sapos and the Barrio del Artista are a short walk away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-05'
@@ -143,7 +126,7 @@ The foot-traffic forecast is unusually clear here. The quietest windows run from
 
 Weekends are the problem. From 8am–8pm on Saturdays and Sundays, the cathedral is at its busiest, with families, tour groups and Mass-goers all in the nave together. If you only have a weekend, try to avoid the middle of that window. A weekday visit gives you the chapels with far fewer people in your sightline.
 
-No opening hours are confirmed for this guide. Check the parish notices or the official diocesan channels before you go, especially around Holy Week and other major feasts.
+Check the parish notices or the official diocesan channels before you go, especially around Holy Week and other major feasts.
 
 ## Behaving well during Mass
 

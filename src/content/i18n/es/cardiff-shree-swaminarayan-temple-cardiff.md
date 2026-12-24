@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-shree-swaminarayan-temple-cardiff
-srcHash: '6ccd223a544b'
+srcHash: '71a7c45c8f80'
 title: 'Templo Shree Swaminarayan: guía de viaje de Cardiff (4.7★)'
 description: En el número 4 de Merches Place, en la zona de Grangetown y Riverside, a poca distancia a pie al sur de la estación de Cardiff Central, se encuentra el templo Shree Swaminarayan de Cardiff. Con 4.7★ (233 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y qué conviene saber.
 quickAnswer: 'El templo Shree Swaminarayan de Cardiff está en el número 4 de Merches Place, en la zona de Grangetown y Riverside, a un corto paseo al sur de la estación de Cardiff Central. Abre en dos franjas: actualmente, todas las mañanas de 6:30 a 9:00am, y por la tarde de 4:00 a 7:00pm entre semana y de 4:00 a 6:45pm los fines de semana. Procure llegar dentro de uno de esos horarios, descálcese en la entrada y reserve entre 30 y 45 minutos para la visita.'
@@ -40,7 +40,7 @@ Entre las 9am y las 4pm las puertas están cerradas, de modo que si va a mediod�
 
 Cada franja tiene su propio ambiente. En los templos swaminarayan, la mañana suele comenzar con las primeras oraciones del día: se abre el altar y se saluda a las deidades. Es el momento ideal para los madrugadores y para quienes vayan a pasar después una jornada completa en el centro de la ciudad.
 
-Para la mayoría de los viajeros, sin embargo, resulta más práctica la tarde. Encaja bien después de un día en el castillo de Cardiff o en la bahía, y es cuando suelen acudir quienes trabajan durante el día. El arti, ritual en el que se mecen lámparas ante las deidades mientras se canta, forma parte de la práctica del templo. Como aquí no se indica la hora exacta del arti, pregunte en la entrada si desea presenciarlo.
+Para la mayoría de los viajeros, sin embargo, resulta más práctica la tarde. Encaja bien después de un día en el castillo de Cardiff o en la bahía, y es cuando suelen acudir quienes trabajan durante el día. El arti, ritual en el que se mecen lámparas ante las deidades mientras se canta, forma parte de la práctica del templo. Si desea presenciar el arti, pregunte en la entrada a qué hora se celebra.
 
 ## Cómo llegar a Merches Place
 

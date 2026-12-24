@@ -64,7 +64,7 @@ The American names give the event its home-crowd feel. Ben Shelton, Taylor Fritz
 
 ## Sessions and tickets on dallasopen.com
 
-Tickets are sold by single session on dallasopen.com, the tournament's official site. The site also carries the schedule and the event's dates. Prices aren't printed here; they appear on dallasopen.com next to each session.
+Tickets are sold by single session on dallasopen.com, the tournament's official site. The site also carries the schedule and the event's dates. Prices appear next to each session on dallasopen.com.
 
 Most fans plan around the shape of the week:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puebla-catedral-de-puebla
-srcHash: 'e997fb27f9cb'
+srcHash: '8abf331405b7'
 title: 'Catedral de Puebla: guía de viaje (4.8★)'
 description: 'En el costado sur del Zócalo, en pleno Centro Histórico de Puebla, se alza la catedral, cuya entrada es gratuita siempre que no haya oficio en curso; dedíquele entre 45 minutos y una hora. 4.8★ (19,604 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Catedral de Puebla ocupa el costado sur del Zócalo, en el Centro Histórico de la ciudad. Si no hay ningún oficio en curso, se puede entrar gratis, y basta con reservar entre 45 minutos y una hora para recorrerla. Según la afluencia habitual, las franjas más tranquilas van de 7am–8am y de 8pm–11pm tanto entre semana como en fin de semana, aunque los sábados y domingos la máxima afluencia se concentra de 8am–8pm. Si busca la nave en calma, lo mejor es ir entre semana.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al interior?
     a: Con unos 45 minutos o una hora se pueden ver la nave, el altar mayor octogonal, el Altar de los Reyes y las capillas laterales. Si además quiere visitar la Biblioteca Palafoxiana, que está justo al lado, calcule algo más de tiempo.
   - q: ¿Se puede visitar durante la misa?
-    a: Puede asistir a ella, pero no haga turismo mientras se celebra un oficio. Siéntese en silencio o vuelva más tarde, y no use el flash en ningún momento. Como esta guía no ha podido confirmar los horarios de apertura ni de misas, consulte los avisos parroquiales antes de ir.
+    a: Puede asistir a ella, pero no haga turismo mientras se celebra un oficio. Siéntese en silencio o vuelva más tarde, y no use el flash en ningún momento. Antes de ir, consulte los horarios de apertura y de misas en los avisos parroquiales.
   - q: ¿Cómo se llega a la catedral desde la Ciudad de México?
     a: Tome un autobús de largo recorrido hasta la terminal CAPU de Puebla; el viaje dura unas dos horas, según el tráfico. Desde allí, vaya en taxi o en un vehículo de aplicación hasta el Zócalo, en el Centro Histórico. La catedral da a la plaza por la Calle 16 de Septiembre.
   - q: ¿Qué más hay cerca?
@@ -51,7 +51,7 @@ En este caso, la previsión de afluencia es especialmente clara. Las franjas má
 
 El inconveniente está en los fines de semana. Los sábados y domingos, de 8am–8pm, la catedral alcanza su máxima afluencia: familias, grupos organizados y fieles que asisten a misa coinciden en la nave. Si solo dispone del fin de semana, procure evitar la parte central de esa franja. Entre semana, en cambio, podrá recorrer las capillas con mucha menos gente delante.
 
-Esta guía no ha podido confirmar los horarios de apertura. Antes de ir, consulte los avisos parroquiales o los canales oficiales de la diócesis, sobre todo en Semana Santa y otras festividades importantes.
+Antes de ir, consulte los avisos parroquiales o los canales oficiales de la diócesis, sobre todo en Semana Santa y otras festividades importantes.
 
 ## Cómo comportarse durante la misa
 

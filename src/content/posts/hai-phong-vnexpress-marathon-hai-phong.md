@@ -62,7 +62,7 @@ Longer distances at Vietnamese road races usually start in the dark, before sunr
 
 ## Where the venue, course and entries live
 
-The organiser publishes the dates, the start and finish venue, the course map and the entry links on its official VnExpress Marathon site. Race "tickets" here are race entries: you register for a distance, not buy a seat. Entry prices and any category limits appear on that same registration page, and this guide gives no figures.
+The organiser publishes the dates, the start and finish venue, the course map and the entry links on its official VnExpress Marathon site. Race "tickets" here are race entries: you register for a distance, not buy a seat. Entry prices and any category limits appear on that same registration page.
 
 Spectators need no ticket. Anyone can stand along the open road course. Most supporters gather near the finish area, where runners bunch up and the finisher photos get taken.
 

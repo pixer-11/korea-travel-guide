@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: milan-kodaline-concert
-srcHash: '0ea7ad1d776b'
+srcHash: '2b69fb7454ae'
 title: Kodaline米兰演唱会：日期、门票与场馆
 description: Kodaline米兰演唱会的日期为2026年12月3日，场馆是Alcatraz Milano。这家大型站票俱乐部位于米兰城北的Via Valtellina。
-quickAnswer: Kodaline米兰演唱会的日期为2026年12月3日，场馆是位于米兰城北Via Valtellina的大型站票俱乐部Alcatraz Milano。距离最近的地铁站是黄色M3线的Maciachini站，步行约10分钟。门票购买链接由本场演出的官方售票方提供，本页不列出票价和演出时刻。
+quickAnswer: Kodaline米兰演唱会的日期为2026年12月3日，场馆是位于米兰城北Via Valtellina的大型站票俱乐部Alcatraz Milano。距离最近的地铁站是黄色M3线的Maciachini站，步行约10分钟。门票购买链接由本场演出的官方售票方提供。
 faq:
   - q: Kodaline米兰演唱会的时间和地点是？
     a: Kodaline米兰演唱会的日期为2026年12月3日，场馆是Alcatraz Milano，地址为Via Valtellina 25。场馆位于伊索拉区（Isola）北缘。
@@ -40,7 +40,7 @@ faq:
 
 这是一场站票演出，而不是设有编号座位的体育馆演唱会。观众从前往后站满整个场地，吧台则沿大厅一侧排开。舞台有一定高度，场地又是宽而不深，所以在场内大部分位置都能看得比较清楚。
 
-本文不列出本场的曲目单和暖场嘉宾。Kodaline的作品从2013年的首张专辑*In a Perfect World*一路延续至今，歌迷入场时通常期待既能听到早期热门单曲，也能听到后来的新作。
+Kodaline的作品从2013年的首张专辑*In a Perfect World*一路延续至今，歌迷入场时通常期待既能听到早期热门单曲，也能听到后来的新作。
 
 12月初的米兰天气寒冷，常常起雾，傍晚时分天就黑了。场内人头攒动，温度却升得很快，所以歌迷大多采用叠穿，热了就脱下来拿在手里。
 

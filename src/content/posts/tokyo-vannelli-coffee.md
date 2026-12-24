@@ -58,7 +58,7 @@ faq:
   - q: When is the best time to visit to avoid crowds?
     a: Given it just opened as a global flagship in February 2026, expect strong interest, especially on weekends. A weekday morning is your best bet for time with the showcase without a long wait.
   - q: Do I need a reservation, and what should I confirm before going?
-    a: Reservation policy and hours weren't confirmed at publication, so check Vannelli Coffee's official channels shortly before your visit to confirm current opening hours and whether the showcase experience requires booking.
+    a: Shortly before your visit, check Vannelli Coffee's official channels for current opening hours and whether the showcase experience requires booking.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-19'

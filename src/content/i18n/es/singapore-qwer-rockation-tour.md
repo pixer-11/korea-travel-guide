@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-qwer-rockation-tour
-srcHash: 'a5c81ef0ccd8'
+srcHash: '4c6ea188c8d4'
 title: 'Gira Rockation de QWER en Singapur: fechas, entradas y recinto'
 description: La gira Rockation de QWER tiene dos fechas en Singapur, el 8 y el 9 de enero de 2027. Ambas funciones son en The Theatre at Mediacorp, en el distrito de one-north.
 quickAnswer: La gira Rockation de QWER tiene dos fechas en Singapur, el 8 y el 9 de enero de 2027. Ambas funciones son en The Theatre at Mediacorp, en el distrito de one-north. Las entradas y el horario se publican en ticketmaster.sg. Desde las estaciones de metro (MRT) de Buona Vista, en las líneas Este-Oeste y Circular, y de one-north, en la línea Circular, se llega al teatro tras un breve paseo.
@@ -68,7 +68,7 @@ Ticketmaster Singapur suele enviar las entradas en formato digital, a través de
 
 ## Entradas en ticketmaster.sg
 
-Ticketmaster Singapur es el vendedor oficial de esta parada de la gira, y en la página del evento en ticketmaster.sg se encuentran el plano de asientos, las categorías de precio y las condiciones de compra. Allí figuran los precios de cada categoría; esta guía no recoge ninguna cifra.
+Ticketmaster Singapur es el vendedor oficial de esta parada de la gira, y en la página del evento en ticketmaster.sg se encuentran el plano de asientos, las categorías de precio y las condiciones de compra. Allí figuran los precios de cada categoría.
 
 Con los artistas coreanos de gran demanda, Ticketmaster Singapur suele gestionar la venta mediante una sala de espera virtual. Los compradores acostumbran a iniciar sesión en una cuenta ya existente antes de que se abra la venta, para tener guardados de antemano los datos de pago. En giras de este tipo son habituales las preventas para miembros del club de fans, que, cuando las hay, se detallan en esa misma página.
 

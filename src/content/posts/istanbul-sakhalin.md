@@ -45,7 +45,7 @@ Treat this as a reservation restaurant, not a walk-in. A newly opened, name-chef
 
 - Book ahead through the restaurant's official channels or Zorlu Center's dining directory
 - Confirm current opening hours before you go; a recent opening's schedule can still be settling
-- Ask about tasting-menu or signature-dish options when booking, since specifics weren't confirmed at publication
+- Ask about tasting-menu or signature-dish options when booking
 - Dress code will skew smart-casual to match the mall's upscale retail neighbors
 
 Don't assume prices: fusion seafood from a Michelin-linked chef in a luxury complex sits on the pricier end, but exact menu costs should be checked directly rather than guessed.

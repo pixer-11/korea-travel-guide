@@ -91,7 +91,7 @@ Yucatán cooks differently from the rest of Mexico. The tastes are Maya: achiote
 - **Recado**: spice pastes sold in blocks, achiote red or charred black. They pack flat and survive a suitcase.
 - **Habanero salsa**: it's on the table for a reason. Taste a drop first.
 
-This guide can't vouch for which stalls are inside on any given day. Walk one full lap before you buy, and follow the stools that are already full.
+Walk one full lap before you buy, and follow the stools that are already full.
 
 ## Ordering at the counter
 

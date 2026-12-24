@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: 'fcf75967a814'
+srcHash: '01311f252ab1'
 title: '솜버 ''유 아 더 리즌'' 투어 멕시코시티 공연: 일정, 티켓, 공연장 안내'
 description: 솜버(Sombr)의 '유 아 더 리즌(You Are the Reason)' 투어 멕시코시티 공연 일정은 2027년 1월 29일, 장소는 콜로니아 나폴레스(Colonia Nápoles)의 펩시 센터 WTC(Pepsi Center WTC)입니다.
 quickAnswer: 솜버(Sombr)의 '유 아 더 리즌(You Are the Reason)' 투어 멕시코시티 공연 일정은 2027년 1월 29일, 장소는 콜로니아 나폴레스(Colonia Nápoles)의 펩시 센터 WTC(Pepsi Center WTC)입니다. 이곳은 인수르헨테스 수르 대로(Avenida Insurgentes Sur)에 자리한 세계무역센터 단지 안의 실내 아레나입니다. 메트로부스 1호선 폴리포룸(Poliforum) 정류장에서 조금만 걸으면 도착합니다.
@@ -22,7 +22,7 @@ faq:
 
 날짜는 2027년 1월 29일 금요일입니다. 애절한 신스 사운드의 이별 노래로 휴대폰과 플레이리스트를 사로잡은 뉴욕 출신 싱어송라이터 솜버(Sombr)가 '유 아 더 리즌(You Are the Reason)' 월드 투어를 들고 펩시 센터 WTC(Pepsi Center WTC)를 찾습니다. 이번 투어의 멕시코시티 공연입니다.
 
-공연장은 가사를 한 소절도 빠짐없이 외우는 관객들로 가득 찰 것입니다. '백 투 프렌즈(back to friends)'나 '언드레스드(undressed)' 같은 곡은 숏폼 영상을 타고 인기를 얻은 노래라서, 후렴구가 나오면 관객의 떼창이 스피커 소리를 덮는 경우가 많습니다. 이번 공연의 세트리스트와 오프닝 무대는 투어 측이 아직 공개하지 않았으며, 이 가이드에서도 따로 추측하지 않습니다.
+공연장은 가사를 한 소절도 빠짐없이 외우는 관객들로 가득 찰 것입니다. '백 투 프렌즈(back to friends)'나 '언드레스드(undressed)' 같은 곡은 숏폼 영상을 타고 인기를 얻은 노래라서, 후렴구가 나오면 관객의 떼창이 스피커 소리를 덮는 경우가 많습니다.
 
 ## 세계무역센터 단지 속 공연장
 

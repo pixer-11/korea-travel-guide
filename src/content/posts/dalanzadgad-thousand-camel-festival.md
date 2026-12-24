@@ -66,7 +66,7 @@ Riders and families usually wear the deel, the long belted Mongolian robe. In wi
 
 Dalanzadgad lies roughly 550 km south of Ulaanbaatar. Domestic flights from Chinggis Khaan International Airport cut the trip to a short hop. The paved road south takes most of a day by car, and in winter visitors almost always travel with a local driver rather than driving themselves.
 
-This guide gives no ticket prices. Many foreign visitors attend through Gobi tour operators based in Ulaanbaatar. Their winter packages usually combine flights or road transport, nights in tourist ger camps and a place at the festival. Dalanzadgad also has small hotels for travellers who want a town base.
+Many foreign visitors attend through Gobi tour operators based in Ulaanbaatar. Their winter packages usually combine flights or road transport, nights in tourist ger camps and a place at the festival. Dalanzadgad also has small hotels for travellers who want a town base.
 
 ## Dressing for a January Gobi
 

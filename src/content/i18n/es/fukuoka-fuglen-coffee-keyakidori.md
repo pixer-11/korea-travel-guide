@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fukuoka-fuglen-coffee-keyakidori
-srcHash: 'dd459a03372c'
+srcHash: '0bdb6a814ad4'
 title: 'Fuglen Coffee Keyakidori: guía de viaje de Fukuoka'
 description: El segundo local de Fuglen Coffee en Fukuoka se encuentra en una tranquila calle secundaria cerca de la avenida Keyakidori, en el frondoso distrito de Chuo, conocido por sus boutiques y su paseo arbolado.
 quickAnswer: El segundo local de Fuglen Coffee en Fukuoka se encuentra en una tranquila calle secundaria cerca de la avenida Keyakidori, en el frondoso distrito de Chuo, conocido por sus boutiques y su paseo arbolado. De día funciona como una cafetería de especialidad de barrio y, al caer la noche, se transforma en bar de cócteles, un formato que Fuglen inauguró en Oslo y luego llevó a Tokio. Como abrió recién en mayo de 2026, conviene confirmar antes de ir el horario vigente, la disponibilidad de mesas y si hace falta reserva.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Como esta sucursal abrió recién en mayo de 2026, todavía no hay un horario confirmado de forma fiable; conviene revisar el sitio web oficial de Fuglen o sus redes sociales poco antes de la visita.
   - q: ¿Hace falta reserva?
-    a: No está confirmado en ningún sentido para este local nuevo. Tratándose de un café de especialidad pequeño que se convierte en bar por la noche, llamar con antelación para las visitas nocturnas es una precaución sensata.
+    a: Tratándose de un café de especialidad pequeño que se convierte en bar por la noche, llamar con antelación para las visitas nocturnas es una precaución sensata.
   - q: ¿Qué más hay cerca?
     a: La propia avenida Keyakidori, con sus boutiques y cafés bajo un dosel de zelkovas, es el principal atractivo a poca distancia a pie, junto con las zonas más amplias de Tenjin y Yakuin.
 ---

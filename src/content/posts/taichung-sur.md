@@ -61,10 +61,10 @@ Call or message ahead rather than walking in. Confirm not just whether a table i
 
 Taichung sits roughly midway down Taiwan's west coast, reachable by High Speed Rail from Taipei in about an hour, or from Kaohsiung in a similar window. The HSR station connects to the city center by local rail or bus, so factor in that last leg when you're timing a dinner reservation.
 
-Because exact hours aren't confirmed here, build in a buffer. Check Sur's current opening days and service times directly before you travel, ideally close to your visit date rather than weeks out, since small restaurants adjust schedules more often than larger ones.
+Allow some extra time in your schedule. Check Sur's current opening days and service times directly before you travel, ideally close to your visit date rather than weeks out, since small restaurants adjust schedules more often than larger ones.
 
 ## Eating like you mean it
 
 A Green Star kitchen usually rewards diners who show up curious rather than in a hurry. If the format allows, ask your server about where a specific ingredient came from or why a dish changed since the last season; this is the kind of place where that question gets a real answer.
 
-This guide doesn't cover cash versus card, tipping or dress expectations at Sur, and Taiwan's dining culture varies restaurant to restaurant on all three. Ask when you book, or watch what other diners do if you arrive slightly early. Arriving a few minutes ahead of your reservation, rather than exactly on time, tends to smooth the start of service at smaller, tightly run rooms like this.
+In Taiwan, payment options, tipping customs and dress expectations vary from one restaurant to another. Ask when you book, or watch what other diners do if you arrive slightly early. Arriving a few minutes ahead of your reservation, rather than exactly on time, tends to smooth the start of service at smaller, tightly run rooms like this.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-danico
-srcHash: 'e16a7250d798'
+srcHash: '6f5ed7bc75da'
 title: 'Danico: guía de viaje de París'
 description: Danico es un bar de cócteles escondido en pleno centro de París que acaba de ser nombrado mejor bar de Francia en los French Bar Awards 2026, junto con sus locales hermanos The Cambridge Public House y Bar Nouveau.
 quickAnswer: Danico es un bar de cócteles escondido en pleno centro de París que acaba de ser nombrado mejor bar de Francia en los French Bar Awards 2026, junto con sus locales hermanos The Cambridge Public House y Bar Nouveau. No es un sitio al que se entra sin más a cualquier hora, sino uno que exige reserva y algo de espíritu de descubrimiento, así que conviene confirmar el horario y la política de reservas actuales antes de ir. Lo mejor es elegir una noche entre semana, ya que la sala es pequeña y llegar temprano o reservar con antelación marca la diferencia.
@@ -32,7 +32,7 @@ Los bares de este nivel suelen funcionar con precisión de relojería: los barte
 
 ## Qué beber y qué esperar
 
-Esta guía no recoge la carta, así que no conviene ir con la idea de pedir un cóctel concreto por nombre. Lo que sí puede esperarse, dado el prestigio del premio, es una propuesta construida sobre la técnica, ingredientes de temporada o de elaboración propia, y un personal capaz de guiarle por la carta si tiene dudas.
+No conviene ir con la idea de pedir un cóctel concreto. Lo que sí puede esperarse, dado el prestigio del premio, es una propuesta construida sobre la técnica, ingredientes de temporada o de elaboración propia, y un personal capaz de guiarle por la carta si tiene dudas.
 
 - Pida una recomendación al bartender en lugar de adivinar a partir de la carta.
 - Cuente con un precio cuidado, y no precisamente barato, acorde con un bar de primer nivel.

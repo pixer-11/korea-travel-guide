@@ -61,7 +61,7 @@ The exact setlist, opening acts, and run time were not part of the announcement.
 
 ## Tickets and how to book
 
-This guide doesn't list ticket tiers, pricing or on-sale dates, and prices for arena concerts on Yas Island vary widely by seating category.
+Prices for arena concerts on Yas Island vary widely by seating category.
 
 - Tickets were sold through Etihad Arena and its authorized ticketing partners.
 - Early-bird or presale windows are common for high-demand tour launches.

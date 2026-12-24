@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-mandowave-festival
-srcHash: '53c66814d0a2'
+srcHash: 'c1de4cd29798'
 title: 'MandoWave Festival: fechas, entradas y recinto (Kuala Lumpur)'
 description: 'El MandoWave Festival (曼波祭) tenía fecha el 28 de noviembre de 2026 en Kuala Lumpur: una sola jornada de música en mandarín con ocho artistas de mandopop e indie.'
 quickAnswer: El MandoWave Festival (曼波祭) tenía fecha el sábado 28 de noviembre de 2026 en Kuala Lumpur. Era un festival de música en mandarín de una sola jornada. En el cartel anunciado figuraban ocho artistas de mandopop e indie. Se trataba de la primera edición de un evento completamente nuevo.
@@ -39,7 +39,7 @@ Al ser un festival de una sola jornada, todos los artistas actuaban el mismo dí
 
 ## Entradas, recinto y lo que consta por escrito
 
-En los grandes conciertos de Kuala Lumpur es el organizador quien fija los tipos de entrada, los límites de edad y la hora de apertura de puertas. Esta guía no recoge precios ni horarios de apertura del MandoWave.
+En los grandes conciertos de Kuala Lumpur es el organizador quien fija los tipos de entrada, los límites de edad y la hora de apertura de puertas.
 
 En la ciudad, las entradas de los grandes conciertos suelen ser digitales y se llevan en el móvil. En la puerta se escanea su código QR. También es habitual el registro de bolsos en la entrada, por lo que el público suele ir ligero de equipaje, con un solo bolso pequeño.
 

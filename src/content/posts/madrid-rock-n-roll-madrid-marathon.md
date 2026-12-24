@@ -45,7 +45,7 @@ The event is part of that international series, and runners travel to it from ac
 
 ## Dates, entries and where the details live
 
-The 2026 edition is listed for late 2026. The Rock 'n' Roll Running Series publishes the exact date, race distances, entry links and course map on its official site. That site is also where entry prices and age limits are posted, so this guide doesn't quote them.
+The 2026 edition is listed for late 2026. The Rock 'n' Roll Running Series publishes the exact date, race distances, entry links and course map on its official site. Entry prices and age limits are also posted on that site.
 
 It helps to know the race's past calendar. Earlier editions of the Madrid marathon have traditionally run in spring, often in late April. So be wary of older blog posts and forum threads that give a spring date. The race's own site is the place to look for the current edition.
 

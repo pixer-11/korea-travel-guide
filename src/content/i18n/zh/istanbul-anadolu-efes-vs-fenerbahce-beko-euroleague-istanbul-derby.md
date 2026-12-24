@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-anadolu-efes-vs-fenerbahce-beko-euroleague-istanbul-derby
-srcHash: '691ae772955b'
+srcHash: 'c70eadb28552'
 title: 阿纳多卢艾菲斯对阵费内巴切贝科（欧洲篮球联赛伊斯坦布尔德比）：日期、门票与场馆（伊斯坦布尔）
 description: 阿纳多卢艾菲斯对阵费内巴切贝科（欧洲篮球联赛伊斯坦布尔德比）是欧洲篮球联赛常规赛第21轮的比赛，比赛日期为2027年1月7日，地点为伊斯坦布尔篮球发展中心（Turkcell Basketbol Gelişim Merkezi）。
 quickAnswer: 阿纳多卢艾菲斯对阵费内巴切贝科（欧洲篮球联赛伊斯坦布尔德比）是欧洲篮球联赛常规赛第21轮的比赛，比赛日期为2027年1月7日，地点为伊斯坦布尔篮球发展中心（Turkcell Basketbol Gelişim Merkezi）。赛程和购票链接由赛事主办方欧洲篮球联赛公司（Euroleague Basketball）发布在euroleaguebasketball.net上。在欧洲篮球的整个赛季里，这都是气氛最火爆的夜晚之一。
@@ -30,7 +30,7 @@ faq:
 
 比赛场馆是篮球发展中心，土耳其语名称为Turkcell Basketbol Gelişim Merkezi。这座场馆由土耳其篮球协会专为篮球运动兴建，和伊斯坦布尔用来举办演唱会的大型综合体育馆并不是同一处。
 
-开球时间和第21轮完整赛程由赛事主办方欧洲篮球联赛公司发布在euroleaguebasketball.net上。本文不列出开球时间，一切以官方赛程为准。
+开球时间和第21轮完整赛程由赛事主办方欧洲篮球联赛公司发布在euroleaguebasketball.net上。开球时间以官方赛程为准。
 
 ## 现场是什么气氛
 
@@ -44,7 +44,7 @@ faq:
 
 门票和官方赛程都发布在euroleaguebasketball.net上，网站会链接至主场俱乐部的票务系统。本场比赛由阿纳多卢艾菲斯坐镇主场，门票也由该俱乐部负责销售。
 
-在伊斯坦布尔的篮球赛季里，德比战门票向来是最抢手的一类。票价由俱乐部制定，并在其票务页面上公布，本文不提供具体数字。
+在伊斯坦布尔的篮球赛季里，德比战门票向来是最抢手的一类。票价由俱乐部制定，并在其票务页面上公布。
 
 在土耳其的重大比赛中，非官方渠道的倒票者是常见的麻烦来源。球迷一般只通过俱乐部和联赛提供的链接购票。
 

@@ -30,7 +30,7 @@ gallery: []
 tags:
   - beijing
   - event
-quickAnswer: Kim Ji-won Fan Meeting 'Beyond the Wonederland' Beijing is dated January 16, 2027, and tickets are sold through UUTIX and WeChat. HighZium Studio organises the Beijing date, which follows her 7-city Asia tour of the same name. The venue name, seat map and price tiers are on the ticket channels, not in this guide.
+quickAnswer: Kim Ji-won Fan Meeting 'Beyond the Wonederland' Beijing is dated January 16, 2027, and tickets are sold through UUTIX and WeChat. HighZium Studio organises the Beijing date, which follows her 7-city Asia tour of the same name. The ticketing channels list the venue name, seat map and price tiers.
 faq:
   - q: When is Kim Ji-won's 'Beyond the Wonederland' fan meeting in Beijing?
     a: The Beijing date is January 16, 2027, a Saturday. It follows her 7-city Asia tour under the same title.
@@ -61,7 +61,7 @@ These are the details that matter.
 - **Organiser:** HighZium Studio
 - **Ticket channels:** UUTIX and WeChat
 
-The ticket channels hold the venue, seating plan, start time and price tiers. This guide gives no figures for any of them. Tickets sold anywhere outside UUTIX and WeChat are not official sales.
+The ticket channels hold the venue, seating plan, start time and price tiers. Tickets sold anywhere outside UUTIX and WeChat are not official sales.
 
 ## What happens in the room
 

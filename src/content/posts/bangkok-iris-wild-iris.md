@@ -42,7 +42,7 @@ It opened in 2026 and was quickly counted among the buzziest new high-rise openi
 
 "Riviera-inspired" is the official line, and it's a useful clue to what you're booking. It means a relaxed, coastal, European-leaning take on the rooftop. It is not a Thai street-food terrace or a thumping club deck.
 
-The menu, drinks list and prices haven't been confirmed for this guide, so check the venue's own channels before you go. What you can count on is the format:
+Check the venue's own channels for the menu, drinks list and prices before you go. What you can count on is the format:
 
 - **Two floors, two names.** It's a restaurant and a bar spread over the 29th and 30th floors. You can come for a full dinner or for a drink with the view.
 - **A hotel setting.** You go up through So/ Bangkok, an established design hotel. Expect hotel-level service and hotel-style billing.

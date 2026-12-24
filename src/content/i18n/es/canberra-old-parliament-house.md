@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-old-parliament-house
-srcHash: '7a7528db01f9'
+srcHash: 'dd01b83c714f'
 title: 'Antiguo Parlamento (Old Parliament House): guía de viaje de Canberra (4.6★)'
 description: En el barrio de Parkes, en Canberra, se alza el Antiguo Parlamento (Old Parliament House). Este edificio blanco de 1927 acogió durante 61 años el Parlamento Federal de Australia y hoy alberga el Museo de la Democracia Australiana. Tiene una valoración de 4.6★ (5,513 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: El Antiguo Parlamento (Old Parliament House) es un edificio blanco de 1927 situado en Parkes, en Canberra. Durante 61 años fue la sede del Parlamento Federal de Australia y hoy alberga el Museo de la Democracia Australiana (Museum of Australian Democracy). Abre todos los días de 9am a 5pm. Entre semana hay poca gente durante toda la jornada. Los fines de semana conviene no llegar entre las 12pm y las 3pm, que es cuando hay más afluencia.
@@ -66,7 +66,7 @@ A poca distancia a pie se encuentran:
 
 ## Cómo aprovechar la visita desde King's Hall
 
-Este es uno de los museos más visitados de Canberra, y merece la pena llegar con un plan. La información sobre las entradas y los horarios de las visitas guiadas figura en la web oficial del Museo de la Democracia Australiana. Esta guía no incluye precios, así que consúltela antes de ir.
+Este es uno de los museos más visitados de Canberra, y merece la pena llegar con un plan. La información sobre las entradas y los horarios de las visitas guiadas figura en la web oficial del Museo de la Democracia Australiana. Consulte los precios en la web oficial antes de ir.
 
 Algunas costumbres le serán útiles:
 

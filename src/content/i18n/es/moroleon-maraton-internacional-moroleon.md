@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: moroleon-maraton-internacional-moroleon
-srcHash: '470876fcb682'
+srcHash: '49c527d0f98c'
 title: 'Maratón Internacional Moroleón: fechas, inscripción y sede (Moroleón)'
 description: La fecha del Maratón Internacional Moroleón es el 10 de enero de 2027. La sede es Moroleón, una localidad textil del sur de Guanajuato, en México.
-quickAnswer: La fecha del Maratón Internacional Moroleón es el 10 de enero de 2027, y la sede es Moroleón, una localidad textil del sur de Guanajuato, en México. Las distancias van desde los 5K hasta el maratón completo de 42K, por lo que la prueba conviene tanto a quienes debutan en el asfalto como a los maratonistas. La inscripción, la cuota y los detalles del recorrido dependen del comité organizador; por eso aquí no figura ninguna cifra.
+quickAnswer: La fecha del Maratón Internacional Moroleón es el 10 de enero de 2027, y la sede es Moroleón, una localidad textil del sur de Guanajuato, en México. Las distancias van desde los 5K hasta el maratón completo de 42K, por lo que la prueba conviene tanto a quienes debutan en el asfalto como a los maratonistas. El comité organizador publica la información sobre la inscripción, la cuota y los detalles del recorrido.
 faq:
   - q: ¿Cuándo es el Maratón Internacional Moroleón 2027?
     a: La fecha de la carrera es el 10 de enero de 2027, en Moroleón (Guanajuato). Los horarios y el lugar de salida corresponden al comité organizador.
@@ -34,7 +34,7 @@ La carrera ofrece una escalera de distancias que culmina en los 42K. Por eso res
 - **Distancias intermedias:** las pruebas situadas entre los 5K y los 42K están pensadas para corredores habituales que buscan un esfuerzo serio sin someterse a todo un ciclo de preparación de maratón.
 - **Maratón de 42K:** la prueba estrella y la razón por la que la carrera lleva el apellido de internacional.
 
-El recorrido exacto, el lugar de salida y los horarios dependen del comité organizador y no se detallan aquí. Este se encarga también de la inscripción y de las categorías por distancia, y publica las cuotas en su página de registro.
+El recorrido exacto, el lugar de salida y los horarios dependen del comité organizador. Este se encarga también de la inscripción y de las categorías por distancia, y publica las cuotas en su página de registro.
 
 ## Cómo llegar a Moroleón
 

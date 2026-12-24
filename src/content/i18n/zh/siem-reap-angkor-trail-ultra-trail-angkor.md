@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: siem-reap-angkor-trail-ultra-trail-angkor
-srcHash: '5ebd0f962cb1'
+srcHash: '50346b6bf040'
 title: 吴哥越野赛（Ultra-Trail Angkor）：比赛日期、门票与场地（暹粒）
 description: 吴哥越野赛（Angkor Trail，又称Ultra-Trail Angkor）比赛日期为2027年1月23日，赛场位于柬埔寨暹粒以北不远处的吴哥考古公园。
 quickAnswer: 吴哥越野赛（Angkor Trail，又称Ultra-Trail Angkor）比赛日期为2027年1月23日，赛场位于柬埔寨暹粒（Siem Reap）以北不远处的吴哥考古公园（Angkor Archaeological Park）。这是一场穿行于寺庙群之间的越野跑赛事，参赛者来自世界各地。本赛事的“门票”就是参赛名额，由主办方在官网发售。无论是跑者还是观众，通常都住在暹粒镇上。
@@ -28,7 +28,7 @@ faq:
 
 参赛阵容相当国际化。跑者从亚洲各地、欧洲乃至更远的地方飞来，比赛所在的周末，整座小镇的气氛也随之改变：民宿里住满了背着水袋背心的客人，早餐桌上聊的都是关门时间和脚部护理。
 
-各组别距离、起点位置、关门时间和报名链接，主办方都在官网上公布。这些细节每届都会有所调整，本文不再赘述。
+各组别距离、起点位置、关门时间和报名链接，主办方都在官网上公布。这些细节每届都会有所调整。
 
 ## 吴哥的脚感
 

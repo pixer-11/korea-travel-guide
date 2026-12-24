@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-guadalajara-international-book-fair-fil-guadalajara
-srcHash: '3d7da45dbaea'
+srcHash: 'd74341d4528d'
 title: 'Feria Internacional del Libro de Guadalajara (FIL Guadalajara): fechas, entradas y sede (Guadalajara)'
 description: Las fechas anunciadas de la Feria Internacional del Libro de Guadalajara (FIL Guadalajara) eran del 28 de noviembre al 6 de diciembre de 2026. La sede era Expo Guadalajara, el centro de convenciones de la ciudad situado en la avenida Mariano Otero.
 quickAnswer: Las fechas anunciadas de la Feria Internacional del Libro de Guadalajara (FIL Guadalajara) eran del 28 de noviembre al 6 de diciembre de 2026. Su sede era Expo Guadalajara, el centro de convenciones de la ciudad situado en la avenida Mariano Otero. Italia era el país invitado de honor de esta 40.ª edición. La FIL es el mayor encuentro editorial en lengua española del mundo. La información sobre entradas y programa se publicaba en el sitio oficial de la feria, fil.com.mx.
@@ -56,7 +56,7 @@ Quien llega en avión aterriza en el Aeropuerto Internacional de Guadalajara (Mi
 
 ## Entradas e información oficial
 
-La feria la organiza la Universidad de Guadalajara. En su sitio oficial, fil.com.mx, se reunían las fechas, la información sobre la sede, el programa completo y las condiciones vigentes de las entradas. Los precios y las posibles categorías de descuento se publicaban allí y en las taquillas de la Expo. Esta guía no indica ninguna cifra.
+La feria la organiza la Universidad de Guadalajara. En su sitio oficial, fil.com.mx, se reunían las fechas, la información sobre la sede, el programa completo y las condiciones vigentes de las entradas. Los precios y las posibles categorías de descuento se publicaban allí y en las taquillas de la Expo.
 
 La acreditación profesional para editores, agentes y bibliotecarios era un trámite independiente de la entrada general. También se gestionaba a través del sitio de la feria.
 

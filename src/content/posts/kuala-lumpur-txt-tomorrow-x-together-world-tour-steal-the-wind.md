@@ -60,7 +60,7 @@ A few things K-pop ticketing in Malaysia usually involves:
 - **Fan-club presales.** Big Hit acts often run a membership presale before general sale, tied to Weverse membership.
 - **ID matching.** Named tickets and ID checks at entry are common for K-pop shows in the region, so resale outside the official channel carries real risk.
 
-This guide gives no prices. The ticketing platform lists every seat category with its price.
+The ticketing platform lists every seat category with its price.
 
 ## Where Kuala Lumpur puts its big K-pop nights
 

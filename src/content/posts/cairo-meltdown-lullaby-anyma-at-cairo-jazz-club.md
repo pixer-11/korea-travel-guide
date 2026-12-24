@@ -33,7 +33,7 @@ faq:
   - q: How do people get to Cairo Jazz Club 610?
     a: Mostly by Uber or Careem, since the Cairo Metro doesn't reach the Sheikh Zayed side of the city. From Zamalek or Downtown, the route crosses the Nile and heads west along the 26th of July Corridor.
   - q: Where are tickets and night details listed?
-    a: Cairo Jazz Club lists its nights and ticket links on its own website and social accounts, and Anyma's channels carry his tour dates. Prices appear there, not on this page.
+    a: Cairo Jazz Club lists its nights and ticket links on its own website and social accounts, and Anyma's channels carry his tour dates. Prices are listed there too.
   - q: What should I expect from an Anyma show?
     a: Melodic, Afterlife-style techno paired with large-scale visuals of chrome and robotic figures. It's a production-led show rather than a plain DJ set.
   - q: What do people wear and bring to Cairo Jazz Club?
@@ -44,8 +44,6 @@ draft: false
 ## One night, one name on the bill
 
 The date is Saturday, January 9, 2027. The night is billed as Meltdown Lullaby, Anyma is the performer and the venue is Cairo Jazz Club 610. The title pairs an image of collapse with a cradle song, and that suits an act known for slow-building melodic techno that tips into huge, cathartic drops.
-
-This page covers what is known: the act, the room and the trip out to it. Set times and support acts aren't listed here, so none are guessed.
 
 ## Who you're dancing to
 

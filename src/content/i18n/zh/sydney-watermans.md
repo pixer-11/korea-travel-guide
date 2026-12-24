@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sydney-watermans
-srcHash: 'ccbb4e8f3217'
+srcHash: '568682fd251e'
 title: Watermans：悉尼旅行指南
 description: 悉尼中央商务区西侧海滨的巴兰加鲁（Barangaroo）新开了一家黎凡特风味餐厅Watermans。餐厅隶属宾利餐饮集团（Bentley Restaurant Group），由主厨达里尔·马丁（Darryl Martin）掌勺。
 quickAnswer: Watermans是宾利餐饮集团（Bentley Restaurant Group）在巴兰加鲁（Barangaroo）新开的黎凡特风味餐厅，位于悉尼中央商务区西侧海滨，由主厨达里尔·马丁（Darryl Martin）主理后厨。不少人看好它成为今夏悉尼最受瞩目的新店之一。来这里适合多人分享点菜，招牌整条烤海鲂（John Dory）不要错过。出发前记得确认营业时间并提前订位。
@@ -35,7 +35,7 @@ faq:
 - 以香草、柠檬和漆树粉调味的清爽沙拉
 - 分量适合分享的菜品
 
-新开的餐厅菜单换得快，所以本文不列具体菜名和价格。决定哪天去之前，请先到餐厅官方渠道查看最新菜单。
+新开的餐厅菜单换得快。决定哪天去之前，请先到餐厅官方渠道查看最新菜单。
 
 ## 如何前往巴兰加鲁
 

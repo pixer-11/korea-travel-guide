@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frisco-nexo-dallas-open-atp-500
-srcHash: '8c3dd1b0e0a5'
+srcHash: 'dd0ee73b1cbc'
 title: 'Nexo Dallas Open (ATP 500): fechas, entradas y sede en Frisco'
 description: Las fechas del Nexo Dallas Open 2027 (ATP 500) son del 6 al 14 de febrero de 2027, en el Ford Center at The Star de Frisco (Texas). Las entradas por sesión se venden en dallasopen.com.
 quickAnswer: Las fechas del Nexo Dallas Open 2027 (ATP 500) son del 6 al 14 de febrero de 2027, y la sede es el Ford Center at The Star, en Frisco (Texas). Las entradas para cada sesión se venden en dallasopen.com. La semana arranca el sábado 6 de febrero con la exhibición All-American Classic y concluye con las finales del domingo 14 de febrero. El vigente campeón, Ben Shelton, figura entre los jugadores comprometidos con el torneo, junto con Taylor Fritz y Frances Tiafoe.
@@ -38,7 +38,7 @@ Lo que da al torneo su ambiente de público local son los nombres estadounidense
 
 ## Sesiones y entradas en dallasopen.com
 
-Las entradas se venden por sesión en dallasopen.com, la web oficial del torneo, donde también figuran el programa y las fechas del evento. Esta guía no recoge los precios: aparecen en dallasopen.com junto a cada sesión.
+Las entradas se venden por sesión en dallasopen.com, la web oficial del torneo, donde también figuran el programa y las fechas del evento. Los precios aparecen en dallasopen.com junto a cada sesión.
 
 La mayoría de los aficionados organiza su visita según la estructura de la semana:
 

@@ -15,7 +15,7 @@ faq:
   - q: Do I need a reservation?
     a: Yes. It's a tasting-menu restaurant recently named among Tatler's 20 Best Restaurants in Indonesia 2026, so book ahead rather than walking in.
   - q: How much does dinner cost?
-    a: Pricing isn't published here since tasting menus change seasonally; ask for the current degustation price when you reserve.
+    a: The tasting menu changes with the seasons, so ask for the current price when you reserve.
   - q: How long does a meal at Esa take?
     a: Expect a multi-course, gallery-style sequence rather than a quick dinner; budget roughly two hours.
   - q: Can Esa accommodate dietary restrictions?
@@ -52,7 +52,7 @@ For a visitor, that translates into a straightforward reason to book: this is a 
 Treat Esa like any award-listed tasting-menu restaurant: reserve ahead rather than walking in.
 
 - Book online or by phone before you travel; degustation seats sell out faster once a "best of" list drops.
-- Confirm current opening days and seating times directly with the restaurant. None are published here because they can change.
+- Confirm current opening days and seating times directly with the restaurant. Both can change.
 - Ask about the tasting menu's current price and course count when you book. Degustation pricing shifts with the seasonal menu.
 - Flag dietary restrictions at reservation, not at the table. Tasting menus are sequenced and harder to modify on the spot.
 

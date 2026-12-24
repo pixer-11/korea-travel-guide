@@ -67,7 +67,7 @@ It's consistently well rated, with a few thousand Google reviews behind it. This
 
 ## What the listing does and doesn't tell you
 
-Google files this address as a market. The listing doesn't include a stall-by-stall inventory, so this guide won't make one up.
+Google files this address as a market.
 
 If you're after something specific, look through the recent photos and reviews on the listing before you go. They'll show you what's there right now much better than any description written once and left alone. Go with that in mind and the visit won't catch you out.
 

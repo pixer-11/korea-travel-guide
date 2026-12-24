@@ -58,7 +58,7 @@ Twenty-three earlier editions mean this is no experiment. It is a fixed part of 
 
 The race hub for 2027 is Ishigaki Central Sports Park Athletic Field. It's the main athletics stadium in Ishigaki's municipal sports park, with a track, stands and open lawn. On race morning that space fills with bag drop, warm-ups and family groups.
 
-The organiser publishes the course map, start times and cut-offs on its official race site. No start times or course details are repeated here, because those belong to the organiser. A Japanese road race tends to keep strictly to its published timetable.
+The organiser publishes the course map, start times and cut-offs on its official race site. A Japanese road race tends to keep strictly to its published timetable.
 
 ## Getting to Ishigaki in January
 

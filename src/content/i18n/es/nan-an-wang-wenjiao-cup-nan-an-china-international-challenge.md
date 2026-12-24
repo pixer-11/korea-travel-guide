@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nan-an-wang-wenjiao-cup-nan-an-china-international-challenge
-srcHash: '3a46c26db3ad'
+srcHash: '6b950a21b60e'
 title: 'WANG WENJIAO CUP Nan''an China International Challenge: fechas, entradas y sede (Nan''an)'
 description: El WANG WENJIAO CUP Nan'an China International Challenge es un torneo de bádminton avalado por la BWF y Badminton Asia que se disputa en Fujian. Su edición de 2026 estaba prevista del 3 al 8 de noviembre.
 quickAnswer: El WANG WENJIAO CUP Nan'an China International Challenge es un torneo de bádminton que se celebra en Nan'an, en la provincia de Fujian, con el aval de la BWF y de Badminton Asia. Para la edición de 2026 se anunciaron las fechas del 3 al 8 de noviembre. Según el calendario, las primeras rondas ocupaban los días centrales de la semana y las finales eran el domingo 8 de noviembre. La sede y el acceso del público dependían del organizador local de Nan'an, y el torneo formaba parte del calendario de la BWF.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a Nan'an?
     a: La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Quanzhou Jinjiang o al Aeropuerto Internacional de Xiamen Gaoqi. Otros prefieren el tren de alta velocidad hasta Quanzhou o Xiamen. Desde allí se llega a Nan'an en taxi o con la aplicación de transporte DiDi.
   - q: ¿Dónde está la sede y cómo funcionan las entradas?
-    a: La sede y el acceso del público dependían del organizador local de Nan'an, y el torneo formaba parte del calendario de la BWF. Esta guía no menciona ningún pabellón concreto ni ningún punto de venta de entradas.
+    a: La sede y el acceso del público dependían del organizador local de Nan'an, y el torneo formaba parte del calendario de la BWF.
   - q: ¿Qué más se puede hacer en los alrededores?
     a: En Nan'an se encuentran el monumento conmemorativo a Zheng Chenggong (Koxinga), en Shijing, y los mercados de piedra de Shuitou. En la vecina Quanzhou, ciudad declarada Patrimonio de la Humanidad por la UNESCO, destacan el templo Kaiyuan, la calle Oeste (West Street) y el monte Qingyuan.
 ---

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-jacky-cheung-concert-shanghai-zhang-jie-1982-tour
-srcHash: '517892a481a8'
+srcHash: '0a1edc44ee47'
 title: 'Concierto de Jacky Cheung en Shanghái: la gira 1982 de Zhang Jie, con fechas, entradas y recinto (Shanghái)'
 description: Bajo el anuncio «Concierto de Jacky Cheung en Shanghái» se encuentra en realidad la gira 1982 de Zhang Jie. Los conciertos de Año Nuevo Lunar «1982 Departing to Wei·LIVE» del cantante de mandopop Zhang Jie (张杰, también conocido como Jason Zhang) tienen lugar en el Mercedes-Benz Arena Shanghai del 14 al 16 y del 22 al 24 de enero de 2027.
 quickAnswer: Bajo el anuncio «Concierto de Jacky Cheung en Shanghái» se encuentra en realidad la gira 1982 de Zhang Jie. Los conciertos de Año Nuevo Lunar «1982 Departing to Wei·LIVE» del cantante de mandopop Zhang Jie (张杰, también conocido como Jason Zhang) tienen lugar en el Mercedes-Benz Arena Shanghai del 14 al 16 y del 22 al 24 de enero de 2027. El pabellón está junto al río, en Pudong, dentro del antiguo recinto de la Expo, y el público suele llegar en las líneas 8 o 13 del metro.
@@ -32,7 +32,7 @@ En Shanghái hay seis noches, en dos bloques: el 14, el 15 y el 16 de enero de 2
 
 Para quien viaje desde fuera, el calendario es importante. La Fiesta de la Primavera de 2027 cae el 6 de febrero, de modo que estas noches coinciden con las semanas previas. Por esas fechas, las calles de Shanghái se llenan de farolillos rojos y los centros comerciales se engalanan. También suele empezar entonces el *chunyun*, la gran migración de viajeros por todo el país, y los trenes y vuelos que salen de Shanghái se agotan con rapidez.
 
-La licencia de la oficina de cultura y turismo de Shanghái fija el inicio de todas las noches a las 19:00. Aquí no se indican el repertorio ni los teloneros. En los grandes conciertos de la China continental, los promotores imprimen la hora del espectáculo en cada entrada.
+La licencia de la oficina de cultura y turismo de Shanghái fija el inicio de todas las noches a las 19:00. En los grandes conciertos de la China continental, los promotores imprimen la hora del espectáculo en cada entrada.
 
 ## El platillo volante del Huangpu
 

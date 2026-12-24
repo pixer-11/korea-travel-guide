@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sanya-jay-chou-carnival-ii-world-tour-sanya
-srcHash: '899bdc813b65'
+srcHash: 'ac35835b1fcf'
 title: 'Jay Chou en Sanya con el Carnival II World Tour: fechas, entradas y recinto (Sanya)'
 description: El Carnival II World Tour de Jay Chou incluye tres conciertos en Sanya, del 18 al 20 de diciembre de 2026, en el Estadio Garza del Centro Deportivo de Sanya, en la isla de Hainan.
 quickAnswer: El Carnival II World Tour de Jay Chou incluye tres conciertos en Sanya, del 18 al 20 de diciembre de 2026, en el Estadio Garza del Centro Deportivo de Sanya (Sanya Sports Center Egret Stadium), en Hainan. Como esas fechas coinciden con el invierno seco y templado de la ciudad, la mayoría de los seguidores combina la noche del concierto con unos días de playa.
@@ -40,7 +40,7 @@ En los grandes conciertos de China continental, las entradas suelen venderse a t
 
 Por lo general, los conciertos multitudinarios de China continental funcionan con entradas nominativas. Cada entrada va vinculada al documento de identidad del comprador, y en la puerta el personal comprueba que ambos coincidan. Los visitantes extranjeros suelen comprarlas con los datos de su pasaporte y llevar ese mismo pasaporte la noche del concierto. No basta con una foto ni con una fotocopia.
 
-Los precios dependen de la zona. Esta guía no indica cifras.
+Los precios dependen de la zona.
 
 ## Cómo llegar a Sanya y moverse por la ciudad
 

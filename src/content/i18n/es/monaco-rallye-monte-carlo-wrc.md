@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monaco-rallye-monte-carlo-wrc
-srcHash: '0a555cac110c'
+srcHash: '6d075803709a'
 title: 'Rallye Monte-Carlo (WRC): fechas, entradas y sede (Mónaco)'
 description: Las fechas del Rallye Monte-Carlo (WRC) son del 21 al 24 de enero de 2027. El rally tiene su base en Mónaco y sus tramos cronometrados discurren por las carreteras alpinas que se alzan detrás de la Costa Azul.
 quickAnswer: Las fechas del Rallye Monte-Carlo (WRC) son del 21 al 24 de enero de 2027. El rally tiene su base en Mónaco, y sus tramos cronometrados discurren por las carreteras alpinas que se alzan detrás de la Costa Azul. Las entradas, la información para el público y el itinerario de los tramos dependen del organizador, el Automobile Club de Monaco. La mayoría de los aficionados sigue la prueba desde las zonas para espectadores habilitadas junto a las carreteras de montaña, y no desde el propio principado.
@@ -28,7 +28,7 @@ Esa apuesta es la esencia del Rallye Monte-Carlo. Tradicionalmente abre el Campe
 
 Las fechas de la edición de 2027 son del 21 al 24 de enero. El programa abarca cuatro días, desde los primeros tramos hasta la llegada a Mónaco. El organizador del rally es el Automobile Club de Monaco, del que dependen el orden de los tramos, los horarios de salida y los cortes de carretera.
 
-Esta guía no recoge los horarios de salida de los tramos. Los programas de rally agrupan los tramos en bucles, de modo que a menudo las mismas carreteras se recorren dos veces en una misma jornada. Los aficionados que quieren ver ambas pasadas sin moverse del sitio suelen escoger un tramo que se repite.
+Los programas de rally agrupan los tramos en bucles, de modo que a menudo las mismas carreteras se recorren dos veces en una misma jornada. Los aficionados que quieren ver ambas pasadas sin moverse del sitio suelen escoger un tramo que se repite.
 
 ## Base en Mónaco, tramos en la montaña francesa
 
@@ -38,7 +38,7 @@ El nombre más célebre es el del collado de Turini (Col de Turini). Este puerto
 
 ## Entradas y zonas para espectadores
 
-Los rallies funcionan de otra manera que las carreras en circuito. Casi todo el público sigue la prueba a pie de carretera, en zonas señalizadas, y no desde tribunas. El Automobile Club de Monaco gestiona las posibles zonas con entrada y publica los mapas de las zonas para espectadores. Los precios figuran allí, no en esta guía.
+Los rallies funcionan de otra manera que las carreras en circuito. Casi todo el público sigue la prueba a pie de carretera, en zonas señalizadas, y no desde tribunas. El Automobile Club de Monaco gestiona las posibles zonas con entrada y publica los mapas de las zonas para espectadores. El club también publica los precios de las entradas.
 
 Las zonas para espectadores están delimitadas con cinta y vigiladas por comisarios. A algunas se llega con un breve paseo desde el aparcamiento; a otras, en cambio, hay que subir a pie desde un pueblo. Los comisarios y la gendarmería cortan el tráfico mucho antes de que pase el primer coche. Sea cual sea la vía de acceso a una zona, permanece cerrada hasta que termina el tramo.
 

@@ -76,7 +76,7 @@ The stalls are what make the street feel alive. Narrow metal kiosks press up aga
 - hair accessories, ribbons and costume jewellery
 - buttons, zips, trims and other haberdashery
 
-Stock follows the calendar. Halloween and Christmas are when the costume racks take over and office workers come up from Queen's Road at lunch. Chinese New Year brings red and gold. In quieter months the mix leans toward sewing supplies and everyday accessories. Stall hours aren't published, so go in the daytime if you plan to shop. Most kiosks are shuttered after dark, but the steps themselves never close.
+Stock follows the calendar. Halloween and Christmas are when the costume racks take over and office workers come up from Queen's Road at lunch. Chinese New Year brings red and gold. In quieter months the mix leans toward sewing supplies and everyday accessories. Go in the daytime if you plan to shop. Most kiosks are shuttered after dark, but the steps themselves never close.
 
 ## Getting onto the stones
 

@@ -8,14 +8,14 @@ pubDate: '2026-10-05'
 tags:
   - phnom penh
   - new & trending
-quickAnswer: Metro Hassakan is a Riverside restaurant-bar in Phnom Penh. By day it serves Asian fusion tapas, and at night it turns into a cocktail bar known for its drinks, wine selection and skyline views. Come for shared plates in the late afternoon and stay on for drinks. Hours and booking policies weren't confirmed for this guide, so check both before you go.
+quickAnswer: Metro Hassakan is a Riverside restaurant-bar in Phnom Penh. By day it serves Asian fusion tapas, and at night it turns into a cocktail bar known for its drinks, wine selection and skyline views. Come for shared plates in the late afternoon and stay on for drinks. Check opening hours and booking policies before you go.
 faq:
   - q: Where is Metro Hassakan in Phnom Penh?
     a: It's in the Riverside area on Sisowath Quay, along the Tonle Sap. The Royal Palace, the National Museum and Wat Ounalom are all within walking distance.
   - q: Is Metro Hassakan a restaurant or a bar?
     a: Both. In the day it serves Asian fusion tapas, and at night it runs as a cocktail bar known for its cocktails, wine selection and skyline views.
   - q: Do I need a reservation?
-    a: Booking policies weren't confirmed for this guide. Contact the venue before evening visits, especially on weekends or with a group, and check the current opening hours too.
+    a: Before an evening visit, ask the venue whether you need a reservation, especially on weekends or with a group, and check the current opening hours too.
   - q: How do I get there?
     a: Book a tuk-tuk or car on PassApp or Grab so the fare is set before you leave. If you're staying on Riverside, walk along the Sisowath Quay promenade.
   - q: What should I wear?
@@ -51,7 +51,7 @@ A few practical points for the table:
 - **Ask what's new.** This is a trending spot, and fusion menus at places like this tend to change. Staff can point you to what's current.
 - **Pair as you go.** With a wine list this strong, ask for a glass that suits the next round rather than committing to a bottle early.
 
-This guide doesn't list dishes or prices. Neither was confirmed, and the menu at the venue is the only reliable source for both.
+The menu at the restaurant is the only reliable source for dishes and prices.
 
 ## When the bar takes over
 
@@ -70,7 +70,7 @@ The neighbourhood fills out an evening well. The Royal Palace and the National M
 
 ## Booking, paying and dressing for Metro Hassakan
 
-**Plan ahead for evenings.** Bars this popular on Riverside can fill up on weekend nights. If you want a particular table or a bigger group, contact the venue first. Opening hours weren't confirmed for this guide, so check them before you set out.
+**Plan ahead for evenings.** Bars this popular on Riverside can fill up on weekend nights. If you want a particular table or a bigger group, contact the venue first. Check opening hours before you set out.
 
 How a night here usually works:
 

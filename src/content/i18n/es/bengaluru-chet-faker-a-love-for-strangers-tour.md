@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-chet-faker-a-love-for-strangers-tour
-srcHash: '89ed2547fa67'
+srcHash: 'cb188a86a36c'
 title: 'Chet Faker – A Love For Strangers Tour: fechas, entradas y recinto (Bengaluru)'
 description: La gira A Love For Strangers de Chet Faker tenía previsto pasar por Bengaluru el 20 de septiembre de 2026, como última parada tras Delhi NCR y Bombay.
 quickAnswer: La gira A Love For Strangers de Chet Faker tenía previsto pasar por Bengaluru el 20 de septiembre de 2026, cerrando así el recorrido tras las fechas de Delhi NCR (18 de septiembre) y Bombay (19 de septiembre). El recinto, el horario y los precios de las entradas para la fecha de Bengaluru dependían del promotor de la gira y de su socio de venta de entradas. La noche se anunciaba en torno al electro-soul introspectivo de su material más reciente, combinado con clásicos de la etapa de Thinking In Textures.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo era el show de Chet Faker en Bengaluru?
     a: El 20 de septiembre de 2026, la fecha de cierre de un recorrido de tres ciudades en India que también incluía Delhi NCR (18 de septiembre) y Bombay (19 de septiembre).
   - q: ¿En qué recinto era el show de Bengaluru?
-    a: Esta guía no indica un recinto concreto. La fecha en sí estaba fijada para el 20 de septiembre de 2026, cerrando el recorrido de tres ciudades.
+    a: El organizador del concierto es quien facilita la información sobre el recinto. La fecha en sí estaba fijada para el 20 de septiembre de 2026, cerrando el recorrido de tres ciudades.
   - q: ¿Dónde se podían comprar entradas para la fecha de Bengaluru?
     a: Las entradas se vendían a través de la única plataforma oficial designada para la gira. Los sitios de reventa de terceros conllevaban los riesgos habituales de pagar de más o terminar con entradas no válidas.
   - q: ¿Cómo se llegaba al recinto teniendo en cuenta el tráfico de Bengaluru?
@@ -20,7 +20,7 @@ faq:
 
 ## Recinto y horarios
 
-Esta guía no indica el recinto exacto de la fecha en Bengaluru. Las paradas de giras internacionales de esta magnitud suelen realizarse en uno de los recintos cerrados medianos o grandes de la ciudad, o en explanadas al aire libre preparadas para producciones internacionales. La dirección exacta, la hora de apertura de puertas y el horario límite dependían del promotor. Una vez que se conozca esa ubicación, será lo que determine qué zona de la ciudad conviene usar como base.
+Las paradas de giras internacionales de esta magnitud suelen realizarse en uno de los recintos cerrados medianos o grandes de la ciudad, o en explanadas al aire libre preparadas para producciones internacionales. La dirección exacta, la hora de apertura de puertas y el horario límite dependían del promotor. Una vez que se conozca esa ubicación, será lo que determine qué zona de la ciudad conviene usar como base.
 
 ## Cómo conseguir entradas sin pagar de más
 
@@ -30,7 +30,7 @@ Las entradas para giras internacionales en India suelen venderse a través de un
 - El registro para preventa, algo que los promotores suelen ofrecer en shows con aforo limitado, era la vía habitual para conseguir entradas con antelación
 - En los recintos de conciertos en India suele verificarse la entrada contra el documento de identidad y el nombre de la reserva, por lo que conviene guardar bien la confirmación
 
-Aquí no se detallan precios concretos. Las categorías de entradas para shows de este tipo suelen ir desde el acceso general hasta categorías premium, de pie o con asiento.
+Las categorías de entradas para shows de este tipo suelen ir desde el acceso general hasta categorías premium, de pie o con asiento.
 
 ## Cómo llegar y dónde alojarse
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lille-k-pop-forever-lille
-srcHash: 'b6aed6489020'
+srcHash: 'ec16a8b8d4be'
 title: K-Pop Forever!里尔站：日期、门票与场馆
 description: K-Pop Forever!里尔站是一场韩国流行音乐致敬演出，日期为2026年12月22日，地点为欧洲里尔区（Euralille）的里尔天顶体育馆（Zénith de Lille），门票由主办方Indigo Productions及其授权票务代理发售。
 quickAnswer: K-Pop Forever!里尔站是一场韩国流行音乐致敬演出，日期为2026年12月22日，地点为欧洲里尔区（Euralille）的里尔天顶体育馆（Zénith de Lille），门票由主办方Indigo Productions及其授权票务代理发售。场馆紧邻地铁2号线里尔大皇宫站（Lille Grand Palais），从里尔欧洲站（Lille Europe）和里尔佛兰德站（Lille Flandres）两座火车站步行过去都不远。
@@ -20,7 +20,7 @@ faq:
 
 ## 一场靠副歌撑起来的致敬演出
 
-这一晚的主角是歌曲本身。K-Pop Forever!是一部巡回致敬演出，台上的演员并不以原版组合的身份登场，而是重新演绎那些由韩国顶级流行组合唱红的金曲。整齐划一的舞蹈和全场都能跟着喊的洗脑副歌，正是演出的看点。演员阵容和曲目单由巡演团队自行公布，本页均不涉及。
+这一晚的主角是歌曲本身。K-Pop Forever!是一部巡回致敬演出，台上的演员并不以原版组合的身份登场，而是重新演绎那些由韩国顶级流行组合唱红的金曲。整齐划一的舞蹈和全场都能跟着喊的洗脑副歌，正是演出的看点。演员阵容和曲目单由巡演团队自行公布。
 
 里尔站的日期为2026年12月22日（星期二），场馆为里尔天顶体育馆（Zénith de Lille），主办方为Indigo Productions。购票链接和演出开始时间都发布在主办方网站上。
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-gracie-abrams-the-look-at-my-life-tour-toronto
-srcHash: '2d889fc3ff33'
+srcHash: '5625336229c7'
 title: 'Gracie Abrams en Toronto con The Look at My Life Tour: fechas, entradas y recinto'
 description: Las fechas de Gracie Abrams en Toronto dentro de The Look at My Life Tour son el 18 y el 19 de febrero de 2027. Ambas noches tienen como escenario el Scotiabank Arena, en 40 Bay Street, junto a Union Station.
 quickAnswer: Las fechas de Gracie Abrams en Toronto dentro de The Look at My Life Tour son el 18 y el 19 de febrero de 2027. Las dos noches tienen lugar en el Scotiabank Arena, situado en 40 Bay Street, junto a Union Station. La información sobre entradas y horarios figura en el calendario de eventos del pabellón y en los canales oficiales de la artista. La mayoría del público llega a través de Union Station y de los pasillos cubiertos del PATH, lo que le permite resguardarse del frío de febrero.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está el Scotiabank Arena y cómo se llega?
     a: El Scotiabank Arena se encuentra en 40 Bay Street, en pleno centro de Toronto y al lado de Union Station. A esta estación llegan la línea 1 de la TTC, los trenes de GO Transit y el UP Express procedente del aeropuerto Pearson. Un pasillo cubierto del PATH une la estación con el pabellón.
   - q: ¿Dónde se publican las entradas y los detalles de los conciertos?
-    a: Los enlaces de venta y la información de los conciertos aparecen en el calendario de eventos del Scotiabank Arena y en los canales oficiales de Gracie Abrams. Allí figuran también los precios, que esta guía no recoge.
+    a: Los enlaces de venta y la información de los conciertos aparecen en el calendario de eventos del Scotiabank Arena y en los canales oficiales de Gracie Abrams. Allí figuran también los precios.
   - q: ¿Qué ropa conviene llevar a un concierto en febrero?
     a: Lo más práctico es vestir por capas. En febrero, las temperaturas en Toronto quedan muy por debajo de cero, pero el pabellón lleno resulta caluroso. Quien llega por el PATH cubierto desde Union Station puede prescindir a menudo del abrigo más grueso.
   - q: ¿Qué se puede hacer cerca del pabellón antes del concierto?

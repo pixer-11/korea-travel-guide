@@ -64,7 +64,7 @@ faq:
   - q: What else is nearby?
     a: The National Dinosaur Museum, Canberra Reptile Zoo and Gold Creek Village are all in the same precinct, so you can easily combine them into a half-day outing.
   - q: What are the opening hours?
-    a: Hours aren't confirmed here and can change with the seasons and school holidays. Check the official Cockington Green Gardens website before you go.
+    a: Opening hours can change with the seasons and school holidays. Check the official Cockington Green Gardens website before you go.
 aiGenerated: true
 draft: false
 ---

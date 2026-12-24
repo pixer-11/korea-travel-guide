@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: jakarta-dimash-qudaibergen-jakarta-concert
-srcHash: 'a07d42b61e71'
+srcHash: '7ea27f899746'
 title: '디마시 쿠다이베르겐 자카르타 콘서트: 일정, 티켓, 공연장 안내 (자카르타)'
 description: 디마시 쿠다이베르겐 자카르타 콘서트의 일정은 2026년 12월 12일 토요일이었습니다. 공연장은 중부 자카르타 스나얀(Senayan)의 겔로라 붕 카르노(Gelora Bung Karno) 종합운동장 안에 있는 GBK 바스켓 홀(GBK Basket Hall)이었습니다.
 quickAnswer: 디마시 쿠다이베르겐 자카르타 콘서트의 일정은 2026년 12월 12일 토요일이었고, 공연장은 중부 자카르타 스나얀(Senayan)의 겔로라 붕 카르노(Gelora Bung Karno) 종합운동장 안에 있는 GBK 바스켓 홀(GBK Basket Hall)이었습니다. 가장 편하게 가는 방법은 MRT 남북선을 타고 이스토라(Istora)역이나 스나얀역에서 내려 단지 안으로 조금 걸어 들어가는 것입니다. 티켓 판매처는 SNS 재판매상이 아니라 프로모터의 공식 채널이었습니다.
@@ -13,7 +13,7 @@ faq:
   - q: 12월 날씨가 문제가 되지는 않았나요?
     a: 공연장은 냉방이 되는 실내입니다. 하지만 12월은 자카르타의 우기여서 저녁 폭우가 잦기 때문에, 팬들은 역에서 걸어갈 때 쓸 우산이나 우비를 챙기는 편입니다.
   - q: 디마시는 어떤 곡을 부를 것으로 보였나요?
-    a: 세트리스트는 알려지지 않았습니다. 대표곡으로는 "SOS d'un terrien en détresse", "Opera 2", "Daididau", "Love of Tired Swans", "Stranger" 등이 있습니다.
+    a: 대표곡으로는 "SOS d'un terrien en détresse", "Opera 2", "Daididau", "Love of Tired Swans", "Stranger" 등이 있습니다.
   - q: 공연장 근처에서 식사나 숙박할 곳은 어디였나요?
     a: 플라자 스나얀, 스나얀 시티, FX 수디르만이 모두 GBK 단지와 붙어 있습니다. 방문객들은 대개 수디르만–탐린 일대나 SCBD에 묵는데, 두 곳 모두 MRT로 오가기 편합니다.
 ---

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: manchester-nba-manchester-game-2027
-srcHash: 'c6e03ced4ebb'
+srcHash: '4103f0d5e094'
 title: 2027年NBA曼彻斯特赛：日期、门票与场馆（曼彻斯特）
 description: 2027年NBA曼彻斯特赛由新奥尔良鹈鹕队对阵圣安东尼奥马刺队，比赛日期为2027年1月17日（星期日），地点为曼彻斯特Co-op Live球馆。这是NBA首次在这座城市举办常规赛。
 quickAnswer: 2027年NBA曼彻斯特赛由新奥尔良鹈鹕队对阵圣安东尼奥马刺队，比赛日期为2027年1月17日（星期日），地点为曼彻斯特Co-op Live球馆。这是NBA首次在这座城市举办常规赛。门票和赛事信息由NBA发布在nbaevents.nba.com/manchester。球馆位于曼彻斯特东部的伊蒂哈德园区（Etihad Campus），球迷一般搭乘曼彻斯特轻轨（Metrolink）到伊蒂哈德园区站下车。
@@ -32,7 +32,7 @@ faq:
 
 NBA在**nbaevents.nba.com/manchester**发布购票链接和赛事信息，该页面同时也是本场比赛的官方售票页面。海外赛事吸引着来自英国各地和欧洲大陆的球迷，由于联盟官方页面链接了各家授权售票商，球迷通常都从这里入手。
 
-开球时间和座位票价均公布在该页面上，本文不再赘述。
+开球时间和座位票价均公布在该页面上。
 
 ## Co-op Live与伊蒂哈德园区
 

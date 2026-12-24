@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-chiang-mai-marathon
-srcHash: '5358397965cc'
+srcHash: '0dde9c5e28f0'
 title: 'Maratón de Chiang Mai: fechas, entradas y sede (Chiang Mai)'
 description: El Maratón de Chiang Mai 2026, cuyo nombre oficial es Muang Thai Chiang Mai Marathon, corresponde al domingo 20 de diciembre de 2026; su sede y salida están en la puerta de Tha Phae (Tha Phae Gate), en la ciudad antigua de Chiang Mai.
 quickAnswer: La fecha de la edición de 2026 del Maratón de Chiang Mai, oficialmente Muang Thai Chiang Mai Marathon, es el domingo 20 de diciembre de 2026. La sede y la salida están en la puerta de Tha Phae (Tha Phae Gate), en la ciudad antigua de Chiang Mai. El recorrido avanza hacia el norte hasta la meta, situada en el monumento al rey Naresuan el Grande (King Naresuan the Great Monument), en el distrito de Mae Rim. Los enlaces de inscripción y de entradas aparecen en la web oficial del organizador.
@@ -28,7 +28,7 @@ El domingo 20 de diciembre de 2026, esa plaza se convierte en el centro neurálg
 
 Se trata de un recorrido lineal. El maratón no regresa a la ciudad: su meta está en el monumento al rey Naresuan, en Mae Rim, un distrito situado en el extremo norte del valle de Chiang Mai. Este trazado es importante para quien tenga amigos o familiares entre el público, porque la salida y la meta quedan muy separadas.
 
-En su web oficial, el organizador publica el programa completo junto con los enlaces de inscripción, los horarios de salida, las categorías y el mapa del recorrido. Esta guía no indica la cuota de inscripción; el importe vigente figura junto al formulario.
+En su web oficial, el organizador publica el programa completo junto con los enlaces de inscripción, los horarios de salida, las categorías y el mapa del recorrido. La cuota de inscripción figuraba junto al formulario.
 
 En Tailandia, las carreras en ruta suelen empezar de noche para esquivar el calor. Lo habitual es que los corredores se reúnan en la zona de salida mucho antes del pistoletazo, cuando la plaza todavía está iluminada por las farolas.
 

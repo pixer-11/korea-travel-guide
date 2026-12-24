@@ -26,7 +26,7 @@ gallery: []
 tags:
   - hong kong
   - event
-quickAnswer: The Hong Kong Sail Grand Prix dates are January 23-24, 2027, with SailGP's F50 catamarans racing in Victoria Harbour from a base at Kai Tak Cruise Terminal in Kowloon. Ticket and schedule details sit with the organiser, SailGP, on its official channels. No prices or race times are given here.
+quickAnswer: The Hong Kong Sail Grand Prix dates are January 23-24, 2027, with SailGP's F50 catamarans racing in Victoria Harbour from a base at Kai Tak Cruise Terminal in Kowloon. Ticket and schedule details sit with the organiser, SailGP, on its official channels.
 faq:
   - q: When is the Hong Kong Sail Grand Prix?
     a: The dates are January 23-24, 2027, with racing in Victoria Harbour.

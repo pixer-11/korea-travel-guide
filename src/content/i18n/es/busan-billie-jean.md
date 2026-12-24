@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-billie-jean
-srcHash: '93c318de7904'
+srcHash: '8d7af19c2eb3'
 title: 'Billie Jean: guía de viaje de Busan'
 description: 'En el barrio de Seomyeon, en Busan, acaba de abrir Billie Jean: a primera hora de la noche funciona como una elegante coctelería y, ya de madrugada, se transforma en club. Entre los locales ya tiene fama de ser uno de los clubes más de moda de la ciudad.'
 quickAnswer: 'En el barrio de Seomyeon, en Busan, acaba de abrir Billie Jean: a primera hora de la noche funciona como una elegante coctelería y, ya de madrugada, se transforma en club. Entre los locales ya tiene fama de ser uno de los clubes más de moda de la ciudad. Se llega por la estación de Seomyeon (líneas 1 y 2 del metro de Busan). Al ser un local nuevo, sus horarios todavía podrían cambiar, así que conviene confirmar la hora de apertura y la política de reservas antes de ir.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Billie Jean es un bar o un club?
     a: Es las dos cosas. A primera hora de la noche funciona como una elegante coctelería y, más tarde, se transforma en un club de madrugada. Pregunte al personal a qué hora se produce el cambio la noche en que vaya.
   - q: ¿Cuál es el horario y hace falta reservar?
-    a: Esta guía no indica el horario y, como el local abrió hace poco, todavía podría cambiar. Antes de ir, consulte sus redes sociales o escriba directamente al local para confirmar el horario y la política de reservas.
+    a: Como el local abrió hace poco, el horario todavía podría cambiar. Antes de ir, consulte sus redes sociales o escriba directamente al local para confirmar el horario y la política de reservas.
   - q: ¿Qué hay que llevar para poder entrar?
     a: Lleve el pasaporte, ya que en los clubes coreanos se pide documentación y no siempre aceptan permisos de conducir extranjeros. Vístase con un estilo informal elegante y deje en el hotel la ropa deportiva y las chanclas.
   - q: ¿Cómo se vuelve al hotel después del club?
@@ -34,7 +34,7 @@ Esto resulta útil a la hora de organizarse, porque nunca quedará lejos un siti
 
 En la estación de Seomyeon confluyen la línea 1 (naranja) y la línea 2 (verde) del metro de Busan, lo que la convierte en una de las estaciones más accesibles desde Haeundae, Nampo-dong o la estación de Busan. La galería comercial subterránea cuenta con numerosas salidas numeradas, de modo que es mejor decidir por cuál salir antes de subir a la calle.
 
-Esta guía no indica la dirección postal. Busque «Billie Jean» en Naver Map o KakaoMap: para indicaciones a pie, en Corea son mucho más precisas que Google Maps. También vale la pena probar con la grafía coreana, 빌리진. Muchos bares de Seomyeon se encuentran en plantas altas o en sótanos, así que conviene fijarse tanto en los carteles de los edificios como en los de la calle.
+Busque «Billie Jean» en Naver Map o KakaoMap: para indicaciones a pie, en Corea son mucho más precisas que Google Maps. También vale la pena probar con la grafía coreana, 빌리진. Muchos bares de Seomyeon se encuentran en plantas altas o en sótanos, así que conviene fijarse tanto en los carteles de los edificios como en los de la calle.
 
 ## Cómo transcurre la noche
 
@@ -43,7 +43,7 @@ La experiencia dependerá sobre todo de la hora de llegada. El local es conocido
 - **A primera hora:** coctelería. Perfecta para una cita, un grupo reducido o una copa después de cenar, cuando todavía se puede conversar.
 - **De madrugada:** club. Más ruidoso y concurrido, es el Billie Jean del que todo el mundo habla en la ciudad.
 
-Esta guía no indica el horario exacto ni la hora a la que se produce el cambio. Pregunte al personal al llegar o consulte ese mismo día las redes sociales del local. Es frecuente que los sitios nuevos ajusten sus horarios durante los primeros meses.
+Para conocer el horario exacto y la hora del cambio, pregunte al personal al llegar o consulte ese mismo día las redes sociales del local. Es frecuente que los sitios nuevos ajusten sus horarios durante los primeros meses.
 
 ## Cómo entrar en un club de Seomyeon
 

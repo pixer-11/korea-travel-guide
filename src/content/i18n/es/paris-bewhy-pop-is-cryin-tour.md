@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-bewhy-pop-is-cryin-tour
-srcHash: '3b1cd6716879'
+srcHash: 'd1d9c9990aeb'
 title: 'BewhY y su gira POP IS CRYIN'' en París: fecha, entradas y sala'
 description: El 22 de octubre de 2026, la gira POP IS CRYIN' de BewhY llega a París para actuar en el Bataclan, en el bulevar Voltaire del distrito 11.
 quickAnswer: El 22 de octubre de 2026, la gira POP IS CRYIN' de BewhY hace parada en París, en el Bataclan del bulevar Voltaire (distrito 11). Justo al lado de la sala se encuentra la estación de metro Oberkampf, con las líneas 5 y 9. El Bataclan vende las entradas de sus conciertos a través de su propia web y de las principales redes de venta de Francia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿El Bataclan tiene asientos o se ve el concierto de pie?
     a: Casi todo el público está de pie. Delante del escenario, la pista principal es de entrada general, y por encima de ella se extiende un anfiteatro en forma de herradura. El aforo ronda las 1,500 personas.
   - q: ¿Dónde se venden las entradas para el concierto de París?
-    a: El Bataclan vende las entradas de sus conciertos en su propia web y a través de las grandes redes de venta francesas, como Fnac Spectacles y Ticketmaster France. El precio vigente figura en esos canales oficiales, no en esta página.
+    a: El Bataclan vende las entradas de sus conciertos en su propia web y a través de las grandes redes de venta francesas, como Fnac Spectacles y Ticketmaster France. Los precios también figuran en esos canales oficiales.
   - q: ¿Qué se puede hacer cerca del Bataclan antes o después del concierto?
     a: En la rue Oberkampf y en la rue Jean-Pierre Timbaud abundan los bares y los sitios baratos para comer. El Cirque d'Hiver está a dos minutos, y el Canal Saint-Martin queda a unos quince minutos andando hacia el norte.
 ---
@@ -33,7 +33,7 @@ Estos son los datos esenciales:
 - **Dónde:** Le Bataclan, 50 boulevard Voltaire, 75011 Paris
 - **Entradas:** el Bataclan vende sus conciertos en su propia web y a través de las grandes redes de venta francesas, entre ellas Fnac Spectacles y Ticketmaster France
 
-Esta guía no recoge los precios ni el horario de apertura de puertas de este concierto, de modo que aquí no encontrará cifras. Ambos datos aparecen impresos en la propia entrada. Cuando un artista coreano actúa una sola noche en una capital europea, las ofertas de reventa en redes sociales suelen ser una trampa. Por eso, quienes quieren asegurarse un código de barras válido compran casi siempre en los canales oficiales.
+El precio y la hora de apertura de puertas figuraban en la propia entrada. Cuando un artista coreano actúa una sola noche en una capital europea, las ofertas de reventa en redes sociales suelen ser una trampa. Por eso, quienes quieren asegurarse un código de barras válido compran casi siempre en los canales oficiales.
 
 ## El interior del Bataclan
 

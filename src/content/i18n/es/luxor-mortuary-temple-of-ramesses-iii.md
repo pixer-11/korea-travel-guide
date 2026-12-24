@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-mortuary-temple-of-ramesses-iii
-srcHash: '1ac3e066cd57'
+srcHash: 'f9e33e704d0e'
 title: 'Templo funerario de Ramsés III: guía de viaje de Luxor'
 description: En la orilla occidental de Luxor, en Al Bairat y cerca de Al Qarna, se alza el templo funerario de Ramsés III, más conocido como Medinet Habu, a pocos minutos en coche de los Colosos de Memnón.
 quickAnswer: En la orilla occidental de Luxor, en Al Bairat y cerca de Al Qarna, se alza el templo funerario de Ramsés III, más conocido como Medinet Habu, a pocos minutos en coche de los Colosos de Memnón. Conviene reservar entre 1.5 y 2 horas para la visita e ir a primera hora de la mañana, antes de que apriete el calor. Antes de cruzar el Nilo, compruebe el horario vigente.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar a Medinet Habu?
     a: Calcule entre 1.5 y 2 horas. Es tiempo suficiente para ver los pilonos, los dos patios, los relieves pintados y el pequeño templo de Amón, y para rodear el exterior en busca del relieve de la batalla contra los Pueblos del Mar.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: La primera hora de la mañana es la más fresca, algo importante porque los patios al aire libre apenas tienen sombra. Además, el primer pilono mira al este y recibe entonces la luz matinal. No ha sido posible confirmar el horario para esta guía, así que conviene consultarlo antes de ir.
+    a: La primera hora de la mañana es la más fresca, algo importante porque los patios al aire libre apenas tienen sombra. Además, el primer pilono mira al este y recibe entonces la luz matinal. Conviene consultar el horario antes de ir.
   - q: ¿Merece la pena si ya he visto Karnak?
     a: Sí. Sus relieves pintados figuran entre los mejor conservados de Luxor, y cuenta además con una puerta fortificada y unas escenas bélicas que no encontrará en Karnak. Por lo general, también recibe muchos menos visitantes.
 ---
@@ -46,7 +46,7 @@ El templo se encuentra donde terminan los campos de cultivo y empieza el pueblo,
 - Deir el-Medina, la aldea de los artesanos;
 - el Valle de las Reinas.
 
-Resulta fácil combinar Medinet Habu en una misma jornada con Deir el-Medina y con el Rameseo, el templo funerario de Ramsés II, que permite establecer comparaciones. No ha sido posible confirmar el horario de apertura para esta guía, de modo que conviene comprobarlo antes de salir.
+Resulta fácil combinar Medinet Habu en una misma jornada con Deir el-Medina y con el Rameseo, el templo funerario de Ramsés II, que permite establecer comparaciones. Conviene comprobar el horario de apertura antes de salir.
 
 ## Los guardianes del templo
 

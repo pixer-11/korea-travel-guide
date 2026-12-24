@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-a-by-tung
-srcHash: '74a3b9ddf4cf'
+srcHash: 'a198a9ec963c'
 title: 'A by TUNG: guía de viaje de Ciudad Ho Chi Minh'
 description: En A by TUNG, un restaurante de menú degustación abierto hace poco en Ciudad Ho Chi Minh, el chef Hoang Tung sirve 20 pases de inspiración norteuropea. La sala es minimalista, de estilo nórdico, y se asoma directamente a la cocina.
 quickAnswer: En A by TUNG, un restaurante de menú degustación abierto hace poco en Ciudad Ho Chi Minh, el chef Hoang Tung sirve 20 pases de inspiración norteuropea. La sala es minimalista, de estilo nórdico, y se asoma directamente a la cocina. Conviene reservar con antelación y contar con una velada larga. Antes de ir, consulte en los canales oficiales del restaurante la dirección, el horario y el precio vigente del menú.
@@ -51,7 +51,7 @@ Lo que sí importa esa noche:
 
 Plantéese esta cena como una velada que exige reserva. Las cocinas de menú degustación trabajan para un número de comensales conocido de antemano, y una apertura reciente y tan comentada llena sus mesas enseguida. Presentarse sin reserva es mala apuesta.
 
-Reserve a través de los canales oficiales del restaurante. Allí debe confirmar también la dirección, los días de servicio y el precio vigente del menú, pues ninguno de esos datos es lo bastante fijo como para publicarlo aquí. En un restaurante nuevo, todavía pueden cambiar.
+Reserve a través de los canales oficiales del restaurante. Allí debe confirmar también la dirección, los días de servicio y el precio vigente del menú. En un restaurante nuevo, estos datos todavía pueden cambiar.
 
 Algunas costumbres ayudan en la alta cocina de Saigón:
 

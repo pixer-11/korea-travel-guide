@@ -95,7 +95,7 @@ That last point matters. Iquitos is hot and humid all year, and a metal skin is 
 
 Today the building is a restaurant, so seeing the interior usually means sitting down for a meal or a drink. At the moment it opens Monday to Saturday from 11am to 10pm. It is closed on Sundays, so a weekend visitor should come on Saturday.
 
-Lunch is a natural fit with a morning spent around the plaza and the riverfront. An early evening table works too, once the worst of the heat has passed. Menus change, and this guide doesn't list current dishes or prices. Check the posted menu at the door before you sit down, and don't expect a museum. Be clear that you're coming for the building and the view of the square, then judge the food on its own merits.
+Lunch is a natural fit with a morning spent around the plaza and the riverfront. An early evening table works too, once the worst of the heat has passed. Menus change. Check the posted menu at the door before you sit down, and don't expect a museum. Be clear that you're coming for the building and the view of the square, then judge the food on its own merits.
 
 ## Getting a table and paying
 

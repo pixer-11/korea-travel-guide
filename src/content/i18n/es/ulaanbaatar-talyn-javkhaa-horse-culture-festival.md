@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-talyn-javkhaa-horse-culture-festival
-srcHash: '054148fe56c3'
+srcHash: '4ddef9778ed8'
 title: 'Festival de la Cultura Ecuestre Talyn Javkhaa: fechas, entradas y sede (Ulán Bator)'
 description: La edición de 2027 del Festival de la Cultura Ecuestre Talyn Javkhaa corresponde a finales de enero en Ulán Bator, con la tradición ecuestre mongola como protagonista.
 quickAnswer: La edición de 2027 del Festival de la Cultura Ecuestre Talyn Javkhaa corresponde a finales de enero en Ulán Bator, y su razón de ser es rendir homenaje a la tradición ecuestre de Mongolia. La de 2026 tuvo lugar el 24 de enero en el complejo Chinggis Khaany Khuree, su sede más reciente. Se trata de un acontecimiento invernal al aire libre en una de las capitales más frías del planeta, de modo que acudir a él exige ir muy bien abrigado.
@@ -35,7 +35,7 @@ A la edición de 2027 le corresponde finales de enero, en Ulán Bator. La de 202
 
 Lejos de ser un estadio céntrico, Chinggis Khaany Khuree es un complejo dedicado al patrimonio histórico. Lo habitual es llegar en taxi desde el centro de Ulán Bator, no a pie.
 
-Los horarios de inicio y la venta de entradas dependen del organizador. En esta guía no figuran plataformas de venta, detalles del programa ni precios.
+Los horarios de inicio y la venta de entradas dependen del organizador.
 
 ## Cómo sobrevivir al enero de Ulán Bator
 

@@ -31,7 +31,7 @@ faq:
   - q: How do I get to the Yunusabad Sports Complex?
     a: The Yunusobod metro line runs north into the district, and you can change onto it at Amir Temur Xiyoboni in the centre. Yandex Go taxis are the other common option and show the fare up front.
   - q: Where are tickets and start times published?
-    a: The concert organiser and its ticket sales channels hold the seating plan, prices, door time and start time. This guide doesn't list them because they change from show to show.
+    a: The concert organiser and its ticket sales channels hold the seating plan, prices, door time and start time. These details vary from show to show.
   - q: What is the weather like in Tashkent in mid-January?
     a: It's the coldest part of the year. Nights often drop below freezing and snow is possible, so most people wear a warm coat and leave it in the venue cloakroom.
   - q: Do I need to speak Russian to enjoy the show?
@@ -53,7 +53,7 @@ Three facts anchor this show.
 - **When:** January 15, 2027
 - **Where:** Yunusabad Sports Complex (Yunusobod Sport Majmuasi), Yunusobod district, Tashkent
 
-The organiser holds the details that change from show to show: door time, start time, seating sections and prices. None of those appear here, because any figure we printed would be a guess. Ticket listings and the hall's seating plan come from the organiser and its sales channels.
+The organiser holds the details that change from show to show: door time, start time, seating sections and prices. Ticket listings and the hall's seating plan come from the organiser and its sales channels.
 
 ## Why a Russian-language show fills a Tashkent arena
 

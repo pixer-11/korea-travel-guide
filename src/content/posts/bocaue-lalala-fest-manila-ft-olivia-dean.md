@@ -92,6 +92,6 @@ If you have the afternoon free, Bulacan has a few things worth the detour. Bocau
 
 ## Where the details live
 
-The organiser's official pages carry the ticket links, seating plan, door time and entry rules for LaLaLa Fest Manila. Those pages are the authoritative source for anything not covered here, including prices and the supporting acts.
+The organiser's official pages carry the ticket links, seating plan, door time and entry rules for LaLaLa Fest Manila. Those pages are also the official source for ticket prices and supporting acts.
 
 What is fixed: Thursday, January 14, 2027, at the Philippine Arena in Bocaue, Bulacan, with Olivia Dean headlining.

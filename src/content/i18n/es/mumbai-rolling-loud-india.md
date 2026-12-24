@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-rolling-loud-india
-srcHash: '5392c1e47c7b'
+srcHash: '8352e3cd0f19'
 title: 'Rolling Loud India: fechas, entradas y recinto (Bombay)'
 description: Rolling Loud India, el festival de hip-hop nacido en Miami, anunció dos jornadas en Bombay (Mumbai) para el 12 y el 13 de diciembre de 2026.
 quickAnswer: Las fechas anunciadas de Rolling Loud India eran el 12 y el 13 de diciembre de 2026, en Bombay (Mumbai). Con esas dos jornadas, el festival de hip-hop nacido en Miami llegaba a la India. La organización publicaba el recinto, los horarios de las actuaciones y los enlaces de venta en los canales oficiales de Rolling Loud, y esta guía no recurre a ninguna otra fuente para esos datos. En Bombay, diciembre es la temporada seca y templada, de modo que las dos noches, muy adecuadas para el aire libre, coincidían con la época más agradable del año en la ciudad.
@@ -36,7 +36,7 @@ Como el festival ocupaba un fin de semana entero, la mayoría de los aficionados
 
 ## Entradas, recinto y fuente oficial
 
-Para todo esto regía una sola norma. La organización publicaba el recinto, la apertura de puertas, los horarios de las actuaciones y los enlaces de venta en la web, la aplicación y las redes sociales oficiales de Rolling Loud. Allí figuraban también los precios, las categorías de entrada y la distribución de los escenarios, datos que esta guía no reproduce.
+Para todo esto regía una sola norma. La organización publicaba el recinto, la apertura de puertas, los horarios de las actuaciones y los enlaces de venta en la web, la aplicación y las redes sociales oficiales de Rolling Loud. Allí figuraban también los precios, las categorías de entrada y la distribución de los escenarios.
 
 Quienes ya habían asistido a otras ediciones de Rolling Loud conocían la pauta habitual. Los abonos suelen venderse por día o para el fin de semana completo, y hay categorías superiores que dan acceso a zonas con mejor visibilidad o a una entrada más rápida. La reventa no oficial es donde más gente acaba estafada, y por eso los asiduos a los festivales compraban únicamente a través de los enlaces oficiales.
 

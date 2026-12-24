@@ -53,7 +53,7 @@ BTS brings the ARIRANG world tour to Sydney for two nights. The shows take place
 
 The stadium sits in Sydney Olympic Park at Homebush, roughly 14km west of the CBD. It was built as the main venue of the 2000 Olympic Games. Its tiered bowl rises steeply on all sides, so the upper levels still look straight down onto the stage.
 
-The organiser publishes the dates, venue details and ticket links on its official site. This guide leaves out set times and the support line-up.
+The organiser publishes the dates, venue details and ticket links on its official site.
 
 ## Getting to Sydney Olympic Park
 

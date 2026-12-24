@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-kenshi-yonezu-world-tour
-srcHash: '9d82efb70e0b'
+srcHash: 'f5871a89c41e'
 title: 'Gira mundial de Kenshi Yonezu: fechas, entradas y recinto (Toronto)'
 description: El concierto de Kenshi Yonezu en Toronto, dentro de su 2026-2027 World Tour / GHOST, es el 14 de febrero de 2027 en el Scotiabank Arena.
 quickAnswer: El concierto de Kenshi Yonezu en Toronto, dentro de su 2026-2027 World Tour / GHOST, es el 14 de febrero de 2027 en el Scotiabank Arena. El pabellón se encuentra en el extremo sur del centro de la ciudad y comunica con Union Station por un paso cubierto. Los precios y los planos de asientos figuran en la página del evento del pabellón y en la web oficial del artista; los anuncios de reventa no son una fuente fiable.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la forma más sencilla de llegar al Scotiabank Arena?
     a: A través de Union Station, donde paran la línea 1 del TTC, los trenes de GO Transit y el UP Express procedente del aeropuerto Pearson. Desde la estación, el paso peatonal cubierto PATH conduce hasta el pabellón, toda una ventaja en una noche de febrero.
   - q: ¿Cuáles son sus canciones más conocidas?
-    a: Destacan «Lemon», «Kick Back» (de Chainsaw Man), «Peace Sign» (de My Hero Academia) y «Spinning Globe» (de El chico y la garza). Este anuncio no incluye el repertorio previsto para Toronto.
+    a: Destacan «Lemon», «Kick Back» (de Chainsaw Man), «Peace Sign» (de My Hero Academia) y «Spinning Globe» (de El chico y la garza).
   - q: ¿Dónde suelen alojarse quienes vienen de fuera?
     a: La mayoría elige los alrededores de Union Station o el Entertainment District, a lo largo de King Street West. Desde ambas zonas se llega al pabellón en un breve paseo.
 ---
@@ -37,7 +37,7 @@ En Occidente, el público lo conoce sobre todo por el anime y el cine:
 - **«Spinning Globe»**, canción de cierre de *El chico y la garza*, de Miyazaki
 - **«Lemon»**, una de las canciones japonesas más escuchadas en streaming de su época
 
-Este anuncio no incluye el repertorio. Cabe esperar un público que se sabe las letras en japonés, junto a seguidores del anime que corean de memoria tres canciones.
+Cabe esperar un público que se sabe las letras en japonés, junto a seguidores del anime que corean de memoria tres canciones.
 
 ## Cómo llegar a Bay Street en febrero
 

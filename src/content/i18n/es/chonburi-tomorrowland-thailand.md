@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chonburi-tomorrowland-thailand
-srcHash: 'b09c94d7a706'
+srcHash: '1ad22710af86'
 title: 'Tomorrowland Tailandia: fechas, entradas y recinto (Chonburi)'
 description: Las fechas de Tomorrowland Tailandia 2026 son del 11 al 13 de diciembre. El escenario es Wisdom Valley, un recinto construido expresamente para eventos en Chonburi, a unas dos horas al sur de Bangkok.
 quickAnswer: Las fechas de Tomorrowland Tailandia 2026 son del 11 al 13 de diciembre. El escenario es Wisdom Valley, un recinto construido expresamente para eventos en Chonburi, a unas dos horas al sur de Bangkok. Es la primera edición completa en Asia del festival belga. Las entradas, el cartel y los paquetes de viaje de la edición de 2026 los publica el organizador en la web oficial de Tomorrowland.
@@ -28,7 +28,7 @@ Es la primera vez que la marca desembarca en Asia con un formato completo. Hasta
 
 El festival nació en Boom en 2005 de la mano de los hermanos Manu y Michiel Beers. Su fama descansa sobre dos pilares: unos carteles de música electrónica de primer nivel y una escenografía que recuerda a los decorados teatrales. Cada año, los escenarios principales giran en torno a un relato distinto. Al festival acuden asistentes de más de cien países.
 
-La edición tailandesa se apoya en esa reputación. Cabe esperar un festival que cuida el diseño tanto como a sus cabezas de cartel, con un público dispuesto a viajar para vivirlo. Aquí no publicamos ni el cartel ni la lista de escenarios de Tailandia.
+La edición tailandesa se apoya en esa reputación. Cabe esperar un festival que cuida el diseño tanto como a sus cabezas de cartel, con un público dispuesto a viajar para vivirlo.
 
 ## Entradas, fechas y dónde encontrar la información
 
@@ -37,7 +37,7 @@ Las fuentes oficiales son fáciles de localizar:
 - **Fechas:** del 11 al 13 de diciembre de 2026, tres días
 - **Recinto:** Wisdom Valley, provincia de Chonburi
 - **Entradas y cartel:** el organizador publica en la web oficial de Tomorrowland los enlaces de venta, el cartel y los posibles paquetes
-- **Precios:** figuran en las páginas oficiales de venta y no los reproducimos aquí
+- **Precios:** figuran en las páginas oficiales de venta
 
 En sus grandes citas, Tomorrowland suele ofrecer varios tipos de pase: entradas de un día, abonos para todo el fin de semana y paquetes con viaje incluido. En Bélgica, la demanda siempre ha superado a la oferta. Por eso, los seguidores de la marca suelen registrarse en la web oficial y comprar únicamente por los canales oficiales, con lo que esquivan las estafas de reventa que acompañan a todo gran festival.
 

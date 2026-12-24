@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: abu-dhabi-elissa-live-at-space42-arena
-srcHash: '5c446ab04716'
+srcHash: '2261cf741d30'
 title: 埃莉莎Space42 Arena演唱会：日期、门票与场馆指南（阿布扎比）
 description: 埃莉莎（Elissa）Space42 Arena演唱会的演出日期为2026年12月19日（星期六），地点在阿布扎比阿尔拉哈海滩（Al Raha Beach）的Space42 Arena。
-quickAnswer: 埃莉莎（Elissa）Space42 Arena演唱会的演出日期为2026年12月19日（星期六），地点在阿布扎比阿尔拉哈海滩（Al Raha Beach）的Space42 Arena。门票、座位分区和入场时间均以官方售票方为准，本文不列出票价。阿布扎比没有地铁，大多数歌迷选择打车或使用网约车前往。
+quickAnswer: 埃莉莎（Elissa）Space42 Arena演唱会的演出日期为2026年12月19日（星期六），地点在阿布扎比阿尔拉哈海滩（Al Raha Beach）的Space42 Arena。门票、座位分区和入场时间均以官方售票方为准。阿布扎比没有地铁，大多数歌迷选择打车或使用网约车前往。
 faq:
   - q: 埃莉莎阿布扎比演唱会的时间和地点是？
     a: 演出日期为2026年12月19日（星期六），地点在阿布扎比阿尔拉哈海滩的Space42 Arena。

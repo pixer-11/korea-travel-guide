@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gudauri-gudauri-ski-tbilisi-wine-culture-week
-srcHash: 'e167dd7e7b38'
+srcHash: '2f57d874239e'
 title: 古达乌里滑雪与第比利斯葡萄酒文化周：日期、门票与地点（古达乌里）
 description: 古达乌里滑雪与第比利斯葡萄酒文化周是Swallow Don't Spit Wine推出的领队旅行，行程一半在古达乌里滑雪，一半在第比利斯和卡赫季品酒。
 quickAnswer: 古达乌里滑雪与第比利斯葡萄酒文化周是Swallow Don't Spit Wine推出的领队旅行，把古达乌里的滑雪与第比利斯、卡赫季产区的葡萄酒组合在一起。2027年共设两个为期一周的团期，日程分别为2月6日至13日和2月14日至21日。门票与完整行程公布在swallowdontspitwine.com上。
@@ -86,6 +86,6 @@ faq:
 
 ## 详细信息在哪里
 
-行程安排、每个团期包含的内容以及购票入口，都由Swallow Don't Spit Wine公布在swallowdontspitwine.com的行程页面上。价格也列在那里，本文不再转载。
+行程安排、每个团期包含的内容以及购票入口，都由Swallow Don't Spit Wine公布在swallowdontspitwine.com的行程页面上。行程页面上也列有价格。
 
 参加领队滑雪游的客人一般自带雪鞋和外套，雪板在当地租用。多数人还会提前一天飞抵第比利斯留出余量，因为二月格鲁吉亚军用公路上的天气并不总是按时刻表来。

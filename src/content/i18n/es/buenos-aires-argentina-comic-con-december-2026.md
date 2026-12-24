@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-argentina-comic-con-december-2026
-srcHash: 'a80783290871'
+srcHash: '6607a3d81d30'
 title: 'Argentina Comic Con diciembre 2026: fechas, entradas y sede (Buenos Aires)'
 description: Las fechas de Argentina Comic Con de diciembre de 2026 son del 4 al 6 de diciembre de 2026, con sede en el Centro Costa Salguero, el gran predio ferial que se asoma al río desde la Costanera Norte de Buenos Aires.
 quickAnswer: Las fechas de Argentina Comic Con de diciembre de 2026 son del 4 al 6 de diciembre de 2026, y su sede es el Centro Costa Salguero, el predio ferial situado junto al río en la Costanera Norte de Buenos Aires. Durante tres días, esta convención de cultura pop reúne cómics, anime, videojuegos y cosplay. Las modalidades de entrada y el programa los publica el organizador en los canales oficiales de la convención.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Centro Costa Salguero?
     a: El recinto no tiene estación de Subte. La mayoría de los asistentes llega en taxi, mediante una aplicación de transporte o en alguno de los colectivos urbanos que recorren la Costanera y la avenida Sarmiento. Muchos toman la línea D del Subte hasta Palermo y completan el último tramo en autobús o taxi. Aeroparque Jorge Newbery, el aeropuerto de vuelos nacionales, queda a pocos minutos.
   - q: ¿Dónde se venden las entradas?
-    a: Los distintos tipos de entrada y pases se venden en los canales oficiales de la convención, donde también figuran el programa y la información sobre los invitados. Esta guía no incluye precios.
+    a: Los distintos tipos de entrada y pases se venden en los canales oficiales de la convención, donde también figuran el programa y la información sobre los invitados.
   - q: ¿Cuánto tiempo conviene dedicar a la convención?
     a: Los visitantes ocasionales suelen pasar un día completo entre la zona de expositores y los espacios de cosplay. Quienes siguen paneles, firmas o concursos acostumbran asistir dos días o las tres jornadas.
   - q: ¿Qué se puede hacer cerca del recinto?
@@ -34,7 +34,7 @@ Se trata de un evento pensado para recorrer sin prisa y curiosear. En todas las 
 - Una zona de artistas donde los ilustradores venden láminas, fanzines y encargos
 - Escenarios para paneles, charlas con invitados y concursos de cosplay
 
-El cosplay ocupa un lugar central. Los pasillos y los espacios exteriores se llenan de aficionados disfrazados, y las paradas para fotografiarse, ya sea entre amigos o con desconocidos, no cesan en ningún momento. Corresponde al organizador dar a conocer el programa, la lista de invitados y los horarios de los escenarios de esta edición, de modo que esta guía no incluye nombres.
+El cosplay ocupa un lugar central. Los pasillos y los espacios exteriores se llenan de aficionados disfrazados, y las paradas para fotografiarse, ya sea entre amigos o con desconocidos, no cesan en ningún momento.
 
 ## Cómo llegar a Costa Salguero
 

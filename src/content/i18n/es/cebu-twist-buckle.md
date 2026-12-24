@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cebu-twist-buckle
-srcHash: '7554bfaf8b5e'
+srcHash: '56351ad79672'
 title: 'Twist & Buckle: guía de viaje para Cebú'
 description: Twist & Buckle es la marca de churros y comfort food nacida en Manila y reconocida por la Guía Michelin que acaba de abrir su primera sucursal en Cebú, dentro de un local de SM Supermalls.
 quickAnswer: Twist & Buckle es la marca de churros y comfort food nacida en Manila y reconocida por la Guía Michelin que acaba de abrir su primera sucursal en Cebú, dentro de un local de SM Supermalls. Es conocida por sus churros hechos a mano y sus platos de comfort food contundentes, muy por encima de la oferta típica de un food court de centro comercial, y ya se ha convertido en una de las aperturas más comentadas de la ciudad. Antes de ir, conviene confirmar la sucursal exacta de SM, el horario y si aceptan reservas, ya que los detalles operativos de un local recién abierto pueden cambiar durante sus primeros meses.
@@ -11,9 +11,9 @@ faq:
   - q: ¿Qué debería pedir primero?
     a: Los churros. Son el corazón de la identidad de la marca y la razón por la que obtuvo tres menciones en la Guía Michelin en Manila antes de expandirse. Los platos fuertes de comfort food valen la pena como segundo pedido si queda espacio.
   - q: ¿Es caro?
-    a: 'Se posiciona como gourmet-casual: con precios por encima de un food court típico de centro comercial, pero por debajo de un restaurante de mesa completo. Al momento de escribir esto no se habían confirmado precios concretos, así que conviene revisar el menú en el propio local para ver las cifras actuales.'
+    a: 'Se posiciona como gourmet-casual: con precios por encima de un food court típico de centro comercial, pero por debajo de un restaurante de mesa completo. Conviene consultar el menú en el propio local para conocer los precios actuales.'
   - q: ¿Necesito reservar?
-    a: La política de reservas para la sucursal de Cebú todavía no se ha confirmado. Dado el tipo de multitudes que suele atraer una marca reconocida por la Guía Michelin en su debut, vale la pena consultar si toman nombres o números para las horas de mayor demanda.
+    a: Consulte directamente con la sucursal de Cebú si es necesario reservar. Dado el tipo de multitudes que suele atraer una marca reconocida por la Guía Michelin en su debut, vale la pena consultar si toman nombres o números para las horas de mayor demanda.
   - q: ¿Cuál es el mejor momento para evitar la fila?
     a: Si es posible, conviene ir entre semana, ya que los centros comerciales SM de Cebú registran su mayor afluencia los fines de semana y por las noches. Llegar fuera de esos horarios pico ofrece más posibilidades de una espera corta.
 ---

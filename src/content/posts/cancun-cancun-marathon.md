@@ -102,6 +102,6 @@ After a marathon, many runners choose a day lying in the shallow water at Playa 
 
 ## Where the details live
 
-There's one authoritative source. Asdeporte's official race page carries the start time, course, distances and registration for the Cancún Marathon. Hotel prices, taxi fares and kit pickup arrangements come from their own providers, and none of them is quoted here.
+There's one authoritative source. Asdeporte's official race page carries the start time, course, distances and registration for the Cancún Marathon. Hotel prices, taxi fares and kit pickup arrangements come from their respective providers.
 
 What doesn't change from year to year is the setting: a flat, lit boulevard on a strip of sand between lagoon and sea, run on a December night when the heat has eased.

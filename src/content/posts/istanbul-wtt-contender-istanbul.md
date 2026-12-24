@@ -63,7 +63,7 @@ Close seats bring every sound: the ball's dry click on the table, shoes squeakin
 
 ## Tickets and finding Ata Sporları Merkezi
 
-Ticket prices change from session to session and from edition to edition, so this guide does not print them.
+Ticket prices vary by session and edition.
 
 Istanbul is a large city split by the Bosphorus, and the location of Ata Sporları Merkezi relative to a hotel makes a big difference. A room that looks central on a map can still mean a long trip across the water at rush hour. The route to the venue matters more than how central a neighbourhood looks.
 

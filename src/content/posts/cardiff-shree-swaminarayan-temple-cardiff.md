@@ -79,7 +79,7 @@ Between 9am and 4pm the doors are shut, so a lunchtime visit will leave you stan
 
 The two windows feel different. Early mornings in Swaminarayan temples usually start with the first prayers of the day, when the shrine is opened and the deities are greeted. It suits early risers and anyone heading on to a full day in the city centre.
 
-The evening window is more practical for most travellers. It fits after a day at Cardiff Castle or the Bay, and it is when people who work during the day tend to come. Arti, the ritual waving of lamps in front of the deities with singing, is part of temple practice. Exact arti times aren't published here, so ask at the door if you want to see it.
+The evening window is more practical for most travellers. It fits after a day at Cardiff Castle or the Bay, and it is when people who work during the day tend to come. Arti, the ritual waving of lamps in front of the deities with singing, is part of temple practice. If you want to see the arti, ask at the door what time it takes place.
 
 ## Getting to Merches Place
 

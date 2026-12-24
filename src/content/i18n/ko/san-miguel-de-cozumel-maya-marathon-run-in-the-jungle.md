@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: san-miguel-de-cozumel-maya-marathon-run-in-the-jungle
-srcHash: '7a4db9b21fe0'
+srcHash: 'ae591ad88879'
 title: '마야 마라톤 - 런 인 더 정글: 일정, 참가 신청, 장소 안내 (산미겔데코수멜)'
 description: 마야 마라톤 - 런 인 더 정글은 멕시코 산미겔데코수멜을 거점으로 삼는 여러 날짜의 러닝 여행입니다. 일정은 2026년 12월 11~15일이며, 레이스 당일은 12월 13일 일요일입니다.
 quickAnswer: 마야 마라톤 - 런 인 더 정글(Maya Marathon - Run in the Jungle)은 멕시코 산미겔데코수멜(San Miguel de Cozumel)을 거점으로 삼는 여러 날짜의 러닝 여행입니다. 일정은 2026년 12월 11~15일이며, 레이스 당일은 12월 13일 일요일입니다. 참가자는 풀코스 마라톤, 하프 마라톤, 10km 가운데 하나를 고릅니다. 패키지 세부 내용과 참가 신청은 주최사 와일드 마라톤(Wild Marathon)이 wildmarathon.com/mayamarathon/에 공개합니다.
@@ -28,7 +28,7 @@ faq:
 - 하프 마라톤
 - 10km
 
-레이스 앞뒤의 날들은 카리브해의 더위에 몸을 적응시키고 레이스 후 회복하는 시간이 됩니다. 일정표와 참가 신청, 패키지 포함 사항은 주최사 와일드 마라톤(Wild Marathon)이 wildmarathon.com/mayamarathon/에 공개합니다. 가격은 오직 그 사이트에서만 정해지므로 이 글에는 싣지 않았습니다.
+레이스 앞뒤의 날들은 카리브해의 더위에 몸을 적응시키고 레이스 후 회복하는 시간이 됩니다. 일정표와 참가 신청, 패키지 포함 사항은 주최사 와일드 마라톤(Wild Marathon)이 wildmarathon.com/mayamarathon/에 공개합니다. 가격은 해당 사이트에서만 정해집니다.
 
 ## 베이스캠프가 되는 섬마을
 

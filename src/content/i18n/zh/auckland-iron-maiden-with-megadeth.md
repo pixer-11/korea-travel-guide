@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-iron-maiden-with-megadeth
-srcHash: 'd6b2a959a5c2'
+srcHash: 'ef65a10ad65c'
 title: 铁娘子携手麦加帝斯奥克兰站：演出日期、购票与场馆指南
 description: 2026年11月7日和8日，铁娘子乐队（Iron Maiden）将与麦加帝斯（Megadeth）连演两晚。演出场馆是奥克兰Quay Park的Spark Arena，位于市中心边缘，离Britomart很近。
 quickAnswer: 2026年11月7日和8日，铁娘子乐队（Iron Maiden）将与麦加帝斯（Megadeth）在奥克兰Spark Arena连演两晚。场馆位于Quay Park，地处市中心边缘，离Britomart很近。2026年两场演出的门票可通过主办方购买，也可以在Spark Arena官方的演出页面购买。从Britomart站步行到场馆约需10–15分钟，大多数乐迷都是坐火车或走路过去。
@@ -11,7 +11,7 @@ faq:
   - q: 去Spark Arena一般怎么走？
     a: 大多数人先坐火车或公交到Britomart，再沿码头街（Quay Street）或Beach Road往东步行约10–15分钟。场馆周边车位有限，散场后路上也很堵，所以不少乐迷干脆不开车。乘坐奥克兰公共交通可以刷AT HOP卡，也可以用支持非接触支付的银行卡。
   - q: 2026年奥克兰站的门票在哪里买？
-    a: 两晚的门票均由主办方和Spark Arena的演出页面发售。这两个渠道还会公布票档和入场规定。本指南不提供票价信息。
+    a: 两晚的门票均由主办方和Spark Arena的演出页面发售。这两个渠道还会公布票档和入场规定。
   - q: 内场是站票还是座位？
     a: Spark Arena举办摇滚演出时，内场通常不设座位，凭普通票站着看。场馆四周是阶梯看台，坐在高层看台最能看清整套舞台制作。想感受人潮和声浪，就得去内场。
   - q: 演出前后，Spark Arena附近还有什么去处？
@@ -31,8 +31,6 @@ Spark Arena坐落在帕内尔（Parnell）坡下，就在Mahuhu Crescent的尽�
 麦加帝斯的乐迷大多冲着吉他而来：速度飞快、技术繁复的激流金属，再加上穆斯泰恩那副咆哮般的嗓音。
 
 两边的乐迷重合度很高。Spark Arena里不少人几十年前就看过这两支乐队，还有很多人把从小听着这些歌长大的孩子也带来了。这样的双主角阵容，更像是一整晚连贯的金属盛宴，而不是主角登场前加一个暖场乐队。
-
-本指南没有列出演出顺序、各自的演出时间和曲目单。这些信息由主办方和场馆掌握。
 
 ## 走进Spark Arena
 

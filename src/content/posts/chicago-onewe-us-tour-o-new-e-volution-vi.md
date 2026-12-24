@@ -104,7 +104,7 @@ K-pop concerts have their own customs, and a historic theater adds a few more. H
 - **Filming manners.** Holding a phone up for a whole song blocks the people behind you in a raked room like this one. Most fans film a clip or two and then put the phone down.
 - **Freebies and trades.** Fans often hand out free photo cards and stickers near the entrance. It's polite to take one and say thanks.
 
-The ticket seller's checkout page shows the current price tiers and seating map. This guide gives no figure.
+The ticket seller's checkout page shows the current price tiers and seating map.
 
 ## Before and after the show
 

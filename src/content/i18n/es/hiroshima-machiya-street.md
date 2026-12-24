@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-machiya-street
-srcHash: '9d9305fcc765'
+srcHash: '1fd62b1893c0'
 title: 'Calle Machiya: Guía de Viaje de Hiroshima'
 description: La calle Machiya es un tranquilo callejón de antiguas casas de madera en el distrito de Saiwaicho, en Miyajima (Hatsukaichi, Hiroshima), a solo una manzana tierra adentro de la concurrida galería comercial de Omotesando.
 quickAnswer: La calle Machiya es un tranquilo callejón de antiguas casas de madera en el distrito de Saiwaicho, en Miyajima (Hatsukaichi, Hiroshima), a solo una manzana tierra adentro de la concurrida galería comercial de Omotesando. Se trata de una vía pública, abierta a cualquier hora, y recorrerla lleva entre 20 y 40 minutos. Los fines de semana conviene evitar la franja de 10:00 a 17:00, cuando llegan los visitantes de un día, y acudir entre las 18:00 y las 20:00, el momento más tranquilo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente la calle Machiya?
     a: Se encuentra en Miyajima (la isla de Itsukushima), dentro del distrito de Saiwaicho, en Hatsukaichi, prefectura de Hiroshima. Discurre paralela a la galería comercial de Omotesando, una manzana tierra adentro, entre la zona del embarcadero de los ferris y la colina donde se alzan el Senjokaku y la pagoda de cinco pisos, por encima del santuario de Itsukushima.
   - q: ¿Cuál es el mejor momento para visitarla con tranquilidad?
-    a: Los fines de semana, el momento más tranquilo es entre las 18:00 y las 20:00. Conviene evitar la franja de 10:00 a 17:00 los fines de semana, cuando las multitudes de excursionistas de un día se desbordan hacia la calle. No disponemos de datos sobre la afluencia entre semana, por lo que aquí no se indica una franja horaria para esos días.
+    a: Los fines de semana, el momento más tranquilo es entre las 18:00 y las 20:00. Conviene evitar la franja de 10:00 a 17:00 los fines de semana, cuando las multitudes de excursionistas de un día se desbordan hacia la calle.
   - q: ¿Cómo se llega desde la ciudad de Hiroshima?
     a: Tome la línea JR Sanyo o el tranvía Hiroden (línea 2) hasta Miyajimaguchi. Después, cruce en el ferri de JR o de Matsudai, un trayecto de unos 10 minutos, hasta el embarcadero de Miyajima, y camine en dirección al santuario, girando una manzana tierra adentro desde Omotesando. Conviene revisar los horarios del último ferri de regreso antes de planear una visita al atardecer.
   - q: ¿Cuánto tiempo conviene dedicarle?

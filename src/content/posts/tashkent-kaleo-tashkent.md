@@ -31,12 +31,12 @@ gallery:
 tags:
   - tashkent
   - event
-quickAnswer: KALEO Tashkent is a concert by the Icelandic rock band KALEO at Humo Arena in Tashkent, Uzbekistan, on November 27, 2026. Ticket details come from the concert's promoter, and this guide prints no prices. Most attendees reach the arena by taxi, and on a late-November night they usually come in warm layers.
+quickAnswer: KALEO Tashkent is a concert by the Icelandic rock band KALEO at Humo Arena in Tashkent, Uzbekistan, on November 27, 2026. Ticket details come from the concert's promoter. Most attendees reach the arena by taxi, and on a late-November night they usually come in warm layers.
 faq:
   - q: When and where does KALEO play in Tashkent?
     a: KALEO plays Humo Arena in Tashkent, Uzbekistan, on November 27, 2026. It's the city's largest indoor arena.
   - q: What songs does KALEO usually play live?
-    a: Their sets usually draw on the 2016 album A/B, including "Way Down We Go", "No Good" and "All the Pretty Girls", plus songs from the 2021 album Surface Sounds. The exact setlist for this show isn't known.
+    a: Their sets usually draw on the 2016 album A/B, including "Way Down We Go", "No Good" and "All the Pretty Girls", plus songs from the 2021 album Surface Sounds.
   - q: How do people get to Humo Arena?
     a: Most attendees go by taxi using Yandex Go, the main ride-hailing app in Tashkent, which you can pay in cash or by card. After the show, many people walk a few streets from the main doors and request a car from there, so they're picked up faster.
   - q: What should I wear to a late-November concert in Tashkent?

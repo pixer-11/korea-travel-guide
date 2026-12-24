@@ -51,7 +51,7 @@ This is the Mexico City race in the series known for putting music along the rou
 
 Reforma is a good stage for a race. It runs diagonally from the edge of the historic centre towards Chapultepec Park, and its roundabouts work as landmarks a runner can count off.
 
-The best known is the Ángel de la Independencia, a gilded victory figure on a tall column. Others along the boulevard include the Diana Cazadora fountain and the sculptures in the median. The route stays on Reforma, but the exact start, finish and turnarounds come from the organiser's course map. This guide does not guess at them.
+The best known is the Ángel de la Independencia, a gilded victory figure on a tall column. Others along the boulevard include the Diana Cazadora fountain and the sculptures in the median. The route stays on Reforma, but the exact start, finish and turnarounds come from the organiser's course map.
 
 Mexico City residents already know the boulevard without cars. On ordinary Sundays it closes for the Muévete en Bici cycling programme, so a Sunday race fits a weekly habit.
 
@@ -89,7 +89,7 @@ Some practical habits that work in the city:
 - **Language:** a few words of Spanish go a long way. *Medio maratón* is the half marathon, and *hidratación* signs mark the water stations.
 - **Bag drop and corrals:** these follow the series' usual system, and the organiser's race-week information covers how they work for this event.
 
-Ticket prices, start times and packet pickup are not in this guide. The Rock 'n' Roll Running Series handles registration and the official race information.
+The Rock 'n' Roll Running Series handles registration and the official race information.
 
 ## The concert and the rest of the day
 

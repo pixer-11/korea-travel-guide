@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-queens-of-the-stone-age-auckland
-srcHash: '6857efc81458'
+srcHash: 'f6a30d44b63e'
 title: 'Queens of the Stone Age en Auckland: fechas, entradas y recinto'
 description: Queens of the Stone Age actúan en Auckland el domingo 20 de diciembre de 2026 por la noche, en el Spark Arena.
 quickAnswer: Queens of the Stone Age actúan en Auckland el domingo 20 de diciembre de 2026 por la noche, en el Spark Arena. El recinto se encuentra en Mahuhu Crescent, en el barrio de Parnell, en el extremo oriental del distrito central de negocios (CBD) de Auckland. Desde Britomart, el principal nudo de trenes y autobuses, se llega a pie en unos 10 minutos. En la web del Spark Arena figuran sus eventos y la empresa encargada de la venta de entradas de cada uno.
@@ -28,8 +28,6 @@ Su sonido se basa en riffs contundentes, anclados a un ritmo muy marcado y adere
 - "Go With the Flow"
 - "Little Sister"
 - "Make It Wit Chu"
-
-Esta guía no indica el repertorio, el grupo telonero ni la hora de apertura de puertas.
 
 ## El interior del Spark Arena
 

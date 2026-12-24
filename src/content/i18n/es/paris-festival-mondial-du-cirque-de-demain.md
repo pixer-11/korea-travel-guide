@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-festival-mondial-du-cirque-de-demain
-srcHash: '7b60f5c67478'
+srcHash: '9ac5e3436418'
 title: 'Festival Mondial du Cirque de Demain: fechas, entradas y recinto (París)'
 description: Las fechas de la edición de 2027 del Festival Mondial du Cirque de Demain de París son del 21 al 24 de enero. Su recinto es el Cirque Phénix, una gran carpa instalada en la Pelouse de Reuilly, en el distrito 12.
 quickAnswer: Las fechas de la edición de 2027 del Festival Mondial du Cirque de Demain de París son del 21 al 24 de enero. Su recinto es el Cirque Phénix, una gran carpa instalada en la Pelouse de Reuilly, en el distrito 12. La organización del festival vende las entradas en su web oficial. Las estaciones de metro más cercanas son Porte Dorée y Liberté, ambas de la línea 8.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega en metro al Cirque Phénix?
     a: Con la línea 8 hasta Porte Dorée, la parada que utiliza la mayoría del público, o hasta Liberté, una estación más allá. El tranvía T3a también para en Porte Dorée. Desde cualquiera de las dos estaciones, un breve paseo por el borde del parque lleva hasta la carpa.
   - q: ¿Dónde se venden las entradas?
-    a: La organización del festival vende las entradas y publica el calendario de sesiones en su web oficial, donde figuran también los precios y las categorías de asiento. Esta guía no los recoge.
+    a: La organización del festival vende las entradas y publica el calendario de sesiones en su web oficial, donde figuran también los precios y las categorías de asiento.
   - q: ¿Es un espectáculo adecuado para niños y para quienes no hablan francés?
     a: Sí. Los números de circo apenas necesitan palabras, y las familias constituyen una parte importante del público, sobre todo en las sesiones matinales y de primera hora de la tarde del fin de semana. Los anuncios se hacen principalmente en francés.
   - q: ¿Qué se puede hacer en los alrededores antes de la función?
@@ -38,7 +38,7 @@ Aquí se descubrió a muchos artistas que más tarde se incorporaron a grandes c
 
 Las fechas de esta edición son del 21 al 24 de enero de 2027. Durante los cuatro días, el recinto es el Cirque Phénix, en el distrito 12. La organización del festival vende las entradas y publica el calendario de sesiones en su web oficial.
 
-Por lo general, el concurso no consiste en un único espectáculo repetido, sino que se reparte en varias sesiones. En ediciones anteriores, cada sesión ha reunido a un grupo distinto de participantes. Como esta guía no recoge ni el cartel de números ni los horarios exactos de las funciones, la referencia para ambos es el programa del propio festival.
+Por lo general, el concurso no consiste en un único espectáculo repetido, sino que se reparte en varias sesiones. En ediciones anteriores, cada sesión ha reunido a un grupo distinto de participantes. Los números y los horarios exactos de las funciones figuran en el programa oficial del festival.
 
 ## Bajo la gran carpa de la Pelouse de Reuilly
 

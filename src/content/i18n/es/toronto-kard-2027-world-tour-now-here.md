@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-kard-2027-world-tour-now-here
-srcHash: '21662b3e13e3'
+srcHash: '0e76d6207b37'
 title: 'Gira mundial 2027 de KARD ''Now Here'' en Toronto: fechas, entradas y recinto'
 description: KARD actúa en Toronto el 14 de enero de 2027 dentro de su gira mundial 'Now Here'. El escenario es The Opera House, en el 735 de Queen Street East, en el este de la ciudad.
 quickAnswer: KARD actúa en Toronto el 14 de enero de 2027 dentro de su gira mundial 'Now Here'. El escenario es The Opera House, en el 735 de Queen Street East, en el este de la ciudad. La organización publica las entradas y el calendario de la gira en envolprod.com. Esa misma semana, el tramo canadiense pasa también por Calgary y Vancouver.
@@ -28,7 +28,7 @@ Lo forman BM, J.Seph, Somin y Jiwoo. Dos hombres y dos mujeres se reparten las e
 - «Hola Hola», con el que debutaron oficialmente
 - «Rumor» y «Bomb Bomb», que les dieron fama en las pistas de baile
 
-El concierto de Toronto forma parte de la gira mundial 'Now Here'. Esa misma semana el grupo actúa también en Calgary y en Vancouver. En envolprod.com se publican las entradas y el calendario completo de la gira. El repertorio no se ha hecho público, así que esta guía no lo recoge.
+El concierto de Toronto forma parte de la gira mundial 'Now Here'. Esa misma semana el grupo actúa también en Calgary y en Vancouver. En envolprod.com se publican las entradas y el calendario completo de la gira.
 
 ## The Opera House, un antiguo teatro de variedades
 

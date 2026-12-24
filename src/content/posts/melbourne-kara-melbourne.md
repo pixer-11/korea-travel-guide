@@ -32,7 +32,7 @@ gallery:
 tags:
   - melbourne
   - event
-quickAnswer: Kara Melbourne is a single K-pop show at Howler, the band room on Dawson Street in Brunswick, and the date is Saturday, January 16, 2027. Howler sits a short walk from Jewell station on the Upfield line and from the Route 19 tram on Sydney Road. Ticket links for Howler shows usually go through the venue's own website, and no prices or set times appear here.
+quickAnswer: Kara Melbourne is a single K-pop show at Howler, the band room on Dawson Street in Brunswick, and the date is Saturday, January 16, 2027. Howler sits a short walk from Jewell station on the Upfield line and from the Route 19 tram on Sydney Road. Ticket links for Howler shows usually go through the venue's own website.
 faq:
   - q: When and where is Kara Melbourne?
     a: The date is Saturday, January 16, 2027, and the venue is Howler at 7–11 Dawson Street, Brunswick, just off Sydney Road in Melbourne's inner north.
@@ -60,7 +60,7 @@ Kara returned in 2022 for their 15th anniversary with the single "When I Move". 
 
 There is one Melbourne date: Saturday, January 16, 2027. The venue is Howler in Brunswick.
 
-Ticketing for Howler shows usually runs through the links on the venue's own website, which lists its upcoming gigs. No set times, support acts or ticket prices appear in this guide. The venue's event page is where those details sit, and where any age restriction for the show is printed.
+Ticketing for Howler shows usually runs through the links on the venue's own website, which lists its upcoming gigs. The venue's event page lists set times, support acts, ticket prices and any age restriction for the show.
 
 A mid-January Saturday falls in Melbourne's summer holidays. That means interstate fans travel and inner-north pubs fill up, so out-of-town fans usually sort their accommodation well before the night.
 

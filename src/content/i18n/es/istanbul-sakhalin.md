@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-sakhalin
-srcHash: '888d33b74190'
+srcHash: 'e16be453cb38'
 title: 'Sakhalin: guía de viaje de Istanbul'
 description: Sakhalin en Istanbul es la segunda sede turca del concepto de mariscos Sakhalin, ubicada dentro del Zorlu Center, en el lado europeo de la ciudad.
 quickAnswer: Sakhalin en Istanbul es la segunda sede turca del concepto de mariscos Sakhalin, ubicada dentro del Zorlu Center, en el lado europeo de la ciudad. Funciona bajo el sello White Rabbit Family del chef Vladimir Mukhin, reconocido por su cocina de mariscos con fusión mediterránea-asiática, así que conviene reservar con antelación y confirmar los horarios directamente con el restaurante, ya que al tratarse de una apertura reciente el calendario puede variar. Vale la pena ir por el concepto y el prestigio del chef, no por buscar una comida económica.
@@ -36,7 +36,7 @@ Hay que tratarlo como un restaurante de reserva, no como uno al que se llega sin
 
 - Reserve con antelación a través de los canales oficiales del restaurante o del directorio gastronómico del Zorlu Center
 - Confirme el horario de apertura vigente antes de ir, ya que al ser una apertura reciente el horario todavía puede estar ajustándose
-- Al reservar, pregunte por el menú degustación o los platos insignia, ya que estos detalles no estaban confirmados al momento de la publicación
+- Al reservar, pregunte por el menú degustación o los platos insignia
 - El código de vestimenta tenderá a lo elegante-informal, en línea con los locales de lujo vecinos del centro comercial
 
 No dé por sentados los precios: una cocina de fusión con mariscos y sello de un chef vinculado a Michelin, dentro de un complejo de lujo, se ubica en el rango más alto, pero conviene consultar directamente los precios exactos de la carta en lugar de suponerlos.

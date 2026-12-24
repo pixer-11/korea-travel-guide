@@ -53,7 +53,7 @@ The arena stands at 1111 South Figueroa Street in South Park, the southern end o
 
 XG is a seven-member group from Japan: Jurin, Chisa, Hinata, Harvey, Juria, Maya and Cocona. They debuted in 2022 with "Tippy Toes" on XGALX, the label set up by producer Simon, who works as JAKOPS. Most of their music is sung and rapped in English. It leans more toward hip-hop and R&B than bright idol pop.
 
-Their fans call themselves ALPHAZ. The catalogue they built their reputation on includes "Shooting Star", "Left Right", "Woke Up" and "Puppet Show". The rap-heavy choreography of those songs is why their live shows get talked about. Nobody has published a setlist for this date, so this guide doesn't guess at one.
+Their fans call themselves ALPHAZ. The catalogue they built their reputation on includes "Shooting Star", "Left Right", "Woke Up" and "Puppet Show". The rap-heavy choreography of those songs is why their live shows get talked about.
 
 ## Inside the bowl that used to be Staples Center
 

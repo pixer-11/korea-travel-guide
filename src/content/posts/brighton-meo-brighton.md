@@ -73,7 +73,7 @@ You'll find a table more easily on a weekday morning. On Saturday and Sunday the
 
 Payment in Brighton is card and contactless almost everywhere, phone wallets included. Before you tip, check the bill for a discretionary service charge. If none is added, 10 to 12.5 percent is the usual UK tip for table service. Ask when you sit down whether they take your order at the table or at the counter, because Brighton brunch places do it both ways.
 
-Prices aren't printed here. Check the menu itself, in the window or at the counter, for current prices.
+Check the menu itself, in the window or at the counter, for current prices.
 
 ## Fitting it into a Kemptown day
 

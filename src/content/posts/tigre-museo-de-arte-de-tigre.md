@@ -101,7 +101,7 @@ This is one of Tigre's best-known sights, and it gets crowded. Weekends between 
 A few habits help:
 
 - **Check the official site before going.** Museum hours can shift with the season and on public holidays.
-- **Look for the price at the entrance or on the museum's website.** Fees and free-entry arrangements change, so we don't print them here.
+- **Look for the price at the entrance or on the museum's website.** Fees and free-entry arrangements can change.
 - **Ask about guided visits at the front desk.** Guides explain the history of the club, which is the half of the story the labels skip.
 - **Learn a little Spanish.** Staff and signage are mostly in Spanish. A "buenas tardes" goes over well, and so does knowing that *sala* means gallery room.
 - **Treat it like a historic house.** Don't lean on the banisters or the gilded surfaces. If you're unsure whether photos are allowed in a room, ask first.

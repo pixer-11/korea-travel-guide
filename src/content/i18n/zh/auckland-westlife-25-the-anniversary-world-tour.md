@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-westlife-25-the-anniversary-world-tour
-srcHash: '15865bbf28d9'
+srcHash: '7bfd1f216800'
 title: 西城男孩25周年纪念世界巡演奥克兰站：日期、门票与场馆
 description: '西城男孩“Westlife 25: The Anniversary World Tour”周年纪念世界巡演奥克兰站在2026年11月登陆Spark Arena，门票通过巡演官方及场馆官方渠道发售。'
 quickAnswer: '西城男孩“Westlife 25: The Anniversary World Tour”周年纪念世界巡演奥克兰站在2026年11月举行，场地为Spark Arena，门票通过巡演官方及场馆官方渠道发售。场馆位于市中心东缘的Quay Park片区，从布里托马特（Britomart）火车站兼渡轮枢纽步行过去不远，所以大多数歌迷干脆不开车。'
@@ -48,7 +48,7 @@ faq:
 
 奥克兰场的日期在2026年11月。巡演官网列有完整的世界巡演行程和购票链接，Spark Arena自己的活动页面也有奥克兰场的介绍。
 
-场馆的票档一般分为内场（站票或座位）和环形看台两大类。本文不列票价，最新价格以开售时官方票务页面上公布的为准。
+场馆的票档一般分为内场（站票或座位）和环形看台两大类。
 
 专程飞来看演出的歌迷，通常只在官方渠道购票。新西兰的大型流行演唱会转售票骗局不少，而场馆入口只认可场馆票务合作方售出的门票。
 

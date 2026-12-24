@@ -53,7 +53,7 @@ The finals and bronze medal bouts usually come on the last day. The hall narrows
 
 The World Karate Federation is the organiser, and wkf.net carries the event page for each Premier League round. That page lists the venue, the competition timetable and ticket links. The circuit is also streamed on the federation's own channels, which matters if you only want to see particular categories.
 
-Ticket prices aren't printed in this guide. They appear on the official ticket links attached to the event page. Entry to the elimination days of karate events is often easier to get than to finals day, which draws the biggest home crowd.
+Ticket prices are listed on the official ticketing sites linked from the event page. Entry to the elimination days of karate events is often easier to get than to finals day, which draws the biggest home crowd.
 
 ## Kata, kumite and the scoring
 

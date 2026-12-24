@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kaohsiung-nct-wish-tour-into-the-wish-face-our-wish
-srcHash: '157a6d1ceb32'
+srcHash: '7ae9d5a3fc6f'
 title: 'NCT WISH巡演（INTO THE WISH: Face Our WISH）高雄站：日期、门票与场馆'
 description: 'NCT WISH巡演（INTO THE WISH: Face Our WISH）高雄站只有一场，日期为2027年1月23日，地点为左营区的高雄巨蛋。'
 quickAnswer: 'NCT WISH巡演（INTO THE WISH: Face Our WISH）高雄站只有一场，日期为2027年1月23日，地点为左营区的高雄巨蛋。从高雄捷运红线巨蛋站（R14）步行到场馆只需几分钟。乘高铁抵达的歌迷，可在左营换乘捷运，坐两站即到。'
@@ -22,7 +22,7 @@ faq:
 
 高雄站的演出日期为2027年1月23日（星期六）。NCT WISH是SM娱乐旗下的六人小分队，成员来自韩国和日本，分别是诗昂、陆、祐史、在熙、辽和朔也。*INTO THE WISH: Face Our WISH*是他们的第二次世界巡演，高雄站的场地就设在高雄巨蛋。
 
-“巨蛋”是当地人对这座场馆的习惯叫法。它的椭圆形屋顶十分醒目，站在博爱路上一眼就能认出来。馆内看台紧紧环绕着内场，所以即便坐在上层，离舞台也不算远。歌单、入场时间和票价分档都以主办方公布的为准，本文不作介绍。
+“巨蛋”是当地人对这座场馆的习惯叫法。它的椭圆形屋顶十分醒目，站在博爱路上一眼就能认出来。馆内看台紧紧环绕着内场，所以即便坐在上层，离舞台也不算远。歌单、入场时间和票价分档都以主办方公布的为准。
 
 ## 前往左营
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-wonho-noche-tour-chicago
-srcHash: '4dffffa5182a'
+srcHash: 'fdee8473144d'
 title: 'Wonho NOCHE Tour - Chicago: fechas, entradas y recinto (Chicago)'
 description: 'La parada de Chicago de la gira 2027 World Tour: NOCHE de Wonho, Wonho NOCHE Tour - Chicago, es el lunes 18 de enero de 2027 en Cermak Hall.'
 quickAnswer: 'Wonho NOCHE Tour - Chicago, la parada en esta ciudad de su gira 2027 World Tour: NOCHE, es el lunes 18 de enero de 2027 en Cermak Hall. Ese día coincide con el Día de Martin Luther King Jr. y llega a mitad de un recorrido por 10 ciudades de Norteamérica que arranca en Seattle el 9 de enero y termina en Nueva York el 29 de enero.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿En qué momento de la gira cae la fecha de Chicago?
     a: 'La 2027 World Tour: NOCHE recorre 10 ciudades de Norteamérica. Empieza en Seattle el 9 de enero y termina en Nueva York el 29 de enero, de modo que Chicago forma parte de la segunda mitad.'
   - q: ¿Dónde figuran los precios de las entradas, los planos de asientos y el horario de apertura de puertas?
-    a: Las categorías de entradas, los planos de asientos, la hora de apertura de puertas y las normas de acceso de esa noche corresponden a la página oficial de venta del concierto de Cermak Hall. Esta guía no ofrece cifras.
+    a: Las categorías de entradas, los planos de asientos, la hora de apertura de puertas y las normas de acceso de esa noche corresponden a la página oficial de venta del concierto de Cermak Hall.
   - q: ¿Qué suelen llevar los fans a un concierto de Wonho?
     a: La mayoría lleva la barra luminosa oficial y una batería externa para el móvil. En enero también se abrigan por capas para aguantar la cola de mercancía al aire libre. Muchos se saben los cánticos de los fans y llevan pequeñas tarjetas con fotos o regalitos para intercambiar con otros Wenee.
   - q: ¿Cómo suele llegar y volver la gente del concierto en Chicago?
@@ -34,7 +34,7 @@ Para los fans del Medio Oeste, es la parada a la que se puede ir en coche. Suele
 
 Wonho se dio a conocer en Monsta X, grupo en el que destacó por su voz y su presencia escénica. En 2020 debutó en solitario con el EP *Love Synonym #1: Right for Me*. Desde entonces ha ido construyendo un repertorio propio y una entregada base de seguidores internacionales, conocidos como Wenee.
 
-Un concierto de NOCHE es una actuación de Wonho en solitario, basada en su propio material y en su propia puesta en escena, y no un reencuentro de grupo. Esta guía no trata el repertorio ni los teloneros. Las categorías de entradas y el horario de apertura de puertas corresponden a la vendedora oficial de entradas de la gira.
+Un concierto de NOCHE es una actuación de Wonho en solitario, basada en su propio material y en su propia puesta en escena, y no un reencuentro de grupo. Las categorías de entradas y el horario de apertura de puertas corresponden a la vendedora oficial de entradas de la gira.
 
 ## Cermak Hall la noche del concierto
 

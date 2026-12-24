@@ -32,7 +32,7 @@ faq:
   - q: Who headlines EDC Thailand 2026?
     a: Martin Garrix, Tiesto and Charlotte de Witte head the bill. The full six-stage lineup and set times are on the official EDC Thailand site run by Insomniac.
   - q: Where do I buy tickets, and what do they cost?
-    a: Tickets and ticket tiers are sold through the official EDC Thailand site. Current prices are posted there; this guide gives no figure.
+    a: Tickets and ticket tiers are sold through the official EDC Thailand site. Ticket prices are posted there.
   - q: Where do festival-goers usually stay in Phuket?
     a: Patong is the usual pick for nightlife, Kata and Karon for quieter beaches, and Phuket Town for a central base. Most people use Grab or Bolt to get to the venue and back.
   - q: What is the weather like in Phuket in December?
@@ -62,7 +62,7 @@ With six stages, the headliners are only part of the programme. The organiser pu
 
 The dates are fixed: Friday 18 to Sunday 20 December 2026. That puts the festival a few days before Christmas, in the busiest stretch of Phuket's high season.
 
-Tickets, ticket tiers and entry rules sit on the official EDC Thailand site run by Insomniac. No price appears in this guide, and the official site is the only place that figure is reliable. Festivals of this size usually sell multi-day passes alongside upgraded tiers, and the site lays out what each one includes.
+Tickets, ticket tiers and entry rules sit on the official EDC Thailand site run by Insomniac. The official site is the only reliable source for ticket prices. Festivals of this size usually sell multi-day passes alongside upgraded tiers, and the site lays out what each one includes.
 
 ## Getting to Rhythm Park
 

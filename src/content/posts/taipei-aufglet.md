@@ -13,7 +13,7 @@ faq:
   - q: Where exactly is AUFGLET Taipei located?
     a: It's in Da'an district, Taipei's café-and-boutique neighbourhood near Da'an Forest Park and several university campuses. Confirm the exact street address via AUFGLET's official social channels before heading over, since opening details for new venues can shift.
   - q: Do I need a reservation?
-    a: Not confirmed either way yet since this is a recent opening. Check AUFGLET's official channels or call ahead, and treat any counter-service café norm (queue and order at the register) as the likely fallback if no reservation system is listed.
+    a: AUFGLET opened recently, so check its official channels or call ahead to ask whether you need a reservation. If there's no mention of reservations, expect to queue and order at the register as you would at a typical counter-service café.
   - q: What makes this location different from AUFGLET Seoul?
     a: It's AUFGLET's first branch outside Korea, run as a collaboration with local Taipei operators INVINCIBLE and The Antipodean/French Twist, so expect the same dessert-forward, pop-up-driven identity but shaped by people who know the Taipei café scene.
   - q: When's the best time to visit to avoid crowds?

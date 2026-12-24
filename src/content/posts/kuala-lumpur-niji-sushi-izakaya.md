@@ -17,7 +17,7 @@ faq:
   - q: What kind of food does NIJI serve?
     a: Modern sushi and izakaya dishes built around air-freighted Japanese fish, with a fusion touch from a chef trained under Joël Robuchon. Expect both raw sushi/sashimi and cooked, French-influenced plates.
   - q: Is there a set menu or fixed prices?
-    a: No fixed menu details are published here since the offering shifts with what's flown in; ask staff about the day's fish and expect premium, mid-to-high pricing typical of an air-freight sushi concept.
+    a: The menu varies with what's flown in. Ask staff about the day's fish and expect the mid-to-high prices typical of sushi made with airfreighted fish.
   - q: What's a good way to spend the rest of the evening nearby?
     a: Changkat Bukit Bintang is lined with bars for a post-dinner drink, and Pavilion KL plus the Bintang Walk shopping strip are a short walk away.
 aiGenerated: true

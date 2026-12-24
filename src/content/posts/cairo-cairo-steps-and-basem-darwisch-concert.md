@@ -50,7 +50,7 @@ The grounds are a walled compound of domes, arches and palm-lined paths. Inside,
 
 The facts are short. The concert takes place on **December 17, 2026** at the **Cairo Opera House**, Gezira, Cairo.
 
-The Opera House runs several performance spaces on the same grounds. Its programme names the specific hall and start time for each event, and its box office handles ticketing for the house's own concerts. No prices or set times appear here. The Opera House's programme and ticket desk are where those details live.
+The Opera House runs several performance spaces on the same grounds. Its programme names the specific hall and start time for each event, and its box office handles ticketing for the house's own concerts. The Opera House's programme and ticket desk provided prices and set times.
 
 ## Oud at the centre: what Cairo Steps sounds like
 

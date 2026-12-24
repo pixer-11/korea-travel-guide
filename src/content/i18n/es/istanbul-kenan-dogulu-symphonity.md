@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-kenan-dogulu-symphonity
-srcHash: 'a860cc42ea37'
+srcHash: '8fa6db10072b'
 title: 'Kenan Doğulu - Symphonity: fechas, entradas y recinto (Estambul)'
 description: La fecha de Kenan Doğulu - Symphonity es el 30 de diciembre de 2026, en el Turkcell Stage de Zorlu PSM, dentro de Zorlu Center, en el distrito estambulí de Beşiktaş.
 quickAnswer: La fecha de Kenan Doğulu - Symphonity es el 30 de diciembre de 2026, en el Turkcell Stage de Zorlu PSM, dentro de Zorlu Center, en el distrito estambulí de Beşiktaş. Las entradas y la programación del recinto figuran en la web oficial de Zorlu PSM. La estación de metro más cercana es Gayrettepe, de la línea M2, a poca distancia a pie.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto Kenan Doğulu - Symphonity en Estambul?
     a: La fecha es el 30 de diciembre de 2026 y el escenario, el Turkcell Stage de Zorlu PSM, dentro de Zorlu Center, en la avenida Büyükdere del distrito de Beşiktaş, en Estambul.
   - q: ¿Dónde se publican las entradas y los horarios?
-    a: La web oficial de Zorlu PSM recoge la programación del recinto, los planos de asientos y los enlaces de venta. Esta guía no incluye los precios ni la hora de apertura de puertas.
+    a: La web oficial de Zorlu PSM recoge la programación del recinto, los planos de asientos y los enlaces de venta.
   - q: ¿Cuál es la mejor manera de llegar a Zorlu PSM?
     a: Lo más práctico es el metro M2 hasta la estación de Gayrettepe, a poca distancia a pie de Zorlu Center. La parada de Metrobüs de Zincirlikuyu también queda cerca. Por la tarde, el tráfico en la avenida Büyükdere es muy denso para taxis y coches particulares, sobre todo en torno al 30 de diciembre.
   - q: ¿Hace falta hablar turco para disfrutar del concierto?
@@ -24,7 +24,7 @@ La cita de Kenan Doğulu con Estambul para presentar *Symphonity* es el 30 de di
 
 Zorlu PSM se encuentra dentro de Zorlu Center, el complejo de cristal y piedra de la avenida Büyükdere situado justo donde Beşiktaş linda con el distrito financiero de Zincirlikuyu. Antes de llegar a las puertas del teatro hay que recorrer tiendas, restaurantes y vestíbulos de hotel. Más que a un concierto de estadio, una velada aquí se parece a una noche de teatro para la que uno se arregla.
 
-En la web oficial de Zorlu PSM el recinto publica su programación, los planos de asientos y los enlaces de venta de entradas. Allí figura todo lo que esta guía omite a propósito, como la hora de apertura de puertas o los precios.
+En la web oficial de Zorlu PSM el recinto publica su programación, los planos de asientos y los enlaces de venta de entradas. En la misma web figuran la hora de apertura de puertas y los precios de las entradas.
 
 ## El artista de «Shake It Up Şekerim»
 
@@ -38,7 +38,7 @@ Fuera de Turquía se le conoce sobre todo por Eurovisión 2007, donde represent�
 - «Baş Harfi Ben»
 - «Gel Gelinim»
 
-El título del espectáculo funde en una sola palabra el término «sinfonía» en inglés, lo que sugiere un tratamiento más amplio y orquestal de las canciones. Esta guía no recoge ni el repertorio ni los músicos que acompañan al artista.
+El título del espectáculo funde en una sola palabra el término «sinfonía» en inglés, lo que sugiere un tratamiento más amplio y orquestal de las canciones.
 
 ## 30 de diciembre: la víspera de la víspera
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dalanzadgad-thousand-camel-festival
-srcHash: '13758165b120'
+srcHash: 'b63fa9d91efa'
 title: 'Festival de los Mil Camellos: fechas, entradas y sede (Dalanzadgad)'
 description: El Festival de los Mil Camellos, en Dalanzadgad (Gobi meridional, Mongolia), se ha adelantado al 24 y el 25 de enero de 2027. Inicialmente estaba previsto del 29 al 31 de enero.
 quickAnswer: Las fechas de la edición de 2027 del Festival de los Mil Camellos son el 24 y el 25 de enero, en Dalanzadgad, capital de la provincia mongola de Ömnögovi (Gobi meridional). Estaba previsto del 29 al 31 de enero, pero a mediados de diciembre se adelantó. La mayoría de los visitantes extranjeros llegan en avión desde Ulán Bator o recorren por carretera asfaltada el largo trayecto hacia el sur, a menudo dentro de un circuito invernal por el Gobi.
@@ -43,7 +43,7 @@ Jinetes y familias suelen vestir el deel, la larga túnica mongola ceñida con f
 
 Dalanzadgad está a unos 550 km al sur de Ulán Bator. Desde el Aeropuerto Internacional Gengis Kan (Chinggis Khaan International Airport) salen vuelos nacionales que reducen el viaje a un trayecto corto. En coche, la carretera asfaltada hacia el sur exige casi una jornada entera, y en invierno los visitantes prácticamente siempre viajan con un conductor local en lugar de ponerse ellos mismos al volante.
 
-Esta guía no recoge precios de entradas. Muchos visitantes extranjeros acuden a través de agencias de Ulán Bator especializadas en el Gobi, cuyos paquetes de invierno suelen incluir los vuelos o el transporte por carretera, el alojamiento en campamentos turísticos de gers y la plaza en el festival. Para quien prefiera alojarse en la ciudad, Dalanzadgad cuenta además con pequeños hoteles.
+Muchos visitantes extranjeros acuden a través de agencias de Ulán Bator especializadas en el Gobi, cuyos paquetes de invierno suelen incluir los vuelos o el transporte por carretera, el alojamiento en campamentos turísticos de gers y la plaza en el festival. Para quien prefiera alojarse en la ciudad, Dalanzadgad cuenta además con pequeños hoteles.
 
 ## Cómo vestirse para el Gobi en enero
 

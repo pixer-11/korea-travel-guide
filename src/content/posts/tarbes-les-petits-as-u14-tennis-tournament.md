@@ -25,7 +25,7 @@ gallery: []
 tags:
   - tarbes
   - event
-quickAnswer: Les Petits As (U14 Tennis Tournament) in Tarbes has its 2027 dates set at January 21-31, at the Parc des Expositions de Tarbes. National qualifications open the programme on January 21, and the main draw final is on January 31. The organiser's website holds the order of play and ticket information; no prices are given here.
+quickAnswer: Les Petits As (U14 Tennis Tournament) in Tarbes has its 2027 dates set at January 21-31, at the Parc des Expositions de Tarbes. National qualifications open the programme on January 21, and the main draw final is on January 31. The organiser's website lists the order of play and ticket information.
 faq:
   - q: What are the dates of Les Petits As 2027?
     a: The 45th edition covers January 21-31, 2027. National qualifications start on January 21, and the main draw final is on January 31.

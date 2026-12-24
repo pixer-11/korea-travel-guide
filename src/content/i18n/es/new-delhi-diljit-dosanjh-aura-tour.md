@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-diljit-dosanjh-aura-tour
-srcHash: '3c2972fb4e09'
+srcHash: 'e680e51d09f5'
 title: 'Aura Tour de Diljit Dosanjh en Nueva Delhi: fechas, entradas y recinto'
 description: El domingo 1 de noviembre de 2026, Nueva Delhi (Delhi-NCR) acogió el concierto inaugural del tramo indio de 2026 del Aura Tour de Diljit Dosanjh. La información sobre las entradas y el recinto se publicó en los canales oficiales de la gira.
 quickAnswer: El domingo 1 de noviembre de 2026, Nueva Delhi (Delhi-NCR) acogió el concierto inaugural del tramo indio de 2026 del Aura Tour de Diljit Dosanjh. La información sobre las entradas y el recinto se publicó en los canales oficiales de la gira. Tras Delhi, la gira pasó por Indore, Ahmedabad, Bombay, Bangalore y Lucknow hasta diciembre. A principios de noviembre, Delhi ofrece noches frescas, una calidad del aire a menudo pésima y atascos en toda la ciudad. Por eso conviene planificar los trayectos en metro o en coche con conductor con el mismo cuidado que la compra de la entrada.
@@ -42,7 +42,7 @@ Hay fans que, tras perderse una ciudad, viajan a la siguiente, y el recorrido lo
 
 La gira anuncia la fecha de Delhi como «Delhi-NCR», y no simplemente como Nueva Delhi. No es casualidad. La Región de la Capital Nacional (NCR, por sus siglas en inglés) abarca Delhi, Gurugram, en el estado de Haryana, y Noida, en Uttar Pradesh, y los grandes conciertos se han celebrado en recintos de las tres.
 
-El recinto concreto y los enlaces de venta para el concierto del 1 de noviembre se publican en los canales oficiales de la gira y en las redes sociales del propio Diljit Dosanjh. Allí se detallan también las categorías de entrada y las normas de acceso. Aquí no indicamos ningún recinto.
+El recinto concreto y los enlaces de venta para el concierto del 1 de noviembre se publican en los canales oficiales de la gira y en las redes sociales del propio Diljit Dosanjh. Allí se detallan también las categorías de entrada y las normas de acceso.
 
 Las anteriores giras de Diljit por la India generaron una demanda enorme y un mercado de reventa del que la prensa se hizo amplio eco, con entradas falsas circulando por internet. Quienes entraron sin contratiempos solían haber comprado exclusivamente a través de la ticketera oficial. Por lo general, no hicieron caso de las capturas de pantalla que se vendían en redes sociales.
 

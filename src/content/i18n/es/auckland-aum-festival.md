@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-aum-festival
-srcHash: '6c1188d67ca5'
+srcHash: '593d05739b14'
 title: 'AUM Festival: fechas, entradas y recinto (Auckland)'
 description: Las fechas del AUM Festival de Auckland son del 30 de diciembre de 2026 al 2 de enero de 2027. Su sede es Leighton's Farm, en South Head, a una hora en coche al norte del centro de Auckland.
 quickAnswer: Las fechas del AUM Festival de Auckland son del 30 de diciembre de 2026 al 2 de enero de 2027. Su sede es Leighton's Farm, en South Head, a una hora en coche al norte del centro de Auckland. En su web oficial, la organización publica las entradas, el horario y las condiciones de acceso. La mayoría de los asistentes llega a la granja en coche por la State Highway 16, pasando por Helensville.
@@ -36,7 +36,7 @@ El calendario también acompaña. En Nueva Zelanda, tanto el 1 como el 2 de ener
 
 En la web oficial de AUM, la organización publica los enlaces de venta, el programa y las condiciones de acceso. Es la única fuente sobre los tipos de entrada, lo que incluye cada abono y las normas acerca de lo que puede introducirse en el recinto.
 
-Aquí no figuran ni el cartel, ni los horarios de las actuaciones, ni los precios. Cualquier dato que aparezca en otros sitios es de segunda mano. La mayoría de los asistentes compra a través del enlace de la web oficial y no en plataformas de reventa, que es la forma habitual de evitar llevar una entrada no válida a la puerta.
+La información sobre el cartel, los horarios de las actuaciones y los precios que difunden fuentes no oficiales es de segunda mano. La mayoría de los asistentes compra a través del enlace de la web oficial y no en plataformas de reventa, que es la forma habitual de evitar llevar una entrada no válida a la puerta.
 
 ## Leighton's Farm y la carretera hasta South Head
 

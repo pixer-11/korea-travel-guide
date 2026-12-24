@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-isabel-mayfair
-srcHash: '5432699ba23a'
+srcHash: 'f2ab13e8cc01'
 title: 'Isabel Mayfair: guía de viaje de Abu Dabi'
 description: Isabel Mayfair Abu Dabi es la primera sede internacional del restaurante londinense.
 quickAnswer: Isabel Mayfair Abu Dabi es la primera sede internacional del restaurante londinense. Abrió en abril de 2026 en The Galleria, en la isla de Al Maryah (Al Maryah Island). Destaca por sus mullidos interiores de terciopelo y por su alta cocina mediterránea. Su clientela suele acudir bien vestida y con motivo de alguna celebración, así que conviene reservar con antelación y confirmar el horario directamente con el restaurante antes de ir. Los jueves y viernes por la noche son los días de mayor afluencia. Si busca una mesa más tranquila, lo más recomendable es ir temprano entre semana.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Es necesario reservar?
     a: Sí. Es un restaurante de gran prestigio y de reciente apertura, así que se llena enseguida, sobre todo los jueves y viernes por la noche. Reserve con antelación por internet o por teléfono y vuelva a confirmar el mismo día de su visita.
   - q: ¿Qué tipo de cocina ofrece?
-    a: Alta cocina mediterránea al estilo del restaurante original de Londres, con protagonismo del pescado y el marisco y de los platos para compartir. Eso sí, la carta concreta todavía no se ha hecho pública de forma oficial.
+    a: Alta cocina mediterránea al estilo del restaurante original de Londres, con protagonismo del pescado y el marisco y de los platos para compartir.
   - q: ¿Cómo conviene vestir?
     a: Se espera un atuendo elegante y cuidado, acorde con el interior refinado y forrado de terciopelo del local. Una camisa con cuello o un vestido son mucho más apropiados que la ropa informal de playa.
   - q: ¿Cómo se llega a la isla de Al Maryah?

@@ -52,7 +52,7 @@ That Sunday holds three distances:
 - Half marathon
 - 10K
 
-The days on either side give you time to acclimatise to Caribbean heat and to recover afterwards. Wild Marathon, the organiser, publishes the itinerary, registration and package inclusions on wildmarathon.com/mayamarathon/. No prices appear here, because the only place they are set is that site.
+The days on either side give you time to acclimatise to Caribbean heat and to recover afterwards. Wild Marathon, the organiser, publishes the itinerary, registration and package inclusions on wildmarathon.com/mayamarathon/. Prices are set exclusively on that site.
 
 ## An island town as base camp
 

@@ -66,7 +66,7 @@ Ways of getting there from Tbilisi:
 
 ## Gates, tickets and the crowd
 
-Ticket prices, categories and door times come from the concert's promoter and its ticketing partner. This guide names no figures. Georgian ticket sales usually run through local platforms such as tkt.ge and biletebi.ge, with e-tickets scanned at the gate.
+Ticket prices, categories and door times come from the concert's promoter and its ticketing partner. Georgian ticket sales usually run through local platforms such as tkt.ge and biletebi.ge, with e-tickets scanned at the gate.
 
 Fans at outdoor circuit shows typically reach the site well before the support act. That leaves time to clear security and find their zone. In mid-June, Tbilisi afternoons are hot and the evenings stay warm. Shade at a racetrack is scarce until the sun drops.
 

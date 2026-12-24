@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-taipei-city-fkj-concert-new-taipei
-srcHash: 'd196bbad31d4'
+srcHash: 'df1b13d69d40'
 title: 'Concierto de FKJ en Nueva Taipéi: fechas, entradas y recinto (Nueva Taipéi)'
 description: El concierto de FKJ en Nueva Taipéi es el 8 de diciembre de 2026 en ZEPP New Taipei, la sala de conciertos con pista de pie situada en Xinzhuang.
 quickAnswer: El concierto de FKJ en Nueva Taipéi es el 8 de diciembre de 2026 en ZEPP New Taipei, la sala de conciertos con pista de pie situada en el distrito de Xinzhuang. La parada de metro más próxima es la estación Xinzhuang Fuduxin, en la línea Circular. Las entradas, la hora de apertura de puertas y las zonas de acceso figuran en la propia entrada y en la página de venta del concierto.
@@ -24,7 +24,7 @@ Imagine un escenario que se parece más a un estudio abarrotado que a un montaje
 
 La cita es el martes 8 de diciembre de 2026 en ZEPP New Taipei, una de las salas de la cadena Zepp, nacida en Japón. El recinto se encuentra en Fuduxin, el barrio administrativo y comercial más reciente del distrito de Xinzhuang, en el oeste de Nueva Taipéi.
 
-La hora de apertura de puertas, la de inicio y las zonas de entrada figuran en la propia entrada y en la página de venta del concierto. Esta guía no hace conjeturas sobre teloneros ni sobre la duración del espectáculo.
+La hora de apertura de puertas, la de inicio y las zonas de entrada figuran en la propia entrada y en la página de venta del concierto.
 
 ## La loop station, protagonista del escenario
 

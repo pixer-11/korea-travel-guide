@@ -67,7 +67,7 @@ Estadio Ruca Che is Neuquén's main indoor arena. It is best known as a basketba
 
 For a tie, the hardwood disappears under a laid clay court. The stands rise close to the baseline in a way open-air tennis stadiums rarely manage. Sound bounces off the roof, which suits a competition built on national crowds as much as forehands.
 
-Seating plans and ticket categories for Argentina's home ties are typically handled through the national federation, the Asociación Argentina de Tenis. No prices are given here, and the ticketing page is where the official figures sit.
+Seating plans and ticket categories for Argentina's home ties are typically handled through the national federation, the Asociación Argentina de Tenis. Official prices are posted on the ticketing page.
 
 ## Reading the crowd at a home tie
 

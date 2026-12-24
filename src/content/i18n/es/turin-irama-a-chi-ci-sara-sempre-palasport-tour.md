@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-irama-a-chi-ci-sara-sempre-palasport-tour
-srcHash: '951f5722036e'
+srcHash: 'eff5e17fd9a5'
 title: 'Irama – A chi ci sarà sempre (Palasport Tour) en Turín: fechas, entradas y recinto'
 description: La gira de 2026 de Irama, A chi ci sarà sempre (Palasport Tour), incluye entre sus fechas en pabellones el Inalpi Arena de Turín el 21 de diciembre de 2026. Las entradas se venden a través de los distribuidores autorizados de la gira.
 quickAnswer: La gira de 2026 de Irama, A chi ci sarà sempre (Palasport Tour), incluye entre sus fechas en pabellones el Inalpi Arena de Turín el 21 de diciembre de 2026. Las entradas se venden a través de los distribuidores autorizados de la gira. El pabellón está al suroeste del centro de la ciudad, junto al Stadio Olimpico Grande Torino y al parque de la Piazza d'Armi. La mayoría del público llega en tranvía o autobús de GTT, o en taxi.
@@ -22,7 +22,7 @@ faq:
 
 El lunes 21 de diciembre de 2026 es la fecha turinesa de la gira de Irama por pabellones. Se trata de un concierto bajo techo en plena antesala navideña, cuatro días antes de la fiesta.
 
-El cantante, cuyo nombre real es Filippo Maria Fanti, se dio a conocer en el concurso de talentos *Amici*, que ganó en 2018. El público de Sanremo lo recuerda por canciones como «La genesi del tuo colore» y «Ovunque sarai». El título de la gira, *A chi ci sarà sempre*, viene a significar «a quien siempre estará ahí». Como el repertorio no se ha hecho público, esta página no menciona ninguna canción del espectáculo.
+El cantante, cuyo nombre real es Filippo Maria Fanti, se dio a conocer en el concurso de talentos *Amici*, que ganó en 2018. El público de Sanremo lo recuerda por canciones como «La genesi del tuo colore» y «Ovunque sarai». El título de la gira, *A chi ci sarà sempre*, viene a significar «a quien siempre estará ahí».
 
 ## El Inalpi Arena por dentro
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sihanoukville-coastal-coffee
-srcHash: '54b54ea916c8'
+srcHash: 'a73b74c9a304'
 title: 西哈努克城 Coastal Coffee：海滩边的咖啡馆
 description: Coastal Coffee 坐落在西哈努克城的欧丘提尔海滩（Ochheuteal Beach）上，店内明亮通透，大海就在眼前，适合来喝杯咖啡或冷饮。本刊编辑亲自到访。
 quickAnswer: Coastal Coffee 是西哈努克城欧丘提尔海滩（Ochheuteal Beach）上的一家海滨咖啡馆。店门前有一片自家沙滩，招牌下挂着一架秋千，餐厅直接向大海敞开。本刊编辑觉得，面朝海滩喝杯咖啡或冷饮，这里再合适不过。店内干净整洁，设计用心，空间感格外开阔。建议白天前往，那时阳光洒在海面上，波光粼粼。出发前请先在地图应用上确认当天的营业时间。
@@ -42,4 +42,4 @@ faq:
 
 建议白天前往，那时海面最明亮。靠近敞开的玻璃门的座位，看海的视野最好。
 
-我们未能从官方渠道核实营业时间，出发前请在当天查看地图应用。
+请在到访当天出发前用地图应用查询营业时间。

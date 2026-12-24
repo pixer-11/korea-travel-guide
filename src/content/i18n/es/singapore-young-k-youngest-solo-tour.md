@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-young-k-youngest-solo-tour
-srcHash: '72097e1c69bb'
+srcHash: '34f9f3118843'
 title: 'Young K y su gira en solitario YOUNGEST: fecha, entradas y recinto en Singapur'
 description: El 23 de enero de 2027 es la fecha de Singapur de YOUNGEST, la primera gira internacional en solitario del bajista de DAY6, con The Star Theatre, en Buona Vista, como escenario.
 quickAnswer: YOUNGEST es la primera gira internacional en solitario de Young K, bajista de DAY6, y su fecha en Singapur es el 23 de enero de 2027, en The Star Theatre, en el barrio de Buona Vista. Las entradas y el horario se publican en ticketmaster.sg. La estación de tren más cercana es Buona Vista MRT, en la línea Este-Oeste (East-West Line) y en la línea Circular (Circle Line).
@@ -35,7 +35,7 @@ Lo esencial cabe en una línea: la fecha de Singapur es el 23 de enero de 2027 y
 - **Recinto:** The Star Theatre, The Star Performing Arts Centre, 1 Vista Exchange Green
 - **Entradas:** a la venta a través de Ticketmaster Singapur, en ticketmaster.sg
 
-Los planos de asientos, las categorías de entrada y las condiciones de acceso figuran en ticketmaster.sg, no en esta guía. Ticketmaster también gestiona las transferencias y el envío de las entradas electrónicas del concierto. Es en la reventa por redes sociales donde los seguidores suelen salir escaldados, de modo que la plataforma oficial es la vía segura.
+Los planos de asientos, las categorías de entrada y las condiciones de acceso figuran en ticketmaster.sg. Ticketmaster también gestiona las transferencias y el envío de las entradas electrónicas del concierto. Es en la reventa por redes sociales donde los seguidores suelen salir escaldados, de modo que la plataforma oficial es la vía segura.
 
 ## Tres niveles sobre Buona Vista
 

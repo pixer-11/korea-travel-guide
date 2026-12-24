@@ -48,7 +48,7 @@ faq:
   - q: What can you order?
     a: We had a strawberry slush, an iced red drink with a cinnamon stick, a blue doughnut decorated with white snowflakes and a burnt cheesecake topped with physalis. The counter also has a pastry case and a gelato case.
   - q: Where is it, and what are the hours?
-    a: It is inside GEM Center at 8 Nguyễn Bỉnh Khiêm, in the old District 1 near the Saigon Zoo and Botanical Gardens. We did not confirm the hours, and they can change around the holidays, so check a map app before you go.
+    a: It is inside GEM Center at 8 Nguyễn Bỉnh Khiêm, in the old District 1 near the Saigon Zoo and Botanical Gardens. Opening hours can change around the holidays, so check a map app before you go.
 aiGenerated: true
 ---
 
@@ -80,4 +80,4 @@ If you want photos without a crowd, go earlier in the day, since the room fills 
 
 The winter decoration is seasonal. Outside the holidays the room may look quite different, so check the café's social pages if the snowy setting is the reason you are going.
 
-We did not confirm opening hours, and venues like this often change them around the holidays and private events. Check a map app before you go.
+Venues like this often change their opening hours around the holidays and for private events. Check a map app before you go.

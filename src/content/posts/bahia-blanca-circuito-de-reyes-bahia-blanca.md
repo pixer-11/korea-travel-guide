@@ -48,7 +48,7 @@ The Circuito de Reyes runs on that same night. Bahía Blanca has kept the tradit
 
 The facts are simple. The race takes place on the night of January 5, 2027, in Bahía Blanca, and it is split into multiple race categories.
 
-That structure matters if you are deciding whether to take part. A multi-category night race usually covers different ages and abilities, so it is not only for club athletes. The organiser decides the exact categories, distances, start times and course, and those are the details to get from them directly. This guide doesn't guess at any of them.
+That structure matters if you are deciding whether to take part. A multi-category night race usually covers different ages and abilities, so it is not only for club athletes. The organiser decides the exact categories, distances, start times and course, and those are the details to get from them directly.
 
 "Circuito" suggests a loop, and loop races tend to work well for spectators. The runners come past the same stretch more than once, so a single spot on the pavement can give you several looks at the field.
 
@@ -69,7 +69,7 @@ Running under streetlights also changes the kit list for spectators as much as f
 
 Despite the word in most searches, this isn't a ticketed show. Watching a street race in Argentina costs nothing: you stand on the pavement and cheer.
 
-Taking part is different. Runners register for a category through the organiser, and any entry fee, kit collection point and closing date for entries belong to that process. No figure is given here. The organiser's own registration information is the authoritative source for cost and timing.
+Taking part is different. Runners register for a category through the organiser, and any entry fee, kit collection point and closing date for entries belong to that process. The organiser's own registration information is the authoritative source for cost and timing.
 
 Local runners usually treat kit pickup as part of the event. It is where bibs and timing chips change hands, and where you will hear which streets close and when.
 

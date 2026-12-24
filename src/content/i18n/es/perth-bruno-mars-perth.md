@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: perth-bruno-mars-perth
-srcHash: 'a8cac7bd3058'
+srcHash: '18b60d0af1ac'
 title: 'Bruno Mars en Perth: fechas, entradas y recinto (Perth)'
 description: Bruno Mars actúa dos noches en el Optus Stadium de Perth, el sábado 13 y el domingo 14 de febrero de 2027, dentro de The Romantic Tour. Abren los conciertos Tyla y Anderson .Paak, este último bajo el nombre de DJ Pee .Wee.
 quickAnswer: Bruno Mars ofrece en Perth dos conciertos en el Optus Stadium, el sábado 13 y el domingo 14 de febrero de 2027, como parte de The Romantic Tour. Tyla y Anderson .Paak, que actúa como DJ Pee .Wee, son los teloneros. La venta de entradas y la ficha oficial del evento están en ticketmaster.com.au. La mayoría del público llega en tren hasta la estación Perth Stadium o cruza a pie el puente Matagarup (Matagarup Bridge) desde East Perth.
@@ -35,7 +35,7 @@ La pareja no es casual. Bruno Mars y Anderson .Paak grabaron juntos como Silk So
 - «Locked Out of Heaven»
 - «Just the Way You Are»
 
-Esta guía no incluye los horarios ni el orden de las actuaciones, que figuran en la página del evento en Ticketmaster.
+Los horarios y el orden de las actuaciones figuran en la página del evento en Ticketmaster.
 
 ## Cómo llegar al Optus Stadium
 

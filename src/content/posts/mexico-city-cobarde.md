@@ -49,7 +49,7 @@ Practically, this means:
 - **Ask your server what anchors each plate.** A dish that sounds Eastern European may still be built on Oaxacan ingredients.
 - **Order to share if the format allows.** With this many directions on one menu, tasting widely makes more sense than one main each.
 
-We are not listing specific dishes here. The menu at a new opening changes, and the version in front of you is the only one that counts.
+The menu at a new opening changes, and the version in front of you is the only one that counts.
 
 ## Mezcal, the Oaxacan way
 
@@ -70,7 +70,7 @@ A Bib Gourmand is not a star. The Michelin Guide gives it to restaurants where i
 
 The Michelin Guide only began covering Mexico in 2024. Cobarde's Bib Gourmand puts it among the first Mexican restaurants the guide singled out for good value. Treat it as a mid-range table with ambitious cooking, not a luxury blowout.
 
-This guide doesn't list prices. The current menu and prices will be on Cobarde's official channels or at the restaurant itself.
+The current menu and prices will be on Cobarde's official channels or at the restaurant itself.
 
 ## Booking a table at a brand-new opening
 

@@ -21,7 +21,7 @@ faq:
   - q: What kind of event is it?
     a: It is a national tournament (TN) on the French snooker circuit. That means competitive domestic snooker in a hall rather than an arena show, with spectators close to the tables.
   - q: Where is the information on venue and entry published?
-    a: The organisers of the French national snooker circuit publish the venue address, draw and spectator details. Any entry price comes from them, as none is given here.
+    a: The organisers of the French national snooker circuit publish the venue address, draw and spectator details. The organisers also provide details of any entry fee.
   - q: What else can I do nearby?
     a: Rouen is minutes away. In December its Christmas market usually sets up in front of Notre-Dame cathedral, near the Gros-Horloge and the Place du Vieux-Marché.
 aiGenerated: true

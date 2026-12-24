@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-bigbang-20th-anniversary-world-tour
-srcHash: '8f44efedad81'
+srcHash: 'e68ca9641d31'
 title: BIGBANG出道20周年世界巡演伦敦站：日期、门票与场馆
 description: BIGBANG出道20周年世界巡演伦敦站的日程为2026年9月26日，地点是伦敦北部托特纳姆的托特纳姆热刺球场（Tottenham Hotspur Stadium）。
 quickAnswer: BIGBANG出道20周年世界巡演伦敦站的日程为2026年9月26日，地点是伦敦北部托特纳姆的托特纳姆热刺球场（Tottenham Hotspur Stadium）。这是组合自2017年以来的首次巡演。2026年的门票通过巡演官方渠道发售，演出当晚球场并不现场售票。距球场最近的铁路车站是伦敦地上铁的白鹿巷站（White Hart Lane），而乘地铁的歌迷大多选择维多利亚线的托特纳姆黑尔站（Tottenham Hale）。
@@ -24,7 +24,7 @@ faq:
 
 BIGBANG于2006年在YG娱乐出道。2023年崔胜铉（T.O.P）离队后，活动阵容为权志龙（G-Dragon）、太阳（Taeyang）和大声（Daesung）三人。对不少英国歌迷来说，这是他们第一次能在本国看到BIGBANG，而不必远赴首尔，或是去赶欧洲的室内场馆演出。
 
-能吸引如此庞大的观众群，靠的是二十年来积累的众多作品。在K-pop圈外，大众最耳熟能详的是《Haru Haru》《谎言》（Lies）、《Fantastic Baby》和《Bang Bang Bang》。本文并未提供歌单，以上只是组合最知名的几首歌，不代表当晚的演出曲目顺序。
+能吸引如此庞大的观众群，靠的是二十年来积累的众多作品。在K-pop圈外，大众最耳熟能详的是《Haru Haru》《谎言》（Lies）、《Fantastic Baby》和《Bang Bang Bang》。
 
 ## 坐落在高街上的球场
 

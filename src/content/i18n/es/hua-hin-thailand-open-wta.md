@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hua-hin-thailand-open-wta
-srcHash: '6374a1bfa3aa'
+srcHash: 'b2523f9d86d2'
 title: 'Thailand Open (WTA): fechas, entradas y sede (Hua Hin)'
 description: Las fechas del Thailand Open (WTA) de Hua Hin son del 8 al 14 de febrero de 2027. Se trata de un torneo WTA 125 del calendario del circuito femenino.
 quickAnswer: Las fechas del Thailand Open (WTA) de Hua Hin son del 8 al 14 de febrero de 2027. Se trata de un torneo WTA 125 del calendario del circuito femenino. La WTA incluye el evento en wtatennis.com, donde se encuentran el orden de juego, los resultados y los enlaces de venta de entradas de toda la semana.
@@ -26,7 +26,7 @@ A lo largo de la semana, las rondas iniciales de los primeros días dan paso a l
 
 ## Pistas, entradas y la ciudad que las rodea
 
-No es la primera vez que Hua Hin acoge tenis de la WTA. Las ediciones anteriores del Thailand Open y del Hua Hin Championships se disputaron en el True Arena Hua Hin, un complejo de pistas duras situado tierra adentro, lejos de la franja de playa. La página del torneo en wtatennis.com es la referencia para conocer la sede de esta edición y acceder a la venta de entradas. Aquí no se indica ningún precio, pues las tarifas vigentes figuran en la página oficial de entradas.
+No es la primera vez que Hua Hin acoge tenis de la WTA. Las ediciones anteriores del Thailand Open y del Hua Hin Championships se disputaron en el True Arena Hua Hin, un complejo de pistas duras situado tierra adentro, lejos de la franja de playa. La página del torneo en wtatennis.com es la referencia para conocer la sede de esta edición y acceder a la venta de entradas. Las tarifas vigentes figuran en la página oficial de entradas.
 
 En este tramo del golfo de Tailandia, febrero corresponde a la estación seca. Los días son calurosos y soleados, y hacia el mediodía apenas hay sombra en las gradas descubiertas. Lo habitual es que el público lleve:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-socio
-srcHash: '54f873233fa6'
+srcHash: 'da381e0c59bc'
 title: 'Socio: guía de viaje de Hong Kong'
 description: 'Socio es un pequeño bar de cócteles en Soho, Hong Kong, construido en torno a una sola idea: nada de lo que hay detrás de la barra se desperdicia.'
 quickAnswer: 'Socio es un pequeño bar de cócteles en Soho, Hong Kong, construido en torno a una sola idea: nada de lo que hay detrás de la barra se desperdicia. El equipo recoge ingredientes sobrantes de los restaurantes vecinos y los convierte en tragos como el vodka infusionado con conchas de ostra y el highball de whisky con piel de plátano, de modo que la carta cambia según cambian los ingredientes prestados. Conviene ir entre semana para conseguir un lugar en la barra, y confirmar antes de salir el horario vigente y si se necesita reserva, ya que se trata de un local nuevo y en constante evolución.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué debería pedir en Socio?
     a: Es mejor preguntar qué hay actualmente en la carta que pedir algo específico; dos tragos por los que el bar es conocido son el vodka infusionado con conchas de ostra y el highball de whisky con piel de plátano, aunque la carta basada en excedentes cambia con regularidad.
   - q: ¿Es necesario reservar?
-    a: Esto no se ha confirmado de forma independiente, así que lo mejor es consultarlo directamente con el bar o con una plataforma de reservas poco antes de ir, sobre todo tratándose de un local nuevo y de moda.
+    a: Al tratarse de un local nuevo y de moda, lo mejor es preguntar directamente en el bar o consultar una plataforma de reservas poco antes de ir para saber si hace falta reservar.
   - q: ¿Cuál es el mejor momento para ir y poder conversar bien con el bartender?
     a: Al comienzo de la noche suele haber más calma en general en todo Soho, lo que da más tiempo para preguntar sobre los ingredientes antes de que, más tarde, aumente el ambiente de gente recorriendo los bares del distrito.
   - q: ¿Socio es ideal para una noche completa de salida o solo para una copa?
@@ -47,7 +47,7 @@ Socio funciona mejor si se lo aborda como una conversación con quien esté detr
 - Siéntate en la barra si hay lugar disponible; ahí es donde ocurren las explicaciones.
 - El pago con tarjeta y móvil es habitual en los bares de Soho, aunque conviene llevar algo de efectivo como respaldo.
 
-Al tratarse de un local nuevo y en auge, la rotación de mesas y la disponibilidad de asientos pueden variar de una noche a otra. Confirma el horario actual y si se requiere reserva antes de ir, ya que ninguno de estos dos datos ha sido verificado de forma independiente.
+Al tratarse de un local nuevo y en auge, la rotación de mesas y la disponibilidad de asientos pueden variar de una noche a otra. Confirma el horario actual y si se requiere reserva antes de ir.
 
 ## Cómo incluirlo en una noche de Soho
 

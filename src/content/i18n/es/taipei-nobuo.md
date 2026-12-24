@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-nobuo
-srcHash: '271d41e46672'
+srcHash: '9d2fe0f61fbe'
 title: 'NOBUO: dónde comer en Taipéi'
 description: NOBUO es un restaurante de alta cocina situado cerca de la calle Qidong (Qidong Street) y de la Base de Literatura de Taiwán (Taiwan Literature Base), en Taipéi.
 quickAnswer: NOBUO es un restaurante de alta cocina situado cerca de la calle Qidong (Qidong Street) y de la Base de Literatura de Taiwán (Taiwan Literature Base), en Taipéi. Recientemente pasó de una a dos estrellas Michelin en la Guía Michelin Taiwán 2026, lo que lo ha convertido en una de las mesas más difíciles de conseguir en el distrito cultural de la ciudad. Conviene organizar la reserva con bastante antelación, y es recomendable confirmar directamente los horarios y los canales de reserva vigentes antes de planear la visita.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hace falta reserva?
     a: Sí. Dado el reciente ascenso a dos estrellas, se espera una demanda alta, así que conviene reservar con la mayor antelación posible en lugar de presentarse sin reserva.
   - q: ¿Cuál es el horario de NOBUO?
-    a: No se recoge aquí de forma fiable; antes de ir, conviene confirmar los horarios actuales y las franjas de reserva en la ficha propia de NOBUO o en la página de la Guía Michelin Taiwán.
+    a: Antes de ir, conviene confirmar los horarios actuales y las franjas de reserva en la ficha propia de NOBUO o en la página de la Guía Michelin Taiwán.
   - q: ¿Qué más puedo hacer cerca si no consigo mesa?
     a: La Base de Literatura de Taiwán está a poca distancia a pie y merece una visita por sí sola, junto con las callejuelas de edificios bajos que rodean la calle Qidong.
 ---

@@ -35,7 +35,7 @@ A listening bar is not a club. The sound system is the centrepiece, and vinyl se
 
 That shapes how the evening goes. People come to talk at a low volume, sip something considered and let a record play out. If you want a dance floor, this is the wrong address. If you want a drink where the music actually gets heard, it is the right one.
 
-The cocktail list leans into the music theme. This guide doesn't list the drinks, so ask the bartender to walk you through the menu. In a bar like this, that conversation is part of the point.
+The cocktail list leans into the music theme. Ask the bartender to walk you through the menu. In a bar like this, that conversation is part of the point.
 
 ## Dinner at the robata
 

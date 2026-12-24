@@ -30,7 +30,7 @@ faq:
   - q: 'When and where is the 82MAJOR [82CLUB: out of control] Tour in San Antonio?'
     a: 'It takes place on Friday, December 11, 2026, at The Rock Box in San Antonio, Texas. It is one stop on 82MAJOR''s 2026 [82CLUB: out of control] Tour.'
   - q: Where are the tickets and door times listed?
-    a: 82MAJOR's official social accounts carry the tour news, and each city's announcement links to the ticketing page. Prices, door times and any packages are listed on that page. This guide does not print a figure.
+    a: 82MAJOR's official social accounts carry the tour news, and each city's announcement links to the ticketing page. Prices, door times and any packages are listed on that page.
   - q: What is the show like?
     a: It is a K-pop show in a music venue, so expect a performance-heavy set built on choreography. The crowd knows the fan chants and uses lightsticks and banners. Fans usually queue for merch as well as for doors.
   - q: How do people get to The Rock Box?
@@ -64,11 +64,9 @@ This show is in a music venue, not an arena. The Rock Box is a San Antonio conce
 
 So your sightline depends on where you stand, not on a seat number. At touring K-pop shows in rooms like this, fans usually arrive well before doors to queue. Many fans think a spot near the barrier is worth the wait.
 
-The venue's own house rules on bags, re-entry and age limits cover the night. Those rules sit with the venue and the promoter, so this guide doesn't guess at them.
+The venue's own house rules on bags, re-entry and age limits cover the night. The venue and the promoter are responsible for those rules.
 
 ## Where the tour details live
-
-No ticket price is given here, on purpose. A price nobody has seen would only be a guess.
 
 82MAJOR's official social accounts are where the group posts its tour news, and the tour's ticket links are attached to the official announcements for each city. Prices, door times and any VIP or soundcheck packages are listed on the ticketing page linked from those announcements.
 

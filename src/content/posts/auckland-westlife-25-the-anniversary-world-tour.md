@@ -76,7 +76,7 @@ At the end of the night, thousands of people leave at once. The walk back to Bri
 
 The Auckland date sits in November 2026. The tour's official site lists the full world itinerary with ticket links, and Spark Arena's own events page covers the Auckland show.
 
-Ticket categories at the arena usually split between the standing or seated floor and the tiered bowl. Prices aren't given here. The current figures appear on the official ticketing page at the point of sale.
+Ticket categories at the arena usually split between the standing or seated floor and the tiered bowl.
 
 Fans who fly in usually buy only through the official sellers. Resale tickets for arena pop shows in New Zealand attract scams, and the venue's ticketing partner is the only route the arena recognises at the door.
 

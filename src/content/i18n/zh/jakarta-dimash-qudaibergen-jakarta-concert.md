@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-dimash-qudaibergen-jakarta-concert
-srcHash: 'a07d42b61e71'
+srcHash: '7ea27f899746'
 title: 迪玛希雅加达演唱会：日期、门票与场馆（雅加达）
 description: 迪玛希（Dimash Qudaibergen）雅加达演唱会的日程为2026年12月12日（星期六），场馆是中雅加达塞纳扬（Senayan）格罗拉·本卡诺体育中心（Gelora Bung Karno）内的GBK篮球馆（GBK Basket Hall）。
 quickAnswer: 迪玛希（Dimash Qudaibergen）雅加达演唱会的日程为2026年12月12日（星期六），场馆是中雅加达塞纳扬（Senayan）格罗拉·本卡诺体育中心（Gelora Bung Karno）内的GBK篮球馆（GBK Basket Hall）。前往场馆最方便的方式是乘坐MRT南北线，在Istora站或Senayan站下车，步行不远即可进入体育中心。门票由主办方官方渠道发售，社交媒体上的转卖者并非正规渠道。
@@ -13,7 +13,7 @@ faq:
   - q: 12月的天气会有影响吗？
     a: 场馆为室内空调场馆。不过12月正值雅加达雨季，傍晚常有大雨，歌迷从车站步行到场馆时一般会带上雨伞或雨披。
   - q: 迪玛希可能演唱哪些歌曲？
-    a: 具体曲目单并未公布。他最广为人知的作品包括《SOS d'un terrien en détresse》《歌剧2》（Opera 2）、《Daididau》《疲惫天鹅的爱》（Love of Tired Swans）和《陌生人》（Stranger）。
+    a: 他最广为人知的作品包括《SOS d'un terrien en détresse》《歌剧2》（Opera 2）、《Daididau》《疲惫天鹅的爱》（Love of Tired Swans）和《陌生人》（Stranger）。
   - q: 场馆附近有哪些吃饭和住宿的地方？
     a: Plaza Senayan、Senayan City和FX Sudirman三家商场都紧邻GBK体育中心。外地游客大多住在苏迪曼—坦林（Sudirman–Thamrin）一带或SCBD商务区，两处乘MRT往返都很方便。
 ---

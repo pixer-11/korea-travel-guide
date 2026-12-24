@@ -23,7 +23,7 @@ faq:
   - q: How do people usually get to The Kasablanka Hall?
     a: Most use Gojek or Grab, often a motorbike ojek to beat evening traffic on Jalan Casablanca. The nearest commuter rail is KRL Tebet Station, and most people take a short ride-hail from there. The mall also has its own car park, which backs up after big events.
   - q: What songs do fans expect to hear?
-    a: This guide doesn't list the setlist. Fans of the group usually come for congregational favourites such as "Friend of God", "Again I Say Rejoice", "Moving Forward" and "You Are Good".
+    a: Fans of the group usually come for congregational favourites such as "Friend of God", "Again I Say Rejoice", "Moving Forward" and "You Are Good".
   - q: What is the atmosphere like at a worship concert in Jakarta?
     a: It is participatory. Crowds stand, raise hands, sing every chorus and sometimes pray between songs. Casual, church-appropriate clothing is the norm, and a light layer helps in the air-conditioned hall.
   - q: Where can I eat near the venue?
@@ -59,8 +59,6 @@ The songs most people come for are the ones written for congregations:
 - **"Moving Forward"**, a slower anthem about leaving the past behind
 - **"You Are Good"**, built for a crowd to sing back
 - **"Jesus at the Center"**, from the group's later live recordings
-
-This guide doesn't list the setlist for the Jakarta night. These titles describe the catalogue, not a running order.
 
 ## Inside The Kasablanka Hall
 

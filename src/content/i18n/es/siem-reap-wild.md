@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: siem-reap-wild
-srcHash: 'bc9e91264215'
+srcHash: 'b590e8796f2b'
 title: 'Wild: guía de viaje de Siem Reap'
 description: En el barrio de Wat Damnak, en la orilla oriental del río Siem Reap, se encuentra Wild, un animado bar conocido por su música en directo y sus cócteles de autor.
-quickAnswer: En el barrio de Wat Damnak, en la orilla oriental del río Siem Reap, se encuentra Wild, un animado bar conocido por su música en directo y sus cócteles de autor. Figura como selección del editor entre los bares de fiesta de la ciudad. Como queda a un corto trayecto en tuk-tuk de Pub Street, combina sin problema con una noche de copas por la zona. Aquí no se publican ni el horario ni la política de reservas, así que conviene consultar los canales oficiales de Wild antes de salir.
+quickAnswer: En el barrio de Wat Damnak, en la orilla oriental del río Siem Reap, se encuentra Wild, un animado bar conocido por su música en directo y sus cócteles de autor. Figura como selección del editor entre los bares de fiesta de la ciudad. Como queda a un corto trayecto en tuk-tuk de Pub Street, combina sin problema con una noche de copas por la zona. Antes de salir, conviene consultar el horario y la política de reservas en los canales oficiales de Wild.
 faq:
   - q: ¿Dónde está Wild en Siem Reap?
     a: Se encuentra en el barrio de Wat Damnak, en la orilla oriental del río Siem Reap, lejos del Mercado Viejo y de Pub Street, que están en la orilla occidental. Desde cualquier punto del centro se llega enseguida en tuk-tuk o con un coche de PassApp o Grab.
   - q: ¿Por qué es conocido Wild?
     a: Por su música en directo y sus cócteles de autor. Ha sido destacado como selección del editor entre los bares de Pub Street y de fiesta de Siem Reap.
   - q: ¿Hace falta reservar?
-    a: Aquí no se publica ninguna política de reservas. Consulte los canales oficiales de Wild antes de ir, sobre todo las noches de música en directo o si acude en grupo.
+    a: Antes de ir, consulte los canales oficiales de Wild para saber si hace falta reservar, sobre todo las noches de música en directo o si acude en grupo.
   - q: ¿Cuál es el horario?
-    a: Esta guía no puede confirmar el horario, y los bares nuevos lo cambian a menudo. Consulte las redes sociales o la web del bar el mismo día de su visita.
+    a: Los bares nuevos cambian de horario a menudo. Consulte las redes sociales o la web del bar el mismo día de su visita.
   - q: ¿Qué más hay cerca?
     a: En el mismo barrio se encuentran la pagoda de Wat Damnak y el Centro de Estudios Jemeres, además de numerosos restaurantes. Pub Street, el Mercado Viejo y el Mercado Nocturno de Angkor quedan a un corto trayecto al otro lado del río.
 ---
@@ -48,7 +48,7 @@ Para volver, suele resultar más cómodo pedir un coche por aplicación que inte
 
 En Camboya circulan dos monedas a la vez. Los precios se expresan en todas partes en dólares estadounidenses, pero el cambio inferior a un dólar suele devolverse en rieles camboyanos. Lleve billetes pequeños de ambas monedas. Algunos bares aceptan tarjeta, aunque es mejor preguntar antes de contar con ello.
 
-La propina no es obligatoria, pero se agradece en los bares frecuentados por turistas. Lo habitual es dejar el cambio en rieles o redondear la cuenta. Esta guía no recoge precios, así que consulte la carta o pida al personal la lista vigente.
+La propina no es obligatoria, pero se agradece en los bares frecuentados por turistas. Lo habitual es dejar el cambio en rieles o redondear la cuenta. Consulte la carta o pida al personal la lista de precios vigente.
 
 Con los cócteles de autor, hablar con el barman tiene recompensa. Cuéntele qué suele beber, si lo prefiere dulce o amargo, con ginebra o con ron, y déjese aconsejar. Un saludo con *"sues-dei"* (hola) y un *"aw-kun"* (gracias) se agradecen mucho. Si hay un grupo tocando, baje la voz durante la actuación. Aplaudir entre canción y canción es lo normal.
 

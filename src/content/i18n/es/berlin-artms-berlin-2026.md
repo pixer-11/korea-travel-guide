@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: berlin-artms-berlin-2026
-srcHash: '102bff8594dd'
+srcHash: '1de9f2b52c87'
 title: 'ARTMS en Berlín 2026: fecha, entradas y recinto'
 description: ARTMS actuará en Berlín el miércoles 25 de noviembre de 2026 en la Kesselhaus & Maschinenhaus de la Kulturbrauerei, en el barrio de Prenzlauer Berg, a pocos minutos a pie de la estación de U-Bahn Eberswalder Straße (U2).
-quickAnswer: El concierto de ARTMS en Berlín será el miércoles 25 de noviembre de 2026 en la Kesselhaus & Maschinenhaus de la Kulturbrauerei, en Prenzlauer Berg. El recinto queda a pocos minutos a pie de la estación de U-Bahn Eberswalder Straße (U2). Las entradas y el horario de apertura de puertas se publican en la web oficial del promotor. En esta guía no figuran precios ni horarios de actuación.
+quickAnswer: El concierto de ARTMS en Berlín será el miércoles 25 de noviembre de 2026 en la Kesselhaus & Maschinenhaus de la Kulturbrauerei, en Prenzlauer Berg. El recinto queda a pocos minutos a pie de la estación de U-Bahn Eberswalder Straße (U2). Las entradas y el horario de apertura de puertas se publican en la web oficial del promotor.
 faq:
   - q: ¿Cuándo y dónde actúa ARTMS en Berlín en 2026?
     a: El miércoles 25 de noviembre de 2026, en la Kesselhaus & Maschinenhaus de la Kulturbrauerei. El recinto ocupa el antiguo complejo cervecero Schultheiss, en el barrio berlinés de Prenzlauer Berg.
   - q: ¿Cuál es la estación más cercana a la Kulturbrauerei?
     a: Eberswalder Straße, en la línea U2, a un breve paseo de las entradas de la Sredzkistraße y la Knaackstraße. También paran allí los tranvías M1, M10 y M12.
   - q: ¿Dónde se publican las entradas y el horario de apertura de puertas?
-    a: El promotor publica los enlaces de venta y el horario de apertura en su web oficial. Esta guía no recoge precios ni horarios de actuación.
+    a: El promotor publica los enlaces de venta y el horario de apertura en su web oficial.
   - q: ¿Cómo se vuelve a casa después del concierto?
     a: El concierto es en miércoles, y entre semana el U-Bahn no circula toda la noche. A altas horas se suele tomar algún autobús nocturno, como el N2, que sigue el recorrido de la U2.
   - q: ¿Qué se puede hacer cerca del recinto?

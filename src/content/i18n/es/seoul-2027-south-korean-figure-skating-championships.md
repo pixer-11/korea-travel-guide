@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-2027-south-korean-figure-skating-championships
-srcHash: '12193703dfcd'
+srcHash: 'e1778d0f7d26'
 title: 'Campeonato de Corea del Sur de Patinaje Artístico 2027: fechas, entradas y sede (Seúl)'
 description: Las fechas del Campeonato de Corea del Sur de Patinaje Artístico 2027, el 81.º campeonato nacional, son del 7 al 10 de enero de 2027. La sede es la pista de hielo de Mokdong (Mokdong Ice Rink), en el distrito de Yangcheon-gu, en Seúl.
 quickAnswer: Las fechas del Campeonato de Corea del Sur de Patinaje Artístico 2027, que corresponde al 81.º campeonato nacional, son del 7 al 10 de enero de 2027. La sede es la pista de hielo de Mokdong (Mokdong Ice Rink), en Yangcheon-gu (Seúl). La Unión Coreana de Patinaje, entidad organizadora, publica en su web oficial el programa de sesiones y la información sobre las entradas. Lo habitual es llegar en metro hasta la estación de Omokgyo, en la línea 5.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega en metro a la pista de hielo de Mokdong?
     a: La estación de Omokgyo, en la línea 5, queda a poca distancia a pie de la pista. La línea 5 llega directamente desde el aeropuerto de Gimpo y desde el centro de Seúl. Desde el aeropuerto de Incheon, lo habitual es tomar el AREX hasta Gimpo y allí cambiar a la línea 5.
   - q: ¿Dónde se publican las entradas y el programa de sesiones?
-    a: La Unión Coreana de Patinaje publica en su web oficial el horario, el orden de salida y la información sobre el acceso. Aquí no figura ningún precio de entrada; los datos vigentes están en la web de la organización.
+    a: La Unión Coreana de Patinaje publica en su web oficial el horario, el orden de salida y la información sobre el acceso. La información actualizada sobre las entradas está en la web de la organización.
   - q: ¿Qué días son los más importantes?
     a: En las sesiones del fin de semana, el 9 y el 10 de enero, se disputan los programas libres y se deciden las puntuaciones. Esos resultados cuentan para la selección de cara a las competiciones internacionales.
   - q: ¿Qué ropa conviene llevar para ver patinaje en Mokdong?

@@ -70,7 +70,7 @@ That has a few practical consequences:
 
 ## Dates and tickets
 
-There is one date: **January 8, 2027**, at the Turkcell Basketball Development Center. The official ticket listing for the concert has the seating categories, prices and door times. No amount is quoted here because none was ever published in a form this guide could stand behind.
+There is one date: **January 8, 2027**, at the Turkcell Basketball Development Center. The official ticket listing for the concert has the seating categories, prices and door times.
 
 Turkish ticketing systems usually ask for an ID or passport number when you buy. Many visitors keep the same document with them on the night, because names on concert tickets in Turkey are sometimes checked at the gate.
 

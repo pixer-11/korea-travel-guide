@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: uvurkhangai-orkhon-waterfall-ice-festival
-srcHash: '1af23219659c'
+srcHash: '554b123017a5'
 title: 'Festival de Hielo de la Cascada del Orjón: fechas, entradas y recinto (Uvurkhangai)'
 description: Las fechas del Festival de Hielo de la Cascada del Orjón en su edición de 2026 son el 5 y el 6 de diciembre. Durante esos dos días, los escaladores de hielo afrontan la pared helada de la cascada del Orjón, en la provincia mongola de Uvurkhangai.
-quickAnswer: Las fechas del Festival de Hielo de la Cascada del Orjón en su edición de 2026 son el 5 y el 6 de diciembre. El escenario es la cascada helada del Orjón, en la provincia mongola de Uvurkhangai, cuya pared congelada afrontan los escaladores de hielo. La información sobre el acceso y las entradas corresponde al organizador del festival, y en esta guía no figuran precios. La mayoría de los visitantes llega desde Ulán Bator en un todoterreno 4x4. Lo habitual es un viaje de dos o tres días con parada en Kharkhorin.
+quickAnswer: Las fechas del Festival de Hielo de la Cascada del Orjón en su edición de 2026 son el 5 y el 6 de diciembre. El escenario es la cascada helada del Orjón, en la provincia mongola de Uvurkhangai, cuya pared congelada afrontan los escaladores de hielo. La información sobre el acceso y las entradas corresponde al organizador del festival. La mayoría de los visitantes llega desde Ulán Bator en un todoterreno 4x4. Lo habitual es un viaje de dos o tres días con parada en Kharkhorin.
 faq:
   - q: ¿Cuáles son las fechas del Festival de Hielo de la Cascada del Orjón en 2026?
     a: Las fechas de la edición de 2026 son el 5 y el 6 de diciembre, y el escenario es la cascada helada del Orjón, en la provincia de Uvurkhangai. El festival inaugura la temporada de festivales de invierno de Mongolia, que va de principios de diciembre a marzo.
@@ -33,7 +33,7 @@ Estos son los datos básicos:
 - **Qué ocurre:** un festival anual de escalada en hielo sobre la propia cascada
 - **Temporada:** el festival inaugura la temporada de festivales de invierno de Mongolia, que va de principios de diciembre a marzo
 
-Todo lo relativo al acceso y a las entradas depende del organizador del festival. En esta guía no figuran ni precios ni horarios de inicio. Muchos visitantes acuden dentro de un circuito invernal organizado, en el que el operador reúne en un mismo paquete el transporte, el alojamiento y el acceso al festival.
+Todo lo relativo al acceso y a las entradas depende del organizador del festival. Muchos visitantes acuden dentro de un circuito invernal organizado, en el que el operador reúne en un mismo paquete el transporte, el alojamiento y el acceso al festival.
 
 ## El desfiladero y la escalada
 

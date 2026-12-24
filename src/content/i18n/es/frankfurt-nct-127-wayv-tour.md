@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-nct-127-wayv-tour
-srcHash: '7a54a7bab97b'
+srcHash: 'eb5f39721bb9'
 title: 'Gira de NCT 127 y WayV: fechas, entradas y recinto (Fráncfort)'
 description: La parada de la gira de NCT 127 y WayV en Fráncfort (Alemania) tenía como fecha la noche del lunes 14 de septiembre de 2026. La información sobre entradas y recinto correspondía al organizador de la gira y a su plataforma oficial de venta.
 quickAnswer: La parada de la gira de NCT 127 y WayV en Fráncfort (Alemania) tenía como fecha la noche del lunes 14 de septiembre de 2026. La información sobre entradas y recinto correspondía al organizador de la gira y a su plataforma oficial de venta. Al concierto acudían seguidores de toda Europa y de Asia. La mayoría llegaba en avión al aeropuerto de Fráncfort y se alojaba cerca de la estación central (Hauptbahnhof) o en el barrio ferial de Messe, donde el transporte nocturno resultaba más cómodo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo era el concierto de NCT 127 y WayV en Fráncfort?
     a: La fecha de Fráncfort era el 14 de septiembre de 2026, un lunes. El horario de apertura de puertas y los detalles del recinto correspondían al organizador de la gira y a su plataforma oficial de venta.
   - q: ¿Quiénes actuaban en el concierto de Fráncfort?
-    a: NCT 127, la subunidad con sede en Seúl del grupo NCT de SM Entertainment, y WayV, la subunidad de NCT en lengua china. Esta guía no trata el repertorio ni el orden de actuación.
+    a: NCT 127, la subunidad con sede en Seúl del grupo NCT de SM Entertainment, y WayV, la subunidad de NCT en lengua china.
   - q: ¿Cómo se llegaba del aeropuerto de Fráncfort al centro de la ciudad?
     a: Desde la estación regional del aeropuerto, las líneas S8 y S9 del S-Bahn llegaban a la estación central de Fráncfort (Frankfurt Hauptbahnhof) en unos quince minutos. A partir de allí, el U-Bahn, el S-Bahn y los tranvías cubrían el resto de la ciudad, incluida la zona de Messe.
   - q: ¿Dónde solía alojarse el público del concierto?
@@ -28,7 +28,7 @@ Se esperaban bastones luminosos en todos los vagones de tranvía que iban hacia 
 
 Tanto NCT 127 como WayV son subunidades de NCT, el numeroso grupo masculino creado por SM Entertainment. NCT 127 tiene su sede en Seúl y su nombre hace referencia al meridiano que pasa por la ciudad. WayV es la subunidad en lengua china y canta sobre todo en mandarín.
 
-Compartir cartel suponía reunir a dos comunidades de seguidores en la misma sala. Los fans de NCT 127 y los de WayV (conocidos a menudo como WayZenNi) coinciden en gran medida, y buena parte del público sigue a ambos. Esta guía no recoge el repertorio ni el orden de actuación de esta parada.
+Compartir cartel suponía reunir a dos comunidades de seguidores en la misma sala. Los fans de NCT 127 y los de WayV (conocidos a menudo como WayZenNi) coinciden en gran medida, y buena parte del público sigue a ambos.
 
 ## Fechas, entradas y dónde estaba la información
 

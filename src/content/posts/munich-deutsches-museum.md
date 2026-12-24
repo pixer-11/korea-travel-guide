@@ -114,7 +114,7 @@ Driving into this part of Munich is rarely worth it. Public transport drops you 
 
 The Deutsches Museum is partway through a long modernisation, and that shapes your visit more than anything else. The first renovated section reopened in 2022 with a block of rebuilt exhibitions. Other halls stay closed while work goes on, and some well-known displays from older guidebooks may be out of view.
 
-Read the official website before you go. It lists which exhibitions are open right now, and the list changes as construction moves on. Getting your hopes up for one specific hall and finding it boarded off is the most common disappointment here. Prices and ticket types are also posted there, not in this guide.
+Read the official website before you go. It lists which exhibitions are open right now, and the list changes as construction moves on. Getting your hopes up for one specific hall and finding it boarded off is the most common disappointment here. The official website also lists prices and ticket types.
 
 ## Choosing a route through the halls
 

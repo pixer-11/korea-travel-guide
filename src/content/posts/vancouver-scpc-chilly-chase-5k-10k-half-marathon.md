@@ -58,7 +58,7 @@ The surface is flat asphalt bordered by a stone wall, with the water on one side
 
 ## Registration, start times and the course map
 
-The organiser publishes registration, distance-specific start times and the course map on its official race site. Those details, plus entry fees, are posted there. They are not repeated here.
+The organiser publishes registration, distance-specific start times and the course map on its official race site. Those details, plus entry fees, are posted there.
 
 Because the course turns back on itself, the 5K, 10K and half marathon share the same stretch of path near the start. They split only where each distance hits its turnaround. On the return leg, half marathoners usually pass runners who are still heading out.
 

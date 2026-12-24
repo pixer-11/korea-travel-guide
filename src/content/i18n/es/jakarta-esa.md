@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-esa
-srcHash: 'f5bbf3ef8c18'
+srcHash: '18d2796e377d'
 title: 'Esa: dónde comer en Yakarta'
 description: Esa es un restaurante de menú degustación en Yakarta que gira en torno a la "Nueva Cocina de Yakarta", una propuesta que reinterpreta los platos tradicionales betawi con la mirada de la alta cocina europea.
 quickAnswer: 'Esa es un restaurante de menú degustación en Yakarta que gira en torno a la "Nueva Cocina de Yakarta", una propuesta que reinterpreta los platos tradicionales betawi con la mirada de la alta cocina europea. Fundado por los chefs Aditya Muskita, Jessica Eveline y Kevindra Soemantri, figura entre los 20 Mejores Restaurantes de Indonesia 2026 de Tatler. Conviene reservar con antelación: las plazas para el menú degustación son limitadas, y tanto el horario como el precio del menú actual deben confirmarse directamente con el restaurante antes de ir.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hace falta reserva?
     a: Sí. Es un restaurante de menú degustación que fue incluido recientemente entre los 20 Mejores Restaurantes de Indonesia 2026 de Tatler, así que conviene reservar con antelación en lugar de presentarse sin avisar.
   - q: ¿Cuánto cuesta la cena?
-    a: Aquí no se publica el precio, ya que el menú degustación cambia según la temporada; conviene preguntar por el precio vigente al hacer la reserva.
+    a: El menú degustación cambia según la temporada, por lo que conviene preguntar por el precio vigente al hacer la reserva.
   - q: ¿Cuánto dura una comida en Esa?
     a: Hay que esperar una secuencia de varios tiempos, al estilo de una muestra de arte, más que una cena rápida; conviene calcular unas dos horas.
   - q: ¿Esa puede adaptarse a restricciones alimentarias?
@@ -39,7 +39,7 @@ Para quien visita la ciudad, esto se traduce en una razón clara para reservar: 
 Hay que tratar a Esa como a cualquier restaurante de menú degustación reconocido con premios: conviene reservar con antelación en lugar de presentarse sin avisar.
 
 - Reserve en línea o por teléfono antes de viajar; las plazas del menú degustación se agotan más rápido en cuanto se publica una lista de "los mejores".
-- Confirme directamente con el restaurante los días de apertura y los horarios de las sesiones actuales. Aquí no se publican porque pueden cambiar.
+- Confirme directamente con el restaurante los días de apertura y los horarios de las sesiones actuales. Tanto los días como los horarios pueden cambiar.
 - Pregunte por el precio vigente del menú degustación y por el número de tiempos al hacer la reserva. El precio varía según el menú de temporada.
 - Indique cualquier restricción alimentaria en el momento de reservar, no en la mesa. El menú degustación sigue una secuencia fija y es más difícil de modificar sobre la marcha.
 

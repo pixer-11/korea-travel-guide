@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-katy-perry-new-year-s-eve-dubai
-srcHash: 'd81e1493aa45'
+srcHash: '67445bba585b'
 title: 'Katy Perry en la Nochevieja de Dubái: fechas, entradas y recinto (Dubái)'
 description: El concierto de Nochevieja de Katy Perry en Dubái es el jueves 31 de diciembre de 2026 en Atlantis, The Palm, el complejo situado en el extremo exterior de Palm Jumeirah.
 quickAnswer: El concierto de Nochevieja de Katy Perry en Dubái es el jueves 31 de diciembre de 2026 en Atlantis, The Palm, el complejo situado en el extremo exterior de Palm Jumeirah. Lo habitual es llegar a la isla en el monorraíl Palm Monorail o en taxi. En Nochevieja, el tráfico por la avenida principal de la isla avanza muy despacio. Los detalles de las entradas y los paquetes del espectáculo corren a cargo del propio Atlantis, The Palm a través de sus canales.
@@ -36,9 +36,9 @@ Muchos invitados se alojan en Atlantis o en algún hotel de la media luna para n
 
 ## Entradas y desarrollo de la velada
 
-El espectáculo corre a cargo de Atlantis, The Palm, que vende el acceso a su Nochevieja a través de sus propios canales. Esta guía no recoge precios. En la web oficial del complejo y en sus páginas de reserva aparecen las categorías vigentes y lo que incluye cada una.
+El espectáculo corre a cargo de Atlantis, The Palm, que vende el acceso a su Nochevieja a través de sus propios canales. En la web oficial del complejo y en sus páginas de reserva aparecen las categorías vigentes y lo que incluye cada una.
 
-En Dubái, las fiestas de Nochevieja de los complejos hoteleros suelen plantearse como una velada completa: primero una cena de gala o un paquete de bebidas, después la actuación principal y, por último, los fuegos artificiales de medianoche. Los horarios de la actuación y el código de vestimenta se comunican con la entrada, no en esta guía.
+En Dubái, las fiestas de Nochevieja de los complejos hoteleros suelen plantearse como una velada completa: primero una cena de gala o un paquete de bebidas, después la actuación principal y, por último, los fuegos artificiales de medianoche. Los horarios de la actuación y el código de vestimenta se comunican con la entrada.
 
 En diciembre, las noches en la Palmera son templadas y algo ventosas junto al agua, así que al aire libre se agradece una prenda ligera de abrigo.
 

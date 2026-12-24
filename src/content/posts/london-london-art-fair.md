@@ -68,7 +68,7 @@ Daily opening times for each day sit on the fair's own visitor page, along with 
 
 ## Tickets and where the details live
 
-The organiser publishes tickets, daily hours and visitor information at londonartfair.co.uk, on its "Plan your visit" page. That page is the single source for ticket types and prices, so no figure appears here.
+The organiser publishes tickets, daily hours and visitor information at londonartfair.co.uk, on its "Plan your visit" page. That page is the sole source for ticket types and prices.
 
 In past editions the fair has sold standard day entry and separate preview tickets. The exact mix for 2027 is listed on londonartfair.co.uk. Regulars usually treat a ticket as a full day out. The hall is large enough that one fast lap leaves you having missed half the stands.
 

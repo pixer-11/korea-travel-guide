@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: wellington-race-of-champions-new-zealand
-srcHash: '7e927735b401'
+srcHash: 'e91ee30843b3'
 title: 新西兰车王争霸赛（Race of Champions）：日期、门票与场馆（惠灵顿）
 description: 新西兰车王争霸赛的日程为2027年1月9日至10日，比赛场馆是惠灵顿的Hnry体育场，紧邻惠灵顿火车站。
 quickAnswer: 新西兰车王争霸赛的日程为2027年1月9日至10日，比赛场馆是惠灵顿的Hnry体育场（Hnry Stadium），紧邻惠灵顿火车站。主办方TEG Sport在tegsport.com.au上发布门票和赛程信息。这项赛事也是WellingtonNZ夏季活动项目的一部分。
@@ -28,7 +28,7 @@ faq:
 
 日程为2027年1月9日至10日，两天的比赛都在惠灵顿的Hnry体育场举行。赛事由TEG Sport与惠灵顿市旅游及活动机构WellingtonNZ合作举办，是惠灵顿夏季活动项目的一部分。
 
-门票、赛程和参赛车手名单都由TEG Sport发布在tegsport.com.au的赛事专页上。座位类别和票价也一并列在那里，本文不再赘述。
+门票、赛程和参赛车手名单都由TEG Sport发布在tegsport.com.au的赛事专页上。赛事专页上还列出了座位类别和票价。
 
 纵观赛事历史，比赛周末通常分为两项赛事：
 

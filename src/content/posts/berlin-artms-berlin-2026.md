@@ -25,14 +25,14 @@ gallery: []
 tags:
   - berlin
   - event
-quickAnswer: ARTMS Berlin 2026 is on Wednesday, November 25, 2026, at Kesselhaus & Maschinenhaus Kulturbrauerei in Berlin's Prenzlauer Berg, a few minutes' walk from U-Bahn Eberswalder Straße (U2). The promoter puts tickets and door times on its official site. This guide doesn't name a price or a set time.
+quickAnswer: ARTMS Berlin 2026 is on Wednesday, November 25, 2026, at Kesselhaus & Maschinenhaus Kulturbrauerei in Berlin's Prenzlauer Berg, a few minutes' walk from U-Bahn Eberswalder Straße (U2). The promoter puts tickets and door times on its official site.
 faq:
   - q: When and where is ARTMS Berlin 2026?
     a: Wednesday, November 25, 2026, at Kesselhaus & Maschinenhaus Kulturbrauerei. The venue is in the old Schultheiss brewery complex in Prenzlauer Berg, Berlin.
   - q: What is the nearest station to Kulturbrauerei?
     a: Eberswalder Straße on the U2, a short walk from the entrances on Sredzkistraße and Knaackstraße. Trams M1, M10 and M12 also stop there.
   - q: Where are tickets and door times published?
-    a: The promoter publishes ticket links and door times on its official site. This guide doesn't list prices or set times.
+    a: The promoter publishes ticket links and door times on its official site.
   - q: How do people get home after the concert?
     a: The show is on a Wednesday, and the U-Bahn doesn't run all night on weekdays. Late-night riders usually take night buses such as the N2, which follows the U2 route.
   - q: What is there to do near the venue?

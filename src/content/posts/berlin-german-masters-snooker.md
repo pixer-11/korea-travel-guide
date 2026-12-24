@@ -107,7 +107,7 @@ The event also draws large followings from Chinese and other Asian fans. When Ch
 
 ## Tickets and choosing a session
 
-The World Snooker Tour runs the tournament and lists ticket links on its official site. Ticket prices appear there and on the seller's page; this guide does not quote them.
+The World Snooker Tour runs the tournament and lists ticket links on its official site. Ticket prices appear there and on the seller's page.
 
 How regulars usually pick:
 

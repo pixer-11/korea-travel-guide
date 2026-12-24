@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: coloane-village-tin-hau-temple-coloane
-srcHash: 'd45f0e813773'
+srcHash: '485b82e68264'
 title: 'Templo de Tin Hau de Coloane: guía de viaje por la aldea de Coloane'
 description: En la aldea de Coloane, en Macao, se alza el Templo de Tin Hau, un pequeño santuario de la dinastía Qing dedicado a la diosa del mar. Se llega en un breve paseo cuesta arriba desde el paseo marítimo y la Capilla de San Francisco Javier.
-quickAnswer: 'En la aldea de Coloane, en Macao, se alza el Templo de Tin Hau, un pequeño santuario de la dinastía Qing dedicado a la diosa del mar. Se llega en un breve paseo cuesta arriba desde el paseo marítimo y la Capilla de San Francisco Javier. La visita al templo lleva entre 15 y 20 minutos, así que conviene completarla con el resto de la aldea: el Templo de Tam Kong, el paseo marítimo y la pastelería original de Lord Stow''s Bakery. Como no hay un horario publicado que sea fiable, infórmese en la zona antes de desviarse expresamente para verlo.'
+quickAnswer: 'En la aldea de Coloane, en Macao, se alza el Templo de Tin Hau, un pequeño santuario de la dinastía Qing dedicado a la diosa del mar. Se llega en un breve paseo cuesta arriba desde el paseo marítimo y la Capilla de San Francisco Javier. La visita al templo lleva entre 15 y 20 minutos, así que conviene completarla con el resto de la aldea: el Templo de Tam Kong, el paseo marítimo y la pastelería original de Lord Stow''s Bakery. Infórmese en la zona sobre el horario de apertura antes de desviarse expresamente para verlo.'
 faq:
   - q: ¿Cómo se llega al Templo de Tin Hau de Coloane?
     a: Tome el autobús 21A, 25 o 26A hasta la parada de la aldea de Coloane (Coloane Village). Desde allí, baje hacia el paseo marítimo y adéntrese en las callejuelas situadas detrás del Largo Eduardo Marques, la plaza que se abre ante la Capilla de San Francisco Javier. También puede ir en taxi pidiendo que lo lleven a «Lou Wan» (Coloane).
@@ -66,4 +66,4 @@ El templo es el punto de partida de un circuito. La aldea de Coloane es tan pequ
 
 Las mañanas de los días laborables son el mejor momento para recorrer la aldea. Los excursionistas procedentes de Cotai suelen llegar más tarde, y la cola de la pastelería va creciendo a lo largo de la tarde. Los veranos en Macao son calurosos y húmedos, y la temporada de tifones alcanza su punto álgido entre julio y septiembre. De octubre a diciembre el aire es más seco, y subir por las callejuelas resulta mucho más agradable.
 
-No existe un horario publicado del templo que sea fiable. Los pequeños templos de barrio suelen abrir durante el día, pero lo más seguro es llegar por la mañana o a primera hora de la tarde. Si quiere hacer coincidir la visita con alguna festividad, infórmese en la Oficina de Turismo del Gobierno de Macao.
+Los pequeños templos de barrio suelen abrir durante el día, pero lo más seguro es llegar por la mañana o a primera hora de la tarde. Si quiere hacer coincidir la visita con alguna festividad, infórmese en la Oficina de Turismo del Gobierno de Macao.

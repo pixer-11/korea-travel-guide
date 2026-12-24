@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-iihf-ice-hockey-u20-world-championship-division-iv
-srcHash: '1e4bf8f3b570'
+srcHash: 'edd08fe41c28'
 title: 'Campeonato Mundial Sub-20 de Hockey sobre Hielo de la IIHF, División IV: fechas, entradas y sede (Tiflis)'
 description: Las fechas del Campeonato Mundial Sub-20 de Hockey sobre Hielo de la IIHF, División IV, son del 10 al 16 de enero de 2027, en Tiflis (Georgia).
 quickAnswer: Las fechas del Campeonato Mundial Sub-20 de Hockey sobre Hielo de la IIHF, División IV, son del 10 al 16 de enero de 2027, en Tiflis (Tbilisi), Georgia. El torneo corre a cargo de la Federación Internacional de Hockey sobre Hielo, que publica en iihf.com el calendario de partidos, los datos de la sede y la información sobre las entradas. Esa misma semana incluye el Año Nuevo Viejo georgiano, en la noche del 13 al 14 de enero, de modo que las veladas en Tiflis justifican el viaje tanto como el hockey.
@@ -28,7 +28,7 @@ En la pista se ve un hockey reñido y sin artificios. Muchas plantillas se forma
 
 ## Fechas, calendario y dónde encontrar las entradas
 
-El torneo abarca siete días, del 10 al 16 de enero de 2027. En iihf.com, la IIHF publica el calendario partido a partido, la lista de países participantes, la sede y los enlaces de venta de entradas, si los hay. Allí figuran los horarios y los emparejamientos, que no se reproducen en esta guía.
+El torneo abarca siete días, del 10 al 16 de enero de 2027. En iihf.com, la IIHF publica el calendario partido a partido, la lista de países participantes, la sede y los enlaces de venta de entradas, si los hay. Allí figuran los horarios y los emparejamientos.
 
 En los torneos de este nivel es habitual que se jueguen varios partidos al día. Quien sigue a una selección concreta suele verla jugar cada uno o dos días a lo largo de la semana. Quien solo quiere probar el ambiente suele elegir una única jornada y ver varios partidos seguidos.
 

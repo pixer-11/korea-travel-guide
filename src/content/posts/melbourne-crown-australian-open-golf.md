@@ -65,7 +65,7 @@ Golf Australia publishes ticket options, the host venue and gate information on 
 - parking, shuttle and public transport arrangements
 - the list of permitted and banned items
 
-Prices are posted there too. We do not quote them here, because they change between editions and ticket types.
+Prices are posted there too. Prices vary by edition and ticket type.
 
 ## The Sandbelt factor
 

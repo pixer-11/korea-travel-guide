@@ -35,7 +35,7 @@ The kitchen is run by Paolo Casagrande. He is best known as head chef of Lasarte
 
 That pedigree explains why this opening was so eagerly awaited. Keep the two places separate in your head, though. Lasarte is a tasting-menu temple. An osteria, by the name alone, promises something looser.
 
-This guide doesn't list the menu, so check the restaurant's official channels for what's actually being served before you build expectations around a dish.
+If you have a particular dish in mind, check the restaurant's official channels to see what's currently on the menu.
 
 ## Finding the room on the Paral·lel
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: baguio-panagbenga-festival-baguio-flower-festival
-srcHash: '6bf27876fe55'
+srcHash: '6a6cb97caa74'
 title: 碧瑶花节（Panagbenga Festival）：日期、门票与举办地点（碧瑶）
 description: 2027年碧瑶花节（Panagbenga Festival）的日程为2027年2月全月，举办地点为碧瑶市。游行队伍沿 Session Road 而下，一路走向伯纳姆公园（Burnham Park）。
 quickAnswer: 2027年碧瑶花节（Panagbenga Festival）的日程为2027年2月全月，举办地点为碧瑶市。游行队伍沿 Session Road 而下，终点是伯纳姆公园（Burnham Park）。在街边观看不花一分钱。往届需要购票的部分是伯纳姆公园游行终点处的看台座位。人潮最旺的是盛大街舞游行和花车游行所在的那个周末，往年大多在2月下旬。
@@ -41,7 +41,7 @@ Panagbenga 是坎卡纳伊语，意思是“花开时节”。1990年吕宋大�
 
 ## 门票与上山交通
 
-在游行沿线观看是免费的。往届需要购票的部分是伯纳姆公园终点处的看台座位，坐在那里可以完整欣赏每支队伍的编排表演。游行日程和看台售票方式均由碧瑶花节官方渠道和碧瑶市政府公布。本文不列出票价。
+在游行沿线观看是免费的。往届需要购票的部分是伯纳姆公园终点处的看台座位，坐在那里可以完整欣赏每支队伍的编排表演。游行日程和看台售票方式均由碧瑶花节官方渠道和碧瑶市政府公布。
 
 大多数游客从马尼拉乘大巴前来，Victory Liner、Genesis 和 Joy Bus 都有开往碧瑶的定期班次。私家车则先走 TPLEX 高速，再经马科斯公路或肯农路上山。花节周末山路车流量很大，旅客往往搭乘夜班车，以便赶在封路前抵达市中心。
 

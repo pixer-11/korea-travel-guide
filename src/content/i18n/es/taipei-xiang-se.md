@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-xiang-se
-srcHash: '66a1e0b19344'
+srcHash: '87f42313136d'
 title: 'Xiang Se: guía de viaje de Taipéi'
 description: Xiang Se es un restaurante de cocina contemporánea situado en una calle tranquila del distrito de Zhongzheng, en Taipéi.
 quickAnswer: Xiang Se es un restaurante de cocina contemporánea situado en una calle tranquila del distrito de Zhongzheng, en Taipéi. Al frente está el chef Steve Chiu, que antes trabajó en Alinea (Chicago) y en Attica (Melbourne). Su propuesta aplica la técnica europea a ingredientes taiwaneses y hakka, y forma parte de la programación de la Semana de los Restaurantes de Taipéi 2026. Conviene reservar con antelación y comprobar el horario vigente antes de ir, porque un local de autor de este tamaño puede modificar su calendario en función del servicio.
@@ -51,7 +51,7 @@ Si su visita coincide con las fechas del evento, reserve antes de lo que crea ne
 Xiang Se es un restaurante pequeño dirigido por su chef, no un comedor con alta rotación de mesas. Plantee la visita como lo haría con cualquier reserva de menú degustación en otra parte del mundo.
 
 - Reserve antes de llegar, a ser posible en cuanto tenga cerradas las fechas del viaje
-- Confirme directamente con el restaurante los días de apertura y los horarios de servicio antes de cerrar sus planes, ya que el material disponible para esta guía no incluía el horario exacto
+- Confirme directamente con el restaurante los días de apertura y los horarios de servicio antes de cerrar sus planes
 - Al reservar, pregunte por el formato del menú degustación o por la distribución de las mesas, sobre todo si su visita coincide con la Semana de los Restaurantes
 - Si se aloja en un hotel fuera de Zhongzheng, deje margen para el taxi: la calle es tan tranquila que después de cenar no resulta fácil encontrar uno al paso
 

@@ -62,7 +62,7 @@ The museum's name means "Images of the Jungle." That jungle is the Selva Paranae
 
 Not many people come here. The museum has collected only a modest number of reviews, though they rate it highly, so you are unlikely to share it with a tour group. That makes it a useful counterweight to Iguazú National Park, where the walkways to the Garganta del Diablo fill up by mid-morning.
 
-This guide doesn't detail the collection, so check what is currently on show before you go. Then come with time to look properly.
+Check what is currently on show before you go. Then come with time to look properly.
 
 ## Fitting it into an Iguazú itinerary
 

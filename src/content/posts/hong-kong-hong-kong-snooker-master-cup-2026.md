@@ -47,7 +47,7 @@ draft: false
 
 The calendar is long. Play opens on Sunday, November 8, 2026 and closes on Saturday, December 12, 2026. That gives you roughly five weeks in which to catch a session, not a single weekend you have to plan a trip around.
 
-The Billiard Sports Council of Hong Kong China organises the event. It is the city's governing body for snooker and billiards, so the council handles the draw, the schedule and spectator entry. This guide leaves out specific session times and player names.
+The Billiard Sports Council of Hong Kong China organises the event. It is the city's governing body for snooker and billiards, so the council handles the draw, the schedule and spectator entry.
 
 ## Finding the Mongkok General Snooker Club
 

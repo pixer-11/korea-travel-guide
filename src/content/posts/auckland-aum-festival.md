@@ -60,7 +60,7 @@ The timing also suits the calendar. Both 1 and 2 January are public holidays in 
 
 The organiser publishes ticket links, the programme and entry conditions on AUM's official site. That is the one source for ticket types, what each pass covers and any rules about what can come through the gate.
 
-No line-up or set times appear here, and no prices. Anything you see quoted elsewhere is second-hand. Most attendees buy through the link on the official site rather than through resellers, which is the usual way to avoid an invalid ticket at the gate.
+Treat any line-up, set times or prices on unofficial pages as second-hand. Most attendees buy through the link on the official site rather than through resellers, which is the usual way to avoid an invalid ticket at the gate.
 
 ## Leighton's Farm and the drive out to South Head
 

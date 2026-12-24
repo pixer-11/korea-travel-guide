@@ -111,6 +111,6 @@ The food arrives in waves rather than courses. Expect khachapuri (cheese-filled 
 
 ## Where the details live
 
-Swallow Don't Spit Wine publishes the itinerary, what each departure includes, and ticket purchase on its trip page at swallowdontspitwine.com. Pricing is shown there; it is not reproduced here.
+Swallow Don't Spit Wine publishes the itinerary, what each departure includes, and ticket purchase on its trip page at swallowdontspitwine.com. The trip page also lists prices.
 
 Guests on hosted ski trips usually bring their own boots and outerwear and rent skis locally. Most also fly into Tbilisi with a day of slack, since February weather on the Georgian Military Highway does not always follow a timetable.

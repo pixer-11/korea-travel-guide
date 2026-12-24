@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: petaling-jaya-wave-to-earth-the-pieces-tour
-srcHash: 'e25b48a975cd'
+srcHash: '9ab68684628a'
 title: 'wave to earth - the pieces tour: fechas, entradas y recinto (Petaling Jaya)'
 description: El trío surcoreano de rock independiente wave to earth vuelve a Malasia con the pieces tour, que pasa por el Idea Live Arena de Petaling Jaya el 22 de noviembre de 2026.
-quickAnswer: El trío surcoreano de rock independiente wave to earth vuelve a Malasia con the pieces tour, que pasa por el Idea Live Arena de Petaling Jaya el 22 de noviembre de 2026. El promotor de la gira es quien fija las entradas, las categorías de localidades y la hora de apertura de puertas. En esta página no figuran precios ni horarios de actuación. La mayoría del público llega en Grab o en los trenes del valle del Klang y tiene en cuenta las lluvias que suelen caer por la tarde y la noche a finales de noviembre.
+quickAnswer: El trío surcoreano de rock independiente wave to earth vuelve a Malasia con the pieces tour, que pasa por el Idea Live Arena de Petaling Jaya el 22 de noviembre de 2026. El promotor de la gira es quien fija las entradas, las categorías de localidades y la hora de apertura de puertas. La mayoría del público llega en Grab o en los trenes del valle del Klang y tiene en cuenta las lluvias que suelen caer por la tarde y la noche a finales de noviembre.
 faq:
   - q: ¿Cuándo y dónde actúa wave to earth en Malasia dentro de the pieces tour?
     a: La gira wave to earth – the pieces tour pasa por el Idea Live Arena de Petaling Jaya, en el estado de Selangor, el 22 de noviembre de 2026.
@@ -39,7 +39,7 @@ Aquí no aparecen teloneros, repertorio ni horarios. La apertura de puertas y el
 
 ## Entradas y localidades
 
-Los precios y las categorías los fija el promotor, no esta página, y por eso no publicamos ninguna cifra. Cualquier importe que circule de segunda mano procede del vendedor oficial o es pura especulación.
+El promotor fija los precios y las categorías. Cualquier importe que circule de segunda mano procede del vendedor oficial o es pura especulación.
 
 La reventa es el riesgo habitual en los conciertos de indie coreano con el aforo agotado en el valle del Klang. A veces, quienes compraron a revendedores no oficiales descubren en la puerta que el código QR de su entrada electrónica ya se había escaneado. La mayoría de los asiduos solo se fía de la plataforma oficial y, si existen, de sus propias herramientas de transferencia.
 

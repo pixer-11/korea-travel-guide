@@ -25,7 +25,7 @@ gallery: []
 tags:
   - dubai
   - event
-quickAnswer: The Dubai Marathon 2027 takes place on Sunday, January 17, 2027, with the start on Umm Suqeim Road in Dubai. It is the race's 26th edition and carries World Athletics Gold Label status. Registration and ticket links sit on the official race site; no entry fee is given here.
+quickAnswer: The Dubai Marathon 2027 takes place on Sunday, January 17, 2027, with the start on Umm Suqeim Road in Dubai. It is the race's 26th edition and carries World Athletics Gold Label status. Registration and ticket links are on the official race site.
 faq:
   - q: When is the Dubai Marathon 2027?
     a: Sunday, January 17, 2027. It is the 26th edition of the race.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta
-srcHash: 'd7544719c14d'
+srcHash: '7a00c6c59d2c'
 title: 'Gira mundial de TXT 2027 ''STEAL THE WIND'' en Yakarta: fecha, entradas y recinto (Yakarta)'
 description: La gira mundial de TXT 2027 'STEAL THE WIND' tiene una sola fecha en Yakarta, el sábado 20 de marzo de 2027, en el Beach City International Stadium (BCIS) de Ancol, en Yakarta Norte.
 quickAnswer: 'La gira mundial de TXT 2027 ''STEAL THE WIND'' tiene una sola fecha en Yakarta: el sábado 20 de marzo de 2027, en el Beach City International Stadium (BCIS), situado en Ancol, en Yakarta Norte. El promotor es iME Indonesia, cuyos canales oficiales publican los enlaces de venta de entradas y el plano de asientos de esta fecha. La mayoría de los seguidores llega a Ancol en Grab o Gojek, o bien en el Corredor 5 de TransJakarta, que termina allí.'
@@ -33,7 +33,7 @@ Los datos básicos de este concierto caben en una ficha breve.
 - **Promotor:** iME Indonesia
 - **Artista:** TXT (Tomorrow X Together)
 
-Al ser iME Indonesia el promotor, sus canales oficiales son los que reúnen los enlaces de venta de entradas, el plano de asientos y las normas de acceso de este concierto. Esta guía no recoge la hora de apertura de puertas, el repertorio ni los precios: esa información corresponde a los anuncios del promotor. Por otra parte, la reventa ajena a esos canales es donde los seguidores de Yakarta sufren con más frecuencia engaños.
+Al ser iME Indonesia el promotor, sus canales oficiales son los que reúnen los enlaces de venta de entradas, el plano de asientos y las normas de acceso de este concierto. El promotor anuncia la hora de apertura de puertas, el repertorio y los precios. Por otra parte, la reventa ajena a esos canales es donde los seguidores de Yakarta sufren con más frecuencia engaños.
 
 ## El BCIS por dentro
 

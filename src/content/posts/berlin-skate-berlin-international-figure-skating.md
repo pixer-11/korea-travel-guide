@@ -26,7 +26,7 @@ faq:
   - q: When is Skate Berlin International 2027?
     a: It runs from February 9 to 13, 2027, in Berlin, Germany, as part of the 2026–27 figure skating season calendar.
   - q: Which rink hosts Skate Berlin?
-    a: This guide gives the city but not the rink. The organiser's official channels list the venue along with the schedule and ticket links. Berlin's public transport reaches all of the city's ice venues.
+    a: The organiser's official channels list the venue along with the schedule and ticket links. Berlin's public transport reaches all of the city's ice venues.
   - q: How long should I spend at the competition?
     a: Most spectators choose a few sessions rather than all five days, often the free skates and free dances, where the final placings are decided. A single session can run for several hours once you add warm-ups and resurfacing breaks.
   - q: What should I wear to watch figure skating in Berlin in February?
@@ -54,7 +54,7 @@ Scores appear on the arena display. They are split into a technical score for ju
 
 ## Where it happens and how tickets work
 
-This guide covers the city and the dates but not the specific rink. The organiser's official channels are where the venue, the session-by-session schedule and ticket links live. That is also where any detail about day passes or single sessions sits.
+The organiser's official channels are where the venue, the session-by-session schedule and ticket links live. That is also where any detail about day passes or single sessions sits.
 
 Berlin has several established ice venues, spread across districts from Wedding to Hohenschönhausen. Whichever one hosts, the city's public transport network covers it, so a car is rarely needed.
 

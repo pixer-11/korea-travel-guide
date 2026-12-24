@@ -38,7 +38,7 @@ faq:
   - q: How do I get to Dallas Pizza?
     a: Take Seoul Subway Line 2 to Mullae Station, then walk into the Mullae-dong workshop district. The pizzeria sits down a narrow alley next to an active metal workshop, so use Naver Map or Kakao Map for the final approach rather than relying on street signage.
   - q: What should I expect to pay?
-    a: Exact prices aren't published or stable enough to quote reliably. Confirm current menu and pricing through the restaurant's booking page or by contacting them directly before your visit.
+    a: Prices can change. Confirm current menu and pricing through the restaurant's booking page or by contacting them directly before your visit.
   - q: What else is worth doing nearby?
     a: Combine your meal with a walk through Mullae Art Village, the surrounding cluster of artist studios, murals, and galleries built into former metalworking spaces. It's the neighborhood context that makes Dallas Pizza's setting make sense.
   - q: What's the best time to visit?

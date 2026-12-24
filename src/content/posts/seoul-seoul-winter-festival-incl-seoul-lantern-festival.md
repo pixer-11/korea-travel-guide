@@ -36,7 +36,7 @@ faq:
   - q: Where is the Seoul Lantern Festival and which subway station is closest?
     a: The lanterns line Cheonggyecheon Stream, beginning at Cheonggye Plaza by the Spring sculpture. Gwanghwamun Station (Line 5) is the closest to the stream's western start, and Jonggak Station (Line 1) is close by as well.
   - q: Where are tickets and reservations published?
-    a: The organiser publishes ticketing and reservation details for the ice rink, the Hangang programmes and the other events on english.seoul.go.kr. That site is the place to find current prices; no figures are given here.
+    a: The organiser publishes ticketing and reservation details for the ice rink, the Hangang programmes and the other events on english.seoul.go.kr. The site also lists current prices.
   - q: How much time does the festival take?
     a: 'Most visitors spend two to three hours covering the central sites on foot: Gwanghwamun, the lantern walk, Bosingak and Seoul Plaza. DDP and Ttukseom Hangang Park are separate subway trips.'
   - q: What happens at Bosingak on New Year's Eve?

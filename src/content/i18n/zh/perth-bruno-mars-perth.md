@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: perth-bruno-mars-perth
-srcHash: 'a8cac7bd3058'
+srcHash: '18b60d0af1ac'
 title: 布鲁诺·马尔斯珀斯演唱会：日期、门票与场馆（珀斯）
 description: 布鲁诺·马尔斯（Bruno Mars）「浪漫巡演」（The Romantic Tour）珀斯站在Optus体育场（Optus Stadium）连演两晚，日程为2027年2月13日（周六）和14日（周日），嘉宾为Tyla和以DJ Pee .Wee身份登台的安德森·帕克（Anderson .Paak）。
 quickAnswer: 布鲁诺·马尔斯（Bruno Mars）「浪漫巡演」（The Romantic Tour）珀斯站在Optus体育场（Optus Stadium）连演两晚，日程为2027年2月13日（周六）和14日（周日），暖场嘉宾为Tyla和以DJ Pee .Wee身份登台的安德森·帕克（Anderson .Paak）。门票及官方活动信息均发布在ticketmaster.com.au。大多数歌迷乘火车到珀斯体育场站（Perth Stadium Station），或从东珀斯步行经马塔加鲁普桥（Matagarup Bridge）前往。
@@ -35,7 +35,7 @@ faq:
 - 《Locked Out of Heaven》
 - 《Just the Way You Are》
 
-本文不涉及各环节的开演时间和出场顺序，相关信息以Ticketmaster活动页面为准。
+各环节的开演时间和出场顺序以Ticketmaster活动页面为准。
 
 ## 如何前往Optus体育场
 

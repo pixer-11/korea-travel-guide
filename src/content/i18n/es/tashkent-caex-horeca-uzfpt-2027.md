@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-caex-horeca-uzfpt-2027
-srcHash: 'fa4990eeb42f'
+srcHash: '3e03fb33b942'
 title: 'CAEx Horeca & UzFPT 2027: fechas, entradas y sede (Taskent)'
 description: CAEx Horeca & UzFPT 2027 es la 3.ª Exposición Internacional Especializada de Productos Alimentarios, Envasado, Tecnologías de Procesamiento e Industria HoReCa. Su sede es el CAEx Exhibition Center de Taskent, y las fechas de esta edición son del 4 al 6 de febrero de 2027.
 quickAnswer: CAEx Horeca & UzFPT 2027 es la 3.ª Exposición Internacional Especializada de Productos Alimentarios, Envasado, Tecnologías de Procesamiento e Industria HoReCa. Su sede es el CAEx Exhibition Center de Taskent, y las fechas de esta edición son del 4 al 6 de febrero de 2027. Se trata de una feria profesional dirigida a productores de alimentos, a proveedores de envasado y procesamiento y a compradores de hoteles, restaurantes y cafeterías. El organizador publica en sus canales oficiales el registro de visitantes, la información para expositores y los horarios de apertura.
@@ -41,7 +41,7 @@ La mayoría de los visitantes internacionales llega en avión al aeropuerto inte
 
 ## Entradas, registro y horarios
 
-En las ferias profesionales de Taskent no suelen venderse entradas al público general, sino que los visitantes se registran y reciben una acreditación. El organizador publica en sus canales oficiales el registro de visitantes, el listado de expositores y el horario de apertura de cada jornada. Esta guía no recoge los precios ni los horarios de esta edición.
+En las ferias profesionales de Taskent no suelen venderse entradas al público general, sino que los visitantes se registran y reciben una acreditación. El organizador publica en sus canales oficiales el registro de visitantes, el listado de expositores y el horario de apertura de cada jornada.
 
 Para los profesionales, la primera mañana suele concentrar la inauguración oficial y la ronda de reuniones más intensa. El último día, en cambio, hay menos movimiento en los pasillos, y muchos expositores lo aprovechan para cerrar acuerdos y desmontar.
 

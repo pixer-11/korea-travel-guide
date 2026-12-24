@@ -33,7 +33,7 @@ faq:
   - q: Where is the venue?
     a: All three days are at The Corner Bank in Toronto, a cue sports venue where spectators sit close to the tables.
   - q: Where is ticket and entry information published?
-    a: The organiser, the World Professional Billiards and Snooker Association, publishes ticket and entry information on wpbsa.com. No price is listed in this guide.
+    a: The organiser, the World Professional Billiards and Snooker Association, publishes ticket and entry information on wpbsa.com.
   - q: What should spectators know about etiquette?
     a: Phones stay silent and flash stays off. Spectators keep still and quiet while a player is on a shot and move between tables only after the shot is played. Applause follows good pots and won frames, never an opponent's miss.
   - q: How do visitors get around Toronto during the event?

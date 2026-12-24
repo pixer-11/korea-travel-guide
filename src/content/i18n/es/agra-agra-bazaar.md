@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: agra-agra-bazaar
-srcHash: 'd5c8552d2032'
+srcHash: '4ee8c5b0f681'
 title: 'AGRA BAZAAR: Guía de viaje'
 description: AGRA BAZAAR es un pequeño mercado ubicado en 8/63 Sewala Jat, Dhawlikar, en Rakabganj, Agra, abierto de 10:00 a 20:30 todos los días salvo los sábados, cuando permanece cerrado.
 quickAnswer: AGRA BAZAAR es un pequeño mercado ubicado en 8/63 Sewala Jat, Dhawlikar, en Rakabganj, Agra, abierto de 10:00 a 20:30 todos los días salvo los sábados, cuando permanece cerrado. Encaja bien como una parada corta en una tarde que no sea sábado, entre las visitas al Taj Mahal y al Fuerte de Agra. Conviene llegar por cuenta propia con la dirección completa, sin depender de la recomendación de un conductor.
@@ -30,7 +30,7 @@ Pocos viajeros lo han reseñado y no aparece en el circuito habitual de souvenir
 
 Google clasifica AGRA BAZAAR como un mercado. Más allá de la dirección, el horario y una valoración decente, la información pública es escasa. No se especifica qué se vende, cuál es el tamaño del local ni cómo está distribuido.
 
-Por eso esta guía no va a aventurar suposiciones sobre el surtido, las especialidades o los precios. Si se busca algo concreto —un textil, un regalo, un artículo de uso diario—, lo mejor es contactar con el lugar o preguntar a algún local antes de cruzar la ciudad para llegar hasta allí.
+Si se busca algo concreto —un textil, un regalo, un artículo de uso diario—, lo mejor es contactar con el lugar o preguntar a algún local antes de cruzar la ciudad para llegar hasta allí.
 
 Con lo que sí se puede contar es con la cultura general de compras en Agra:
 

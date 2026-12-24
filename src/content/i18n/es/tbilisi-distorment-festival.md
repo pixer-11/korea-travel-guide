@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-distorment-festival
-srcHash: '634ecab2c912'
+srcHash: '923e11e39303'
 title: 'Distorment Festival: fechas, entradas y recinto (Tbilisi)'
 description: Distorment Festival es un festival de música de tres días en Tbilisi. Las fechas de su edición Vol.2 son del 12 al 14 de febrero de 2027, en Junkyard.
 quickAnswer: Distorment Festival es un festival de música de tres días en Tbilisi. Las fechas de su edición Vol.2 son del 12 al 14 de febrero de 2027, en Junkyard. Las entradas y el horario se publican en biletebi.ge, la principal plataforma de venta de entradas para conciertos de Georgia. La mayoría de los visitantes se aloja en el centro de Tbilisi o en sus alrededores, y para ir al recinto y volver de él suele pedir un taxi por aplicación.
@@ -32,11 +32,11 @@ Al ocupar un fin de semana completo, el festival deja libres los días además d
 
 Las entradas y el horario se publican en la sección de conciertos de la versión en inglés de biletebi.ge. Biletebi es la plataforma a la que recurren los georgianos para la mayoría de los conciertos y espectáculos en directo, y admite tarjetas bancarias internacionales.
 
-Precios y horarios figuran en esa ficha, por lo que no se repiten aquí. Los asistentes suelen llevar la entrada electrónica en el móvil y guardar además una captura de pantalla, porque dentro de un recinto abarrotado los datos móviles pueden fallar.
+Los precios y horarios figuran en esa ficha. Los asistentes suelen llevar la entrada electrónica en el móvil y guardar además una captura de pantalla, porque dentro de un recinto abarrotado los datos móviles pueden fallar.
 
 ## Junkyard, el recinto
 
-Junkyard acoge el festival las tres noches. La dirección exacta y la información sobre el acceso aparecen junto a la ficha del evento en biletebi.ge. Esa ficha es la fuente más fiable, ya que aquí no se describen ni la distribución del local ni la organización de las entradas.
+Junkyard acoge el festival las tres noches. La dirección exacta y la información sobre el acceso aparecen junto a la ficha del evento en biletebi.ge. Esa ficha es la fuente más fiable.
 
 Como la mayoría de las salas de la ciudad, se encuentra dentro del compacto núcleo urbano de Tbilisi y no en pleno campo. En febrero, eso es importante. Nadie acampa, no hay barro, y entre actuación y actuación el hotel queda a un trayecto en taxi, sin necesidad de autobuses lanzadera.
 

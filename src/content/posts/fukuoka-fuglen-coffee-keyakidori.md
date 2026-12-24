@@ -17,7 +17,7 @@ faq:
   - q: What are the opening hours?
     a: Because this branch only opened in May 2026, hours aren't reliably documented yet. Check Fuglen's official website or social channels shortly before you visit.
   - q: Do I need a reservation?
-    a: It's not confirmed either way for this new location; for a small specialty café that turns into a bar at night, calling ahead for evening visits is a sensible precaution.
+    a: For a small specialty café that turns into a bar at night, it's worth calling ahead to ask whether you need a reservation for an evening visit.
   - q: What else is nearby?
     a: Keyakidori Avenue itself, with its boutiques and cafés under a canopy of zelkova trees, is the main draw within walking distance, along with the broader Tenjin and Yakuin districts.
 aiGenerated: true

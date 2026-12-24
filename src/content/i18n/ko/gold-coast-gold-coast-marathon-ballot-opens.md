@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: gold-coast-gold-coast-marathon-ballot-opens
-srcHash: 'e106d87e2dfa'
+srcHash: '552fe6f49fe4'
 title: '골드코스트 마라톤 추첨 접수 개시: 일정·참가권·장소 안내 (골드코스트)'
 description: '골드코스트 마라톤 추첨 접수 개시: 이 대회의 참가권에 해당하는 2027년 대회 무료 추첨 접수 기간은 2026년 12월 8일부터 2027년 1월 8일까지이며, 대회 주말 일정은 2027년 7월 3~4일입니다.'
 quickAnswer: '골드코스트 마라톤 추첨 접수 개시: 이 대회의 참가권에 해당하는 2027년 대회 무료 추첨 접수 기간은 2026년 12월 8일부터 2027년 1월 8일까지이며, 대회 주말 일정은 2027년 7월 3~4일입니다. 출발점과 결승점은 골드코스트 사우스포트(Southport)의 브로드워터 파크랜즈(Broadwater Parklands)입니다. 추첨 관련 세부 내용은 이벤츠 매니지먼트 퀸즐랜드(Events Management Queensland)가 goldcoastmarathon.com.au/enter/에 공개합니다.'
@@ -26,7 +26,7 @@ faq:
 
 대회 주말 일정은 2027년 7월 3\~4일입니다. 주최는 이벤츠 매니지먼트 퀸즐랜드가 맡고 있습니다. 공식 사이트인 goldcoastmarathon.com.au에는 대회 정보와 함께 참가 신청 페이지(goldcoastmarathon.com.au/enter/)가 마련되어 있습니다.
 
-종목별 참가비도 같은 사이트에 나와 있습니다. 해마다 금액이 달라지기 때문에 이 글에서는 따로 적지 않습니다.
+종목별 참가비도 같은 사이트에 나와 있습니다. 참가비는 해마다 달라집니다.
 
 ## 사우스포트의 브로드워터 파크랜즈
 

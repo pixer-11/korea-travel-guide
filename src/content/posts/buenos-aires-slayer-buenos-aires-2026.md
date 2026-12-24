@@ -29,7 +29,7 @@ gallery:
 tags:
   - buenos aires
   - event
-quickAnswer: Slayer Buenos Aires 2026 takes place on Monday, December 14, 2026, at Movistar Arena in Villa Crespo, Buenos Aires. The indoor arena is a walk from Subte Line B's Dorrego and Malabia stations. Tickets and door times are listed on the venue's event page, and this guide names no support acts.
+quickAnswer: Slayer Buenos Aires 2026 takes place on Monday, December 14, 2026, at Movistar Arena in Villa Crespo, Buenos Aires. The indoor arena is a walk from Subte Line B's Dorrego and Malabia stations. The venue's event page listed ticket information and door times.
 faq:
   - q: When and where does Slayer play in Buenos Aires in 2026?
     a: Slayer plays Movistar Arena in Villa Crespo, Buenos Aires, on Monday, December 14, 2026.

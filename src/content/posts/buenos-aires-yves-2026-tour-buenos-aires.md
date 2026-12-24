@@ -50,7 +50,7 @@ The show is at C Art Media, a concert hall on Avenida Corrientes in Chacarita, n
 
 ## Dates, tickets and the venue
 
-This guide gives the year, 2026, and not the exact night. The tour promoter and C Art Media's own channels hold the date, door time and ticket links. Argentine concert tickets are usually sold online in pesos through one ticketing platform per show. The venue's box office is the other route.
+The tour promoter and C Art Media's own channels hold the date, door time and ticket links. Argentine concert tickets are usually sold online in pesos through one ticketing platform per show. The venue's box office is the other route.
 
 What fans usually carry on the night:
 

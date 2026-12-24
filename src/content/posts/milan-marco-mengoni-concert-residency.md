@@ -63,7 +63,7 @@ Teatro Principe stands on Viale Bligny, a broad avenue in the south of central M
 - **Trams and buses:** ATM, Milan's public transport company, runs surface lines along the avenues around the theatre. Its official app shows routes and sells tickets.
 - **Taxis:** After the encore the queues form at ranks near the main piazzas. Many fans walk to the metro instead.
 
-This guide doesn't list start times for these shows. Times are printed on each ticket.
+The start time is printed on each ticket.
 
 ## Theatre night, Milan style
 

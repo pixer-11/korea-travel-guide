@@ -57,7 +57,7 @@ Here are the basics.
 - **Venue:** Fieramilano Rho-Pero, in Rho, on the northwest edge of Milan.
 - **Tickets and hours:** the fair's official site publishes ticket details and daily opening times.
 
-This guide gives no prices or hours. Exhibitor lists and hall maps also live on the official site. Daily times at big Italian fairs often differ between weekdays and weekends.
+Exhibitor lists and hall maps are on the official site. Daily times at big Italian fairs often differ between weekdays and weekends.
 
 ## Riding the red line to Rho Fieramilano
 

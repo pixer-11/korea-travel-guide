@@ -46,7 +46,7 @@ heroImage:
 
 ## A tribute show built on the choruses
 
-The night belongs to the songs. K-Pop Forever! is a touring tribute production: its performers recreate hits made famous by top K-pop groups rather than appearing as those groups. Expect synchronised choreography and the hooks a crowd can shout back. The touring company publishes its own cast and setlist; neither appears on this page.
+The night belongs to the songs. K-Pop Forever! is a touring tribute production: its performers recreate hits made famous by top K-pop groups rather than appearing as those groups. Expect synchronised choreography and the hooks a crowd can shout back. The touring company publishes its own cast and setlist.
 
 The Lille date is Tuesday, December 22, 2026, and the venue is the Zénith de Lille. Indigo Productions is the organiser. Its site holds the ticket links and the show's start time.
 

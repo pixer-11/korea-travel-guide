@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pasay-get-get-aw-the-sexbomb-concert-rawnd
-srcHash: '8c0597fe0220'
+srcHash: '65f6e893a06b'
 title: 'Get, Get, Aw!: The SexBomb Concert (rAWnd): fechas, entradas y recinto (Pasay)'
 description: 'Get, Get, Aw!: The SexBomb Concert (rAWnd) es la gira del reencuentro de las SexBomb Girls. En Pasay, sus funciones tienen lugar en el SM Mall of Asia Arena, adonde se trasladó una ronda anterior después de agotar las entradas.'
 quickAnswer: 'Get, Get, Aw!: The SexBomb Concert (rAWnd) es la gira del reencuentro de las SexBomb Girls. En Pasay, sus funciones tienen lugar en el SM Mall of Asia Arena, adonde se trasladó una ronda anterior después de agotar las entradas. La gira continúa con funciones adicionales a lo largo de 2026. Tanto las fechas como los enlaces de venta de cada ronda proceden del organizador y de la empresa de venta de entradas asociada al recinto.'
@@ -28,7 +28,7 @@ Sobre ese recuerdo se construye *Get, Get, Aw!: The SexBomb Concert*, la gira de
 
 En lugar de concentrarse en una fecha fija, la gira se organiza en una serie de rondas. Las funciones adicionales continúan durante 2026. Cada ronda tiene sus propias fechas, su propio plano de asientos y su propio enlace de venta.
 
-Toda esa información procede del organizador del concierto y de la empresa de venta de entradas asociada al recinto. Esta guía no incluye precios ni categorías de localidades. En la página de venta de cada ronda figuran el plano de asientos y el precio vigente de cada sección.
+Toda esa información procede del organizador del concierto y de la empresa de venta de entradas asociada al recinto. En la página de venta de cada ronda figuran el plano de asientos y el precio vigente de cada sección.
 
 ## El SM Mall of Asia Arena, junto a la bahía
 

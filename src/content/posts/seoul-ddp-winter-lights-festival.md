@@ -54,7 +54,7 @@ Projections and illuminations run across the curves, so images stretch and fold 
 
 - **Dates:** December 17–31, 2026, ending on New Year's Eve.
 - **Venue:** Dongdaemun Design Plaza, 281 Eulji-ro, Jung-gu, Seoul.
-- **Tickets and show times:** these come from the festival organiser. Nothing here confirms whether watching the facade needs a ticket, so no price or programme is given in this guide.
+- **Tickets and show times:** these come from the festival organiser.
 
 The building is open on every side, with plazas and walkways going around it. The surrounding Dongdaemun History & Culture Park adds paths and excavated foundations of the old city wall. People spread out across this space instead of packing into a single viewing area.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chongqing-chongqing-marathon
-srcHash: '0c3529a96375'
+srcHash: 'c709cadac063'
 title: 'Maratón de Chongqing: fechas, inscripciones y recorrido (Chongqing)'
 description: La fecha del Maratón de Chongqing 2027 es el domingo 10 de enero de 2027, y el reglamento oficial de competición fija la salida a las 8:00 am.
 quickAnswer: La fecha del Maratón de Chongqing 2027 es el domingo 10 de enero de 2027, y el reglamento oficial de competición fija la salida a las 8:00 am. El recorrido transcurre por las avenidas Nanbin (Nanbin Road) y Babin (Babin Road), en el distrito de Nan'an. Tanto la salida como la meta están en el parque Haitang Yanyu (Haitang Misty Rain Park), a orillas del Yangtsé, en su margen sur. Lo que se adquiere son dorsales de corredor, no entradas para el público. Ver la carrera desde la ribera es gratis.
@@ -34,7 +34,7 @@ El parque Haitang Yanyu es un parque ajardinado que se extiende junto a la aveni
 
 ## Inscripciones, dorsales y dónde encontrar la información
 
-En un maratón, la «entrada» es la inscripción como corredor. El reglamento oficial de competición de 2027 recoge la fecha, la hora de salida y las calles del recorrido. Las distancias, las categorías, los requisitos de participación y las cuotas dependen del proceso de inscripción del organizador, por lo que esta guía no indica ningún precio.
+En un maratón, la «entrada» es la inscripción como corredor. El reglamento oficial de competición de 2027 recoge la fecha, la hora de salida y las calles del recorrido. Las distancias, las categorías, los requisitos de participación y las cuotas dependen del proceso de inscripción del organizador.
 
 En las grandes carreras de ruta de China, la inscripción suele hacerse por internet. Cuando la demanda supera las plazas disponibles, estas se adjudican a menudo por sorteo. Los dorsales y los chips de cronometraje se recogen normalmente en una feria del corredor durante los días previos a la salida. Allí, a los participantes extranjeros se les suele pedir el pasaporte para comprobar su identidad.
 

@@ -15,7 +15,7 @@ faq:
   - q: Is Mia Mia Kuramae a café or a bar?
     a: Both. It works as a café by day, known for its latte art, and becomes a bar in the evening. It opened recently, so check its official channels for the current changeover time.
   - q: Do I need a reservation?
-    a: This guide doesn't list a booking policy. Because it's a new and popular spot, check its official social accounts before you visit, especially for the evening bar.
+    a: Because it's a new and popular spot, check its official social accounts before you visit to see whether you need a reservation, especially for the evening bar.
   - q: How long should I spend there?
     a: Allow 30 to 45 minutes for a drink. Add the Kuramae craft shops and a river walk to Asakusa and it becomes an easy half-day.
   - q: What else is near Mia Mia Kuramae?
@@ -56,7 +56,7 @@ The two lines have separate entrances a short walk apart, so check which exit yo
 
 Choose your visit by mood. Come in daylight if the latte art is the point. It's the café's best-known draw, and you'll get good light for photos. One drink and a sit-down takes 30 to 45 minutes. Add the neighbourhood and you've got a comfortable half-day.
 
-Come after dark and it works as an easy first stop for the evening, before dinner or a riverside walk. This guide doesn't list the menu or what's poured at the bar. What matters is the switch from daytime café to bar. Confirm when that changeover happens, since new venues often adjust their hours in the first months.
+Come after dark and it works as an easy first stop for the evening, before dinner or a riverside walk. What matters is the switch from daytime café to bar. Confirm when that changeover happens, since new venues often adjust their hours in the first months.
 
 ## Manners for a neighbourhood café
 

@@ -70,7 +70,7 @@ A few things to plan for:
 - **Dietary needs:** ask staff for allergen information before you order. Chains like this one usually have it ready.
 - **Drinks:** shakes and a bar list sit alongside the food. Check the current menu in the restaurant or on the official website.
 
-Prices aren't printed here because they change. The menu online and at the table has the current ones.
+Prices can change. The online menu and the menu at your table show current prices.
 
 ## Getting to 52 Low Petergate
 

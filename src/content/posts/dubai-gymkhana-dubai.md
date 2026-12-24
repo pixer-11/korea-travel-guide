@@ -43,7 +43,7 @@ Expect a room that feels closer to a jewellery case than a dining hall. The inte
 
 The service is the other half of the draw. Staff run the room the way an old club steward would: attentive, formal and confident with the menu. The format is a sit-down, table-service evening, so plan for a long meal rather than a single course.
 
-What we can't give you is a dish list. The Dubai menu is new, and we won't guess at it. Read the current menu on the restaurant's official channels before booking, especially if you have dietary needs.
+The Dubai menu is new. Read the current menu on the restaurant's official channels before booking, especially if you have dietary needs.
 
 ## Getting a table at Gymkhana
 

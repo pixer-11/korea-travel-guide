@@ -51,7 +51,7 @@ The concert runs over two nights: January 16 and 17, 2027. BIGBANG debuted under
 
 Indonesian fans have followed the group for nearly two decades. For many people in the stands, this is a reunion show as much as a concert. Expect whole sections to sing the Korean lyrics back, phonetically or word-perfect.
 
-The local promoter and its ticketing partner publish the tickets, seat plans and entry rules. The setlist and show times appear there too, so this guide leaves them out.
+The local promoter and its ticketing partner publish the tickets, seat plans and entry rules. The setlist and show times appear there too.
 
 ## Inside Jakarta International Stadium
 

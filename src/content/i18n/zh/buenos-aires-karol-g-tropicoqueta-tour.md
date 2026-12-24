@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: buenos-aires-karol-g-tropicoqueta-tour
-srcHash: '6aaf24c2e8a9'
+srcHash: 'd46b520aff98'
 title: Karol G Tropicoqueta巡演布宜诺斯艾利斯站：日期、门票与场馆
 description: Karol G Tropicoqueta巡演布宜诺斯艾利斯站的日期为2027年2月5日，场馆是位于努涅斯区（Núñez）的河床队主场纪念碑球场（Estadio Monumental）。
 quickAnswer: Karol G Tropicoqueta巡演布宜诺斯艾利斯站的日期为2027年2月5日，场馆是位于努涅斯区（Núñez）的河床队主场纪念碑球场（Estadio Monumental）。门票通过主办方官方渠道发售。阿根廷的体育场演出一般分为两类票区：草坪上的站席叫campo，看台上的座席叫platea。前往球场最方便的方式，是乘米特雷线（Mitre）火车到Lisandro de la Torre站，或乘地铁D线到终点站Congreso de Tucumán，再步行前往。
@@ -28,9 +28,9 @@ faq:
 
 基本信息并不复杂。布宜诺斯艾利斯站的日期为2027年2月5日（星期五），场馆是纪念碑球场（河床队主场）。这是Tropicoqueta巡演2027年阿根廷站的一场完整体育场演唱会。
 
-门票通过主办方官方渠道发售。票价、分区和入场时间都在官方渠道和门票上写明，本页不列具体数字。在阿根廷，观众最常吃亏的地方是官方渠道以外的转售票，重复或伪造的二维码屡见不鲜。
+门票通过主办方官方渠道发售。票价、分区和入场时间都在官方渠道和门票上写明。在阿根廷，观众最常吃亏的地方是官方渠道以外的转售票，重复或伪造的二维码屡见不鲜。
 
-暖场嘉宾和曲目单由主办方公布，本页不作介绍。
+暖场嘉宾和曲目单由主办方公布。
 
 ## 前往努涅斯区
 

@@ -70,9 +70,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-11-22'
 ---
-
-**How this guide was made:** Editor-reviewed, AI-assisted. Facts are pulled from live Google Places data; images are licensed or public domain. See our [editorial policy](/about).
-
 ## Why Stanley Market is worth the trip
 
 You come to Stanley Market for the maze, not the merchandise. The moment you duck off Stanley Main Street into the covered alley, the light drops, the ceiling closes in, and stalls press in from both sides selling everything from cheongsams to phone cases.

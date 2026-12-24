@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-snooker-master-cup-2026
-srcHash: 'bdc2db350520'
+srcHash: '2ff676d96936'
 title: 'Hong Kong Snooker Master Cup 2026: fechas, entradas y sede (Hong Kong)'
 description: Del 8 de noviembre al 12 de diciembre de 2026, el Mongkok General Snooker Club, en el barrio de Mong Kok (Kowloon), acoge la Hong Kong Snooker Master Cup 2026.
 quickAnswer: Del 8 de noviembre al 12 de diciembre de 2026 se disputa la Hong Kong Snooker Master Cup 2026 en el Mongkok General Snooker Club, situado en Mong Kok (Kowloon). La organiza el Billiard Sports Council of Hong Kong China, máximo organismo de los deportes de taco en la ciudad, que es también quien informa sobre inscripciones y entradas. Lo más cómodo es llegar por la estación de MTR de Mong Kok. El club se encuentra en una de las zonas comerciales más abarrotadas de Kowloon.
@@ -22,7 +22,7 @@ faq:
 
 El torneo se extiende a lo largo de un calendario muy amplio. Las partidas arrancan el domingo 8 de noviembre de 2026 y terminan el sábado 12 de diciembre de 2026. No hace falta, por tanto, organizar un viaje en torno a un único fin de semana: dispondrá de unas cinco semanas para asistir a alguna sesión.
 
-La organización corre a cargo del Billiard Sports Council of Hong Kong China. Como máximo organismo del snooker y el billar en la ciudad, este consejo gestiona el sorteo, el calendario y el acceso del público. Esta guía no recoge los horarios concretos de cada sesión ni los nombres de los jugadores.
+La organización corre a cargo del Billiard Sports Council of Hong Kong China. Como máximo organismo del snooker y el billar en la ciudad, este consejo gestiona el sorteo, el calendario y el acceso del público.
 
 ## Cómo llegar al Mongkok General Snooker Club
 

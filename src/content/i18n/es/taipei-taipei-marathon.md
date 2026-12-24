@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-taipei-marathon
-srcHash: '165f7501b4c0'
+srcHash: 'f68cd92bb74d'
 title: 'Maratón de Taipéi: fechas, entradas y sede (Taipéi)'
 description: El Maratón de Taipéi tenía como fecha anunciada el 20 de diciembre de 2026. La salida estaba en la Plaza del Ayuntamiento de Taipéi, en el distrito de Xinyi, y la meta, en el Estadio Municipal de Taipéi, sobre la avenida Nanjing Este.
 quickAnswer: 'La fecha anunciada para el Maratón de Taipéi era el 20 de diciembre de 2026. La salida se situaba en la Plaza del Ayuntamiento de Taipéi (Taipei City Hall Plaza), en el distrito de Xinyi, y la llegada, en el Estadio Municipal de Taipéi (Taipei Municipal Stadium), sobre la avenida Nanjing Este (Nanjing East Road). La prueba contaba con la Etiqueta de Oro de World Athletics e incluía un maratón y un medio maratón. No había entradas para el público: la participación se gestionaba mediante la inscripción en el sitio oficial del organizador.'
@@ -56,7 +56,7 @@ El público que pasaba horas junto al recorrido solía llevar un chubasquero lig
 
 ## Inscripciones, dorsales y dónde consultar los detalles
 
-Al tratarse de una prueba de participación, hablar de «entradas» equivalía aquí a hablar de inscripción. El sitio oficial del Maratón de Taipéi recogía la información sobre la inscripción, las categorías y el programa del día de la carrera. Allí se fijaban los horarios de salida, los tiempos de corte y las cuotas, datos que no reproducimos porque varían de un año a otro.
+Al tratarse de una prueba de participación, hablar de «entradas» equivalía aquí a hablar de inscripción. El sitio oficial del Maratón de Taipéi recogía la información sobre la inscripción, las categorías y el programa del día de la carrera. Allí se fijaban los horarios de salida, los tiempos de corte y las cuotas, que varían de un año a otro.
 
 Los participantes internacionales solían recoger su bolsa del corredor en una feria previa celebrada los días anteriores a la prueba, y para ello normalmente se exigía pasaporte o documento de identidad. El sitio del organizador detallaba el procedimiento de recogida de cada edición.
 

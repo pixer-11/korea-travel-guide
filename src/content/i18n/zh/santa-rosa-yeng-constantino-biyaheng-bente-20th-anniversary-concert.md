@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: santa-rosa-yeng-constantino-biyaheng-bente-20th-anniversary-concert
-srcHash: 'b253e1bad29b'
+srcHash: 'ae0ff0742196'
 title: Yeng Constantino“Biyaheng Bente”出道20周年演唱会：日期、门票与场地（圣罗莎）
 description: Yeng Constantino“Biyaheng Bente”出道20周年演唱会在内湖省圣罗莎举行，日程为2026年12月4日至6日，从周五连演到周日。
 quickAnswer: Yeng Constantino“Biyaheng Bente”出道20周年演唱会在内湖省（Laguna）圣罗莎（Santa Rosa）举行，日程为2026年12月4日至6日，从周五连演到周日。2006年，她夺得首季《Pinoy Dream Academy》冠军，这场演唱会正是为纪念此后的二十年。场地信息和购票链接由主办方在官方渠道发布。
@@ -13,7 +13,7 @@ faq:
   - q: “Biyaheng Bente”是什么意思？
     a: 大意是“二十年的旅程”。2006年Yeng夺得首季《Pinoy Dream Academy》冠军，到这场演唱会正好二十年。
   - q: 门票和场地信息在哪里发布？
-    a: 场地、购票链接和入场规定都由主办方在官方渠道发布。本文不列价格。
+    a: 场地、购票链接和入场规定都由主办方在官方渠道发布。
   - q: 外地歌迷一般住在哪里？
     a: 通常住在Nuvali和Paseo de Santa Rosa一带的酒店，这样散场后就不用深夜再沿南吕宋高速开车回去。
 ---
@@ -22,7 +22,7 @@ faq:
 
 这个标题说得很直白：*biyahe*意为“旅程”，*bente*意为“二十”。2006年，Yeng Constantino在ABS-CBN电视台的选秀节目《Pinoy Dream Academy》首季中夺冠。选秀冠军能自己写出热门歌曲的并不多，她就是其中之一，《Salamat》《Hawak Kamay》《Jeepney Love Story》《Ikaw》都出自她手。
 
-这些歌也决定了现场的气氛。《Hawak Kamay》是一首让人手牵手合唱的歌，《Ikaw》则成了菲律宾婚礼上的必备曲目。她的演唱会上，观众常常不用招呼就自发唱完整段副歌。本文不列出曲目单，能确定的只是：这是一场以二十年作品为底子的周年演出，其余不必预设。
+这些歌也决定了现场的气氛。《Hawak Kamay》是一首让人手牵手合唱的歌，《Ikaw》则成了菲律宾婚礼上的必备曲目。她的演唱会上，观众常常不用招呼就自发唱完整段副歌。
 
 ## 内湖省圣罗莎，连演三晚
 

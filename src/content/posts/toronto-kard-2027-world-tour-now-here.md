@@ -60,7 +60,7 @@ The line-up is BM, J.Seph, Somin and Jiwoo. Two men and two women share the vers
 - "Hola Hola", their official debut
 - "Rumor" and "Bomb Bomb", the songs that built the dance-floor reputation
 
-The Toronto date sits inside the 'Now Here' world tour. Calgary and Vancouver follow in the same week. Tickets and the full tour schedule are published on envolprod.com. The setlist is not public, so this guide leaves it out.
+The Toronto date sits inside the 'Now Here' world tour. Calgary and Vancouver follow in the same week. Tickets and the full tour schedule are published on envolprod.com.
 
 ## The Opera House, a vaudeville room
 

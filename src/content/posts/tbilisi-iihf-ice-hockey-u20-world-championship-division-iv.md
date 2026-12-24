@@ -52,7 +52,7 @@ What you get in the arena is close, honest hockey. Rosters are often built from 
 
 ## Dates, schedule and where tickets live
 
-The tournament covers seven days, January 10-16, 2027. The IIHF publishes the game-by-game schedule, the list of participating nations, the venue and any ticket links on iihf.com. Those listings are where the start times and team pairings live; they are not repeated here.
+The tournament covers seven days, January 10-16, 2027. The IIHF publishes the game-by-game schedule, the list of participating nations, the venue and any ticket links on iihf.com. The schedule includes the start times and team pairings.
 
 Tournaments at this level usually pack several games into each day. Fans following one team tend to see that side play every day or two across the week. Spectators who just want a taste of the event usually pick a single day and watch back-to-back games.
 

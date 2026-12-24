@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taoyuan-yesung-concert-taoyuan
-srcHash: 'b1982fa8228a'
+srcHash: 'ef162d2e65a9'
 title: 'Concierto de YESUNG en Taoyuan: fechas, entradas y recinto (Taoyuan)'
 description: El concierto de YESUNG en Taoyuan es la parada en esta ciudad de la gira con la que Yesung conmemora su décimo aniversario.
 quickAnswer: El concierto de YESUNG en Taoyuan es la parada en esta ciudad de la gira del décimo aniversario de Yesung. Las fechas son el 25 y el 26 de diciembre de 2026, en el NTSU Arena (Linkou Arena), y ambas funciones empiezan a las 18:00. Las entradas se venden a través de KKTIX. Junto al pabellón se encuentra la estación Taoyuan Sports University (A7) del metro del aeropuerto de Taoyuan (Taoyuan Airport MRT), donde solo paran los trenes de cercanías.
@@ -43,7 +43,7 @@ Desde la Estación Principal de Taipéi (A1), el de cercanías es el servicio m�
 
 ## Entradas a través de KKTIX
 
-KKTIX es la plataforma de venta para las dos noches. En la página oficial del evento figuran la parada de la gira, el recinto, las dos fechas y el horario de las 18:00. Allí se publican también los planos de asientos y los precios, por lo que esta guía no recoge ninguna cifra.
+KKTIX es la plataforma de venta para las dos noches. En la página oficial del evento figuran la parada de la gira, el recinto, las dos fechas y el horario de las 18:00. Allí se publican también los planos de asientos y los precios.
 
 Los seguidores taiwaneses conocen bien KKTIX, ya que buena parte de los conciertos de K-pop y Mandopop de la isla se venden en ella. Cada cuenta va asociada a un número de teléfono verificado, y la compra se realiza siguiendo los pasos que se indican en la página del evento.
 

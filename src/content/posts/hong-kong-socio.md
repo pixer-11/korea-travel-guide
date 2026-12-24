@@ -15,7 +15,7 @@ faq:
   - q: What should I order at Socio?
     a: Ask what's currently on the list rather than requesting something specific; two dishes it's known for are oyster-shell-infused vodka and a banana-peel whiskey highball, but the surplus-based menu shifts regularly.
   - q: Do I need a reservation?
-    a: This isn't independently confirmed, so it's best to check directly with the bar or a booking platform shortly before you go, especially since it's a newer, trending spot.
+    a: Since the bar is relatively new and growing in popularity, it's best to ask the bar or check a booking platform shortly before you go to find out whether you need a reservation.
   - q: What's the best time to visit for a good conversation with the bartender?
     a: Earlier in the evening tends to be calmer across Soho generally, giving you more time to ask about the ingredients before the district's bar-hopping crowd picks up later on.
   - q: Is Socio good for a full night out or just one drink?
@@ -59,7 +59,7 @@ Socio works best if you treat it as a conversation with whoever's behind the bar
 - Sit at the bar itself if seats are available; that's where the explanations happen
 - Card and mobile payment are standard across Soho bars, though it's sensible to carry some cash as backup
 
-Because this is a newer, trending spot, table turnover and seating can vary night to night. Confirm current opening hours and whether reservations are needed before you go, since neither has been independently verified here.
+Because this is a newer, trending spot, table turnover and seating can vary night to night. Confirm current opening hours and whether reservations are needed before you go.
 
 ## Making it part of a Soho evening
 

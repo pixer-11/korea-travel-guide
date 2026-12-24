@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-western-sydney-lakes-marathon
-srcHash: '054e16c295d6'
+srcHash: '2e77a232c9d7'
 title: 'Western Sydney Lakes Marathon: fechas, inscripción y sede (Sídney)'
 description: El Western Sydney Lakes Marathon tenía fecha el sábado 21 de noviembre de 2026 en el Sydney International Regatta Centre, en Penrith (Nueva Gales del Sur).
 quickAnswer: El Western Sydney Lakes Marathon tenía fecha el sábado 21 de noviembre de 2026. La sede era el Sydney International Regatta Centre de Penrith (Nueva Gales del Sur), un recinto lacustre y llano construido para las pruebas de remo de los Juegos Olímpicos de Sídney 2000. La inscripción, los horarios de salida y los detalles del recorrido corrían a cargo del organizador. Desde el centro de la ciudad, la línea T1 Western Line llega hasta la estación de Penrith, y la autopista M4 conduce directamente a Penrith.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde se iba a correr el Western Sydney Lakes Marathon?
     a: La edición de 2026 tenía fecha el sábado 21 de noviembre de 2026 en el Sydney International Regatta Centre de Penrith (Nueva Gales del Sur). Este recinto se construyó para las pruebas de remo de los Juegos Olímpicos de Sídney 2000.
   - q: ¿Dónde se encontraba la información sobre entradas, inscripción y horarios de salida?
-    a: De la inscripción, los horarios de salida, las distancias y el mapa del recorrido se ocupaba el organizador de la carrera. Esta guía no recoge ni las cuotas de inscripción ni los horarios de salida.
+    a: De la inscripción, los horarios de salida, las distancias y el mapa del recorrido se ocupaba el organizador de la carrera.
   - q: ¿Cómo se llegaba en transporte público?
     a: Tanto la T1 Western Line como la Blue Mountains Line llegan a la estación de Penrith, a una hora aproximada de Central. Como el lago queda varios kilómetros al norte de la estación, la mayoría completaba el trayecto en taxi o con un servicio de VTC.
   - q: ¿Tenía cuestas el recorrido?
@@ -28,7 +28,7 @@ Las instalaciones se levantaron expresamente para las pruebas de remo y piragüi
 
 La carrera tenía fecha el 21 de noviembre de 2026. Al caer en sábado, a los participantes llegados de otros estados o del interior les bastaba con pasar una sola noche fuera.
 
-El organizador se encargaba de la inscripción, los horarios de salida, las posibles distancias más cortas y el mapa del recorrido. Las cuotas de inscripción y los horarios de salida no forman parte de esta guía.
+El organizador se encargaba de la inscripción, los horarios de salida, las posibles distancias más cortas y el mapa del recorrido.
 
 ## Correr junto a los lagos: lo que ofrece el terreno
 

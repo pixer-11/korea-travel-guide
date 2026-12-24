@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-sora-sky-bar
-srcHash: '2898f6221754'
+srcHash: '75279f2068d8'
 title: 'Sora Sky Bar: guía de viaje de Phnom Penh'
 description: Sora Sky Bar corona el Rosewood Phnom Penh, en los pisos superiores de la torre más alta de la ciudad, en el bulevar Sothearos (Sothearos Boulevard), y hoy es el rooftop bar del que todo el mundo habla en Camboya.
 quickAnswer: 'Sora Sky Bar corona el Rosewood Phnom Penh, en los pisos superiores de la torre más alta de la ciudad, en el bulevar Sothearos (Sothearos Boulevard), y hoy es el rooftop bar del que todo el mundo habla en Camboya. Figura en la lista Asia''s 50 Best Bars 2026 y ha recibido un Sustainable Bar Award, así que hay que contar con un público elegante y con esperar mesa si no se reserva. Conviene ir a la hora del atardecer, cuando se ve la confluencia del Tonle Sap y el Mekong, y reservar con antelación: los fines de semana no es un sitio al que se pueda llegar sin más.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ir?
     a: Conviene llegar poco antes del atardecer para ver cómo cambia la luz sobre la confluencia del Tonle Sap y el Mekong, y quedarse hasta bien entrada la noche, cuando se encienden las luces de la ciudad.
   - q: ¿Cuánto cuesta?
-    a: La carta y los precios no se pudieron confirmar para esta guía; cabe esperar tarifas propias de un rooftop de la marca Rosewood, así que conviene consultar los precios actuales con el hotel antes de ir.
+    a: Cabe esperar tarifas propias de un rooftop de la marca Rosewood, así que conviene consultar los precios actuales con el hotel antes de ir.
   - q: ¿Qué hay cerca para aprovechar la noche?
     a: El hotel está muy cerca del paseo fluvial de Phnom Penh, lo que facilita combinar una copa en la azotea con un paseo junto al río antes o después.
 ---
@@ -47,7 +47,7 @@ Algunas notas prácticas a tener en cuenta:
 - El atardecer es el momento cumbre: hay que llegar con luz todavía en el cielo, no después de que oscurezca
 - Los fines de semana y las noches posteriores a cualquier noticia de premios tienden a llenarse antes que el resto
 - Un estilo smart-casual es una apuesta segura para un rooftop de hotel de este nivel
-- Aquí no se confirmaron platos ni precios de la carta, así que conviene consultarlos al llegar o a través del hotel
+- Conviene consultar la carta y los precios al llegar o a través del hotel
 
 ## Cómo visitarlo como un local
 

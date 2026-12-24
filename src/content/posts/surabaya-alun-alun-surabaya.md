@@ -36,7 +36,7 @@ faq:
   - q: Where exactly is Alun-Alun Surabaya?
     a: On Jl. Gubernur Suryo in Embong Kaliasin, Genteng district, central Surabaya, next to the colonial Balai Pemuda building. Search 'Alun-Alun Surabaya' or 'Balai Pemuda' in Gojek or Grab.
   - q: When is the best time to visit?
-    a: Late afternoon and evening, when the heat eases and the square fills with families out walking. Opening times for the indoor level aren't published reliably, so check the city government's channels before going.
+    a: Late afternoon and evening, when the heat eases and the square fills with families out walking. Check the city government's channels for the indoor level's opening hours before going.
   - q: How long should I spend there?
     a: About 45 minutes to an hour for the square itself. Allow a full evening if you walk on to Jalan Tunjungan and Gedung Negara Grahadi.
   - q: Is it a quiet, undiscovered spot?
@@ -63,7 +63,7 @@ What happens here changes with the calendar. On an ordinary day it is a place to
 
 Surabaya is hot and humid for most of the year. Midday on open paving is hard work, so most people come in the late afternoon and evening, once the sun is lower and the lights come on around Balai Pemuda. That is also when the square feels most like a traditional alun-alun, full of families and friends out walking.
 
-No reliable opening hours are published here, and access to the indoor level may differ from the open plaza. Check before you go, especially on public holidays. Plan roughly 45 minutes to an hour for the square itself. Allow an evening if you add the nearby streets.
+The indoor level may have different opening hours from the open plaza. Check before you go, especially on public holidays. Plan roughly 45 minutes to an hour for the square itself. Allow an evening if you add the nearby streets.
 
 ## Getting there through Genteng
 

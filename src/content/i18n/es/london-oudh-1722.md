@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-oudh-1722
-srcHash: 'b936907ced78'
+srcHash: '35f6d26f4d82'
 title: 'Oudh 1722: dónde comer en Londres'
 description: En el barrio londinense de Borough, Oudh 1722 sirve cocina awadhi, la tradición culinaria de las cortes reales de Lucknow.
 quickAnswer: En el barrio londinense de Borough, Oudh 1722 sirve cocina awadhi, la tradición culinaria de las cortes reales de Lucknow. Abrió sus puertas en mayo de 2026 y es el primer restaurante en Londres de Aktar Islam, cuyo Opheem de Birmingham cuenta con dos estrellas Michelin. Como figura entre las aperturas más comentadas del año, conviene reservar con antelación y consultar el horario vigente en los canales oficiales del restaurante antes de acudir.
@@ -30,7 +30,7 @@ El nombre que hay que conocer es el de Aktar Islam. Su restaurante de Birmingham
 
 Con Oudh 1722 debuta en Londres, y eso basta para explicar la expectación. Cuando un chef con dos estrellas fuera de la capital abre aquí su primer local, quienes siguen de cerca el mundo de la restauración quieren ser de los primeros en probarlo.
 
-Lo que todavía no podemos decirle es en qué se parece o se diferencia la propuesta londinense de la de Opheem, ya sea en formato o en estilo. Esta guía se limita a lo confirmado: el chef, el barrio y la cocina. Para conocer la carta, acuda a la versión que publique el propio restaurante y no a descripciones de segunda mano.
+Para conocer la carta, acuda a la versión que publique el propio restaurante y no a descripciones de segunda mano.
 
 ## Lo que revela el nombre
 
@@ -61,7 +61,7 @@ Pocas zonas del centro de Londres tienen tan buenas comunicaciones como Borough.
 - **London Bridge** (líneas Northern y Jubilee, además de trenes de National Rail procedentes de Kent, Sussex y Gatwick)
 - **Borough** (línea Northern, ramal de Bank)
 
-Esta guía no indica la dirección, de modo que le recomendamos buscarla en la web del restaurante o en una aplicación de mapas antes de salir. Desde la City, cruzar a pie el propio puente de Londres suele ser más práctico que hacer transbordo, y de paso se disfruta gratis de la vista del Támesis hacia el Tower Bridge.
+Busque la dirección en la web del restaurante o en una aplicación de mapas antes de salir. Desde la City, cruzar a pie el propio puente de Londres suele ser más práctico que hacer transbordo, y de paso se disfruta gratis de la vista del Támesis hacia el Tower Bridge.
 
 Por Borough High Street pasan autobuses sin cesar. Ir en coche, en cambio, no es buena idea: esta orilla del río queda dentro de la zona de la tasa de congestión (Congestion Charge) y apenas hay aparcamiento.
 

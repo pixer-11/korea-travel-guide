@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: phnom-penh-celebrating-cambodia-year-end-festival
-srcHash: '61279fabb457'
+srcHash: '57fb93b865e2'
 title: 'Celebrating Cambodia (Festival de Fin de Año): fechas, entradas y lugar (Nom Pen)'
 description: Celebrating Cambodia (Festival de Fin de Año) es la gran fiesta de fin de año de la capital camboyana, con celebraciones y espectáculos. La fecha de la edición de 2026 es el 31 de diciembre, en Nom Pen.
-quickAnswer: Celebrating Cambodia (Festival de Fin de Año) es la gran fiesta con la que Nom Pen (Phnom Penh) despide el año, entre celebraciones y espectáculos. La fecha de la edición de 2026 es el 31 de diciembre. Figura cada año en el calendario oficial de eventos de diciembre de Camboya. Esta guía no indica recinto, cartel ni vendedor de entradas.
+quickAnswer: Celebrating Cambodia (Festival de Fin de Año) es la gran fiesta con la que Nom Pen (Phnom Penh) despide el año, entre celebraciones y espectáculos. La fecha de la edición de 2026 es el 31 de diciembre. Figura cada año en el calendario oficial de eventos de diciembre de Camboya.
 faq:
   - q: ¿Cuándo es Celebrating Cambodia (Festival de Fin de Año) en 2026?
     a: La fecha de la edición de 2026 es el 31 de diciembre, en Nom Pen. Es la fiesta anual de fin de año de la ciudad, con celebraciones y espectáculos. Transcurre por la noche y marca la llegada del Año Nuevo internacional.
   - q: ¿Dónde es el festival?
-    a: Esta guía no menciona el recinto de esta edición, que corresponde fijar al organizador. En Nom Pen, las grandes concentraciones públicas suelen reunirse en el paseo fluvial de Sisowath Quay, en Koh Pich (isla Diamante) y en los alrededores del Monumento a la Independencia.
+    a: La organización decide el lugar de celebración de esta edición. En Nom Pen, las grandes concentraciones públicas suelen reunirse en el paseo fluvial de Sisowath Quay, en Koh Pich (isla Diamante) y en los alrededores del Monumento a la Independencia.
   - q: ¿Cómo se desplaza la gente esa noche?
     a: La mayoría recurre a los tuk-tuks o a las aplicaciones de transporte PassApp y Grab, que muestran la tarifa por adelantado. Al terminar los grandes eventos, lo habitual es alejarse un par de manzanas de la multitud antes de pedir un vehículo.
   - q: ¿Qué tiempo hace en Nom Pen el 31 de diciembre?
@@ -26,13 +26,13 @@ Cada año, este festival despide el calendario con celebraciones y espectáculos
 
 ## El eje de la noche
 
-Los espectáculos y la fiesta son el centro del evento. Aquí no se cita a ningún artista. Conviene imaginar la noche como una despedida colectiva del año en torno a un escenario, y no como un concierto de pago encabezado por una sola estrella.
+Los espectáculos y la fiesta son el centro del evento. Conviene imaginar la noche como una despedida colectiva del año en torno a un escenario, y no como un concierto de pago encabezado por una sola estrella.
 
 También cuenta el momento del año. Diciembre cae en plena estación seca, y sus noches son las más frescas y menos húmedas de Nom Pen. Permanecer al aire libre resulta agradable, algo impensable en abril o durante el monzón de verano. A la mayoría de los visitantes le basta con ropa ligera de algodón y una prenda fina para después de la medianoche.
 
 ## Recinto y entradas: lo que se sabe
 
-Esta guía no menciona ni el recinto ni la plataforma de venta de entradas de esta edición. Ambos los fija el organizador. El festival aparece en el calendario oficial de eventos de Camboya, que es su listado público.
+El organizador elige el recinto y la plataforma de venta de entradas de esta edición. El festival aparece en el calendario oficial de eventos de Camboya, que es su listado público.
 
 A modo de referencia, las grandes concentraciones en el centro de Nom Pen suelen ocupar unos pocos espacios abiertos:
 

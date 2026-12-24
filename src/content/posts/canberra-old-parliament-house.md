@@ -138,7 +138,7 @@ Within walking distance:
 
 ## Getting the most from King's Hall onward
 
-This is one of Canberra's most visited museums, and it rewards a plan. Admission details and tour times are on the Museum of Australian Democracy's official website. Check there before you go, because this guide does not list prices.
+This is one of Canberra's most visited museums, and it rewards a plan. Admission details and tour times are on the Museum of Australian Democracy's official website. Check the prices there before you go.
 
 A few habits help:
 

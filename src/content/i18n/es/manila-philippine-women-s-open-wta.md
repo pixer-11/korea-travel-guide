@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manila-philippine-women-s-open-wta
-srcHash: 'c73af99b031e'
+srcHash: '964a9c833efa'
 title: 'Philippine Women''s Open (WTA): fechas, entradas y sede (Manila)'
 description: El Philippine Women's Open (WTA) vuelve a Manila en enero de 2027 con su segunda edición.
 quickAnswer: El Philippine Women's Open (WTA) vuelve a Manila en enero de 2027 con su segunda edición. El torneo inaugural, en enero de 2026, se disputó en el Rizal Memorial Tennis Center, en el barrio de Malate, junto a la estación Vito Cruz de la LRT-1. Las fechas, los enlaces de venta de entradas y el orden de juego diario los publica la organización del torneo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega en tren al Rizal Memorial Tennis Center?
     a: Hay que tomar la línea 1 de la LRT hasta la estación Vito Cruz, en la avenida Taft (Taft Avenue). Desde allí, el complejo deportivo queda a pocos minutos a pie en dirección este.
   - q: ¿Qué jugadoras participaron en la primera edición?
-    a: Al torneo inaugural acudieron tenistas de Hong Kong, China, Taiwán y Tailandia. Esta guía no recoge la lista de inscritas de 2027.
+    a: Al torneo inaugural acudieron tenistas de Hong Kong, China, Taiwán y Tailandia.
   - q: ¿Qué tiempo hace en Manila durante un torneo en enero?
     a: Enero cae en plena estación seca, así que apenas llueve. Aun así, por la tarde hace calor en las pistas al aire libre, por lo que el público de las sesiones diurnas suele llevar sombrero, protector solar y agua.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Se trata del primer torneo del circuito WTA que acoge el país. Su edición inaugural, disputada en enero de 2026, permitió a los aficionados filipinos ver por primera vez tenis femenino profesional en casa.
 
-Aquel primer cuadro tuvo un marcado carácter regional, con tenistas procedentes de Hong Kong, China, Taiwán y Tailandia. La segunda edición corresponde a enero de 2027, de nuevo en Manila. Las fechas, los enlaces de venta de entradas y el orden de juego los publica la organización del torneo; aquí no se detalla la lista de participantes.
+Aquel primer cuadro tuvo un marcado carácter regional, con tenistas procedentes de Hong Kong, China, Taiwán y Tailandia. La segunda edición corresponde a enero de 2027, de nuevo en Manila. Las fechas, los enlaces de venta de entradas y el orden de juego los publica la organización del torneo.
 
 ## El Rizal Memorial y cómo llegar a Malate
 

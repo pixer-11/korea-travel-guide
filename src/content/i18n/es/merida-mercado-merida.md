@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-mercado-merida
-srcHash: 'c373d68d859b'
+srcHash: '2761001acc2d'
 title: 'Mercado Mérida: guía de viaje de Mérida (4.4★)'
 description: El Mercado Mérida, en el Centro de Mérida, goza de muy buenas reseñas y abre de lunes a sábado de 7:00 AM a 7:30 PM y los domingos de 7:00 AM a 4:00 PM. Con 4.4★ (1,600 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Mercado Mérida, en el Centro de Mérida, goza de muy buenas reseñas y abre de lunes a sábado de 7:00 AM a 7:30 PM y los domingos de 7:00 AM a 4:00 PM. Le conviene ir por la mañana, cuando el ambiente es más fresco y tanto los productos como la comida preparada están en su mejor momento. No olvide llevar billetes de pesos de baja denominación.
@@ -34,7 +34,7 @@ La cocina yucateca no se parece a la del resto de México. Sus sabores son de ra
 - **Recado**: pastas de especias que se venden en bloques, ya sea el rojo de achiote o el negro de chile tatemado. Ocupan poco espacio y aguantan bien el viaje en la maleta.
 - **Salsa de habanero**: si está en la mesa, es por algo. Pruebe primero una gota.
 
-Esta guía no puede garantizar qué puestos habrá dentro en un día concreto. Antes de comprar, dé una vuelta completa al mercado y déjese guiar por los taburetes que ya estén ocupados.
+Antes de comprar, dé una vuelta completa al mercado y déjese guiar por los taburetes que ya estén ocupados.
 
 ## Cómo pedir en la barra
 

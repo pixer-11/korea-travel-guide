@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur
-srcHash: '63b6163b0f78'
+srcHash: 'd074e00025e4'
 title: Blue乐队25周年巡演吉隆坡站：日期、门票与场馆（吉隆坡）
 description: Blue乐队25周年巡演吉隆坡站的演出日期为2027年1月24日（星期日），场馆是武吉免登城中城（Bukit Bintang City Centre）内的Zepp KL。门票按改期后的这一日期发售。
 quickAnswer: Blue乐队25周年巡演吉隆坡站的演出日期为2027年1月24日（星期日），场馆是武吉免登城中城（Bukit Bintang City Centre）内的Zepp KL。门票按改期后的这一日期发售。这场演出最初安排在2026年2月9日。离场馆最近的轨道交通站是汉都亚站（Hang Tuah），轻快铁（LRT）和吉隆坡单轨列车（KL Monorail）都在此停靠。
@@ -11,7 +11,7 @@ faq:
   - q: 离Zepp KL最近的车站是哪个？
     a: 汉都亚站（Hang Tuah），轻快铁安邦线、大城堡线以及吉隆坡单轨列车都在此停靠。车站有一条有顶棚的步道通往武吉免登城中城综合体。
   - q: 门票和入场时间在哪里发布？
-    a: 演出主办方及其票务合作方会在各自的售票页面列出票档、入场时间和入场条款。本文不提供票价信息。
+    a: 演出主办方及其票务合作方会在各自的售票页面列出票档、入场时间和入场条款。
   - q: 演出前可以在哪里吃饭？
     a: 同属武吉免登城中城开发区的LaLaport购物中心紧挨着Zepp KL，里面有美食广场和多家餐厅。散场后想吃宵夜，不少歌迷会去武吉免登的亚罗街（Jalan Alor）。
   - q: 散场后大家怎么回去？

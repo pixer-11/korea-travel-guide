@@ -64,7 +64,7 @@ Most international visitors fly into Tashkent International Airport, the main ai
 
 ## Tickets, registration and timings
 
-Trade fairs in Tashkent generally register visitors by badge, not by selling public tickets. The organiser publishes visitor registration, exhibitor lists and daily opening times on its official channels. This guide leaves out prices and hours for this edition.
+Trade fairs in Tashkent generally register visitors by badge, not by selling public tickets. The organiser publishes visitor registration, exhibitor lists and daily opening times on its official channels.
 
 For professionals, the first morning usually brings the official opening and the busiest round of meetings. The final day tends to be quieter on the floor. Many exhibitors use it to finish deals and pack down.
 

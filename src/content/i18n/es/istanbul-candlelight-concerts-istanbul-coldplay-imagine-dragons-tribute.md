@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-candlelight-concerts-istanbul-coldplay-imagine-dragons-tribute
-srcHash: 'de519186ec36'
+srcHash: '6ef42566611e'
 title: 'Conciertos Candlelight en Estambul (tributo a Coldplay e Imagine Dragons): fechas, entradas y recinto (Estambul)'
 description: El concierto Candlelight de Estambul en homenaje a Coldplay e Imagine Dragons es el 5 de diciembre de 2026 en el Grand Pera Emek Sahnesi, en la avenida İstiklal del barrio de Beyoğlu.
 quickAnswer: El concierto Candlelight de Estambul en homenaje a Coldplay e Imagine Dragons es el 5 de diciembre de 2026 en el Grand Pera Emek Sahnesi, en la avenida İstiklal del barrio de Beyoğlu. Desde la plaza Taksim se llega al recinto con un breve paseo por İstiklal, y la estación de Taksim de la línea M2 del metro es la forma más cómoda de acercarse. El público disfruta de alrededor de una hora de grandes himnos del rock y del pop, reinterpretados por un pequeño conjunto acústico en una sala iluminada por hileras de velas.
@@ -60,7 +60,7 @@ En Turquía no se dejan propinas en los espectáculos, y a lo largo de İstiklal
 
 Las fechas, las zonas de asientos y los enlaces de venta de este concierto aparecen en las páginas propias de la serie Candlelight, gestionadas por Fever, la plataforma que está detrás del formato. En la página de entradas figuran también la política de edad y la duración de este espectáculo en concreto. Los programas Candlelight suelen durar alrededor de una hora sin pausa, de modo que la velada es lo bastante breve como para cenar antes o después.
 
-Los precios varían según la zona y se muestran en la página de compra. Esta guía no los recoge.
+Los precios varían según la zona y se muestran en la página de compra.
 
 ## Antes y después, en İstiklal
 

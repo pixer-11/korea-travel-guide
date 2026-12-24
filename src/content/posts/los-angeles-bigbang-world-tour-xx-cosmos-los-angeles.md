@@ -54,7 +54,7 @@ The show is the last American date of BIGBANG's 2026-2027 WORLD TOUR < XX : COSM
 
 The Roman numeral is the point. BIGBANG debuted under YG Entertainment in 2006, so the XX in the title marks twenty years of the group. For long-time fans, a stadium date carries weight because earlier American tours played arena-sized rooms, including Anaheim's Honda Center.
 
-The fandom calls itself VIP, and its symbol is the yellow crown-shaped lightstick. In a stadium bowl, thousands of those crowns turn the stands gold between songs. The back catalogue fans know by heart runs from "Haru Haru" to "Fantastic Baby" and "Bang Bang Bang". The setlist itself belongs to the night, though, and no song order is published here.
+The fandom calls itself VIP, and its symbol is the yellow crown-shaped lightstick. In a stadium bowl, thousands of those crowns turn the stands gold between songs. The back catalogue fans know by heart runs from "Haru Haru" to "Fantastic Baby" and "Bang Bang Bang". The actual setlist depends on the night.
 
 ## Inside SoFi Stadium
 

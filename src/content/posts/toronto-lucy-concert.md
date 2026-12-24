@@ -38,7 +38,7 @@ faq:
   - q: What is the nearest subway station to The Danforth Music Hall?
     a: Broadview Station on TTC Line 2 (Bloor–Danforth), a few minutes' walk east along Danforth Avenue. Chester Station, one stop further east, is also walkable. TTC gates accept a tap of a contactless card or phone.
   - q: Where are tickets sold?
-    a: The Danforth Music Hall's website carries its events and official ticket links. Prices and seating zones are shown on the ticket page, not in this guide.
+    a: The Danforth Music Hall's website carries its events and official ticket links. The ticket page listed prices and seating zones.
   - q: Is the show standing or seated?
     a: For most shows the hall has a standing floor in front of the stage and fixed seating in the balcony. Your ticket type tells you which area you're in.
   - q: Where can I eat near the venue?
@@ -79,7 +79,7 @@ TTC fare gates take a tap of a contactless credit card or phone, so visitors rar
 
 The concert takes place on Friday, December 4, 2026. The Danforth Music Hall's website is where the venue's events and official ticket links live. Buying from those links avoids paying reseller markups for a hall this size.
 
-Door and set times vary from show to show. Seat and floor prices are on the ticket page itself, and this guide doesn't repeat them.
+Door and set times vary from show to show. Seat and floor prices are on the ticket page itself.
 
 ## How a K-band night on the Danforth usually goes
 

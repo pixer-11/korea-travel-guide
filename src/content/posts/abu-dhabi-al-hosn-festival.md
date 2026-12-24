@@ -48,7 +48,7 @@ A white fort sits among glass office towers, and for a little over two weeks its
 
 The dates are January 15–30, 2027. The venue for the whole programme is the Al Hosn Cultural Site, the walled complex around Qasr Al Hosn in central Abu Dhabi.
 
-The festival celebrates Emirati heritage and culture: traditional crafts, performance, food and the story of the fort itself. The daily schedule and individual activities are set by the organisers. Times and line-ups for this edition are not covered in this guide.
+The festival celebrates Emirati heritage and culture: traditional crafts, performance, food and the story of the fort itself. The daily schedule and individual activities are set by the organisers.
 
 ## The fort that started a capital
 
@@ -100,6 +100,6 @@ The Corniche makes an easy follow-on for a walk by the water. To the west, Emira
 
 ## Tickets, schedule and where the details live
 
-The Department of Culture and Tourism – Abu Dhabi runs the Al Hosn Cultural Site and is the body behind the festival. Entry arrangements, ticket prices and daily opening times for the 2027 edition are not covered here. The official Al Hosn and Visit Abu Dhabi channels are where the festival's own details appear.
+The Department of Culture and Tourism – Abu Dhabi runs the Al Hosn Cultural Site and is the body behind the festival. The festival publishes entry arrangements, ticket prices and daily opening times for the 2027 edition through the official Al Hosn and Visit Abu Dhabi channels.
 
 What stays fixed is simple. The dates are January 15–30, 2027, and the venue is the Al Hosn Cultural Site, downtown, around the fort the city grew from.

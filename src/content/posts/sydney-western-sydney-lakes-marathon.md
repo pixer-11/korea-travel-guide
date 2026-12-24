@@ -27,7 +27,7 @@ faq:
   - q: When and where is the Western Sydney Lakes Marathon held?
     a: The 2026 race was set for Saturday, November 21, 2026, at the Sydney International Regatta Centre in Penrith, NSW. The venue was built for the Sydney 2000 Olympic rowing.
   - q: Where do I find tickets, entry and start times?
-    a: Entry, start times, distances and the course map were handled by the race organiser. Entry fees and start times are not part of this guide.
+    a: Entry, start times, distances and the course map were handled by the race organiser.
   - q: How do I get there by public transport?
     a: The T1 Western Line and the Blue Mountains Line both run to Penrith Station, about an hour from Central. The lake is several kilometres north of the station, so most people finish the trip by taxi or rideshare.
   - q: Is the course hilly?
@@ -47,7 +47,7 @@ The venue was purpose-built for the rowing and canoe sprint events of the Sydney
 
 The race date was November 21, 2026. That was a Saturday, which suited a one-night trip for interstate and regional entrants.
 
-Entry, start times, any shorter distances and the course map were handled by the organiser. Entry fees and start times are not part of this guide.
+Entry, start times, any shorter distances and the course map were handled by the organiser.
 
 ## Running the lakes: what the ground gives you
 

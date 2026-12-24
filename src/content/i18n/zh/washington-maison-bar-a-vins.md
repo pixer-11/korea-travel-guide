@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: washington-maison-bar-a-vins
-srcHash: 'ceb1978b7885'
+srcHash: '14730b7d6327'
 title: Maison Bar à Vins华盛顿旅行指南
 description: Maison Bar à Vins是一家欧式风格的葡萄酒吧，坐落在华盛顿哥伦比亚特区（Washington, D.C.）的阿当斯摩根（Adams Morgan）街区，藏身于一栋三层历史褐石建筑（brownstone）中，位置正好在这片住宅区的边缘。
 quickAnswer: Maison Bar à Vins是一家欧式风格的葡萄酒吧，坐落在华盛顿哥伦比亚特区（Washington, D.C.）的阿当斯摩根（Adams Morgan）街区，藏身于一栋三层历史褐石建筑（brownstone）中，位置正好在这片住宅区的边缘。主厨马特·康罗伊（Matt Conroy）与The Popal Group联手打造了这个项目，酒单上收录了超过1000款有机及自然酒（organic and natural wines），并入围了2026年詹姆斯·比尔德奖（James Beard Award）最佳新餐厅（Best New Restaurant）决赛名单。如果条件允许，最好提前预订：刚获得比尔德奖提名的热度，很容易让位子瞬间订满。
@@ -15,7 +15,7 @@ faq:
   - q: Maison Bar à Vins背后是谁在主导？
     a: 主厨马特·康罗伊与The Popal Group共同开发了这个项目，将主厨主导的厨房理念与以酒为先的概念相结合。
   - q: 这里的餐食是完整菜单，还是偏向配酒小食？
-    a: 本文没有列出具体菜单，但基于主厨主导、以酒为先的理念来看，可以预期这里的食物是为搭配酒单而设计的。建议前往之前直接查看最新菜单。
+    a: 餐厅由主厨掌勺，以葡萄酒为主角，菜品想必也会讲究与酒单上的葡萄酒搭配。建议前往之前直接查看最新菜单。
 ---
 
 阿当斯摩根一向以第18街（18th Street）上彻夜狂欢的酒吧闻名，而不是以动辄上千款的酒单出名。Maison Bar à Vins与这片喧闹场景稍稍拉开了距离，它坐落在一栋三层褐石建筑里，这栋楼的历史比这片街区变得热闹喧嚣的名声还要早上一个世纪甚至更久。走进这里，感觉不太像是在酒吧巡游中随便进了一家店，更像是应邀去了一位藏酒丰富的朋友家中做客。

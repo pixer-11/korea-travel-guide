@@ -30,7 +30,7 @@ faq:
   - q: Where is the Astana Indoor Meeting held?
     a: The venue is the Track & Field complex QAZAQSTAN in Astana, Kazakhstan, a dedicated indoor athletics hall. Most visitors get there by Yandex Go taxi rather than waiting outside for buses in the cold.
   - q: Who sells tickets for the meet?
-    a: Ticketing belongs to the meet's local organisers, not World Athletics. The World Athletics calendar gives the date and venue but no price, so this guide does not quote one.
+    a: Ticketing belongs to the meet's local organisers, not World Athletics. The World Athletics calendar lists the date and venue.
   - q: How cold is Astana in late January?
     a: Very cold. Astana is one of the coldest capitals in the world, and late-January temperatures regularly sit far below freezing, with wind on top. Visitors usually wear full winter gear and leave it at the arena cloakroom.
   - q: What else is there to see in Astana around the meet?
@@ -51,7 +51,7 @@ The format is a one-day indoor programme. Indoor athletics is compact by design:
 - **The 200m oval** with banked bends, where middle-distance races lap past the stands repeatedly.
 - **Jumps and throws** in the infield, close enough to read an athlete's run-up marks.
 
-The event list and entry lists belong to the meet organisers. Nothing in the World Athletics listing names athletes, so this guide does not either.
+The event list and entry lists belong to the meet organisers.
 
 ## Inside Track & Field complex QAZAQSTAN
 
@@ -97,6 +97,6 @@ Daylight is short in late January. Visitors usually sightsee in the morning and 
 
 ## Where the details live
 
-The meet is on the World Athletics competition calendar, which carries its name, date and venue. Ticketing and the event timetable belong to the local organisers, not World Athletics. No price appears in the calendar listing, and none appears here.
+The meet is on the World Athletics competition calendar, which carries its name, date and venue. Ticketing and the event timetable belong to the local organisers, not World Athletics.
 
 Kazakh indoor meets have traditionally drawn local athletics fans, families and club athletes. The atmosphere tends to be close-knit rather than stadium-scale. The fourth edition carries that format into 2027 under the Amin Tuyakov name.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: heping-lishan-light-art-festival
-srcHash: '63ed49d958ba'
+srcHash: 'f37ffcb62fd7'
 title: 'Festival de Arte Lumínico de Lishan: fechas, entradas y ubicación (Heping)'
 description: Las fechas del Festival de Arte Lumínico de Lishan son del 5 de diciembre de 2026 al 3 de enero de 2027, en el Área Escénica de Lishan. Este pueblo de montaña del distrito de Heping, en Taichung, se asienta sobre la Carretera Central Transinsular, entre Taichung y Hualien.
-quickAnswer: 'Las fechas del Festival de Arte Lumínico de Lishan son del 5 de diciembre de 2026 al 3 de enero de 2027. El escenario es el Área Escénica de Lishan, en el distrito de Heping (Taichung), un pueblo de montaña situado sobre la Carretera Central Transinsular, entre Taichung y Hualien. Esta guía no recoge el precio de las entradas ni ninguna plataforma de reserva: las condiciones de acceso las fija el organizador. Lishan se encuentra a casi 2.000 metros de altitud, por lo que la mayoría de los visitantes pasa allí la noche y recorre las instalaciones cuando cae la temprana oscuridad invernal.'
+quickAnswer: Las fechas del Festival de Arte Lumínico de Lishan son del 5 de diciembre de 2026 al 3 de enero de 2027. El escenario es el Área Escénica de Lishan, en el distrito de Heping (Taichung), un pueblo de montaña situado sobre la Carretera Central Transinsular, entre Taichung y Hualien. Las condiciones de acceso las fija el organizador. Lishan se encuentra a casi 2.000 metros de altitud, por lo que la mayoría de los visitantes pasa allí la noche y recorre las instalaciones cuando cae la temprana oscuridad invernal.
 faq:
   - q: ¿Cuáles son las fechas del Festival de Arte Lumínico de Lishan 2026-27?
     a: Las fechas son del 5 de diciembre de 2026 al 3 de enero de 2027, en el Área Escénica de Lishan, distrito de Heping (Taichung). El periodo incluye la Navidad y la Nochevieja.
@@ -32,9 +32,9 @@ Al tratarse de un mes completo, no hace falta concentrarlo todo en una sola noch
 
 ## Entradas y acceso
 
-Esta guía no incluye precios, plataformas de reserva ni un listado de instalaciones. Las condiciones de acceso las establece el organizador del festival, y es en sus propios anuncios donde se publican.
+Las condiciones de acceso las establece el organizador del festival, y es en sus propios anuncios donde se publican.
 
-Conviene conocer algo de contexto. Lishan forma parte del Área Escénica Nacional de las Tres Montañas (Tri-Mountain National Scenic Area), gestionada por la autoridad turística de Taiwán. Esta guía no afirma que dicho organismo organice el festival, pero sus centros de visitantes siguen siendo el lugar habitual para obtener información práctica sobre la zona.
+Lishan forma parte del Área Escénica Nacional de las Tres Montañas (Tri-Mountain National Scenic Area), gestionada por la autoridad turística de Taiwán. Los centros de visitantes de la autoridad turística son el lugar habitual para obtener información práctica sobre la zona.
 
 ## Cómo subir a la montaña
 

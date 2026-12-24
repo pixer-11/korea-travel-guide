@@ -42,16 +42,16 @@ tags:
   - "bookshop"
 quickAnswer: "Tsutaya Books Daikanyama is a three-building bookshop and café complex in Daikanyama, Shibuya, about a five-minute walk from Daikanyama Station on the Tokyu Toyoko Line. It currently opens 9am–10pm, and early morning is the calmest time to browse before the weekend shopping crowd arrives. Give it 1–2 hours, more if you settle in the café with a stack of magazines."
 faq:
-  - q: "How do I get to Tsutaya Books Daikanyama?"
-    a: "Take the Tokyu Toyoko Line one stop from Shibuya to Daikanyama Station, then walk about five minutes along Kyu-Yamate-dori. Ebisu Station (JR Yamanote Line) and Nakameguro Station are each roughly a 15–20 minute walk."
-  - q: "What are the opening hours?"
-    a: "Google currently lists 9:00am–10:00pm, Monday to Sunday. Hours can change, so check the official T-Site page before a late visit."
-  - q: "When is the quietest time to visit?"
-    a: "We have no crowd forecast for this shop. Arriving soon after the 9am opening, before most nearby boutiques open, usually beats the weekend afternoon shopping crowd. A weekday evening visit is another calmer option."
-  - q: "How long should I spend there?"
-    a: "Plan on 1–2 hours to walk Magazine Street, browse the subject sections across the three buildings and stop at the café. Add half a day if you want to see Hillside Terrace, Kyu-Asakura House and Nakameguro too."
-  - q: "Are there English-language books?"
-    a: "Yes. The magazine selection includes many foreign titles, and the art, design, architecture and photography sections are very visual, so they're easy to enjoy without reading Japanese."
+  - q: How do I get to Tsutaya Books Daikanyama?
+    a: Take the Tokyu Toyoko Line one stop from Shibuya to Daikanyama Station, then walk about five minutes along Kyu-Yamate-dori. Ebisu Station (JR Yamanote Line) and Nakameguro Station are each roughly a 15–20 minute walk.
+  - q: What are the opening hours?
+    a: Google currently lists 9:00am–10:00pm, Monday to Sunday. Hours can change, so check the official T-Site page before a late visit.
+  - q: When is the quietest time to visit?
+    a: Arriving soon after the 9am opening, before most nearby boutiques open, usually beats the weekend afternoon shopping crowd. A weekday evening visit is another calmer option.
+  - q: How long should I spend there?
+    a: Plan on 1–2 hours to walk Magazine Street, browse the subject sections across the three buildings and stop at the café. Add half a day if you want to see Hillside Terrace, Kyu-Asakura House and Nakameguro too.
+  - q: Are there English-language books?
+    a: Yes. The magazine selection includes many foreign titles, and the art, design, architecture and photography sections are very visual, so they're easy to enjoy without reading Japanese.
 aiGenerated: true
 draft: false
 ---

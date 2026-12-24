@@ -54,7 +54,7 @@ Gummy plays Jangchung Arena on December 12 and 13, 2026. Her Love tour stops in 
 
 She debuted in 2003. Her reputation rests on the voice: controlled, husky in the low register, and able to hold a long ballad note without strain. Much of the Korean public knows her from drama soundtracks. "You Are My Everything" from *Descendants of the Sun* and "Remember Me" from *Hotel del Luna* both reached far past her R&B fanbase.
 
-A tour called *Love* suggests a set built around those slow, swelling numbers, but the setlist has not been made public. Expect a vocal show first and a spectacle second. That is the reason people come.
+A tour called *Love* suggests a set built around those slow, swelling numbers. Expect a vocal show first and a spectacle second. That is the reason people come.
 
 ## Inside Jangchung Arena
 
@@ -112,4 +112,4 @@ The organiser publishes dates, seating and ticket links through the official tou
 
 Resale outside official channels is common for popular Korean concerts and so are scams. Fans generally buy only from the official sellers.
 
-Showtimes and prices are not given here. Both appear on the official ticket listing for each night.
+Showtimes and prices appear on the official ticket listing for each night.

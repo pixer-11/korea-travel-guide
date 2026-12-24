@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: jakarta-westlife-25-the-anniversary-world-tour-jakarta
-srcHash: '0173c7014ea0'
+srcHash: '010da9a9ace6'
 title: 'ウエストライフ「Westlife 25: The Anniversary World Tour」ジャカルタ公演：日程・チケット・会場ガイド（ジャカルタ）'
 description: 'ウエストライフ「Westlife 25: The Anniversary World Tour」ジャカルタ公演の日程は2027年1月23日、会場は中央ジャカルタ・スナヤンのゲロラ・ブン・カルノ・メインスタジアムです。チケットと公演情報は、主催者のサウンド・リズム（Sound Rhythm）がwestlifestadiumshowjkt.comで公開しています。'
 quickAnswer: 'ウエストライフ「Westlife 25: The Anniversary World Tour」ジャカルタ公演の日程は2027年1月23日、会場は中央ジャカルタ・スナヤン（Senayan）のゲロラ・ブン・カルノ・メインスタジアム（Gelora Bung Karno Main Stadium）です。チケットと公演情報は、主催者のサウンド・リズム（Sound Rhythm）がwestlifestadiumshowjkt.comで公開しています。スタジアムでイベントがある夜は、スナヤン周辺へ車で向かうとひどい渋滞に巻き込まれます。そのため、ファンの多くはスディルマン通り（Jalan Sudirman）を走るMRTかトランスジャカルタを利用してスタジアムへ向かいます。'
@@ -28,7 +28,7 @@ faq:
 
 ウエストライフは、インドネシアで長年にわたって愛されてきたグループです。1990年代後半にアイルランドのスライゴ（Sligo）で結成され、1999年にデビューシングル「Swear It Again」をリリースしました。25周年はこのデビュー曲から数えたものです。
 
-彼らのレパートリーには、観客が歌詞を最初から最後まで口ずさめる曲が並びます。セットリストは発表されていませんが、ファンは次のような曲を思い浮かべながら会場へ足を運ぶことでしょう。
+彼らのレパートリーには、観客が歌詞を最初から最後まで口ずさめる曲が並びます。ファンは次のような曲を思い浮かべながら会場へ足を運ぶことでしょう。
 
 - 「Flying Without Wings」
 - 「My Love」

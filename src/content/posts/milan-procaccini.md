@@ -17,7 +17,7 @@ faq:
   - q: Is there live music at Procaccini?
     a: Yes. A pianist plays live each evening, which is why a dinner booking makes the most of a visit.
   - q: What are Procaccini's opening hours?
-    a: We couldn't confirm the current days and hours. Check with the restaurant when you reserve, and confirm the street address on your booking at the same time.
+    a: When you reserve, ask the restaurant about opening days and hours and confirm the street address on your booking.
   - q: Should I tip at Procaccini?
     a: Tipping isn't expected in Italy the way it is in North America. Check whether service is already included, and expect a coperto (cover charge) on the bill. Leaving a little extra for excellent service is optional.
 aiGenerated: true
@@ -39,7 +39,7 @@ This is one of the city's newest restaurants, and it earned a Michelin star soon
 
 ## What "personal cuisine" means on the plate
 
-At this level in Milan, the format often matters as much as the food. Many starred kitchens in the city build the meal around a sequence of courses, and some also offer à la carte choices. Procaccini hasn't published a fixed format that we could confirm, so ask when you book.
+At this level in Milan, the format often matters as much as the food. Many starred kitchens in the city build the meal around a sequence of courses, and some also offer à la carte choices. Ask how the meal is served when you book at Procaccini.
 
 A few questions are worth putting to the restaurant ahead of time:
 
@@ -54,7 +54,7 @@ Nothing here is a dish you've already seen on a hundred trattoria menus, and tha
 
 A new Michelin star is the quickest way for a Milan restaurant to fill up. Expect evening tables to go first, and weekends before weekdays. If your dates are fixed, book before you fly. Don't plan on walking in.
 
-This guide doesn't list the restaurant's opening days and hours, so confirm them when you reserve. Check the street address on your confirmation too. The name echoes Via Procaccini, a long street in the city, but go by the address the restaurant gives you, not the name.
+Confirm the restaurant's opening days and hours when you reserve. Check the street address on your confirmation too. The name echoes Via Procaccini, a long street in the city, but go by the address the restaurant gives you, not the name.
 
 Milan's metro, trams and taxi apps all reach most dining neighbourhoods easily in the evening. Once you have the address, work out your route and leave some spare time. Arriving flustered is a poor start to a meal built around slow listening.
 

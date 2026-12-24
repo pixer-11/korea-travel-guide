@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: seoul-nudake-tea-house-seongsu
-srcHash: 'fa864e218875'
+srcHash: '728a1c23c4ad'
 title: 'NUDAKE Tea House (Seongsu): guía de viaje de Seúl'
 description: NUDAKE Tea House (Seongsu) es la propuesta de té de la conocida marca de postres, que en 2026 se trasladó a un espacio propio en la 5.ª planta de su edificio en Seongsu-dong, Seúl.
-quickAnswer: NUDAKE Tea House (Seongsu) es la propuesta de té de la conocida marca de postres, que en 2026 se trasladó a un espacio propio en la 5.ª planta de su edificio en Seongsu-dong, Seúl. La parada más cercana es la estación de Seongsu, en la línea 2. Como aún no se han confirmado ni el horario ni las condiciones de reserva del nuevo local, conviene consultar los canales oficiales de NUDAKE antes de ir. Al tratarse de un espacio nuevo y muy popular, cuente con encontrar bastante gente.
+quickAnswer: NUDAKE Tea House (Seongsu) es la propuesta de té de la conocida marca de postres, que en 2026 se trasladó a un espacio propio en la 5.ª planta de su edificio en Seongsu-dong, Seúl. La parada más cercana es la estación de Seongsu, en la línea 2. Antes de ir, conviene consultar el horario y las condiciones de reserva del nuevo local en los canales oficiales de NUDAKE. Al tratarse de un espacio nuevo y muy popular, cuente con encontrar bastante gente.
 faq:
   - q: ¿Cuál es la estación de metro más cercana a NUDAKE Tea House en Seongsu?
     a: La estación de Seongsu, en la línea 2. Las salidas 3 y 4 dan a la zona principal de cafeterías. Otra opción es la estación de Seoul Forest, en la línea Suin-Bundang.
   - q: ¿Hace falta reservar en NUDAKE Tea House?
-    a: Todavía no se ha confirmado. En 2026, el salón de té se trasladó a su nuevo espacio de la 5.ª planta, así que, antes de ir, consulte el Instagram oficial de NUDAKE y la aplicación Catch Table para ver si hay reservas o lista de espera.
+    a: En 2026, el salón de té se trasladó a su nuevo espacio de la 5.ª planta, así que, antes de ir, consulte el Instagram oficial de NUDAKE y la aplicación Catch Table para ver si hay reservas o lista de espera.
   - q: ¿Cuál es el horario?
-    a: Esta guía no indica el horario del nuevo espacio. Consulte los canales oficiales de NUDAKE el mismo día de su visita.
+    a: Consulte el horario del nuevo espacio en los canales oficiales de NUDAKE el mismo día de su visita.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para el salón de té basta con una hora, más o menos. Seongsu bien merece medio día, así que puede añadir Seoul Forest, la calle de los zapatos y las tiendas efímeras de Yeonmujang-gil.
   - q: ¿Se puede pagar con tarjeta? ¿Hay que dejar propina?
@@ -28,7 +28,7 @@ Esa altura es precisamente lo que lo distingue. En Seongsu, la mayoría de las c
 
 NUDAKE es la marca de repostería vinculada al grupo Gentle Monster. Se hizo famosa por tratar la pastelería como si fuera una instalación artística: sus pasteles oscuros y escultóricos se emplatan con el esmero que casi todo el mundo reserva para las obras de una galería. En el salón de té, esa misma filosofía centrada en el diseño se aplica a un formato más sosegado.
 
-Preferimos no hacer suposiciones sobre la oferta del nuevo espacio. Antes de ir, revise las últimas publicaciones de la marca. Este tipo de propuestas cambia lo que ofrece según la temporada, y es posible que un salón de té recién reabierto todavía esté ajustando su carta.
+Antes de ir, revise las últimas publicaciones de la marca. Este tipo de propuestas cambia lo que ofrece según la temporada, y es posible que un salón de té recién reabierto todavía esté ajustando su carta.
 
 ## Cómo llegar a Seongsu-dong
 
@@ -67,6 +67,6 @@ En los alrededores:
 
 ## Antes de salir
 
-Que la visita salga bien depende de dos cosas. La primera es el horario, que esta guía no indica para el nuevo espacio de la 5.ª planta. La segunda es saber si admite reservas. Compruebe ambas cuestiones el mismo día en los canales oficiales de NUDAKE.
+Que la visita salga bien depende de dos cosas. La primera es el horario del nuevo espacio de la 5.ª planta. La segunda es saber si admite reservas. Compruebe ambas cuestiones el mismo día en los canales oficiales de NUDAKE.
 
 Lleve un teléfono con Naver Map o KakaoMap instalado y llegue con algo de paciencia. Es poco probable que un sábado reine la tranquilidad en el nuevo local de una marca por la que la gente viaja expresamente hasta Seongsu.

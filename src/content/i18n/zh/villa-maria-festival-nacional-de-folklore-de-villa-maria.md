@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: villa-maria-festival-nacional-de-folklore-de-villa-maria
-srcHash: '0775da341eac'
+srcHash: 'a27fb0fded89'
 title: 比利亚玛丽亚全国民谣节：日期、门票与场地（比利亚玛丽亚）
 description: 比利亚玛丽亚全国民谣节（Festival Nacional de Folklore de Villa María）第59届以“国际佩尼亚节”为名，日程为2027年2月11日（周四）至2月15日（周一），共五晚，地点在科尔多瓦省比利亚玛丽亚的百年市立露天剧场（Anfiteatro Municipal Centenario）。
 quickAnswer: 比利亚玛丽亚全国民谣节（Festival Nacional de Folklore de Villa María）第59届以“国际佩尼亚节”（Festival Internacional de Peñas）为名，日程为2027年2月11日（周四）至2月15日（周一），连续五晚，地点在科尔多瓦省比利亚玛丽亚的百年市立露天剧场（Anfiteatro Municipal Centenario）。门票和节目表均在feverup.com上发布。
@@ -35,7 +35,7 @@ faq:
 
 ## 门票与演出阵容
 
-2027年这一届的门票在官方售票页面feverup.com上发售，每晚的节目安排、票价以及不同的座位选择也都在那里列出。由于售票页面上的价格随时更新，本文不另作标注。
+2027年这一届的门票在官方售票页面feverup.com上发售，每晚的节目安排、票价以及不同的座位选择也都在那里列出。售票页面上的票价随时更新。
 
 每晚的演出阵容各不相同，所以大家通常只挑有心仪艺人的那一晚买票，而不是买下全部场次。阿根廷的节庆之夜开始得晚，结束得也晚。压轴艺人常常要到午夜过后很久才登台，观众一般也会照着这个节奏安排整晚。
 

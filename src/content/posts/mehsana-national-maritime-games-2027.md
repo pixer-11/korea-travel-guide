@@ -103,6 +103,6 @@ Further north is **Rani ki Vav** in Patan, a UNESCO World Heritage Site. It's an
 
 The organiser publishes ticket information and the event schedule on its official site, nationalmaritimegames.org. That's the single source for which discipline is on which day and how spectators get in.
 
-Ticket prices aren't given here. Whatever applies to spectators is set out on nationalmaritimegames.org.
+Any admission charges for spectators are listed on nationalmaritimegames.org.
 
 With 5,000-plus participants and eight days of competition, the campus is most crowded around the opening and the final days. Mid-week sessions usually suit people who want more space to wander between grounds.

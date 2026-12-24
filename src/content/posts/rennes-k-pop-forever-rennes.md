@@ -77,7 +77,7 @@ At K-pop tribute nights the audience joins in. Expect a few habits:
 
 Contactless card payment is normal at French venues and on STAR ticket machines. Your phone or card covers merch, drinks and the metro. A little French helps with staff: *billet* is ticket, *placement libre* means unreserved seating or standing, and *placement numéroté* means an assigned seat.
 
-The show's ticketing page lists prices and seating categories, so this guide gives no figures. For a family group, the main question is which of the two performances suits the youngest member.
+The show's ticketing page lists prices and seating categories. For a family group, the main question is which of the two performances suits the youngest member.
 
 ## Filling the rest of 12 December
 

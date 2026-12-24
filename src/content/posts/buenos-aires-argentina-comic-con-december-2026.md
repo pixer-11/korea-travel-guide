@@ -29,7 +29,7 @@ faq:
   - q: How do I get to Centro Costa Salguero?
     a: There's no Subte station at the venue. Most attendees take a taxi, ride-hailing app or one of the city buses that run along the Costanera and Avenida Sarmiento. Many ride Subte Line D to Palermo and do the last stretch by bus or taxi. Aeroparque Jorge Newbery, the domestic airport, is a few minutes away.
   - q: Where are tickets sold?
-    a: Ticket types and passes are sold through the convention's official channels, which also carry the programme and guest information. This guide does not list prices.
+    a: Ticket types and passes are sold through the convention's official channels, which also carry the programme and guest information.
   - q: How long should I spend at the convention?
     a: Casual visitors usually spend a full day on the exhibitor floor and at the cosplay areas. Fans following panels, autographs or contests often attend for two or all three days.
   - q: What is there to do near the venue?
@@ -54,7 +54,7 @@ Expect a show built for walking and browsing. The core of any edition is the exh
 - An artists' zone with illustrators selling prints, zines and commissions
 - Stages for panels, guest talks and cosplay contests
 
-Cosplay is a huge part of the event. Costumed fans fill the corridors and the outdoor spaces, and photo stops between friends and strangers are constant. The programme, guest list and stage schedule for this edition are the organiser's to publish, so this guide doesn't list names.
+Cosplay is a huge part of the event. Costumed fans fill the corridors and the outdoor spaces, and photo stops between friends and strangers are constant.
 
 ## Getting to Costa Salguero
 

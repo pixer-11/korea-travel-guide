@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-cairo-marathon-cairo-half-marathon
-srcHash: '7410b0ecf60c'
+srcHash: '689563e36025'
 title: 'Maratón de El Cairo (Cairo Half Marathon): fechas, inscripciones y sede (El Cairo)'
 description: La fecha del Maratón de El Cairo (Cairo Half Marathon) 2027 es el viernes 2 de abril de 2027, con sede en Merryland Park, en el barrio cairota de Heliópolis.
 quickAnswer: 'La fecha del Maratón de El Cairo (Cairo Half Marathon) 2027 es el viernes 2 de abril de 2027, con sede en Merryland Park, en el barrio cairota de Heliópolis. En esta 14.ª edición hay tres distancias: media maratón, 10km y 5km. Participan más de 8,000 corredores. El organizador publica en su web oficial la información sobre la inscripción y el día de la carrera.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué distancias se pueden correr?
     a: Esta edición ofrece una media maratón, una prueba de 10km y otra de 5km. Entre las tres carreras participan más de 8,000 corredores.
   - q: ¿Dónde se publica la información sobre la inscripción?
-    a: En su web oficial, el organizador publica los datos de inscripción, la recogida de dorsales y los horarios del día de la carrera. Allí figuran también las cuotas; esta guía no indica ninguna cifra.
+    a: En su web oficial, el organizador publica los datos de inscripción, la recogida de dorsales y los horarios del día de la carrera. Allí figuran también las cuotas.
   - q: ¿Qué tiempo hace a principios de abril?
     a: Lo habitual es que las mañanas sean frescas y que a mediodía haga calor. En primavera sopla el jamsín, un viento que puede levantar polvo, así que muchos corredores llevan agua y se protegen los ojos.
 ---
@@ -26,7 +26,7 @@ La fecha del 14.º Maratón de El Cairo es el viernes 2 de abril de 2027. Como e
 - **10km**: muy solicitada por corredores de club y por quienes debutan y quieren dar un paso más
 - **5km**: la opción para familias y corredores ocasionales
 
-Aunque el nombre hable de «maratón», esta guía no recoge ninguna distancia completa de 42.2km para esta edición. La carrera más larga de la jornada es la media.
+Aunque el nombre hable de «maratón», la carrera más larga de esta edición es la media maratón.
 
 ## Por qué Heliópolis es ideal para correr
 

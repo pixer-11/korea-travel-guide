@@ -17,7 +17,7 @@ faq:
   - q: What's the best time to visit to avoid a wait?
     a: Weekday lunch, before the after-work crowd arrives, is generally your safest bet. Weekend afternoons see the heaviest dessert-crowd traffic.
   - q: What should I order at Socials?
-    a: The desserts are the standout, elaborate and built for sharing, so consider ordering one alongside your main rather than saving it for last. Exact menu items aren't listed here, so ask staff for the current specials.
+    a: The desserts are the standout, elaborate and built for sharing, so consider ordering one alongside your main rather than saving it for last. Ask staff about the current specials.
   - q: How do I pay and is tipping expected?
     a: Card payment is standard, but keep some cash (som) as backup. Tipping isn't mandatory but rounding up or leaving a small amount is appreciated.
 aiGenerated: true

@@ -61,8 +61,6 @@ Songs his Latin American audience grew up with include:
 - "Otra como tú"
 - "Si bastasen un par de canciones"
 
-This guide lists no setlist, support act or stage times.
-
 ## Arena 1 and getting there
 
 Arena 1 is an open-air concert ground on the Costa Verde, the strip of land at the bottom of the cliffs below San Miguel. The Pacific is on one side and the coastal highway runs along the other.

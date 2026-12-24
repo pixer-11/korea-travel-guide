@@ -27,7 +27,7 @@ gallery: []
 tags:
   - pathum thani
   - event
-quickAnswer: 'NCT 127 NEO CITY: THE REDLINE Bangkok dates are October 31 and November 1, 2026, at Thammasat Stadium in Pathum Thani, on Thammasat University''s Rangsit campus north of central Bangkok. Most fans reach the venue by road. The SRT Red Line commuter train runs as far as Rangsit, and from there it''s a taxi or Grab ride north along Phahonyothin Road. Ticket prices and showtimes aren''t covered in this guide.'
+quickAnswer: 'NCT 127 NEO CITY: THE REDLINE Bangkok dates are October 31 and November 1, 2026, at Thammasat Stadium in Pathum Thani, on Thammasat University''s Rangsit campus north of central Bangkok. Most fans reach the venue by road. The SRT Red Line commuter train runs as far as Rangsit, and from there it''s a taxi or Grab ride north along Phahonyothin Road.'
 faq:
   - q: 'When and where is NCT 127 NEO CITY: THE REDLINE Bangkok?'
     a: The shows are on October 31 and November 1, 2026, at Thammasat Stadium. The stadium is on Thammasat University's Rangsit campus in Khlong Luang district, Pathum Thani, north of central Bangkok.
@@ -71,7 +71,7 @@ Plenty of fans skip the train altogether. Ride-hailing straight from central Ban
 
 This is an open-air stadium, and that matters at the end of October. Bangkok's rainy season is winding down, but evening showers still happen. Only the main grandstand has a roof. Fans in the open stands and on the floor usually carry a thin poncho instead of an umbrella, since umbrellas block the view and stadium staff often don't allow them.
 
-Even after dark, the air stays warm and humid. Compact handheld fans, cooling towels and refillable water bottles are standard kit for Thai concertgoers, for when the venue's rules allow them. Seating, gate allocation and bag rules depend on how the stage is set up for each tour. They're printed on your ticket and in the promoter's entry guidelines, not in this guide.
+Even after dark, the air stays warm and humid. Compact handheld fans, cooling towels and refillable water bottles are standard kit for Thai concertgoers, for when the venue's rules allow them. Seating, gate allocation and bag rules depend on how the stage is set up for each tour. They're printed on your ticket and in the promoter's entry guidelines.
 
 When the lights go down, the stands turn green. NCTzens bring the official NCT lightstick, and the sync-controlled ones change colour together across the stadium during the show.
 

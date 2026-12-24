@@ -25,7 +25,7 @@ faq:
   - q: Should I go in the morning or at night?
     a: Morning suits a quick coffee or gelato stop and is quieter; evening is when the small plates and record-listening bar atmosphere take over, so pick based on whether you want café calm or bar energy.
   - q: Do I need a reservation?
-    a: It's not confirmed whether reservations are required, but given how new and buzzed-about the spot is, it's worth checking or booking ahead for evening visits, especially on weekends.
+    a: Given how new and buzzed-about the spot is, it's worth checking or booking ahead for evening visits, especially on weekends.
   - q: How do I get there?
     a: Salcedo Village is walkable from central Makati's Ayala Avenue business district and a short ride from Ayala MRT station, making it easy to combine with other Salcedo cafés or the Saturday Market.
 aiGenerated: true

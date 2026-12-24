@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-hachi-restaurant
-srcHash: 'a1210a39def4'
+srcHash: '56221dd05c56'
 title: 'Restaurante Hachi: dónde comer en Singapur'
 description: Hachi es un restaurante omakase centrado en el ingrediente, con una larga trayectoria en Singapur, que reabrió en 2026 en un nuevo espacio de 3.600 pies cuadrados en Keppel South Central, 27 años después de su fundación en 1999.
 quickAnswer: Hachi es un restaurante omakase centrado en el ingrediente, con una larga trayectoria en Singapur, que reabrió en 2026 en un nuevo espacio de 3.600 pies cuadrados en Keppel South Central, 27 años después de su fundación en 1999. Propone un recorrido de inspiración kaiseki repartido entre el comedor principal, una barra de chef y salas semiprivadas. Conviene reservar con antelación y confirmar directamente antes de la visita los horarios vigentes, las opciones de asiento y los precios, ya que estos detalles todavía se están definiendo tras la mudanza.
@@ -40,7 +40,7 @@ Esa variedad no es habitual: la mayoría de los locales de omakase eligen un sol
 
 Un omakase progresivo construido en torno al ingrediente, en lugar de seguir un guion fijo de nigiri, significa que la cocina responde a lo que ha llegado ese día: pescado de temporada, producto fresco, lo que esté en su mejor momento. La influencia kaiseki sugiere, además, una sucesión pausada de platos pequeños y bien diferenciados, en lugar de una tanda rápida centrada solo en sushi.
 
-Como Hachi no ha publicado un menú cerrado para esta nueva etapa, no conviene ir esperando una lista de platos concreta. Hay que ir esperando que sea la temporada, y la lectura que haga el chef de lo mejor de esa semana, lo que dicte el formato, que es, en el fondo, la esencia misma del omakase.
+No conviene ir esperando una selección fija de platos. Hay que ir esperando que sea la temporada, y la lectura que haga el chef de lo mejor de esa semana, lo que dicte el formato, que es, en el fondo, la esencia misma del omakase.
 
 ## Cómo llegar y qué comprobar antes
 

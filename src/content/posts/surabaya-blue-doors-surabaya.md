@@ -73,7 +73,7 @@ faq:
   - q: How do I get to Blue Doors Surabaya without a car?
     a: Use Gojek or Grab (Indonesia's main ride-hailing apps) to Jl. Imam Bonjol No. 21 in Tegalsari — it's a well-known street, so drivers recognize it easily. A metered taxi works just as well.
   - q: How much does it cost and how do I pay?
-    a: Prices aren't published here since menus change, but expect standard specialty-café pricing for Surabaya. Cash, cards, and QRIS mobile payment are all typically accepted; confirm current prices on the menu when you arrive.
+    a: The menu changes, but expect standard specialty-café pricing for Surabaya. Cash, cards, and QRIS mobile payment are all typically accepted; confirm current prices on the menu when you arrive.
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mornings shortly after opening, or the mid-afternoon lull, are quietest. Weekend afternoons and evenings draw the biggest crowds for photos and brunch.
   - q: How long should I plan to stay?

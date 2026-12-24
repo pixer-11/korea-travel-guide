@@ -58,7 +58,7 @@ The Munich concert is one stop on Rieu's winter tour of Germany. Audiences tend 
 
 The Munich date is Friday, January 15, 2027. The venue is Olympiahalle München, the indoor arena of the Olympiapark in the north of the city.
 
-The organiser lists the tour dates and ticket links at press.andrerieu.com. Start times and seating plans appear alongside the ticket listings, not in this guide. Prices are posted there too, by seating category.
+The organiser lists the tour dates and ticket links at press.andrerieu.com. The ticket listings include start times, seating plans and prices by seating category.
 
 A few things buyers usually look at when choosing a seat:
 

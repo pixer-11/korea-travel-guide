@@ -66,7 +66,7 @@ Fans who miss one city sometimes travel to the next, and the route makes that pr
 
 The tour gives the Delhi date as "Delhi-NCR", not just New Delhi. That wording is deliberate. The National Capital Region spreads across Delhi, Gurugram in Haryana and Noida in Uttar Pradesh, and big concerts have used grounds in all three.
 
-The specific venue and ticket links for the November 1 show sit with the tour's official channels and Diljit Dosanjh's own social accounts. Those are also where the ticket categories and entry rules are set out. We have not named a venue here.
+The specific venue and ticket links for the November 1 show sit with the tour's official channels and Diljit Dosanjh's own social accounts. Those are also where the ticket categories and entry rules are set out.
 
 Diljit's earlier Indian tours drew huge demand and a heavily reported resale market, with fake tickets circulating online. Fans who got in without trouble usually bought only through the official ticketing partner. They generally ignored screenshots sold on social media.
 

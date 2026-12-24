@@ -44,7 +44,7 @@ The menu crosses two coasts. The kitchen describes its cooking as California-Tur
 - **Miso-glazed salmon**, a Puck signature built on a Japanese pantry staple
 - **Lamb tacos**, which put Anatolia's favourite meat into a Californian format
 
-This guide doesn't list the full menu. Expect it to change with the seasons, and read the current version on the restaurant's own page before you plan an order around a particular dish.
+Expect the menu to change with the seasons, and read the current version on the restaurant's own page before you plan an order around a particular dish.
 
 ## Rooftop restaurant, rooftop lounge
 
@@ -60,7 +60,7 @@ Taxis and ride-hailing apps work well for the trip home, especially late. Ask th
 
 ## Booking a table at Spago
 
-Treat reservations as essential. For a rooftop with a celebrity name, walk-ins are a gamble, especially on weekend evenings and for terrace seats. Book through the St. Regis Istanbul or Spago's official channels, and confirm the opening hours at the same time. This guide doesn't list them, and rooftop service can change with the season and the weather.
+Treat reservations as essential. For a rooftop with a celebrity name, walk-ins are a gamble, especially on weekend evenings and for terrace seats. Book through the St. Regis Istanbul or Spago's official channels, and confirm the opening hours at the same time. Rooftop service can change with the season and the weather.
 
 A few things smooth the evening:
 

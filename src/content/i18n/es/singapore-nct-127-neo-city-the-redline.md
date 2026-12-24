@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-nct-127-neo-city-the-redline
-srcHash: '746425ef1158'
+srcHash: '3373cae02a23'
 title: 'NCT 127 Neo City: The Redline en Singapur: fechas, entradas y recinto'
 description: 'La gira mundial NCT 127 Neo City: The Redline tenía anunciada su parada en Singapur para el 18 de octubre de 2026, en el Singapore Indoor Stadium de Kallang.'
 quickAnswer: 'La parada singapurense de la gira mundial NCT 127 Neo City: The Redline estaba programada para el 18 de octubre de 2026 en el Singapore Indoor Stadium, en el barrio de Kallang. Desde la estación de MRT Stadium, en la Circle Line, se llegaba al recinto en pocos minutos por un paseo cubierto. Para esquivar las aglomeraciones del final, los fans solían salir por Stadium o caminar hasta la estación de Kallang.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué estación de MRT queda más cerca del Singapore Indoor Stadium?
     a: La de Stadium (CC6), en la Circle Line, comunicada con el recinto por pasillos cubiertos que pasan junto al Kallang Wave Mall. Al terminar el concierto, Kallang (EW10) y Mountbatten (CC7) eran alternativas a las que se podía llegar a pie.
   - q: ¿Dónde se publicaban las fechas de la gira y los enlaces de venta de entradas?
-    a: En los canales oficiales de NCT 127 de SM Entertainment, que recogían el itinerario de la gira y los enlaces de venta. Esta guía no indica precios.
+    a: En los canales oficiales de NCT 127 de SM Entertainment, que recogían el itinerario de la gira y los enlaces de venta.
   - q: ¿Se podía entrar con cámara al concierto?
     a: En los conciertos del Singapore Indoor Stadium se suelen rechazar las cámaras profesionales y las de objetivos intercambiables. La mayoría de los fans usaban el móvil.
   - q: ¿Dónde podían comer y esperar los fans antes del concierto?
@@ -22,7 +22,7 @@ faq:
 
 Una sola fecha y un solo recinto. El grupo NCT 127, de la agencia SM Entertainment, llevaba su gira mundial *Neo City: The Redline* al Singapore Indoor Stadium el 18 de octubre de 2026. Desde su primera gira, todos los conciertos del grupo se han presentado bajo el nombre Neo City, y The Redline era el capítulo más reciente.
 
-El itinerario de la gira y los enlaces de venta de entradas se publicaban en los canales oficiales de NCT 127 de SM Entertainment. Esta guía no recoge repertorio, precios ni horarios.
+El itinerario de la gira y los enlaces de venta de entradas se publicaban en los canales oficiales de NCT 127 de SM Entertainment.
 
 ## Así es el Singapore Indoor Stadium
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-apocalyptica-mexico-city
-srcHash: '6e2e797dc6f5'
+srcHash: '97cedd68a491'
 title: Apocalyptica墨西哥城演唱会：日期、门票与场馆（墨西哥城）
 description: Apocalyptica墨西哥城站是一场周六晚间演出，日期为2027年1月16日，地点是查普尔特佩克森林（Bosque de Chapultepec）边、改革大道（Paseo de la Reforma）上的国家礼堂（Auditorio Nacional）。
 quickAnswer: Apocalyptica墨西哥城站是一场周六晚间演出，日期为2027年1月16日，地点是国家礼堂（Auditorio Nacional）。场馆位于改革大道（Paseo de la Reforma）上，紧挨查普尔特佩克森林（Bosque de Chapultepec）。离场馆最近的地铁站是7号线礼堂站（Auditorio），出站步行不远即到。场馆官网auditorio.com.mx刊有演出日程。
@@ -30,7 +30,7 @@ faq:
 
 国家礼堂是墨西哥城举办大型演唱会的首选室内场馆，可容纳约10,000人，池座坡度陡峭，上方还有层层看台。这种坡度正是关键所在：哪怕坐在高处，也是俯瞰舞台，而不必隔着黑压压的人头平视。对于这样一支乐队来说再合适不过。他们的戏剧张力，恰恰在于台下能看到四只持弓的手臂整齐划一地运动。
 
-场馆在auditorio.com.mx上公布演出信息和购票链接。入场与开演时间以售票页面为准，本文不再重复这些可能变动的数字。
+场馆在auditorio.com.mx上公布演出信息和购票链接。入场与开演时间可能有所调整，以售票页面公布的信息为准。
 
 ## 周六晚上怎么去改革大道
 

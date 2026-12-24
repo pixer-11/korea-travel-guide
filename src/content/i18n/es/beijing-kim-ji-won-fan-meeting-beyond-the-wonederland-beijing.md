@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: beijing-kim-ji-won-fan-meeting-beyond-the-wonederland-beijing
-srcHash: 'd478899e00d3'
+srcHash: 'a4bd4181a779'
 title: 'Encuentro con fans de Kim Ji-won «Beyond the Wonederland» en Pekín: fechas, entradas y recinto (Pekín)'
 description: La fecha del encuentro con fans de Kim Ji-won «Beyond the Wonederland» en Pekín es el 16 de enero de 2027, con entradas a la venta en UUTIX y WeChat.
-quickAnswer: 'La fecha del encuentro con fans de Kim Ji-won «Beyond the Wonederland» en Pekín es el 16 de enero de 2027, y las entradas se venden en UUTIX y WeChat. HighZium Studio organiza esta cita pekinesa, posterior a la gira asiática homónima de la actriz por 7 ciudades. Esta guía no recoge el nombre del recinto, el plano de asientos ni las categorías de precios: esos datos figuran en los canales de venta.'
+quickAnswer: La fecha del encuentro con fans de Kim Ji-won «Beyond the Wonederland» en Pekín es el 16 de enero de 2027, y las entradas se venden en UUTIX y WeChat. HighZium Studio organiza esta cita pekinesa, posterior a la gira asiática homónima de la actriz por 7 ciudades. El nombre del recinto, el plano de asientos y las categorías de precios figuran en los canales de venta.
 faq:
   - q: ¿Cuándo es en Pekín el encuentro con fans «Beyond the Wonederland» de Kim Ji-won?
     a: La fecha de Pekín es el sábado 16 de enero de 2027. Llega después de la gira asiática de la actriz por 7 ciudades, que lleva el mismo título.
@@ -33,7 +33,7 @@ Estos son los datos esenciales.
 - **Organización:** HighZium Studio
 - **Canales de venta:** UUTIX y WeChat
 
-En los canales de venta figuran el recinto, el plano de asientos, la hora de inicio y las categorías de precios. Esta guía no ofrece cifras sobre ninguno de esos aspectos. Las entradas vendidas fuera de UUTIX y WeChat no forman parte de la venta oficial.
+En los canales de venta figuran el recinto, el plano de asientos, la hora de inicio y las categorías de precios. Las entradas vendidas fuera de UUTIX y WeChat no forman parte de la venta oficial.
 
 ## Qué ocurre en la sala
 

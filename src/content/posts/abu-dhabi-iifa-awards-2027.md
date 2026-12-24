@@ -55,7 +55,7 @@ The dates are January 22-23, 2027, and the venue for both nights is Etihad Arena
 - **IIFA Digital Awards**, which honour streaming films and web series
 - **IIFA Awards**, the main film awards night, with celebrity performances
 
-Many fans buy tickets for both nights. Others pick only the main awards. IIFA, the organiser, is the source for the order of the nights, the start times, the performer line-up and the ticket links. This guide names no performers or prices, because the organiser is the only reliable source for either.
+Many fans buy tickets for both nights. Others pick only the main awards. IIFA, the organiser, is the source for the order of the nights, the start times, the performer line-up and the ticket links. The organiser is the only reliable source for the performer line-up and ticket prices.
 
 ## Etihad Arena: the room itself
 

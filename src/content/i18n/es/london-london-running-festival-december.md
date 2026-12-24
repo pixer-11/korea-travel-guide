@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-london-running-festival-december
-srcHash: 'e4e3736ca307'
+srcHash: '05f9ab71d3be'
 title: 'London Running Festival December: fechas, inscripciones y sede (Londres)'
 description: 'La edición de diciembre del London Running Festival es el domingo 6 de diciembre de 2026 en Londres. Ese mismo día hay tres carreras: media maratón, 10 km y 5 km.'
 quickAnswer: 'La edición de diciembre del London Running Festival es el domingo 6 de diciembre de 2026 en Londres. Ese mismo día hay tres carreras: media maratón, 10 km y 5 km. En su web oficial, la organización publica el lugar de salida, los detalles del recorrido y los enlaces de inscripción. Le esperan una mañana fría con pocas horas de luz, el metro con horario de domingo y una ciudad que ya luce su decoración navideña.'
@@ -46,7 +46,7 @@ Las noches del sábado, el Night Tube circula por parte de las líneas Victoria,
 
 ## Inscripciones y qué publica la organización
 
-Las inscripciones se gestionan a través de la organización. En su web oficial figuran los enlaces de cada distancia, junto con la información del día de la carrera y el reglamento. Allí se recogen también los precios, los horarios de salida y la sede; esta guía no incluye ninguno de esos datos.
+Las inscripciones se gestionan a través de la organización. En su web oficial figuran los enlaces de cada distancia, junto con la información del día de la carrera y el reglamento.
 
 Si es su primera carrera y duda qué distancia elegir, las cuentas son sencillas. Un 10 km o una media en diciembre exigen entrenar durante las oscuras tardes de noviembre. El 5 km, en cambio, está al alcance de cualquiera que ya salga a correr varias veces por semana.
 

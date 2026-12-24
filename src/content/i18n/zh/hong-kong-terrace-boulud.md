@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hong-kong-terrace-boulud
-srcHash: '8c2ee53c856a'
+srcHash: 'f06898aa4013'
 title: 香港觅食：中环 Terrace Boulud
 description: Terrace Boulud 是名厨丹尼尔·布鲁德（Daniel Boulud）在香港中环开设的新餐厅，位于太子大厦（LANDMARK PRINCE'S）顶层。这里正是 SEVVA 经营多年的旧址，也是 2026 年最受期待的新店之一。
 quickAnswer: Terrace Boulud 是名厨丹尼尔·布鲁德（Daniel Boulud）在香港中环开设的新餐厅，位于太子大厦（LANDMARK PRINCE'S）顶层。这里正是 SEVVA 经营多年的旧址，也是 2026 年最受期待的新店之一。餐厅刚开业，订位需求旺盛，建议提前预订。出发前请通过餐厅官方渠道确认最新营业时间和订位规定。
@@ -28,7 +28,7 @@ faq:
 
 布鲁德是当今最负盛名的法国厨师之一。他在纽约凭旗舰店 Daniel 成名，之后又借 Café Boulud、Bar Boulud 和 DB Bistro Moderne 把自己的菜带到了其他城市。他的菜以里昂传统为根基，讲究时令，出品则带着美式的精致周到。
 
-布鲁德的餐厅落户中环，本来就注定引人瞩目。再加上选址在 SEVVA 旧址，它便成了 2026 年最热门的新店话题之一。菜单还很新，我们不去猜测具体菜式。本季供应什么，请查看餐厅自家的官方渠道。
+布鲁德的餐厅落户中环，本来就注定引人瞩目。再加上选址在 SEVVA 旧址，它便成了 2026 年最热门的新店话题之一。这份菜单刚推出不久。本季供应什么，请查看餐厅自家的官方渠道。
 
 ## 承接 SEVVA 的旧址
 

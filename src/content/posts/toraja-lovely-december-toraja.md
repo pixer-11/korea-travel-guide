@@ -85,6 +85,6 @@ Cash in rupiah is the norm once you leave Rantepao. ATMs are scarce in the villa
 
 ## Dates, tickets and how long to stay
 
-The festival dates are December 1–31, 2026. Since Lovely December is spread across the region, this guide lists no single venue and no single ticket. Individual sites like Kete Kesu, Londa and Lemo charge their own entry at the gate.
+The festival dates are December 1–31, 2026. Lovely December takes place across the region. Individual sites like Kete Kesu, Londa and Lemo charge their own entry at the gate.
 
 Most visitors spend three to five days in Toraja. That is enough to see the main graves and villages, attend a ceremony and catch some festival events without rushing. Travellers who arrive near Christmas and New Year usually find the busiest atmosphere, and the most competition for rooms in Rantepao.

@@ -25,7 +25,7 @@ gallery: []
 tags:
   - abu dhabi
   - event
-quickAnswer: Elissa Live at Space42 Arena takes place on Saturday, December 19, 2026, at Space42 Arena in Al Raha Beach, Abu Dhabi. Tickets, seating categories and door times sit with the official seller, and this guide names no price. Most fans travel by taxi or ride-hailing app, since Abu Dhabi has no metro.
+quickAnswer: Elissa Live at Space42 Arena takes place on Saturday, December 19, 2026, at Space42 Arena in Al Raha Beach, Abu Dhabi. The official seller handled tickets, seating categories and door times. Most fans travel by taxi or ride-hailing app, since Abu Dhabi has no metro.
 faq:
   - q: When and where does Elissa perform in Abu Dhabi?
     a: Elissa performs on Saturday, December 19, 2026, at Space42 Arena in Al Raha Beach, Abu Dhabi.

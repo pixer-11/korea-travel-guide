@@ -48,7 +48,7 @@ draft: false
 
 Rayhon has three nights here. Her solo concert, billed as "Rayhon Show 2027", has dates of January 18, 19 and 20, 2027. All three are at the Peoples' Friendship Palace in Tashkent.
 
-She is one of Uzbekistan's best-known pop voices. A solo show over consecutive nights in the city's largest concert hall puts it among the bigger Uzbek-language pop events of the winter season. Nothing about the setlist or guest performers appears here because none of it has been made public.
+She is one of Uzbekistan's best-known pop voices. A solo show over consecutive nights in the city's largest concert hall puts it among the bigger Uzbek-language pop events of the winter season.
 
 ## Tickets on iticket.uz
 

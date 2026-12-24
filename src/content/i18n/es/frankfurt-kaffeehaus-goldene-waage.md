@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-kaffeehaus-goldene-waage
-srcHash: 'a527695ee460'
+srcHash: '36a82b6bbdbf'
 title: 'Kaffeehaus Goldene Waage: guía de viaje de Fráncfort (4.6★)'
 description: En Markt 5, dentro de una casa renacentista de entramado de madera frente a la catedral, se encuentra Kaffeehaus Goldene Waage, un café de precio medio en el reconstruido casco antiguo de Fráncfort (Neue Altstadt). Con una valoración de 4.6★ en 1,927 reseñas, le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En el reconstruido casco antiguo de Fráncfort (Neue Altstadt), en Markt 5, se halla Kaffeehaus Goldene Waage, un café de precio medio instalado en una casa renacentista de entramado de madera frente a la catedral. Abre todos los días a las 11am y cierra a las 7pm; los sábados, a las 7:30pm. Los fines de semana, la franja más tranquila va de 11am a 12pm, mientras que de 12pm a 7pm hay mucha afluencia. Si quiere conseguir mesa sin esperar, conviene llegar a la hora de apertura.
@@ -38,7 +38,7 @@ Para tomar café y pastel, calcule entre 45 minutos y una hora. Si además quier
 
 Abre todos los días a las 11am y cierra a las 7pm, salvo los sábados, que lo hace a las 7:30pm. Es, por tanto, una parada para media mañana o para la tarde, no para desayunar.
 
-Los fines de semana, el intervalo tranquilo es breve: **de 11am a 12pm**. De 12pm a 7pm la afluencia no decae en toda la tarde, ya que quienes visitan la catedral y pasean por el casco antiguo ocupan las mesas, y puede que tenga que esperar para sentarse. No disponemos de datos de afluencia entre semana. Aun así, una mañana laborable poco después de las 11am es la apuesta más segura para disfrutar de una mesa tranquila.
+Los fines de semana, el intervalo tranquilo es breve: **de 11am a 12pm**. De 12pm a 7pm la afluencia no decae en toda la tarde, ya que quienes visitan la catedral y pasean por el casco antiguo ocupan las mesas, y puede que tenga que esperar para sentarse. Una mañana laborable poco después de las 11am es la apuesta más segura para disfrutar de una mesa tranquila.
 
 Se trata de un local muy concurrido y con valoraciones sistemáticamente buenas en Google. No espere un rincón secreto frecuentado solo por vecinos, sino un café bien gestionado en una de las calles más visitadas de Fráncfort.
 

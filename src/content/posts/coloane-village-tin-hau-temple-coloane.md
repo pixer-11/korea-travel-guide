@@ -28,7 +28,7 @@ place:
 tags:
   - "coloane village"
   - "historic site"
-quickAnswer: "Tin Hau Temple Coloane is a small Qing-era shrine to the sea goddess in Coloane Village, Macau, a short walk uphill from the waterfront and the Chapel of St Francis Xavier. Plan 15–20 minutes for the temple and pair it with the rest of the village: Tam Kong Temple, the seafront promenade and the original Lord Stow's Bakery. Opening hours aren't published reliably, so check locally before you go out of your way."
+quickAnswer: 'Tin Hau Temple Coloane is a small Qing-era shrine to the sea goddess in Coloane Village, Macau, a short walk uphill from the waterfront and the Chapel of St Francis Xavier. Plan 15–20 minutes for the temple and pair it with the rest of the village: Tam Kong Temple, the seafront promenade and the original Lord Stow''s Bakery. Check opening hours locally before you go out of your way.'
 faq:
   - q: "How do I get to Tin Hau Temple Coloane?"
     a: "Take bus 21A, 25 or 26A to the Coloane Village stop, then walk down towards the seafront and into the lanes behind Largo Eduardo Marques, the square in front of the Chapel of St Francis Xavier. A taxi to 'Lou Wan' (Coloane) works too."
@@ -91,4 +91,4 @@ The temple is the start of a loop. Coloane Village is small enough to walk end t
 
 Weekday mornings suit the village. Day-trippers from Cotai tend to come later in the day, and the bakery queue builds through the afternoon. Macau's summers are hot and humid, with typhoon season peaking from July to September. October to December brings drier air and makes walking the uphill lanes far more pleasant.
 
-The temple's hours aren't published in a reliable form. Small neighbourhood temples usually keep daytime hours, but arriving in the morning or early afternoon is your safest bet. Ask at the Macau Government Tourism Office if you are planning around a festival.
+Small neighbourhood temples usually keep daytime hours, but arriving in the morning or early afternoon is your safest bet. Ask at the Macau Government Tourism Office if you are planning around a festival.

@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: buenos-aires-love-the-90s-argentina
-srcHash: 'd8cb8c94b205'
+srcHash: 'c3df0f7c27a0'
 title: Love The 90s阿根廷站：日期、门票与场馆（布宜诺斯艾利斯）
 description: Love The 90s阿根廷站是一场在布宜诺斯艾利斯Movistar Arena举办的怀旧演唱会，日期为2027年3月13日（星期六）。
-quickAnswer: Love The 90s阿根廷站是一场怀旧演唱会，日期为2027年3月13日（星期六），地点为布宜诺斯艾利斯的Movistar Arena。多组上世纪90年代的流行、舞曲和欧陆舞曲（Eurodance）艺人同台献唱。购票链接和演出顺序由主办方和场馆发布，本页不列出票价和各组登台时间。
+quickAnswer: Love The 90s阿根廷站是一场怀旧演唱会，日期为2027年3月13日（星期六），地点为布宜诺斯艾利斯的Movistar Arena。多组上世纪90年代的流行、舞曲和欧陆舞曲（Eurodance）艺人同台献唱。购票链接和演出顺序由主办方和场馆发布。
 faq:
   - q: Love The 90s阿根廷站在什么时间、什么地点举行？
     a: 日期为2027年3月13日（星期六），场馆为Movistar Arena，位于布宜诺斯艾利斯克雷斯波镇（Villa Crespo）的洪堡街（Humboldt）。
@@ -51,7 +51,7 @@ Movistar Arena是一座室内体育馆，坐落在克雷斯波镇（Villa Crespo
 
 ## 门票、天气与随身物品
 
-购票链接、座位分区和场馆规定由主办方在其官方渠道发布，Movistar Arena也在自己的网站上列出各场活动。本页不列出票价，具体价格以上述页面公布的为准。
+购票链接、座位分区和场馆规定由主办方在其官方渠道发布，Movistar Arena也在自己的网站上列出各场活动。具体票价以上述页面公布的为准。
 
 3月中旬是布宜诺斯艾利斯的夏末，天气温暖，常常比较潮湿，有些傍晚会有雷阵雨经过。场馆在室内，走路和排队时披一件薄外套就够了。
 

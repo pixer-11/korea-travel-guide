@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-aufglet
-srcHash: '9d07ae37b309'
+srcHash: '34cc54c941f1'
 title: 'AUFGLET: guía de viaje de Taipéi'
 description: AUFGLET es la primera sede en el extranjero de la marca surcoreana de cafés de postres, instalada en un local de planta baja en el distrito de Da'an, en Taipéi.
 quickAnswer: AUFGLET es la primera sede en el extranjero de la marca surcoreana de cafés de postres, instalada en un local de planta baja en el distrito de Da'an, en Taipéi. Se trata de una colaboración local con INVINCIBLE y The Antipodean/French Twist, y ya atrae a un público interesado en moda y gastronomía, así que conviene ir un día laborable por la mañana si se quiere conseguir mesa sin esperar. Antes de acercarse, conviene confirmar el horario vigente y si ya se aceptan reservas, ya que un local tan reciente todavía puede estar ajustando su funcionamiento.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente AUFGLET Taipéi?
     a: Se encuentra en el distrito de Da'an, la zona de cafés y boutiques de Taipéi, cerca del Parque Forestal de Da'an (Da'an Forest Park) y de varios campus universitarios. Conviene confirmar la dirección exacta a través de los canales oficiales en redes sociales de AUFGLET antes de ir, ya que los datos de apertura de locales nuevos pueden cambiar.
   - q: ¿Hace falta reservar?
-    a: Todavía no se ha confirmado ni una cosa ni la otra, al tratarse de una apertura reciente. Lo más recomendable es consultar los canales oficiales de AUFGLET o llamar con antelación, y dar por hecho el funcionamiento habitual de una cafetería de mostrador (hacer fila y pedir en caja) como alternativa más probable si no se anuncia ningún sistema de reservas.
+    a: AUFGLET acaba de abrir, así que conviene consultar sus canales oficiales o llamar con antelación para saber si hace falta reservar. Si no se anuncia ningún sistema de reservas, lo más probable es que tengas que hacer fila y pedir en caja, como en una cafetería de mostrador.
   - q: ¿En qué se diferencia este local de AUFGLET Seúl?
     a: Es la primera sucursal de AUFGLET fuera de Corea, desarrollada como colaboración con los operadores locales de Taipéi INVINCIBLE y The Antipodean/French Twist. Cabe esperar la misma identidad centrada en los postres y los eventos pop-up, pero moldeada por personas que conocen bien la escena de cafés de Taipéi.
   - q: ¿Cuál es el mejor momento para ir y evitar las aglomeraciones?

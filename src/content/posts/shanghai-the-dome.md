@@ -13,9 +13,9 @@ faq:
   - q: Where is The Dome in Shanghai and how do I get there?
     a: It's on the Bund, Shanghai's riverfront along the Huangpu. The nearest metro is East Nanjing Road Station (Lines 2 and 10). Walk east along Nanjing Road pedestrian street to the river, which takes roughly ten to fifteen minutes. Confirm the exact street address with the restaurant when you book.
   - q: Do I need a reservation for The Dome?
-    a: Yes, plan on it. Omakase seating is limited by nature, and the restaurant is a new opening in a prime location. Book through the restaurant's own channels and mention any allergies at the same time. Ask whether the bar takes walk-ins, because that hasn't been published.
+    a: Yes, plan on it. Omakase seating is limited by nature, and the restaurant is a new opening in a prime location. Book through the restaurant's own channels and mention any allergies at the same time. Ask whether the bar takes walk-ins.
   - q: What kind of food does The Dome serve?
-    a: Japanese omakase cooked by Chef Terada-San. The chef chooses the dishes and serves them course by course, so there's no menu to order from. We haven't published specific dishes because no menu has been released.
+    a: Japanese omakase cooked by Chef Terada-San. The chef chooses the dishes and serves them course by course, so there's no menu to order from.
   - q: How long should I set aside for dinner?
     a: Plan a full evening. Omakase is a paced, multi-course meal, and The Dome is also a bar, so many guests stay on after the meal. Add time before dinner for a walk along the Bund promenade.
   - q: How do I pay, and should I tip?
@@ -43,7 +43,7 @@ The Dome has opened straight into that view. It is a Japanese omakase restaurant
 
 Omakase translates roughly as "I leave it to you". You don't order from a list. The chef decides what you eat and in what order, one course at a time, according to the season and the day's best produce.
 
-At The Dome, that chef is Terada-San, and the cooking is his. This guide doesn't list which courses arrive or how many. The format does tell you a few things worth knowing before you book:
+At The Dome, that chef is Terada-San, and the cooking is his. The format tells you a few things worth knowing before you book:
 
 - **The meal is paced by the kitchen.** Courses come when they're ready, so arriving late compresses the experience or holds it up.
 - **Dietary needs belong in the booking.** A set sequence is hard to change on the night, so mention allergies or things you don't eat when you reserve.
@@ -53,7 +53,7 @@ At The Dome, that chef is Terada-San, and the cooking is his. This guide doesn't
 
 The second half of the description matters. The Dome is a bar as well as a restaurant, and the backers describe it as lively rather than solemn.
 
-That changes how you might use it. Some omakase rooms feel like a quiet temple to fish. This one is pitched as a place to stay on after dinner, so it makes sense for a celebration, a group, or a late drink once the last course is done. If you'd rather have a drink than the full meal, ask when you book whether the bar takes walk-ins or works separately from dinner. That detail hasn't been published yet.
+That changes how you might use it. Some omakase rooms feel like a quiet temple to fish. This one is pitched as a place to stay on after dinner, so it makes sense for a celebration, a group, or a late drink once the last course is done. If you'd rather have a drink than the full meal, ask when you book whether the bar takes walk-ins or works separately from dinner.
 
 The Fellas Group is behind the project. For you, that means a hospitality operator is running it rather than a lone chef going it alone, which usually shows up in the drinks programme and in how polished the service is.
 
@@ -65,7 +65,7 @@ The Bund is easy to reach and hard to drive to. Taxis and ride-hails crawl along
 - **By ride-hail:** DiDi works in English and lets foreign cards link up. Set the drop-off on the Bund itself and expect slow traffic close to the water.
 - **From Pudong:** the Bund Sightseeing Tunnel and the Huangpu ferries both cross from the Lujiazui side.
 
-This guide doesn't list the exact street address. Confirm it with the restaurant when you book, and save the Chinese address in your phone to show a driver.
+Confirm the exact street address with the restaurant when you book, and save the Chinese address in your phone to show a driver.
 
 ## Booking, paying and eating omakase properly
 

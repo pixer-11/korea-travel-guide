@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: santa-clara-stray-kids-world-tour-run-it-santa-clara
-srcHash: '80f99c63a5ed'
+srcHash: '9b65cacbc54f'
 title: Stray Kids世界巡演[RUN IT]圣克拉拉站：日期、门票与场馆信息（圣克拉拉）
 description: Stray Kids世界巡演[RUN IT]圣克拉拉站是一场体育场演出，场地为加利福尼亚州圣克拉拉的李维斯体育场（Levi's Stadium），日期为2027年5月22日。
 quickAnswer: Stray Kids世界巡演[RUN IT]圣克拉拉站是一场体育场演出，场地为加利福尼亚州圣克拉拉的李维斯体育场（Levi's Stadium），日期为2027年5月22日。门票和活动详情见Live Nation官网livenation.com的活动页面。体育场旁边就有Great America站，多数歌迷搭乘VTA轻轨或区域列车前往。
@@ -28,7 +28,7 @@ faq:
 
 本场的票务合作方是Live Nation。livenation.com上的活动页面汇集了本场的购票链接、座位选择和场馆信息，STAY们一般都以这个页面为准。
 
-大型K-pop体育场演出的转售票价起伏很大。最稳妥的是通过livenation.com官方页面或体育场自身关联渠道购买的门票。票价在那里公布，本文不再列出。
+大型K-pop体育场演出的转售票价起伏很大。最稳妥的是通过livenation.com官方页面或体育场自身关联渠道购买的门票。票价也通过这些渠道公布。
 
 ## 如何前往李维斯体育场
 

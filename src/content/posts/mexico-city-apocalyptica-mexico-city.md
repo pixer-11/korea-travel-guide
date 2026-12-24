@@ -63,7 +63,7 @@ The Mexico City date is Saturday, January 16, 2027, and the venue is Auditorio N
 
 Auditorio Nacional is the city's main indoor hall for big concerts. It holds roughly 10,000 people over a steep floor and tiered upper levels. The rake is the point: even the high seats look down onto the stage rather than across a sea of heads. That suits a band whose drama is in watching four bowing arms move together.
 
-The venue lists its events and ticket links on auditorio.com.mx. Door and show times appear on the ticket listing; this guide does not repeat figures that can change.
+The venue lists its events and ticket links on auditorio.com.mx. Door and show times are listed on the ticketing page and may change.
 
 ## Reaching Reforma on a Saturday night
 

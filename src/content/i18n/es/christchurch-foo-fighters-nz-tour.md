@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-foo-fighters-nz-tour
-srcHash: 'ff8b66823b82'
+srcHash: '2088aaebecb5'
 title: 'Gira de Foo Fighters por Nueva Zelanda: fechas, entradas y recinto (Christchurch)'
 description: 'Gira de Foo Fighters por Nueva Zelanda: el concierto de Christchurch es el martes 19 de enero de 2027 en el One New Zealand Stadium, el estadio cubierto del centro de la ciudad.'
 quickAnswer: 'Gira de Foo Fighters por Nueva Zelanda: el concierto de Christchurch es el martes 19 de enero de 2027 en el One New Zealand Stadium, el estadio cubierto del centro de la ciudad. De las dos fechas en estadios neozelandeses que incluye la gira Take Cover, esta es la primera. La segunda es el 22 de enero de 2027 en el Western Springs Stadium de Auckland.'
@@ -41,7 +41,7 @@ La etapa neozelandesa es breve:
 
 Entre ambos conciertos median tres días. Para el público de la Isla Sur, el de Christchurch suele ser su concierto, porque así se ahorra cruzar el estrecho de Cook o tomar un vuelo nacional hacia el norte. Algunos seguidores incondicionales acuden a las dos noches; desde el aeropuerto de Christchurch salen vuelos frecuentes a Auckland.
 
-Dave Grohl fundó Foo Fighters a mediados de los noventa, tras Nirvana. Entre las canciones que el público espera escuchar figuran "Everlong", "My Hero", "Learn to Fly", "Times Like These", "Best of You" y "The Pretender". En giras anteriores, sus conciertos en estadios han superado a menudo con holgura las dos horas, con Grohl charlando con el público entre tema y tema. Ni el repertorio de la noche ni los posibles teloneros figuran aquí, así que conviene contar con alguna sorpresa.
+Dave Grohl fundó Foo Fighters a mediados de los noventa, tras Nirvana. Entre las canciones que el público espera escuchar figuran "Everlong", "My Hero", "Learn to Fly", "Times Like These", "Best of You" y "The Pretender". En giras anteriores, sus conciertos en estadios han superado a menudo con holgura las dos horas, con Grohl charlando con el público entre tema y tema.
 
 ## Pleno verano a orillas del Ōtākaro
 

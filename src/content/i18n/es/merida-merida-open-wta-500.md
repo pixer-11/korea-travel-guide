@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-merida-open-wta-500
-srcHash: '623a6b1c8f06'
+srcHash: '41b96963797e'
 title: 'Abierto de Mérida (WTA 500): fechas, entradas y sede (Mérida)'
 description: Las fechas del Abierto de Mérida (WTA 500) son del 22 al 28 de febrero de 2027. Esta quinta edición del torneo femenino se juega en el Yucatán Country Club, en el extremo norte de Mérida (México).
 quickAnswer: Las fechas del Abierto de Mérida (WTA 500) son del 22 al 28 de febrero de 2027. La sede de esta quinta edición del torneo femenino es el Yucatán Country Club, en el extremo norte de Mérida (México). Los enlaces para comprar entradas y el orden de juego diario se difunden por los canales oficiales del torneo y por el calendario de la WTA. La mayoría de los visitantes se aloja en el centro histórico de Mérida o en el Paseo de Montejo y llega al club en taxi o con una aplicación de transporte.
@@ -48,7 +48,7 @@ Desde el centro, el trayecto dura alrededor de media hora en cada sentido, y alg
 
 ## Entradas, sesiones y orden de juego
 
-La WTA, organismo que avala el torneo, incluye el Abierto de Mérida en su calendario de wtatennis.com. Los enlaces para comprar entradas se difunden por los canales oficiales del torneo. Esta guía no recoge precios: la plataforma de venta muestra los vigentes para cada sesión y cada zona de asientos.
+La WTA, organismo que avala el torneo, incluye el Abierto de Mérida en su calendario de wtatennis.com. Los enlaces para comprar entradas se difunden por los canales oficiales del torneo. La plataforma de venta muestra los precios vigentes para cada sesión y cada zona de asientos.
 
 El orden de juego diario sigue la práctica habitual de la WTA. Se publica la víspera, una vez terminados los partidos de esa jornada. Solo el primer partido de cada pista tiene hora fija de inicio. Los demás figuran como «a continuación», de modo que su comienzo depende de cuánto duren los anteriores.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-jooyoung-90s-kids-europe-tour
-srcHash: 'd8b72c314aa7'
+srcHash: '09f4193ccdbb'
 title: 'JOOYOUNG 90s Kids Europe Tour en Londres: fecha, entradas y recinto'
 description: La parada londinense de la JOOYOUNG 90s Kids Europe Tour es el viernes 4 de diciembre de 2026, en The Courtyard Theatre, en el barrio de Hoxton.
 quickAnswer: La parada londinense de la JOOYOUNG 90s Kids Europe Tour es el viernes 4 de diciembre de 2026, en The Courtyard Theatre, en Hoxton. Se trata de un pequeño teatro alternativo de Pitfield Street al que se llega con un breve paseo desde la estación de Old Street (Northern line) o desde la de Hoxton, en la red London Overground. Pocas salas de la ciudad ofrecen tanta cercanía para un concierto de R&B coreano.
@@ -62,6 +62,6 @@ Hoxton Square y las calles que bajan hasta Old Street están repletas de pubs y 
 
 ## El lugar de Londres en la gira
 
-Londres es una de las paradas de la gira europea «90s Kids», que lleva a Jooyoung por varias ciudades del continente. La venta de entradas, el horario de apertura de puertas y cualquier restricción de edad para el concierto de The Courtyard Theatre dependen del promotor de la gira y del propio recinto. Esta guía no incluye horarios ni precios.
+Londres es una de las paradas de la gira europea «90s Kids», que lleva a Jooyoung por varias ciudades del continente. La venta de entradas, el horario de apertura de puertas y cualquier restricción de edad para el concierto de The Courtyard Theatre dependen del promotor de la gira y del propio recinto.
 
 Lo que distingue la fecha londinense es el escenario. La música de Jooyoung está pensada para escucharse con auriculares a las dos de la madrugada, y pocas experiencias en directo se acercan tanto a esa sensación como un teatro alternativo de Hoxton.

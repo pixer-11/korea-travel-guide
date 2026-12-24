@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goyang-sbs-gayo-daejeon-2026
-srcHash: '41d015eaa124'
+srcHash: 'c045e3e87b2e'
 title: 'SBS Gayo Daejeon 2026: fechas, entradas y recinto (Goyang)'
 description: Las fechas del SBS Gayo Daejeon 2026 son el 24 y el 25 de diciembre de 2026, y el escenario es KINTEX, el centro de exposiciones de Ilsan, en Goyang, justo al noroeste de Seúl.
 quickAnswer: Las fechas del SBS Gayo Daejeon 2026 son el 24 y el 25 de diciembre de 2026, y el escenario es KINTEX, el centro de exposiciones de Ilsan, en Goyang, justo al noroeste de Seúl. Se trata del gran espectáculo de K-pop con el que SBS despide el año, y tanto las entradas como el cartel se difunden a través de los canales propios de la cadena. La mayoría de los aficionados llega en la línea 3 del metro de Seúl hasta la estación de Daehwa o en taxi, y prefiere alojarse en Ilsan antes que en el centro de Seúl.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a KINTEX desde Seúl?
     a: Hay que tomar la línea 3 del metro de Seúl hasta Daehwa, la estación terminal, y desde allí ir a pie o en un breve trayecto en taxi hasta KINTEX. Desde el centro de Seúl, el viaje dura alrededor de una hora. Desde el aeropuerto de Gimpo, lo más directo es el taxi.
   - q: ¿Quién actúa en el SBS Gayo Daejeon 2026?
-    a: El programa reúne a los grandes nombres del K-pop, y SBS anuncia el cartel por sus canales oficiales. Esta guía no menciona nombres concretos.
+    a: El programa reúne a los grandes nombres del K-pop, y SBS anuncia el cartel por sus canales oficiales.
   - q: ¿Dónde conviene alojarse para el espectáculo?
     a: La mayoría de los visitantes se aloja en Ilsan, en los alrededores de Jeongbalsan, de Juyeop o del propio KINTEX. Así se evita el largo regreso nocturno al centro de Seúl cuando termina la emisión.
   - q: ¿Qué tiempo hace en Goyang a finales de diciembre?
@@ -26,7 +26,7 @@ En Corea, el Gayo Daejeon forma parte de las fiestas tanto como cualquier tradic
 
 ## Cómo es la noche
 
-Más que un concierto al uso, el espectáculo funciona como una larga emisión televisiva. Lo normal es una sucesión de artistas con actuaciones breves, escenarios compartidos y números especiales preparados expresamente para la cita de fin de año. El cartel concreto lo anuncia SBS por sus propios canales, y esta guía no se aventura a adivinarlo.
+Más que un concierto al uso, el espectáculo funciona como una larga emisión televisiva. Lo normal es una sucesión de artistas con actuaciones breves, escenarios compartidos y números especiales preparados expresamente para la cita de fin de año. El cartel concreto lo anuncia SBS por sus propios canales.
 
 Al tratarse de televisión en directo, es la emisión la que marca el ritmo:
 

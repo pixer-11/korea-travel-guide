@@ -52,7 +52,7 @@ Late January in Berlin is cold and short on light. The sky is dark by late after
 
 ## Tickets, venue and where the details live
 
-The organiser publishes the venue, door times and ticket links on its official site. The prices and seating plan are there too, and this guide deliberately leaves them out.
+The organiser publishes the venue, door times and ticket links on its official site. Ticket prices and the seating plan are also available on the organiser's site.
 
 Berlin has several kinds of venue for international pop acts. There are mid-sized concert halls in Friedrichshain and Kreuzberg, and there is the large arena on the Spree beside the East Side Gallery. Each one has its own entry rules, and its website sets out bag sizes and what can come inside.
 

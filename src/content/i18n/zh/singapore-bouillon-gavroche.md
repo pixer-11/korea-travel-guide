@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: singapore-bouillon-gavroche
-srcHash: 'f9765e833806'
+srcHash: 'dfa2fd895c76'
 title: Bouillon Gavroche新加坡分店
 description: Bouillon Gavroche是一家开在乌节路（Orchard Road）文华坊（Mandarin Gallery）内的法式"bouillon"风格餐馆，将19世纪巴黎经典"bouillon"平价餐馆概念首次带入亚洲，在老派装潢的餐厅里快速供应实惠不花哨的法式家常菜。
 quickAnswer: Bouillon Gavroche是一家开在乌节路（Orchard Road）文华坊（Mandarin Gallery）内的法式"bouillon"风格餐馆，将19世纪巴黎经典"bouillon"平价餐馆概念首次带入亚洲，在老派装潢的餐厅里快速供应实惠不花哨的法式家常菜。在乌节路逛街时，这里很适合安排一顿地道的法式午餐或较早的晚餐；由于是新开张的热门店，建议提前预订或先查询排队情况。出发前请直接向餐厅确认最新的营业时间、订位政策和菜单价格，毕竟新店的这些信息变动较为频繁。
 faq:
   - q: Bouillon Gavroche具体在什么位置？
-    a: 位于文华坊（Mandarin Gallery）内，就在乌节路新加坡文华东方酒店（Mandarin Orchard Singapore）旁边的购物商场里。
+    a: 位于文华坊（Mandarin Gallery）内，就在乌节路新加坡乌节希尔顿酒店（Hilton Singapore Orchard，原文华大酒店）旁边的购物商场里。
   - q: 最近的地铁站是哪一个？
     a: 乌节站（Orchard Station，汤申－东海岸线／南北线）或索美塞站（Somerset Station，南北线），两站到文华坊都只需步行片刻。
   - q: 需要提前订位吗？
@@ -26,7 +26,7 @@ Bouillon Gavroche被视为首次把这种19世纪bouillon概念引入亚洲的�
 
 ## 位置与交通
 
-餐厅坐落在乌节路（Orchard Road）文华坊（Mandarin Gallery），也就是新加坡文华东方酒店（Mandarin Orchard Singapore）附属的购物商场内，而乌节路正是新加坡最核心、最易抵达的购物街区之一。乌节路两端各有一座地铁站：乌节站（Orchard Station，汤申－东海岸线与南北线）和索美塞站（Somerset Station，南北线），从文华坊步行到这两站都不远。
+餐厅坐落在乌节路（Orchard Road）文华坊（Mandarin Gallery），也就是新加坡乌节希尔顿酒店（Hilton Singapore Orchard，2022年以前名为文华大酒店）附属的购物商场内，而乌节路正是新加坡最核心、最易抵达的购物街区之一。乌节路两端各有一座地铁站：乌节站（Orchard Station，汤申－东海岸线与南北线）和索美塞站（Somerset Station，南北线），从文华坊步行到这两站都不远。
 
 如果从机场或地铁网络其他站点前来，搭乘南北线是抵达这两个站点最直接的路线。文华坊本身是一座多层商场，以云集时尚精品店和各类餐饮闻名，所以这家bouillon餐馆恰好嵌在游客本来就常会经过的商场里，无需特意绕路前往。
 

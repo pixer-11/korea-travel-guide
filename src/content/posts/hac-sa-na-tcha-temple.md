@@ -67,7 +67,7 @@ Next to the temple you will find:
 
 Walk it. From Senado Square, follow the tiled lanes of Rua de São Domingos and Rua de São Paulo uphill, past the almond-cookie and jerky shops, to the foot of the Ruins steps. Climb them, then bear left around the façade.
 
-The whole loop takes about an hour, including the temple, the wall, the exhibition hall and St. Paul's. This guide doesn't list hours for the temple and hall, so confirm on site or with Macao Government Tourism Office listings before you build a day around them.
+The whole loop takes about an hour, including the temple, the wall, the exhibition hall and St. Paul's. Before you build a day around the temple and exhibition hall, check their opening hours on site or in the Macao Government Tourism Office listings.
 
 ## Stepping inside a working shrine
 

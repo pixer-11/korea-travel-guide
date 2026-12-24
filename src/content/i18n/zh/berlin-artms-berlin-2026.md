@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: berlin-artms-berlin-2026
-srcHash: '102bff8594dd'
+srcHash: '1de9f2b52c87'
 title: ARTMS 2026柏林演唱会：日期、门票与场馆（柏林）
 description: ARTMS 2026柏林演唱会的日程为2026年11月25日（星期三），场地是柏林普伦茨劳贝格区的文化酿酒厂锅炉房与机器房（Kesselhaus & Maschinenhaus Kulturbrauerei），从地铁U2线埃伯斯瓦尔德街站（Eberswalder Straße）步行几分钟即到。
-quickAnswer: ARTMS 2026柏林演唱会的日程为2026年11月25日（星期三），场地是柏林普伦茨劳贝格区的文化酿酒厂锅炉房与机器房（Kesselhaus & Maschinenhaus Kulturbrauerei），从地铁U2线埃伯斯瓦尔德街站（Eberswalder Straße）步行几分钟即到。门票和入场时间由主办方在官网发布，本文不涉及票价，也不列出演出时间。
+quickAnswer: ARTMS 2026柏林演唱会的日程为2026年11月25日（星期三），场地是柏林普伦茨劳贝格区的文化酿酒厂锅炉房与机器房（Kesselhaus & Maschinenhaus Kulturbrauerei），从地铁U2线埃伯斯瓦尔德街站（Eberswalder Straße）步行几分钟即到。门票和入场时间由主办方在官网发布。
 faq:
   - q: ARTMS 2026柏林演唱会的时间和地点是？
     a: 日期为2026年11月25日（星期三），地点是文化酿酒厂锅炉房与机器房（Kesselhaus & Maschinenhaus Kulturbrauerei）。场馆位于柏林普伦茨劳贝格区，由舒尔特海斯（Schultheiss）老啤酒厂建筑群改建而成。
   - q: 离文化酿酒厂最近的车站是哪一站？
     a: 最近的是地铁U2线埃伯斯瓦尔德街站（Eberswalder Straße），步行不远就能到达位于Sredzkistraße和Knaackstraße的入口。M1、M10和M12路有轨电车也在这里停靠。
   - q: 门票和入场时间在哪里发布？
-    a: 购票链接和入场时间由主办方在官网发布。本文不列出票价和演出时间。
+    a: 购票链接和入场时间由主办方在官网发布。
   - q: 演出结束后观众怎么回去？
     a: 演出当天是星期三，而柏林地铁在工作日不通宵运行。深夜出行的人一般改乘夜间巴士，例如沿U2线路行驶的N2路。
   - q: 场馆附近有什么可逛的？

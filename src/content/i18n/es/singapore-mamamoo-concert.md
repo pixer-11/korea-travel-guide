@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-mamamoo-concert
-srcHash: '67cfa74f27fc'
+srcHash: 'efe21d6dde53'
 title: 'Concierto de MAMAMOO: lo que hay que saber (Singapur)'
 description: MAMAMOO tenía previsto actuar en el Singapore Indoor Stadium el 31 de julio de 2026, dentro del recinto de Kallang Sports Hub.
 quickAnswer: El concierto de MAMAMOO en Singapur estaba previsto para el 31 de julio de 2026 en el Singapore Indoor Stadium. El recinto se encuentra en Kallang, al que se llega en MRT por las estaciones Stadium o Kallang, y es el escenario que habitualmente reúne a público de K-pop de todo el sudeste asiático.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Está confirmada la fecha del 31 de julio de 2026?
     a: Esa fue la fecha anunciada para este concierto en el Singapore Indoor Stadium, y también la que figuraba en los listados de la gira.
   - q: ¿Cómo puedo comprar las entradas?
-    a: Los grandes conciertos aquí suelen venderse a través de plataformas como SISTIC, a veces con una preventa para el fan club antes de la venta general. En el anuncio no se publicaron los precios ni las fechas de venta para este show.
+    a: Los grandes conciertos aquí suelen venderse a través de plataformas como SISTIC, a veces con una preventa para el fan club antes de la venta general.
   - q: ¿Con cuánta antelación debo llegar?
     a: En los conciertos de arena, las puertas suelen abrir un par de horas antes de la hora de inicio, lo que da tiempo para pasar el control de seguridad, visitar los puestos de merchandising y encontrar un buen lugar antes del acto de apertura o el video de introducción.
   - q: ¿Qué más puedo hacer cerca antes o después del concierto?

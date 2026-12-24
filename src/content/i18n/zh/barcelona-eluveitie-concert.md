@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: barcelona-eluveitie-concert
-srcHash: '74b7dcc1bdd3'
+srcHash: '1241a80a5947'
 title: Eluveitie巴塞罗那演唱会：日期、门票与场馆
 description: Eluveitie巴塞罗那演唱会的日期为2026年12月2日，地点是波布雷诺（Poblenou）区的多厅俱乐部Razzmatazz，暖场乐队为PAIN和Wolfheart。
 quickAnswer: Eluveitie巴塞罗那演唱会的日期为2026年12月2日，地点是波布雷诺（Poblenou）区的多厅俱乐部Razzmatazz，PAIN和Wolfheart担任暖场。Razzmatazz的演出门票通过场馆官网发售，离场馆最近的地铁站是Marina（L1）和Bogatell（L4）。
@@ -9,7 +9,7 @@ faq:
   - q: Eluveitie巴塞罗那演唱会的时间和地点是？
     a: Eluveitie巴塞罗那站的演出日期为2026年12月2日（周三），地点是波布雷诺区的Razzmatazz。暖场乐队为PAIN和Wolfheart。
   - q: 门票在哪里发售？
-    a: Razzmatazz的演出门票通过场馆官网发售，票价也公布在官网上，本指南不列出具体价格。
+    a: Razzmatazz的演出门票通过场馆官网发售，票价也公布在官网上。
   - q: 怎样乘地铁前往Razzmatazz？
     a: L1红线的Marina站和L4黄线的Bogatell站距离场馆都只有约五分钟步行路程，L4的Llacuna站也很方便。工作日晚上地铁大约午夜停运，所以晚走的观众通常会搭乘NitBus夜班巴士或打车。
   - q: 场馆内部是什么样的？

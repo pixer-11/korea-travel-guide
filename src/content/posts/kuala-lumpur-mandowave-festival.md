@@ -58,7 +58,7 @@ As a one-day show, every act was scheduled for the same date. Fans did not have 
 
 ## Tickets, venue and the paper trail
 
-At big Kuala Lumpur concerts, the organiser sets the entry categories, age rules and gate times. No prices or door times for MandoWave appear here.
+At big Kuala Lumpur concerts, the organiser sets the entry categories, age rules and gate times.
 
 Big concerts in Kuala Lumpur usually use digital tickets on a phone, with QR codes scanned at the gate. Bag checks at the entrance are standard. Concertgoers tend to travel light with one small bag.
 

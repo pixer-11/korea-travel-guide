@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-jay-wheeler-concert
-srcHash: '1f2c7808f1d6'
+srcHash: 'b8a99c7766fa'
 title: 'Concierto de Jay Wheeler en Barcelona: fecha, entradas y recinto'
 description: Jay Wheeler actuará en Barcelona el sábado 19 de diciembre de 2026 en el Palau Sant Jordi, el pabellón olímpico de la montaña de Montjuïc.
 quickAnswer: Jay Wheeler actuará en Barcelona el sábado 19 de diciembre de 2026 en el Palau Sant Jordi, el pabellón olímpico de la montaña de Montjuïc. La mayoría del público llega en metro hasta Espanya (L1/L3) y, desde allí, sube a la Anella Olímpica por las escaleras mecánicas al aire libre o en un breve trayecto de autobús.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se vuelve a casa después del concierto?
     a: Casi todo el público regresa a pie, cuesta abajo, hasta Espanya. Los sábados el metro de Barcelona funciona toda la noche, de modo que al terminar el concierto sigue habiendo trenes.
   - q: ¿Dónde se pueden consultar los precios y el plano de asientos?
-    a: Las categorías de entradas, el plano de asientos y los precios vigentes figuran en el punto de venta oficial del concierto. Esta guía no indica cifras porque cambian con el tiempo.
+    a: Las categorías de entradas, el plano de asientos y los precios vigentes figuran en el punto de venta oficial del concierto. Los precios pueden variar con el tiempo.
   - q: ¿Qué más hay cerca del recinto?
     a: En la misma montaña se encuentran el Estadi Olímpic, la Torre de Comunicaciones de Montjuïc, el Museu Nacional d'Art de Catalunya, la Fundació Joan Miró y el Castillo de Montjuïc. Para comer antes del concierto, lo habitual es acercarse a la Carrer de Blai, en el Poble-sec.
 ---

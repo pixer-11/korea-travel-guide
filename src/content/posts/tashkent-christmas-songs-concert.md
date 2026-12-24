@@ -64,7 +64,7 @@ A Tashkent concert has its own set of habits, and most of them date from the Sov
 - **Payment.** Prices are in Uzbek sum. Local Uzcard and Humo cards and the Payme and Click apps are everywhere. Foreign Visa and Mastercard are accepted less reliably, so many visitors carry some sum in cash.
 - **Flowers.** Audiences often bring bouquets to hand to performers at the end. Kiosks selling single roses are common near the city's concert venues.
 
-Ticket prices are posted at the kassa and on the seller's page; no figure is given here.
+Ticket prices are posted at the kassa and on the seller's page.
 
 ## Christmas in a New Year city
 

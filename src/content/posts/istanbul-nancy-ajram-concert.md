@@ -27,7 +27,7 @@ gallery: []
 tags:
   - istanbul
   - event
-quickAnswer: The Nancy Ajram Concert in Istanbul takes place on December 30, 2026 at Ora Arena, where the Lebanese pop star plays her Arabic hits to a crowd that sings every chorus back. Tickets and seating plans come through the promoter's own sales channels, so this guide prints no prices. Concert-goers usually treat the night as the opening act of Istanbul's New Year week.
+quickAnswer: The Nancy Ajram Concert in Istanbul takes place on December 30, 2026 at Ora Arena, where the Lebanese pop star plays her Arabic hits to a crowd that sings every chorus back. Tickets and seating plans are available through the promoter's own sales channels. Concert-goers usually treat the night as the opening act of Istanbul's New Year week.
 faq:
   - q: When and where is the Nancy Ajram concert in Istanbul?
     a: It takes place on December 30, 2026 at Ora Arena in Istanbul, the night before New Year's Eve.
@@ -90,7 +90,7 @@ Phones come out constantly at Arabic pop shows, and nobody minds. Big ballads tu
 
 ## Tickets and seating
 
-Ticket categories, seating maps and prices sit with the promoter's sales channel for the Ora Arena date. This page names no figures. Resale offers on social media are a common trap at big Istanbul shows. Fans who end up with valid tickets usually bought them from the official seller, not a stranger's message.
+Ticket categories, seating maps and prices sit with the promoter's sales channel for the Ora Arena date. Resale offers on social media are a common trap at big Istanbul shows. Fans who end up with valid tickets usually bought them from the official seller, not a stranger's message.
 
 Standing floor areas at Arabic pop concerts fill fast and get loud. Seated tiers suit families, and many groups bring relatives across generations to a Nancy show.
 

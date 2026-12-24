@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-enhypen-world-tour-blood-saga-in-abu-dhabi
-srcHash: 'c8da3318dc6a'
+srcHash: 'aaf7f389c223'
 title: 'ENHYPEN World Tour ''Blood Saga'' en Abu Dabi: fecha, entradas y recinto (Abu Dabi)'
 description: La gira mundial 'Blood Saga' de ENHYPEN tiene una única fecha en Abu Dabi, el 2 de abril de 2027, en el Etihad Arena de la isla de Yas (Yas Island). Las entradas se venden a través de etihadarena.ae.
 quickAnswer: La gira mundial 'Blood Saga' de ENHYPEN tiene una única fecha en Abu Dabi, el 2 de abril de 2027, y el recinto es el Etihad Arena, en la isla de Yas (Yas Island). Las entradas se venden a través de etihadarena.ae. Se trata del primer concierto propio del grupo en Oriente Medio. Lo habitual entre los fans es llegar en taxi o con aplicaciones de transporte y comer en el paseo marítimo de Yas Bay, junto al recinto.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto 'Blood Saga' de ENHYPEN en Abu Dabi?
     a: La fecha es el 2 de abril de 2027, viernes. El recinto es el Etihad Arena, situado en Yas Bay, en la isla de Yas (Yas Island), Abu Dabi.
   - q: ¿Dónde se venden las entradas?
-    a: En etihadarena.ae, la web oficial del Etihad Arena, se publican las entradas, los planos de asientos y el horario del evento. Los precios figuran allí y no en esta guía.
+    a: En etihadarena.ae, la web oficial del Etihad Arena, se publican las entradas, los planos de asientos y el horario del evento. Los precios también figuran en esa web.
   - q: ¿Cómo suele llegar el público al Etihad Arena?
     a: La mayoría de los fans va en taxi, Uber o Careem. Desde el centro de Abu Dabi el trayecto en coche suele durar entre 25–35 minutos, y desde Dubái, algo más de una hora. Quienes conducen disponen de aparcamiento en Yas Bay.
   - q: ¿Es este el primer concierto de ENHYPEN en Oriente Medio?
@@ -32,7 +32,7 @@ Los datos son pocos y fijos:
 - **Recinto:** Etihad Arena, Yas Bay, isla de Yas (Yas Island), Abu Dabi
 - **Entradas y horario:** publicados en etihadarena.ae, la web oficial del recinto
 
-Los planos de asientos, las categorías y el horario de apertura de puertas figuran en etihadarena.ae. Esta guía no incluye precios de forma deliberada, ya que la única fuente fiable al respecto es la página de venta del propio recinto. En los conciertos de K-pop, la reventa fuera de los canales oficiales es un riesgo conocido, por lo que la mayoría de los fans compra únicamente a través del recinto.
+Los planos de asientos, las categorías y el horario de apertura de puertas figuran en etihadarena.ae. La única fuente fiable para conocer los precios es la página de venta de entradas del propio recinto. En los conciertos de K-pop, la reventa fuera de los canales oficiales es un riesgo conocido, por lo que la mayoría de los fans compra únicamente a través del recinto.
 
 ## Cómo llegar al Etihad Arena
 

@@ -107,7 +107,7 @@ Everything nearby is within a few minutes' walk:
 
 Here's how the strip works. Clifton Hill is busiest on summer weekends and holiday evenings, and these attractions are usually done as a back-to-back crawl. Coming in the morning, near the 10am opening, is a reasonable way to get ahead of families working their way up the hill. A late visit after the dinner rush can also thin things out.
 
-- **Tickets:** buy at the entrance or on Ripley's official site, which lists current prices and any combination passes. We don't print prices here, as they change.
+- **Tickets:** buy at the entrance or on Ripley's official site, which lists current prices and any combination passes. Ticket prices can change.
 - **Payment:** cards are taken as standard across Clifton Hill, and Canadian dollars are the default.
 - **Pace:** it's a one-way, self-guided route. Move at your own speed, but expect to bunch up at the most photographed exhibits.
 - **Kids:** some displays, the shrunken heads especially, are gruesome. Have a quick look before younger children do.

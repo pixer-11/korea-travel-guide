@@ -18,7 +18,7 @@ heroImage:
 tags:
   - jakarta
   - event
-quickAnswer: The Weeknd's AFTER HOURS TIL DAWN World Tour was set for two nights at Jakarta International Stadium (JIS), September 26–27, 2026 — the tour's first Southeast Asian stop. The two dates formed a single run in North Jakarta, a multi-night stay for anyone travelling in. Exact gate times, setlist details, and ticket tiers were not made public, and Live Nation Indonesia handled the Jakarta dates alongside The Weeknd's touring team.
+quickAnswer: The Weeknd's AFTER HOURS TIL DAWN World Tour was set for two nights at Jakarta International Stadium (JIS), September 26–27, 2026 — the tour's first Southeast Asian stop. The two dates formed a single run in North Jakarta, a multi-night stay for anyone travelling in. Live Nation Indonesia handled the Jakarta dates alongside The Weeknd's touring team.
 faq:
   - q: What are the confirmed dates and venue?
     a: September 26 and 27, 2026, at Jakarta International Stadium (JIS) in Tanjung Priok, North Jakarta — the tour's first Southeast Asian stop.

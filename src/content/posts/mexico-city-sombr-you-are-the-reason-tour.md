@@ -51,7 +51,7 @@ eventOrganizer:
 
 The date is Friday, January 29, 2027. Sombr, the New York singer-songwriter whose aching, synth-washed breakup songs took over phones and playlists, brings his You Are the Reason world tour to Pepsi Center WTC. This is his Mexico City stop.
 
-Expect a room full of people who know every word. Songs like "back to friends" and "undressed" grew up on short-form video, so the crowd tends to sing the hooks back louder than the PA. The tour has not published a setlist or an opening act for this show, and this guide doesn't guess at either.
+Expect a room full of people who know every word. Songs like "back to friends" and "undressed" grew up on short-form video, so the crowd tends to sing the hooks back louder than the PA.
 
 ## Inside the WTC complex
 

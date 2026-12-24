@@ -53,8 +53,6 @@ eventVerifiedOn: '2026-12-02'
 
 December 5, 2026 is the date. Rap act Friendly Thug 52 NGG plays Tashkent that night, and the show is in Yunusabad, the large residential district north of the city centre.
 
-This guide covers the act, the date and the district. It does not name the hall, the door time or the support acts. So this guide sticks to what holds true for any concert night in Yunusabad: how to get north, what December feels like, and how Tashkent crowds handle a rap show.
-
 ## The 52 in the name
 
 Russian rap tags often carry numbers, and they usually point to a place. In Russia, 52 is the vehicle registration code for Nizhny Novgorod Oblast, the region on the Volga that the act claims as home. NGG belongs to the same crew identity, and fans chant the letters as readily as the name.

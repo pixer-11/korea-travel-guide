@@ -101,7 +101,7 @@ Weekends are the problem. Saturdays and Sundays stay busy for the whole 10am–5
 
 The gallery rooms run one after another, and visitors take them in roughly the same order. If a room is crowded, keep going and loop back. Space tends to open up once a group has moved on. Here are a few practical things to know:
 
-- **Tickets** are bought at the castle itself. Check the official Füssen museums website or the desk for current prices; none are listed here.
+- **Tickets** are bought at the castle itself. Check the official Füssen museums website or the desk for current prices.
 - **Photography** rules can differ between the courtyard and the galleries. Look for signs before you take the camera out among the panel paintings.
 - **Greetings** are a polite "Grüß Gott" at the desk. That is the normal Bavarian hello, and staff respond warmly to it.
 - **Payment** is often cash in small Bavarian towns, so carry some euros in case the card reader is out.

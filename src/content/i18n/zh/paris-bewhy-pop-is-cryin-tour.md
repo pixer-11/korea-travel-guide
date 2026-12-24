@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paris-bewhy-pop-is-cryin-tour
-srcHash: '3b1cd6716879'
+srcHash: 'd1d9c9990aeb'
 title: BewhY“POP IS CRYIN'”巡演巴黎站：日期、门票与场馆
 description: BewhY“POP IS CRYIN'”巡演巴黎站的日期为2026年10月22日，场馆是位于第11区伏尔泰大道的巴塔克兰剧院（Bataclan）。
 quickAnswer: BewhY“POP IS CRYIN'”巡演巴黎站的日期为2026年10月22日，场馆是位于第11区伏尔泰大道（boulevard Voltaire）的巴塔克兰剧院（Bataclan）。剧院紧邻地铁5号线和9号线的奥贝康普夫站（Oberkampf）。巴塔克兰剧院的演出门票通过剧院官网和法国几大主流票务平台发售。
@@ -13,7 +13,7 @@ faq:
   - q: 巴塔克兰剧院是坐席还是站席？
     a: 以站席为主。舞台前方的主场地不设座位、不分区，上方还有一圈马蹄形楼座环绕。场馆可容纳约1,500人。
   - q: 巴黎站的门票在哪里出售？
-    a: 巴塔克兰剧院的演唱会门票通过剧院官网和法国主流票务平台发售，例如Fnac Spectacles和Ticketmaster France。票价以这些官方售票渠道显示的为准，本页不提供。
+    a: 巴塔克兰剧院的演唱会门票通过剧院官网和法国主流票务平台发售，例如Fnac Spectacles和Ticketmaster France。票价以这些官方售票渠道显示的为准。
   - q: 演出前后，巴塔克兰剧院附近有什么好去处？
     a: 奥贝康普夫街（rue Oberkampf）和让-皮埃尔·坦博街（rue Jean-Pierre Timbaud）上酒吧林立，平价小馆也多。冬季马戏团（Cirque d'Hiver）步行两分钟就到，往北走大约十五分钟则是圣马丁运河（Canal Saint-Martin）。
 ---
@@ -33,7 +33,7 @@ BewhY本名李秉允，2016年在韩国电视说唱选秀节目《Show Me the Mo
 - **地点：** 巴塔克兰剧院（Le Bataclan），50 boulevard Voltaire, 75011 Paris
 - **门票：** 巴塔克兰剧院的演出门票通过剧院官网和法国几大票务平台发售，其中包括Fnac Spectacles和Ticketmaster France
 
-本页不涉及这场演出的票价和入场时间，因此不列具体数字，这些信息都印在门票上。韩国艺人在欧洲首都只演一晚，社交媒体上的转票信息就成了常见的陷阱。想拿到有效二维码的乐迷，一般只认官方售票渠道。
+这场演出的票价和入场时间都印在门票上。韩国艺人在欧洲首都只演一晚，社交媒体上的转票信息就成了常见的陷阱。想拿到有效二维码的乐迷，一般只认官方售票渠道。
 
 ## 走进巴塔克兰剧院
 

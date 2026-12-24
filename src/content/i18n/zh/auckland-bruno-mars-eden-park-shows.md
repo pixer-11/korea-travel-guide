@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-bruno-mars-eden-park-shows
-srcHash: 'd4cffbaf195f'
+srcHash: '2a31f8d2d146'
 title: 火星哥伊甸公园球场演唱会：日期、门票与场馆（奥克兰）
 description: 火星哥布鲁诺·马尔斯（Bruno Mars）奥克兰伊甸公园球场（Eden Park）演唱会日程为2027年3月13日、14日和16日，场馆位于金斯兰（Kingsland）区。三场门票均已售罄。
 quickAnswer: 火星哥布鲁诺·马尔斯（Bruno Mars）奥克兰伊甸公园球场（Eden Park）演唱会日程为2027年3月13日、14日和16日，场馆位于金斯兰（Kingsland）区。三场门票均已售罄。演出当晚球场不对公众开放停车，因此大多数歌迷都选择乘西线（Western Line）火车到金斯兰站，再步行约十分钟到达入口。
@@ -45,7 +45,7 @@ faq:
 
 火星哥出生于檀香山，是一位歌手兼多面手乐器演奏家，代表作有《Just the Way You Are》《Locked Out of Heaven》《24K Magic》，以及与马克·朗森（Mark Ronson）合作的《Uptown Funk》。一直以来，他的现场都以默契的乐队、铜管旋律和编排好的舞蹈动作为骨架，比起流行大制作，更像一场灵魂乐歌舞秀。
 
-他和安德森·帕克（Anderson .Paak）组成的二人组合Silk Sonic也拿过格莱美奖。本文不涉及奥克兰这几场的歌单和暖场嘉宾。现场观众往往从第一首歌起就跟着合唱副歌。
+他和安德森·帕克（Anderson .Paak）组成的二人组合Silk Sonic也拿过格莱美奖。现场观众往往从第一首歌起就跟着合唱副歌。
 
 ## 金斯兰演出之夜怎么过
 

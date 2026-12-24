@@ -59,7 +59,7 @@ faq:
   - q: What kind of food does Babayan Evi serve?
     a: Traditional, generously portioned Cappadocian and Anatolian home-style cooking built around local, seasonal ingredients — the qualities that earned it a Bib Gourmand and a Green Star rather than a fixed tasting-menu format.
   - q: Is Babayan Evi expensive?
-    a: The Bib Gourmand designation specifically denotes good food at moderate prices, so expect reasonable value relative to fine dining, though exact prices should be confirmed directly since they weren't published in detail.
+    a: The Bib Gourmand designation specifically denotes good food at moderate prices, so expect reasonable value relative to fine dining. Confirm exact prices with the restaurant.
   - q: What's the best time of year to combine a meal here with sightseeing?
     a: April–June and September–November offer mild weather ideal for balloon rides and valley walks, making them the most popular (and most crowded) windows to pair with a Cappadocian meal.
 aiGenerated: true

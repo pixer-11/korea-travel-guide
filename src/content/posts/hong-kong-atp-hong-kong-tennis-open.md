@@ -25,7 +25,7 @@ faq:
   - q: Which MTR station is closest?
     a: Tin Hau Station on the Island Line, Exit A2, is a few minutes' walk away. Causeway Bay Station, Exit E, also works, but the walk across the park is longer.
   - q: Where are tickets sold?
-    a: Ticket links and the daily order of play are on the tournament's official site. No prices are listed here.
+    a: Ticket links and the daily order of play are on the tournament's official site.
   - q: What is the weather like for January matches?
     a: January falls in Hong Kong's dry season, with mild, cool days. The stadium court is open-air, and evening sessions can feel chilly, so spectators often bring a light layer.
 aiGenerated: true

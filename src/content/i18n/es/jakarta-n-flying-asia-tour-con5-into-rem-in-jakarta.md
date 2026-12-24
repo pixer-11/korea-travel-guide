@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jakarta-n-flying-asia-tour-con5-into-rem-in-jakarta
-srcHash: '60e263ddd3da'
+srcHash: 'c9bdbb9d8e2d'
 title: 'N.Flying en Yakarta con su gira asiática ''&CON5: into REM'': fechas, entradas y recinto'
 description: 'La gira asiática ''&CON5: into REM'' de N.Flying tiene una sola fecha en Yakarta, el 10 de enero de 2027, en el GBK Basket Hall del complejo Gelora Bung Karno, en Senayan.'
-quickAnswer: 'La gira asiática ''&CON5: into REM'' de N.Flying tiene una sola fecha en Yakarta, el 10 de enero de 2027, y el recinto es el GBK Basket Hall, situado en el complejo Gelora Bung Karno, en Senayan. Las entradas y el horario de apertura de puertas del concierto de 2027 dependen de la empresa local de venta de entradas asociada a la gira, y en esta página no figuran precios. El paso por Indonesia incluye además Surabaya, el 8 de enero de 2027.'
+quickAnswer: 'La gira asiática ''&CON5: into REM'' de N.Flying tiene una sola fecha en Yakarta, el 10 de enero de 2027, y el recinto es el GBK Basket Hall, situado en el complejo Gelora Bung Karno, en Senayan. Las entradas y el horario de apertura de puertas del concierto de 2027 dependen de la empresa local de venta de entradas asociada a la gira. El paso por Indonesia incluye además Surabaya, el 8 de enero de 2027.'
 faq:
   - q: '¿Cuándo y dónde es el concierto &CON5: into REM de N.Flying en Yakarta?'
     a: La fecha de Yakarta es el 10 de enero de 2027. El recinto es el GBK Basket Hall, dentro del complejo Gelora Bung Karno, en Senayan (Yakarta Central).
@@ -22,7 +22,7 @@ faq:
 
 La fecha de Yakarta es el 10 de enero de 2027. El título completo del espectáculo es '2027 N.Flying LIVE &CON5: into REM', y la cita en Yakarta forma parte de la gira asiática de N.Flying. La otra fecha indonesia corresponde a Surabaya, el 8 de enero de 2027. Entre ambos conciertos median dos días, de modo que algunos seguidores asisten a los dos.
 
-N.Flying es una banda surcoreana de la agencia FNC Entertainment. Sus integrantes tocan sus propios instrumentos, con guitarras, bajo y batería en lugar de pistas pregrabadas. Su gran despegue en Corea llegó con «Rooftop», una canción que escaló en las listas del país mucho tiempo después de su lanzamiento. Los conciertos &CON constituyen su serie periódica de directos. Esta guía no recoge ni el repertorio ni la duración del espectáculo.
+N.Flying es una banda surcoreana de la agencia FNC Entertainment. Sus integrantes tocan sus propios instrumentos, con guitarras, bajo y batería en lugar de pistas pregrabadas. Su gran despegue en Corea llegó con «Rooftop», una canción que escaló en las listas del país mucho tiempo después de su lanzamiento. Los conciertos &CON constituyen su serie periódica de directos.
 
 ## GBK Basket Hall, Senayan
 

@@ -36,7 +36,7 @@ faq:
   - q: How do most people get to Spark Arena?
     a: Most take the train or bus to Britomart and walk east along Quay Street or Beach Road, roughly 10–15 minutes. Parking near the arena is limited and traffic is slow after the show, so many fans leave the car at home. Auckland Transport fares take an AT HOP card or a contactless bank card.
   - q: Where are tickets sold for the 2026 Auckland shows?
-    a: Tickets for both nights are sold through the event's promoter and Spark Arena's event listings, which also carry ticket categories and entry rules. This guide does not list prices.
+    a: Tickets for both nights are sold through the event's promoter and Spark Arena's event listings, which also carry ticket categories and entry rules.
   - q: Is the floor standing or seated?
     a: At rock shows the floor at Spark Arena is usually standing general admission, with tiered seating around the bowl. The upper tiers give the best view of the full stage production. The floor is the place for the crowd and the noise.
   - q: What else is near Spark Arena before or after the show?
@@ -57,8 +57,6 @@ Expect black shirts everywhere: tour designs from the 1980s next to new ones, an
 Megadeth fans tend to come for the guitar work. That means fast, technical thrash, and Mustaine's snarl over it.
 
 The two crowds overlap a great deal. Many people at Spark Arena saw both bands decades ago, and a fair number bring the kids they raised on them. A double bill like this works as one long night of metal, not a headliner with a warm-up act.
-
-This guide doesn't list the running order, set times or setlists. Those sit with the promoter and the venue.
 
 ## Inside Spark Arena
 

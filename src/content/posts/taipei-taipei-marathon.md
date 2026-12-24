@@ -82,7 +82,7 @@ Spectators standing on the course for hours tend to bring a light waterproof. A 
 
 ## Entries, bibs and where the details live
 
-This is a participation event, so "tickets" here means race registration. The organiser's official Taipei Marathon site carries the registration information, the event categories and the race-day schedule. Start times, cut-offs and entry fees are set there. We don't repeat them, because they change from year to year.
+This is a participation event, so "tickets" here means race registration. The organiser's official Taipei Marathon site carries the registration information, the event categories and the race-day schedule. Start times, cut-offs and entry fees are set there. They change from year to year.
 
 International entrants usually collect their race packs at a pre-race expo in the days before the race. A passport or ID is normally required at pickup. The organiser's site describes the collection arrangements for each edition.
 

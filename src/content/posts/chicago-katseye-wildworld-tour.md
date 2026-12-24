@@ -57,7 +57,7 @@ The Chicago stop is one date on the Wildworld Tour. The show sits in the arena's
 
 KATSEYE came out of *The Debut: Dream Academy*, the HYBE and Geffen Records competition that searched worldwide for members. The result is a girl group that blends a K-pop training system with an American pop base. Its members come from several countries, and you can hear that in the crowd: fans sing along in a mix of accents.
 
-Songs like "Debut", "Touch" and "Gnarly" made their name online first. Fans tend to know the choreography, not only the lyrics. Expect phones up for the dance breaks and fan chants on cue. This guide doesn't list the tour's setlist or any support acts.
+Songs like "Debut", "Touch" and "Gnarly" made their name online first. Fans tend to know the choreography, not only the lyrics. Expect phones up for the dance breaks and fan chants on cue.
 
 ## Getting to the Near West Side
 
@@ -94,4 +94,3 @@ Most out-of-town fans stay in the Loop or the West Loop. The #20 bus runs betwee
 
 The basics are short: KATSEYE, the Wildworld Tour, the United Center, and November 5, 2026. Arena shows and their official ticket links appear on the United Center's event calendar. Resale sites run separately from that primary sale, and fans in big fandoms often warn each other about fake listings around big dates.
 
-This guide leaves out ticket prices, door times and the set length.

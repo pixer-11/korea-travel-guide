@@ -15,7 +15,7 @@ faq:
   - q: What is the nearest station to Blacklock Birmingham?
     a: Birmingham Snow Hill is the closest rail station, a few minutes' walk away. Birmingham New Street and Grand Central are about ten minutes on foot, and the St Chads and Bull Street tram stops are also close by.
   - q: Do I need to book Blacklock Birmingham?
-    a: Yes, especially for weekend evenings and Sundays. It's a newly opened branch of a popular group, so reserve through the official Blacklock website and confirm hours there, because no opening times have been published here.
+    a: Yes, especially for weekend evenings and Sundays. It's a newly opened branch of a popular group, so reserve through the official Blacklock website and confirm the opening hours there.
   - q: What kind of food does Blacklock serve?
     a: Blacklock is a chophouse that focuses on well-sourced meat, chops in particular, and plates designed for sharing. Check the Birmingham menu on the official site, because dishes may differ from the London and Manchester branches.
   - q: What can I see nearby before or after eating?
@@ -43,7 +43,7 @@ The building is the interesting part. Most chophouses sit in basements or on hig
 
 At Blacklock, the chop is the point. The group takes its name and its style from the old English chophouse, where you come for meat cooked simply over high heat and shared around the table. Its London reputation rests on generous sharing plates and Sunday roasts that people book weeks ahead for.
 
-This guide doesn't list the Birmingham menu. Check it on the official site before you go, and don't assume every London dish will appear here. Expect the chophouse idea to stay the same, though:
+Check the Birmingham menu on the official site before you go, and don't assume every London dish will be available. Expect the chophouse idea to stay the same, though:
 
 - Chops and cuts from named, carefully chosen suppliers
 - Plates built for sharing, not single plated mains

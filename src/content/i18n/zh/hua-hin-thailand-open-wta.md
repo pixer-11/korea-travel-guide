@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hua-hin-thailand-open-wta
-srcHash: '6374a1bfa3aa'
+srcHash: 'b2523f9d86d2'
 title: WTA泰国公开赛（华欣）：日程、门票与场馆
 description: WTA泰国公开赛华欣站的日程为2027年2月8日至14日，是女子网球巡回赛赛历中的一站WTA 125级别赛事。
 quickAnswer: WTA泰国公开赛华欣站的日程为2027年2月8日至14日，属于女子网球巡回赛赛历中的WTA 125级别赛事。WTA官网wtatennis.com设有该赛事页面，赛事周的每日赛程、比赛结果和购票链接都发布在那里。
@@ -26,7 +26,7 @@ faq:
 
 ## 球场、门票与周边小镇
 
-华欣并非第一次举办WTA赛事。往届泰国公开赛和华欣锦标赛（Hua Hin Championships）都在华欣True Arena球场（True Arena Hua Hin）举行，这座硬地网球中心离海滨地带有一段距离。本届赛事的场馆和购票链接以wtatennis.com上的赛事页面为准。本文不列票价，最新价格见官方售票页面。
+华欣并非第一次举办WTA赛事。往届泰国公开赛和华欣锦标赛（Hua Hin Championships）都在华欣True Arena球场（True Arena Hua Hin）举行，这座硬地网球中心离海滨地带有一段距离。本届赛事的场馆和购票链接以wtatennis.com上的赛事页面为准。最新票价公布在官方售票页面上。
 
 每年2月，泰国湾这一带正值旱季。白天阳光充足、气温很高，正午前后的露天看台几乎没有遮阴。观众一般会带上：
 

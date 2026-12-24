@@ -81,7 +81,7 @@ Rise. is at number 44. It goes by its one-word name, full stop included. It is a
 
 Rise. does brunch, and it keeps daytime hours. That is the whole brief, and it shapes how you should use it. There are no evening sittings. The last table of the day is in the late afternoon, not at dinner time.
 
-This guide doesn't cover the house dish or how the kitchen works. The menu at the door, or on the restaurant's own channels, is the reliable source. It is also where you will find current prices. What we can tell you is that reviewers rate it consistently well. That is a high bar on a street with this much choice.
+The menu at the door, or on the restaurant's own channels, is the reliable source. It is also where you will find current prices. Reviewers consistently rate the restaurant highly. That is a high bar on a street with this much choice.
 
 ## Finding 44 Fossgate
 

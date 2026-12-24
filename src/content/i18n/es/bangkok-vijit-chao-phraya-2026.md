@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-vijit-chao-phraya-2026
-srcHash: 'f62a46a47194'
+srcHash: '576bbb8d1b08'
 title: 'VIJIT CHAO PHRAYA 2026: fechas, entradas y sede (Bangkok)'
 description: VIJIT CHAO PHRAYA 2026 fue un festival de luz y sonido a orillas del río Chao Phraya, en Bangkok, con fechas anunciadas del 13 de noviembre al 13 de diciembre de 2026 y espectáculos de iluminación sobre los monumentos de ambas riberas.
 quickAnswer: VIJIT CHAO PHRAYA 2026 fue un festival de luz y sonido en torno al río Chao Phraya, en Bangkok. Las fechas anunciadas eran del 13 de noviembre al 13 de diciembre de 2026, y los monumentos de ambas orillas se iluminaban al caer la noche. El espectáculo podía contemplarse desde parques ribereños, muelles y embarcaciones, en el tramo comprendido entre el puente Rama VIII y la zona de Sathorn. El organizador daba a conocer las fechas, el mapa de los puntos iluminados y las posibles travesías en barco con entrada a través de los canales oficiales del festival.
@@ -51,7 +51,7 @@ Los Chao Phraya Express Boats circulaban sobre todo en horario laboral, con un s
 
 Desde el centro del río, los espectáculos se apreciaban desde otro ángulo: las dos orillas a la vez y los puentes pasando por encima. Los cruceros con cena que zarpan de los muelles cercanos a ICONSIAM, a Asiatique y a los hoteles de Sathorn llevan mucho tiempo recorriendo este tramo, y durante el festival su ruta pasaba junto a los monumentos iluminados.
 
-La opción más sencilla para subir y bajar libremente era el Chao Phraya Tourist Boat, identificado con una bandera azul. Las travesías especiales del festival y sus precios los anunciaban los propios operadores de cruceros y los socios de venta designados por el organizador. Aquí no figura ninguna cifra.
+La opción más sencilla para subir y bajar libremente era el Chao Phraya Tourist Boat, identificado con una bandera azul. Las travesías especiales del festival y sus precios los anunciaban los propios operadores de cruceros y los socios de venta designados por el organizador.
 
 ## Desde la orilla, como un bangkokiano
 

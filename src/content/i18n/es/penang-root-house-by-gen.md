@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: penang-root-house-by-gen
-srcHash: 'ea9638d274a7'
+srcHash: 'b8ddad5e9f58'
 title: Root House by Gēn en Penang
 description: 'Root House by Gēn en Penang, Malasia: un local nuevo y muy comentado. Qué es, dónde está y cómo visitarlo.'
 quickAnswer: Root House by Gēn es un refinado restaurante de cocina chino-malaya instalado dentro del restaurado 1926 Heritage Hotel, en George Town, Penang, y está a cargo del equipo detrás del aclamado restaurante Gēn. La mejor manera de conocerlo es con una cena tranquila que permita apreciar tanto la arquitectura patrimonial como la cocina moderna; y como se trata de un concepto recién inaugurado y muy comentado, conviene reservar con antelación y confirmar el horario vigente antes de ir.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Es necesario reservar?
     a: Se recomienda encarecidamente. Al ser un concepto recién inaugurado y muy comentado del equipo de Gēn, las mesas pueden llenarse con rapidez, sobre todo las noches de fin de semana; conviene reservar con antelación y confirmar directamente con el restaurante el proceso de reserva vigente.
   - q: ¿Qué tipo de comida ofrece?
-    a: Una propuesta refinada y moderna de la cocina chino-malaya. Al momento de escribir esta guía no se habían confirmado platos ni precios concretos, así que conviene revisar los canales propios del restaurante para conocer la oferta actual.
+    a: Una propuesta refinada y moderna de la cocina chino-malaya. Conviene consultar la carta y los precios vigentes en los canales del propio restaurante.
   - q: ¿Cómo llegar sin coche?
     a: El casco antiguo de George Town se recorre muy bien a pie, así que si te alojas dentro de la zona patrimonial probablemente puedas ir caminando. Si vienes de otro punto de la isla, las aplicaciones de transporte privado o los trishaws son la opción más sencilla.
   - q: ¿Qué hay cerca para combinar con la visita?
@@ -32,7 +32,7 @@ Como el casco antiguo de George Town es compacto y se recorre en gran parte a pi
 
 ## Qué esperar en la mesa
 
-Dado lo reciente del lanzamiento de este concepto, los platos y precios exactos aún no se han publicado ampliamente, así que conviene tomar cualquier detalle de menú que se encuentre en internet como provisional hasta confirmarlo directamente con el restaurante. Lo que sí es constante en la cobertura de la apertura es el posicionamiento: cocina chino-malaya reinterpretada con técnica y presentación modernas, servida en un entorno pensado para transmitir cuidado más que informalidad.
+Como el restaurante acaba de abrir, conviene tomar los platos y precios que se encuentren en internet como orientativos hasta confirmarlos directamente con el restaurante. Lo que sí es constante en la cobertura de la apertura es el posicionamiento: cocina chino-malaya reinterpretada con técnica y presentación modernas, servida en un entorno pensado para transmitir cuidado más que informalidad.
 
 Puede esperarse un ritmo más pausado que en un puesto de hawker o un kopitiam: se trata de un restaurante con servicio de mesa, pensado para una comida propiamente dicha y no para un bocado rápido entre paradas turísticas. Dada la trayectoria del equipo detrás de Gēn, es probable que las porciones y el emplatado se orienten hacia un formato de menú degustación o de platos para compartir, más que hacia la tradición del plato único tan propia de la comida callejera de Penang.
 

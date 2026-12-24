@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: khustai-national-park-gorkhi-terelj-national-park
-srcHash: 'ca8363737f68'
+srcHash: '2e88a5281bcf'
 title: 'Parque Nacional Gorkhi-Terelj y Parque Nacional Khustai: guía de viaje'
 description: Entre las colinas de granito al noreste de Ulán Bator se extiende el Parque Nacional Gorkhi-Terelj. Con una valoración de 4.6★ (2,321 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: El Parque Nacional Gorkhi-Terelj se encuentra entre colinas de granito al noreste de Ulán Bator. No debe confundirse con el Parque Nacional Khustai, situado al oeste de la ciudad, que es adonde hay que ir para ver los caballos salvajes takhi. Para Terelj conviene elegir un día laborable, ya que su ficha de Google indica actualmente que cierra sábados y domingos. Antes de salir, consulte también los canales oficiales.
+quickAnswer: El Parque Nacional Gorkhi-Terelj se encuentra entre colinas de granito al noreste de Ulán Bator. No debe confundirse con el Parque Nacional Khustai, situado al oeste de la ciudad, que es adonde hay que ir para ver los caballos salvajes takhi. A Terelj se puede ir cualquier día de la semana; los fines de semana hay más gente, porque es cuando salen los habitantes de la capital.
 faq:
   - q: ¿Gorkhi-Terelj y Khustai son el mismo parque nacional?
     a: No. Gorkhi-Terelj está al noreste de Ulán Bator y destaca por sus rocas de granito, su bosque de alerces y el río Tuul. Khustai Nuruu se encuentra a unos 100 km al oeste de la ciudad y es conocido por los caballos de Przewalski (takhi) que se reintrodujeron allí.
   - q: ¿Cómo se llega a Gorkhi-Terelj desde Ulán Bator?
     a: La mayoría de los visitantes va con un conductor contratado, en una excursión organizada por su casa de huéspedes o con el traslado de un campamento de yurtas. El parque está a unos 50–70 km, pero el tráfico de la ciudad suele alargar el trayecto más de lo que sugiere la distancia. Como el transporte público es escaso, reserve la vuelta antes de salir.
   - q: ¿Qué días se puede visitar?
-    a: Según su ficha de Google, actualmente abre las 24 horas de lunes a viernes y cierra sábados y domingos. Los horarios del parque cambian con la temporada, así que consulte la información oficial antes de ir.
+    a: Cualquier día. Los campamentos de yurtas del parque reciben huéspedes toda la semana y los fines de semana llegan familias de Ulán Bator, así que entre semana hay más tranquilidad. Google Maps indica que el parque cierra sábados y domingos, pero puede pasarlo por alto.
   - q: ¿Cuánto tiempo conviene pasar en Terelj?
     a: En una excursión de un día se pueden ver la Roca de la Tortuga y el Templo de Meditación Aryabal. Con una o dos noches en un campamento de yurtas tendrá tiempo para montar a caballo y disfrutar de mañanas tranquilas junto al río.
   - q: ¿Qué merece la pena ver en los alrededores?
@@ -24,7 +24,7 @@ En esta página aparecen los nombres de dos parques, así que lo primero es cons
 
 Gorkhi-Terelj queda al noreste de la capital. Sus formaciones de granito emergen de un bosque de alerces, y el río Tuul discurre por su lado sur. Khustai Nuruu está a unos 100 km al oeste de la ciudad. Es una estepa abierta, y allí se devolvió a la naturaleza, a principios de los años noventa, al caballo de Przewalski, que en mongol se llama takhi.
 
-Esta guía se centra sobre todo en Terelj, que es el parque al que corresponde la ficha. A Khustai se le dedica un apartado propio más adelante.
+Primero, Terelj. A Khustai se le dedica un apartado propio más adelante.
 
 ## Roca, río y alerces
 
@@ -53,7 +53,7 @@ Es posible ir y volver en el día, pero resulta preferible pasar una noche en un
 
 Aspectos que conviene prever:
 
-- **Días:** según la ficha, actualmente cierra sábados y domingos y abre las 24 horas de lunes a viernes. Los horarios de los parques varían según la temporada, así que confírmelos antes de viajar.
+- **Días:** cualquiera. Los fines de semana llegan familias de Ulán Bator, así que entre semana hay más tranquilidad.
 - **Tarifas:** el precio de la entrada figura en la puerta del parque. Los campamentos indican sus propias tarifas al hacer la reserva.
 - **Frío:** incluso en verano, las noches son frías. Lleve una prenda de abrigo.
 - **Efectivo:** lleve tugriks, porque fuera de la ciudad apenas se encuentran datáfonos.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-enhypen-world-tour-blood-saga-in-london
-srcHash: '05e7b33da80e'
+srcHash: '9df4b2ed989a'
 title: 'ENHYPEN WORLD TOUR ''BLOOD SAGA'' IN LONDON: fechas, entradas y recinto (Londres)'
 description: Las fechas de ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON en The O2, en la península de Greenwich, son el 8 y el 9 de marzo de 2027. Esas dos noches cierran el paso de la gira por el Reino Unido.
 quickAnswer: Las fechas de ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON en The O2, en la península de Greenwich, son el 8 y el 9 de marzo de 2027. Esas dos noches cierran el paso de la gira por el Reino Unido. El recinto está justo encima de la estación de North Greenwich, en la línea Jubilee. En la cartelera de eventos de The O2 figuran las entradas, la hora de apertura de puertas y las normas sobre bolsos de cada noche.
@@ -28,7 +28,7 @@ Desde cualquier punto del Támesis, el edificio salta a la vista. Su techo de lo
 
 El título encaja con un grupo que lleva la mitología vampírica por bandera desde su debut. ENHYPEN nació en 2020 del programa de supervivencia *I-LAND*, bajo el sello BELIFT LAB. Ya desde sus primeros lanzamientos, sus videoclips y los conceptos de sus álbumes tejieron una historia de sangre, sed y romance oscuro.
 
-Con un nombre como 'Blood Saga', la gira se adentra de lleno en ese universo. Es de esperar que el fandom, conocido como ENGENE, se vista para la ocasión, lo que suele traducirse en rojos intensos, encaje negro y pancartas hechas a mano. Esta guía no recoge el repertorio ni la puesta en escena.
+Con un nombre como 'Blood Saga', la gira se adentra de lleno en ese universo. Es de esperar que el fandom, conocido como ENGENE, se vista para la ocasión, lo que suele traducirse en rojos intensos, encaje negro y pancartas hechas a mano.
 
 ## Cómo llegar a North Greenwich
 

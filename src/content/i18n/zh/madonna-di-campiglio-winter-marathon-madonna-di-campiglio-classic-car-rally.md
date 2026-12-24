@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madonna-di-campiglio-winter-marathon-madonna-di-campiglio-classic-car-rally
-srcHash: 'a9bb70ef2c6b'
+srcHash: 'f8614547eb02'
 title: 冬季马拉松（马东纳迪坎皮格里奥老爷车拉力赛）：日期、门票与场地（马东纳迪坎皮格里奥）
 description: 冬季马拉松（马东纳迪坎皮格里奥老爷车拉力赛）日程为2027年1月21日至24日。第39届赛事以马东纳迪坎皮格里奥为大本营，这座滑雪胜地位于特伦蒂诺的布伦塔白云石山区。
 quickAnswer: 冬季马拉松（Winter Marathon，马东纳迪坎皮格里奥老爷车拉力赛）日程为2027年1月21日至24日。第39届赛事以马东纳迪坎皮格里奥（Madonna di Campiglio）为大本营，这座滑雪胜地位于特伦蒂诺的布伦塔白云石山区。赛程、路线和报名信息由主办方在 wintermarathon.it 上发布。对观众来说，看点集中在两处：一是积雪覆盖的山路，二是老爷车云集的小镇中心。
@@ -47,6 +47,6 @@ faq:
 
 ## 赛程、门票与住宿
 
-赛程、路线、报名信息以及面向观众的相关信息，均由主办方在官方网站 wintermarathon.it 上发布。本文不列出价格，报名费或接待服务的费用以官网所列为准。
+赛程、路线、报名信息以及面向观众的相关信息，均由主办方在官方网站 wintermarathon.it 上发布。报名费或接待服务的费用以官网所列为准。
 
 赛事恰逢滑雪旺季，马东纳迪坎皮格里奥的酒店里也住满了滑雪客。度假村客满时，游客通常住到山谷下方的平佐洛，那里与小镇有缆车和公路相连；也可以翻过山口，住在索莱山谷的 Folgarida 和 Marilleva。不少车迷会把观赛和在 Skiarea Campiglio Dolomiti di Brenta 滑雪场滑几天雪结合起来：白天滑雪，晚上看车。

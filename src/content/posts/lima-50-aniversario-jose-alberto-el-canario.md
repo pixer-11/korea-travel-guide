@@ -55,7 +55,7 @@ The date is Saturday, January 16, 2027. The venue is the Explanada del Parque de
 - **Venue:** Explanada del Parque de la Exposición, Lima
 - **Tickets and schedule:** Teleticket, at compra.teleticket.com.pe
 
-Ticket tiers, prices, door times and any supporting acts are posted on that Teleticket page. They aren't repeated here, because figures copied secondhand are the ones that go wrong.
+Ticket tiers, prices, door times and any supporting acts are posted on that Teleticket page.
 
 ## The whistle behind "El Canario"
 
@@ -63,7 +63,7 @@ The nickname is literal. José Alberto whistles, and he does it in the middle of
 
 He came up through Típica 73, one of the hard-driving New York salsa bands of the 1970s. He then went solo and became one of the main voices of salsa romántica, the smoother, love-song style that dominated Latin radio from the late 1980s.
 
-So a fiftieth-anniversary set covers a lot of ground. It may include the brassy dance-floor salsa of his early years and the slower, sing-along romantic numbers. This guide makes no claim about the exact setlist, and secondhand song lists are guesswork.
+So a fiftieth-anniversary set covers a lot of ground. It may include the brassy dance-floor salsa of his early years and the slower, sing-along romantic numbers. Secondhand song lists are guesswork.
 
 ## Why Lima turns out for salsa
 

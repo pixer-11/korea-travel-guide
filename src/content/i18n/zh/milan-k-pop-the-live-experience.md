@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: milan-k-pop-the-live-experience
-srcHash: 'ff95e038fef9'
+srcHash: 'f9fa62a6d613'
 title: K-POP The Live Experience米兰站：日期、门票与场馆
 description: K-POP The Live Experience米兰站的演出日期为2026年12月8日，场地是位于拉尔加街（Via Larga）的乔治·加贝尔抒情剧院（Teatro Lirico Giorgio Gaber），步行到米兰大教堂只需几分钟。
 quickAnswer: K-POP The Live Experience米兰站的演出日期为2026年12月8日，场地是拉尔加街（Via Larga）上的乔治·加贝尔抒情剧院（Teatro Lirico Giorgio Gaber），离米兰大教堂只有几分钟步行路程。这是一场韩流致敬演唱会，登台的并非原版偶像，看点在于歌曲本身、整齐的编舞，以及满场粉丝的齐声合唱。离剧院最近的地铁站是M3黄线的米索里站（Missori）。购票链接和座位信息由主办方在官网发布。
@@ -32,7 +32,7 @@ faq:
 
 ## 门票与选座
 
-演出日期、场馆信息和购票链接由主办方在官网发布，剧院也有自己的节目单。本文不列出演出阵容、票价和入场时间。
+演出日期、场馆信息和购票链接由主办方在官网发布，剧院也有自己的节目单。
 
 意大利剧院的座位通常用以下几个常见术语来区分：
 

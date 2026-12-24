@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: 'fcf75967a814'
+srcHash: '01311f252ab1'
 title: ソンバー「You Are the Reason Tour」メキシコシティ公演：日程・チケット・会場ガイド
 description: ソンバー（Sombr）の「You Are the Reason Tour」メキシコシティ公演は、2027年1月29日、コロニア・ナポレスのペプシ・センターWTCが会場です。
 quickAnswer: ソンバー（Sombr）の「You Are the Reason Tour」メキシコシティ公演は、2027年1月29日、コロニア・ナポレス（Colonia Nápoles）にあるペプシ・センターWTC（Pepsi Center WTC）が会場です。インスルヘンテス・スル通り（Avenida Insurgentes Sur）沿いに建つワールド・トレード・センターの複合施設内の屋内アリーナで、メトロブス1号線のポリフォルム（Poliforum）停留所から少し歩けば着きます。
@@ -22,7 +22,7 @@ faq:
 
 公演日は2027年1月29日（金）です。胸を締めつけるような失恋ソングをシンセの音色で包み込み、スマートフォンやプレイリストを席巻したニューヨーク出身のシンガーソングライター、ソンバー。そのワールドツアー「You Are the Reason」のメキシコシティ公演の会場が、ペプシ・センターWTCです。
 
-客席は歌詞をすべて覚えているファンで埋め尽くされるでしょう。「back to friends」や「undressed」といった曲はショート動画を通じて広まったため、サビになるとスピーカーの音をかき消すほどの大合唱が起きがちです。この公演のセットリストや前座はツアー側から発表されておらず、本ガイドでもどちらについても推測はしません。
+客席は歌詞をすべて覚えているファンで埋め尽くされるでしょう。「back to friends」や「undressed」といった曲はショート動画を通じて広まったため、サビになるとスピーカーの音をかき消すほどの大合唱が起きがちです。
 
 ## WTC複合施設の中へ
 

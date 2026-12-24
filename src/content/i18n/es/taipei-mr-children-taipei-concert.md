@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-mr-children-taipei-concert
-srcHash: '4ae5caf53b7c'
+srcHash: '4dc6b7a753c4'
 title: 'Concierto de Mr.Children en Taipéi: fechas, entradas y recinto (Taipéi)'
 description: 'Las fechas del concierto de Mr.Children en Taipéi son el 26 y el 27 de diciembre de 2026: dos noches de la banda de rock japonesa en la capital de Taiwán, un sábado y un domingo.'
 quickAnswer: 'Las fechas del concierto de Mr.Children en Taipéi son el 26 y el 27 de diciembre de 2026: dos noches de la banda de rock japonesa en la capital de Taiwán, un sábado y un domingo. En su web oficial, el organizador publica el recinto, los horarios y los enlaces de venta de entradas. Para moverse por Taipéi, la mayoría de los aficionados utiliza el MRT y paga con la tarjeta EasyCard.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se suelen comprar las entradas?
     a: En Taiwán, los grandes conciertos suelen venderse a través de las principales plataformas de venta de entradas del país, a menudo con entradas nominativas o vinculadas a un documento de identidad. La ley taiwanesa sanciona la reventa por encima del precio original, por lo que los aficionados recurren a los canales de venta oficiales que indica el organizador.
   - q: ¿Qué canciones podrían tocar?
-    a: No se conoce el repertorio. En sus conciertos, Mr.Children suele combinar temas recientes con clásicos de siempre como "innocent world", "Tomorrow never knows", "Sign" y "HANABI".
+    a: En sus conciertos, Mr.Children suele combinar temas recientes con clásicos de siempre como "innocent world", "Tomorrow never knows", "Sign" y "HANABI".
   - q: ¿Qué tiempo hace en Taipéi a finales de diciembre?
     a: Fresco y a menudo húmedo, sobre todo por la noche. La mayoría de los asistentes lleva una chaqueta ligera que se pueda guardar fácilmente, y también es habitual llevar paraguas.
   - q: ¿Qué más se puede hacer en Taipéi ese fin de semana?
@@ -37,7 +37,7 @@ Figuran entre los artistas que más discos han vendido en la historia de la mús
 - "HANABI"
 - "GIFT"
 
-Esta guía no recoge el repertorio de estas dos noches en Taipéi. En sus conciertos, Mr.Children suele combinar temas recientes con las baladas que les dieron fama. La voz de Sakurai sostiene tanto los grandes estribillos de estadio como las estrofas íntimas acompañadas al piano.
+En sus conciertos, Mr.Children suele combinar temas recientes con las baladas que les dieron fama. La voz de Sakurai sostiene tanto los grandes estribillos de estadio como las estrofas íntimas acompañadas al piano.
 
 ## Entradas, recinto y detalles importantes
 

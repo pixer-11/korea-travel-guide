@@ -56,7 +56,7 @@ The setting is worth knowing before you picture the night. The gymnasium is a cl
 
 Jackson Wang is a Hong Kong-born singer, rapper and producer. He first became famous as a member of the K-pop group GOT7. Before music, he competed as a fencer for Hong Kong, and audiences still notice that athlete's physicality in how he moves on stage.
 
-Since going solo he has worked largely through his own label, Team Wang. He moves between English, Mandarin, Cantonese and Korean, which matters in Guangzhou: this is a Cantonese-speaking city, and a few lines in the local language usually go down well in Guangdong. The name MAGICMAN continues the title of his 2022 album *MAGIC MAN*. The setlist and running order are not covered here, and no support acts are listed.
+Since going solo he has worked largely through his own label, Team Wang. He moves between English, Mandarin, Cantonese and Korean, which matters in Guangzhou: this is a Cantonese-speaking city, and a few lines in the local language usually go down well in Guangdong. The name MAGICMAN continues the title of his 2022 album *MAGIC MAN*.
 
 ## Baiyun Avenue on a show night
 
@@ -83,7 +83,7 @@ Many people arrive with a fan-made gift bag or a slogan towel in hand. Swapping 
 
 The dates, the venue and the official ticket links come from the tour organiser and its authorised sellers. In mainland China, concerts of this size normally sell through big ticketing apps such as Damai, which handle the real-name registration. Overseas buyers usually need a passport number to complete the purchase.
 
-No ticket prices are given here. Seat maps and price tiers appear on the authorised ticketing page for each night. Unofficial resellers outside those channels are the main way fans lose money on mainland shows.
+Seat maps and price tiers appear on the authorised ticketing page for each night. Unofficial resellers outside those channels are the main way fans lose money on mainland shows.
 
 ## Baiyun Mountain, the morning after
 

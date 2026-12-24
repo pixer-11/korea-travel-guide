@@ -17,7 +17,7 @@ faq:
   - q: Do I need a reservation?
     a: Yes. Given the recent two-star promotion, expect high demand and book as far ahead as possible rather than walking in.
   - q: What are NOBUO's opening hours?
-    a: These aren't listed here reliably; confirm current hours and reservation windows on NOBUO's own listing or the Michelin Guide Taiwan page before you go.
+    a: Confirm current hours and reservation windows on NOBUO's own listing or the Michelin Guide Taiwan page before you go.
   - q: What else can I do nearby if I can't get a table?
     a: The Taiwan Literature Base is a short walk away and makes for a worthwhile visit on its own, along with the surrounding low-rise lanes near Qidong Street.
 aiGenerated: true

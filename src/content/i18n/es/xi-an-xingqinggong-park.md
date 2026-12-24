@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-xingqinggong-park
-srcHash: '4f37a2dc404d'
+srcHash: '0b7fa20ceae1'
 title: 'Parque Xingqinggong: Guía de Viaje de Xi''an (4.6★)'
 description: 'El Parque Xingqinggong se ubica en el extremo oriental del distrito de Beilin, en Xi''an, sobre los antiguos terrenos del palacio del emperador Xuanzong de la dinastía Tang, y recibe muchas menos multitudes que los Guerreros de Terracota o la Torre de la Campana. 4.6★ (110 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Xingqinggong se ubica en el extremo oriental del distrito de Beilin, en Xi'an, sobre los antiguos terrenos del palacio del emperador Xuanzong de la dinastía Tang, y recibe muchas menos multitudes que los Guerreros de Terracota o la Torre de la Campana. Conviene ir por la mañana para ver a los vecinos practicando tai chi y bailes de salón, o en primavera, cuando florecen las peonías y los cerezos. Es una parada fácil de sumar si se está cerca de la Universidad Jiaotong de Xi'an o de la zona de la Gran Pagoda del Ganso Salvaje, y con una o dos horas basta para recorrerlo con calma.
@@ -49,7 +49,7 @@ Conviene calcular una hora para dar una vuelta completa al lago, o dos si se qui
 
 Xingqinggong fue la residencia principal del emperador Xuanzong durante gran parte de su reinado, y allí se desarrolló buena parte del drama cortesano en torno a Yang Guifei, una de las llamadas Cuatro Grandes Bellezas de China. Vale la pena buscar los carteles informativos cerca de los pabellones principales, aunque su traducción al inglés es irregular, así que llegar con una idea básica de la historia de Xuanzong y Yang Guifei hace que el paseo cobre mucho más sentido.
 
-No hay una puerta de acceso que cobre entrada aparte, como sí ocurriría en un museo palaciego: funciona como un parque público de la ciudad. Conviene confirmar el horario de apertura vigente antes de la visita, ya que no se detalla aquí, aunque los parques públicos de Xi'an suelen abrir temprano y cerrar por la noche.
+No hay una puerta de acceso que cobre entrada aparte, como sí ocurriría en un museo palaciego: funciona como un parque público de la ciudad. Conviene confirmar el horario de apertura vigente antes de la visita, aunque los parques públicos de Xi'an suelen abrir temprano y cerrar por la noche.
 
 ## Cómo integrarse con los habituales de la mañana
 

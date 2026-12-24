@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-niji-sushi-izakaya
-srcHash: '55c4b6a24ad4'
+srcHash: '212614560541'
 title: 'NIJI Sushi Izakaya: dónde comer en Kuala Lumpur'
 description: NIJI Sushi Izakaya es un restaurante independiente ubicado en Changkat Bukit Bintang, en Kuala Lumpur, que se presenta como el primer sushi izakaya moderno de Malasia.
 quickAnswer: NIJI Sushi Izakaya es un restaurante independiente ubicado en Changkat Bukit Bintang, en Kuala Lumpur, que se presenta como el primer sushi izakaya moderno de Malasia. Es la dirección indicada si busca pescado japonés traído por avión y reinterpretado por una cocina de formación francesa. El local cuenta con varios niveles de mesas y una terraza, en lugar de una barra reducida, por lo que se adapta tanto a una cena íntima como a grupos numerosos. Conviene confirmar el horario vigente y reservar con antelación, ya que se trata de un local recién abierto y muy solicitado.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de comida ofrece NIJI?
     a: Sushi moderno y platos de estilo izakaya elaborados con pescado japonés traído por avión, con un toque fusión que aporta un chef formado bajo las órdenes de Joël Robuchon. Hay tanto sushi y sashimi crudos como platos cocinados con influencia francesa.
   - q: ¿Existe un menú fijo o precios establecidos?
-    a: Aquí no se publican precios ni un menú fijo, ya que la oferta cambia según el pescado que llega cada día. Pregunte al personal por el pescado del día y cuente con precios altos, típicos de un concepto de sushi con pescado traído por avión.
+    a: La oferta cambia según el pescado que llega cada día. Pregunte al personal por el pescado del día y cuente con precios altos, típicos de un concepto de sushi con pescado traído por avión.
   - q: ¿Qué se puede hacer después en los alrededores?
     a: Changkat Bukit Bintang está repleta de bares para tomar una copa después de cenar, y tanto Pavilion KL como la calle comercial Bintang Walk quedan a pocos minutos a pie.
 ---

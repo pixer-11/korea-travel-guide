@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: macau-nct-wish-2nd-concert-tour-into-the-wish-in-macau
-srcHash: 'b792792cc584'
+srcHash: '54bf689de32b'
 title: NCT WISH 2nd Concert Tour 'INTO THE WISH' マカオ公演：日程・チケット・会場ガイド（マカオ）
 description: NCT WISH 2nd Concert Tour 'INTO THE WISH' のマカオ公演は、2027年3月26日〜28日の3日間です。会場はコタイにある複合リゾート、ギャラクシー・マカオ内のギャラクシー・アリーナです。
 quickAnswer: NCT WISH 2nd Concert Tour 'INTO THE WISH' のマカオ公演は、2027年3月26日〜28日の3日間です。会場はコタイ（路氹）の複合リゾート、ギャラクシー・マカオ（Galaxy Macau）内にあるギャラクシー・アリーナ（Galaxy Arena）です。チケットと公演スケジュールは、主催者の公式サイトgalaxymacau.com内のチケット販売イベント一覧に掲載されています。
@@ -30,7 +30,7 @@ faq:
 
 NCT WISHは、SMエンターテインメントに所属するNCTのユニットで、韓国と日本を拠点に活動しています。メンバーはシオン、リク、ユウシ、ジェヒ、リョウ、サクヤの6人です。明るくアップテンポな楽曲が多く、ステージ演出には学生らしい、青春の成長物語のような雰囲気があります。
 
-「INTO THE WISH: Face Our WISH」というタイトルからもわかるとおり、今回はファンミーティングではなく、2度目の本格的なコンサートツアーです。セットリストや公演時間はここでは扱っていません。各日程の公式な公演情報は、ギャラクシー・マカオのチケット販売ページに掲載されています。
+「INTO THE WISH: Face Our WISH」というタイトルからもわかるとおり、今回はファンミーティングではなく、2度目の本格的なコンサートツアーです。各日程の公式な公演情報は、ギャラクシー・マカオのチケット販売ページに掲載されています。
 
 ## チケットと公式ページ
 

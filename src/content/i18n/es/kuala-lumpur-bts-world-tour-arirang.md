@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-bts-world-tour-arirang
-srcHash: '212d1b16d951'
+srcHash: '1a634409938c'
 title: 'BTS World Tour ARIRANG en Kuala Lumpur: fechas, entradas y recinto'
 description: La gira BTS World Tour ARIRANG llega a Kuala Lumpur los días 12 y 13 de diciembre de 2026. Ofrecerá dos conciertos en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), dentro del complejo deportivo de Bukit Jalil, al sur del centro de la ciudad.
 quickAnswer: La gira BTS World Tour ARIRANG llega a Kuala Lumpur los días 12 y 13 de diciembre de 2026. Ofrecerá dos conciertos en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), dentro del complejo deportivo de Bukit Jalil, al sur del centro de la ciudad. Las puertas del estadio quedan a pocos minutos a pie de la estación Bukit Jalil, en la línea Sri Petaling del LRT. Como las carreteras y los aparcamientos se colapsan las noches de concierto, la mayoría de los fans opta por el tren.
@@ -49,7 +49,7 @@ Tras un concierto con las entradas agotadas, lo complicado no es la llegada del 
 
 Diciembre coincide con la estación lluviosa en Malasia, y en Kuala Lumpur son frecuentes los aguaceros por la tarde y la noche. Como el terreno de juego no tiene cubierta, el público de pista suele llevar un chubasquero ligero. Además, en los grandes estadios es habitual que se prohíban los paraguas en las gradas.
 
-El organizador y su plataforma de venta de entradas publican en sus canales oficiales los horarios, los planos de asientos y las normas de acceso. Allí encontrará la información oficial sobre cualquier aspecto que no se trate en esta página.
+El organizador y su plataforma de venta de entradas publican en sus canales oficiales los horarios, los planos de asientos y las normas de acceso.
 
 En cuanto al alojamiento, los visitantes suelen elegir entre la zona del estadio y los alrededores de la línea de tren:
 

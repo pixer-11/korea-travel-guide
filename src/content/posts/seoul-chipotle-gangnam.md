@@ -11,7 +11,7 @@ tags:
 quickAnswer: Chipotle Gangnam is the chain's first restaurant in Asia, opened in early September 2026 in Seoul's Gangnam district. It's a joint-venture pilot location that's drawn viral attention on Korean social media, with waits reported up to three hours, so go early or expect to queue. Check current hours and any reservation options before heading over.
 faq:
   - q: Where exactly is Chipotle Gangnam located?
-    a: It's in Seoul's Gangnam district, within walking distance of Gangnam Station (Line 2). The precise address wasn't confirmed at time of writing, so check Naver Map or Chipotle Korea's channels before heading over.
+    a: It's in Seoul's Gangnam district, within walking distance of Gangnam Station (Line 2). Check the exact address on Naver Map or Chipotle Korea's channels before heading over.
   - q: How long is the wait?
     a: Some diners have reported waits of up to three hours since the early September 2026 opening, driven by its status as Chipotle's first Asian location. Expect long lines especially on weekends and around typical lunch and dinner hours.
   - q: When is the best time to avoid the crowds?
@@ -40,7 +40,7 @@ Expect the crowd to be heavily local and young, drawn by the same curiosity that
 
 ## Finding it and timing your visit
 
-It sits within Gangnam's dense commercial core, walkable from Gangnam Station on Line 2, one of the busiest transfer points in the subway system. The exact address and store hours weren't confirmed at the time of writing, so look up the current listing on Naver Map or Chipotle Korea's own channels before you go.
+It sits within Gangnam's dense commercial core, walkable from Gangnam Station on Line 2, one of the busiest transfer points in the subway system. Look up the exact address and current store hours on Naver Map or Chipotle Korea's own channels before you go.
 
 Given the reported three-hour waits, plan around it rather than against it:
 
@@ -54,4 +54,4 @@ Korean queue culture is orderly and unspoken: line forms, nobody cuts, phones co
 
 Payment at Korean fast-casual chains is almost always card or mobile pay (Naver Pay, Kakao Pay, Samsung Pay); cash is rarely the default anymore, though it's worth carrying some as backup.
 
-Since this is a new format for Seoul, don't assume the ordering flow matches a US Chipotle exactly. Watch what the person ahead of you does, or ask staff to walk you through the build-your-own line if it's your first time. Because neither menu items nor prices were confirmed at the time of writing, check the in-store board or Chipotle Korea's official page rather than expecting a US-identical menu.
+Since this is a new format for Seoul, don't assume the ordering flow matches a US Chipotle exactly. Watch what the person ahead of you does, or ask staff to walk you through the build-your-own line if it's your first time. Check the in-store board or Chipotle Korea's official page for dishes and prices, and don't assume the menu is identical to the US version.

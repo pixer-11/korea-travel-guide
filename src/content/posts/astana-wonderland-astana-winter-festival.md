@@ -50,7 +50,7 @@ The core attractions are these:
 - **Carousels**: for younger children, set out around the edges of the square
 - **Harry Potter-themed locations**: staged areas built around the films' look
 
-The organiser is the Department of Culture of the Astana city administration. It publishes the schedule, the daily opening times and any ticket details through the city's official channels. No prices or session times appear here because none are fixed in this guide. Rink and ride pricing at events like this is usually posted at the entrance points.
+The organiser is the Department of Culture of the Astana city administration. It publishes the schedule, the daily opening times and any ticket details through the city's official channels. Rink and ride pricing at events like this is usually posted at the entrance points.
 
 ## Astana Arena and the Left Bank
 

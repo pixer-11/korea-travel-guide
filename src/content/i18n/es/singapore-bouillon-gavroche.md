@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: singapore-bouillon-gavroche
-srcHash: 'f9765e833806'
+srcHash: 'dfa2fd895c76'
 title: Bouillon Gavroche en Singapur
 description: Bouillon Gavroche es una brasserie de estilo "bouillon" francés dentro de Mandarin Gallery, en Orchard Road, que trae a Asia la primera versión del histórico concepto parisino del siglo XIX.
 quickAnswer: 'Bouillon Gavroche es una brasserie de estilo "bouillon" francés dentro de Mandarin Gallery, en Orchard Road, que trae a Asia la primera versión del histórico concepto parisino del siglo XIX de "bouillon": comida reconfortante francesa, asequible y sin pretensiones, servida con rapidez en un comedor de estilo clásico. Es ideal para un almuerzo francés clásico o una cena temprana mientras se hacen compras en Orchard Road; conviene reservar con antelación o consultar los tiempos de espera, ya que es un local recién abierto y muy comentado. Confirma directamente con el restaurante los horarios actuales, la política de reservas y los precios del menú antes de ir, ya que estos detalles cambian con frecuencia en las nuevas aperturas.'
 faq:
   - q: ¿Dónde está exactamente Bouillon Gavroche?
-    a: Dentro de Mandarin Gallery, el podio comercial junto al Mandarin Orchard Singapore, en Orchard Road.
+    a: Dentro de Mandarin Gallery, el podio comercial junto al Hilton Singapore Orchard (antiguo Mandarin Orchard), en Orchard Road.
   - q: ¿Cuál es la estación de MRT más cercana?
     a: Orchard Station (línea Thomson-East Coast / línea North-South) o Somerset Station (línea North-South), ambas a poca distancia a pie de Mandarin Gallery.
   - q: ¿Necesito reservar?
@@ -26,7 +26,7 @@ Bouillon Gavroche se presenta como el primer restaurante en traer ese concepto e
 
 ## Dónde está y cómo llegar
 
-El restaurante se encuentra en Mandarin Gallery, el podio comercial anexo al Mandarin Orchard Singapore, en Orchard Road, una de las zonas comerciales más céntricas y accesibles de la ciudad. Orchard Road está servida por dos estaciones de MRT que delimitan la avenida: Orchard Station (línea Thomson-East Coast y línea North-South) y Somerset Station (línea North-South), ambas a poca distancia a pie de Mandarin Gallery.
+El restaurante se encuentra en Mandarin Gallery, el podio comercial anexo al Hilton Singapore Orchard (Mandarin Orchard hasta 2022), en Orchard Road, una de las zonas comerciales más céntricas y accesibles de la ciudad. Orchard Road está servida por dos estaciones de MRT que delimitan la avenida: Orchard Station (línea Thomson-East Coast y línea North-South) y Somerset Station (línea North-South), ambas a poca distancia a pie de Mandarin Gallery.
 
 Si llegas desde el aeropuerto o desde otro punto de la red de MRT, la línea North-South es la ruta más directa a cualquiera de las dos estaciones. Mandarin Gallery es, en sí mismo, un centro comercial de varios niveles conocido por su combinación de boutiques de moda y propuestas gastronómicas, así que el bouillon se integra en un edificio por el que los visitantes probablemente ya pasan, sin necesidad de un desvío especial.
 

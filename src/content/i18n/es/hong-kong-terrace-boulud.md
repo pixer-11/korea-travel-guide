@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-terrace-boulud
-srcHash: '8c2ee53c856a'
+srcHash: 'f06898aa4013'
 title: 'Terrace Boulud: dónde comer en Hong Kong'
 description: En lo más alto de LANDMARK PRINCE'S, en Central (Hong Kong), Daniel Boulud abre su nuevo restaurante, Terrace Boulud. Ocupa el antiguo espacio de SEVVA y figura entre las inauguraciones más esperadas de 2026.
 quickAnswer: En lo más alto de LANDMARK PRINCE'S, en Central (Hong Kong), Daniel Boulud ha abierto su nuevo restaurante, Terrace Boulud. Ocupa el espacio donde estuvo SEVVA durante años y es una de las inauguraciones más esperadas de 2026. Como acaba de abrir y la demanda es alta, conviene reservar con antelación. Antes de ir, consulte en los canales oficiales del restaurante el horario vigente y las condiciones de reserva.
@@ -28,7 +28,7 @@ Todo en este restaurante gira en torno a su ubicación. Aquí se come por encima
 
 Boulud figura entre los chefs franceses más conocidos del momento. Se dio a conocer en Nueva York con Daniel, su restaurante insignia. Más tarde llevó su cocina a otras ciudades con Café Boulud, Bar Boulud y DB Bistro Moderne. Su propuesta es una cocina francesa de temporada, de raíz lionesa y servida con un pulido muy estadounidense.
 
-Era previsible que un restaurante de Boulud en Central despertara interés. Al instalarse en el antiguo local de SEVVA, se convirtió en una de las inauguraciones más comentadas de 2026. Como la carta todavía es nueva, preferimos no aventurar platos. Para saber qué se sirve esta temporada, consulte los canales del propio restaurante.
+Era previsible que un restaurante de Boulud en Central despertara interés. Al instalarse en el antiguo local de SEVVA, se convirtió en una de las inauguraciones más comentadas de 2026. La carta es todavía muy reciente. Para saber qué se sirve esta temporada, consulte los canales del propio restaurante.
 
 ## La herencia de SEVVA
 

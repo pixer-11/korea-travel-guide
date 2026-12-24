@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: zapopan-charros-korima-run
-srcHash: '48f689528a28'
+srcHash: '78158820ff75'
 title: 萨波潘Charros Kórima Run：日期、报名与场地
 description: 萨波潘Charros Kórima Run是一场设3公里和5公里两个组别的慈善跑，日期为2027年1月24日（星期日），地点在Arcos de Zapopan 2a. Sección。
-quickAnswer: Charros Kórima Run是萨波潘的一场慈善跑，设3公里和5公里两个组别，日期为2027年1月24日（星期日），地点在城北住宅区Arcos de Zapopan 2a. Sección。赛事由Asdeporte主办，报名信息和比赛详情均发布在其平台上。本文未列出起跑时间和报名费。
+quickAnswer: Charros Kórima Run是萨波潘的一场慈善跑，设3公里和5公里两个组别，日期为2027年1月24日（星期日），地点在城北住宅区Arcos de Zapopan 2a. Sección。赛事由Asdeporte主办，报名信息和比赛详情均发布在其平台上。
 faq:
   - q: Charros Kórima Run在何时何地举行？
     a: 比赛日期为2027年1月24日（星期日），地点在哈利斯科州萨波潘北部的住宅区Arcos de Zapopan 2a. Sección。

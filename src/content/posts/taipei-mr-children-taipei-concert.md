@@ -32,7 +32,7 @@ faq:
   - q: How do people usually buy tickets?
     a: Big concerts in Taiwan normally sell through major local ticketing platforms, often with real-name or ID-linked tickets. Reselling above face value is penalised under Taiwanese law, so fans stick to the official sales channels the organiser lists.
   - q: What songs might they play?
-    a: The setlist isn't known. Mr.Children shows usually mix newer songs with long-time favourites like "innocent world", "Tomorrow never knows", "Sign" and "HANABI".
+    a: Mr.Children shows usually mix newer songs with long-time favourites like "innocent world", "Tomorrow never knows", "Sign" and "HANABI".
   - q: What is the weather like in Taipei in late December?
     a: Cool and often damp, especially in the evening. Most concert-goers bring a light, packable jacket, and an umbrella is common.
   - q: What else is there to do in Taipei that weekend?
@@ -63,7 +63,7 @@ They rank among the best-selling acts in Japanese music history, and their catal
 - "HANABI"
 - "GIFT"
 
-This guide doesn't list the setlist for these two Taipei nights. A Mr.Children show usually mixes newer material with the ballads that made their name. Sakurai's voice carries both the stadium choruses and the quiet piano verses.
+A Mr.Children show usually mixes newer material with the ballads that made their name. Sakurai's voice carries both the stadium choruses and the quiet piano verses.
 
 ## Tickets, venue and the details that matter
 

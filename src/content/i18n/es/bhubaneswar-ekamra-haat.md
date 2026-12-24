@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bhubaneswar-ekamra-haat
-srcHash: '2612387d499c'
+srcHash: '33b4e4c0e4b5'
 title: 'Ekamra Haat: Guía de viaje de Bhubaneswar (4,3★)'
 description: 'Ekamra Haat, en Bhubaneswar, es un bazar artesanal permanente al aire libre situado en Madhusudan Marg, en la Unidad 3 de Ekamra Vihar, donde los puestos de artesanos venden textiles de telar manual, pinturas y piezas de metal de Odisha. 4,3★ (9.257 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Ekamra Haat, en Bhubaneswar, es un bazar artesanal permanente al aire libre situado en Madhusudan Marg, en la Unidad 3 de Ekamra Vihar, donde los puestos de artesanos venden textiles de telar manual, pinturas y piezas de metal de Odisha. Abre todos los días de 11:00 a 21:00. El momento con menos gente es entre las 11:00 y las 12:00, tanto entre semana como los fines de semana, y la afluencia de público el fin de semana aumenta entre las 14:00 y las 21:00.
@@ -59,7 +59,7 @@ Cada puesto es independiente, así que las reglas cambian de una mesa a otra.
 
 - **Pregunte antes de regatear.** Donde el propio artesano atiende la mesa, una contraoferta discreta es habitual. Un puesto con etiquetas impresas suele significar precios fijos.
 - **Pague como paga la gente de aquí.** Muchos puestos aceptan UPI mediante código QR, que es lo que más usan los compradores locales. Las tarjetas extranjeras sin vínculo UPI a menudo no funcionan, así que conviene llevar algo de rupias para los puestos más pequeños.
-- **Aquí no damos precios.** No publicamos cifras. Los precios los fija cada puesto y dependen de la pieza, así que hay que preguntar en la propia mesa.
+- **Pregunte por los precios.** Los precios los fija cada puesto y dependen de la pieza, así que hay que preguntar en la propia mesa.
 - **Revise el tejido.** En el caso del ikat, dele la vuelta a la tela. En el ikat verdadero, sea doble o simple, el patrón se ve en ambos lados.
 - **Pida que se lo enrollen.** El pattachitra y las aplicaciones se conservan mejor enrollados que doblados. Los vendedores están acostumbrados a envolverlos para el viaje.
 

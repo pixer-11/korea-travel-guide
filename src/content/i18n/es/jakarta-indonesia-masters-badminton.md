@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-indonesia-masters-badminton
-srcHash: '28eab456d611'
+srcHash: '357bc76af184'
 title: 'Indonesia Masters de bádminton en Yakarta: fechas, entradas y sede'
 description: Las fechas del Indonesia Masters de bádminton 2027 son del 9 al 14 de febrero de 2027, en el Istora Senayan de Yakarta, dentro del complejo deportivo Gelora Bung Karno. La venta de entradas corre a cargo de la organizadora, la PBSI (Asociación de Bádminton de Indonesia).
 quickAnswer: Las fechas del Indonesia Masters de bádminton 2027 son del 9 al 14 de febrero de 2027. La sede es el Istora Senayan de Yakarta, situado dentro del complejo deportivo Gelora Bung Karno, y la venta de entradas corre a cargo de la organizadora, la PBSI (Asociación de Bádminton de Indonesia). Este torneo de categoría Super 500 del BWF World Tour ha pasado este año de finales de enero a mediados de febrero. La final es el domingo 14 de febrero, y lo habitual es llegar en el MRT que recorre Jalan Sudirman.
@@ -63,7 +63,7 @@ Quien busca cantidad suele acudir entre semana, cuando las pistas funcionan a la
 
 ## Entradas e información oficial
 
-La PBSI, la Asociación de Bádminton de Indonesia, organiza el torneo y gestiona la venta de entradas a través de sus canales oficiales. La estructura de las sesiones, las categorías de asiento y los precios los fija la organizadora. Esta guía no recoge ninguno de esos datos.
+La PBSI, la Asociación de Bádminton de Indonesia, organiza el torneo y gestiona la venta de entradas a través de sus canales oficiales. La estructura de las sesiones, las categorías de asiento y los precios los fija la organizadora.
 
 El orden de juego lo establece el torneo cada día, a medida que se conocen los resultados. La aplicación de torneos de la BWF muestra los cuadros y los resultados en cuanto terminan los partidos. Muchos aficionados la siguen en el móvil entre sesiones para saber qué pistas merecen la pena.
 

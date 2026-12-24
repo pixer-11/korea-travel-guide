@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-bar-nino
-srcHash: '1c001b6a3383'
+srcHash: '9ff3a0a9e4d7'
 title: 'Bar Nino: guía de viaje de Ciudad de México'
 description: Bar Nino, en la colonia Roma Norte de Ciudad de México, gira en torno a la margarita. Es el proyecto paralelo del equipo de Licorería Limantour, uno de los mejores bares de América Latina.
 quickAnswer: Bar Nino, en la colonia Roma Norte de Ciudad de México, gira en torno a la margarita. Es el proyecto paralelo del equipo de Licorería Limantour, uno de los mejores bares de América Latina. Vale la pena ir por sus margaritas de temporada, que cambian constantemente; entre ellas figura una elaborada con nueve tipos de chile. Como abrió hace poco, conviene confirmar el horario y si hace falta reservar antes de ir.
@@ -54,4 +54,4 @@ Algunas claves para la velada:
 - **Deje la propina sobre el total.** En México se acostumbra dejar entre un 10 y un 15 por ciento. Si paga con tarjeta, es posible que el mesero le pregunte cuánta propina añadir antes de pasar la terminal.
 - **Vaya de menos a más picante.** Si piensa pedir más de una, empiece por el sabor de temporada más suave. El picor de la margarita de nueve chiles persiste y opaca todo lo que venga después.
 
-Esta guía no publica los precios. Consulte la carta en el bar o en internet antes de pedir.
+Consulte la carta en el bar o en internet antes de pedir.

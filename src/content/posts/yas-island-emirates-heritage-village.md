@@ -96,7 +96,7 @@ This is a cultural site run by the Emirates Heritage Club, not a theme park. A f
 - **Accept the coffee if it's offered.** Hosts sometimes pour *gahwa*, cardamom-scented Arabic coffee, from a brass *dallah*. Take the small cup with your right hand. When you've had enough, give the cup a gentle shake.
 - **Learn one greeting.** "As-salamu alaykum" gets a warm reply. "Shukran" means thank you.
 
-This guide gives no admission figure. Check the official listing or ask at the gate. Souq stall owners set their own prices, so keep some small notes for little purchases.
+Check the official listing for admission prices or ask at the gate. Souq stall owners set their own prices, so keep some small notes for little purchases.
 
 ## Pairing it with the Breakwater
 

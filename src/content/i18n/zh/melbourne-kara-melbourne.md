@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: melbourne-kara-melbourne
-srcHash: '2efda4074cfa'
+srcHash: 'f42685b27f54'
 title: KARA墨尔本站：日期、门票与场地（墨尔本）
 description: KARA墨尔本站是一场K-pop单场演出，场地为布伦瑞克（Brunswick）道森街上的乐队现场Howler，演出日期为2027年1月16日（星期六）。
-quickAnswer: KARA墨尔本站只有一场K-pop演出，场地是布伦瑞克（Brunswick）道森街（Dawson Street）上的乐队现场Howler，演出日期为2027年1月16日（星期六）。从阿普菲尔德线（Upfield line）的朱厄尔站（Jewell）或悉尼路（Sydney Road）上的19路电车站步行到Howler，都只需几分钟。Howler的演出门票通常经由场馆官网的链接发售，本文不涉及票价和演出时间。
+quickAnswer: KARA墨尔本站只有一场K-pop演出，场地是布伦瑞克（Brunswick）道森街（Dawson Street）上的乐队现场Howler，演出日期为2027年1月16日（星期六）。从阿普菲尔德线（Upfield line）的朱厄尔站（Jewell）或悉尼路（Sydney Road）上的19路电车站步行到Howler，都只需几分钟。Howler的演出门票通常经由场馆官网的链接发售。
 faq:
   - q: KARA墨尔本站的时间和地点是什么？
     a: 演出日期为2027年1月16日（星期六），场地是Howler，地址为7–11 Dawson Street, Brunswick，位于墨尔本内北区，紧邻悉尼路。
@@ -28,7 +28,7 @@ faq:
 
 墨尔本只有一场，日期为2027年1月16日（星期六），场地是布伦瑞克的Howler。
 
-Howler的演出门票通常经由场馆官网上的链接发售，官网会列出近期的演出安排。本文不涉及演出时间、暖场嘉宾和票价，这些信息都在场馆的演出页面上，本场的年龄限制也一并刊登在那里。
+Howler的演出门票通常经由场馆官网上的链接发售，官网会列出近期的演出安排。场馆的演出页面列出演出时间、暖场嘉宾和票价，如有年龄限制，也会一并注明。
 
 1月中旬的星期六正值墨尔本暑假。外州歌迷会赶来，内北区的酒馆也会客满，所以外地歌迷一般早早就把住宿安排妥当。
 

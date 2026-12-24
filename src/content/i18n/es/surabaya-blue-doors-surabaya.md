@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: surabaya-blue-doors-surabaya
-srcHash: '25c6df6daede'
+srcHash: '439ae46f0270'
 title: 'Blue Doors: Guía de Viaje de Surabaya'
 description: Blue Doors Surabaya es una cafetería muy fotogénica en Jl. Imam Bonjol, en Tegalsari, a un corto trayecto en taxi o app de transporte desde el centro de Surabaya.
 quickAnswer: Blue Doors Surabaya es una cafetería muy fotogénica en Jl. Imam Bonjol, en Tegalsari, a un corto trayecto en taxi o app de transporte desde el centro de Surabaya. Lo mejor es visitarla un día laborable por la mañana o a media tarde, para disfrutar de su fachada azul y blanca y su patio con sombra sin aglomeraciones. Calcula una o dos horas para tomar un café, desayunar/almorzar (brunch) y hacer fotos. Combina fácilmente con un paseo por las calles de época colonial de la zona de DR. Soetomo/Darmo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Blue Doors Surabaya sin coche?
     a: Usa Gojek o Grab (las principales apps de transporte con conductor en Indonesia) hasta Jl. Imam Bonjol No. 21, en Tegalsari; es una calle conocida, así que los conductores la reconocen con facilidad. Un taxi con taxímetro también funciona igual de bien.
   - q: ¿Cuánto cuesta y cómo se paga?
-    a: Aquí no se publican precios, ya que los menús cambian, pero puedes esperar los precios habituales de una cafetería de especialidad en Surabaya. Normalmente se acepta efectivo, tarjeta y pago móvil QRIS; confirma los precios actuales en el menú al llegar.
+    a: La carta cambia, pero puedes esperar los precios habituales de una cafetería de especialidad en Surabaya. Normalmente se acepta efectivo, tarjeta y pago móvil QRIS; confirma los precios actuales en el menú al llegar.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar multitudes?
     a: Las mañanas de días laborables, poco después de la apertura, o el momento de calma a media tarde, son los más tranquilos. Las tardes y noches de fin de semana atraen a la mayor cantidad de gente en busca de fotos y brunch.
   - q: ¿Cuánto tiempo debería planear quedarme?

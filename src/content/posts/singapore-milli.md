@@ -23,7 +23,7 @@ faq:
   - q: Do I need a reservation?
     a: Yes, as a newly opened rooftop in a prime, high-visibility location, walk-ins are unlikely to get a view table, especially in the evening. Book ahead through Milli's own channels.
   - q: What are Milli's opening hours?
-    a: Hours weren't fully settled publicly at time of writing since the venue only opened in late May 2026. Confirm current hours directly with Milli or its booking platform before you go.
+    a: Milli opened in late May 2026, so its hours may still change. Confirm current hours directly with Milli or its booking platform before you go.
   - q: Is Milli part of the National Gallery museum ticket?
     a: No, Milli operates as an independent restaurant, bar, and lounge on top of the National Gallery building, with its own entrance and hours separate from museum admission.
   - q: What's the best time of day to visit?
@@ -46,7 +46,7 @@ Raffles Place and Esplanade stations are also close enough for a ten-minute walk
 
 ## What to expect once you're up there
 
-Being new, Milli hasn't published a settled menu that's worth repeating here, and pricing at rooftop venues in this category typically sits on the pricier side of Singapore's dining scene, think a special-occasion spot rather than a casual weeknight bite. What you can bank on is the split personality of the space: a proper restaurant floor for a sit-down meal, and a bar/lounge level above it clearly built for evening drinks and skyline-gazing rather than quick pass-through visits.
+Milli is a recent opening. Rooftop venues in this category tend to be among Singapore's pricier dining options. Think of it as a special-occasion spot rather than a casual weeknight bite. What you can bank on is the split personality of the space: a proper restaurant floor for a sit-down meal, and a bar/lounge level above it clearly built for evening drinks and skyline-gazing rather than quick pass-through visits.
 
 Dress the part, rooftop venues attached to a national monument in this part of town tend to skew smart-casual to dressy, especially after dark. Given the Gallery's neoclassical bones, expect the design to play with that contrast: colonial architecture underfoot, contemporary bar culture on top.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-128th-golden-dragon-parade-la-chinatown-lunar-new-year-parade
-srcHash: '66380e0f720e'
+srcHash: '91e8eb4708c4'
 title: '128.º Desfile del Dragón Dorado (desfile del Año Nuevo Lunar en el barrio chino de Los Ángeles): fechas, entradas y recorrido'
 description: El 128.º Desfile del Dragón Dorado (Golden Dragon Parade), con el que el barrio chino de Los Ángeles festeja el Año Nuevo Lunar, es el sábado 13 de febrero de 2027, de 1pm a 4pm, por North Broadway.
 quickAnswer: El 128.º Desfile del Dragón Dorado (Golden Dragon Parade), con el que el barrio chino de Los Ángeles festeja el Año Nuevo Lunar, es el sábado 13 de febrero de 2027, de 1pm a 4pm, por North Broadway. Lo organiza la Cámara de Comercio China de Los Ángeles (Chinese Chamber of Commerce of Los Angeles). La mayoría del público lo sigue desde la acera y llega en Metro hasta la estación Chinatown, ya que el día del desfile no queda sitio para aparcar en las calles del barrio.
@@ -50,7 +50,7 @@ El coche es la opción más complicada. Broadway está cortada, las calles later
 
 Al tratarse de un acto público en la calle, la mayoría de los espectadores lo siguen de pie o sentados en las aceras de North Broadway, y para quedarse junto al bordillo no hace falta entrada.
 
-En ediciones anteriores, la organización ha ofrecido asientos en gradas cerca de la zona principal de observación. Tanto el desfile como los posibles asientos dependen de la Cámara de Comercio China de Los Ángeles, que difunde los detalles y precios vigentes en sus propios canales; por eso aquí no figuran cifras.
+En ediciones anteriores, la organización ha ofrecido asientos en gradas cerca de la zona principal de observación. Tanto el desfile como los posibles asientos dependen de la Cámara de Comercio China de Los Ángeles, que difunde los detalles y precios vigentes en sus propios canales.
 
 ## Cómo hacerse con un sitio junto al bordillo
 

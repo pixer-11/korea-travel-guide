@@ -141,7 +141,7 @@ If you're coming from the river side, the square is a few minutes' walk from the
 
 The square never closes, so the timing is up to you. On weekends it's busiest from 11am to 8pm. Tour groups and walkers from Petit Champlain fill the cobbles then, and you'll have trouble getting a clear photo of the church.
 
-The quietest weekend windows are 7am–8am and 10pm–11pm. Early morning gives you low light on the stone façades and mostly empty cafés. Late evening has the square lit and almost silent. We don't have equivalent weekday figures, but avoiding that long weekend middle stretch is the clearest win.
+The quietest weekend windows are 7am–8am and 10pm–11pm. Early morning gives you low light on the stone façades and mostly empty cafés. Late evening has the square lit and almost silent. The best way to avoid the crowds on weekends is to skip the long stretch between those two quiet periods.
 
 ## Manners on the Cobblestones
 

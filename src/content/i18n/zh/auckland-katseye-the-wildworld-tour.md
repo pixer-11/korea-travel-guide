@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-katseye-the-wildworld-tour
-srcHash: 'c1f0adc283f2'
+srcHash: 'a33b7e7cfb76'
 title: KATSEYE「The Wildworld Tour」奥克兰站：日期、门票与场馆
 description: KATSEYE「The Wildworld Tour」奥克兰站共两场，日期为2027年3月5日和6日。两场均在Mahuhu Crescent上的Spark Arena举行，从布里托玛特（Britomart）往东步行不远即到。
 quickAnswer: KATSEYE「The Wildworld Tour」奥克兰站共两场，日期为2027年3月5日和6日。两场均在Mahuhu Crescent上的Spark Arena举行，从布里托玛特（Britomart）往东步行不远即到。主办方为Live Nation New Zealand，门票和演出日程统一在ticketmaster.co.nz发售和公布。
@@ -9,7 +9,7 @@ faq:
   - q: KATSEYE奥克兰站是哪两天？
     a: 奥克兰站的日期为2027年3月5日和6日。两场都在Spark Arena举行，属于「The Wildworld Tour」巡演的一部分。
   - q: 门票在哪里卖？
-    a: 官方售票平台是ticketmaster.co.nz，主办方为Live Nation New Zealand。每晚的票价、座位分区和演出时间都在Ticketmaster上公布，本文不列具体数字。
+    a: 官方售票平台是ticketmaster.co.nz，主办方为Live Nation New Zealand。每晚的票价、座位分区和演出时间都在Ticketmaster上公布。
   - q: 怎么去Spark Arena？
     a: 大多数人选择公共交通。布里托玛特（Britomart）是奥克兰火车、公交和渡轮的主要枢纽，沿Quay Street和Beach Road往西步行约10分钟即到。演出当晚，Quay Park一带的停车位很快就会停满。
   - q: 内场是站票还是坐票？
@@ -22,7 +22,7 @@ faq:
 
 KATSEYE奥克兰站的日期为2027年3月5日和6日。两场都是在Spark Arena举行的完整专场，也是这支组合在新西兰的首站，属于「The Wildworld Tour」巡演的一部分。主办方为Live Nation New Zealand。
 
-KATSEYE出道于HYBE与Geffen联合打造的选秀真人秀，Netflix还专门拍了一部纪录片，记录成员们一路走来的历程。她们用英语演唱，背后则是K-pop式的训练体系与编舞功底。歌迷熟悉的代表作有《Touch》和《Gnarly》，这些歌里舞蹈与唱功同样重要。演出曲目和暖场嘉宾不在本文介绍范围之内。
+KATSEYE出道于HYBE与Geffen联合打造的选秀真人秀，Netflix还专门拍了一部纪录片，记录成员们一路走来的历程。她们用英语演唱，背后则是K-pop式的训练体系与编舞功底。歌迷熟悉的代表作有《Touch》和《Gnarly》，这些歌里舞蹈与唱功同样重要。
 
 ## 门票去哪儿买
 

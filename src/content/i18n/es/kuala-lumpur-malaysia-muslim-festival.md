@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-malaysia-muslim-festival
-srcHash: 'd30d7cbefabe'
+srcHash: '20026524bec1'
 title: 'Malaysia Muslim Festival: fechas, entradas y recinto (Kuala Lumpur)'
 description: Las fechas del Malaysia Muslim Festival son del 28 al 31 de enero de 2027, en el World Trade Centre Kuala Lumpur (WTC KL), el antiguo PWTC de Jalan Tun Ismail.
 quickAnswer: Las fechas del Malaysia Muslim Festival son del 28 al 31 de enero de 2027, en el World Trade Centre Kuala Lumpur (WTC KL), el antiguo PWTC de Jalan Tun Ismail. Este festival anual de cultura islámica reúne exposiciones, instalaciones interactivas y conferencias, y justo al lado del recinto se encuentra la estación de LRT de PWTC. Para recorrer las exposiciones basta con media jornada; si quiere asistir a alguna conferencia, conviene reservarle el día entero.
@@ -28,7 +28,7 @@ El festival se articula en tres líneas. El núcleo lo forman las exposiciones, 
 
 Esa combinación marca el desarrollo de la jornada. Las exposiciones pueden recorrerse con calma, deteniéndose allí donde algo despierte el interés. Las conferencias, en cambio, tienen un horario fijo, de modo que quienes acuden por una charla concreta suelen organizar el resto de la visita en función de ella.
 
-Aquí no figura ningún dato sobre ponentes ni expositores concretos, porque no hemos podido verificarlos. La información sobre entradas y programa procede del organizador del festival, no del recinto.
+La información sobre entradas y programa procede del organizador del festival, no del recinto.
 
 ## El edificio que todo el mundo sigue llamando PWTC
 

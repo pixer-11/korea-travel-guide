@@ -55,7 +55,7 @@ The date is January 7, 2027. The fixture is Round 21 of the EuroLeague Regular S
 
 The venue is the Basketball Development Center, known in Turkish as Turkcell Basketbol Gelişim Merkezi. It is the Turkish Basketball Federation's purpose-built basketball complex, which is a different building from the large multi-sport domes Istanbul uses for concerts.
 
-Euroleague Basketball, the competition's organiser, publishes the tip-off time and the full Round 21 schedule on euroleaguebasketball.net. Tip-off times are not printed here, because the official schedule is the source that counts.
+Euroleague Basketball, the competition's organiser, publishes the tip-off time and the full Round 21 schedule on euroleaguebasketball.net. The official schedule is the definitive source for tip-off times.
 
 ## What the night feels like inside
 
@@ -69,7 +69,7 @@ Expect a game that runs roughly two hours from tip-off to final buzzer. EuroLeag
 
 Tickets and the official schedule are published on euroleaguebasketball.net, which links through to the home club's ticketing. As the home side, Anadolu Efes controls sales for this game.
 
-Derby tickets are among the most sought-after of the Istanbul basketball season. Prices are set by the club and shown on its ticketing page; no figure is given here.
+Derby tickets are among the most sought-after of the Istanbul basketball season. Prices are set by the club and shown on its ticketing page.
 
 Ticket resellers outside official channels are a common source of problems at big Turkish fixtures. Fans generally stick to the club and league links.
 

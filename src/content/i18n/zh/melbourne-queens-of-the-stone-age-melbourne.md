@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: melbourne-queens-of-the-stone-age-melbourne
-srcHash: '6e287283eb10'
+srcHash: '220b2081d2dc'
 title: 石器时代女王（Queens of the Stone Age）墨尔本站：日期、门票与场馆（墨尔本）
 description: 石器时代女王（Queens of the Stone Age）墨尔本站的演出日期为2026年12月13日（星期日），地点是墨尔本公园（Melbourne Park）内的罗德·拉沃尔球场（Rod Laver Arena）。墨尔本公园是集网球赛事与演唱会于一体的场馆区，从中央商务区往东步行不远即到。
 quickAnswer: 石器时代女王（Queens of the Stone Age）墨尔本站的演出日期为2026年12月13日（星期日），地点是墨尔本公园（Melbourne Park）内的罗德·拉沃尔球场（Rod Laver Arena）。墨尔本公园是集网球赛事与演唱会于一体的场馆区，从中央商务区往东步行不远即到。门票通过球场的官方授权票务渠道发售。大多数乐迷会搭乘沿奥林匹克大道（Olympic Boulevard）行驶的电车前往，也有人从弗林德斯街（Flinders Street）出发，穿过比拉朗马尔公园（Birrarung Marr）步行入场。
@@ -32,7 +32,7 @@ faq:
 
 乐队的作品积累相当深厚。2000年的《*Rated R*》留下了"Feel Good Hit of the Summer"；2002年的《*Songs for the Deaf*》收录了"No One Knows"和"Go With the Flow"；2013年的《*...Like Clockwork*》展现出更阴郁、更舒缓的一面；2017年的《*Villains*》则转向摇摆与律动。
 
-"No One Knows""Little Sister""Make It Wit Chu"等歌曲长期是他们现场的保留曲目。本文并未提供这场演出的曲目单，因此这些只能当作过往惯例，不代表本场一定会唱。霍姆本人的舞台魅力也是乐迷一再回头的原因之一：歌与歌之间，他说话冷幽默，像在聊天。
+"No One Knows""Little Sister""Make It Wit Chu"等歌曲长期是他们现场的保留曲目。霍姆本人的舞台魅力也是乐迷一再回头的原因之一：歌与歌之间，他说话冷幽默，像在聊天。
 
 ## 内场还是看台：怎么选视角
 

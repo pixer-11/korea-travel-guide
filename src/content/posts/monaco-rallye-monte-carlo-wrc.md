@@ -51,7 +51,7 @@ That gamble defines the Rallye Monte-Carlo. It is the traditional opening round 
 
 The dates are January 21-24, 2027. The programme covers four days, from the opening stages to the finish in Monaco. The Automobile Club de Monaco organises the rally, and the stage order, start times and road closures come from that club.
 
-Stage start times are not listed here. Rally schedules group stages into loops, with the same roads often run twice in one day. Fans who want to see two passes from a single spot usually pick a stage that repeats.
+Rally schedules group stages into loops, with the same roads often run twice in one day. Fans who want to see two passes from a single spot usually pick a stage that repeats.
 
 ## Monaco base, French mountain stages
 
@@ -61,7 +61,7 @@ The best-known name is the Col de Turini. It is a pass above the Vésubie valley
 
 ## Tickets and spectator zones
 
-Rallying works differently from circuit racing. Most viewing happens beside the road in marked spectator zones, not in grandstands. The Automobile Club de Monaco handles any ticketed areas and publishes the spectator zone maps. Prices are listed there, not in this guide.
+Rallying works differently from circuit racing. Most viewing happens beside the road in marked spectator zones, not in grandstands. The Automobile Club de Monaco handles any ticketed areas and publishes the spectator zone maps. The club also publishes ticket prices.
 
 Spectator zones are taped off and staffed by marshals. Some are a short walk from parking, and others mean a climb on foot from a village. Marshals and gendarmes close the roads to traffic well before the first car. Whatever access route a zone uses, it stays closed until the stage ends.
 

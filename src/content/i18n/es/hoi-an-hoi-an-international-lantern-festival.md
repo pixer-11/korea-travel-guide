@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hoi-an-hoi-an-international-lantern-festival
-srcHash: 'fd1192d0c93e'
+srcHash: '0789e21a177c'
 title: 'Festival Internacional de Faroles de Hoi An: fechas, entradas y recinto (Hoi An)'
 description: Las fechas de la edición de 2026 del Festival Internacional de Faroles de Hoi An (Vietnam) son del 3 al 6 de diciembre. Su programa incluye unas 15 grandes instalaciones de faroles, una ceremonia de apertura, talleres y un desfile de faroles.
 quickAnswer: Las fechas de la edición de 2026 del Festival Internacional de Faroles de Hoi An (Vietnam) son del 3 al 6 de diciembre. El programa reúne unas 15 grandes instalaciones de faroles, una ceremonia de apertura, talleres y un desfile de faroles. Se trata del primer festival internacional de faroles de la ciudad. En su web oficial, la organización publica el recinto, el programa y los enlaces para adquirir entradas.
@@ -35,7 +35,7 @@ El programa se divide en cuatro bloques principales:
 - **Talleres** dedicados al oficio de hacer faroles
 - **Un desfile de faroles**, plato fuerte en movimiento del festival
 
-En su web oficial, la organización publica el recinto, el orden de los actos y los enlaces de venta de entradas. Esas páginas sirven de referencia para saber en qué noche caen la ceremonia y el desfile. Esta guía no aventura horarios ni precios.
+En su web oficial, la organización publica el recinto, el orden de los actos y los enlaces de venta de entradas. Esas páginas sirven de referencia para saber en qué noche caen la ceremonia y el desfile.
 
 Cuatro días dan margen de sobra. Quienes acuden a una sola noche de un festival de este tipo suelen ver las instalaciones cuando ya ha oscurecido. Para los talleres, en cambio, acostumbran a reservarse un hueco durante el día, cuando resulta más fácil moverse por las callejuelas del casco antiguo.
 

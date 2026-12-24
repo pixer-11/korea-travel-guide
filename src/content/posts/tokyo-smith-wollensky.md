@@ -53,7 +53,7 @@ faq:
   - q: How do I get to Smith & Wollensky in Ginza?
     a: The easiest access is via Ginza Station, served by the Ginza, Marunouchi, and Hibiya subway lines, or nearby Higashi-Ginza and Yurakucho stations. Confirm the exact building and entrance ahead of time since Ginza has many similar upscale storefronts.
   - q: What should I order there?
-    a: The signature draw is USDA Prime dry-aged steak, the specialty that built the Smith & Wollensky brand in New York. Exact menu items and prices aren't confirmed for the Tokyo location, so check the current menu directly before visiting.
+    a: The signature draw is USDA Prime dry-aged steak, the specialty that built the Smith & Wollensky brand in New York. Check the Tokyo restaurant's current menu for dishes and prices before visiting.
   - q: What's the best time to visit to avoid crowds?
     a: Weekday lunches or early weeknight dinners tend to be calmer than Friday and Saturday evenings, which typically see the heaviest demand at Ginza's top steakhouses, particularly a buzzy new opening like this one.
   - q: What else is nearby if I want to make a day of it?
@@ -76,7 +76,7 @@ Because the exact address and building details can be easy to mistype or misreme
 
 The three-floor layout suggests distinct spaces for different occasions, likely a bar or lounge level for drinks and casual bites, a main dining room for the full steakhouse experience, and possibly a private or event floor, in keeping with how Smith & Wollensky locations elsewhere are typically configured. Expect the brand's signature USDA Prime dry-aged steaks as the centerpiece, alongside the kind of classic steakhouse sides and seafood starters the chain is known for internationally.
 
-Menu specifics and pricing aren't confirmed here, so treat any online menu previews as a guide rather than gospel, and check the current offerings directly through the restaurant's official channels before your visit.
+Treat online menu previews as a rough guide and check the restaurant's official channels for the latest menu and prices before your visit.
 
 ## Best Time to Go
 

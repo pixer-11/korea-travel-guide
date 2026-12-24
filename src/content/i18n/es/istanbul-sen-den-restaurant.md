@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-sen-den-restaurant
-srcHash: 'aeb5c7c0c4f2'
+srcHash: '4e1e19db8550'
 title: Restaurante Sen'den en Estambul
 description: Sen'den es un restaurante recién inaugurado en Karaköy, instalado en el restaurado Hovagimyan Han del siglo XIX, que combina la arquitectura histórica de la época otomana con una propuesta gastronómica moderna y refinada.
 quickAnswer: Sen'den es un restaurante recién inaugurado en Karaköy, instalado en el restaurado Hovagimyan Han del siglo XIX, que combina la arquitectura histórica de la época otomana con una propuesta gastronómica moderna y refinada. La mejor forma de disfrutarlo es por la noche, como parte de una salida por Karaköy, junto con las galerías, los bares y los cafés frente al Bósforo del barrio. Al tratarse de una apertura de 2026, conviene confirmar directamente con el restaurante los horarios vigentes, el menú y la política de reservas antes de acercarse.
@@ -34,7 +34,7 @@ Otra opción es el funicular de Tünel (una de las líneas subterráneas más an
 
 ## Qué esperar
 
-Al ser una apertura de 2026, en el momento de escribir esta guía no se habían confirmado de forma independiente el menú exacto, el rango de precios ni el horario de Sen'den; conviene no fiarse de listados de menú de segunda mano que circulen en internet sin verificarlos antes. Lo que sí está establecido es el concepto: una experiencia gastronómica refinada y moderna integrada en un entorno genuinamente histórico, que lo diferencia de las meyhanes más informales y los puestos de comida callejera por los que también es conocido Karaköy.
+Sen'den abrió en 2026. Conviene no fiarse de los menús publicados por terceros en internet sin verificarlos antes. Lo que sí está establecido es el concepto: una experiencia gastronómica refinada y moderna integrada en un entorno genuinamente histórico, que lo diferencia de las meyhanes más informales y los puestos de comida callejera por los que también es conocido Karaköy.
 
 Es de esperar que se trate de un destino que requiera reserva y no un lugar al que simplemente presentarse sin avisar, sobre todo dado el revuelo que generan las nuevas aperturas en Karaköy. Conviene llamar con antelación o reservar en línea, y preguntar específicamente por el código de vestimenta y por el tipo de asiento (patio interior frente a espacios dentro del han), ya que los edificios históricos restaurados suelen tener un aforo limitado o configurado de forma poco habitual.
 

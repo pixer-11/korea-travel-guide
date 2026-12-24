@@ -54,7 +54,7 @@ That finale status changes how the weekend feels. Fans who have followed the tou
 
 There is one source of truth for this tour. YG Entertainment lists the tour's ticketing details on its BIGBANG world-tour page at ygfamily.com. That page carries the tour's dates and the sales links for each city, including Kaohsiung.
 
-No ticket prices appear in this guide, because any figure would be a guess. Seat categories, sale dates and any per-person limits sit on the YG page and the ticketing platform it links to. Anything sold through other channels sits outside that official chain.
+Seat categories, sale dates and any per-person limits sit on the YG page and the ticketing platform it links to. Anything sold through other channels sits outside that official chain.
 
 ## Kaohsiung National Stadium, the dragon in Zuoying
 

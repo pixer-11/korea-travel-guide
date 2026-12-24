@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-wtt-contender-istanbul
-srcHash: 'a4449eb78167'
+srcHash: '1ddb379c5626'
 title: 'WTT Contender Istanbul: fechas, entradas y sede (Estambul)'
 description: El WTT Contender Istanbul 2026 tenía como fechas anunciadas del 10 al 15 de noviembre de 2026 y como sede el Ata Sporları Merkezi de Estambul (Turquía). Eran seis días de competición dentro del circuito World Table Tennis.
 quickAnswer: Las fechas anunciadas del WTT Contender Istanbul 2026 eran del 10 al 15 de noviembre de 2026, con sede en el Ata Sporları Merkezi de Estambul (Turquía). Estaba programado como una parada de seis días del circuito World Table Tennis. Las rondas de clasificación daban paso al cuadro principal y a sus finales.
@@ -44,7 +44,7 @@ Desde las localidades cercanas se percibe cada sonido: el chasquido seco de la p
 
 ## Entradas y cómo llegar al Ata Sporları Merkezi
 
-Los precios de las entradas cambian según la sesión y la edición, por lo que esta guía no los recoge.
+Los precios de las entradas cambian según la sesión y la edición.
 
 Estambul es una gran ciudad dividida por el Bósforo, y la ubicación del Ata Sporları Merkezi con respecto al hotel marca una gran diferencia. Una habitación que en el mapa parece céntrica puede suponer un largo trayecto al otro lado del agua en plena hora punta. Importa más el recorrido hasta la sede que lo céntrico que parezca un barrio.
 

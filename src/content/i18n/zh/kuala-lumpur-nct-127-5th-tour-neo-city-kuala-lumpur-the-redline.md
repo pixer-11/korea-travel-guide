@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline
-srcHash: '0bfa6904abcb'
+srcHash: 'f7b1c92b7338'
 title: NCT 127第五次巡演NEO CITY吉隆坡站（The Redline）：日期、门票与场馆指南（吉隆坡）
 description: NCT 127第五次巡演NEO CITY吉隆坡站（The Redline）的演出日期为2027年1月9日，场地是吉隆坡武吉加里尔（Bukit Jalil）国家体育中心内的Unifi体育馆，很多人仍沿用旧称Axiata体育馆（Axiata Arena）。
-quickAnswer: NCT 127第五次巡演NEO CITY吉隆坡站（The Redline）的演出日期为2027年1月9日，场地是吉隆坡武吉加里尔（Bukit Jalil）国家体育中心内的Unifi体育馆（Unifi Arena），很多人仍习惯称它为Axiata体育馆（Axiata Arena）。离场馆最近的轨道交通站是LRT大城堡线（Sri Petaling Line）的武吉加里尔站，步行到场馆只需几分钟。票档和票价均以本场演出的官方票务平台为准，因此本文不列出具体数字。
+quickAnswer: NCT 127第五次巡演NEO CITY吉隆坡站（The Redline）的演出日期为2027年1月9日，场地是吉隆坡武吉加里尔（Bukit Jalil）国家体育中心内的Unifi体育馆（Unifi Arena），很多人仍习惯称它为Axiata体育馆（Axiata Arena）。离场馆最近的轨道交通站是LRT大城堡线（Sri Petaling Line）的武吉加里尔站，步行到场馆只需几分钟。票档和票价均以本场演出的官方票务平台为准。
 faq:
   - q: 'NCT 127的NEO CITY: THE REDLINE吉隆坡站在什么时间、什么地点举行？'
     a: 演出日期为2027年1月9日，地点是吉隆坡武吉加里尔国家体育中心内的Unifi体育馆，也就是人们常说的Axiata体育馆。
@@ -44,7 +44,7 @@ NCT 127的第五次巡演来到了吉隆坡。NEO CITY: THE REDLINE吉隆坡站�
 
 ## 门票在哪里买
 
-吉隆坡站的座位分布、票档和票价都在主办方的官方票务平台上发布。只有那里的数字才作数，所以本文一概不列。
+吉隆坡站的座位分布、票档和票价都在主办方的官方票务平台上发布。票价只以该平台公布的为准。
 
 马来西亚的K-pop体育馆演出通常按座位图售票：离舞台最近的是内场站区或内场座位区，四周看台层层升高。歌迷普遍对非官方转售抱持谨慎态度，因为一旦实名对不上或二维码被重复使用，当晚就只能被挡在门外。
 

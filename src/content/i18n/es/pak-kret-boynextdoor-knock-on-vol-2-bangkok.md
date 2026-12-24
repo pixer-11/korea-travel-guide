@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pak-kret-boynextdoor-knock-on-vol-2-bangkok
-srcHash: '5ef429544aac'
+srcHash: '919206d4463a'
 title: 'BOYNEXTDOOR Knock On Vol.2 Bangkok: fechas, entradas y recinto (Pak Kret)'
 description: La fecha de BOYNEXTDOOR Knock On Vol.2 Bangkok es el 30 de enero de 2027, en el IMPACT Arena de Muang Thong Thani (Pak Kret). Este gran complejo de exposiciones y conciertos se encuentra en Nonthaburi, justo al norte de Bangkok.
 quickAnswer: La fecha de BOYNEXTDOOR Knock On Vol.2 Bangkok es el 30 de enero de 2027, en el IMPACT Arena de Muang Thong Thani (Pak Kret). Este gran complejo de exposiciones y conciertos se encuentra en Nonthaburi, justo al norte de Bangkok. La mayoría de los seguidores llega desde la ciudad en la línea rosa del MRT o en taxi. Para esquivar los atascos de la salida, muchos se alojan en el hotel del propio complejo o cerca del aeropuerto de Don Mueang.
@@ -61,4 +61,4 @@ Aquí son habituales algunas costumbres prácticas:
 
 ## Entradas y localidades
 
-La información sobre las entradas de esta fecha corresponde al promotor de la gira y a su socio de venta, no al recinto. Esta guía no da por sentados precios, zonas ni horarios. En los conciertos del IMPACT Arena, las localidades suelen dividirse en zonas de pista, de pie o sentadas, y asientos numerados en las gradas. En torno a las grandes citas de K-pop en Bangkok abunda la reventa a través de vendedores no oficiales, y también las estafas; por eso los seguidores tailandeses suelen ceñirse a los canales oficiales.
+La información sobre las entradas de esta fecha corresponde al promotor de la gira y a su socio de venta, no al recinto. En los conciertos del IMPACT Arena, las localidades suelen dividirse en zonas de pista, de pie o sentadas, y asientos numerados en las gradas. En torno a las grandes citas de K-pop en Bangkok abunda la reventa a través de vendedores no oficiales, y también las estafas; por eso los seguidores tailandeses suelen ceñirse a los canales oficiales.

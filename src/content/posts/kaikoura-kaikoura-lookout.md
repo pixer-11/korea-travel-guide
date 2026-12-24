@@ -52,7 +52,7 @@ tags:
 quickAnswer: Kaikoura Lookout sits at 274 Scarborough Street in South Bay, Kaikōura, on the hill above the town. From one spot it shows you both bays, the Kaikōura Peninsula and the Seaward Kaikōura Range. On weekends it's quietest from 7am–9am; try not to arrive between 12pm and 11pm, which is the busy stretch.
 faq:
   - q: When is the quietest time to visit Kaikoura Lookout?
-    a: On weekends it's calmest from 7am–9am. Try not to come between 12pm and 11pm on weekends, when the small parking area fills up. We have no weekday crowd data.
+    a: On weekends it's calmest from 7am–9am. Try not to come between 12pm and 11pm on weekends, when the small parking area fills up.
   - q: Where exactly is Kaikoura Lookout?
     a: It's at 274 Scarborough Street, South Bay, Kaikōura 7300, on the hill above the town centre. It's a short drive up from the Esplanade.
   - q: How long should I spend there?
@@ -94,7 +94,7 @@ The lookout is at 274 Scarborough Street, South Bay, Kaikōura 7300. That's a sh
 
 The lookout is currently listed as open 24 hours, so the only question is the light and the crowd. On weekends it's calmest between 7am and 9am. Early morning also suits the view, because the sun comes up over the Pacific and lights the mountain faces.
 
-Avoid weekends from 12pm to 11pm. That's the busiest window, when campervans and day-trippers fill the small parking area. We have no weekday crowd figures, but outside school holidays the lookout is a much lower-profile stop than the whale-watching boats in town.
+Avoid weekends from 12pm to 11pm. That's the busiest window, when campervans and day-trippers fill the small parking area. Outside school holidays, the lookout is a much lower-profile stop than the whale-watching boats in town.
 
 Clear, still mornings are the best bet. Cloud often settles on the range, so check the sky before you drive up.
 

@@ -51,7 +51,7 @@ The race is an annual 21.1km road event through the Basque capital. Vitoria is c
 
 The 2026 edition takes place on Sunday, December 20. In Spanish the event is the Media Maratón de Vitoria-Gasteiz. In Basque, the city's other official language, a half marathon is an *erdi maratoia*.
 
-For a road race, "tickets" means a bib, the *dorsal*. Spectators don't need anything to watch from the pavement. The organiser publishes registration, the course map and start-area information on its official race site. Prices aren't given here, and none is quoted.
+For a road race, "tickets" means a bib, the *dorsal*. Spectators don't need anything to watch from the pavement. The organiser publishes registration, the course map and start-area information on its official race site.
 
 What runners collect before the start:
 

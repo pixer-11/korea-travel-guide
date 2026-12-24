@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-wonho-world-tour-noche
-srcHash: '3971575e424c'
+srcHash: '7827e383c139'
 title: 'WONHO World Tour ''NOCHE'' en Los Ángeles: fecha, entradas y recinto'
 description: 'La gira WONHO World Tour ''NOCHE'' tiene una única fecha en Los Ángeles: el 13 de enero de 2027, en The Novo, una sala de conciertos de tamaño medio situada en el complejo L.A. LIVE, en el centro de la ciudad.'
 quickAnswer: 'La gira WONHO World Tour ''NOCHE'' tiene una única fecha en Los Ángeles: el 13 de enero de 2027, en The Novo, una sala de conciertos de tamaño medio situada en el complejo L.A. LIVE, en el centro de la ciudad. Starship Entertainment, organizadora de la gira, publica los enlaces de venta de entradas en sus canales oficiales. La mayoría de los fans llega en metro hasta la estación Pico o deja el coche en los aparcamientos de L.A. LIVE.'
@@ -33,7 +33,7 @@ Los datos básicos caben en pocas líneas. La fecha de Los Ángeles es el 13 de 
 - **Recinto:** The Novo, L.A. LIVE, centro de Los Ángeles
 - **Dónde están las entradas:** los canales oficiales de Starship Entertainment difunden el calendario de la gira y los enlaces de venta
 
-Esta guía no recoge precios, horario de apertura de puertas ni repertorio. Los niveles de precio y los tipos de zona aparecen en la página de venta. Comprar en webs de reventa ajenas a los enlaces oficiales supone un riesgo habitual en los conciertos de K-pop.
+Los niveles de precio y los tipos de zona aparecen en la página de venta. Comprar en webs de reventa ajenas a los enlaces oficiales supone un riesgo habitual en los conciertos de K-pop.
 
 ## A quién va a ver
 

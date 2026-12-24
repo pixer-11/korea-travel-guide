@@ -32,7 +32,7 @@ faq:
   - q: When is the Chet Faker Bengaluru show?
     a: September 20, 2026, the final date of a three-city Indian run that also includes Delhi NCR (Sept 18) and Mumbai (Sept 19).
   - q: What venue is the Bengaluru show at?
-    a: This guide doesn't name a specific venue. The date itself was set for September 20, 2026, closing the three-city run.
+    a: The concert organiser is the source for venue details. The date itself was set for September 20, 2026, closing the three-city run.
   - q: Where can I buy tickets for the Bengaluru date?
     a: Tickets were sold through the single ticketing platform named for the tour. Third-party resale sites carry the usual risks of overpaying or ending up with invalid tickets.
   - q: How do I get to the venue given Bengaluru traffic?
@@ -44,7 +44,7 @@ draft: false
 ---
 ## Venue and timing
 
-This guide doesn't name a specific venue for the Bengaluru date. Indian tour stops of this scale typically land in one of the city's mid-to-large indoor venues or outdoor grounds equipped for international production. The exact address, doors time and curfew sat with the promoter. Once that location is known, it's what decides which part of the city makes sense as a base.
+Indian tour stops of this scale typically land in one of the city's mid-to-large indoor venues or outdoor grounds equipped for international production. The exact address, doors time and curfew sat with the promoter. Once that location is known, it's what decides which part of the city makes sense as a base.
 
 ## Getting tickets without overpaying
 
@@ -54,7 +54,7 @@ Tickets for international tours in India are usually sold through a single offic
 - Presale registration, which promoters often offer for shows with limited capacity, was the usual early route
 - Entry at Indian concert venues is frequently checked against ID and booking name, so a saved confirmation matters
 
-Specific prices aren't listed here. Ticket tiers for shows like this typically span general admission through to premium standing or seated categories.
+Ticket tiers for shows like this typically span general admission through to premium standing or seated categories.
 
 ## Getting there and where to stay
 

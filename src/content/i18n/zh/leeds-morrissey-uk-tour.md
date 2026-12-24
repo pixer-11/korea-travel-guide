@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: leeds-morrissey-uk-tour
-srcHash: '6c1a0902384e'
+srcHash: '9bda05cbb602'
 title: 莫里西英国巡演利兹站：日期、门票与场馆
 description: 莫里西英国巡演利兹站的日期为2026年12月19日，场馆是First Direct Bank Arena。这轮巡演共有五场英国体育馆演出，另外四站是布莱顿、加的夫、利物浦和格拉斯哥。
 quickAnswer: 莫里西英国巡演利兹站的日期为2026年12月19日，场馆是First Direct Bank Arena。这轮巡演共有五场英国体育馆演出，另外四站是布莱顿、加的夫、利物浦和格拉斯哥。场馆位于市中心北缘，从利兹火车站步行前往约需15–20分钟，2025年7月以前名为First Direct Arena。
@@ -31,8 +31,6 @@ faq:
 利兹站的日期为2026年12月19日（星期六），是五场中的最后一场。演出时间、座位图和入场规定都公布在巡演官方售票页面上。
 
 演出场馆是位于市中心北缘、Claypit Lane上的First Direct Bank Arena，2025年7月以前名为First Direct Arena。场内底层是平坦的站席区，上方的阶梯座席呈马蹄形环绕全场，每个座位都正对舞台。
-
-本文不涉及票价，票价在售票页面上另有列明。
 
 ## 前往体育馆一带
 

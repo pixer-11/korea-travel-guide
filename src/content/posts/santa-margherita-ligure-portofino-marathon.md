@@ -54,7 +54,7 @@ Late January on the Riviera di Levante is usually mild by European winter standa
 
 ## Entries, bibs and what "tickets" means here
 
-At a road race, the "ticket" is a runner's entry. Race numbers, entry categories and the course map come from the race organiser through its official race website. No amount is listed here, because entry fees vary by category and by when runners sign up.
+At a road race, the "ticket" is a runner's entry. Race numbers, entry categories and the course map come from the race organiser through its official race website. Entry fees vary by category and by when runners sign up.
 
 Spectators need no ticket at all. The course uses public roads and promenades, so anyone can stand along the barriers and cheer. Runners usually collect their bib and race pack in the days before the start, at a location the organiser sets out in its race information.
 

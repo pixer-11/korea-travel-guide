@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hat-yai-neramit-hat-yai-essence-of-light
-srcHash: 'd6e8175f1671'
+srcHash: '37b40b5b5215'
 title: 'Neramit Hat Yai: Essence of Light: fechas, entradas y ubicación (Hat Yai)'
 description: 'Las fechas de Neramit Hat Yai: Essence of Light en su edición de 2026 son del 18 al 27 de diciembre, en las calles que rodean la Torre del Reloj de Hat Yai, en la provincia de Songkhla, al sur de Tailandia.'
 quickAnswer: 'Las fechas de Neramit Hat Yai: Essence of Light en su edición de 2026 son del 18 al 27 de diciembre. El escenario son las calles que rodean la Torre del Reloj de Hat Yai (Hat Yai Clock Tower), en la ciudad de Hat Yai, provincia de Songkhla, al sur de Tailandia. Al tratarse de un festival de luz y cultura, las calles lucen mejor una vez que anochece. La mayoría de los visitantes combina el paseo nocturno entre las instalaciones con una cena en las calles gastronómicas del centro, muy cerca de allí.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se encuentra el festival?
     a: En las calles que rodean la Torre del Reloj de Hat Yai, en pleno centro de la ciudad, provincia de Songkhla. Casi todos los visitantes llegan a pie desde los hoteles céntricos próximos a la estación de Hat Yai Junction.
   - q: ¿Hace falta entrada?
-    a: Esta guía no recoge ni un sistema de venta de entradas ni un precio para esta edición. En los festivales de luz tailandeses, los tramos callejeros suelen ser de acceso libre. Si existe alguna zona de pago, su precio lo fija el organizador y lo publica en sus propios canales.
+    a: En los festivales de luz tailandeses, los tramos callejeros suelen ser de acceso libre. Si existe alguna zona de pago, su precio lo fija el organizador y lo publica en sus propios canales.
   - q: ¿Cómo se llega a Hat Yai desde Malasia o desde Bangkok?
     a: Desde Malasia, la mayoría de quienes viajan en coche cruzan la frontera por Sadao/Bukit Kayu Hitam. Desde Bangkok hay vuelos frecuentes al Aeropuerto Internacional de Hat Yai (HDY), además de trenes de la línea sur hasta la estación de Hat Yai Junction.
   - q: ¿Cuánto tiempo suele dedicarse al festival?
@@ -33,8 +33,6 @@ En Hat Yai, este detalle no es menor. Buena parte de los visitantes llega desde 
 Además, en esta vertiente de la península diciembre coincide con el final de la temporada de lluvias. Puede haber chubascos por la tarde, y los visitantes con experiencia suelen llevar un paraguas plegable o un chubasquero ligero.
 
 ## Entradas y acceso
-
-Esta guía no indica el precio de las entradas, ni una plataforma de venta, ni un sistema de acceso para esta edición.
 
 Sí existe una pauta general. Los festivales de luz que se extienden por las calles públicas de los centros urbanos tailandeses suelen ser de acceso libre. Cualquier zona, espectáculo o experiencia especial de pago dentro de ellos depende del organizador, que también fija su precio. Quien acuda expresamente por una instalación o una actuación concreta encontrará las condiciones de acceso en los canales propios del organizador.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-central-radio-tv-tower
-srcHash: '88ad1265172c'
+srcHash: 'a21c94090ba5'
 title: 'Torre Central de Radio y Televisión: guía de viaje de Pekín (4.1★)'
 description: 'En el distrito de Haidian, junto a la Tercera Ronda Oeste y frente al parque Yuyuantan, se alza la Torre Central de Radio y Televisión de Pekín. 4.1★ (129 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el distrito de Haidian, junto a la Tercera Ronda Oeste de Pekín y justo enfrente del parque Yuyuantan, se alza la Torre Central de Radio y Televisión. Cuenta con un restaurante giratorio y con un mirador al aire libre desde el que se domina toda la ciudad. Conviene subir un día despejado, a ser posible cuando el viento del norte haya limpiado el aire, y reservar entre 1.5 y 2 horas para la visita.
@@ -47,7 +47,7 @@ Quien prefiera ahorrarse el restaurante tendrá de sobra con el mirador. Con res
 
 La vista depende por completo de la calidad del aire. La neblina de Pekín puede convertir en una mancha gris todo lo que quede a más de unos pocos kilómetros. Los días más claros suelen llegar tras un fuerte viento del norte, sobre todo en otoño e invierno. Consulte una aplicación de calidad del aire la misma mañana de la visita y, si el índice es alto, cambie de plan y vuelva otro día.
 
-La última hora de la tarde es un momento muy solicitado: primero se ve la ciudad con luz natural y después se van encendiendo las luces a lo largo de las rondas. Los horarios de apertura no figuran aquí y pueden cambiar, así que compruébelos con la propia torre o en una ficha reciente antes de salir.
+La última hora de la tarde es un momento muy solicitado: primero se ve la ciudad con luz natural y después se van encendiendo las luces a lo largo de las rondas. Los horarios de apertura pueden cambiar, así que compruébelos con la propia torre o en una ficha reciente antes de salir.
 
 ## Entradas, pasaporte y pagos en la torre
 

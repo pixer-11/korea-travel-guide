@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-goodbai-cafe
-srcHash: '4fdf8adac93e'
+srcHash: '1da4b42d1df6'
 title: Goodbai Cafe en Shanghái
 description: Goodbai Cafe es una cafetería-concept-store de diseño vanguardista en el distrito de Jing'an, Shanghái, inaugurada por el actor Bai Jing Ting, que se ha convertido en un fenómeno viral de Xiaohongshu (Little Red Book).
 quickAnswer: Goodbai Cafe es una cafetería-concept-store de diseño vanguardista en el distrito de Jing'an, Shanghái, inaugurada por el actor Bai Jing Ting, y se ha convertido en un éxito viral de Xiaohongshu (Little Red Book) por su llamativo interior y su emblemático Goodbai Latte. Hay que contar con colas, un espacio minimalista muy fotogénico y un enfoque de concept-store más que de simple café. Ve un día de semana por la mañana si quieres una espera más corta, y confirma el horario actual y si se necesita reserva antes de acercarte.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Dónde está exactamente Goodbai Cafe?
     a: Está en el distrito de Jing'an, Shanghái. Como es un lugar recién viralizado, conviene confirmar la ubicación exacta marcada en Xiaohongshu, Dianping o Amap (Gaode Maps) antes de salir, ya que los datos pueden cambiar.
   - q: ¿Necesito reserva?
-    a: No está confirmado ni una cosa ni la otra, pero dada su popularidad viral, revisa la cuenta oficial de Xiaohongshu o WeChat del café para ver si hay algún sistema de reserva o política de entrada poco antes de tu visita.
+    a: Dada la popularidad del café en redes sociales, revisa su cuenta oficial de Xiaohongshu o WeChat poco antes de tu visita para saber si hace falta reservar o si hay requisitos de acceso.
   - q: ¿Cuál es la bebida estrella?
-    a: El Goodbai Latte es el producto destacado que ha impulsado gran parte del revuelo en redes sociales del café; no se han confirmado otros detalles del menú, así que compruébalo en el lugar o en las cuentas oficiales.
+    a: El Goodbai Latte es el producto destacado que ha impulsado gran parte del revuelo en redes sociales del café. Consulta el resto de la carta en el local o en sus cuentas oficiales.
   - q: ¿Cuál es el mejor momento para evitar aglomeraciones?
     a: Las mañanas de días laborables suelen ser el momento más tranquilo en las cafeterías virales de Shanghái; los fines de semana y las tardes suelen atraer el mayor flujo de gente impulsado por Xiaohongshu.
   - q: ¿Qué más puedo hacer cerca?

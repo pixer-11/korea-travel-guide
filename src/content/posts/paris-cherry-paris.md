@@ -17,7 +17,7 @@ faq:
   - q: What's the vibe like at Cherry Paris?
     a: 'It''s styled like a Manhattan trattoria: glossy red banquettes, retro neon lighting, and an Italian-American energy that''s distinct from a classic French bistro or Roman-style trattoria.'
   - q: What are Cherry Paris's opening hours?
-    a: Exact hours weren't confirmed for this guide and may still be settling since it's a newer opening. Check the restaurant's official page or call ahead before planning your visit.
+    a: The restaurant opened recently, so its hours may still change. Check the restaurant's official page or call ahead before planning your visit.
   - q: Is Cherry Paris good for a group or a date?
     a: Both work, but its shareable starters like burrata and its cocktail-forward bar suit a group or a lively couple's night out better than a quiet, intimate dinner.
 aiGenerated: true
@@ -45,7 +45,7 @@ The kitchen's reputation rests on fresh pasta and creamy burrata, the two dishes
 
 Expect the burrata to arrive as a starter built for sharing, the kind of dish that anchors a table while everyone studies the rest of the menu. Pasta here is the main event, not a filler course before a protein.
 
-Because exact dishes and prices weren't confirmed for this guide, treat the menu description as a starting point. Check Cherry's current offerings and pricing before booking, since a trending new opening like this one tends to tweak its menu in the first year.
+Treat the menu description as a starting point. Check Cherry's current offerings and pricing before booking, since a trending new opening like this one tends to tweak its menu in the first year.
 
 ## New York-style cocktails at the bar
 
@@ -69,7 +69,7 @@ A few practical points to work from:
 
 - Treat this as a book-ahead restaurant, not a walk-in option, especially for evening slots.
 - Call or use the restaurant's official booking channel directly rather than relying on third-party listings, which can lag on availability.
-- Confirm opening days and service times before you go; specific hours weren't verified for this guide and newer restaurants sometimes adjust them in their first months.
+- Confirm opening days and service times before you go, as new restaurants sometimes adjust their hours in the first few months.
 - If you can't get a prime-time table, ask about earlier or later seatings, a common workaround at trending spots with fixed table counts.
 
 ## Ordering like you belong there
@@ -82,6 +82,6 @@ Dress for a night out rather than a casual dinner. The banquettes-and-neon styli
 
 ## Getting there and making an evening of it
 
-This guide doesn't list specific transit details, so check Cherry's listed address against the nearest Métro station before you leave. Paris's central arrondissements are well served by multiple lines, and a trending restaurant like this is very likely to sit within easy walking distance of one.
+Before you leave, check which Métro station is closest to Cherry's listed address. Paris's central arrondissements are well served by multiple lines, and a trending restaurant like this is very likely to sit within easy walking distance of one.
 
 Build in time before or after for a walk through whichever neighborhood Cherry sits in; a room this styled usually keeps company with other bars and restaurants worth a look on the same street or the next one over. Treat the reservation as the anchor for the evening, not the whole plan.

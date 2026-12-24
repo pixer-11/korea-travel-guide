@@ -57,7 +57,7 @@ World Cups usually follow a set rhythm:
 
 ## Dates, tickets and the venue
 
-The FIE publishes the venue, timetable and entry details for every World Cup on its competition calendar, alongside the national federation hosting the leg. This guide doesn't cover ticket arrangements and names no price or hall.
+The FIE publishes the venue, timetable and entry details for every World Cup on its competition calendar, alongside the national federation hosting the leg.
 
 Early-round days at World Cups are often lightly attended, with coaches and teammates filling the stands. Spectators wanting atmosphere generally aim for the medal bouts, when one strip gets the lights and the hall's full attention.
 

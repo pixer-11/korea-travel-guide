@@ -55,7 +55,7 @@ faq:
   - q: Do I need a reservation?
     a: It's strongly recommended. As a newly opened, trending concept from the team behind Gēn, tables can fill quickly, especially on weekend evenings. Book ahead and confirm the current reservation process directly with the restaurant.
   - q: What kind of food does it serve?
-    a: A refined, modern take on Malaysian Chinese cuisine. Specific menu items and prices weren't confirmed at the time of writing, so check the restaurant's own channels for current offerings.
+    a: A refined, modern take on Malaysian Chinese cuisine. Check the restaurant's own channels for the current menu and prices.
   - q: How do I get there without a car?
     a: George Town's old town is highly walkable, so if you're staying within the heritage zone you can likely walk. Otherwise, e-hailing apps or trishaws are the easiest way in from elsewhere on the island.
   - q: What's nearby to combine with a visit?
@@ -77,7 +77,7 @@ Root House by Gēn is located inside the 1926 Heritage Hotel in George Town, Pen
 
 ## What to expect at the table
 
-Exact dishes and prices aren't published widely yet, given how recently this concept launched, so treat any menu details you see online as provisional until you check directly with the restaurant. What's consistent across coverage of the opening is the positioning: Malaysian Chinese cuisine reworked with modern technique and presentation, served in a setting designed to feel considered rather than casual.
+The restaurant opened recently, so treat any dishes and prices you see online as provisional until you check directly with the restaurant. What's consistent across coverage of the opening is the positioning: Malaysian Chinese cuisine reworked with modern technique and presentation, served in a setting designed to feel considered rather than casual.
 
 Expect a slower pace than a hawker stall or kopitiam. This is a sit-down restaurant meant for a proper meal, not a quick bite between sightseeing stops. Given the pedigree of the team behind Gēn, portions and plating are likely to lean toward a tasting or shared-plates format rather than the single-bowl, single-dish tradition of most Penang street food.
 

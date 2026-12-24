@@ -28,7 +28,7 @@ tags:
 quickAnswer: The Vietnam Jungle Marathon (Pu Luong) is a trail race through the Pu Luong Nature Reserve in Thanh Hoa province, roughly 4–5 hours by road southwest of Hanoi. It is part of the Vietnam Trail Series, supported by the Thanh Hoa Provincial People's Committee, and the series organiser publishes the race date, distances and registration on its official site. Runners usually base themselves in homestays and eco-lodges around Ba Thuoc district.
 faq:
   - q: When is the Vietnam Jungle Marathon (Pu Luong) held?
-    a: The exact race date comes from the Vietnam Trail Series organiser, which publishes it on its official site with the distance options and registration links. This guide does not give a date of its own.
+    a: The exact race date comes from the Vietnam Trail Series organiser, which publishes it on its official site with the distance options and registration links.
   - q: How do I get to Pu Luong from Hanoi?
     a: By road. The trip is about 160–180 km and usually takes 4–5 hours by car or minibus, often via Mai Chau. Most homestays in Ba Thuoc district arrange transfers, and runners typically arrive the day before the race.
   - q: Where do runners stay?
@@ -49,7 +49,7 @@ It is a trail race, not a road marathon. Most of the distance is on footpaths th
 
 The event belongs to the Vietnam Trail Series and runs with the support of the Thanh Hoa Provincial People's Committee. That backing matters out here. Village roads, reserve trails and aid points all depend on cooperation from the local authorities and communes along the route.
 
-The series organiser publishes the race date, distance options, cut-offs and registration links on its official site. This guide gives no day of its own. The exact edition date comes from the organiser.
+The series organiser publishes the race date, distance options, cut-offs and registration links on its official site. The exact edition date comes from the organiser.
 
 ## The ground under your shoes
 

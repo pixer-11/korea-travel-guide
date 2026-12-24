@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: santa-margherita-ligure-portofino-marathon
-srcHash: '43fdd302deab'
+srcHash: 'fade9750508e'
 title: 'Maratón de Portofino: fechas, entradas y sede (Santa Margherita Ligure)'
 description: El Maratón de Portofino es una carrera en ruta junto al mar con meta en Santa Margherita Ligure (Italia); la fecha de la edición de 2027 es el 31 de enero.
 quickAnswer: El Maratón de Portofino es una carrera en ruta junto al mar con meta en Santa Margherita Ligure (Italia), y la fecha de la edición de 2027 es el 31 de enero. El recorrido sigue la costa de Liguria desde Rapallo hasta Santa Margherita Ligure. Los corredores se inscriben a través de la organización, mientras que el público sigue la prueba sin entrada desde las calles y paseos marítimos, que son de acceso libre.
@@ -34,7 +34,7 @@ Para lo que es el invierno europeo, finales de enero en la Riviera di Levante su
 
 ## Inscripciones, dorsales y qué significa aquí «entrada»
 
-En una carrera en ruta, la «entrada» es la inscripción del corredor. Los dorsales, las categorías de inscripción y el plano del recorrido los facilita la organización a través de la web oficial de la prueba. Aquí no se indica ningún importe, ya que las cuotas dependen de la categoría y del momento en que se formalice la inscripción.
+En una carrera en ruta, la «entrada» es la inscripción del corredor. Los dorsales, las categorías de inscripción y el plano del recorrido los facilita la organización a través de la web oficial de la prueba. Las cuotas dependen de la categoría y del momento en que se formalice la inscripción.
 
 El público no necesita entrada de ningún tipo. Al tratarse de calles y paseos públicos, cualquiera puede situarse junto a las vallas para animar. Los corredores suelen recoger el dorsal y la bolsa del corredor en los días previos a la salida, en el lugar que la organización señala en la información de la carrera.
 

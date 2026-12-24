@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tbilisi-taemin-liminal-world-tour
-srcHash: '0d0b971b17d8'
+srcHash: 'b8e8d4e3a95c'
 title: 'Taemin LiMiNal World Tour: fechas, entradas y recinto (Tiflis)'
 description: La fecha de Tiflis de la gira LiMiNal World Tour de Taemin es el 9 de diciembre de 2026. El integrante de SHINee actúa en el Palacio de los Deportes de Tiflis, el pabellón cubierto de la época soviética.
-quickAnswer: La fecha de Tiflis de la gira LiMiNal World Tour de Taemin es el 9 de diciembre de 2026. El integrante de SHINee actúa en el Palacio de los Deportes de Tiflis (Tbilisi Sports Palace), el pabellón cubierto que la ciudad heredó de la época soviética. Las entradas, el plano de asientos y el horario de apertura de puertas figuran en los canales oficiales del organizador de la gira y en el vendedor autorizado. Esta guía no incluye precios ni horarios de actuación.
+quickAnswer: La fecha de Tiflis de la gira LiMiNal World Tour de Taemin es el 9 de diciembre de 2026. El integrante de SHINee actúa en el Palacio de los Deportes de Tiflis (Tbilisi Sports Palace), el pabellón cubierto que la ciudad heredó de la época soviética. Las entradas, el plano de asientos y el horario de apertura de puertas figuran en los canales oficiales del organizador de la gira y en el vendedor autorizado.
 faq:
   - q: ¿Cuándo y dónde actúa Taemin en Tiflis?
     a: La fecha de la gira LiMiNal World Tour en el Palacio de los Deportes de Tiflis es el 9 de diciembre de 2026. Se trata del pabellón cubierto con cúpula de la ciudad, inaugurado en 1961.
@@ -28,11 +28,11 @@ Esa historia marca la experiencia del concierto. Las gradas tienen mucha pendien
 
 En 2008, Taemin entró en SHINee como el miembro más joven del grupo. Su carrera en solitario arrancó en 2014 con «Danger», y desde entonces ha construido un repertorio célebre por su baile preciso y teatral. Para sus seguidores, los temas que marcaron el listón son «Move», «Criminal», «Idea» y «Guilty».
 
-LiMiNal World Tour es su gira en solitario. El título evoca los estados intermedios, algo muy apropiado para un artista que ha pasado su carrera a medio camino entre el acabado pulido de una banda de chicos y algo más inquietante. Esta guía no especula sobre el repertorio ni sobre la puesta en escena: desvelarlos corresponde al artista, y el público suele preferir la sorpresa.
+LiMiNal World Tour es su gira en solitario. El título evoca los estados intermedios, algo muy apropiado para un artista que ha pasado su carrera a medio camino entre el acabado pulido de una banda de chicos y algo más inquietante. Desvelar el repertorio y la puesta en escena corresponde al artista, y el público suele preferir la sorpresa.
 
 ## Entradas, asientos y dónde consultar los detalles
 
-El plano de asientos de Tiflis, las categorías de entradas y el horario de apertura de puertas figuran en los canales oficiales de la gira y en el vendedor autorizado. Aquí no aparece ninguna cifra.
+El plano de asientos de Tiflis, las categorías de entradas y el horario de apertura de puertas figuran en los canales oficiales de la gira y en el vendedor autorizado.
 
 En los conciertos de K-pop en pabellones como este se repiten algunas pautas:
 

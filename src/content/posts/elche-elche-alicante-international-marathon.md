@@ -62,7 +62,7 @@ Travelling runners usually stay in central Elche to be close to the race, or in 
 
 ## Entries, Bibs and Race Information
 
-Marathons don't sell tickets. You enter the race and collect a race number instead. The race organiser handles registration, bib collection, the route map and the start and finish details through its official channels. This guide doesn't reproduce any of those details, and it doesn't give an entry fee.
+Marathons don't sell tickets. You enter the race and collect a race number instead. The race organiser handles registration, bib collection, the route map and the start and finish details through its official channels.
 
 Spectators need nothing at all. The course runs on public roads, so anyone can watch from the pavement anywhere along the route. Road closures in Elche on race morning follow the course. That matters if you are driving to or from the airport.
 

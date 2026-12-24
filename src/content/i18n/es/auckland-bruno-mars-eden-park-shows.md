@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-bruno-mars-eden-park-shows
-srcHash: 'd4cffbaf195f'
+srcHash: '2a31f8d2d146'
 title: 'Conciertos de Bruno Mars en Eden Park: fechas, entradas y recinto (Auckland)'
 description: Bruno Mars actúa en Eden Park, en el barrio de Kingsland (Auckland), el 13, 14 y 16 de marzo de 2027. Las entradas de las tres fechas están agotadas.
 quickAnswer: Bruno Mars actúa en Eden Park, en el barrio de Kingsland (Auckland), el 13, 14 y 16 de marzo de 2027. Las entradas de las tres fechas están agotadas. El estadio no dispone de aparcamiento para el público general en las noches de evento. Por eso, la mayoría de los asistentes va en tren hasta la estación de Kingsland, en la Western Line, y desde allí camina unos diez minutos hasta los accesos.
@@ -45,7 +45,7 @@ En los eventos de Eden Park, la entrada ha incluido a menudo el uso de los trene
 
 Nacido en Honolulu, Bruno Mars es cantante y multiinstrumentista. Suyos son éxitos como «Just the Way You Are», «Locked Out of Heaven» y «24K Magic», además de «Uptown Funk», junto a Mark Ronson. Desde hace años, sus directos se apoyan en una banda muy compenetrada, en secciones de viento y en coreografías, de modo que recuerdan más a una revista de soul que a una superproducción pop.
 
-Con Silk Sonic, el dúo que forma con Anderson .Paak, también ha ganado premios Grammy. Aquí no se detallan ni el repertorio ni el telonero de estas noches en Auckland. Lo que sí cabe esperar es un público que corea los estribillos desde la primera canción.
+Con Silk Sonic, el dúo que forma con Anderson .Paak, también ha ganado premios Grammy. Cabe esperar un público que corea los estribillos desde la primera canción.
 
 ## Cómo transcurre una noche de concierto en Kingsland
 

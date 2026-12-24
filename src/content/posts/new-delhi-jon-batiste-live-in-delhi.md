@@ -27,7 +27,7 @@ gallery: []
 tags:
   - new delhi
   - event
-quickAnswer: Jon Batiste Live in Delhi was set for November 24, 2026 at Bharat Mandapam in Pragati Maidan, New Delhi, one of two cities on the Grammy winner's India debut tour. Tickets and seating categories for the date sit with the event's ticketing page, and this guide quotes no prices. Supreme Court metro station on the Blue Line is the closest rail stop to the venue.
+quickAnswer: Jon Batiste Live in Delhi was set for November 24, 2026 at Bharat Mandapam in Pragati Maidan, New Delhi, one of two cities on the Grammy winner's India debut tour. The event's ticketing page listed ticket information and seating categories for the show. Supreme Court metro station on the Blue Line is the closest rail stop to the venue.
 faq:
   - q: When and where was Jon Batiste Live in Delhi?
     a: It was set for November 24, 2026 at Bharat Mandapam, the convention centre in Pragati Maidan, New Delhi. It was part of Batiste's two-city India debut tour.
@@ -49,7 +49,7 @@ Jon Batiste's Delhi date was November 24, 2026. It was one stop on a two-city to
 
 He brings a lot of history to that stage. His album *We Are* won Album of the Year at the 2022 Grammys, and he shared the Oscar for the score of Pixar's *Soul*. For years he led Stay Human, the house band on *The Late Show with Stephen Colbert*.
 
-His live sets usually mix things up. Expect solo piano, New Orleans brass-band energy, gospel and pop, often in the same stretch. This guide names no setlist or support act.
+His live sets usually mix things up. Expect solo piano, New Orleans brass-band energy, gospel and pop, often in the same stretch.
 
 ## Inside Bharat Mandapam
 

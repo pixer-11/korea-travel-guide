@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-gigi-leung-love-gigi-tour-shanghai
-srcHash: 'e762dc4328e4'
+srcHash: '77baf0660238'
 title: 'Gigi Leung LOVE GiGi Tour en Shanghái: fechas, entradas y recinto (Shanghái)'
 description: El LOVE GiGi Tour de Gigi Leung hace parada en Shanghái una sola noche, el 9 de enero de 2027. El escenario es el Mercedes-Benz Cultural Center, más conocido como Mercedes-Benz Arena, situado en el antiguo recinto de la Expo 2010 de Pudong.
 quickAnswer: El LOVE GiGi Tour de Gigi Leung tiene una única fecha en Shanghái, el 9 de enero de 2027. El concierto es en el Mercedes-Benz Cultural Center, que casi todo el mundo llama Mercedes-Benz Arena, en el antiguo recinto de la Expo 2010 de Pudong. Se trata de la escala shanghainesa de la gira con la que la cantante conmemora sus 30 años de carrera. La parada de metro más cercana es la estación Expo Avenue, en la línea 13. En China, las entradas para conciertos de este tamaño son nominativas.
@@ -40,7 +40,7 @@ En la China continental, las entradas de los conciertos en grandes recintos son 
 
 La mayoría de los grandes conciertos en China se venden a través de plataformas nacionales como Damai, que funcionan mejor con un número de teléfono chino y una aplicación de pago local. Por eso muchos aficionados de fuera del país recurren a algún amigo en China o a un agente internacional autorizado. El sistema nominativo limita mucho la reventa, y una entrada comprada a un desconocido puede no servir para pasar el torniquete.
 
-Los precios y las categorías de asiento los fijan la organización y su socio de venta de entradas. En esta página no se hacen conjeturas sobre ninguno de los dos.
+Los precios y las categorías de asiento los fijan la organización y su socio de venta de entradas.
 
 ## Cómo llegar a Expo Avenue
 

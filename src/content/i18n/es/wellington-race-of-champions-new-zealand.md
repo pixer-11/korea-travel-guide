@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wellington-race-of-champions-new-zealand
-srcHash: '7e927735b401'
+srcHash: 'e91ee30843b3'
 title: 'Race of Champions Nueva Zelanda: fechas, entradas y sede (Wellington)'
 description: Las fechas de la Race of Champions Nueva Zelanda son el 9 y el 10 de enero de 2027. La sede es el Hnry Stadium de Wellington, junto a la estación de ferrocarril de la ciudad (Wellington Railway Station).
 quickAnswer: Las fechas de la Race of Champions Nueva Zelanda son el 9 y el 10 de enero de 2027. La sede es el Hnry Stadium de Wellington, junto a la estación de ferrocarril de la ciudad (Wellington Railway Station). TEG Sport, la empresa organizadora, publica las entradas y el programa en tegsport.com.au. La prueba forma parte del programa de eventos de verano de WellingtonNZ.
@@ -28,7 +28,7 @@ La longevidad del evento se debe precisamente a la sencillez de este formato. Na
 
 Las fechas son el 9 y el 10 de enero de 2027, y ambas jornadas tienen como sede el Hnry Stadium de Wellington. El evento nace de la colaboración entre TEG Sport y WellingtonNZ, la agencia de turismo y eventos de la ciudad, y se integra en el programa de eventos de verano de Wellington.
 
-En tegsport.com.au, dentro de la página propia de la prueba, TEG Sport publica las entradas, el programa y la lista de pilotos. Allí figuran también las categorías de localidades y sus precios, por lo que esta guía no los reproduce.
+En tegsport.com.au, dentro de la página propia de la prueba, TEG Sport publica las entradas, el programa y la lista de pilotos. Allí figuran también las categorías de localidades y sus precios.
 
 A lo largo de su historia, el fin de semana se ha repartido habitualmente entre dos competiciones:
 

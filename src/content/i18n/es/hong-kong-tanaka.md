@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-tanaka
-srcHash: 'f9f54605fe90'
+srcHash: '44a3d8f1361b'
 title: 'TANAKA: dónde comer en Hong Kong'
 description: TANAKA es una barra omakase de wagyu con solo ocho asientos en Wellington Street, en Central (Hong Kong), dirigida por el chef Satoru, formado en Tokio, y construida enteramente en torno a la excepcional carne Matsusaka de vacas negras japonesas vírgenes.
 quickAnswer: TANAKA es una barra omakase de wagyu con solo ocho asientos en Wellington Street, en Central (Hong Kong), dirigida por el chef Satoru, formado en Tokio, y construida enteramente en torno a la excepcional carne Matsusaka de vacas negras japonesas vírgenes. Al ser una sala tan diminuta, las plazas escasean, así que conviene reservar con mucha antelación y confirmar directamente con el restaurante los horarios y precios vigentes antes de ir. Hay que esperar una degustación pausada y secuencial centrada en la carne, no una carta al uso.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de menú ofrece TANAKA?
     a: Es un omakase de wagyu construido en torno a la carne Matsusaka de vacas negras japonesas vírgenes, servido como una secuencia de degustación guiada por el chef y no como una carta a la carta.
   - q: ¿Cuánto cuesta una comida?
-    a: Aquí no se publican precios, ya que pueden cambiar; conviene consultar directamente con el restaurante o con una plataforma de reservas las tarifas vigentes antes de ir.
+    a: Los precios pueden cambiar, por lo que conviene consultar las tarifas vigentes directamente con el restaurante o en una plataforma de reservas antes de ir.
   - q: ¿Cuánto tiempo debo prever para la cena?
     a: Las barras omakase de este tamaño suelen desarrollarse en una secuencia pausada de varios platos, así que conviene reservar tiempo para una comida sosegada y no para un bocado rápido.
 ---

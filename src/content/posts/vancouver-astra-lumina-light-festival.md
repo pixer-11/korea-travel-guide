@@ -22,7 +22,7 @@ gallery: []
 tags:
   - vancouver
   - event
-quickAnswer: Astra Lumina Light Festival runs in Vancouver's Stanley Park from October 22 to December 31, 2026, as an illuminated night walk through the park's forest. Dates, ticket sales and entry details come from the organiser's official Astra Lumina site, and there are no prices on this page. Most visitors spend about an hour on the trail and add dinner downtown or in the West End.
+quickAnswer: Astra Lumina Light Festival runs in Vancouver's Stanley Park from October 22 to December 31, 2026, as an illuminated night walk through the park's forest. The organiser's official Astra Lumina site lists dates, ticket sales and entry details. Most visitors spend about an hour on the trail and add dinner downtown or in the West End.
 faq:
   - q: When does Astra Lumina run in Vancouver?
     a: The 2026 edition runs in Stanley Park from October 22 to December 31, 2026. The organiser's official Astra Lumina website lists nightly entry times.
@@ -33,7 +33,7 @@ faq:
   - q: Is it suitable for kids, and what should we wear?
     a: 'Families usually enjoy it, and sturdy strollers cope with the paths. Dress for cool, wet weather: a hooded waterproof jacket, shoes with grip and a warm layer, since the whole route is outdoors.'
   - q: Where can I find ticket prices?
-    a: Prices aren't listed here. The official Astra Lumina ticket page shows current pricing and the available entry slots.
+    a: The official Astra Lumina ticket page shows current pricing and the available entry slots.
 aiGenerated: true
 draft: false
 eventOrganizer:
@@ -56,7 +56,7 @@ It travels between cities, and Stanley Park is its Vancouver setting for this ru
 
 The festival runs from October 22 to December 31, 2026. That puts it across Halloween, the long November evenings and the whole holiday stretch, finishing on New Year's Eve.
 
-The organiser publishes the nightly schedule, entry times and ticket links on the official Astra Lumina website. Prices aren't printed here; the official ticket page lists them. Events of this kind usually sell entry by time slot, and weekend and late-December evenings are the ones that tend to fill first.
+The organiser publishes the nightly schedule, entry times and ticket links on the official Astra Lumina website. The official ticket page lists prices. Events of this kind usually sell entry by time slot, and weekend and late-December evenings are the ones that tend to fill first.
 
 ## Getting to Stanley Park at night
 

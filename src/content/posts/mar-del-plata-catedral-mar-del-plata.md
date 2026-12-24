@@ -91,11 +91,11 @@ The listed address is Pasaje Catedral, the short passage running alongside the b
 
 This is a working cathedral first. Treat it like a parish church on a Sunday morning, not like a museum.
 
-- **Check the schedule first.** No opening hours were confirmed for this guide. Times change with the season and the liturgical calendar, so look at the diocese's or parish's current listings, or the notice board by the door.
+- **Check the schedule first.** Times change with the season and the liturgical calendar, so look at the diocese's or parish's current listings, or the notice board by the door.
 - **If Mass is on,** sit near the back or come back later. Walking the aisles with a camera during a service is the one thing that really stands out here.
 - **Dress modestly.** Coming straight from the beach? Put a shirt over swimwear and take off your hat inside.
 - **Photography:** quiet shots without flash are generally accepted outside services. Watch for any signs saying otherwise.
-- **Giving:** entry is a matter for the parish, not a ticket office. Any donation goes in the offering box. No fee was confirmed for this guide.
+- **Giving:** entry is a matter for the parish, not a ticket office. Any donation goes in the offering box.
 
 A few phrases help. "¿A qué hora es la misa?" asks when Mass is. "¿Se puede pasar?" asks if you can come in. A quiet "permiso" works when you need to slip past someone in a pew.
 

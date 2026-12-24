@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: neuquen-davis-cup-argentina-vs-slovakia
-srcHash: '3fd3c3f51986'
+srcHash: 'ebacc4eba8bd'
 title: 'Copa Davis: Argentina vs. Eslovaquia: fechas, entradas y sede (Neuquén)'
 description: En el Estadio Ruca Che de Neuquén (Argentina) se disputa la primera ronda de los Qualifiers de la Copa Davis entre Argentina y Eslovaquia. Las fechas oficiales de la serie son del 5 al 7 de febrero de 2027, y los partidos entre ambos equipos están programados para el 5 y el 6 de febrero, sobre polvo de ladrillo bajo techo.
 quickAnswer: En el Estadio Ruca Che de Neuquén (Argentina) se disputa la primera ronda de los Qualifiers de la Copa Davis entre Argentina y Eslovaquia. Las fechas oficiales de la serie son del 5 al 7 de febrero de 2027, y los partidos entre ambos equipos están programados para el 5 y el 6 de febrero, sobre polvo de ladrillo bajo techo. La Federación Internacional de Tenis organiza la competición y publica los calendarios y resultados de cada serie en su web oficial, daviscup.com.
@@ -43,7 +43,7 @@ El Estadio Ruca Che es el principal recinto cubierto de Neuquén. Se lo conoce s
 
 Durante la serie, el parqué queda oculto bajo una cancha de polvo de ladrillo. Las gradas se levantan muy cerca de la línea de fondo, algo que los estadios de tenis al aire libre rara vez consiguen. El sonido rebota en el techo, y eso encaja con una competición que se apoya tanto en las hinchadas nacionales como en los golpes de derecha.
 
-Los planos de ubicaciones y las categorías de entradas para las series que Argentina juega como local suelen estar a cargo de la federación nacional, la Asociación Argentina de Tenis. Aquí no se indican precios: las cifras oficiales figuran en la página de venta de entradas.
+Los planos de ubicaciones y las categorías de entradas para las series que Argentina juega como local suelen estar a cargo de la federación nacional, la Asociación Argentina de Tenis. Los precios oficiales figuran en la página de venta de entradas.
 
 ## Cómo se vive una serie en casa
 

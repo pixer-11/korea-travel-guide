@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pattaya-nongnooch-pattaya-garden
-srcHash: '0edf7d2699f1'
+srcHash: '67f10389d8cb'
 title: 'Jardín Nongnooch Pattaya: Guía de viaje (4.6★)'
 description: 'El Jardín Nongnooch Pattaya, un parque botánico de 500 acres en Na Chom Thian, distrito de Sattahip, al sur del centro de Pattaya, abre todos los días de 8:00 a 18:00 y conviene visitarlo justo a la apertura. 4.6★ (44,685 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Nongnooch Pattaya, un parque botánico de 500 acres en Na Chom Thian, distrito de Sattahip, al sur del centro de Pattaya, abre todos los días de 8:00 a 18:00 y conviene visitarlo justo a la apertura. Los fines de semana se llena entre las 11:00 y las 16:00, así que llegar temprano te permite recorrer los jardines de topiarios y cactus sin gente antes de que lleguen los autobuses turísticos. Si además quieres ver el espectáculo de elefantes y el show cultural, calcula al menos medio día.
@@ -17,9 +17,6 @@ faq:
   - q: ¿Qué hay cerca para combinar la visita?
     a: El jardín se ubica camino a Sattahip, de paso hacia las playas del sur de Pattaya; muchos visitantes lo combinan con una excursión de medio día hacia Na Jomtien o con un recorrido por la ciudad de Pattaya.
 ---
-
-> Los datos provienen de Google Places en tiempo real; las imágenes cuentan con licencia o son de dominio público. Consulta nuestra [política editorial](/about).
-
 Al cruzar la entrada, el ruido del tráfico desaparece de golpe y da paso a setos perfectamente recortados que se extienden hacia un horizonte de avenidas de palmeras. Nongnooch ocupa unos 500 acres, y esa escala se percibe de inmediato: no se trata de un parque urbano, sino de una finca ajardinada con sus propias rutas de tranvía.
 
 ## Qué hay realmente dentro

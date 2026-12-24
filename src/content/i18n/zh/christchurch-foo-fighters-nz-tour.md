@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: christchurch-foo-fighters-nz-tour
-srcHash: 'ff8b66823b82'
+srcHash: '2088aaebecb5'
 title: 喷火战机新西兰巡演：基督城站日期、门票与场馆
 description: 喷火战机乐队（Foo Fighters）新西兰巡演基督城站的演出日期为2027年1月19日（星期二），场馆是位于基督城市中心的室内顶棚体育场One New Zealand Stadium。
 quickAnswer: 喷火战机乐队（Foo Fighters）新西兰巡演基督城站的演出日期为2027年1月19日（星期二），场馆是基督城市中心带顶棚的One New Zealand Stadium。“Take Cover”巡演在新西兰共有两场体育场演出，基督城是其中第一场；第二场的日期为2027年1月22日，地点是奥克兰的西泉体育场（Western Springs Stadium）。
@@ -41,7 +41,7 @@ faq:
 
 两场之间隔了三天。南岛的歌迷通常把基督城站视为自己的主场，既不用横渡库克海峡，也省去了北上的国内航班。也有铁杆歌迷两场都去，基督城机场飞往奥克兰的航班相当密集。
 
-1990年代中期，戴夫·格罗尔（Dave Grohl）在涅槃乐队之后组建了喷火战机。歌迷们冲着来的经典曲目包括《Everlong》《My Hero》《Learn to Fly》《Times Like These》《Best of You》和《The Pretender》。在以往的巡演中，他们的体育场演出常常远超两小时，格罗尔还会在歌曲间隙与台下观众聊天。本文未列出当晚的曲目单和暖场嘉宾，现场难免会有惊喜。
+1990年代中期，戴夫·格罗尔（Dave Grohl）在涅槃乐队之后组建了喷火战机。歌迷们冲着来的经典曲目包括《Everlong》《My Hero》《Learn to Fly》《Times Like These》《Best of You》和《The Pretender》。在以往的巡演中，他们的体育场演出常常远超两小时，格罗尔还会在歌曲间隙与台下观众聊天。
 
 ## 盛夏的雅芳河畔
 

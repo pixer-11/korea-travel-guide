@@ -53,7 +53,7 @@ The race shares its name with Mount Matutum, the dormant volcano north of the ci
 
 ## Registration and race kits
 
-Everything runs through Team Matutum, the organiser. That covers sign-ups, entry fees, the race-kit claiming schedule and the exact start and finish location. Prices and gun times come only from Team Matutum, and neither appears here.
+Everything runs through Team Matutum, the organiser. That covers sign-ups, entry fees, the race-kit claiming schedule and the exact start and finish location. Only Team Matutum publishes entry fees and gun times.
 
 Philippine road races usually hand out kits (bib, timing chip where used, race shirt) on set days before the race at a fixed claiming point. Out-of-town runners generally plan their arrival around that claiming window, not just around race morning.
 

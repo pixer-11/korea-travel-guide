@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-bryan-adams-tbilisi-concert
-srcHash: '9cebc10116d2'
+srcHash: 'f1059ba6a497'
 title: 'Concierto de Bryan Adams en Tiflis: fecha, entradas y recinto (Tiflis)'
 description: El concierto de Bryan Adams en Tiflis tiene fecha el 17 de junio de 2027 en el Rustavi International Motorpark, un circuito de carreras situado a unos 25 km al sureste del centro de Tiflis.
 quickAnswer: El concierto de Bryan Adams en Tiflis (Tbilisi) tiene fecha el 17 de junio de 2027 en el Rustavi International Motorpark, un circuito de carreras situado a unos 25 km al sureste del centro de la ciudad. El promotor del concierto fija las entradas, los precios y el horario de apertura de puertas. Desde la capital, la mayoría del público llega en taxi, con una aplicación de transporte o en minibús hasta Rustavi.
@@ -36,7 +36,7 @@ Opciones para llegar desde Tiflis:
 
 ## Accesos, entradas y público
 
-El promotor del concierto y su socio de venta son quienes fijan los precios, las categorías y el horario de apertura de puertas, de modo que esta guía no recoge cifras. En Georgia, la venta de entradas suele hacerse a través de plataformas locales como tkt.ge y biletebi.ge, y las entradas electrónicas se escanean en el acceso.
+El promotor del concierto y su socio de venta son quienes fijan los precios, las categorías y el horario de apertura de puertas. En Georgia, la venta de entradas suele hacerse a través de plataformas locales como tkt.ge y biletebi.ge, y las entradas electrónicas se escanean en el acceso.
 
 En los conciertos al aire libre en circuitos, el público suele llegar mucho antes de que salga el telonero, con tiempo de sobra para pasar el control de seguridad y localizar su zona. A mediados de junio, las tardes en Tiflis son calurosas y las noches siguen siendo templadas. En un circuito apenas hay sombra hasta que se pone el sol.
 

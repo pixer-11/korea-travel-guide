@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-tbilisi-international-baroque-music-festival
-srcHash: '8801d68c371a'
+srcHash: '53b809f42a6b'
 title: 'Festival Internacional de Música Barroca de Tiflis: fechas, entradas y sede (Tiflis)'
 description: El calendario del Festival Internacional de Música Barroca de Tiflis (Georgia) abarca del 1 de noviembre al 9 de diciembre de 2026. Esta 12.ª edición ofrece ocho conciertos de música barroca.
 quickAnswer: El calendario del Festival Internacional de Música Barroca de Tiflis (Tbilisi), en Georgia, abarca del 1 de noviembre al 9 de diciembre de 2026. Esta 12.ª edición ofrece ocho conciertos de música barroca. El propio programa del festival recoge la información sobre entradas y salas de cada concierto. Como las actuaciones se reparten a lo largo de seis semanas, la mayoría de los visitantes elige una o dos veladas en lugar de seguir el ciclo completo.
@@ -22,7 +22,7 @@ faq:
 
 Las fechas de la edición de 2026 son del 1 de noviembre al 9 de diciembre. Se trata de la 12.ª edición del festival. En lugar de concentrarse en un solo fin de semana, sus ocho conciertos de música barroca se distribuyen a lo largo del final del otoño. Quien pasa unos pocos días en Tiflis suele asistir a un único concierto, no al ciclo entero.
 
-El Barroco abarca, a grandes rasgos, desde el siglo XVII hasta mediados del XVIII: es la época de Bach, Händel, Vivaldi, Telemann, Purcell y Corelli. Los compositores e intérpretes de cada una de las ocho veladas los fija el programa del festival, y esta página no pretende adivinarlos.
+El Barroco abarca, a grandes rasgos, desde el siglo XVII hasta mediados del XVIII: es la época de Bach, Händel, Vivaldi, Telemann, Purcell y Corelli. Los compositores e intérpretes de cada una de las ocho veladas los fija el programa del festival.
 
 ## Entradas y salas
 

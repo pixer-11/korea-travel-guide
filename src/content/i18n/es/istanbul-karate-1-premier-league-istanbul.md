@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-karate-1-premier-league-istanbul
-srcHash: '591df1f9b6f6'
+srcHash: 'cbd66cb53f81'
 title: 'Karate 1 Premier League Estambul: fechas, entradas y sede (Estambul)'
 description: La Karate 1 Premier League de Estambul tiene como fechas del 29 al 31 de enero de 2027. Son tres días de competición en Estambul dentro del principal circuito internacional de la Federación Mundial de Karate.
 quickAnswer: La Karate 1 Premier League de Estambul tiene como fechas del 29 al 31 de enero de 2027. Son tres días de competición en Estambul dentro del principal circuito internacional de la Federación Mundial de Karate. En su web oficial, wkf.net, el organizador publica la sede, el calendario de competición y la información sobre las entradas. Como en los fines de semana de la Premier League los combates por las medallas suelen disputarse en la última jornada, la mayoría del público opta por el 31 de enero.
@@ -34,7 +34,7 @@ Las finales y los combates por el bronce suelen reservarse para la última jorna
 
 La organización corre a cargo de la Federación Mundial de Karate, que dedica una página a cada prueba de la Premier League en wkf.net. En ella figuran la sede, el horario de la competición y los enlaces para la compra de entradas. El circuito se retransmite además por los canales propios de la federación, algo útil si solo interesan determinadas categorías.
 
-Esta guía no recoge los precios de las entradas, que aparecen en los enlaces oficiales de la página del evento. En las competiciones de karate, las jornadas eliminatorias suelen tener entradas más accesibles que la de las finales, que es la que reúne a más público local.
+Los precios de las entradas figuran en los sitios oficiales de venta enlazados desde la página del evento. En las competiciones de karate, las jornadas eliminatorias suelen tener entradas más accesibles que la de las finales, que es la que reúne a más público local.
 
 ## Kata, kumite y puntuación
 

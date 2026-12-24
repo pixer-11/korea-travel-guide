@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-friendly-thug-52-ngg-tashkent-concert
-srcHash: 'cb7f004dd3c6'
+srcHash: 'c947fb2cb586'
 title: 'Concierto de Friendly Thug 52 NGG en Taskent: fechas, entradas y recinto (Taskent)'
 description: El 5 de diciembre de 2026, Friendly Thug 52 NGG ofrecerá un concierto en el distrito de Yunusabad, en Taskent (Uzbekistán).
 quickAnswer: El 5 de diciembre de 2026, Friendly Thug 52 NGG ofrecerá un concierto en el distrito de Yunusabad, en Taskent (Uzbekistán). Este barrio ocupa el norte de la ciudad. Para llegar se puede tomar la línea Yunusobod del metro, y los taxis de Yandex Go cubren el resto del trayecto. El recinto y los precios figuran en la página de venta de entradas del organizador. Esta guía se centra en la fecha, el distrito y el clima, y explica cómo suele transcurrir una noche de concierto en Taskent.
@@ -21,8 +21,6 @@ faq:
 ## Un sábado en el norte de Taskent
 
 La cita es el 5 de diciembre de 2026. Esa noche, el grupo de rap Friendly Thug 52 NGG actuará en Taskent, concretamente en Yunusabad, el gran distrito residencial que se extiende al norte del centro de la ciudad.
-
-Esta guía recoge el artista, la fecha y el distrito. No indica la sala, la hora de apertura de puertas ni los teloneros. Por eso, esta guía se ciñe a lo que vale para cualquier noche de concierto en Yunusabad: cómo subir hacia el norte, qué tiempo hace en diciembre y cómo vive el público de Taskent un concierto de rap.
 
 ## El 52 del nombre
 

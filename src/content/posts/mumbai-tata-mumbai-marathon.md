@@ -59,7 +59,7 @@ Organiser Procam International publishes the dates, race categories and registra
 - Senior Citizens' Run
 - Champions with Disability run
 
-The race carries a World Athletics label. That status brings elite East African and Indian fields to the front of the start, with tens of thousands of amateurs filling in behind them. Entry fees appear on the official site; this guide names no figure.
+The race carries a World Athletics label. That status brings elite East African and Indian fields to the front of the start, with tens of thousands of amateurs filling in behind them. Entry fees appear on the official site.
 
 ## Where to stand and how to get there
 

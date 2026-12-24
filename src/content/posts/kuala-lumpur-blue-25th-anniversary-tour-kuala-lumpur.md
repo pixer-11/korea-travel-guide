@@ -32,7 +32,7 @@ faq:
   - q: What is the nearest station to Zepp KL?
     a: Hang Tuah station, which serves the LRT Ampang and Sri Petaling lines and the KL Monorail. A covered walkway runs from the station towards the Bukit Bintang City Centre complex.
   - q: Where are tickets and door times published?
-    a: The show's promoter and its ticketing partner list the ticket categories, door times and entry terms on their ticketing pages. No prices are given here.
+    a: The show's promoter and its ticketing partner list the ticket categories, door times and entry terms on their ticketing pages.
   - q: Where can I eat before the concert?
     a: The LaLaport mall in the same Bukit Bintang City Centre development has a food court and restaurants next to Zepp KL. For a late supper afterwards, many fans head to Jalan Alor in Bukit Bintang.
   - q: How do people get home after the show?

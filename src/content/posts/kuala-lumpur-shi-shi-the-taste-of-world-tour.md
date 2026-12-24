@@ -32,7 +32,7 @@ faq:
   - q: What is the nearest station to Zepp Kuala Lumpur?
     a: Hang Tuah station is the closest. It serves the LRT Ampang and Sri Petaling lines and the KL Monorail, and BBCC is a short walk away. Merdeka MRT station on the Kajang line is another option.
   - q: Where are ticket prices and seating plans listed?
-    a: The tour promoter sets the ticket categories and prices, and they appear on its ticketing page. This guide doesn't quote a figure.
+    a: The tour promoter sets the ticket categories and prices, and they appear on its ticketing page.
   - q: How does entry work for standing tickets at Zepp?
     a: Zepp shows usually admit standing ticket holders in blocks by the queue number printed on the ticket. Seated ticket holders go directly to their section.
   - q: Where can I eat near the venue?
@@ -54,7 +54,7 @@ Zepp KL belongs to the Japanese Zepp chain of live-music halls. It sits inside t
 
 The room follows the Zepp pattern: a flat standing floor running up to the stage, with raised seating behind and above it. Your ticket category decides which part of the room you get. The floor puts you close to the stage, and the elevated seats give a clear, unobstructed view.
 
-Ticket categories and prices come from the tour promoter and appear on its ticketing page. This guide doesn't quote any figure.
+Ticket categories and prices come from the tour promoter and appear on its ticketing page.
 
 ## Getting to BBCC by rail
 

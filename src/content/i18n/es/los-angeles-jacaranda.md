@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-jacaranda
-srcHash: 'f8a5b006d136'
+srcHash: '3d5ef3cd8298'
 title: 'Jacaranda: guía de viaje de Los Ángeles'
 description: Jacaranda es un restaurante nuevo de temporada en Melrose Ave, en Los Ángeles, y actualmente es uno de los nombres más comentados del Hit List de Resy para septiembre de 2026.
 quickAnswer: Jacaranda es un restaurante nuevo de temporada en Melrose Ave, en Los Ángeles, y actualmente es uno de los nombres más comentados del Hit List de Resy para septiembre de 2026. Se trata de un local pequeño y relajado, con aire de cena entre amigos, no de un megaclub llamativo, así que conviene reservar con antelación porque las mesas vuelan mientras esté de moda. Conviene confirmar en Resy el horario vigente y la disponibilidad de reservas antes de ir.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de comida sirve Jacaranda?
     a: Cocina de temporada con una presentación relajada, al estilo de una cena entre amigos, en lugar de un menú degustación formal. Los platos exactos cambian según la temporada, así que conviene preguntarle al mesero qué hay disponible en ese momento.
   - q: ¿Cuál es el horario?
-    a: El horario no está confirmado aquí, ya que el restaurante abrió hace poco y todavía se está acomodando. Conviene revisar Resy o llamar antes de ir.
+    a: El restaurante acaba de abrir y su horario aún puede variar. Conviene revisar Resy o llamar antes de ir.
   - q: ¿Hay estacionamiento cerca?
     a: El estacionamiento en la calle sobre Melrose es medido y puede ser difícil de conseguir, especialmente los fines de semana. Conviene revisar las calles laterales al norte y al sur de Melrose, o preguntar por el servicio de valet al reservar.
 ---
@@ -47,6 +47,6 @@ Para quienes vengan desde Hollywood o West Hollywood, Melrose corre más o menos
 
 Conviene ver a Jacaranda como una parada dentro de un tramo que invita a caminar. Llegar con algo de anticipación permite curiosear en las tiendas vintage y de diseño cercanas mientras se libera la mesa, en lugar de esperar parado en la acera.
 
-No hay código de vestimenta publicado, pero el aire de cena entre amigos sugiere que lo informal-elegante es una opción más segura que vestirse en exceso. Al ser una cocina nueva y muy solicitada, el ritmo del servicio todavía puede estar acomodándose, así que conviene dejar margen en la noche en lugar de encadenar otra reserva justo después.
+Por el ambiente de cena entre amigos, parece más acertado vestir con un toque de elegancia informal que arreglarse en exceso. Al ser una cocina nueva y muy solicitada, el ritmo del servicio todavía puede estar acomodándose, así que conviene dejar margen en la noche en lugar de encadenar otra reserva justo después.
 
 Vale la pena preguntarle al mesero sobre la rotación de temporada al sentarse. Es la forma más confiable de saber qué se está sirviendo realmente esa semana, dado lo nuevo y cambiante que probablemente sea el menú.

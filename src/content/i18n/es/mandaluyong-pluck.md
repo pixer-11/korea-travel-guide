@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mandaluyong-pluck
-srcHash: '5dec8982588f'
+srcHash: 'ee368a3b186c'
 title: 'Pluck: dónde comer en Mandaluyong'
 description: En NBS Park, en Mandaluyong, se encuentra Pluck, un restaurante de pollo asado al espetón cuya propuesta gira en torno al pollo marinado en koji y a una carta de vinos cuidadosamente seleccionada.
 quickAnswer: En NBS Park, en Mandaluyong, se encuentra Pluck, un restaurante de pollo asado al espetón cuya propuesta gira en torno al pollo marinado en koji y a una carta de vinos cuidadosamente seleccionada. Abrió hace poco y su popularidad crece con rapidez. No es un local de comida rápida, sino un sitio para cenar sin prisas en un ambiente relajado y a la vez refinado. Conviene reservar con antelación si es posible y comprobar el horario vigente antes de ir, porque los restaurantes recién inaugurados suelen modificarlo durante los primeros meses.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente Pluck?
     a: Está en NBS Park, un complejo de uso mixto de Mandaluyong. Abrió hace poco y la señalización aún no es definitiva, así que lo mejor es buscar «Pluck» directamente en Google Maps.
   - q: ¿Es necesario reservar?
-    a: Todavía no se ha confirmado públicamente. Aun así, siendo un local nuevo y muy de moda, lo más prudente es reservar con antelación, sobre todo para cenar el fin de semana. Antes de ir, llame o consulte sus redes sociales.
+    a: Como es un local nuevo y muy de moda, lo más prudente es reservar con antelación, sobre todo para cenar el fin de semana. Antes de ir, llame o consulte sus redes sociales.
   - q: ¿Cuál es el plato estrella?
     a: El pollo asado al espetón marinado en koji. Se asa hasta que la piel queda dorada y con un sabor umami muy intenso, y se acompaña de una carta de vinos cuidadosamente seleccionada.
   - q: ¿Qué conviene confirmar antes de ir?

@@ -79,7 +79,7 @@ Street parking near the club is scarce on tournament days. Most visitors leave t
 
 ## Tickets and sessions
 
-The organiser publishes ticket links and session details on the tournament's official site. No prices are given here.
+The organiser publishes ticket links and session details on the tournament's official site.
 
 Grounds passes and stadium seats are generally sold separately, and the weekend finals are the hardest seats to get. Qualifying days and the first rounds usually draw smaller crowds, so those are the days when wandering between outer courts works best.
 

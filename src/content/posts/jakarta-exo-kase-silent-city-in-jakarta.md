@@ -49,7 +49,7 @@ eventOrganizer:
 
 This is a fan concert, not a full EXO show. EXO-KaSe is Kai and Sehun as a duo, and 'SILENT CITY' is the name of their fancon tour. The Jakarta stop is dated Saturday, January 30, 2027, and it is the pair's first tour date in Indonesia.
 
-A fancon usually runs differently from a regular concert. There are performance stages, and between them come talk segments, games and moments built around the audience. For EXO-Ls who have followed Kai's solo work and Sehun's projects, the draw is seeing the two of them share a stage. This guide describes the format rather than a list of songs.
+A fancon usually runs differently from a regular concert. There are performance stages, and between them come talk segments, games and moments built around the audience. For EXO-Ls who have followed Kai's solo work and Sehun's projects, the draw is seeing the two of them share a stage.
 
 ## Beach City International Stadium
 

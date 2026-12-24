@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-queens-of-the-stone-age-melbourne
-srcHash: '6e287283eb10'
+srcHash: '220b2081d2dc'
 title: 'Queens of the Stone Age en Melbourne: fechas, entradas y recinto (Melbourne)'
 description: El concierto de Queens of the Stone Age en Melbourne es el domingo 13 de diciembre de 2026 en el Rod Laver Arena, dentro de Melbourne Park, el recinto de tenis y conciertos situado a un corto paseo al este del centro de la ciudad (CBD).
 quickAnswer: El concierto de Queens of the Stone Age en Melbourne es el domingo 13 de diciembre de 2026 en el Rod Laver Arena, dentro de Melbourne Park, el recinto de tenis y conciertos situado a un corto paseo al este del centro de la ciudad (CBD). La venta de entradas corre a cargo de los canales oficiales autorizados por el recinto. La mayoría del público llega en tranvía por Olympic Boulevard o a pie desde Flinders Street, atravesando Birrarung Marr.
@@ -32,7 +32,7 @@ Queens of the Stone Age nació en Palm Desert, California. Homme fundó el grupo
 
 Su discografía es extensa. Con *Rated R* (2000) llegó «Feel Good Hit of the Summer». En *Songs for the Deaf* (2002) figuraban «No One Knows» y «Go With the Flow». *...Like Clockwork* (2013) mostró una faceta más oscura y pausada, y en *Villains* (2017) el grupo se volcó en el swing y en un ritmo más cadencioso.
 
-Temas como «No One Knows», «Little Sister» o «Make It Wit Chu» llevan años siendo fijos en sus directos. Como aquí no se ofrece el repertorio de este concierto, conviene tomarlos como antecedente y no como promesa. Buena parte de lo que hace volver al público es la presencia escénica del propio Homme, que entre canción y canción charla con un humor seco.
+Temas como «No One Knows», «Little Sister» o «Make It Wit Chu» llevan años siendo fijos en sus directos. Buena parte de lo que hace volver al público es la presencia escénica del propio Homme, que entre canción y canción charla con un humor seco.
 
 ## Pista o gradas: cómo elegir dónde ver el concierto
 

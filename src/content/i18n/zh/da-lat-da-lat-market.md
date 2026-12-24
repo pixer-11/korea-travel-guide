@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: da-lat-da-lat-market
-srcHash: '89301f4679c9'
+srcHash: 'c2be5bac0768'
 title: 大叻市场旅行指南（4.5★）
 description: 大叻市场（Chợ Đà Lạt）坐落在大叻市中心春香坊（Xuân Hương）的阮氏明开街（Nguyễn Thị Minh Khai）24号，从春香湖（Xuan Huong Lake）步行上坡即到。4.5星评分（1,697条点评）。游客评价、营业时间与实用贴士，一并奉上。
-quickAnswer: 大叻市场（Chợ Đà Lạt）坐落在大叻市中心春香坊（Xuân Hương）的阮氏明开街（Nguyễn Thị Minh Khai）24号，从春香湖（Xuan Huong Lake）步行上坡即到。白天来这里淘干果、蓟菜茶和高原农产品，入夜后再回来，门前的街边摊已经支起炭火，烤米纸和热豆浆正香。这里没有列出具体营业时间，出发前最好先确认一下。
+quickAnswer: 大叻市场（Chợ Đà Lạt）坐落在大叻市中心春香坊（Xuân Hương）的阮氏明开街（Nguyễn Thị Minh Khai）24号，从春香湖（Xuan Huong Lake）步行上坡即到。白天来这里淘干果、蓟菜茶和高原农产品，入夜后再回来，门前的街边摊已经支起炭火，烤米纸和热豆浆正香。出发前最好先确认一下营业时间。
 faq:
   - q: 大叻市场具体在哪里？
     a: 位于大叻市中心春香坊（Xuân Hương），阮氏明开街（Nguyễn Thị Minh Khai）24号。从春香湖（Xuan Huong Lake）步行几分钟即到，紧挨着和平广场（Hoa Binh Square）。

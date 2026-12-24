@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: alanya-eurohockey-indoor-u21-championship-ii-men
-srcHash: '76496560aac1'
+srcHash: 'db21bfaa2725'
 title: 欧洲U21男子室内曲棍球二级锦标赛：日期、门票与场馆（阿兰亚）
 description: 欧洲U21男子室内曲棍球二级锦标赛的日程为2027年1月22日至24日，举办地为土耳其阿兰亚，三天比赛全部在阿兰亚阿塔图尔克体育馆（Alanya Atatürk Spor Salonu）进行。
 quickAnswer: 欧洲U21男子室内曲棍球二级锦标赛的日程为2027年1月22日至24日，举办地为土耳其阿兰亚，三天比赛全部在阿兰亚阿塔图尔克体育馆（Alanya Atatürk Spor Salonu）进行。赛事由欧洲曲棍球联合会（EuroHockey）主办，赛程、赛果以及门票或入场相关信息均发布在eurohockey.org上。大多数观众选择飞抵加齐帕夏-阿兰亚机场或安塔利亚机场，趁着冬季淡季的清静，看球之余再去城堡半岛走走。
@@ -9,7 +9,7 @@ faq:
   - q: 欧洲U21男子室内曲棍球二级锦标赛在阿兰亚的比赛日期和场馆是什么？
     a: 比赛日程为2027年1月22日至24日，三天赛事全部在土耳其阿兰亚的阿兰亚阿塔图尔克体育馆（Alanya Atatürk Spor Salonu）举行。主办方为欧洲曲棍球联合会（EuroHockey），赛程和赛果发布在eurohockey.org上。
   - q: 锦标赛的门票或入场信息在哪里？
-    a: 观赛及入场信息由主办方欧洲曲棍球联合会掌握，发布在eurohockey.org上。本文不提供票价，如有收费标准，会公布在该网站或场馆现场。
+    a: 观赛及入场信息由主办方欧洲曲棍球联合会掌握，发布在eurohockey.org上。如需购票入场，票价会在该网站或场馆现场公布。
   - q: 离阿兰亚最近的机场是哪个？
     a: 最近的是加齐帕夏-阿兰亚机场（Gazipaşa-Alanya Airport，GZP），位于城区以东约40公里处。安塔利亚机场（Antalya Airport，AYT）在城西约120公里，沿海岸公路开车大约两小时，冬季国际航班要多得多。
   - q: 阿兰亚1月的天气如何？

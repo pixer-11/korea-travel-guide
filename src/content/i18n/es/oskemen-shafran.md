@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oskemen-shafran
-srcHash: '5ef60488aa29'
+srcHash: 'c20748e2084c'
 title: 'Shafran: dónde comer en Oskemen (4.5★)'
 description: Shafran es un restaurante de precio medio y con valoraciones constantemente buenas, situado en la calle Protozanov (Protozanov St 129/1) de Oskemen (Ust-Kamenogorsk), en el este de Kazajistán. Actualmente abre desde el mediodía hasta la 1am, y hasta las 2am los viernes y sábados.
 quickAnswer: En la calle Protozanov (Protozanov St 129/1) de Oskemen (Ust-Kamenogorsk), en el este de Kazajistán, se encuentra Shafran, un restaurante de precio medio cuyas valoraciones se mantienen constantemente altas. En la actualidad abre a mediodía y cierra a la 1am, salvo los viernes y sábados, cuando lo hace a las 2am. Los momentos más tranquilos suelen darse entre las 12pm y la 1pm y, de nuevo, entre las 10pm y las 11pm. En fin de semana conviene evitar la franja de 4pm–7pm.
@@ -45,7 +45,7 @@ Lo normal es que la carta esté en ruso y, a veces, también en kazajo. No cuent
 - **Propina:** muchos restaurantes de Kazajistán incluyen automáticamente un cargo por servicio. Revise la cuenta antes de dejar algo más.
 - **Reservas:** para las noches de fin de semana, sobre todo si va en grupo, pida en la recepción del hotel que llamen con antelación.
 
-Aquí no figuran los precios de la carta; los encontrará impresos en la carta que le entreguen en la mesa.
+Encontrará los precios en la carta que le entreguen en la mesa.
 
 ## Cómo llegar y qué ver por los alrededores
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monterrey-tecate-pa-l-norte-2027
-srcHash: 'acd592866f2b'
+srcHash: '2bbabfea2848'
 title: 'Tecate Pa''l Norte 2027: fechas, entradas y sede (Monterrey)'
 description: Tecate Pa'l Norte 2027 reúne tres días de música en Monterrey, del 26 al 28 de marzo de 2027. Su sede es el Parque Fundidora, la antigua siderúrgica convertida en parque al este del centro de la ciudad.
 quickAnswer: Tecate Pa'l Norte 2027 reúne tres días de música en Monterrey, del 26 al 28 de marzo de 2027. Su sede es el Parque Fundidora, la antigua siderúrgica convertida en parque al este del centro de la ciudad. La empresa organizadora, OCESA, publica las entradas y el programa en ticketmaster.com.mx. En el cartel del día inaugural figura el grupo de K-pop RIIZE.
@@ -30,7 +30,7 @@ El nombre procede del habla norteña: «pa'l norte» es la forma abreviada de «
 
 Para los aficionados al K-pop, hay un nombre que destaca en la jornada inaugural. RIIZE, el grupo masculino de SM Entertainment, es el único representante del género en el cartel y actúa el viernes 26 de marzo. Por eso el primer día es el más señalado para quienes viajan desde otros puntos de América Latina.
 
-Pa'l Norte siempre ha apostado por la variedad. En ediciones anteriores, el rock mexicano, la música regional mexicana, el pop latino, las grandes figuras internacionales y la electrónica han compartido el fin de semana. El cartel completo por días y los horarios de cada escenario se encuentran en la página oficial de venta de entradas, de modo que aquí no se mencionan otros nombres ni horarios.
+Pa'l Norte siempre ha apostado por la variedad. En ediciones anteriores, el rock mexicano, la música regional mexicana, el pop latino, las grandes figuras internacionales y la electrónica han compartido el fin de semana. El cartel completo por días y los horarios de cada escenario se encuentran en la página oficial de venta de entradas.
 
 ## El Parque Fundidora por dentro
 

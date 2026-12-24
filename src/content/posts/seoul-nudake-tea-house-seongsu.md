@@ -8,14 +8,14 @@ pubDate: '2026-10-01'
 tags:
   - seoul
   - new & trending
-quickAnswer: NUDAKE Tea House (Seongsu) is the dessert brand's tea concept, which moved in 2026 to a dedicated space on the 5th floor of its building in Seoul's Seongsu-dong. The nearest stop is Seongsu Station on Line 2. Opening hours and booking rules for the new space aren't confirmed, so check NUDAKE's official channels before you go, and expect a crowd because it's new and popular.
+quickAnswer: NUDAKE Tea House (Seongsu) is the dessert brand's tea concept, which moved in 2026 to a dedicated space on the 5th floor of its building in Seoul's Seongsu-dong. The nearest stop is Seongsu Station on Line 2. Check NUDAKE's official channels for the new space's opening hours and booking rules before you go, and expect a crowd because it's new and popular.
 faq:
   - q: What is the nearest subway station to NUDAKE Tea House in Seongsu?
     a: Seongsu Station on Line 2. Exits 3 and 4 face the main café district. Seoul Forest Station on the Suin-Bundang Line is another option.
   - q: Do I need a reservation for NUDAKE Tea House?
-    a: It hasn't been confirmed. The tea house moved to its new 5th-floor space in 2026, so check NUDAKE's official Instagram and the Catch Table app for bookings or a waitlist before you go.
+    a: The tea house moved to its new 5th-floor space in 2026, so check NUDAKE's official Instagram and the Catch Table app for bookings or a waitlist before you go.
   - q: What are the opening hours?
-    a: This guide doesn't list opening hours for the new space. Check NUDAKE's official channels on the day you plan to visit.
+    a: Check the new space's opening hours on NUDAKE's official channels on the day you plan to visit.
   - q: How long should I spend there?
     a: About an hour at the tea house is enough. Seongsu is worth half a day, so add Seoul Forest, the shoe street and the pop-up stores along Yeonmujang-gil.
   - q: Can I pay by card, and should I tip?
@@ -42,7 +42,7 @@ That height is the point of difference. Most of Seongsu's cafés compete at stre
 
 NUDAKE is the dessert label linked to the Gentle Monster group. It made its name treating pastry like an art installation: dark, sculptural cakes plated with the attention most people give to gallery pieces. The tea house applies that design-first thinking to a calmer format.
 
-This guide won't guess at the menu for the new space. Look at what the brand has posted most recently before you go. Concepts like this change their offerings with the seasons, and a tea house that has just reopened may still be fine-tuning what it serves.
+Look at what the brand has posted most recently before you go. Concepts like this change their offerings with the seasons, and a tea house that has just reopened may still be fine-tuning what it serves.
 
 ## Getting to Seongsu-dong
 
@@ -81,6 +81,6 @@ Close by:
 
 ## Before you set out
 
-Two things decide whether your visit goes smoothly. The first is opening hours, which this guide doesn't list for the new 5th-floor space. The second is whether it takes bookings. Check both on NUDAKE's official channels on the day.
+Two things decide whether your visit goes smoothly. The first is the opening hours of the new 5th-floor space. The second is whether it takes bookings. Check both on NUDAKE's official channels on the day.
 
 Bring a phone with Naver Map or KakaoMap installed. Arrive with some patience as well. A brand that people travel to Seongsu for, in a new room, is unlikely to be quiet on a Saturday.

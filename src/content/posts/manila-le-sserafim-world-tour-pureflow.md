@@ -54,7 +54,7 @@ The five-member group debuted under Source Music and HYBE in 2022. The line-up i
 
 The arena is a modern bowl that opened in 2012. Its pale curved shell sits at the bay end of the Mall of Asia complex. Its full concert capacity is roughly 20,000, and the seating rises steeply in tiers. That rake gives upper-box seats a clearer view than people tend to expect.
 
-The organiser publishes the seat map and ticket tiers through its ticketing partner. Prices aren't given here. The ticketing page lists every category, from standing or floor sections to the general admission rows near the roof.
+The organiser publishes the seat map and ticket tiers through its ticketing partner. The ticketing page lists every category, from standing or floor sections to the general admission rows near the roof.
 
 - **Lower and upper box:** numbered seats on the sides and the far end.
 - **General admission:** the top tier, the cheapest way in, with a full view of the lightstick ocean.

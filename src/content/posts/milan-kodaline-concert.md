@@ -31,7 +31,7 @@ gallery:
 tags:
   - milan
   - event
-quickAnswer: The Kodaline Concert in Milan takes place on December 3, 2026, at Alcatraz Milano, a large standing-room club on Via Valtellina in the north of the city. The nearest metro stop is Maciachini on the yellow M3 line, about a 10-minute walk away. Ticket links sit with the official ticket sellers for the show; no prices or set times are listed here.
+quickAnswer: The Kodaline Concert in Milan takes place on December 3, 2026, at Alcatraz Milano, a large standing-room club on Via Valtellina in the north of the city. The nearest metro stop is Maciachini on the yellow M3 line, about a 10-minute walk away. The show's official ticket sellers provided the ticket links.
 faq:
   - q: When and where is the Kodaline concert in Milan?
     a: Kodaline plays Alcatraz Milano, Via Valtellina 25, on December 3, 2026. The venue sits on the northern edge of the Isola district.
@@ -69,7 +69,7 @@ From the Duomo, the M3 runs straight north to Maciachini with no change. That ma
 
 This is a standing gig, not an arena with numbered seats. The floor fills front to back, and the bar runs along the side of the hall. Sightlines are decent from most of the room because the stage is raised and the space is wide rather than deep.
 
-This guide doesn't list the setlist or support act for this show. Kodaline's catalogue runs from the 2013 debut *In a Perfect World* onward. Fans usually go in expecting the early hits alongside later material.
+Kodaline's catalogue runs from the 2013 debut *In a Perfect World* onward. Fans usually go in expecting the early hits alongside later material.
 
 Early December in Milan is cold, often foggy, and dark by late afternoon. Inside, the packed room heats up fast. Fans tend to dress in layers they can peel off and carry.
 

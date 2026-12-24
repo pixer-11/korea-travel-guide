@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: tashkent-kaleo-tashkent
-srcHash: '9a38f2bf57a7'
+srcHash: 'f098b2c0d13e'
 title: KALEO塔什干演唱会：日期、门票与场馆（塔什干）
 description: KALEO塔什干演唱会由冰岛摇滚乐队KALEO献唱，演出日期为2026年11月27日，地点为乌兹别克斯坦塔什干的Humo Arena。
-quickAnswer: KALEO塔什干演唱会由冰岛摇滚乐队KALEO献唱，演出日期为2026年11月27日，地点为乌兹别克斯坦塔什干的Humo Arena。门票信息由演出主办方发布，本指南不列票价。多数观众打车前往场馆。十一月下旬的夜晚寒意已浓，大家通常会穿上保暖衣物。
+quickAnswer: KALEO塔什干演唱会由冰岛摇滚乐队KALEO献唱，演出日期为2026年11月27日，地点为乌兹别克斯坦塔什干的Humo Arena。门票信息由演出主办方发布。多数观众打车前往场馆。十一月下旬的夜晚寒意已浓，大家通常会穿上保暖衣物。
 faq:
   - q: KALEO在塔什干的演出时间和地点是什么？
     a: 演出日期为2026年11月27日，地点为乌兹别克斯坦塔什干的Humo Arena。这是塔什干规模最大的室内场馆。
   - q: KALEO现场通常唱哪些歌？
-    a: 他们的现场曲目多选自2016年的专辑《A/B》，包括“Way Down We Go”“No Good”和“All the Pretty Girls”，也会穿插2021年专辑《Surface Sounds》中的作品。本场演出的具体曲目无法预先得知。
+    a: 他们的现场曲目多选自2016年的专辑《A/B》，包括“Way Down We Go”“No Good”和“All the Pretty Girls”，也会穿插2021年专辑《Surface Sounds》中的作品。
   - q: 怎么去Humo Arena？
     a: 大多数观众用Yandex Go打车前往。这是塔什干最主流的网约车应用，现金和银行卡都能付款。散场后，不少人会先从正门步行走开几条街，再在那里叫车，这样能更快坐上车。
   - q: 十一月下旬在塔什干看演唱会该怎么穿？

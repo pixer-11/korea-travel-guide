@@ -46,7 +46,7 @@ The restaurant's centerpiece is a glass-enclosed dining structure designed by CM
 - Signature technique: open-flame Basque-style grilling
 - Chef: Iñigo Urrechu, leading his brand's Asia debut
 
-Because it's a recent opening, exact table configurations and seating counts aren't yet widely documented. Expect a formal, occasion-driven room rather than a casual walk-in bar.
+The restaurant opened recently. Expect a formal, occasion-driven room rather than a casual walk-in bar.
 
 ## Getting there and what to check first
 

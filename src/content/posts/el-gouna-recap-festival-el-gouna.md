@@ -52,7 +52,7 @@ The two kinds of venue feel very different:
 - **Gouna Concert Hall**: a roofed, seated-or-standing space, the place for sets that need a proper sound system and walls around them.
 - **Beach venues**: open-air, with sand underfoot and the water a few steps away, where the evening wind off the sea is part of the night.
 
-The organiser publishes the full lineup, set times and venue split on its official festival channels. We don't list artists here. Check the official festival channels for the full lineup and set times.
+The organiser publishes the full lineup, set times and venue split on its official festival channels. Check the official festival channels for the full lineup and set times.
 
 ## A resort town built for this
 

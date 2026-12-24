@@ -32,7 +32,7 @@ faq:
   - q: When and where does Fred again.. play Mumbai?
     a: He plays Mahalaxmi Racecourse in Mumbai on December 9, 2026. It is part of a three-city India tour that also covers Delhi NCR and Bengaluru.
   - q: Where are tickets sold?
-    a: The tour's official site carries the ticket links for each city, along with the ticket tiers, gate times and entry rules. No price is given here; the current price is on the ticket listing.
+    a: The tour's official site carries the ticket links for each city, along with the ticket tiers, gate times and entry rules. The price is on the ticket listing.
   - q: What's the closest train station to Mahalaxmi Racecourse?
     a: Mahalaxmi station on the Western Railway suburban line, a short walk from the racecourse. Slow trains from Churchgate and the western suburbs stop there.
   - q: What is the weather like for a December show in Mumbai?

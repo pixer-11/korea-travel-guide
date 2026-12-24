@@ -17,7 +17,7 @@ faq:
   - q: How do I get to NÔM in Ho Chi Minh City?
     a: Taxi or a ride-hailing app like Grab is the simplest way to reach most central Saigon restaurants, including newly opened ones. Confirm the exact address when you book, since details can shift in a restaurant's first year.
   - q: Are hours and prices confirmed?
-    a: Not in this guide — as a very recently opened restaurant, hours, seating, and pricing can still be evolving. Verify directly with NÔM or your reservation platform before finalizing plans.
+    a: The restaurant opened very recently, so its hours, seating arrangements and prices may still change. Verify directly with NÔM or your reservation platform before finalizing plans.
   - q: Is NÔM good for a special occasion?
     a: Given its Michelin recognition and award-winning debut, it suits an evening you want to build a trip around rather than a casual, spontaneous meal.
 aiGenerated: true

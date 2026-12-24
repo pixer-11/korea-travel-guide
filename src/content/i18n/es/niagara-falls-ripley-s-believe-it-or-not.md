@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-ripley-s-believe-it-or-not
-srcHash: 'd3580ec16703'
+srcHash: 'cbcffd3bd86d'
 title: 'Ripley''s Believe It or Not! en las cataratas del Niágara: guía de viaje'
 description: En el 4960 de Clifton Hill, en plena zona turística de Niagara Falls y a un breve paseo cuesta arriba desde el río y las cataratas, se encuentra Ripley's Believe It or Not!. Con una valoración de 4.4★ (3,312 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En el 4960 de Clifton Hill, en plena zona turística de Niagara Falls, se encuentra Ripley's Believe It or Not!, a un breve paseo cuesta arriba desde el río y las cataratas. Este museo de rarezas se recorre sin guía y reúne piezas como cabezas humanas reducidas y esqueletos de animales poco comunes. La mayoría de los visitantes tarda alrededor de una hora en verlo. Actualmente abre todos los días de 10am a 11pm, de modo que resulta una buena opción para la noche, después de visitar las cataratas.
@@ -47,7 +47,7 @@ A pocos minutos a pie encontrará todo lo siguiente:
 
 Conviene saber cómo funciona la zona. Clifton Hill registra la mayor afluencia los fines de semana de verano y las noches de días festivos, y lo habitual es encadenar una atracción tras otra. Para adelantarse a las familias que van subiendo la cuesta, una opción sensata es llegar por la mañana, poco después de la apertura de las 10am. También suele haber menos gente si se va tarde, una vez pasada la hora de la cena.
 
-- **Entradas:** pueden comprarse en la taquilla o en la web oficial de Ripley's, donde figuran los precios vigentes y los posibles pases combinados. No incluimos los precios aquí porque cambian.
+- **Entradas:** pueden comprarse en la taquilla o en la web oficial de Ripley's, donde figuran los precios vigentes y los posibles pases combinados. Los precios pueden variar.
 - **Pago:** en todo Clifton Hill se aceptan tarjetas con normalidad, y la moneda habitual es el dólar canadiense.
 - **Ritmo:** el recorrido es libre y de sentido único. Cada cual avanza a su aire, aunque es normal que se formen aglomeraciones ante las piezas más fotografiadas.
 - **Niños:** algunas piezas, sobre todo las cabezas reducidas, resultan macabras. Écheles un vistazo antes que los más pequeños.

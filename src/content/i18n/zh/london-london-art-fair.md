@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-london-art-fair
-srcHash: 'e88c15317c98'
+srcHash: '485fe7faaec8'
 title: 伦敦艺术博览会：日期、门票与场馆（伦敦）
 description: 2027年伦敦艺术博览会的日程为1月20日至24日，地点为伊斯灵顿上街的商业设计中心，1月19日晚另设预展。
 quickAnswer: 2027年伦敦艺术博览会的日程为1月20日至24日，地点为伊斯灵顿（Islington）上街（Upper Street）的商业设计中心（Business Design Centre），1月19日晚另设预展。门票与参观信息由主办方发布在londonartfair.co.uk上。离场馆最近的地铁站是北线天使站（Angel），出站步行几分钟即到。
@@ -38,7 +38,7 @@ faq:
 
 ## 门票及相关信息
 
-门票、每日开放时间和参观信息由主办方发布在londonartfair.co.uk的“参观指南”（Plan your visit）页面上。票种和票价均以该页面为准，因此本文不列具体数字。
+门票、每日开放时间和参观信息由主办方发布在londonartfair.co.uk的“参观指南”（Plan your visit）页面上。票种和票价均以该页面为准。
 
 往届博览会既售普通单日票，也单独发售预展票。2027年具体设哪些票种，可见londonartfair.co.uk。老观众通常会把一张门票当作一整天的行程来安排——展厅实在太大，匆匆转一圈，一半的展位都会错过。
 

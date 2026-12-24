@@ -53,9 +53,9 @@ For one night the red-and-white stands belong to Karol G instead of the Millonar
 
 The basics are short. The Buenos Aires date is Friday, February 5, 2027. The venue is Estadio Monumental (River Plate), and the night is a full stadium concert on the Tropicoqueta Tour, which reaches Argentina in 2027.
 
-Tickets are sold through the promoter's official channels. Prices, sections and door times are printed there and on the ticket itself, so this page names no figures. Resale outside official channels is where Argentine concertgoers most often lose money to duplicated or fake QR codes.
+Tickets are sold through the promoter's official channels. Prices, sections and door times are listed there and on the ticket itself. Resale outside official channels is where Argentine concertgoers most often lose money to duplicated or fake QR codes.
 
-Supporting acts and the setlist are the promoter's to announce. Nothing about them appears here.
+Supporting acts and the setlist are the promoter's to announce.
 
 ## Getting to Núñez
 

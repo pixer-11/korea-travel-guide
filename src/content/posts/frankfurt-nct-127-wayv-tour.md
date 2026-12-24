@@ -31,7 +31,7 @@ faq:
   - q: When is the NCT 127 & WayV concert in Frankfurt?
     a: The Frankfurt date is September 14, 2026, which is a Monday. Door times and venue details are held by the tour's organiser and ticketing partner.
   - q: Who performs at the Frankfurt show?
-    a: NCT 127, the Seoul-based unit of SM Entertainment's NCT, and WayV, NCT's Chinese-language unit. This guide does not cover the setlist or running order.
+    a: NCT 127, the Seoul-based unit of SM Entertainment's NCT, and WayV, NCT's Chinese-language unit.
   - q: How do I get from Frankfurt Airport to the city centre?
     a: The S8 and S9 S-Bahn lines run from the airport's regional station to Frankfurt Hauptbahnhof in about fifteen minutes. From there, U-Bahn, S-Bahn and trams cover the rest of the city, including the Messe area.
   - q: Where do concert-goers usually stay?
@@ -51,7 +51,7 @@ Expect lightsticks in every tram carriage heading to the venue. Expect fans who 
 
 NCT 127 and WayV are both units of NCT, the large boy group created by SM Entertainment. NCT 127 is the Seoul-based unit, whose name references the city's line of longitude. WayV is the Chinese-language unit, which performs mostly in Mandarin.
 
-Sharing a bill means two fanbases in one room. NCT 127 fans and WayV fans (often called WayZenNi) overlap heavily, and plenty of people in the crowd follow both. This guide does not list the setlist or running order for this stop.
+Sharing a bill means two fanbases in one room. NCT 127 fans and WayV fans (often called WayZenNi) overlap heavily, and plenty of people in the crowd follow both.
 
 ## Dates, tickets and where the details live
 

@@ -84,7 +84,7 @@ There's no tipping at events in Turkey, and cards are accepted almost everywhere
 
 The dates, seating zones and ticket links for this concert are published on the Candlelight series' own pages, run by Fever, the platform behind the format. The ticket page also lists the age policy and running time for this specific show. Candlelight programmes generally last about an hour without an interval, so the evening is short enough to fit around dinner on either side.
 
-Ticket prices vary by zone and are shown on the booking page. This guide doesn't quote them.
+Ticket prices vary by zone and are shown on the booking page.
 
 ## Before and after on İstiklal
 

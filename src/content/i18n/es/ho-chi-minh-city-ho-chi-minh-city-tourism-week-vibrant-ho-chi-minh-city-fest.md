@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-ho-chi-minh-city-tourism-week-vibrant-ho-chi-minh-city-fest
-srcHash: '3bab6e766328'
+srcHash: 'ae92330b99b0'
 title: 'Semana del Turismo de Ciudad Ho Chi Minh (Vibrant Ho Chi Minh City Fest): fechas, entradas y sede (Ciudad Ho Chi Minh)'
 description: Las fechas de la Semana del Turismo de Ciudad Ho Chi Minh son del 4 al 12 de diciembre de 2026. Sus actividades culturales y turísticas no se concentran en una única sede, sino que se reparten por toda la ciudad.
 quickAnswer: Las fechas de la Semana del Turismo de Ciudad Ho Chi Minh son del 4 al 12 de diciembre de 2026. En lugar de reunirse en una sola sede, sus actividades culturales y turísticas se reparten por toda la ciudad. Es la sexta edición y sus fechas coinciden con las del Maratón Internacional Techcombank, de modo que a los visitantes del festival se suman los corredores que llenan la ciudad.
@@ -41,7 +41,7 @@ Muchos visitantes se instalan en el Distrito 1, en los alrededores de la calle p
 
 Diciembre corresponde a la estación seca. Las lluvias son escasas y, sin los fuertes aguaceros vespertinos de los meses húmedos, las noches se mantienen templadas. Es una época propicia para escenarios al aire libre y actividades nocturnas, y buena parte de la vida social de la ciudad transcurre tras la puesta de sol.
 
-Esta guía no incluye precios ni un sistema de venta de entradas. En programas de este tipo suelen combinarse eventos públicos gratuitos con algunas actividades de pago. Los detalles del programa y de las entradas corresponden al Departamento de Turismo de Ciudad Ho Chi Minh, el organismo municipal responsable de la Semana del Turismo. Cuando una actividad es de pago, su precio figura junto a la información de ese evento.
+En programas de este tipo suelen combinarse eventos públicos gratuitos con algunas actividades de pago. Los detalles del programa y de las entradas corresponden al Departamento de Turismo de Ciudad Ho Chi Minh, el organismo municipal responsable de la Semana del Turismo. Cuando una actividad es de pago, su precio figura junto a la información de ese evento.
 
 ## Cómo moverse por Saigón durante el festival
 

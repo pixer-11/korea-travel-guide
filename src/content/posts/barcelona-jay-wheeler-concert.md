@@ -36,7 +36,7 @@ faq:
   - q: How do people get home after the show?
     a: Most fans walk back downhill to Espanya. The Barcelona Metro runs through the night on Saturdays, so late trains are available after the concert.
   - q: Where can I find ticket prices and seating plans?
-    a: The seller listed for the show has the current ticket categories, seating plan and prices. This guide doesn't quote figures because they change.
+    a: The seller listed for the show has the current ticket categories, seating plan and prices. Ticket prices can change.
   - q: What else is near the venue?
     a: The Estadi Olímpic, the Montjuïc Communications Tower, the Museu Nacional d'Art de Catalunya, Fundació Joan Miró and Montjuïc Castle are all on the same hill. Poble-sec's Carrer de Blai is the usual stop for food before the show.
 aiGenerated: true

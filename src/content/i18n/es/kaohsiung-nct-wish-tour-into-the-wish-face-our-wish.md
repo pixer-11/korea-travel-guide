@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaohsiung-nct-wish-tour-into-the-wish-face-our-wish
-srcHash: '157a6d1ceb32'
+srcHash: '7ae9d5a3fc6f'
 title: 'Gira de NCT WISH (INTO THE WISH: Face Our WISH): fechas, entradas y recinto en Kaohsiung'
 description: 'La gira INTO THE WISH: Face Our WISH de NCT WISH tiene una única fecha en Kaohsiung: el 23 de enero de 2027, en el Kaohsiung Arena, situado en el distrito de Zuoying.'
 quickAnswer: 'La gira INTO THE WISH: Face Our WISH de NCT WISH tiene una única fecha en Kaohsiung: el 23 de enero de 2027, en el Kaohsiung Arena, situado en el distrito de Zuoying. El recinto queda a pocos pasos de la estación Kaohsiung Arena (R14), en la línea roja del metro (MRT). Quienes llegan en tren de alta velocidad solo tienen que recorrer dos paradas de metro desde Zuoying.'
@@ -22,7 +22,7 @@ faq:
 
 La cita en Kaohsiung es el sábado 23 de enero de 2027. NCT WISH es la subunidad de seis integrantes de SM Entertainment y reúne a miembros coreanos y japoneses: Sion, Riku, Yushi, Jaehee, Ryo y Sakuya. *INTO THE WISH: Face Our WISH* es su segunda gira mundial, y en esta parada el escenario elegido es el Kaohsiung Arena.
 
-En la ciudad todos lo conocen como 高雄巨蛋, es decir, «la Cúpula de Kaohsiung». Su techo ovalado se distingue fácilmente desde la avenida Bo'ai (Bo'ai Road). En el interior, las gradas envuelven muy de cerca la pista, de modo que incluso desde los niveles superiores el escenario no queda demasiado lejos. El repertorio, el horario de apertura de puertas y las categorías de entradas dependen del promotor, por lo que esta guía no los aborda.
+En la ciudad todos lo conocen como 高雄巨蛋, es decir, «la Cúpula de Kaohsiung». Su techo ovalado se distingue fácilmente desde la avenida Bo'ai (Bo'ai Road). En el interior, las gradas envuelven muy de cerca la pista, de modo que incluso desde los niveles superiores el escenario no queda demasiado lejos. El promotor anuncia el repertorio, el horario de apertura de puertas y las categorías de entradas.
 
 ## Cómo llegar a Zuoying
 

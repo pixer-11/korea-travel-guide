@@ -78,7 +78,7 @@ Eden Park events have often bundled Auckland Transport train and bus travel into
 
 Bruno Mars is the Honolulu-born singer and multi-instrumentalist behind "Just the Way You Are," "Locked Out of Heaven," "24K Magic" and, with Mark Ronson, "Uptown Funk." His live shows have long been built on a tight band, horn lines and choreographed dance moves, closer to a soul revue than a pop production.
 
-He has also won Grammys with Silk Sonic, his duo with Anderson .Paak. The setlist and support act for these Auckland nights are not detailed here. Expect a crowd that sings along to the choruses from the first song.
+He has also won Grammys with Silk Sonic, his duo with Anderson .Paak. Expect a crowd that sings along to the choruses from the first song.
 
 ## How a Kingsland show night works
 

@@ -91,7 +91,7 @@ Give it 45 minutes to an hour for coffee and cake. Add another hour if you also 
 
 The doors open at 11am every day. Closing is 7pm, except Saturday, when it is 7:30pm. That makes this a late-morning or afternoon stop, not a breakfast one.
 
-On weekends the quiet window is short: **11am to 12pm**. From 12pm to 7pm it stays busy all afternoon. Cathedral visitors and Old Town walkers fill the tables, and you may have to wait for a seat. We have no weekday crowd figures. Even so, a weekday morning soon after 11am is the safest bet for a calm table.
+On weekends the quiet window is short: **11am to 12pm**. From 12pm to 7pm it stays busy all afternoon. Cathedral visitors and Old Town walkers fill the tables, and you may have to wait for a seat. A weekday morning soon after 11am is the safest bet for a calm table.
 
 The house is popular and Google reviewers rate it consistently well. Don't expect a quiet local secret. Expect a well-run café in one of Frankfurt's most-visited streets.
 

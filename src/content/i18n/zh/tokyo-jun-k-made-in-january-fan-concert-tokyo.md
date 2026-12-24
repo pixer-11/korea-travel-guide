@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tokyo-jun-k-made-in-january-fan-concert-tokyo
-srcHash: '7267f3fe69bb'
+srcHash: '69ed06ac4a19'
 title: Jun. K“Made in January”东京粉丝演唱会：日期、门票与场馆（东京）
 description: Jun. K“Made in January”东京粉丝演唱会日程为2027年1月30日，地点为日本工学院竞技场（Tokyo Nihon Engineering College Arena），当天共两场。门票及演出详情由主办方JYP Entertainment发布。
 quickAnswer: Jun. K“Made in January”东京粉丝演唱会日程为2027年1月30日，地点为日本工学院竞技场（Tokyo Nihon Engineering College Arena），当天共两场。门票及演出详情由主办方JYP Entertainment发布。这位下午2点主唱生于一月，演唱会也因此得名。场馆位于大田区蒲田的日本工学院（Nihon Kogakuin）校园内，离羽田机场不远。
@@ -28,7 +28,7 @@ Jun. K的东京粉丝演唱会集中在一天之内。日期为2027年1月30日�
 
 这个标题源自他的生日。Jun. K本名金珉俊，出生于釜山，生日在一月中旬，所以这场一月下旬的演唱会也算是和粉丝一起补过的生日派对。
 
-他是下午2点的主唱，也是团内创作最为活跃的成员之一。在团体活动之外，他在日本还一直经营着个人事业。粉丝演唱会介于正式演出和见面会之间，通常既有演唱，也有谈话环节，他会用日语和韩语与全场交流。具体曲目和流程以当晚为准，本文不作介绍。
+他是下午2点的主唱，也是团内创作最为活跃的成员之一。在团体活动之外，他在日本还一直经营着个人事业。粉丝演唱会介于正式演出和见面会之间，通常既有演唱，也有谈话环节，他会用日语和韩语与全场交流。具体曲目和流程以当晚的演出为准。
 
 ## 蒲田的竞技场
 

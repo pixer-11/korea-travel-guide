@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: hong-kong-do-kyungsoo-concert-tour-day-off-hong-kong
-srcHash: 'e1a8e8c45a3f'
+srcHash: '1b41a986ee82'
 title: DO KYUNGSOO Concert Tour Day Off Hong Kong｜日程・チケット・会場（香港）
 description: EXOのメンバー、D.O.（ド・ギョンス）のソロ公演「DO KYUNGSOO Concert Tour Day Off Hong Kong」の公演日は2027年1月16日です。会場は香港国際空港に隣接するランタオ島（Lantau Island）のアジアワールド・エキスポ（AsiaWorld-Expo）ホール10です。
 quickAnswer: 「DO KYUNGSOO Concert Tour Day Off Hong Kong」は、EXOのメンバーであるD.O.（ド・ギョンス）のソロ公演です。公演日は2027年1月16日、会場は香港国際空港のすぐ隣、ランタオ島（Lantau Island）にあるアジアワールド・エキスポ（AsiaWorld-Expo）のホール10です。この日のチケットと公演情報は、asiaworld-expo.comのイベントページに掲載されています。主催はSunny Side Up Entertainmentです。エアポート・エクスプレス（Airport Express）の終点・博覧館駅（AsiaWorld-Expo Station）は、ホールのすぐ目の前にあります。
@@ -22,7 +22,7 @@ faq:
 
 D.O.のツアー「*Day Off*」の香港公演は、2027年1月16日の1日のみです。ド・ギョンスは2012年にEXOのメインボーカルの一人としてデビューしました。その後は韓国の映画やドラマでも俳優としてキャリアを重ねています。
 
-「*Day Off*」はEXOのグループ公演とは別の、彼自身のソロツアーです。香港公演の主催はSunny Side Up Entertainmentです。セットリストや曲順については、ここでは扱いません。チケットと公演情報は、asiaworld-expo.comにあるアジアワールド・エキスポのイベントページに掲載されています。
+「*Day Off*」はEXOのグループ公演とは別の、彼自身のソロツアーです。香港公演の主催はSunny Side Up Entertainmentです。チケットと公演情報は、asiaworld-expo.comにあるアジアワールド・エキスポのイベントページに掲載されています。
 
 ## アジアワールド・エキスポのホール10
 

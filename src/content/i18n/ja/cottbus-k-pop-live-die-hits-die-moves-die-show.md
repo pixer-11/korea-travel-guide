@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: cottbus-k-pop-live-die-hits-die-moves-die-show
-srcHash: 'f8eebea3d0c0'
+srcHash: '66dfa51b1b60'
 title: 「K-Pop Live! - Die Hits. Die Moves. Die Show.」コットブス公演：日程・チケット・会場
 description: 「K-Pop Live! - Die Hits. Die Moves. Die Show.」のコットブス公演について、日程や会場、チケットの情報をまとめました。
 quickAnswer: 「K-Pop Live! - Die Hits. Die Moves. Die Show.」のコットブス公演は2027年1月20日です。会場は市中心部のベルリーナー・プラッツ（Berliner Platz）にあるシュタットハレ・コットブス（Stadthalle Cottbus）です。スウィーニー・プロダクション（Sweeney Production）が手がけるトリビュート形式の巡回ステージショーで、BLACKPINKやTWICEなどのグループに着想を得たヒット曲とダンスが見どころです。コットブス公演のチケットは、berlin.deのイベントページで販売されています。
@@ -22,7 +22,7 @@ faq:
 
 最初にはっきりさせておきたいのは、本作がトリビュート作品だという点です。BLACKPINKやTWICEのメンバーが舞台に立つわけではありません。ステージで歌い踊るのは巡回公演のキャストで、これらのグループをはじめとするK-POPの名曲や振り付けに着想を得たパフォーマンスを披露します。ドイツ語の副題「ヒット曲、ダンス、そしてショー」が、その中身を端的に表しています。
 
-ツアーを運営するのはスウィーニー・プロダクション（Sweeney Production）で、コットブス公演の日程は2027年1月20日です。キャストやセットリストについてはここでは扱いません。特定のアーティストのコンサートというより、ダンスナンバーを楽しむ一夜と考えるのがよいでしょう。
+ツアーを運営するのはスウィーニー・プロダクション（Sweeney Production）で、コットブス公演の日程は2027年1月20日です。特定のアーティストのコンサートというより、ダンスナンバーを楽しむ一夜と考えるのがよいでしょう。
 
 ## ベルリーナー・プラッツのシュタットハレ・コットブス
 

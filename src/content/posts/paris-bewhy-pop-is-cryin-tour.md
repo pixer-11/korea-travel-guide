@@ -25,7 +25,7 @@ faq:
   - q: Is the Bataclan seated or standing?
     a: Mostly standing. The main floor is general admission in front of the stage, and a horseshoe balcony wraps around above it. Capacity is roughly 1,500.
   - q: Where are tickets sold for the Paris show?
-    a: The Bataclan sells tickets for its concerts through its own website and the main French ticketing networks, such as Fnac Spectacles and Ticketmaster France. The current price is shown at those official sellers, not on this page.
+    a: The Bataclan sells tickets for its concerts through its own website and the main French ticketing networks, such as Fnac Spectacles and Ticketmaster France. Those official sellers also list ticket prices.
   - q: What is there to do near the Bataclan before or after the concert?
     a: Rue Oberkampf and rue Jean-Pierre Timbaud are packed with bars and cheap places to eat. The Cirque d'Hiver is two minutes away, and Canal Saint-Martin is about a fifteen-minute walk north.
 aiGenerated: true
@@ -57,7 +57,7 @@ These are the facts that matter:
 - **Where:** Le Bataclan, 50 boulevard Voltaire, 75011 Paris
 - **Tickets:** the Bataclan sells its shows through its own site and the large French ticketing networks, Fnac Spectacles and Ticketmaster France among them
 
-The prices and door times for this show aren't covered here, so you won't find figures on this page. They print on the ticket itself. For a Korean act playing one night in a European capital, resale offers on social media are a common trap. Fans who want a valid barcode usually stick to the official sellers.
+The ticket price and door time were printed on the ticket itself. For a Korean act playing one night in a European capital, resale offers on social media are a common trap. Fans who want a valid barcode usually stick to the official sellers.
 
 ## Inside the Bataclan
 

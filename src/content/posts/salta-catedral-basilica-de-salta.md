@@ -137,7 +137,7 @@ The cathedral closes in the middle of the day, so plan your visit around that ga
 
 On weekends, foot traffic is lightest between 8am and 9am and between 5pm and 6pm. On Sunday the doors don't reopen until 5:30pm, so that afternoon window is half an hour shorter. Try not to arrive between 10am and 12pm or between 7pm and 9pm on weekends. Those are the busiest hours, partly because they overlap with services.
 
-We don't have weekday crowd figures. On weekdays, a visit soon after the afternoon reopening fits neatly between lunch and dinner.
+On weekdays, a visit soon after the afternoon reopening fits neatly between lunch and dinner.
 
 ## Stepping in during Mass
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-osteria-condal
-srcHash: '521f4d7f70dd'
+srcHash: '1d6c2b253834'
 title: 'Osteria Condal: dónde comer en Barcelona'
 description: Osteria Condal es uno de los restaurantes inaugurados en 2026 en Sant Antoni, en Barcelona.
 quickAnswer: Osteria Condal es uno de los restaurantes inaugurados en 2026 en Sant Antoni, en Barcelona. Ocupa el antiguo local de Tickets y Teatro, y al frente de su cocina está Paolo Casagrande, el chef que ostenta tres estrellas Michelin en Lasarte. Por ser una apertura reciente y muy solicitada, conviene consultar el horario vigente y reservar a través de los canales oficiales del restaurante antes de acudir.
@@ -30,7 +30,7 @@ La cocina está en manos de Paolo Casagrande. Se le conoce sobre todo como jefe 
 
 Esa trayectoria explica la expectación que despertó esta apertura. Aun así, conviene no confundir ambos lugares. Lasarte es un templo del menú degustación, mientras que una osteria, ya solo por su nombre, promete algo más desenfadado.
 
-Esta guía no recoge la carta, de modo que antes de hacerse ilusiones con algún plato concreto es mejor consultar en los canales oficiales del restaurante qué se sirve realmente.
+Si tiene algún plato en mente, consulte los canales oficiales del restaurante para saber qué se sirve actualmente.
 
 ## Cómo llegar al local en el Paral·lel
 

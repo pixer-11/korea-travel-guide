@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-deutsches-museum
-srcHash: '22680dffc5d4'
+srcHash: 'd102d3ae0439'
 title: 'Deutsches Museum: guía de viaje de Múnich (4.5★)'
 description: En pleno centro de Múnich, el Deutsches Museum ocupa la Museumsinsel, una isla del río Isar de orillas de grava situada a unos diez minutos a pie de la estación de S-Bahn de Isartor. Con 4.5★ y 44,070 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno centro de Múnich, el Deutsches Museum ocupa la Museumsinsel, una isla del río Isar de orillas de grava situada a unos diez minutos a pie de la estación de S-Bahn de Isartor. Abre todos los días de 9am a 5pm. Entre semana conviene llegar de 9am a 11am, y los fines de semana, de 9am a 10am. Evite los sábados y domingos de 11am a 5pm y reserve como mínimo media jornada para la visita.
@@ -39,7 +39,7 @@ Venir en coche a esta zona de Múnich rara vez compensa. El transporte público 
 
 El Deutsches Museum se halla a mitad de una larga modernización, y nada condiciona tanto la visita como este hecho. En 2022 reabrió la primera sección renovada, con un conjunto de exposiciones totalmente rehechas. Mientras continúan las obras, otras salas siguen cerradas, de modo que quizá no pueda ver algunas instalaciones célebres que aparecen en guías antiguas.
 
-Antes de ir, consulte la web oficial. En ella se indica qué exposiciones están abiertas en este momento, una relación que varía a medida que avanzan los trabajos. La decepción más habitual aquí es venir con ganas de ver una sala concreta y encontrarla tapiada. Los precios y las modalidades de entrada también figuran en esa web, no en esta guía.
+Antes de ir, consulte la web oficial. En ella se indica qué exposiciones están abiertas en este momento, una relación que varía a medida que avanzan los trabajos. La decepción más habitual aquí es venir con ganas de ver una sala concreta y encontrarla tapiada. Los precios y las modalidades de entrada también figuran en esa web.
 
 ## Cómo trazar un recorrido por las salas
 

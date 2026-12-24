@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-bon
-srcHash: '01b0567b1991'
+srcHash: '8770d1cd3886'
 title: 'Bon!: guía de viaje de Taskent'
 description: En la calle Furqat de Taskent, Bon! es un bar-restaurante de moda que atrae al público joven de la ciudad con su sala de ladrillo visto, sus cócteles de autor y una carta que combina la cocina europea con la de Asia Central.
 quickAnswer: En la calle Furqat de Taskent, Bon! es un bar-restaurante de moda que atrae al público joven de la ciudad con su sala de ladrillo visto, sus cócteles de autor y una carta que combina la cocina europea con la de Asia Central. Como abrió hace poco, conviene consultar el horario vigente y averiguar si hace falta reservar antes de ir. Lo más práctico es llegar en un taxi de Yandex Go con la dirección exacta de la calle Furqat.
@@ -28,7 +28,7 @@ Las paredes del interior son de ladrillo desnudo. Esa estética lo acerca a los 
 
 Lo útil es saber, antes de sentarse, que la carta combina la cocina europea con la de Asia Central. El resultado es una oferta de bar a medio camino entre un bistró y una casa de plov.
 
-Como en todo local nuevo, los platos cambian a menudo, así que no los enumeraremos. Estas pautas le ayudarán a interpretarla:
+En los restaurantes recién abiertos, la carta cambia a menudo. Estas pautas le ayudarán a interpretarla:
 
 - **Vertiente centroasiática:** fíjese en los ingredientes uzbekos de siempre, como el cordero, el pan plano, las hierbas y los lácteos, reinterpretados de formas nuevas.
 - **Vertiente europea:** platos de estilo bistró que acompañan bien la bebida.

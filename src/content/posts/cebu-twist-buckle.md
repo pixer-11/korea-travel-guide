@@ -24,9 +24,9 @@ faq:
   - q: What should I order first?
     a: The churros. They're the core of the brand's identity and the reason it picked up three Michelin Guide mentions in Manila before expanding. Comfort-food mains are worth trying as a second order if you have room.
   - q: Is it expensive?
-    a: It's positioned as gourmet-casual, priced above typical mall food-court fare but below a full sit-down restaurant. Specific prices weren't confirmed at the time of writing, so check on-site menus for current figures.
+    a: It's positioned as gourmet-casual, priced above typical mall food-court fare but below a full sit-down restaurant. Check the menus on site for current prices.
   - q: Do I need a reservation?
-    a: Reservation policy hasn't been confirmed for the Cebu branch yet. Given the crowds a Michelin-recognized brand tends to draw on debut, it's worth checking whether they take names or numbers for busy periods.
+    a: Ask the Cebu branch directly whether you need a reservation. Given the crowds a Michelin-recognized brand tends to draw on debut, it's worth checking whether they take names or numbers for busy periods.
   - q: When's the best time to avoid the queue?
     a: Aim for a weekday visit if possible, since Cebu's SM malls see their heaviest traffic on weekends and evenings. Arriving outside those peak windows gives you a better shot at a short wait.
 aiGenerated: true

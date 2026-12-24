@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-angeles-xg-the-core-world-tour
-srcHash: 'b2fa089148af'
+srcHash: 'bc65d8ae2d6d'
 title: XG The Core世界巡演洛杉矶站：日期、门票与场馆
 description: XG The Core世界巡演洛杉矶站的演出日期为2026年11月5日（星期四），地点是洛杉矶市中心的Crypto.com体育馆（Crypto.com Arena）。
 quickAnswer: XG The Core世界巡演洛杉矶站的演出日期为2026年11月5日（星期四），地点是洛杉矶市中心的Crypto.com体育馆（Crypto.com Arena）。场馆位于南公园（South Park）的1111 South Figueroa Street，从地铁A线和E线的Pico站步行过去很近。主办方在XG官网公布购票链接，场馆的演出门票则通过AXS发售。
@@ -28,7 +28,7 @@ faq:
 
 XG是来自日本的七人组合，成员有Jurin、Chisa、Hinata、Harvey、Juria、Maya和Cocona。2022年，她们在XGALX旗下以《Tippy Toes》出道。这家厂牌由制作人Simon创立，他以JAKOPS之名从事制作。组合的大部分作品都用英语演唱和说唱，曲风偏向嘻哈与R&B，和明快的偶像流行路线不太一样。
 
-她们的粉丝自称ALPHAZ。《Shooting Star》《Left Right》《Woke Up》《Puppet Show》等歌曲为她们奠定了口碑。这些歌里大量说唱配合高难度编舞，正是她们的现场演出屡屡引发讨论的原因。这一场的歌单目前没有任何公开信息，本文也就不做猜测。
+她们的粉丝自称ALPHAZ。《Shooting Star》《Left Right》《Woke Up》《Puppet Show》等歌曲为她们奠定了口碑。这些歌里大量说唱配合高难度编舞，正是她们的现场演出屡屡引发讨论的原因。
 
 ## 走进昔日的斯台普斯中心
 

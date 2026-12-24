@@ -55,7 +55,7 @@ The programme has four main parts:
 - **Workshops**, built around the lantern craft
 - **A lantern procession**, the moving centrepiece
 
-The organiser publishes the venue, the order of events and the ticket links on its official site. Those pages are the reference for which night the ceremony and procession fall on. This guide doesn't guess at times or prices.
+The organiser publishes the venue, the order of events and the ticket links on its official site. Those pages are the reference for which night the ceremony and procession fall on.
 
 Four days gives you room. Most visitors who come for one night of a festival like this watch the installations after dark. They usually save a daylight slot for a workshop, when the Old Town's lanes are easier to move through.
 

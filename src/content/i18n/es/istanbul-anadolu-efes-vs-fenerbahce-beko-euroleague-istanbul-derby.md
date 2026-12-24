@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-anadolu-efes-vs-fenerbahce-beko-euroleague-istanbul-derby
-srcHash: '691ae772955b'
+srcHash: 'c70eadb28552'
 title: 'Anadolu Efes contra Fenerbahçe Beko (derbi de Estambul de la EuroLiga): fechas, entradas y sede (Estambul)'
 description: El Anadolu Efes contra Fenerbahçe Beko, derbi de Estambul de la EuroLiga, es el partido de la jornada 21 de la fase regular fijado para el 7 de enero de 2027 en el Centro de Desarrollo del Baloncesto (Turkcell Basketbol Gelişim Merkezi) de Estambul.
 quickAnswer: El Anadolu Efes contra Fenerbahçe Beko, derbi de Estambul de la EuroLiga, es el partido de la jornada 21 de la fase regular fijado para el 7 de enero de 2027 en el Centro de Desarrollo del Baloncesto (Turkcell Basketbol Gelişim Merkezi) de Estambul. En euroleaguebasketball.net, Euroleague Basketball publica el calendario y los enlaces de venta de entradas. Pocas noches del baloncesto europeo se viven con tanta intensidad.
@@ -30,7 +30,7 @@ La fecha del partido es el 7 de enero de 2027. Corresponde a la jornada 21 de la
 
 La sede es el Centro de Desarrollo del Baloncesto, cuyo nombre en turco es Turkcell Basketbol Gelişim Merkezi. Este complejo, construido expresamente para el baloncesto por la Federación Turca de Baloncesto, no debe confundirse con los grandes pabellones polideportivos que Estambul utiliza para conciertos.
 
-Euroleague Basketball, organizador de la competición, publica en euroleaguebasketball.net la hora del salto inicial y el calendario completo de la jornada 21. Aquí no se indican horarios, porque la referencia válida es el calendario oficial.
+Euroleague Basketball, organizador de la competición, publica en euroleaguebasketball.net la hora del salto inicial y el calendario completo de la jornada 21. El calendario oficial es la referencia para los horarios de inicio.
 
 ## Cómo se vive la noche en la grada
 
@@ -44,7 +44,7 @@ El partido dura aproximadamente dos horas desde el salto inicial hasta la bocina
 
 Las entradas y el calendario oficial se publican en euroleaguebasketball.net, desde donde se enlaza a la taquilla del club local. Como anfitrión, el Anadolu Efes gestiona la venta de este partido.
 
-Las del derbi figuran entre las entradas más codiciadas de la temporada de baloncesto en Estambul. Los precios los fija el club y aparecen en su página de venta; aquí no se recoge ninguna cifra.
+Las del derbi figuran entre las entradas más codiciadas de la temporada de baloncesto en Estambul. Los precios los fija el club y aparecen en su página de venta.
 
 En los grandes partidos de Turquía, la reventa al margen de los canales oficiales suele dar problemas. Por lo general, los aficionados se limitan a los enlaces del club y de la liga.
 

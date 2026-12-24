@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-do-1-lon-quan
-srcHash: '133ffd39a879'
+srcHash: '40f7bcd22f46'
 title: 'Đô 1 Lon Quán: guía de viaje de Ciudad Ho Chi Minh'
 description: En Bình Thạnh, Ciudad Ho Chi Minh, Đô 1 Lon Quán es un local de cerveza al aire libre junto a la vía del tren, donde los convoyes pasan a pocos metros de las mesas. Nuestro editor lo ha visitado en persona.
 quickAnswer: Junto a la vía del tren, en el punto donde la calle Đặng Thùy Trâm cruza las vías, se encuentra Đô 1 Lon Quán, un local de barrio al aire libre para beber y picar (lo que en Vietnam se llama quán nhậu) situado en Bình Thạnh. Nuestro editor fue atraído por la idea de ver pasar los trenes con una cerveza en la mano, y lo que le convenció para quedarse fueron los aperitivos, sabrosos y bastante baratos. No es un bar para turistas, sino un sitio frecuentado por los vecinos, y merece la pena conocerlo al menos una vez. Lo mejor es ir por la noche.
@@ -46,4 +46,4 @@ Los trenes no siguen el horario de nadie. Basta con pedir unos cuantos aperitivo
 
 Manténgase a una distancia prudente de las vías y no pierda de vista a los niños, ya que la línea está en servicio y discurre justo al lado de las mesas.
 
-El horario de apertura no se publica de forma regular, así que conviene consultar la información más reciente antes de ir.
+Conviene consultar el horario de apertura actualizado antes de ir.

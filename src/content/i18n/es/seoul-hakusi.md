@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-hakusi
-srcHash: '4a835a362168'
+srcHash: 'e2d889ca74ec'
 title: Hakusi en Seúl
 description: Hakusi es un restaurante de alta cocina con influencia japonesa ubicado en Cheongdam-dong, Seúl, que reabrió recientemente en un llamativo espacio nuevo concebido para parecer un bodegón viviente.
 quickAnswer: Hakusi es un restaurante de alta cocina con influencia japonesa ubicado en Cheongdam-dong, Seúl, que reabrió recientemente en un llamativo espacio nuevo concebido para parecer un bodegón viviente. Para 2026 obtuvo un nuevo reconocimiento Michelin gracias a platos como la anguila (unagi) combinada con sansho y albahaca. Es imprescindible reservar con bastante antelación, y conviene confirmar directamente con el restaurante el horario vigente, la política de mesas y los precios antes de ir.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de comida sirve Hakusi?
     a: Se trata de un restaurante de menú degustación con influencia japonesa, conocido por sus combinaciones creativas, como la anguila (unagi) con pimienta sansho y albahaca. Hay que esperar un formato de varios tiempos fijos en lugar de una carta a la carta, con platos que probablemente cambien según la temporada.
   - q: ¿Cuánto cuesta comer en Hakusi?
-    a: Aquí no se publica un precio exacto, ya que puede variar, así que conviene confirmar el precio actual del menú directamente con el restaurante o a través de la plataforma de reservas antes de reservar.
+    a: El precio del menú puede variar, así que conviene consultarlo directamente con el restaurante o en la plataforma de reservas antes de reservar.
   - q: ¿Qué hay cerca para aprovechar el día?
     a: Cheongdam-dong y el vecino Apgujeong están llenos de boutiques insignia de moda, cafés de diseño y galerías, por lo que resulta fácil combinar la zona con una tarde de paseo y compras antes o después de la cena.
 ---

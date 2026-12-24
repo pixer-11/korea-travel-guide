@@ -45,9 +45,9 @@ El Gouna sits on Egypt's Red Sea coast. It is a planned resort built from the la
 
 ## Where it happens in El Gouna
 
-The festival takes place in El Gouna itself. This guide doesn't name a specific exhibition address or ticketing platform. Those details sit with the festival organiser.
+The festival takes place in El Gouna itself.
 
-What we can describe is the town those venues sit in. Its centre has two main areas:
+The centre of El Gouna has two main areas:
 
 - **Downtown**, the older core, with its central squares, cafés and shops in the town's domed vernacular style
 - **Abu Tig Marina**, a harbour lined with yachts, restaurants and bars, a short ride from Downtown

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: los-angeles-frieze-los-angeles-2027
-srcHash: 'ca9a5b0f1420'
+srcHash: 'e4b783171040'
 title: 'Frieze Los Angeles 2027: fechas, entradas y sede (Los Ángeles)'
 description: Frieze Los Angeles 2027 es la octava edición de esta feria de arte contemporáneo. Su sede es el Aeropuerto de Santa Mónica (Santa Monica Airport) y sus fechas van del jueves 25 al domingo 28 de febrero de 2027.
-quickAnswer: Frieze Los Angeles 2027 es la octava edición de esta feria de arte contemporáneo. Su sede es el Aeropuerto de Santa Mónica (Santa Monica Airport) y sus fechas van del jueves 25 al domingo 28 de febrero de 2027. Frieze, la empresa organizadora, publica en su web oficial las entradas, la lista de galerías y el programa de charlas; en esta guía no figura ningún precio.
+quickAnswer: Frieze Los Angeles 2027 es la octava edición de esta feria de arte contemporáneo. Su sede es el Aeropuerto de Santa Mónica (Santa Monica Airport) y sus fechas van del jueves 25 al domingo 28 de febrero de 2027. Frieze, la empresa organizadora, publica en su web oficial las entradas, la lista de galerías y el programa de charlas.
 faq:
   - q: ¿Cuándo y dónde es Frieze Los Angeles 2027?
     a: Las fechas de la edición de 2027 van del jueves 25 al domingo 28 de febrero de 2027, y la sede es el Aeropuerto de Santa Mónica (Santa Monica Airport). Se trata de la octava edición de la feria en Los Ángeles.
@@ -26,7 +26,7 @@ Para una feria de arte, el escenario resulta poco habitual. Se accede a un peque
 
 ## Entradas y estructura de la semana
 
-Frieze publica en su web oficial los tipos de entrada, las galerías participantes y el calendario de charlas. Esa página es la referencia para esta edición. Aquí no se indican precios.
+Frieze publica en su web oficial los tipos de entrada, las galerías participantes y el calendario de charlas. Esa página es la referencia para esta edición.
 
 Las ferias de Frieze suelen abrir con una preinauguración solo con invitación, reservada a coleccionistas e invitados VIP. Después llegan las jornadas abiertas al público. Quienes acuden sobre todo a mirar, más que a comprar, tienden a elegir el fin de semana. En cambio, quienes prefieren pasillos más tranquilos y más tiempo para conversar en los estands suelen decantarse por la primera jornada pública.
 

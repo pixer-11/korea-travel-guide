@@ -72,7 +72,7 @@ Inside, Blossom is on the upper floors rather than at street level. Look for the
 
 New Shanghai restaurants fill quickly, and walk-ins at peak meal times can mean a wait. A few habits make the evening go more smoothly.
 
-- **Book ahead.** Locals usually reserve through Dianping (大众点评) or the restaurant's WeChat account. If you can't use either, ask your hotel concierge to call. Confirm the opening hours at the same time; they weren't available when we checked.
+- **Book ahead.** Locals usually reserve through Dianping (大众点评) or the restaurant's WeChat account. If you can't use either, ask your hotel concierge to call. Confirm the opening hours at the same time.
 - **Set up mobile payment.** Shanghai runs on Alipay and WeChat Pay. Both now accept many international cards, so link yours before the trip. Large malls generally take bank cards too, but don't rely on that.
 - **Skip the tip.** Tipping isn't customary at mainland Chinese restaurants.
 - **Order to share.** Dishes go in the middle of the table for everyone. Order one or two fewer plates than there are people, plus a staple like rice, then add more once you've seen the portions.

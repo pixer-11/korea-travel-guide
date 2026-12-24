@@ -32,7 +32,7 @@ faq:
   - q: Where does the festival take place?
     a: On the streets around the Hat Yai Clock Tower in downtown Hat Yai, Songkhla province. Most visitors walk there from the central hotels near Hat Yai Junction station.
   - q: Do I need a ticket?
-    a: This guide doesn't list a ticketing system or price for this edition. Street sections of Thai light festivals are usually walk-in. Any ticketed zone and its price are set by the organiser and published through its own channels.
+    a: Street sections of Thai light festivals are usually walk-in. Any ticketed zone and its price are set by the organiser and published through its own channels.
   - q: How do I get to Hat Yai from Malaysia or Bangkok?
     a: From Malaysia, most drivers cross at Sadao/Bukit Kayu Hitam. From Bangkok, there are frequent flights to Hat Yai International Airport (HDY) and trains on the southern line to Hat Yai Junction.
   - q: How long do people usually spend at the festival?
@@ -60,8 +60,6 @@ That matters in Hat Yai. A large share of the city's visitors drive or ride the 
 December also comes at the tail end of the wet season on this side of the peninsula. Evening showers are possible, and seasoned visitors tend to carry a compact umbrella or a light rain jacket.
 
 ## Tickets and entry
-
-This guide gives no ticket price, ticketing platform or entry system for this edition.
 
 Here is the general pattern. Light festivals laid out across public streets in Thai city centres are usually walk-in. Any ticketed zone, show or special experience inside them is set and priced by the organiser. If you are coming specifically for one installation or performance, the organiser's own channels are where the entry terms for that part live.
 

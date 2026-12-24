@@ -19,9 +19,9 @@ faq:
   - q: How do I get to CAFE 3 STRIPES SEOUL?
     a: Take Seoul Subway Line 2 to Seongsu Station, then walk north into the Seongsu-dong cafe and flagship-store district; the cafe sits within this cluster of converted industrial buildings.
   - q: Do I need a reservation?
-    a: It's not confirmed whether reservations are required, but as a high-buzz newly opened brand space, it's worth checking Adidas Korea's official channels or social media shortly before visiting to confirm reservation policy and hours.
+    a: The new brand space has drawn plenty of attention, so check Adidas Korea's official channels or social media shortly before visiting for opening hours and whether you need a reservation.
   - q: What's on the menu?
-    a: Around 50 health-conscious, Gen Z-oriented items developed with the Korean creative collective DORE CREATIVE CREW. Exact dishes and prices aren't published, so check on-site or via official channels.
+    a: Around 50 health-conscious, Gen Z-oriented items developed with the Korean creative collective DORE CREATIVE CREW. Check the menu and prices on-site or through official channels.
   - q: How long should I plan to spend there?
     a: Budget roughly 45–60 minutes to take in the installations, photograph the space, and order from the menu, more if you're combining it with a broader Seongsu-dong cafe-hopping itinerary.
   - q: What else is nearby?

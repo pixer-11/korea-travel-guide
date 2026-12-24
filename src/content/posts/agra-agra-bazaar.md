@@ -55,7 +55,7 @@ Few reviewers have written about it, and it doesn't turn up on the usual souveni
 
 Google lists AGRA BAZAAR as a market. Beyond the address, the hours and a decent rating, the public record says very little. It doesn't say what is sold, how big the place is or how it's laid out.
 
-So this guide won't guess at stock, specialities or prices. If you have something particular in mind, such as a textile, a gift or an everyday item, contact the place or ask locally before you cross the city for it.
+If you have something particular in mind, such as a textile, a gift or an everyday item, contact the place or ask locally before you cross the city for it.
 
 What you can count on is Agra's general shopping culture:
 

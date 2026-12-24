@@ -75,7 +75,7 @@ Good things to ask about:
 - **Children's books in Spanish.** Picture books are an easy gift even if the person receiving it doesn't read Spanish.
 - **Anything in English or other languages.** Don't assume there is a section. Ask, because stock in small shops changes.
 
-We can't promise specific titles, sections or events, so treat the staff as your catalogue. In an independent shop, a bookseller's recommendation is usually the best thing on offer.
+Ask the staff about specific titles, sections or events. In an independent shop, a bookseller's recommendation is usually the best thing on offer.
 
 ## Fitting it around the clock
 

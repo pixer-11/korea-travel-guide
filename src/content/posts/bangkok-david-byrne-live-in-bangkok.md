@@ -18,23 +18,25 @@ heroImage:
 tags:
   - bangkok
   - event
-quickAnswer: David Byrne, the former Talking Heads frontman, was set to perform at UOB Live in Bangkok on Monday, August 10, 2026. This guide doesn't list door or set times, with ticketing details, exact showtime and any support acts published via the official UOB Live channels or Byrne's own ticketing partners.
+quickAnswer: David Byrne, the former Talking Heads frontman, was set to perform at UOB Live in Bangkok on Monday, August 10, 2026. The hall is at the top of the Emsphere mall on Sukhumvit Road, linked by skywalk to Phrom Phong BTS station.
 faq:
   - q: Is the August 10, 2026 date for David Byrne in Bangkok confirmed?
     a: August 10, 2026 was the announced date for the Bangkok show at UOB Live. It came from the venue's official channels and David Byrne's official tour listings.
   - q: How do I get to UOB Live?
-    a: The MRT Blue Line runs to Sam Yan station, which connects directly into the Samyan Mitrtown complex housing the arena — the easiest way to avoid Bangkok traffic.
+    a: Take the BTS Sukhumvit Line to Phrom Phong and leave by Exit 6, where a skywalk leads straight into Emsphere. The box office and main entrance are on the fifth floor of the mall. From the MRT, get off at Sukhumvit, change to BTS Asok and ride one stop.
   - q: What's the best area to stay for this show?
-    a: Silom, Sathorn, and Chinatown (Yaowarat) are all within a short MRT ride or taxi trip of Sam Yan, making them convenient bases for concert-goers.
+    a: Sukhumvit, around Phrom Phong, Asok or Thonglor, keeps you within a stop or two of the hall. Siam and Chit Lom are on the same BTS line, so you ride straight there without changing trains.
   - q: What should I do before the show?
-    a: Samyan Mitrtown has a food court and sit-down restaurants inside the same complex, and nearby Yaowarat Road in Chinatown is known for classic Bangkok street food like boat noodles and mango sticky rice.
+    a: Emsphere, Emporium and EmQuartier stand around the same station, and all three have food halls and restaurants. Benjasiri Park is right beside Emsphere if you'd rather sit outdoors first.
   - q: Where do I buy tickets?
-    a: Tickets for shows here are sold through official channels — typically UOB Live's website or authorized partners such as Thai Ticket Major. Prices and tiers for this concert were not specified in the official announcements.
+    a: Thai Ticket Major handled sales for this show, and general sale opened on May 8, 2026. Tickets for touring acts at UOB Live often go through the same site.
 aiGenerated: true
 eventRecurring: false
 eventOrganizer:
   name: Live Nation Tero
   url: https://www.livenationtero.co.th
+eventVenue: UOB Live, Emsphere
+updatedDate: '2026-12-24'
 ---
 ## Why this show mattered
 
@@ -44,24 +46,24 @@ A Bangkok date on a global tour was a rare chance for Southeast Asian fans to ca
 
 ## The essentials: date and venue
 
-The show was set for **Monday, August 10, 2026**, at **UOB Live**, one of Bangkok's largest purpose-built indoor arenas. UOB Live sits inside the **Samyan Mitrtown** complex in the Samyan/Chulalongkorn area of central Bangkok, a mixed-use development combining retail, dining, and a 24-hour co-working/library zone above the arena itself.
+The show was set for **Monday, August 10, 2026**, at **UOB Live**, as part of Byrne's Who Is the Sky? tour. UOB Live is a purpose-built concert hall at the top of **Emsphere**, a mall that opened on Sukhumvit Road in December 2023. It holds up to 6,000 people standing.
 
 ## Getting to UOB Live
 
-UOB Live is one of the more transit-friendly arenas in the city. The closest station is **Sam Yan MRT (Blue Line)**, with an exit that connects directly into the Samyan Mitrtown building, so fans can skip Bangkok's often-snarled surface traffic entirely. From Sukhumvit or Silom hotel areas, the Blue Line to Sam Yan is typically faster and cheaper than a taxi or ride-hail app, especially on a weekday evening when office traffic in the Silom-Sathorn corridor peaks.
+UOB Live is one of the easier halls in the city to reach by train. The closest station is **Phrom Phong (BTS Sukhumvit Line)**. Exit 6 leads onto a covered skywalk that runs straight into Emsphere, so you skip Bangkok's often-snarled surface traffic entirely. From Siam it is a direct ride of five stops.
 
-From the Chao Phraya river or Chinatown (Yaowarat), it's a short taxi hop or an MRT connection via Hua Lamphong station, one stop away.
+From Chinatown (Yaowarat), the MRT Blue Line runs direct from Wat Mangkon to Sukhumvit station. From there it is about 15 minutes on foot to Emsphere, or one BTS stop from Asok to Phrom Phong. From the Chao Phraya river, take the BTS at Saphan Taksin and change at Siam.
 
 ## Where to eat and what to do beforehand
 
-Samyan Mitrtown itself has a food court and several sit-down restaurants, useful for a pre-show meal without leaving the building. The surrounding neighborhood rewards a bit of wandering: Chinatown's Yaowarat Road, known for its street food scene, is a short taxi or MRT ride away and makes a lively pre-concert stop. Chulalongkorn University's leafy campus borders the area too, offering a quieter contrast to the neon-lit food streets nearby.
+Emsphere has restaurants and bars on the floors below the hall, useful for a pre-show meal without leaving the building. Emporium and EmQuartier, the two older malls by the same station, have food halls of their own. The sois off Sukhumvit around Phrom Phong are lined with restaurants too, and Soi 33 and Soi 39 are both within walking distance. Benjasiri Park, right beside Emsphere, is the quiet spot in the neighborhood.
 
 ## Practical tips for international visitors
 
-August falls in Bangkok's rainy season, which is why a compact umbrella or light rain jacket is standard kit here, though most of the route from Sam Yan MRT is covered. Nights stay warm and humid (typically in the high 20s to low 30s Celsius), and the arena is air-conditioned.
+August falls in Bangkok's rainy season, which is why a compact umbrella or light rain jacket is standard kit here, though the walk from Phrom Phong station is under cover. Nights stay warm and humid (typically in the high 20s to low 30s Celsius), and the arena is air-conditioned.
 
-Tickets for international touring acts at UOB Live often sell through platforms like Thai Ticket Major or the venue's own partners, rather than third-party resale sites. Bangkok has two major airports: Suvarnabhumi (BKK) and Don Mueang (DMK), both connected to the city center by train or taxi, with Suvarnabhumi's Airport Rail Link being the more direct option toward the Sam Yan/Silom side of town.
+Tickets for international touring acts at UOB Live often sell through platforms like Thai Ticket Major or the venue's own partners, rather than third-party resale sites. Bangkok has two major airports: Suvarnabhumi (BKK) and Don Mueang (DMK), both connected to the city center by train or taxi. From Suvarnabhumi, the Airport Rail Link runs to Phaya Thai, where you change to the BTS Sukhumvit Line for Phrom Phong.
 
 ## Nearby & tips
 
-The trip pairs well with a visit to nearby Wat Traimit (Golden Buddha Temple) in Chinatown or an evening river cruise along the Chao Phraya, both easy add-ons given the venue's central location.
+The trip pairs well with a visit to Wat Traimit (Golden Buddha Temple) in Chinatown, a short walk from Hua Lamphong station on the MRT Blue Line, or an evening river cruise along the Chao Phraya.

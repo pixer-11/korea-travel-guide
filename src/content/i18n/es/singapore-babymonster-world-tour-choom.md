@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-babymonster-world-tour-choom
-srcHash: '92bdae529ecf'
+srcHash: 'd5b64d2a3958'
 title: 'BABYMONSTER World Tour [CHOOM] en Singapur: fechas, entradas y recinto'
 description: La gira BABYMONSTER World Tour [CHOOM] ofrece dos conciertos en Singapur, en el Singapore Indoor Stadium de Kallang, los días 28-29 de noviembre de 2026.
 quickAnswer: La gira BABYMONSTER World Tour [CHOOM] ofrece dos conciertos en Singapur, en el Singapore Indoor Stadium de Kallang, los días 28-29 de noviembre de 2026. El pabellón forma parte del complejo deportivo Singapore Sports Hub y se llega a pie en pocos minutos desde la estación Stadium del metro (MRT), en la línea Circle. Las noches de concierto, la mayor parte del público acude en tren.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de metro más cercana al Singapore Indoor Stadium?
     a: La más cercana es Stadium MRT, en la línea Circle (CC6), a pocos minutos a pie. Kallang MRT, en la línea East-West (EW10), y Mountbatten MRT (CC7) son alternativas a las que también se puede llegar caminando. Muchos seguidores las utilizan al terminar el concierto para evitar las aglomeraciones de la estación Stadium.
   - q: ¿Dónde se publicaron las entradas y los planos de asientos?
-    a: Los enlaces de venta, las categorías de asientos y los planos figuran en los canales oficiales del promotor y en la agenda de eventos del recinto. Esta guía no incluye precios.
+    a: Los enlaces de venta, las categorías de asientos y los planos figuran en los canales oficiales del promotor y en la agenda de eventos del recinto.
   - q: ¿Qué tiempo hace en Singapur a finales de noviembre?
     a: Es la temporada del monzón del noreste, de modo que los fuertes chaparrones de tarde y de noche son frecuentes. Quienes hacen cola al aire libre para comprar productos oficiales suelen llevar paraguas o chubasquero, y el centro comercial contiguo, Kallang Wave Mall, sirve de refugio.
   - q: ¿Dónde se puede comer cerca del recinto?
@@ -38,7 +38,7 @@ BABYMONSTER es un grupo femenino de YG Entertainment formado por siete integrant
 
 El grupo debutó oficialmente a finales de 2023, y sus seguidores se hacen llamar MONSTIEZ.
 
-En coreano, *choom* (춤) significa sencillamente «baile», lo que deja claro en torno a qué gira todo el espectáculo. Esta guía no menciona teloneros para los conciertos de Singapur. Tampoco recoge el repertorio ni los horarios del escenario.
+En coreano, *choom* (춤) significa sencillamente «baile», lo que deja claro en torno a qué gira todo el espectáculo.
 
 ## Dónde consultar fechas y entradas
 

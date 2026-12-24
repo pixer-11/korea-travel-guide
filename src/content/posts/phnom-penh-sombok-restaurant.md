@@ -15,7 +15,7 @@ faq:
   - q: Do I need a reservation?
     a: It's a recently opened, much-discussed restaurant, so booking ahead is wise, especially for dinner or groups. Confirm reservations directly with the restaurant before you go.
   - q: What are the opening hours?
-    a: Sombok serves from early morning to late night. This guide doesn't list exact times, which may change while the restaurant is new, so check with the restaurant before visiting.
+    a: Sombok serves from early morning to late night. Hours may change while the restaurant is new, so check with the restaurant before visiting.
   - q: How do I get there?
     a: Grab and PassApp are the easiest options in Phnom Penh, for both cars and tuk-tuks. Get the current address from the restaurant and send your driver a map pin.
   - q: What kind of food does Sombok serve?
@@ -43,7 +43,7 @@ That link tells you a lot before you arrive. Expect a kitchen that treats Cambod
 
 ## What "modern Khmer" means here
 
-This guide doesn't list the menu, and dishes at a new restaurant change quickly. So read this section as background on the cuisine, not a list of what's on the menu.
+Dishes at a new restaurant change quickly.
 
 Khmer cooking is built on a few pillars that modern chefs tend to rework:
 
@@ -60,7 +60,7 @@ The day here starts early and runs late. Sombok serves from early morning to lat
 
 Phnom Penh's heat shapes how locals eat. Breakfast is a serious meal in Cambodia, and early mornings are the coolest part of the day, so a morning visit makes sense. A late dinner suits travellers who spend the afternoon at the Royal Palace or the National Museum and want to avoid the midday sun.
 
-This guide doesn't list exact hours, which may shift while the restaurant settles in. Confirm them with the restaurant directly before you go.
+Opening hours may shift while the restaurant settles in. Confirm them with the restaurant directly before you go.
 
 ## Booking, paying and tipping in the capital
 

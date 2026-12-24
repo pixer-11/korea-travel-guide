@@ -1,10 +1,10 @@
 ---
 lang: ko
 slug: lorne-lorne-pier-to-pub-mountain-to-surf-running-events
-srcHash: 'dad5ebb1ed37'
+srcHash: 'ba99327c4054'
 title: '론 피어 투 펍·마운틴 투 서프 러닝 대회: 일정, 참가 신청, 장소 안내 (론)'
 description: 론 피어 투 펍·마운틴 투 서프는 빅토리아주 그레이트 오션 로드의 해변 마을 론(Lorne)에서 펼쳐지는 여름 대회입니다. 파워코 론 마운틴 투 서프 8km 펀런 일정은 2027년 1월 8일 금요일입니다.
-quickAnswer: 론 피어 투 펍·마운틴 투 서프는 빅토리아주 그레이트 오션 로드(Great Ocean Road)의 해변 마을 론(Lorne)에서 펼쳐지는 대회입니다. 파워코 론 마운틴 투 서프(Powercor Lorne Mountain to Surf) 8km 펀런 일정은 2027년 1월 8일 금요일입니다. 론 시내에서 출발해 해안가의 론 서프 라이프 세이빙 클럽(Lorne Surf Life Saving Club)으로 들어오는 코스입니다. 참가 신청과 코스 정보는 주최 측 공식 채널에서 안내하며, 이 페이지에는 참가비가 나와 있지 않습니다.
+quickAnswer: 론 피어 투 펍·마운틴 투 서프는 빅토리아주 그레이트 오션 로드(Great Ocean Road)의 해변 마을 론(Lorne)에서 펼쳐지는 대회입니다. 파워코 론 마운틴 투 서프(Powercor Lorne Mountain to Surf) 8km 펀런 일정은 2027년 1월 8일 금요일입니다. 론 시내에서 출발해 해안가의 론 서프 라이프 세이빙 클럽(Lorne Surf Life Saving Club)으로 들어오는 코스입니다. 참가 신청과 코스 정보는 주최 측 공식 채널에서 안내합니다.
 faq:
   - q: 2027년 론 마운틴 투 서프 일정은 언제인가요?
     a: 파워코 론 마운틴 투 서프 8km 펀런 일정은 2027년 1월 8일 금요일이며, 장소는 빅토리아주 론입니다.

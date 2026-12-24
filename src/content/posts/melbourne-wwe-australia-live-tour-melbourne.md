@@ -33,7 +33,7 @@ faq:
   - q: How do I get to Rod Laver Arena by public transport?
     a: Richmond and Jolimont train stations are both within walking distance, and tram route 70 stops beside the arena. You can also walk from Flinders Street Station in about 15–20 minutes along the river through Birrarung Marr.
   - q: Who is wrestling on the card?
-    a: The tour features WWE's international stars, but the match card is set by WWE and often changes on tours. This guide doesn't list specific wrestlers.
+    a: The tour features WWE's international stars, but the match card is set by WWE and often changes on tours.
   - q: Is it suitable for children?
     a: WWE live events draw lots of families. The pyro and entrance music are loud indoors, so many parents bring ear protection for younger children.
 aiGenerated: true
@@ -53,7 +53,7 @@ A WWE live show turns a round tennis bowl into a theatre. Seats rise steeply on 
 
 Floor seats put you closest to the action, but you are at the same level as the people around you. A low or middle row in the lower bowl usually gives a better view across the whole ring. The upper level shows you the whole spectacle at once: the lighting rig, the pyro and fifteen thousand-odd people chanting together.
 
-The tour's match card and wrestler line-up are WWE's to set. This guide doesn't list names, because touring cards often change.
+The tour's match card and wrestler line-up are WWE's to set. Match cards often change on tour.
 
 ## Getting to the Melbourne Park precinct
 

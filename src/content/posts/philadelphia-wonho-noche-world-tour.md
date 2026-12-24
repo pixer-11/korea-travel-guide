@@ -36,7 +36,7 @@ faq:
   - q: When is the Wonho NOCHE World Tour in Philadelphia?
     a: It takes place on Wednesday, January 27, 2027. Philadelphia is one stop on a multi-city North American run that continues through January 2027.
   - q: Where do I find the venue and door times?
-    a: They are on the ticket listing for the Philadelphia date, together with the seating map. This guide doesn't name the venue.
+    a: They are on the ticket listing for the Philadelphia date, together with the seating map.
   - q: How do people get to concerts in Philadelphia?
     a: Most fans take SEPTA. The Broad Street Line runs to the South Philadelphia Sports Complex (NRG Station) and along North Broad Street, and the Market-Frankford Line crosses Center City to Fishtown. Out-of-town fans arriving by train come into 30th Street Station.
   - q: What should I expect from the weather?
@@ -59,7 +59,7 @@ Wonho is the South Korean singer who first became famous as a member of MONSTA X
 
 ## Seats, tickets and where the details live
 
-The Philadelphia stop's venue, door time and seating chart all appear on its ticket listing. This guide does not name a venue for this date.
+The Philadelphia stop's venue, door time and seating chart all appear on its ticket listing.
 
 K-pop solo tours in the US usually sell a few tiers:
 

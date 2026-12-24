@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manchester-nba-manchester-game-2027
-srcHash: 'c6e03ced4ebb'
+srcHash: '4103f0d5e094'
 title: 'Partido de la NBA en Mánchester 2027: fecha, entradas y recinto'
 description: El partido de la NBA en Mánchester 2027 enfrenta a los New Orleans Pelicans y los San Antonio Spurs en el Co-op Live el domingo 17 de enero de 2027. Es el primer partido de temporada regular de la liga en la ciudad.
 quickAnswer: El partido de la NBA en Mánchester 2027 enfrenta a los New Orleans Pelicans y los San Antonio Spurs en el Co-op Live, en Mánchester, el domingo 17 de enero de 2027. Es el primer partido de temporada regular que la NBA disputa en la ciudad. La propia NBA publica las entradas y la información del evento en nbaevents.nba.com/manchester. El pabellón se encuentra en el Etihad Campus, al este de Mánchester, y lo habitual es llegar en el tranvía Metrolink hasta la parada Etihad Campus.
@@ -32,7 +32,7 @@ La fecha es el domingo 17 de enero de 2027 y el recinto, el Co-op Live. La organ
 
 La NBA publica los enlaces de venta y la información del evento en **nbaevents.nba.com/manchester**, que es además la página oficial de entradas del partido. Los partidos internacionales atraen a aficionados de toda Gran Bretaña y de la Europa continental, que suelen tomar como punto de partida la página de la propia liga, ya que remite a los vendedores autorizados.
 
-La hora del salto inicial y los precios de las localidades figuran en esa página, por lo que no se repiten aquí.
+La hora del salto inicial y los precios de las localidades figuran en esa página.
 
 ## El Co-op Live y el Etihad Campus
 

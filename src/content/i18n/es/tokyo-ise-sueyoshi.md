@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-ise-sueyoshi
-srcHash: 'eb32bd6bc34c'
+srcHash: '6f094c0c2098'
 title: 'Ise Sueyoshi: dónde comer en Tokio'
 description: Ise Sueyoshi es un pequeño restaurante kaiseki, con barra y mesas, en Nishiazabu, Minato City, conocido por su menú japonés de varios tiempos, de inspiración estacional y presentación meticulosa, y por una calificación de 4.9 entre más de 450 comensales.
 quickAnswer: 'Ise Sueyoshi es un pequeño restaurante kaiseki, con barra y mesas, en Nishiazabu, Minato City, conocido por su menú japonés de varios tiempos, de inspiración estacional y presentación meticulosa, y por una calificación de 4.9 entre más de 450 comensales. Es un lugar pensado para ocasiones especiales y solo con reserva, no para llegar por su cuenta: conviene reservar con semanas de antelación, vestir de manera formal-casual y reservar toda una velada (entre dos y tres horas aproximadamente) para disfrutar la experiencia completa del menú.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Ise Sueyoshi?
     a: Está en el tercer piso del edificio Mizuno, en Nishiazabu, Minato City. Las estaciones más cercanas son Roppongi (líneas Hibiya y Oedo) e Hiroo (línea Hibiya), ambas a unos 10-15 minutos a pie, aunque lo más sencillo es tomar un taxi directo hasta la dirección, sobre todo después del anochecer.
   - q: ¿Cuánto cuesta una comida?
-    a: El precio exacto del menú no se publica de forma constante y puede variar según la temporada, así que conviene confirmar las tarifas vigentes al reservar. Puede esperarse un precio elevado, propio de una ocasión especial, típico de los restaurantes kaiseki de más alto nivel en Tokio.
+    a: El precio del menú puede variar según la temporada, así que conviene confirmarlo al reservar. Puede esperarse un precio elevado, propio de una ocasión especial, típico de los restaurantes kaiseki de más alto nivel en Tokio.
   - q: ¿Cuánto dura la cena?
     a: Las cenas kaiseki de varios tiempos suelen durar entre dos y tres horas, con un ritmo marcado por la cocina, así que conviene reservar una velada tranquila en lugar de encajarla entre otros planes.
   - q: ¿Qué debo vestir y es adecuado para ocasiones especiales?

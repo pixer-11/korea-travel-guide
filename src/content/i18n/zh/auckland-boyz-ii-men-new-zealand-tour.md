@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-boyz-ii-men-new-zealand-tour
-srcHash: 4aa0f42b5f3e
+srcHash: '5ac9e2fb85d7'
 title: 大人小孩合唱团（Boyz II Men）新西兰巡演：日期、门票与场馆（奥克兰）
 description: 大人小孩合唱团（Boyz II Men）新西兰巡演只安排了一场：2026年12月1日（星期二），地点为奥克兰Spark Arena体育馆，同场演出的还有Salt-N-Pepa和Bell Biv DeVoe。
 quickAnswer: 大人小孩合唱团（Boyz II Men）新西兰巡演只安排了一场：2026年12月1日（星期二），地点为奥克兰Spark Arena体育馆。同场阵容还有Salt-N-Pepa和Bell Biv DeVoe。这时正值初夏，奥克兰天黑得晚，节日季的人潮也纷纷涌入城中。
@@ -11,7 +11,7 @@ faq:
   - q: 大人小孩合唱团现在有哪些成员？
     a: 组合目前以三人阵容巡演，成员是内森·莫里斯（Nathan Morris）、万亚·莫里斯（Wanya Morris）和肖恩·斯托克曼（Shawn Stockman）。创始成员迈克尔·麦卡里（Michael McCary）已于21世纪初离队。
   - q: 大人小孩合唱团有哪些代表作？
-    a: 最为人熟知的有《End of the Road》《I'll Make Love to You》《On Bended Knee》、与玛丽亚·凯莉合唱的《One Sweet Day》，以及《Motownphilly》。本页并未列出这几场新西兰演出的曲目单。
+    a: 最为人熟知的有《End of the Road》《I'll Make Love to You》《On Bended Knee》、与玛丽亚·凯莉合唱的《One Sweet Day》，以及《Motownphilly》。
   - q: 12月的奥克兰是什么样子？
     a: 这时正值初夏，日落时间大约在晚上8:30，天气说变就变。12月也是旅游旺季，中央商务区、帕内尔和庞森比一带的酒店都很紧俏。
   - q: 在奥克兰看完演唱会，大家怎么回家？
@@ -35,7 +35,7 @@ faq:
 - 《Motownphilly》，节奏明快的出道单曲
 - 《It's So Hard to Say Goodbye to Yesterday》
 
-本页没有这几场演出的曲目单，以上只是组合的代表作，并不代表现场一定会唱。他们的观众大多是当年买过这些歌磁带的那一代人。台下的歌迷对每个声部都了然于心，唱到几首大热的抒情歌时，往往会跟着放声合唱。
+这些都是组合的代表作。他们的观众大多是当年买过这些歌磁带的那一代人。台下的歌迷对每个声部都了然于心，唱到几首大热的抒情歌时，往往会跟着放声合唱。
 
 ## 12月的奥克兰
 

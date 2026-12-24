@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-rock-n-roll-mexico-city-half-marathon
-srcHash: '8faa46b35a83'
+srcHash: '3f7d00dfb931'
 title: 'Medio Maratón Rock ''n'' Roll de Ciudad de México: fechas, inscripciones y recorrido (Ciudad de México)'
 description: El domingo 13 de diciembre de 2026, Paseo de la Reforma acoge el Medio Maratón Rock 'n' Roll de Ciudad de México. Habrá medio maratón y 10K, bandas en directo a lo largo del recorrido y un concierto al terminar la carrera.
 quickAnswer: El domingo 13 de diciembre de 2026, Paseo de la Reforma acoge el Medio Maratón Rock 'n' Roll de Ciudad de México (Rock 'n' Roll Mexico City Half Marathon). El programa incluye medio maratón y 10K, con bandas en directo a lo largo del recorrido y un concierto al final. La organizadora, la Rock 'n' Roll Running Series, es quien publica la información sobre inscripciones y el día de la carrera. Como el recorrido está a unos 2,240 metros de altitud, los corredores que vienen de fuera suelen llegar a la ciudad con unos días de antelación para aclimatarse.
@@ -26,7 +26,7 @@ Es la cita mexicana de un circuito famoso por llenar de música sus recorridos. 
 
 Reforma es un gran escenario para correr. El bulevar atraviesa la ciudad en diagonal desde el borde del centro histórico hasta el Bosque de Chapultepec, y sus glorietas sirven al corredor de referencias para ir contando el camino.
 
-La más conocida es la del Ángel de la Independencia, una victoria dorada en lo alto de una columna. A lo largo del paseo se suceden también la fuente de la Diana Cazadora y las esculturas del camellón central. Aunque la carrera transcurre por Reforma, los puntos exactos de salida, meta y retorno figuran en el mapa del recorrido de la organización, y esta guía no pretende adivinarlos.
+La más conocida es la del Ángel de la Independencia, una victoria dorada en lo alto de una columna. A lo largo del paseo se suceden también la fuente de la Diana Cazadora y las esculturas del camellón central. Aunque la carrera transcurre por Reforma, los puntos exactos de salida, meta y retorno figuran en el mapa del recorrido de la organización.
 
 Para los capitalinos, ver el bulevar sin coches no es ninguna novedad. Los domingos normales se cierra para el programa ciclista Muévete en Bici, de modo que una carrera en domingo encaja con una costumbre semanal.
 
@@ -64,7 +64,7 @@ Algunas costumbres prácticas que funcionan en la ciudad:
 - **Idioma:** chapurrear unas palabras en español ayuda mucho. *Medio maratón* es la distancia larga, y los carteles de *hidratación* indican los avituallamientos de agua.
 - **Guardarropa y cajones de salida:** siguen el sistema habitual del circuito, y la información que publica la organización durante la semana de la carrera explica su funcionamiento en esta prueba.
 
-Esta guía no recoge precios de inscripción, horarios de salida ni datos sobre la entrega de dorsales. La Rock 'n' Roll Running Series gestiona las inscripciones y la información oficial de la carrera.
+La Rock 'n' Roll Running Series gestiona las inscripciones y la información oficial de la carrera.
 
 ## El concierto y el resto del día
 

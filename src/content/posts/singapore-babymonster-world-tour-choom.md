@@ -23,7 +23,7 @@ faq:
   - q: Which MRT station is closest to Singapore Indoor Stadium?
     a: Stadium MRT on the Circle Line (CC6) is the closest, a few minutes' walk away. Kallang MRT on the East-West Line (EW10) and Mountbatten MRT (CC7) are walkable alternatives, and many fans use them after the show to avoid the crowd at Stadium station.
   - q: Where were tickets and seat maps published?
-    a: The promoter's official channels and the stadium's event listings carry the ticketing links, seating categories and seat maps. This guide does not list prices.
+    a: The promoter's official channels and the stadium's event listings carry the ticketing links, seating categories and seat maps.
   - q: What is the weather like in Singapore in late November?
     a: It is the northeast monsoon season, so heavy afternoon and evening showers are common. Fans queuing outside for merchandise usually carry an umbrella or poncho, and Kallang Wave Mall next door gives cover.
   - q: Where can I eat near the venue?
@@ -62,7 +62,7 @@ BABYMONSTER is a YG Entertainment girl group with seven members:
 
 Their full debut came in late 2023, and the fandom goes by MONSTIEZ.
 
-*Choom* (춤) is simply the Korean word for "dance", which tells you what the tour is built around. This guide lists no supporting acts for the Singapore shows. It also leaves out the setlist and stage timings.
+*Choom* (춤) is simply the Korean word for "dance", which tells you what the tour is built around.
 
 ## Where dates and tickets live
 

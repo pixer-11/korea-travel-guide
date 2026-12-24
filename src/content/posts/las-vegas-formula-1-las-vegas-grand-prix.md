@@ -72,7 +72,7 @@ The desert in late November can surprise people who packed for Vegas heat. Clear
 
 ## Tickets and where people watch from
 
-General admission, grandstands and hospitality are all sold. The organiser publishes the dates, ticket categories and seating maps on its official site, and that's also where ticket prices are posted. This guide prints none.
+General admission, grandstands and hospitality are all sold. The organiser publishes the dates, ticket categories and seating maps on its official site, and that's also where ticket prices are posted.
 
 In recent editions, seating has been grouped into zones around the lap. The pit building has its own grandstand and hospitality levels. The Sphere zone sits on the twisty northern part, and a cluster of grandstands and clubs runs along the Strip near the Bellagio and Caesars Palace.
 

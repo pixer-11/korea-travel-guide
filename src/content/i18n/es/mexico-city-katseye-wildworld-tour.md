@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-katseye-wildworld-tour
-srcHash: '6f46e9a31805'
+srcHash: '7a77d094d8c2'
 title: 'KATSEYE Wildworld Tour en la Ciudad de México: fechas, boletos y recinto'
 description: El Palacio de los Deportes acoge el cierre del Wildworld Tour de KATSEYE en la Ciudad de México, con dos conciertos el 27 y el 28 de noviembre de 2026.
 quickAnswer: El Palacio de los Deportes acoge el cierre del Wildworld Tour de KATSEYE en la Ciudad de México, con dos conciertos el 27 y el 28 de noviembre de 2026. El recinto se encuentra en Iztacalco, dentro de la Ciudad Deportiva Magdalena Mixhuca, y la forma más sencilla de llegar y de volver es la Línea 9 del Metro, por las estaciones Velódromo o Ciudad Deportiva.
@@ -30,7 +30,7 @@ Según lo anunciado, el Wildworld Tour de KATSEYE se despide aquí con dos conci
 
 KATSEYE es un grupo femenino de alcance global. Nació de *The Debut: Dream Academy*, el programa de audiciones que produjeron conjuntamente HYBE y Geffen Records. Sus seis integrantes proceden de Estados Unidos, Filipinas, Suiza y Corea del Sur, y esa diversidad se nota en un público que llena el recinto de carteles hechos a mano en varios idiomas.
 
-La mayoría de sus seguidores conoce al grupo por canciones como "Touch", "Gnarly" y "Gabriela", esta última con un atractivo evidente en una ciudad hispanohablante. Esta guía no aborda el repertorio de la gira ni los posibles teloneros, sino que se limita a lo que se sabe sobre las fechas y el recinto.
+La mayoría de sus seguidores conoce al grupo por canciones como "Touch", "Gnarly" y "Gabriela", esta última con un atractivo evidente en una ciudad hispanohablante.
 
 ## Fechas, boletos y ubicaciones
 
@@ -40,7 +40,7 @@ Los datos básicos caben en pocas líneas:
 - **Recinto:** Palacio de los Deportes, Ciudad Deportiva Magdalena Mixhuca, Iztacalco, Ciudad de México
 - **Etapa de la gira:** son las últimas fechas del Wildworld Tour
 
-OCESA, la mayor promotora de México, organiza los conciertos del Palacio. La venta de sus espectáculos en arenas suele hacerse por Ticketmaster México, y el recinto tiene además su propia *taquilla*. Como los precios de cada zona figuran en la página de venta, esta guía no los incluye.
+OCESA, la mayor promotora de México, organiza los conciertos del Palacio. La venta de sus espectáculos en arenas suele hacerse por Ticketmaster México, y el recinto tiene además su propia *taquilla*. Los precios de cada zona figuran en la página de venta.
 
 En la pista, la experiencia depende de lo cerca del escenario que uno consiga colocarse. En las *gradas*, gracias a la curvatura del techo, las filas superiores quedan más próximas al escenario que en la mayoría de las arenas de este tamaño.
 

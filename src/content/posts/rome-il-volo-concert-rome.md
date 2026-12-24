@@ -55,8 +55,6 @@ Il Volo is Piero Barone, Ignazio Boschetto and Gianluca Ginoble. They met as tee
 
 In 2015 they won the Sanremo Festival with "Grande amore", then finished third at Eurovision with the same song. Later projects included a tribute to the Three Tenors and an album of Ennio Morricone's film themes. A Rome crowd usually knows every word of the Italian standards and sings them back.
 
-This guide doesn't list the running order, support acts or door times for this date.
-
 ## Inside the Palazzo dello Sport
 
 This is a piece of architecture in its own right. Pier Luigi Nervi and Marcello Piacentini designed it for the 1960 Rome Olympics. The interior ceiling is a lattice of prefabricated concrete ribs, radiating from the centre like the underside of a giant shell.
@@ -104,4 +102,4 @@ Romans eat late, and a pre-concert meal often becomes an *aperitivo* instead. A 
 
 Il Volo's official website lists its tour dates and links to authorised ticket sellers. Italian arenas use named tickets more and more, so the name on a resale ticket sometimes has to match an ID. That is why fans in Italy generally stick to authorised channels rather than street resellers outside the venue.
 
-Prices, seat maps and the show's start time all come from the ticket sellers' listings, not from this page.
+The ticket sellers' listings include prices, seat maps and the show's start time.

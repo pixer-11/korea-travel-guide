@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-nobu-the-link-one-za-abeel
-srcHash: '0786ee5ae9af'
+srcHash: 'b55a5fbe9218'
 title: 'Nobu (The Link, One Za''abeel): guía de viaje de Dubái'
 description: Nobu en The Link, One Za'abeel, es la tercera y más reciente sede en Dubái de la célebre marca nipona-peruana, suspendida a 230 metros de altura dentro de la estructura en voladizo que, con su récord mundial, conecta las dos torres gemelas de One Za'abeel.
 quickAnswer: Nobu en The Link, One Za'abeel, es la tercera y más reciente sede en Dubái de la célebre marca nipona-peruana, suspendida a 230 metros de altura dentro de la estructura en voladizo que, con su récord mundial, conecta las dos torres gemelas de One Za'abeel. Abrió en enero de 2026 y ya se ha convertido en una de las mesas más difíciles de conseguir en la ciudad, gracias a sus vistas de suelo a techo sobre Downtown Dubai y el DIFC. Conviene reservar con mucha antelación, vestir de manera informal-elegante o más formal, e ir al atardecer para disfrutar de la mejor luz sobre el horizonte.
@@ -32,7 +32,7 @@ Entrar en el edificio no es como entrar en un restaurante a pie de calle. Existe
 
 ## La comida y la sala
 
-Al momento de escribir esta guía no había un menú fijo disponible, y las sedes de Nobu en Dubái suelen rotar sus platos estrella con propuestas de temporada, así que cualquier plato mencionado debe tomarse como ilustrativo y no como garantizado. Lo que sí puede esperarse, dada la identidad de la marca, es el lenguaje característico de la casa: técnica japonesa combinada con los cítricos y el picante peruanos.
+Los restaurantes de Nobu en Dubái suelen alternar sus platos estrella con propuestas de temporada, por lo que un plato concreto puede no estar siempre disponible. Lo que sí puede esperarse, dada la identidad de la marca, es el lenguaje característico de la casa: técnica japonesa combinada con los cítricos y el picante peruanos.
 
 - Platos de estilo insignia elaborados con miso, yuzu y preparaciones al estilo tiradito
 - Una oferta de sushi y robata junto a platos principales cocinados

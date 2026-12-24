@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-caex-build-co-2026
-srcHash: 'b22ce7a991f0'
+srcHash: 'c4a9d70103cf'
 title: 'CAEx Build & Co. 2026: fechas, entradas y recinto en Taskent'
 description: Las fechas anunciadas de CAEx Build & Co. 2026 eran del 19 al 21 de noviembre de 2026, en el centro de exposiciones CAEx Uzbekistan de Taskent (Tashkent).
 quickAnswer: Las fechas anunciadas de CAEx Build & Co. 2026 eran del 19 al 21 de noviembre de 2026, en el centro de exposiciones CAEx Uzbekistan de Taskent (Tashkent). Se presentaba como la 3.ª Exposición Internacional de Construcción y Edificación. En las ferias profesionales de este tipo, la mayoría de los visitantes recorre los pabellones en una sola jornada completa, mientras que los expositores suelen permanecer todos los días que dura el certamen.
@@ -28,7 +28,7 @@ En una feria de la construcción como esta, los pabellones se llenan de material
 
 La feria estaba programada de jueves a sábado. El 19 y el 20 de noviembre eran días laborables, y en certámenes de este tipo esas suelen ser las jornadas en que se cierra el negocio de verdad: equipos de compras, contratistas y distribuidores recorren los pasillos con sus listas en la mano.
 
-El sábado suele tener un ambiente más relajado. Muchos expositores aprovechan esa última jornada para ver el resto de la feria y dar seguimiento a las reuniones de los días anteriores antes de desmontar los estands. Esta guía no recoge los horarios diarios, la distribución de los pabellones ni la lista de expositores.
+El sábado suele tener un ambiente más relajado. Muchos expositores aprovechan esa última jornada para ver el resto de la feria y dar seguimiento a las reuniones de los días anteriores antes de desmontar los estands.
 
 ## Cómo llegar a CAEx Uzbekistan
 

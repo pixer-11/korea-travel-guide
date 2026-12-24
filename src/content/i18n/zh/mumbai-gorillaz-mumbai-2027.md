@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mumbai-gorillaz-mumbai-2027
-srcHash: '77afccc93a10'
+srcHash: '9255d488962b'
 title: 街头霸王（Gorillaz）孟买站2027：日期、门票与场地（孟买）
 description: 街头霸王（Gorillaz）孟买站2027仅演一场，演出日期为2027年1月27日，地点为孟买班德拉-库尔拉综合区（Bandra Kurla Complex，BKC）的Jio World Garden。
 quickAnswer: 街头霸王（Gorillaz）孟买站2027仅演一场，演出日期为2027年1月27日，地点为孟买班德拉-库尔拉综合区（BKC）的Jio World Garden。这是乐队首次印度巡演中的一站，巡演城市还有班加罗尔和古瓦哈提。门票与票价公布在该场演出的官方票务页面上，乐队自己的巡演信息则发布在gorillaz.com。
@@ -26,7 +26,7 @@ faq:
 
 孟买只有一场。街头霸王孟买站的演出日期为2027年1月27日（星期三），地点为BKC的Jio World Garden，这是乐队有史以来首次印度巡演中的一站。
 
-巡演城市还包括班加罗尔和古瓦哈提。对印度西部的许多乐迷而言，这是乐队离他们最近的一次演出。街头霸王的巡演日期发布在gorillaz.com，票价和座位分区则公布在该场演出的票务页面上。票价由售票方决定，因此本文不列具体数字。
+巡演城市还包括班加罗尔和古瓦哈提。对印度西部的许多乐迷而言，这是乐队离他们最近的一次演出。街头霸王的巡演日期发布在gorillaz.com，票价和座位分区则公布在该场演出的票务页面上。票价由售票方决定。
 
 曲目单由乐队自行安排，每轮巡演都不一样。以往的巡演通常会把几首代表性单曲与当时新专辑的作品穿插演出，这些单曲包括《Clint Eastwood》《Feel Good Inc.》《DARE》和《On Melancholy Hill》。
 

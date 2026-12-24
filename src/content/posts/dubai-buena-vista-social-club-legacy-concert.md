@@ -37,7 +37,7 @@ faq:
   - q: How do I get to Dubai Opera by metro?
     a: Take the Red Line to Burj Khalifa/Dubai Mall Station. Follow the link bridge into Dubai Mall, then walk past Burj Lake to the boulevard. It takes around 20 minutes. Taxis and Careem drop off directly at the Opera entrance.
   - q: What kind of music is it, and will they play 'Chan Chan'?
-    a: The concert is Cuban son and Afro-Cuban jazz, built on the repertoire of the 1997 Buena Vista Social Club album. The setlist is not published here. The album's best-known songs include 'Chan Chan', 'Dos Gardenias', 'El Cuarto de Tula' and 'Candela'.
+    a: The concert is Cuban son and Afro-Cuban jazz, built on the repertoire of the 1997 Buena Vista Social Club album. The album's best-known songs include 'Chan Chan', 'Dos Gardenias', 'El Cuarto de Tula' and 'Candela'.
   - q: What is there to do near Dubai Opera before the show?
     a: Dubai Mall, Souk Al Bahar's lakeside restaurants, Burj Park and the Burj Khalifa are all within walking distance. The Dubai Fountain show runs on Burj Lake in the evenings.
 aiGenerated: true
@@ -64,7 +64,7 @@ The original singers and players were mostly veterans of pre-revolution Havana:
 - Rubén González on piano
 - Eliades Ochoa on guitar, in his trademark cowboy hat
 
-Several of those founders have since died. The "Legacy" name reflects that: the project carries the repertoire forward rather than reuniting the 1996 sessions. The lineup for this Dubai date is not listed here. The best-known songs from the album include "Chan Chan", "El Cuarto de Tula", "Candela" and "Dos Gardenias".
+Several of those founders have since died. The "Legacy" name reflects that: the project carries the repertoire forward rather than reuniting the 1996 sessions. The best-known songs from the album include "Chan Chan", "El Cuarto de Tula", "Candela" and "Dos Gardenias".
 
 ## The building at the end of the boulevard
 

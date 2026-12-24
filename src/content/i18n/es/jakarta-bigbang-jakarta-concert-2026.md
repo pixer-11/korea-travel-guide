@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-bigbang-jakarta-concert-2026
-srcHash: 'cac92491ba8e'
+srcHash: '1123531dc935'
 title: 'Concierto de BIGBANG en Yakarta 2027: fechas, entradas y recinto (Yakarta)'
 description: Las fechas del concierto de BIGBANG en Yakarta 2027 son el 16 y el 17 de enero de 2027, en el Jakarta International Stadium de Tanjung Priok, en Yakarta Norte. El promotor local y su plataforma de venta asociada gestionan las entradas, los planos de asientos y las normas de acceso.
 quickAnswer: Las fechas del concierto de BIGBANG en Yakarta 2027 son el 16 y el 17 de enero de 2027, en el Jakarta International Stadium de Tanjung Priok, en Yakarta Norte. De las entradas, los planos de asientos y las normas de acceso se ocupan el promotor local y su plataforma de venta asociada. La mayoría de los fans llega al estadio en coche o en moto mediante aplicaciones de transporte. Como enero cae en plena temporada de lluvias de Yakarta, lo habitual es llevar un chubasquero.
@@ -24,7 +24,7 @@ El concierto ocupa dos noches, las del 16 y el 17 de enero de 2027. BIGBANG debu
 
 Los fans indonesios siguen al grupo desde hace casi dos décadas. Para buena parte del público, más que un concierto, esto es un reencuentro. Es habitual que gradas enteras coreen las letras en coreano, unos de oído y otros palabra por palabra.
 
-El promotor local y su plataforma de venta asociada publican la información sobre entradas, planos de asientos y normas de acceso. Allí aparecen también el repertorio y los horarios, motivo por el que esta guía no los incluye.
+El promotor local y su plataforma de venta asociada publican la información sobre entradas, planos de asientos y normas de acceso. Allí aparecen también el repertorio y los horarios.
 
 ## El Jakarta International Stadium por dentro
 

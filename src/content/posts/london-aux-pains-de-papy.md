@@ -42,18 +42,18 @@ place:
 tags:
   - "london"
   - "bakery"
-quickAnswer: "Aux pains de papy is a small, budget-friendly French bakery at 279 Gray's Inn Road in King's Cross, London, an easy walk south of King's Cross St Pancras station. It sells baked goods, sweets and sandwiches from a compact room with very few seats, so plan to take your order away. Hours aren't listed here, so check them before you go."
+quickAnswer: Aux pains de papy is a small, budget-friendly French bakery at 279 Gray's Inn Road in King's Cross, London, an easy walk south of King's Cross St Pancras station. It sells baked goods, sweets and sandwiches from a compact room with very few seats, so plan to take your order away. Check opening hours before you go.
 faq:
-  - q: "How do I get to Aux pains de papy?"
-    a: "Take the Tube to King's Cross St Pancras (Victoria, Northern, Piccadilly, Circle, Hammersmith & City or Metropolitan lines). Then walk about 5–10 minutes south down Gray's Inn Road to number 279, postcode WC1X 8QF."
-  - q: "Can I sit down and eat there?"
-    a: "Only a few people can. It's a small nook with very limited seating, so plan to take away. Granary Square, the Regent's Canal steps and St George's Gardens are all within walking distance."
-  - q: "When is the best time to visit?"
-    a: "There's no crowd forecast for this bakery. As at most bakeries, the counter is usually fullest earlier in the day, and popular items can run out later. Opening hours aren't listed here, so check them before you go."
-  - q: "How long should I plan for?"
-    a: "Allow 10–15 minutes to order and leave, or about half an hour if you get a seat."
-  - q: "What's nearby?"
-    a: "The British Library, St Pancras International, Coal Drops Yard, Granary Square on the Regent's Canal, the Foundling Museum and Lamb's Conduit Street are all a short walk away."
+  - q: How do I get to Aux pains de papy?
+    a: Take the Tube to King's Cross St Pancras (Victoria, Northern, Piccadilly, Circle, Hammersmith & City or Metropolitan lines). Then walk about 5–10 minutes south down Gray's Inn Road to number 279, postcode WC1X 8QF.
+  - q: Can I sit down and eat there?
+    a: Only a few people can. It's a small nook with very limited seating, so plan to take away. Granary Square, the Regent's Canal steps and St George's Gardens are all within walking distance.
+  - q: When is the best time to visit?
+    a: As at most bakeries, the counter is usually fullest earlier in the day, and popular items can run out later. Check opening hours before you go.
+  - q: How long should I plan for?
+    a: Allow 10–15 minutes to order and leave, or about half an hour if you get a seat.
+  - q: What's nearby?
+    a: The British Library, St Pancras International, Coal Drops Yard, Granary Square on the Regent's Canal, the Foundling Museum and Lamb's Conduit Street are all a short walk away.
 aiGenerated: true
 draft: false
 ---

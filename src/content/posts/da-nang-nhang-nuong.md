@@ -74,4 +74,4 @@ Go in the evening, when the grills are lit and the yard fills up. Expect it to b
 
 Order a mix of seafood and meat to share, and keep the grill moving yourself. The cooking is up to your table.
 
-Opening hours are not published consistently, so check the latest details on a map app before you go.
+Check the latest opening hours on a map app before you go.

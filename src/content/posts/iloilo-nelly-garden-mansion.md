@@ -105,7 +105,7 @@ Nelly Garden is still owned by the Lopez family, and that shapes the etiquette. 
 - **Arrange ahead.** Confirm through the mansion's current contact channels before you go. Turning up unannounced can mean waiting or being turned away, even on a weekday.
 - **Ask about photos first.** Rules can vary from room to room. The guide will tell you.
 - **Dress modestly.** It's a private residence in a conservative, church-centred district, so skip beachwear.
-- **Carry pesos in cash.** Ask about current tour fees when you book. We don't list them here because they can change.
+- **Carry pesos in cash.** Ask about current tour fees when you book. Tour fees can change.
 - **Use Hiligaygon courtesies if you can.** Ilonggo is famously soft-spoken, and a "salamat" (thank you) to your guide goes a long way.
 
 Follow the guide's lead and stay with the group. Treat the rooms the way you'd treat a friend's grandparents' house. That's the right tone.

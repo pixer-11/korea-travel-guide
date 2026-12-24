@@ -25,7 +25,7 @@ heroImage:
 tags:
   - singapore
   - event
-quickAnswer: Eric Moo Our Journey Through 40 Years Concert in Singapore is on Sunday, January 3, 2027, at 8pm, and the venue is the Resorts World Ballroom at Resorts World Convention Centre on Sentosa. The most direct route is HarbourFront MRT to VivoCity, then the Sentosa Express to Resorts World Station. Ticket prices and the seating plan are held by the concert's promoter, so no figure appears here.
+quickAnswer: Eric Moo Our Journey Through 40 Years Concert in Singapore is on Sunday, January 3, 2027, at 8pm, and the venue is the Resorts World Ballroom at Resorts World Convention Centre on Sentosa. The most direct route is HarbourFront MRT to VivoCity, then the Sentosa Express to Resorts World Station. Ticket prices and the seating plan are available from the concert's promoter.
 faq:
   - q: When and where is the Eric Moo 40 Years concert in Singapore?
     a: The date is Sunday, January 3, 2027, with the show starting at 8pm. The venue is the Resorts World Ballroom inside Resorts World Convention Centre, Resorts World Sentosa.
@@ -57,7 +57,7 @@ Eric Moo is a Malaysian-born singer-songwriter. He became one of the defining Ma
 
 His best-known songs are slow, aching and built for a big chorus. "太傻" (Tai Sha) is the one most people in the room will mouth along to. "思念谁" is another that tends to pull the audience into song.
 
-The title, Our Journey Through 40 Years, tells you the shape of the night: a career retrospective rather than a launch for new material. No setlist is published, and none is promised here. Long-time fans should still expect the hits that made his name.
+The title, Our Journey Through 40 Years, tells you the shape of the night: a career retrospective rather than a launch for new material. Long-time fans can expect the hits that made his name.
 
 ## Inside the Resorts World Ballroom
 

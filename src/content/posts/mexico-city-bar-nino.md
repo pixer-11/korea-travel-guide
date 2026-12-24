@@ -67,4 +67,4 @@ How the evening works:
 - **Tip on the bill.** Around 10 to 15 percent is customary in Mexico. When paying by card, the server may ask how much propina to add before running the terminal.
 - **Taste down the heat scale.** If you're ordering more than one, have the milder seasonal flavour first. The nine-chili margarita lingers and will flatten whatever comes after it.
 
-Prices aren't published here. Check the menu at the bar or online before ordering.
+Check the menu at the bar or online before ordering.

@@ -33,7 +33,7 @@ faq:
   - q: Where is the venue?
     a: No specific venue address was named for this edition. Given the National Innovation Center's role as co-organiser, an NIC-linked facility in the Hanoi area was the likely host site.
   - q: How much are tickets?
-    a: Prices for this edition were not published. GITEX events typically offer visitor, conference and exhibitor pass tiers, and registration was handled through the official GITEX Vietnam site rather than third-party sellers.
+    a: The official GITEX Vietnam site was the point of contact for pricing enquiries. GITEX events typically offer visitor, conference and exhibitor pass tiers, and registration was handled through the official GITEX Vietnam site rather than third-party sellers.
   - q: Is this open to the general public?
     a: It was structured as a business and technology conference and exhibition rather than a public festival, with a registration process rather than walk-up entry.
   - q: How do I get from the airport to central Hanoi?
@@ -63,7 +63,7 @@ Geography makes a real difference here. Hanoi's older central districts, around 
 
 ## Tickets and registration
 
-As a business and technology exhibition rather than a public festival, GITEX events generally use a registration model: visitor passes, conference passes and exhibitor packages priced differently, often with early-bird rates. Exact pricing and pass tiers for this Hanoi edition were not published alongside the dates.
+As a business and technology exhibition rather than a public festival, GITEX events generally use a registration model: visitor passes, conference passes and exhibitor packages priced differently, often with early-bird rates.
 
 - Registration was through the official GITEX Vietnam website, not third-party resellers
 - Separate tiers usually apply to exhibition-floor access and to conference or keynote access

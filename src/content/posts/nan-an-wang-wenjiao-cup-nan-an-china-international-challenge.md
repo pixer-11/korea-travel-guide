@@ -33,7 +33,7 @@ faq:
   - q: How do I get to Nan'an?
     a: Most visitors fly into Quanzhou Jinjiang International Airport or Xiamen Gaoqi International Airport. Others take high-speed rail to Quanzhou or Xiamen. From there, taxis and DiDi ride-hailing reach Nan'an.
   - q: Where is the venue and how do tickets work?
-    a: Venue and entry arrangements sat with the host organiser in Nan'an, and the tournament formed part of the BWF calendar. No specific hall or ticket seller is named here.
+    a: Venue and entry arrangements sat with the host organiser in Nan'an, and the tournament formed part of the BWF calendar.
   - q: What else is there to do nearby?
     a: In Nan'an there is the Zheng Chenggong (Koxinga) memorial in Shijing and the stone markets of Shuitou. Nearby Quanzhou, a UNESCO World Heritage city, has Kaiyuan Temple, West Street and Qingyuan Mountain.
 aiGenerated: true

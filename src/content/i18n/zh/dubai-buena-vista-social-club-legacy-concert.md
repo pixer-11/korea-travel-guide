@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-buena-vista-social-club-legacy-concert
-srcHash: 'ab304f6e0677'
+srcHash: '1e277e1b1127'
 title: 乐满哈瓦那传承音乐会迪拜站：日期、门票与场馆
 description: 乐满哈瓦那传承音乐会（Buena Vista Social Club Legacy）迪拜站只演一场，日期为2027年1月24日，场馆是位于迪拜市中心的迪拜歌剧院（Dubai Opera）。
 quickAnswer: 乐满哈瓦那传承音乐会（Buena Vista Social Club Legacy）迪拜站只演一场，日期为2027年1月24日，场馆是位于迪拜市中心的迪拜歌剧院（Dubai Opera）。2027年演出的门票与活动信息都发布在场馆官网 dubaiopera.com 上。大多数观众会打车前往，或者乘地铁红线到哈利法塔/迪拜购物中心站（Burj Khalifa/Dubai Mall Station），再沿大道步行过去。
@@ -13,7 +13,7 @@ faq:
   - q: 乘地铁怎么去迪拜歌剧院？
     a: 乘红线到哈利法塔/迪拜购物中心站，经连廊进入迪拜购物中心，再经过哈利法湖走到大道上，全程约20分钟。出租车和 Careem 可以直接送到歌剧院入口。
   - q: 演出是什么类型的音乐？会唱《Chan Chan》吗？
-    a: 这是一场古巴颂乐与非洲古巴爵士音乐会，曲目以1997年专辑《乐满哈瓦那》为基础。本文未公布具体曲目单。专辑中最为人熟知的歌曲包括《Chan Chan》《Dos Gardenias》《El Cuarto de Tula》和《Candela》。
+    a: 这是一场古巴颂乐与非洲古巴爵士音乐会，曲目以1997年专辑《乐满哈瓦那》为基础。专辑中最为人熟知的歌曲包括《Chan Chan》《Dos Gardenias》《El Cuarto de Tula》和《Candela》。
   - q: 开演前在迪拜歌剧院附近可以做些什么？
     a: 迪拜购物中心、巴哈尔集市的湖畔餐厅、哈利法公园和哈利法塔都在步行范围内。每到傍晚，哈利法湖上还有迪拜音乐喷泉表演。
 ---
@@ -38,7 +38,7 @@ faq:
 - 钢琴手鲁本·冈萨雷斯（Rubén González）
 - 吉他手埃利亚德斯·奥乔亚（Eliades Ochoa），招牌是一顶牛仔帽
 
-其中好几位创始成员已相继离世。“传承”二字正由此而来：这个项目并非让1996年那批录音阵容重聚，而是把这些曲目继续演奏下去。本文未列出迪拜站的演出阵容。专辑中最为人熟知的歌曲有《Chan Chan》《El Cuarto de Tula》《Candela》和《Dos Gardenias》。
+其中好几位创始成员已相继离世。“传承”二字正由此而来：这个项目并非让1996年那批录音阵容重聚，而是把这些曲目继续演奏下去。专辑中最为人熟知的歌曲有《Chan Chan》《El Cuarto de Tula》《Candela》和《Dos Gardenias》。
 
 ## 大道尽头的那座建筑
 

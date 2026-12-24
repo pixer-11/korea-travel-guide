@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-jackson-wang-magicman-2-world-tour-guangzhou
-srcHash: '2b3d4507f1ea'
+srcHash: '04e8b5531452'
 title: 'Jackson Wang MAGICMAN 2 World Tour - Guangzhou: fechas, entradas y recinto (Guangzhou)'
 description: La etapa de Guangzhou del Jackson Wang MAGICMAN 2 World Tour consta de dos fechas, el 26 y el 27 de diciembre de 2026, ambas en el Pabellón 1 del Gimnasio de Guangzhou, en el distrito de Baiyun.
 quickAnswer: La etapa de Guangzhou del Jackson Wang MAGICMAN 2 World Tour consta de dos fechas, el 26 y el 27 de diciembre de 2026, ambas en el Pabellón 1 del Gimnasio de Guangzhou (Guangzhou Gymnasium Hall 1), en el distrito de Baiyun. El recinto se alza en la avenida Baiyun Sur, al pie del monte Baiyun, y lo habitual es llegar en la línea 2 del metro. En la China continental, las entradas para conciertos suelen venderse con registro nominativo, de modo que los aficionados extranjeros acceden con su pasaporte.
@@ -28,7 +28,7 @@ Conviene conocer el lugar antes de imaginar la velada. El gimnasio lo forman tre
 
 Nacido en Hong Kong, Jackson Wang es cantante, rapero y productor. Saltó a la fama como integrante del grupo de K-pop GOT7. Antes de dedicarse a la música compitió en esgrima representando a Hong Kong, y el público todavía percibe esa presencia física de deportista en su manera de moverse sobre el escenario.
 
-Desde que emprendió su carrera en solitario ha trabajado sobre todo a través de su propio sello, Team Wang. Alterna el inglés, el mandarín, el cantonés y el coreano, algo nada menor en Guangzhou: la ciudad es de habla cantonesa, y en Cantón unas cuantas frases en el idioma local suelen recibirse con entusiasmo. El nombre MAGICMAN retoma el título de su álbum de 2022, *MAGIC MAN*. Esta guía no aborda el repertorio ni el orden de las canciones, y no figura ningún telonero.
+Desde que emprendió su carrera en solitario ha trabajado sobre todo a través de su propio sello, Team Wang. Alterna el inglés, el mandarín, el cantonés y el coreano, algo nada menor en Guangzhou: la ciudad es de habla cantonesa, y en Cantón unas cuantas frases en el idioma local suelen recibirse con entusiasmo. El nombre MAGICMAN retoma el título de su álbum de 2022, *MAGIC MAN*.
 
 ## La avenida Baiyun en noche de concierto
 
@@ -55,7 +55,7 @@ Muchos llegan con una bolsa de regalos hecha por los propios seguidores o con un
 
 Las fechas, el recinto y los enlaces oficiales de venta proceden del organizador de la gira y de sus vendedores autorizados. En la China continental, los conciertos de esta envergadura suelen venderse a través de grandes aplicaciones de venta de entradas como Damai, que gestionan el registro nominativo. Los compradores extranjeros normalmente necesitan un número de pasaporte para completar la compra.
 
-Esta guía no recoge precios. Los planos de asientos y las categorías de precio aparecen en la página de venta autorizada de cada noche. Los revendedores no oficiales, ajenos a esos canales, son la principal vía por la que los aficionados pierden dinero en los conciertos de la China continental.
+Los planos de asientos y las categorías de precio aparecen en la página de venta autorizada de cada noche. Los revendedores no oficiales, ajenos a esos canales, son la principal vía por la que los aficionados pierden dinero en los conciertos de la China continental.
 
 ## El monte Baiyun, a la mañana siguiente
 

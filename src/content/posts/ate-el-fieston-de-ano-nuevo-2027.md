@@ -27,7 +27,7 @@ faq:
   - q: When and where is El Fiestón de Año Nuevo 2027?
     a: It takes place on December 31, 2026, at the Estadio Monumental in Ate, on the eastern side of Lima, Peru. The stadium sits off Avenida Javier Prado Este, near the border with La Molina.
   - q: Who is performing, and where are tickets sold?
-    a: This guide does not list performers or prices. The organiser publishes the line-up, door times and ticket links on its official channels.
+    a: The organiser publishes the line-up, door times and ticket links on its official channels.
   - q: How do people get to the Estadio Monumental?
     a: Most come by Uber, Cabify, InDrive or a licensed taxi, usually along Avenida Javier Prado Este. From Miraflores the drive crosses much of the city, and traffic around the stadium approaches tends to build as doors open.
   - q: How do concertgoers get home after midnight?
@@ -51,7 +51,7 @@ That scale shapes the whole night. The sound bounces off the upper rings, the co
 
 The core facts are short. This is a New Year's Eve concert and celebration, it runs on December 31, 2026, and it is held at the Estadio Monumental in Ate.
 
-This guide does not name performers, set times or prices. The organiser publishes the line-up, door times and ticket links on its official channels. That is where the answer lives, not in a blog's guess.
+The organiser publishes the line-up, door times and ticket links on its official channels.
 
 Still, a few things are safe to assume. It is a large-format stadium show, timed so the midnight countdown is the main event. It takes place in Lima's summer, when the city's grey winter skies have usually given way to warm, dry evenings.
 

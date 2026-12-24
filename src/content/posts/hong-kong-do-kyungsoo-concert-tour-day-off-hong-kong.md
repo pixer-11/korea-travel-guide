@@ -50,7 +50,7 @@ draft: false
 
 The Hong Kong stop of D.O.'s *Day Off* tour has a single date: January 16, 2027. Do Kyungsoo debuted with EXO in 2012 as one of the group's main vocalists. Since then he has also built a screen career in Korean film and drama.
 
-*Day Off* is his solo tour, separate from EXO's group concerts. For the Hong Kong date, the organiser is Sunny Side Up Entertainment. The setlist and running order are not covered here. Tickets and event information sit on the AsiaWorld-Expo event page at asiaworld-expo.com.
+*Day Off* is his solo tour, separate from EXO's group concerts. For the Hong Kong date, the organiser is Sunny Side Up Entertainment. Tickets and event information sit on the AsiaWorld-Expo event page at asiaworld-expo.com.
 
 ## Hall 10 at AsiaWorld-Expo
 

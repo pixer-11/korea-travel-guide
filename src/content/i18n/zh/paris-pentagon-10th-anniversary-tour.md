@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paris-pentagon-10th-anniversary-tour
-srcHash: 'e0bd1017b1cd'
+srcHash: '85b1457e27b5'
 title: Pentagon出道十周年巡演巴黎站：日期、门票与场馆
 description: Pentagon十周年巡演巴黎站的日期为2026年11月6日，场地是位于巴黎19区拉维莱特公园（Parc de la Villette）内的站席音乐厅Le Trabendo。
 quickAnswer: Pentagon十周年巡演巴黎站的日期为2026年11月6日，场地是巴黎19区拉维莱特公园（Parc de la Villette）内的站席音乐厅Le Trabendo。门票和入场时间均由巡演主办方负责。离场馆最近的地铁站是5号线的庞坦门站（Porte de Pantin）。
@@ -22,7 +22,7 @@ faq:
 
 本场日程为2026年11月6日，当天是星期五。Pentagon于2016年10月在Cube娱乐旗下出道，巴黎这一场恰好落在组合出道十周年的节点上。从《Gorilla》到2018年发行、后来成为他们最知名作品的单曲《Shine》，粉丝团Universe一路相随。
 
-Le Trabendo只能容纳几百人，在K-pop巡演的站点里算是小场馆。正因如此，站在场内任何位置，离舞台都不远。这一场的歌单、嘉宾和演出时长均未公布，本文也不作任何猜测。
+Le Trabendo只能容纳几百人，在K-pop巡演的站点里算是小场馆。正因如此，站在场内任何位置，离舞台都不远。
 
 ## 拉维莱特公园里的Le Trabendo
 
@@ -51,4 +51,4 @@ Le Trabendo只能容纳几百人，在K-pop巡演的站点里算是小场馆。�
 
 拉维莱特公园免费开放，夜间也有灯光照明。建筑师伯纳德·屈米（Bernard Tschumi）设计的一座座红色钢构"疯狂屋"（folies），是前往Le Trabendo途中最好认的地标。乌尔克运河（Canal de l'Ourcq）从公园中穿过，河岸边有酒吧和快餐店，离场馆入口只有几分钟路程。
 
-从巴黎以外赶来的粉丝，大多住在巴黎东站（Gare de l'Est）或巴黎北站（Gare du Nord）附近，从那里乘5号线即可直达庞坦门站，无需换乘。这一场的票务和入场信息由巡演主办方掌握。票价以官方售票页面为准，本文不提供票价信息。
+从巴黎以外赶来的粉丝，大多住在巴黎东站（Gare de l'Est）或巴黎北站（Gare du Nord）附近，从那里乘5号线即可直达庞坦门站，无需换乘。这一场的票务和入场信息由巡演主办方掌握。

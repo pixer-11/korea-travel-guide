@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-mabou
-srcHash: '527bfe6cb2d8'
+srcHash: '730aa208d147'
 title: 'Mabou: guía de viaje de Estambul'
 description: Mabou es un restaurante de menú degustación con solo cinco mesas en Beyoğlu, Estambul. Su chef, de origen alemán, cocina productos turcos con técnica francesa.
 quickAnswer: Mabou es un restaurante de menú degustación con solo cinco mesas en Beyoğlu, Estambul. Su chef, de origen alemán, cocina productos turcos con técnica francesa. Con tan pocas plazas cuesta mucho conseguir mesa, así que conviene reservar con bastante antelación y, al hacerlo, confirmar el horario vigente y la dirección exacta.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra Mabou en Estambul?
     a: Mabou está en Beyoğlu, el barrio que rodea la avenida İstiklal y la torre de Gálata. Las paradas de metro más cercanas son Şişhane y Taksim, ambas de la línea M2. Como las callejuelas de la zona pueden ser difíciles de encontrar, confirme la dirección exacta al hacer la reserva.
   - q: ¿Hace falta reservar en Mabou?
-    a: En la práctica, sí. El restaurante solo tiene cinco mesas y sirve un único menú degustación, por lo que es poco probable encontrar sitio sin reserva. Reserve con la mayor antelación posible y confirme directamente los días y el horario de servicio vigentes, ya que esta guía no los recoge.
+    a: En la práctica, sí. El restaurante solo tiene cinco mesas y sirve un único menú degustación, por lo que es poco probable encontrar sitio sin reserva. Reserve con la mayor antelación posible y confirme directamente los días y el horario de servicio vigentes.
   - q: ¿Qué tipo de cocina ofrece Mabou?
     a: Ofrece un menú degustación a cargo de un chef alemán que cocina productos turcos con técnica francesa. Es la cocina quien fija los pases y no se pide a la carta, así que comunique sus alergias o necesidades alimentarias al reservar.
   - q: ¿Cuánto tiempo hay que reservar para la cena?
@@ -26,7 +26,7 @@ Mabou se encuentra en Beyoğlu, el barrio de colinas que se alza sobre el Cuerno
 
 Con un menú degustación, las decisiones dejan de ser cosa suya. No hay platos que escoger. Basta con sentarse y dejar que la cocina vaya enviando una secuencia de pases pensada de principio a fin. En un local de cinco mesas, el chef cocina para una sala lo bastante pequeña como para seguir cada plato de cerca.
 
-Esta guía no detalla los platos. El menú no se publica aquí y, por lo general, los menús degustación cambian según lo que ofrezca el mercado cada semana. Lo que no varía es el formato: varios pases pequeños en un orden fijo, servidos a un ritmo que ocupa toda una velada y no una comida rápida.
+Por lo general, los menús degustación cambian según lo que ofrezca el mercado cada semana. Lo que no varía es el formato: varios pases pequeños en un orden fijo, servidos a un ritmo que ocupa toda una velada y no una comida rápida.
 
 ## Producto turco, gramática francesa
 
@@ -40,7 +40,7 @@ Lo difícil es reservar, así que conviene resolverlo antes que cualquier otro p
 
 - **Reserve en cuanto sus fechas se lo permitan.** Con solo cinco mesas, basta una buena reseña para que se llenen semanas enteras.
 - **Comunique sus necesidades alimentarias al reservar, no una vez sentado.** Al tratarse de un menú cerrado, la cocina debe preparar las alternativas con antelación.
-- **Confirme la dirección y el horario directamente con el restaurante.** Mabou abrió hace poco. Datos como los días de servicio pueden cambiar, y esta guía no los recoge.
+- **Confirme la dirección y el horario directamente con el restaurante.** Mabou abrió hace poco. Los días de servicio pueden cambiar.
 - **Sea puntual.** En una sala pequeña que sirve un único menú, una mesa que llega tarde retrasa toda la secuencia de pases.
 - **Si cambian sus planes, cancele cuanto antes.** Así otra persona de la lista de espera podrá aprovechar la mesa; además, las cocinas pequeñas compran el producto en función de los cubiertos previstos.
 

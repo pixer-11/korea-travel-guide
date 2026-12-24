@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-marathon-merida-banorte
-srcHash: '6b0c81cc04aa'
+srcHash: 'd019854e43cb'
 title: 'Marathon Mérida Banorte: fechas, inscripción y sede (Mérida)'
 description: El Marathon Mérida Banorte 2027 es el domingo 10 de enero de 2027 en Mérida, Yucatán. La salida y la meta están en el Monumento a la Patria, sobre el Paseo de Montejo.
 quickAnswer: El Marathon Mérida Banorte 2027 es el domingo 10 de enero de 2027 en Mérida, Yucatán. Tanto la salida como la meta están en el Monumento a la Patria, sobre el Paseo de Montejo. La carrera forma parte de los festejos por el 485 aniversario de la ciudad. Los corredores se inscriben por los canales oficiales del organizador; el público no necesita entrada para verla desde el bulevar.
@@ -32,7 +32,7 @@ Esta edición va ligada al 485 aniversario de Mérida. Los españoles fundaron l
 
 ## Inscripción, números y cómo llegar a la salida
 
-En un maratón no hay taquilla. Para el corredor, la «entrada» es la inscripción. En su sitio oficial, el organizador publica las condiciones de participación, las categorías y el reglamento del día de la carrera, así como la información para recoger el número. Aquí no figura ningún precio, porque cualquier cifra sería una suposición.
+En un maratón no hay taquilla. Para el corredor, la «entrada» es la inscripción. En su sitio oficial, el organizador publica las condiciones de participación, las categorías y el reglamento del día de la carrera, así como la información para recoger el número.
 
 Los espectadores no necesitan nada. Como el recorrido transcurre por calles públicas, verlo no cuesta nada. La mayoría de los visitantes se aloja en el Centro Histórico o en el propio Paseo de Montejo, a poca distancia a pie de la salida. La mañana de la carrera, los cortes de tráfico en torno al bulevar hacen que caminar resulte más cómodo que ir en coche.
 

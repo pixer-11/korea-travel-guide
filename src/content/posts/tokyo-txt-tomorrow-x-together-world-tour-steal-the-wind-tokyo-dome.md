@@ -53,7 +53,7 @@ Tokyo Dome is a stadium with a soft white roof. Locals call it the Big Egg, and 
 
 The Tokyo dates on Tomorrow X Together's Steal the Wind world tour are January 7 and 8, 2027, and Tokyo Dome is the venue for both nights. Soobin, Yeonjun, Beomgyu, Taehyun and Hueningkai debuted under Big Hit in 2019. Playing this dome puts the group in the small club of K-pop acts that can fill Japan's best-known concert hall twice.
 
-The organiser publishes the setlist decisions, start times and ticket links. They are not reproduced here.
+The organiser publishes the setlist decisions, start times and ticket links.
 
 ## How Japanese tickets work for TXT
 

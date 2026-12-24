@@ -68,6 +68,6 @@ What locals and regular fans usually do:
 
 ## Programme, tickets and where to stay
 
-The organiser publishes the programme, route, entry details and any spectator information on its official site, wintermarathon.it. Prices are not given here. Any costs for entries or hospitality are listed there.
+The organiser publishes the programme, route, entry details and any spectator information on its official site, wintermarathon.it. Any costs for entries or hospitality are listed there.
 
 The rally falls during peak ski season, so Madonna di Campiglio's hotels also fill with skiers. Visitors who find the resort full usually stay down the valley in Pinzolo, linked by ski lifts and road, or over the pass in Folgarida and Marilleva in Val di Sole. Plenty of fans combine the event with a few days on the Skiarea Campiglio Dolomiti di Brenta pistes. That way, cars fill the evenings and skiing fills the daylight hours.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hong-kong-do-kyungsoo-concert-tour-day-off-hong-kong
-srcHash: 'e1a8e8c45a3f'
+srcHash: '1b41a986ee82'
 title: 都暻秀“Day Off”巡回演唱会香港站：日期、门票与场馆（香港）
 description: 都暻秀“Day Off”巡回演唱会香港站是EXO成员D.O.的个人演唱会，日期为2027年1月16日，场地位于大屿山香港国际机场旁的亚洲国际博览馆（AsiaWorld-Expo）10号馆。
 quickAnswer: 都暻秀“Day Off”巡回演唱会香港站是EXO成员D.O.的个人演唱会，日期为2027年1月16日，场地位于大屿山香港国际机场旁的亚洲国际博览馆（AsiaWorld-Expo）10号馆。本场门票及活动详情可在asiaworld-expo.com的活动页面查阅。主办方为Sunny Side Up Entertainment。机场快线的终点站就是博览馆站，紧挨各个展馆。
@@ -22,7 +22,7 @@ faq:
 
 D.O.“*Day Off*”巡演的香港站只有一场，日期为2027年1月16日。都暻秀于2012年随EXO出道，是团内的主唱之一。此后，他也在韩国电影和电视剧领域闯出了一片天地。
 
-“*Day Off*”是他的个人巡演，与EXO的团体演唱会互不相干。香港场的主办方为Sunny Side Up Entertainment。本文不涉及歌单和演出流程。门票与活动信息可在亚洲国际博览馆官网asiaworld-expo.com的活动页面查阅。
+“*Day Off*”是他的个人巡演，与EXO的团体演唱会互不相干。香港场的主办方为Sunny Side Up Entertainment。门票与活动信息可在亚洲国际博览馆官网asiaworld-expo.com的活动页面查阅。
 
 ## 亚洲国际博览馆10号馆
 

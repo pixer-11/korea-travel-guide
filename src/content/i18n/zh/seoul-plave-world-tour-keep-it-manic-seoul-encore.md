@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seoul-plave-world-tour-keep-it-manic-seoul-encore
-srcHash: 'e3ffa04cb307'
+srcHash: '3198d880bcd3'
 title: PLAVE世界巡演《KEEP IT MANIC》首尔安可场：日期、门票与场馆（首尔）
 description: PLAVE世界巡演《KEEP IT MANIC》首尔安可场的日程为2027年1月22日至24日，三晚均在首尔九老区的高尺天空巨蛋（Gocheok Sky Dome）举行。
 quickAnswer: PLAVE世界巡演《KEEP IT MANIC》首尔安可场的日程为2027年1月22日至24日，三晚均在首尔九老区的高尺天空巨蛋（Gocheok Sky Dome）举行。门票和场次信息发布在world.nol.com上，巡演由VLAST主办。从首尔地铁1号线九一站（Guil Station）步行不远即可到达巨蛋。
@@ -22,7 +22,7 @@ faq:
 
 首尔安可场是PLAVE这轮巡演的最后一站。《KEEP IT MANIC》是这支虚拟K-pop组合的首次世界巡演，安可场日程为2027年1月22日至24日，三晚均在高尺天空巨蛋（Gocheok Sky Dome）举行，由组合所属经纪公司VLAST主办。
 
-售票信息和演出场次发布在NOL票务平台的国际站world.nol.com上，座位图和购票条款也在同一页面。本文不介绍票价和入场时间。
+售票信息和演出场次发布在NOL票务平台的国际站world.nol.com上，座位图和购票条款也在同一页面。
 
 ## 舞台上没有真人的演唱会
 

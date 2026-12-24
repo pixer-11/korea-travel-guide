@@ -13,7 +13,7 @@ faq:
   - q: Where exactly is Pluck located?
     a: It's in NBS Park, a mixed-use development in Mandaluyong. Search "Pluck" directly on Google Maps since it's a recent opening and signage details are still settling.
   - q: Do I need a reservation?
-    a: Not confirmed publicly yet, but as a newly trending spot, booking ahead is the safer move, especially for dinner on weekends. Call ahead or check their social channels before you go.
+    a: Booking ahead is the safer move at this popular new spot, especially for dinner on weekends. Call ahead or check their social channels before you go.
   - q: What's the signature dish?
     a: Koji-marinated rotisserie chicken, roasted until the skin is golden and deeply savory, paired with a curated wine list.
   - q: What should I confirm before visiting?

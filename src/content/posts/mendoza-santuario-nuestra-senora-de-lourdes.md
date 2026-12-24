@@ -129,7 +129,7 @@ The foot-traffic pattern is clear. On weekdays it's calmest between 9am and 11am
 
 Try not to arrive on a Saturday or Sunday between 10am and 2pm, or between 4pm and 8pm. Those are the busiest stretches, when families and tour groups fill the grotto and the parking. A weekday morning also spares you the hottest part of a Mendoza summer afternoon on the exposed path.
 
-Opening hours aren't confirmed here and can change for services and feast days. Check before you go, especially if you're aiming for one of the evening windows.
+Opening hours can change for services and feast days. Check before you go, especially if you're aiming for one of the evening windows.
 
 ## Behaving well at the grotto
 

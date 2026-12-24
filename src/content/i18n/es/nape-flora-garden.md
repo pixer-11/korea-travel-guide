@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nape-flora-garden
-srcHash: '56b67721fa59'
+srcHash: 'dcb349b3bd4f'
 title: 'Jardín de Flora: guía de viaje por NAPE (4.2★)'
 description: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre de la zona de NAPE, en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. Con una valoración de 4.2★ (597 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: Al pie de la colina de Guia, en la avenida de Sidónio Pais, el Jardín de Flora (Jardim da Flora) es un parque de acceso libre de la zona de NAPE, en Macao, conocido sobre todo por albergar la base del diminuto teleférico de Guia. El recinto permanece abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que de 10am a 9pm se llena de gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín de Flora?
-    a: Los fines de semana, la calma reina entre las 7am y las 8am. Conviene evitar la franja de 10am a 9pm los sábados y domingos, ya que es cuando el jardín registra más afluencia y crece la cola del teleférico. No disponemos de datos de afluencia para los días laborables.
+    a: Los fines de semana, la calma reina entre las 7am y las 8am. Conviene evitar la franja de 10am a 9pm los sábados y domingos, ya que es cuando el jardín registra más afluencia y crece la cola del teleférico.
   - q: ¿El Jardín de Flora abre por la noche?
     a: Sí. Según la información disponible, el parque abre las 24 horas, todos los días. El teleférico de Guia, en cambio, tiene un horario propio y más reducido, así que le recomendamos consultarlo en la estación antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -52,7 +52,7 @@ Las composiciones florales cambian con las estaciones. Los meses más frescos y 
 
 El parque abre las 24 horas, todos los días, pero los fines de semana la situación cambia. La franja más tranquila va de 7am a 8am; es el momento ideal si desea tener los senderos casi para usted solo.
 
-Procure no llegar entre las 10am y las 9pm un sábado o un domingo. Durante ese largo intervalo el jardín alcanza su máxima afluencia y la cola del teleférico crece en consecuencia. Si solo puede ir en fin de semana, madrugar compensa. Fuera de eso, al no disponer de datos de los días laborables, la mejor opción es ir entre semana.
+Procure no llegar entre las 10am y las 9pm un sábado o un domingo. Durante ese largo intervalo el jardín alcanza su máxima afluencia y la cola del teleférico crece en consecuencia. Si solo puede ir en fin de semana, madrugar compensa. Si puede elegir, lo mejor es ir entre semana.
 
 ## Cómo llegar desde NAPE y el centro
 

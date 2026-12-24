@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-fenerbahce-beko-vs-real-madrid-euroleague
-srcHash: '3fa702d7dfa8'
+srcHash: '2d27565714c3'
 title: 'Fenerbahçe Beko - Real Madrid (Euroliga): fechas, entradas y pabellón en Estambul'
 description: El Fenerbahçe Beko - Real Madrid de la Euroliga es un partido de fase regular con fecha del 29 de enero de 2027. Se disputa en el Ülker Sports and Event Hall, situado en Ataşehir, en la orilla asiática de Estambul.
 quickAnswer: El Fenerbahçe Beko - Real Madrid de la Euroliga es un partido de fase regular con fecha del 29 de enero de 2027. Se disputa en el Ülker Sports and Event Hall, situado en Ataşehir, en la orilla asiática de Estambul. Euroleague Basketball publica el calendario y los enlaces de venta de entradas en euroleaguebasketball.net.
@@ -28,7 +28,7 @@ La fecha del partido, correspondiente a la fase regular, es el 29 de enero de 20
 
 El encuentro figura en el calendario con fecha del 29 de enero de 2027, en el Ülker Sports and Event Hall. En euroleaguebasketball.net, Euroleague Basketball publica el calendario completo, los horarios de inicio y los enlaces de venta de entradas. Cualquier cambio de fecha que afecte a la jornada también aparece en esa web.
 
-Como los precios varían según la categoría del asiento y el rival, esta página no incluye cifras. Las tarifas vigentes figuran en las páginas de venta enlazadas desde euroleaguebasketball.net. Cuando visita el Real Madrid, la grada baja situada detrás de las canastas suele quedar en manos de los seguidores más fieles del Fenerbahçe. Los visitantes neutrales tienden a elegir localidades en los laterales.
+Los precios varían según la categoría del asiento y el rival. Las tarifas vigentes figuran en las páginas de venta enlazadas desde euroleaguebasketball.net. Cuando visita el Real Madrid, la grada baja situada detrás de las canastas suele quedar en manos de los seguidores más fieles del Fenerbahçe. Los visitantes neutrales tienden a elegir localidades en los laterales.
 
 ## Cómo llegar al Ülker Sports and Event Hall
 

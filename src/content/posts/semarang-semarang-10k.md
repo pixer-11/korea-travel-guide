@@ -18,7 +18,7 @@ faq:
   - q: When and where is the Semarang 10K held?
     a: It takes place on Sunday, December 13, 2026. The start and finish are at Balai Kota Semarang (City Hall) on Jalan Pemuda in central Semarang.
   - q: Where can I find registration and start-time details?
-    a: The race organiser publishes registration, entry categories, start time and race-pack collection information on its official channels. This guide does not list fees or start times.
+    a: The race organiser publishes registration, entry categories, start time and race-pack collection information on its official channels.
   - q: How do runners get to Balai Kota on race morning?
     a: Roads near the start are usually closed, so Grab and Gojek drivers drop runners at the edge of the closure. Many runners stay within walking distance, around Jalan Pemuda or Simpang Lima.
   - q: What is the weather like for the race?
@@ -52,11 +52,11 @@ Balai Kota Semarang is the city government's headquarters. It faces Jalan Pemuda
 - **Kota Lama**: the restored Dutch quarter around the domed Gereja Blenduk, a short ride east.
 - **Simpang Lima**: the city's main five-way square, with malls, hotels and night food stalls.
 
-This guide covers only the start and finish. The organiser sets the course itself, so we don't describe the route here.
+The organiser sets the course.
 
 ## Dates, registration and where details live
 
-The race date is December 13, 2026. The organiser publishes registration, entry categories, start time and race-pack collection details on its official channels. That is the place to look for anything this page leaves out, including entry fees, which we don't print.
+The race date is December 13, 2026. The organiser publishes registration, entry categories, start time and race-pack collection details on its official channels. Entry fees are also published on those channels.
 
 City road races in Indonesia usually include a race-pack collection day before the event. Runners pick up their bib, timing chip and race shirt there, and the bib has to be worn on race day. In Indonesia this is called *pengambilan race pack*, and it is often held at a mall or hotel near the venue.
 

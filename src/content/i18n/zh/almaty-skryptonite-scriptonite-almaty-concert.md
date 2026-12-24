@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: almaty-skryptonite-scriptonite-almaty-concert
-srcHash: '89fbbda2585d'
+srcHash: '44fec127543f'
 title: Skryptonite（Scriptonite）阿拉木图演唱会：日期、门票与场馆（阿拉木图）
 description: Skryptonite（Scriptonite）阿拉木图演唱会的日期为2027年2月21日，场地为阿拉木图阿拉套区的阿拉木图体育馆（Almaty Arena）。
 quickAnswer: Skryptonite（Scriptonite）阿拉木图演唱会的日期为2027年2月21日，场地为阿拉木图阿拉套区的阿拉木图体育馆（Almaty Arena）。这位说唱歌手沉寂多年后在哈萨克斯坦举办了一系列回归演出，这场演唱会便是其中之一。门票和演出信息发布在kino.kz上。
@@ -34,7 +34,7 @@ Skryptonite是阿迪尔·扎列洛夫（Adil Zhalelov）的艺名。他生于巴
 - **场馆**：阿拉木图体育馆（Almaty Arena）
 - **门票及演出页面**：kino.kz，哈萨克斯坦的电影与活动票务网站
 
-座位图、票价档位以及开门时间（如有）均列在kino.kz的演出页面上。曲目单和暖场嘉宾不在已公布的信息之内，本文因此不作介绍。
+座位图、票价档位以及开门时间（如有）均列在kino.kz的演出页面上。
 
 演唱会在周日晚上举行，大部分观众第二天一早还要上班或上课。外地歌迷一般把返程安排在周一或之后，因为在体育馆看完演出再去赶深夜的航班或火车，时间上几乎没有余地。
 

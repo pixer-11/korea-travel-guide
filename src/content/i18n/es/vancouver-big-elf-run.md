@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-big-elf-run
-srcHash: '17d5d8bb9c09'
+srcHash: 'b2ef182478bf'
 title: 'Big Elf Run: fechas, inscripción y sede (Vancouver)'
 description: La Big Elf Run de Vancouver es el sábado 12 de diciembre de 2026 y ofrece recorridos de 1K, 5K, 10K y 15K. Cada entrada corresponde a la inscripción en una sola distancia.
 quickAnswer: 'La Big Elf Run de Vancouver es el sábado 12 de diciembre de 2026 y ofrece recorridos de 1K, 5K, 10K y 15K. Cada entrada corresponde a la inscripción en una sola distancia. Se trata de una carrera popular anual de ambientación navideña: el 1K es ideal para niños y caminantes, mientras que el 15K supone un auténtico entrenamiento. El punto de salida y la inscripción figuran en la página oficial del evento, gestionada por el organizador.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué distancias ofrece la Big Elf Run?
     a: 'Hay cuatro recorridos: 1K, 5K, 10K y 15K. El de 1K es adecuado para niños y caminantes; el de 15K, para corredores que entrenan durante el invierno.'
   - q: ¿Dónde está la salida?
-    a: El organizador publica la ubicación de la salida y la meta en la página oficial del evento, junto con la inscripción. Esta guía no indica ninguna sede.
+    a: El organizador publica la ubicación de la salida y la meta en la página oficial del evento, junto con la inscripción.
   - q: ¿Qué tiempo suele hacer en Vancouver para una carrera en diciembre?
     a: Lo habitual es un ambiente fresco y húmedo, con temperaturas unos pocos grados por encima de cero y llovizna frecuente. Los corredores locales suelen llevar un cortavientos impermeable ligero, guantes finos y zapatillas con buen agarre, además de una bolsa con ropa seca para cambiarse al terminar.
   - q: ¿Cómo se llega a la carrera sin coche?
@@ -31,7 +31,7 @@ A un ritmo constante de 6 minutos por kilómetro, el 15K lleva unos 90 minutos. 
 
 ## Inscripción y zona de salida
 
-En este evento, cada entrada equivale a la inscripción en una única distancia. El organizador gestiona las inscripciones y publica en la página oficial del evento dónde están la salida y la meta. Esta guía no indica ninguna sede.
+En este evento, cada entrada equivale a la inscripción en una única distancia. El organizador gestiona las inscripciones y publica en la página oficial del evento dónde están la salida y la meta.
 
 Lo habitual en las familias es apuntar a los niños al 1K y a los adultos a un recorrido más largo, de modo que las llegadas se reparten a lo largo de la mañana. Los grupos que corren con disfraces navideños a juego suelen inscribirse juntos bajo un mismo nombre de equipo, siempre que el formulario lo permita.
 

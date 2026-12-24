@@ -15,7 +15,7 @@ faq:
   - q: What's the signature dish to order?
     a: The Flint Eggs Benny (poached eggs served on spicy crab cakes instead of a muffin) is the dish most people mention.
   - q: Do I need a reservation?
-    a: Booking policies weren't confirmed at the time of writing, but given it's a newly trending spot, it's safer to call ahead or check before arriving, especially around NCPA show times.
+    a: The restaurant has recently become popular, so it's worth calling ahead to ask whether you need a reservation, especially around NCPA show times.
   - q: Can I combine a visit with an NCPA show?
     a: Yes, that's one of the best reasons to go. Flint sits inside the same complex as the Tata Theatre and Jamshed Bhabha Theatre, so it works well as a pre- or post-show meal.
   - q: How do I get there without a car?
@@ -56,7 +56,7 @@ If you're coming from the suburbs, the nearest long-distance rail hub is Mumbai 
 
 Because Flint is an all-day café concept, it's designed to work for breakfast, a midday coffee break, and dinner service alike, not just one meal slot.
 
-That said, exact opening hours haven't been confirmed here, and a newly opened, trending spot like this can shift its schedule in the first months. Check Flint's current hours and whether it requires reservations before you plan your visit, particularly if you're timing it around an NCPA performance.
+A popular new spot like Flint can change its opening hours in the first few months. Check Flint's current hours and whether it requires reservations before you plan your visit, particularly if you're timing it around an NCPA performance.
 
 Evenings around show times are a reasonable guess for the busiest stretch, given the shared foot traffic with the theatres next door.
 

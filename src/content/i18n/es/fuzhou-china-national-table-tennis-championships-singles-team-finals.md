@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fuzhou-china-national-table-tennis-championships-singles-team-finals
-srcHash: '3318b69ef07a'
+srcHash: '312e24707315'
 title: 'Campeonato Nacional de Tenis de Mesa de China (finales individuales y por equipos): fechas, entradas y sede (Fuzhou)'
 description: Las finales individuales y por equipos del Campeonato Nacional de Tenis de Mesa de China tienen como sede Fuzhou, en la provincia de Fujian. Las fechas de la edición de 2026 son del 16 al 23 de diciembre de 2026.
 quickAnswer: Las finales individuales y por equipos del Campeonato Nacional de Tenis de Mesa de China tienen como sede Fuzhou, en la provincia de Fujian. Las fechas de la edición de 2026 son del 16 al 23 de diciembre de 2026. Entre los participantes figuran los mejores jugadores del país, como Ma Long y Wang Chuqin. El organizador vende las entradas a su nombre a través de su socio de venta. Como en China rige la norma del nombre real, los aficionados extranjeros suelen comprarlas con los datos de su pasaporte.
@@ -34,7 +34,7 @@ En el campeonato nacional, los jugadores no compiten con la selección china, si
 
 ## Entradas, sede y dónde encontrar la información
 
-Detrás del campeonato está la Asociación China de Tenis de Mesa, el organismo rector de este deporte. Esta guía no indica pabellón, horarios de las sesiones ni precios. Esos datos corresponden al organizador y a su socio de venta de entradas, y cualquier cifra publicada aquí no pasaría de ser una conjetura.
+Detrás del campeonato está la Asociación China de Tenis de Mesa, el organismo rector de este deporte. El organizador y su socio de venta de entradas facilitan la información sobre el pabellón, los horarios de las sesiones y los precios.
 
 Hay algunas cosas que se cumplen en la mayoría de los grandes eventos deportivos de China, incluida la venta de entradas:
 

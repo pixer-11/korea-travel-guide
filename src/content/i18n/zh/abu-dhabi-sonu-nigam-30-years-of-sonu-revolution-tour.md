@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: abu-dhabi-sonu-nigam-30-years-of-sonu-revolution-tour
-srcHash: '9698b2a8ff6c'
+srcHash: 'd8d5f11b59ef'
 title: 索努·尼加姆《Sonu 三十周年》（Revolution Tour）：演出日期、门票与场馆（阿布扎比）
 description: 索努·尼加姆《Sonu 三十周年》巡演（Revolution Tour）原定于2026年8月21日在阿布扎比伊蒂哈德竞技场（Etihad Arena）开唱，这也是整个巡演的全球首演之夜。
 quickAnswer: 索努·尼加姆《Sonu 三十周年》巡演（Revolution Tour）原定于2026年8月21日在阿布扎比亚斯岛（Yas Island）的伊蒂哈德竞技场（Etihad Arena）开唱，作为这场纪念他三十年演艺生涯的国际巡演系列的全球首站。门票和演出时间安排均通过伊蒂哈德竞技场官方网站及索努·尼加姆的认证渠道发布。演出当晚，通往亚斯岛的道路很快就会拥堵，需提前规划出行。
@@ -42,7 +42,7 @@ faq:
 
 ## 门票与购票方式
 
-本文没有列出票档、票价和开售日期。亚斯岛各大竞技场演唱会的票价，通常会因座位区域不同而有很大差异。
+亚斯岛各大竞技场演唱会的票价，通常会因座位区域不同而有很大差异。
 
 - 门票通过伊蒂哈德竞技场及其授权售票合作方发售。
 - 像这样万众期待的巡演首站，早鸟票或预售通道很常见。

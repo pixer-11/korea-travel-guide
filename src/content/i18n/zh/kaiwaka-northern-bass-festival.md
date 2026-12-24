@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kaiwaka-northern-bass-festival
-srcHash: '0fe6412885c4'
+srcHash: 'e2a84e0753b1'
 title: Northern Bass音乐节：日期、门票与场地（Kaiwaka）
 description: 2026年Northern Bass音乐节日程为12月30日至31日，地点为北地大区Kaiwaka的Worsfold Farm，从奥克兰沿1号国道向北驾车约一个半小时可达。
 quickAnswer: 2026年Northern Bass音乐节日程为12月30日至31日，地点为北地大区Kaiwaka的Worsfold Farm，从奥克兰沿1号国道（State Highway 1）向北驾车约一个半小时即到。这是一场跨年电子舞曲音乐节，本届恰逢其创办15周年。门票、场地信息和演出阵容均由主办方在Northern Bass官网发布。
@@ -11,7 +11,7 @@ faq:
   - q: 从奥克兰怎么去Kaiwaka？
     a: Kaiwaka位于1号国道上，路况顺畅时从奥克兰向北驾车约一个半小时。新年期间这条路假期车流很大，沃克沃斯（Warkworth）和威尔斯福德（Wellsford）一带尤甚，因此乐迷通常会多预留一些路上的时间。
   - q: 在哪里可以找到门票和演出阵容？
-    a: 门票类型、演出阵容、演出时间表和场地信息均由主办方在Northern Bass官网发布。本文不列出票价和艺人名单。
+    a: 门票类型、演出阵容、演出时间表和场地信息均由主办方在Northern Bass官网发布。
   - q: Northern Bass主打什么音乐？
     a: Northern Bass以鼓打贝斯（drum and bass）及相关的重低音电子音乐闻名，两天里都在大型音响系统上演出。最后一晚一路推向午夜的跨年倒计时。
   - q: 音乐节结束后，Kaiwaka附近有什么可玩的？
@@ -41,7 +41,7 @@ Kaiwaka是个小地方，位于1号国道上，南邻威尔斯福德（Wellsford
 
 本届日期为2026年12月30日至31日。门票类型、场地地图、演出时间表和阵容均由主办方在Northern Bass官网发布，入场条件以及允许携带哪些物品，也都以官网为准。
 
-音乐风格上，Northern Bass以鼓打贝斯（drum and bass）及更广泛的贝斯音乐闻名。现场是大型音响系统和长时间的演出，观众冲着低音的分量而来，而不是为了流行榜单上的歌。2026年的演出艺人列在主办方自己的页面上，本文不作猜测。
+音乐风格上，Northern Bass以鼓打贝斯（drum and bass）及更广泛的贝斯音乐闻名。现场是大型音响系统和长时间的演出，观众冲着低音的分量而来，而不是为了流行榜单上的歌。主办方在自己的页面上公布了2026年的演出阵容。
 
 ## 在北地田野里度过两天
 

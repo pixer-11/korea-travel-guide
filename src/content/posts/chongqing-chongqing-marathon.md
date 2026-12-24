@@ -58,7 +58,7 @@ Haitang Misty Rain Park is a landscaped riverside park beside Nanbin Road. On ra
 
 ## Entries, bibs and where the details live
 
-A marathon "ticket" is a race entry. The official 2027 competition regulations set out the race date, start time and course roads. Distances, entry categories, eligibility and fees are all governed by the organiser's registration process, so this guide names no fee.
+A marathon "ticket" is a race entry. The official 2027 competition regulations set out the race date, start time and course roads. Distances, entry categories, eligibility and fees are all governed by the organiser's registration process.
 
 Large Chinese road races usually handle entries online. When the field is oversubscribed, places are often allocated by ballot. Bib and timing-chip collection normally happens at a race expo in the days before the start. Runners from abroad typically need their passport for identity checks there.
 

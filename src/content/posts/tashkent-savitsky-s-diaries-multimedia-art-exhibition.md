@@ -53,7 +53,7 @@ The closing date is January 24, 2027. The venue is the second floor of Tashkent 
 
 Tashkent City sits west of Amir Timur Square, close to the Alisher Navoi Theatre and the Hilton tower. The closest metro stops are Paxtakor and Xalqlar Do'stligi, both on the Chilonzor line. From either one it is a short walk across the district to the mall.
 
-Ticket prices and daily session times are not given here. Questions about entry go to the exhibition desk on the second floor.
+Questions about entry go to the exhibition desk on the second floor.
 
 ## Moving through the mall and paying
 

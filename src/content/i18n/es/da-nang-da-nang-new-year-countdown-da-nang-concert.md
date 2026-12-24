@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-da-nang-new-year-countdown-da-nang-concert
-srcHash: 'c969eeea7e18'
+srcHash: 'fc6b9a57f0b4'
 title: 'Cuenta atrás de Año Nuevo y Concierto de Da Nang: fechas, entradas y ubicación (Da Nang)'
 description: Las fechas de la Cuenta atrás de Año Nuevo y Concierto de Da Nang son del 30 de diciembre de 2026 al 3 de enero de 2027. El escenario es la calle peatonal Bach Dang y el puente del Dragón, en el centro de Da Nang.
 quickAnswer: Las fechas de la Cuenta atrás de Año Nuevo y Concierto de Da Nang (Da Nang New Year Countdown & Da Nang Concert) son del 30 de diciembre de 2026 al 3 de enero de 2027. El escenario es la calle peatonal Bach Dang y el puente del Dragón, en el centro de Da Nang. La cuenta atrás corresponde al 31 de diciembre, y el Concierto de Da Nang, al 1 de enero de 2027. En los canales oficiales del organizador figuran las condiciones de venta de entradas y la lista de artistas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde es?
     a: En la calle peatonal Bach Dang, en la orilla oeste del río Han, y en el puente del Dragón, en pleno centro de Da Nang. El mercado Han queda a una manzana de la ribera, hacia el interior.
   - q: ¿Quién actúa en el Concierto de Da Nang? ¿Hace falta entrada?
-    a: Esta guía no incluye ni los artistas ni las condiciones de acceso. Ambos datos figuran en los canales oficiales del organizador.
+    a: El organizador publica el cartel y las condiciones de acceso en sus canales oficiales.
   - q: ¿Cómo se llega desde el aeropuerto?
     a: El Aeropuerto Internacional de Da Nang está a unos 3km de la ribera, un trayecto corto en Grab. Las noches del evento, las restricciones de tráfico en los accesos al puente suelen obligar a bajarse del coche a unas cuantas manzanas.
   - q: ¿Qué se puede visitar cerca en los días posteriores al Año Nuevo?
@@ -32,7 +32,7 @@ El 31 de diciembre, el público se reparte a lo largo de Bach Dang y ocupa tambi
 
 A pocos minutos a pie hacia el norte por Bach Dang se encuentra el puente del río Han, desde el que se obtiene otra perspectiva del dragón al otro lado del agua. A una manzana del paseo, hacia el interior, está el mercado Han (Han Market); los cafés y puestos de comida callejera de esas calles atienden a la multitud.
 
-Esta guía no recoge los artistas del Concierto de Da Nang, ni su hora de inicio, ni las condiciones de acceso. Los tres datos figuran en los canales oficiales del organizador.
+El organizador publica el cartel, la hora de inicio y las condiciones de acceso del Concierto de Da Nang en sus canales oficiales.
 
 ## Cómo llegar a Bach Dang y al puente del Dragón
 

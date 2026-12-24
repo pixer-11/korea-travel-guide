@@ -56,7 +56,7 @@ At the nationals, players turn out for their provinces and clubs rather than for
 
 ## Tickets, venue and where the details sit
 
-The Chinese Table Tennis Association is the governing body behind the championships. This guide does not name a hall, session times or prices. Those details belong to the organiser and its ticketing partner, and anything printed here would be a guess.
+The Chinese Table Tennis Association is the governing body behind the championships. The organiser and its ticketing partner provide details of the venue, session times and prices.
 
 A few things hold true across most major sporting events in China, ticketing included:
 

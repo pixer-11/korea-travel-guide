@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-ava-la-vuelta-8k-4k-miraflores
-srcHash: '284cc34665a9'
+srcHash: 'f25245f3f840'
 title: 'AVA La Vuelta 8K & 4K Miraflores: fechas, inscripción y sede (Lima)'
 description: La fecha de AVA La Vuelta 8K & 4K Miraflores es el domingo 20 de diciembre de 2026, en el distrito limeño de Miraflores (Perú).
 quickAnswer: 'La fecha de AVA La Vuelta 8K & 4K Miraflores es el domingo 20 de diciembre de 2026, en el distrito de Miraflores, en Lima (Perú). La prueba consta de dos distancias en ruta: 8K y 4K. En la página de inscripción del organizador figuran la zona y la hora de salida, así como las condiciones de participación.'
@@ -28,7 +28,7 @@ Con diciembre empieza el verano limeño. Para estas fechas, el manto gris y bajo
 
 ## Inscripción y kits de carrera
 
-El lugar y la hora de salida, así como el precio de la inscripción, figuran en la página de inscripción del organizador. Esta guía no recoge ninguno de esos datos.
+El lugar y la hora de salida, así como el precio de la inscripción, figuran en la página de inscripción del organizador.
 
 En Lima, la mayoría de las carreras de ruta siguen un mismo esquema. La *inscripción* incluye por lo general:
 

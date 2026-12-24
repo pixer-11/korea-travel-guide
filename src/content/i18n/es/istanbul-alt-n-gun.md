@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-alt-n-gun
-srcHash: '1f98b70be23e'
+srcHash: '9f6a3b2ab6ab'
 title: 'Altın Gün en Estambul: fechas, entradas y recinto'
 description: Altın Gün tenía anunciado un concierto en el Volkswagen Arena, en el distrito estambulí de Maslak, el viernes 13 de noviembre de 2026. La banda neerlandesa-turca llevaba su rock anatolio psicodélico a un pabellón cubierto.
 quickAnswer: Altın Gün tenía anunciado un concierto en el Volkswagen Arena, en el distrito estambulí de Maslak, el viernes 13 de noviembre de 2026. La banda neerlandesa-turca llevaba así su rock anatolio psicodélico a un pabellón cubierto. Las fechas y los enlaces de venta de entradas figuraban en la página oficial de giras del grupo. El recinto queda a un corto paseo de la estación İTÜ–Ayazağa, en la línea M2 de metro. Para la mayoría de los asistentes, el metro resultaba más cómodo que un taxi atrapado un viernes por la noche en el tráfico de Maslak.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de metro más cercana al Volkswagen Arena?
     a: Es İTÜ–Ayazağa, en la línea M2. Desde allí se llega al pabellón con un corto paseo. La M2 viene directamente desde Taksim, Şişhane y Levent, sin transbordos.
   - q: ¿Dónde se anunciaban las entradas?
-    a: La web oficial del grupo tenía una página de giras con la fecha de Estambul y los enlaces de venta. Aquí no se indican los precios, que aparecían en el punto de venta.
+    a: La web oficial del grupo tenía una página de giras con la fecha de Estambul y los enlaces de venta. Los precios aparecían en el punto de venta.
   - q: ¿Qué tipo de música toca Altın Gün?
     a: Tocan rock psicodélico basado en el folclore de Anatolia. Reinterpretan canciones de artistas como Neşet Ertaş y Aşık Veysel con bağlama eléctrico, órgano, bajo distorsionado y batería. Su álbum Gece fue nominado al Grammy al Mejor Álbum de Música del Mundo.
   - q: ¿Dónde se come o se aloja la gente que va al concierto?

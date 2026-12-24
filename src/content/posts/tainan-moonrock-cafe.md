@@ -62,4 +62,4 @@ Eat street food first and save the bar for later. Tainan's snack culture is best
 
 Get the address from the bar's own social pages. A map search for "Moonrock Cafe" can mix it up with daytime cafés. If you arrive by high-speed rail, you will land at HSR Tainan Station in Guiren, well outside the centre. The Shalun Line connects it to Tainan Railway Station in about 25 minutes.
 
-Scooters run Tainan, but Taiwan's drink-driving laws are strict and enforced. Take a taxi or Uber home, as both operate across the city. Check the bar's opening hours on its official pages before setting out. They were not confirmed when this guide was written.
+Scooters run Tainan, but Taiwan's drink-driving laws are strict and enforced. Take a taxi or Uber home, as both operate across the city. Check the bar's opening hours on its official pages before setting out.

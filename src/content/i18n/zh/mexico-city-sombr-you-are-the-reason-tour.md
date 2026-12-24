@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: 'fcf75967a814'
+srcHash: '01311f252ab1'
 title: Sombr「You Are the Reason」巡演墨西哥城站：日期、门票与场馆
 description: Sombr「You Are the Reason」巡演墨西哥城站的日期为2027年1月29日，场馆是位于那不勒斯区（Colonia Nápoles）的Pepsi Center WTC。
 quickAnswer: Sombr「You Are the Reason」巡演墨西哥城站的日期为2027年1月29日，地点是那不勒斯区（Colonia Nápoles）的Pepsi Center WTC。这座室内场馆坐落在起义者南大道（Avenida Insurgentes Sur）旁的世界贸易中心综合体内，从Metrobús 1号线Poliforum站步行过去只要几分钟。
@@ -22,7 +22,7 @@ faq:
 
 这一站的日期为2027年1月29日，星期五。来自纽约的创作歌手Sombr凭借一首首心碎又裹着合成器音色的分手歌刷遍了手机和歌单，此番「You Are the Reason」世界巡演来到Pepsi Center WTC，这也是他在墨西哥城唯一的一场。
 
-台下几乎人人都能从头唱到尾。《back to friends》《undressed》这些歌本就是靠短视频火起来的，所以每到副歌，观众的合唱声往往盖过音响。巡演方面没有公布这场演出的曲目单和暖场嘉宾，本文对此也不作猜测。
+台下几乎人人都能从头唱到尾。《back to friends》《undressed》这些歌本就是靠短视频火起来的，所以每到副歌，观众的合唱声往往盖过音响。
 
 ## 世贸中心综合体内的场馆
 

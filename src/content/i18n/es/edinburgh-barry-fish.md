@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: edinburgh-barry-fish
-srcHash: '005f1e2aec73'
+srcHash: '7b980ae270b7'
 title: 'Barry Fish: dónde comer en Edimburgo'
 description: En plena orilla de Leith, el antiguo barrio portuario de Edimburgo, a unas dos millas al noreste de Princes Street, se encuentra Barry Fish, un elegante restaurante de pescado y marisco.
 quickAnswer: En plena orilla de Leith, el antiguo barrio portuario de Edimburgo, a unas dos millas al noreste de Princes Street, se encuentra Barry Fish, un elegante restaurante de pescado y marisco. Para llegar cuanto antes, lo mejor es tomar el tranvía y bajarse en la parada The Shore. Como ha abierto hace poco, conviene consultar el horario y reservar directamente con el restaurante antes de ir.
@@ -24,7 +24,7 @@ Cuando Edimburgo sale a comer, va a Leith. El antiguo puerto se asienta en la de
 
 Barry Fish es de los últimos en llegar. Se trata de un elegante restaurante de pescado y marisco situado en plena orilla, más pensado para una cena como es debido que para picar algo de paso. El emplazamiento no podría ser más apropiado: en este tramo de costa se desembarca y se come pescado desde hace siglos.
 
-No publicamos aquí la carta. Antes de ir, consulte los platos del momento en sus propios canales: durante los primeros meses, una cocina recién inaugurada suele cambiar la oferta con frecuencia.
+Antes de ir, consulte los platos del momento en sus propios canales: durante los primeros meses, una cocina recién inaugurada suele cambiar la oferta con frecuencia.
 
 ## Cómo llegar a The Shore
 

@@ -27,7 +27,7 @@ gallery: []
 tags:
   - muntinlupa
   - event
-quickAnswer: The Yves 2026 Tour reaches Muntinlupa on November 9, 2026, when the LOONA member plays her solo show at The Filinvest Tent in Filinvest City, Alabang. The ticket links, seating plan and door times are on the tour organiser's and ticketing partner's official pages, which this guide does not reproduce. Most fans get there by car or Grab down SLEX, then eat at Festival Mall next door.
+quickAnswer: The Yves 2026 Tour reaches Muntinlupa on November 9, 2026, when the LOONA member plays her solo show at The Filinvest Tent in Filinvest City, Alabang. Most fans get there by car or Grab down SLEX, then eat at Festival Mall next door.
 faq:
   - q: When and where is the Yves 2026 Tour in Manila?
     a: The show is on November 9, 2026, at The Filinvest Tent in Filinvest City, Alabang, Muntinlupa, in the south of Metro Manila.
@@ -49,7 +49,7 @@ The Manila stop of Yves's 2026 tour is on November 9, 2026. The venue is The Fil
 
 Yves is Ha Sooyoung, and longtime fans know her from LOONA and its subunit yyxy. Her solo work began with "LOOP" in 2024, and this tour carries that solo career to the Philippines. She is a soloist here, so the whole stage belongs to her.
 
-The tour organiser's official channels and the ticketing partner's page hold the full schedule, seat map and ticket tiers. This guide leaves out prices and times on purpose.
+The tour organiser's official channels and the ticketing partner's page hold the full schedule, seat map and ticket tiers.
 
 ## Inside The Filinvest Tent
 

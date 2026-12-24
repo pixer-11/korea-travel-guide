@@ -51,7 +51,7 @@ That makes the Hong Kong stop of FUTURE．LIVE: Since 1982 a birthday concert. I
 
 Zhang Jie comes out of the mainland Chinese singing-contest era. He came to national attention through the 2004 talent show *My Show* (我型我秀), then spent two decades building one of Mandopop's most recognisable voices.
 
-His reputation rests on range. Fans come for the long, climbing high notes in ballads like "仰望" (Yang Wang) and the stadium energy of "逆战" (Ni Zhan), the theme he sang for a hit online game. Expect a Mandarin-language show. This guide doesn't list the setlist, so nothing below promises particular songs.
+His reputation rests on range. Fans come for the long, climbing high notes in ballads like "仰望" (Yang Wang) and the stadium energy of "逆战" (Ni Zhan), the theme he sang for a hit online game. Expect a Mandarin-language show.
 
 ## Venue and tickets
 

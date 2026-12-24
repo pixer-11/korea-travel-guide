@@ -22,7 +22,7 @@ faq:
   - q: What are the dates of the European Table Tennis Team Championships Stage 1 in Istanbul?
     a: The dates are February 3-7, 2027, and the venue is Ata Sporları Merkezi in Istanbul.
   - q: Who organises the event and where are tickets and the schedule?
-    a: ETTU, the European Table Tennis Union, is the organiser. It is the source for the session schedule and ticketing; no prices are listed here.
+    a: ETTU, the European Table Tennis Union, is the organiser. It is the source for the session schedule and ticketing.
   - q: What is at stake in Stage 1?
     a: Six men's teams and six women's teams advance from Istanbul to the Final Stage in Porto.
   - q: How do visitors usually get around Istanbul for the event?

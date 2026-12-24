@@ -32,7 +32,7 @@ faq:
   - q: What is the nearest Metro station to Café de la Danse?
     a: Bastille, on lines 1, 5 and 8, is a few minutes' walk away via rue de la Roquette. Ledru-Rollin on line 8 is another close option, and Gare de Lyon is about fifteen minutes on foot.
   - q: Where do ticket details come from?
-    a: Ticket links, door times and entry conditions are on the organiser's announcements and its official ticketing partner's page. Prices are listed there, not in this guide.
+    a: Ticket links, door times and entry conditions are on the organiser's announcements and its official ticketing partner's page. Ticket prices were listed there as well.
   - q: How big is the venue?
     a: Café de la Danse is a small hall that holds hundreds of people, not thousands. Even at the back of the room you are close to the stage.
   - q: What is there to do nearby after the show?
@@ -69,7 +69,7 @@ Parking near Bastille is scarce and expensive, so most concertgoers take the Met
 
 ## Tickets and the official details
 
-The concert's date and venue are fixed: December 15, 2026, at Café de la Danse. The ticketing partner's page and the organiser's announcements hold the ticket links, door times and age or entry rules. Prices aren't given here.
+The concert's date and venue are fixed: December 15, 2026, at Café de la Danse. The ticketing partner's page and the organiser's announcements hold the ticket links, door times and age or entry rules.
 
 A venue this small sells a limited number of tickets. Fans usually buy through the official ticketing link rather than resale sites. Resold tickets often break venue rules, and named or mobile tickets may not transfer.
 

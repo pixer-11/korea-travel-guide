@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kansas-city-1587-prime
-srcHash: '870bf80b5b79'
+srcHash: '885626c57882'
 title: '1587 Prime: guía de viaje de Kansas City'
 description: Respaldado por Patrick Mahomes y Travis Kelce, estrellas de los Chiefs, 1587 Prime es un asador de Kansas City que gira en torno a la carne de calidad prime, el wagyu japonés A5, la música en directo y un carrito de martinis.
 quickAnswer: Respaldado por Patrick Mahomes y Travis Kelce, estrellas de los Chiefs, 1587 Prime es un asador de Kansas City que gira en torno a la carne de calidad prime, el wagyu japonés A5, la música en directo y un carrito de martinis. Como abrió hace poco y despierta mucho interés, conviene reservar con antelación y consultar el horario vigente y el código de vestimenta antes de ir.
@@ -34,7 +34,7 @@ Estos son los rasgos que lo distinguen de un asador corriente:
 - **La música en directo.** Forma parte de la velada, así que cuente con una banda sonora y no con un comedor silencioso.
 - **El ambiente de afición deportiva.** El concepto bebe de la cultura futbolística de Kansas City, lo que hace del local un espacio más bullicioso que los asadores tradicionales.
 
-No hemos podido confirmar que el restaurante haya publicado la carta completa ni sus precios, por lo que le recomendamos consultar la web oficial o la página de reservas para conocer los cortes y las tarifas actuales. Prepárese para una cuenta elevada: el wagyu A5 figura entre las carnes más caras del mundo, se sirva donde se sirva.
+Consulte la web oficial o la página de reservas para conocer los cortes disponibles y sus precios actuales. Prepárese para una cuenta elevada: el wagyu A5 figura entre las carnes más caras del mundo, se sirva donde se sirva.
 
 ## Reservar mesa en un fin de semana de los Chiefs
 

@@ -48,7 +48,7 @@ draft: false
 
 The Shanghai dates are January 9 and 10, 2027. That makes it a Saturday and a Sunday, and both nights belong to Chen Li's 'Yi Li' 10th-anniversary tour. The venue for both shows is SPD Bank Oriental Sports Center, on the Pudong side of the Huangpu River.
 
-Chen Li (陈粒) came out of the Chinese indie scene, first fronting the band Kongxiangjia before going solo. Her debut album *Ru Ye* arrived in 2015. Songs like "Qimiao Nengli Ge" and "Xiao Ban" have since become the karaoke and campus-guitar standards of a generation. A tenth-anniversary tour is a look back across that catalogue, and the running order is the artist's own business, so this guide does not guess at a setlist.
+Chen Li (陈粒) came out of the Chinese indie scene, first fronting the band Kongxiangjia before going solo. Her debut album *Ru Ye* arrived in 2015. Songs like "Qimiao Nengli Ge" and "Xiao Ban" have since become the karaoke and campus-guitar standards of a generation. A tenth-anniversary tour is a look back across that catalogue, and the artist decides the running order.
 
 ## The Arena on the River
 

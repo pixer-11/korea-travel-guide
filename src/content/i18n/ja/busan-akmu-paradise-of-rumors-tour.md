@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: busan-akmu-paradise-of-rumors-tour
-srcHash: '64c9f0e0aa41'
+srcHash: 'e42b63a54f46'
 title: AKMU「Paradise of Rumors」ツアー釜山公演：日程・チケット・会場ガイド
 description: AKMU「Paradise of Rumors」ツアーの釜山公演は2026年12月19日・20日です。会場は、海雲台区（Haeundae-gu）にある大型の展示・コンベンション施設BEXCOです。
 quickAnswer: AKMU「Paradise of Rumors」ツアーの釜山公演は2026年12月19日・20日です。会場は、海雲台区（Haeundae-gu）にある大型の展示・コンベンション施設BEXCOです。最寄り駅は釜山都市鉄道2号線のセンタムシティ駅（Centum City Station）です。海雲台海水浴場や広安里（クァンアリ）へも数駅で行けるので、開演前後の時間を過ごすのにぴったりです。
@@ -24,7 +24,7 @@ faq:
 
 AKMUは、イ・チャンヒョクとイ・スヒョンの兄妹によるデュオです。2013年にSBSのオーディション番組『K-POPスター2』で優勝し、一躍全国区の存在になりました。作詞・作曲とプロデュースを手がけるのは兄のチャンヒョクです。メロディの多くは妹スヒョンの軽やかで澄んだ歌声が担い、二人が重ねるハーモニーは本物の兄妹ならではの息の合い方を感じさせます。
 
-ファンが足を運ぶ理由は、まさにこのバランスにあります。楽曲は、デビュー当時の弾むような「200%」や「Give Love」から、失恋の痛みをゆったりと歌う「How can I love the heartbreak, you're the one I love」まで幅広くそろっています。IUとのデュエット曲「NAKKA」や、2023年のシングル「Love Lee」もそのひとつです。本ガイドでは、セットリストは掲載していません。上に挙げた曲はあくまでAKMUの代表曲の紹介で、当日演奏されることを約束するものではありません。
+ファンが足を運ぶ理由は、まさにこのバランスにあります。楽曲は、デビュー当時の弾むような「200%」や「Give Love」から、失恋の痛みをゆったりと歌う「How can I love the heartbreak, you're the one I love」まで幅広くそろっています。IUとのデュエット曲「NAKKA」や、2023年のシングル「Love Lee」もそのひとつです。
 
 ## BEXCOとはどんな会場？
 

@@ -47,26 +47,15 @@ tags:
 quickAnswer: Ci Siamo is a modern Italian restaurant from Danny Meyer's Union Square Hospitality Group in Manhattan's Hudson Yards/Manhattan West area, best known for its Rigatoni Alla Gricia. It topped Yelp's 2026 Top 100 Places to Eat in the U.S., so reservations are the single hardest part of the visit. Book as far ahead as the platform allows and reconfirm hours before you go.
 faq:
   - q: How do I get a reservation at Ci Siamo?
-    a: >-
-      Book through Resy as far in advance as the platform allows — since the
-      Yelp No. 1 ranking, dinner slots fill quickly. Lunch reservations are
-      generally easier to land than dinner.
+    a: Book through Resy as far in advance as the platform allows — since the Yelp No. 1 ranking, dinner slots fill quickly. Lunch reservations are generally easier to land than dinner.
   - q: What's the closest subway station?
-    a: >-
-      34th St–Hudson Yards on the 7 line is the closest stop, with the A/C/E and
-      1/2/3 at 34th St–Penn Station also within walking distance.
+    a: 34th St–Hudson Yards on the 7 line is the closest stop, with the A/C/E and 1/2/3 at 34th St–Penn Station also within walking distance.
   - q: What should I order?
-    a: >-
-      The Rigatoni Alla Gricia is the dish the restaurant is best known for and
-      the one most reviewers cite as a must-try.
+    a: The Rigatoni Alla Gricia is the dish the restaurant is best known for and the one most reviewers cite as a must-try.
   - q: How much does dinner cost?
-    a: >-
-      Exact pricing isn't listed here since menus and prices change; check the
-      restaurant's official site or Resy listing shortly before your visit.
+    a: Menus and prices change, so check the restaurant's official site or Resy listing shortly before your visit.
   - q: What else can I do nearby?
-    a: >-
-      Combine your meal with a walk through Hudson Yards' retail and public
-      plaza, or extend into the High Line, which runs just a few blocks away.
+    a: Combine your meal with a walk through Hudson Yards' retail and public plaza, or extend into the High Line, which runs just a few blocks away.
 aiGenerated: true
 draft: false
 updatedDate: '2026-09-24'
@@ -88,7 +77,7 @@ By subway, the closest station is 34th St–Hudson Yards on the 7 line, which dr
 
 ## What to Expect at the Table
 
-The restaurant is built around modern interpretations of Italian regional classics rather than red-sauce tradition, with Rigatoni Alla Gricia as the headline dish worth ordering on a first visit. Beyond that, menu specifics (pricing, seasonal rotations, pasta shapes beyond the signature dish) shift often enough that this guide won't guess at them. Check the restaurant's own site or a reservation platform like Resy the week of your visit for the current offerings, since USHG restaurants are known for adjusting menus seasonally.
+The restaurant is built around modern interpretations of Italian regional classics rather than red-sauce tradition, with Rigatoni Alla Gricia as the headline dish worth ordering on a first visit. Prices, seasonal dishes and the pasta shapes on offer beyond the signature dish change frequently. Check the restaurant's own site or a reservation platform like Resy the week of your visit for the current offerings, since USHG restaurants are known for adjusting menus seasonally.
 
 Expect the polished, service-forward atmosphere associated with Danny Meyer restaurants generally: attentive but not stiff, with an emphasis on hospitality as a defining value rather than a marketing line. That reputation, paired with the Yelp ranking, means walk-in availability is unlikely, especially at dinner.
 

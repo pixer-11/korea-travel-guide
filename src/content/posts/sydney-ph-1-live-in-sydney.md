@@ -28,7 +28,7 @@ gallery: []
 tags:
   - sydney
   - event
-quickAnswer: pH-1 Live in Sydney is a single show at Liberty Hall in Moore Park, Sydney, dated January 15, 2027. The venue sits inside the Entertainment Quarter beside Fox Studios, a short walk from the Moore Park light rail stop. Ticket, door and age details sit on the show's ticket listing; no price is given here.
+quickAnswer: pH-1 Live in Sydney is a single show at Liberty Hall in Moore Park, Sydney, dated January 15, 2027. The venue sits inside the Entertainment Quarter beside Fox Studios, a short walk from the Moore Park light rail stop. The show's ticket listing includes ticket details, door times and age restrictions.
 faq:
   - q: When and where is pH-1 Live in Sydney?
     a: The date is January 15, 2027, and the venue is Liberty Hall in the Entertainment Quarter, Moore Park, Sydney.
@@ -50,7 +50,7 @@ eventOffers:
 
 The Sydney date is January 15, 2027. The venue is Liberty Hall, inside the Entertainment Quarter in Moore Park, a few kilometres south-east of the CBD.
 
-It's a single night. No other Australian dates are part of this listing. That makes it the one chance for Sydney's K-hip-hop crowd to hear pH-1 live in a room built for club-sized gigs. Ticket prices, door times and the age policy appear on the show's ticket listing, not in this guide.
+It's a single night. That makes it the one chance for Sydney's K-hip-hop crowd to hear pH-1 live in a room built for club-sized gigs. Ticket prices, door times and the age policy appear on the show's ticket listing.
 
 ## The rapper behind the name
 

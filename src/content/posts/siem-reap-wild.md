@@ -8,16 +8,16 @@ pubDate: '2026-10-05'
 tags:
   - siem reap
   - new & trending
-quickAnswer: Wild is a buzzy bar in Siem Reap's Wat Damnak area, on the east side of the Siem Reap River, known for live music and creative cocktails. It's an editor's pick among the town's party bars and sits a short tuk-tuk ride from Pub Street, so it pairs easily with a night on the strip. Hours and booking policy aren't published here, so check Wild's own channels before you head out.
+quickAnswer: Wild is a buzzy bar in Siem Reap's Wat Damnak area, on the east side of the Siem Reap River, known for live music and creative cocktails. It's an editor's pick among the town's party bars and sits a short tuk-tuk ride from Pub Street, so it pairs easily with a night on the strip. Check Wild's own channels for opening hours and booking policies before you head out.
 faq:
   - q: Where is Wild in Siem Reap?
     a: It's in the Wat Damnak area, on the east side of the Siem Reap River, away from the Old Market and Pub Street on the west bank. A tuk-tuk or a PassApp or Grab ride gets you there quickly from anywhere in the centre.
   - q: What is Wild known for?
     a: Live music and creative cocktails. It's been picked out as an editor's pick among Siem Reap's pub street and party bars.
   - q: Do I need to book?
-    a: No booking policy is published here. Check Wild's official channels before you go, especially on live-music nights or if you're coming as a group.
+    a: Check Wild's official channels to see whether you need to book, especially on live-music nights or if you're coming as a group.
   - q: What are the opening hours?
-    a: Hours aren't confirmed here and newer bars change them often. Check the bar's social media or website on the day you plan to visit.
+    a: Newer bars often change their opening hours. Check the bar's social media or website on the day you plan to visit.
   - q: What else is nearby?
     a: Wat Damnak pagoda and the Center for Khmer Studies are in the same neighbourhood, along with plenty of restaurants. Pub Street, the Old Market and the Angkor Night Market are a short ride across the river.
 aiGenerated: true
@@ -61,7 +61,7 @@ Going home, a ride from an app is usually easier than flagging a tuk-tuk on a qu
 
 Cambodia's money works in two currencies at once. US dollars are used everywhere for prices, while change under a dollar often comes back in Khmer riel. Carry small notes in both. Some bars take cards, so ask before you rely on one.
 
-Tipping isn't required, but it is appreciated in bars that serve tourists. Leaving the riel change or rounding up is the usual approach. You won't find prices printed here, so read the menu or ask the bar staff for the current list.
+Tipping isn't required, but it is appreciated in bars that serve tourists. Leaving the riel change or rounding up is the usual approach. Check the menu or ask the bar staff for current prices.
 
 With creative cocktails, it pays to talk to the bartender. Say what you usually drink, sweet or bitter, gin or rum, and let them steer you. A greeting of *"sues-dei"* (hello) and *"aw-kun"* (thank you) goes a long way. If a band is playing, keep your conversation down during the set. Clapping between songs is normal.
 

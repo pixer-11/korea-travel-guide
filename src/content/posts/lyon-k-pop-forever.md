@@ -54,7 +54,7 @@ K-Pop Forever is a touring tribute show that celebrates K-pop hits. It is not a 
 
 This is a tribute production, and that shapes the night. You come for the songs and the choreography of the genre, performed live in a large indoor arena. The appeal is hearing a whole run of hits in one evening rather than one group's set list.
 
-The show's material does not name its performers or the songs on the set list, so this guide doesn't either. The arena is a modern indoor hall with a standing floor in front of the stage and banked seating rising around it. It is built for amplified shows like this one.
+The arena is a modern indoor hall with a standing floor in front of the stage and banked seating rising around it. It is built for amplified shows like this one.
 
 ## Tickets and the French seating terms
 

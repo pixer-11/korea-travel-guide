@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-1verse-2nd-world-tour-europe
-srcHash: '6bd8df129054'
+srcHash: 'eeeb33dca8f7'
 title: '1VERSE 2nd World Tour (Europe): fechas, entradas y recinto en Berlín'
 description: La fecha berlinesa de la 1VERSE 2nd World Tour (Europe) es el martes 26 de enero de 2027. El organizador publica en su web oficial el recinto y los enlaces de venta de entradas.
 quickAnswer: La fecha berlinesa de la 1VERSE 2nd World Tour (Europe) es el martes 26 de enero de 2027. El organizador publica en su web oficial el recinto y los enlaces de venta de entradas. Las fechas de Fráncfort y Múnich de la gira caen en ese mismo periodo. Para moverse por la ciudad, los fans suelen recurrir a los trenes y autobuses nocturnos de la BVG.
@@ -26,7 +26,7 @@ A finales de enero, Berlín es una ciudad fría y con pocas horas de luz. A medi
 
 ## Entradas, recinto y dónde consultar los detalles
 
-En su web oficial, el organizador publica el recinto, el horario de apertura de puertas y los enlaces de venta. Allí figuran también los precios y el plano de localidades, datos que esta guía omite de forma deliberada.
+En su web oficial, el organizador publica el recinto, el horario de apertura de puertas y los enlaces de venta. Allí figuran también los precios y el plano de localidades.
 
 Berlín cuenta con distintos tipos de recinto para los artistas internacionales de música pop. En Friedrichshain y Kreuzberg hay salas de conciertos de tamaño medio, y a orillas del Spree, junto a la East Side Gallery, se alza el gran pabellón. Cada uno aplica sus propias normas de acceso, y en su web detalla el tamaño de bolso permitido y los objetos que se pueden entrar.
 

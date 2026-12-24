@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-la-art-show-2027
-srcHash: '0a516770ee01'
+srcHash: 'b5842223c30e'
 title: 'LA Art Show 2027: fechas, entradas y sede (Los Ángeles)'
 description: Las fechas del LA Art Show 2027 son del 6 al 10 de enero de 2027, y su sede es el Centro de Convenciones de Los Ángeles (Los Angeles Convention Center), situado en 1201 South Figueroa Street, en pleno centro de Los Ángeles.
 quickAnswer: Las fechas del LA Art Show 2027 son del 6 al 10 de enero de 2027, y su sede es el Centro de Convenciones de Los Ángeles (Los Angeles Convention Center), en 1201 South Figueroa Street, en pleno centro de la ciudad. El sitio web oficial del LA Art Show publica las entradas, el horario de cada jornada y el programa de charlas y exposiciones especiales. La parada de metro más cercana es Pico Station, de las líneas A y E, a poca distancia a pie de la entrada.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al LA Art Show en transporte público?
     a: La parada ferroviaria más próxima es Pico Station, por la que pasan las líneas A y E del metro, y desde allí el centro de convenciones queda a pocos minutos a pie. Muchos visitantes optan por el tren para esquivar el tráfico del centro en los alrededores del pabellón deportivo vecino.
   - q: ¿Dónde se publican las entradas y los horarios?
-    a: 'En el sitio web oficial del LA Art Show figuran los enlaces de venta de entradas, el horario de cada jornada y el programa de charlas y exposiciones especiales. Aquí no se indican precios: las modalidades de entrada vigentes aparecen en el sitio oficial.'
+    a: En el sitio web oficial del LA Art Show figuran los enlaces de venta de entradas, el horario de cada jornada y el programa de charlas y exposiciones especiales.
   - q: ¿Cuánto tiempo conviene dedicar a la feria?
     a: Recorrer una sola vez todos los pasillos lleva como mínimo tres horas. Quienes conversan con los galeristas o vuelven a algún estand suelen quedarse buena parte del día, y algunos regresan una segunda jornada.
   - q: ¿Qué más hay cerca del Centro de Convenciones de Los Ángeles?

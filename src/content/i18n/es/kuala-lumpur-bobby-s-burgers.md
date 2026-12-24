@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-bobby-s-burgers
-srcHash: '2b742df556a3'
+srcHash: '192ed5794e12'
 title: 'Bobby''s Burgers: guía de viaje de Kuala Lumpur'
 description: Bobby's Burgers se encuentra dentro del centro comercial The Exchange TRX, en Kuala Lumpur, y es el primer local malasio del creador de contenido indonesio Bobby Saputra.
 quickAnswer: Bobby's Burgers se encuentra dentro del centro comercial The Exchange TRX, en Kuala Lumpur, y es el primer local malasio del creador de contenido indonesio Bobby Saputra. Todo gira en torno a un único plato estrella, la Bobby's Smash Burger de carne Angus, que desde su apertura atrae multitudes gracias únicamente al revuelo generado en redes sociales. Antes de ir, conviene confirmar el horario actual y si se aceptan reservas, ya que en una apertura tan mediática y reciente estos detalles pueden cambiar rápidamente.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué debería pedir?
     a: El plato estrella es la Bobby's Smash Burger, elaborada con carne Angus prensada fina sobre la plancha para lograr una corteza dorada y crujiente. Es el plato que ha hecho famosa a la marca.
   - q: ¿Hace falta reservar?
-    a: Al momento de redactar esta guía, la política de reservas no estaba confirmada. Conviene revisar las redes sociales oficiales de Bobby's Burgers el mismo día de la visita, ya que un local recién abierto y tan popular puede pasar de atender solo por orden de llegada a ofrecer reservas, o viceversa.
+    a: Conviene revisar las redes sociales oficiales de Bobby's Burgers el mismo día de la visita, ya que un local recién abierto y tan popular puede pasar de atender solo por orden de llegada a ofrecer reservas, o viceversa.
   - q: ¿Cómo evitar una espera larga?
     a: Lo mejor es llegar justo a la apertura del centro comercial o aprovechar la calma de un almuerzo entre semana, en lugar de ir un fin de semana por la noche, cuando coinciden el mayor tránsito de visitantes en TRX y el pico de popularidad de la hamburguesa en redes.
   - q: ¿Es un buen plan para pasar el día?
@@ -45,6 +45,6 @@ Como suele ocurrir con una apertura tan nueva y tan mediática, las mayores aglo
 - Antes de ir, conviene comprobar en las redes sociales de Bobby's Burgers si se están aceptando reservas, ya que una apertura tan popular suele empezar atendiendo solo por orden de llegada y añadir la opción de reservar más adelante, cuando baja la afluencia.
 - Si no hay reservas disponibles, llegar justo cuando abre el centro comercial o aprovechar la calma de un almuerzo entre semana suele funcionar mejor que ir un fin de semana por la noche.
 - Conviene tener un plan alternativo dentro de The Exchange TRX, ya que un centro comercial tan grande ofrece muchas otras opciones para comer si la espera se alarga demasiado.
-- Al momento de redactar esta guía no se habían confirmado los precios ni el menú completo, así que conviene tomar cualquier captura de pantalla que circule en internet como algo provisional y consultar la carta actualizada una vez en el local.
+- Conviene tomar las capturas de pantalla que circulen en internet como una referencia provisional y consultar la carta y los precios actualizados en el local.
 
 En los restaurantes de los centros comerciales de Malasia casi siempre se puede pagar en efectivo o con tarjeta, y cada vez es más común contar también con billeteras electrónicas; aun así, es mejor no dar por sentado ningún método de pago sin confirmarlo antes en la caja.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mehsana-national-maritime-games-2027
-srcHash: '2478edf4a2fd'
+srcHash: 'fd9c06ebe0da'
 title: 'Juegos Marítimos Nacionales 2027: fechas, entradas y sede (Mehsana)'
 description: Las fechas de los Juegos Marítimos Nacionales 2027 son del 5 al 12 de enero de 2027, y la sede es el campus de la Universidad Ganpat, cerca de Mehsana (Guyarat).
 quickAnswer: Las fechas de los Juegos Marítimos Nacionales 2027 (National Maritime Games) son del 5 al 12 de enero de 2027, y la sede es el campus de la Universidad Ganpat (Ganpat University Campus), cerca de Mehsana, en Guyarat. En esta primera edición compiten más de 5.000 participantes de todo el sector marítimo de la India en 28 disciplinas deportivas. El organizador publica las entradas y el calendario en nationalmaritimegames.org.
@@ -77,6 +77,6 @@ Más al norte, en Patan, se encuentra el **Rani ki Vav**, declarado Patrimonio d
 
 El organizador publica la información sobre entradas y el calendario de competición en su web oficial, nationalmaritimegames.org. Es la única fuente que indica qué disciplina corresponde a cada día y cómo accede el público.
 
-Esta guía no recoge los precios de las entradas. Las condiciones aplicables a los espectadores figuran en nationalmaritimegames.org.
+Las tarifas que se apliquen a los espectadores figuran en nationalmaritimegames.org.
 
 Con más de 5.000 participantes y ocho días de competición, las jornadas de mayor afluencia en el campus son las de la inauguración y las finales. Quienes prefieren pasear con más holgura entre las distintas sedes suelen optar por las sesiones de mitad de semana.

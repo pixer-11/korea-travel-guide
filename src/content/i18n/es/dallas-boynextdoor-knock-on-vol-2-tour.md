@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dallas-boynextdoor-knock-on-vol-2-tour
-srcHash: '25e93169472b'
+srcHash: '0254a3370418'
 title: 'Gira «KNOCK ON Vol.2» de BOYNEXTDOOR: fechas, entradas y recinto (Dallas)'
 description: El sexteto de K-pop BOYNEXTDOOR tenía programado un concierto en Dallas (Texas) el 22 de octubre de 2026. Era una de las paradas estadounidenses de «KNOCK ON Vol.2», su segunda gira propia.
 quickAnswer: Dallas (Texas) figuraba en el calendario de «KNOCK ON Vol.2», la segunda gira propia del sexteto de K-pop BOYNEXTDOOR. El concierto estaba previsto para el 22 de octubre de 2026 y era una de las paradas del grupo en Estados Unidos. BOYNEXTDOOR graba con KOZ Entertainment, y su comunidad de fans se reúne en Weverse.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo era el concierto de BOYNEXTDOOR en Dallas dentro de la gira KNOCK ON Vol.2?
     a: El concierto de Dallas estaba fijado para el jueves 22 de octubre de 2026.
   - q: ¿En qué recinto iba a ser la fecha de Dallas?
-    a: Aquí no se indica la sala concreta de la fecha del 22 de octubre. Los pabellones del área de Dallas se reparten entre Dallas, Arlington, Irving, Grand Prairie y Fort Worth.
+    a: El nombre del recinto figura en la entrada del concierto del 22 de octubre. Los pabellones del área de Dallas se reparten entre Dallas, Arlington, Irving, Grand Prairie y Fort Worth.
   - q: ¿Dónde se vendían las entradas?
     a: El precio de las entradas variaba según la categoría de asiento. En las giras de HYBE, la membresía de Weverse suele determinar quién accede a la preventa.
   - q: ¿Qué aeropuerto convenía más para el concierto de Dallas?

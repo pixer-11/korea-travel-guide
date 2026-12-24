@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: xi-an-xi-an-daxuexi-alley-mosque
-srcHash: 'd598072982e0'
+srcHash: '6f401e6caaa9'
 title: 'Mezquita del callejón Daxuexi de Xi''an: guía de viaje'
 description: En pleno Barrio Musulmán de Xi'an, la mezquita del callejón Daxuexi ocupa el número 94 de Daxuexi Xiang. Se llega en un breve paseo hacia el oeste desde la Torre del Tambor, saliendo de la calle Oeste (Xi Dajie).
-quickAnswer: En pleno Barrio Musulmán de Xi'an, la mezquita del callejón Daxuexi ocupa el número 94 de Daxuexi Xiang. Se llega en un breve paseo hacia el oeste desde la Torre del Tambor, saliendo de la calle Oeste (Xi Dajie). Sigue en activo como lugar de culto, responde al estilo de los patios tradicionales chinos y recibe muchos menos visitantes que la Gran Mezquita del callejón Huajue. Calcule entre 30 y 45 minutos de visita y vista con recato. Como aquí no se indica ningún horario, confírmelo en el lugar antes de ir.
+quickAnswer: En pleno Barrio Musulmán de Xi'an, la mezquita del callejón Daxuexi ocupa el número 94 de Daxuexi Xiang. Se llega en un breve paseo hacia el oeste desde la Torre del Tambor, saliendo de la calle Oeste (Xi Dajie). Sigue en activo como lugar de culto, responde al estilo de los patios tradicionales chinos y recibe muchos menos visitantes que la Gran Mezquita del callejón Huajue. Calcule entre 30 y 45 minutos de visita y vista con recato. Antes de ir, confirme el horario de apertura en la zona.
 faq:
   - q: ¿Dónde se encuentra exactamente la mezquita del callejón Daxuexi de Xi'an?
     a: En el 94 de Da Xue Xi Xiang, en el distrito de Lianhu. Es un estrecho callejón que sale hacia el norte desde la calle Oeste (Xi Dajie), justo al oeste de la Torre del Tambor, en el Barrio Musulmán.

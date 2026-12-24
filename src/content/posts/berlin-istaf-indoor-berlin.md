@@ -60,7 +60,7 @@ Indoor programmes are built around events that fit inside a building:
 - **Shot put**, thrown from a circle in the infield
 - **Middle-distance races** on the tight oval, with sharp banked bends
 
-The athletes and the full event programme for a given year come from the organiser. This guide doesn't list them.
+The athletes and the full event programme for a given year come from the organiser.
 
 ## Finding the Uber Arena
 

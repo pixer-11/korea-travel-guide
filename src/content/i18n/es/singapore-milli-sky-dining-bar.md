@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: singapore-milli-sky-dining-bar
-srcHash: '192740c6f974'
+srcHash: '63c3e1713694'
 title: 'Milli: Sky Dining & Bar: guía de viaje de Singapur'
 description: 'En la azotea de la Galería Nacional de Singapur (National Gallery Singapore), en pleno Distrito Cívico, se encuentra Milli: Sky Dining & Bar, a pocos minutos a pie de la estación de MRT City Hall.'
-quickAnswer: 'En la azotea de la Galería Nacional de Singapur (National Gallery Singapore), en pleno Distrito Cívico y a pocos minutos a pie de la estación de MRT City Hall, se encuentra Milli: Sky Dining & Bar. Abrió sus puertas el 31 May 2026 y ocupa dos plantas. El chef LG Han firma una cocina singapurense de mirada vanguardista, Vijay Mudaliar se encarga de los cócteles y hay sesiones de DJ sin entrada. Conviene reservar con antelación y consultar el horario vigente antes de ir, ya que aquí no se ha publicado.'
+quickAnswer: 'En la azotea de la Galería Nacional de Singapur (National Gallery Singapore), en pleno Distrito Cívico y a pocos minutos a pie de la estación de MRT City Hall, se encuentra Milli: Sky Dining & Bar. Abrió sus puertas el 31 May 2026 y ocupa dos plantas. El chef LG Han firma una cocina singapurense de mirada vanguardista, Vijay Mudaliar se encarga de los cócteles y hay sesiones de DJ sin entrada. Conviene reservar con antelación y consultar el horario vigente antes de ir.'
 faq:
   - q: '¿Cómo se llega a Milli: Sky Dining & Bar?'
     a: La estación de MRT más próxima es City Hall, en las líneas North-South y East-West. Desde allí se tarda unos cinco minutos a pie, bordeando el Padang, hasta la Galería Nacional de Singapur, en 1 St Andrew's Road. Milli ocupa la azotea del edificio.
   - q: ¿Hay que pagar entrada en Milli?
-    a: No. En Milli no se cobra entrada, ni siquiera cuando hay DJ. Aquí no se han publicado los precios de la comida y la bebida, así que conviene consultar la carta.
+    a: No. En Milli no se cobra entrada, ni siquiera cuando hay DJ. Consulte la carta para conocer los precios de la comida y la bebida.
   - q: ¿Cuál es el mejor momento para disfrutar de las vistas?
     a: Lo ideal es reservar mesa un poco antes de la puesta de sol, que durante todo el año llega poco después de las 7 de la tarde. Así podrá contemplar el Padang y Marina Bay primero con luz de día, después al atardecer y, por último, con el skyline ya iluminado. Antes de nada, consulte el horario vigente en los canales oficiales de Milli.
   - q: ¿Es necesario reservar?
@@ -53,4 +53,4 @@ Como Singapur está casi sobre el ecuador, el sol se pone prácticamente a la mi
 - **El tiempo:** las tormentas de tarde y de noche son frecuentes, sobre todo en los meses de monzón. Al reservar, pregunte si su mesa está a cubierto y qué se hace en la azotea cuando llueve.
 - **Duración:** calcule unas dos horas para cenar, o una si solo va a tomar algo en la barra.
 
-En las azoteas de Singapur suele exigirse un estilo elegante informal. Milli no ha publicado ningún código de vestimenta, así que conviene preguntarlo al reservar; más vale eso que arriesgarse a que no le dejen entrar por llevar chanclas.
+En las azoteas de Singapur suele exigirse un estilo elegante informal. Conviene preguntar por el código de vestimenta de Milli al reservar para evitar que le denieguen la entrada por llevar chanclas.

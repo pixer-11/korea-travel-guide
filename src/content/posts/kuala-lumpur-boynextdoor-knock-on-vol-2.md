@@ -27,7 +27,7 @@ gallery: []
 tags:
   - kuala lumpur
   - event
-quickAnswer: BOYNEXTDOOR KNOCK ON Vol.2 plays Kuala Lumpur on December 26, 2026, at Unifi Arena in Bukit Jalil, the indoor arena inside the National Sports Complex south of the city centre. The usual way in is the LRT Sri Petaling Line to Bukit Jalil station and then a walk across the sports complex grounds. Ticket tiers and seating sit with the show's promoter, and no prices are given here.
+quickAnswer: BOYNEXTDOOR KNOCK ON Vol.2 plays Kuala Lumpur on December 26, 2026, at Unifi Arena in Bukit Jalil, the indoor arena inside the National Sports Complex south of the city centre. The usual way in is the LRT Sri Petaling Line to Bukit Jalil station and then a walk across the sports complex grounds. The show's promoter handles ticket tiers and seating.
 faq:
   - q: When and where is BOYNEXTDOOR KNOCK ON Vol.2 in Kuala Lumpur?
     a: It is on Saturday, December 26, 2026, at Unifi Arena in the National Sports Complex in Bukit Jalil, south of central Kuala Lumpur. Many locals still call the venue by its earlier name, Axiata Arena.
@@ -73,7 +73,7 @@ Rail fares are paid with a Touch 'n Go card or a contactless bank card at the ga
 
 ## Tickets, tiers and the seat map
 
-The tiers and seat plan belong to the show's promoter and its ticketing partner. This guide gives no prices. Any figure you see quoted elsewhere without a source is a guess.
+The tiers and seat plan belong to the show's promoter and its ticketing partner. Any figure you see quoted elsewhere without a source is a guess.
 
 Here is how the arena layout usually works for seated shows like this one:
 

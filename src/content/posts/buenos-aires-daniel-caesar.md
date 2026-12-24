@@ -60,7 +60,7 @@ Later records pushed further:
 - ***NEVER ENOUGH*** (2023): includes "Always" and "Let Me Go".
 - **Features**: "Peaches" with Justin Bieber and Giveon brought him a far wider pop audience.
 
-No setlist is given here. Expect a gospel-shaded show built around his voice and a guitar more than a dance production.
+Expect a gospel-shaded show built around his voice and a guitar more than a dance production.
 
 ## Inside the Templo del Rock
 

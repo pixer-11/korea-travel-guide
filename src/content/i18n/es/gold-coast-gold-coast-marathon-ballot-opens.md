@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-gold-coast-marathon-ballot-opens
-srcHash: 'e106d87e2dfa'
+srcHash: '552fe6f49fe4'
 title: 'Apertura del sorteo del Maratón de Gold Coast: fechas, inscripciones y sede (Gold Coast)'
 description: 'Apertura del sorteo del Maratón de Gold Coast: el sorteo gratuito de plazas para 2027, que en esta carrera hace las veces de venta de entradas, está abierto del 8 de diciembre de 2026 al 8 de enero de 2027. Las fechas del fin de semana de carreras son el 3 y el 4 de julio de 2027.'
 quickAnswer: 'Apertura del sorteo del Maratón de Gold Coast: el sorteo gratuito de plazas para 2027, que en esta carrera hace las veces de venta de entradas, está abierto del 8 de diciembre de 2026 al 8 de enero de 2027. Las fechas del fin de semana de carreras son el 3 y el 4 de julio de 2027. La salida y la meta están en Broadwater Parklands, en Southport (Gold Coast). Events Management Queensland publica toda la información del sorteo en goldcoastmarathon.com.au/enter/.'
@@ -26,7 +26,7 @@ Conviene tener presentes dos calendarios. El sorteo para la edición de 2027 est
 
 Las fechas del fin de semana de carreras son el 3 y el 4 de julio de 2027. La organización corre a cargo de Events Management Queensland. En su web oficial, goldcoastmarathon.com.au, figuran tanto la página de inscripción, goldcoastmarathon.com.au/enter/, como la información general del evento.
 
-En esa misma web aparecen las cuotas de inscripción de cada distancia. Esta guía no las recoge porque varían de un año a otro.
+En esa misma web aparecen las cuotas de inscripción de cada distancia. Las cuotas varían de un año a otro.
 
 ## Broadwater Parklands, en Southport
 

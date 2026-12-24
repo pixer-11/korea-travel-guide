@@ -61,7 +61,7 @@ Miranda! is the Buenos Aires electropop duo of Ale Sergi and Juliana Gattas. The
 - "Tu Misterioso Alguien"
 - "Enamorada"
 
-This guide doesn't list the running order, set lengths or any guests. Teleticket's event page carries what the promoter publishes for the night.
+Teleticket's event page carries what the promoter publishes for the night.
 
 ## Costa 21, a concert field above the Costa Verde
 

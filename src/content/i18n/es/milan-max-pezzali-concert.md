@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-max-pezzali-concert
-srcHash: '179bf043f4c2'
+srcHash: '75716ccd833c'
 title: 'Concierto de Max Pezzali en Milán: fecha, entradas y recinto'
 description: El concierto de Max Pezzali en Milán se repite once noches, del 22 de diciembre de 2026 al 9 de enero de 2027, en el Unipol Dome, situado en el barrio de Santa Giulia, en el extremo sureste de la ciudad.
 quickAnswer: El concierto de Max Pezzali en Milán se repite once noches, del 22 de diciembre de 2026 al 9 de enero de 2027, en el Unipol Dome, situado en el barrio de Santa Giulia, en el extremo sureste de la ciudad. Lo más sencillo para llegar es tomar la línea amarilla de metro M3 o un tren hasta Rogoredo y recorrer después a pie el tramo que lleva a Santa Giulia. El organizador publica en su web oficial el horario de apertura de puertas y los enlaces de venta de entradas.
@@ -38,7 +38,7 @@ Repetto abandonó el grupo a mediados de los noventa. Pezzali conservó el nombr
 - "La regola dell'amico"
 - "Tieni il tempo"
 
-Como aquí no figura ningún repertorio oficial, conviene entender esta lista como su cancionero y no como el orden de las canciones. Lo que sí es seguro es el ambiente. Entre el público coinciden padres que compraron las casetes en su día y adolescentes que descubrieron estas canciones más tarde, y los estribillos suelen sonar más fuerte desde las gradas que desde el escenario.
+La lista anterior recoge una selección de su cancionero y no indica el orden de las canciones en el concierto. Lo que sí es seguro es el ambiente. Entre el público coinciden padres que compraron las casetes en su día y adolescentes que descubrieron estas canciones más tarde, y los estribillos suelen sonar más fuerte desde las gradas que desde el escenario.
 
 ## Cómo llegar a Santa Giulia
 
@@ -78,4 +78,4 @@ Los aficionados de fuera suelen alojarse cerca de Centrale o en los alrededores 
 
 ## Dónde encontrar la información
 
-El organizador publica en su web oficial la fecha, el horario de apertura de puertas y los enlaces de venta de entradas. Los canales del propio Max Pezzali recogen las fechas de su gira. La web del Unipol Dome informa sobre las normas del recinto, la accesibilidad y la política de bolsos. Esta guía no incluye precios ni horarios de actuación, ya que esos datos corresponden al organizador y al pabellón.
+El organizador publica en su web oficial la fecha, el horario de apertura de puertas y los enlaces de venta de entradas. Los canales del propio Max Pezzali recogen las fechas de su gira. La web del Unipol Dome informa sobre las normas del recinto, la accesibilidad y la política de bolsos. El organizador y el pabellón facilitan la información sobre precios y horarios de actuación.

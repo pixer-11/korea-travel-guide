@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: milan-kodaline-concert
-srcHash: '0ea7ad1d776b'
+srcHash: '2b69fb7454ae'
 title: 'Concierto de Kodaline en Milán: fechas, entradas y recinto'
 description: El concierto de Kodaline en Milán es el 3 de diciembre de 2026 en Alcatraz Milano, una gran sala de pie situada en la Via Valtellina, al norte de la ciudad.
-quickAnswer: El concierto de Kodaline en Milán es el 3 de diciembre de 2026 en Alcatraz Milano, una gran sala de pie situada en la Via Valtellina, al norte de la ciudad. La parada de metro más próxima es Maciachini, en la línea amarilla M3, a unos 10 minutos a pie. Los enlaces de compra corresponden a los vendedores oficiales del espectáculo; aquí no figuran precios ni horarios de actuación.
+quickAnswer: El concierto de Kodaline en Milán es el 3 de diciembre de 2026 en Alcatraz Milano, una gran sala de pie situada en la Via Valtellina, al norte de la ciudad. La parada de metro más próxima es Maciachini, en la línea amarilla M3, a unos 10 minutos a pie. Los vendedores oficiales del espectáculo facilitaban los enlaces de compra.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Kodaline en Milán?
     a: Kodaline actúa el 3 de diciembre de 2026 en Alcatraz Milano, Via Valtellina 25. La sala está en el límite norte del barrio de Isola.
@@ -40,7 +40,7 @@ Desde el Duomo, la M3 sube directamente hacia el norte hasta Maciachini, sin tra
 
 No es un recinto con asientos numerados, sino un concierto de pie. La pista se llena de delante hacia atrás y la barra se extiende por un lateral. Como el escenario está elevado y el espacio es más ancho que profundo, la visibilidad es aceptable desde casi cualquier punto.
 
-Esta guía no recoge ni el repertorio ni el grupo telonero de este concierto. La discografía de Kodaline arranca con su álbum de debut de 2013, *In a Perfect World*. Los seguidores suelen acudir con la idea de escuchar los primeros éxitos junto a material más reciente.
+La discografía de Kodaline arranca con su álbum de debut de 2013, *In a Perfect World*. Los seguidores suelen acudir con la idea de escuchar los primeros éxitos junto a material más reciente.
 
 A principios de diciembre, Milán es una ciudad fría y a menudo con niebla, donde anochece ya a media tarde. Dentro, en cambio, la sala abarrotada se calienta enseguida. Por eso el público suele vestirse por capas que puede quitarse y llevar en la mano.
 

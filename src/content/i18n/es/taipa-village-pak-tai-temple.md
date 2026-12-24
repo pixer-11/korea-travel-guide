@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipa-village-pak-tai-temple
-srcHash: 'f154930df53e'
+srcHash: 'e3ec2a354d6c'
 title: 'Templo de Pak Tai: guía de viaje por la Villa de Taipa'
 description: En la Villa de Taipa (Macao), a pocos minutos a pie de las tiendas de dulces y aperitivos de la Rua do Cunha, se encuentra el Templo de Pak Tai.
 quickAnswer: A pocos minutos a pie de las tiendas de dulces y aperitivos de la Rua do Cunha, en la Villa de Taipa (Macao), se alza el Templo de Pak Tai. Este pequeño y tranquilo santuario, construido en la década de 1840, está dedicado a Pak Tai, dios del norte. Para recorrer su interior bastan entre 15 y 20 minutos. Si lo combina con la Rua do Cunha y las Casas-Museo de Taipa, tendrá plan para media jornada.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay algún momento especial para visitarlo?
     a: El cumpleaños de Pak Tai se celebra el tercer día del tercer mes lunar. Tradicionalmente, esta fiesta trae a Taipa ópera cantonesa y grandes multitudes. El resto del año el templo suele estar tranquilo.
   - q: ¿Cuál es el horario de apertura?
-    a: No se publica un horario fiable. Infórmese en el lugar antes de desplazarse expresamente y procure ir durante las horas de luz.
+    a: Pregunte por el horario en la zona antes de desplazarse expresamente y procure ir durante las horas de luz.
 ---
 
 ## Una pequeña sala para el dios del norte
@@ -34,7 +34,7 @@ La Villa de Taipa (Vila da Taipa) es una pequeña cuadrícula de callejuelas sit
 - **En autobús:** varias líneas urbanas paran en la Villa de Taipa. Como los recorridos cambian, conviene consultar los nombres de las paradas en la web de transporte de Macao antes de salir.
 - **Desde la Rua do Cunha:** esta calle peatonal es la arteria principal de la villa. Recórrala hasta el final y siga caminando; el templo está muy cerca, en una pequeña plaza.
 
-No existe información fiable sobre el horario de apertura. Infórmese en el lugar antes de ir y procure llegar con luz de día.
+Pregunte por el horario de apertura en la zona antes de ir y procure llegar con luz de día.
 
 ## Cómo comportarse dentro del templo
 

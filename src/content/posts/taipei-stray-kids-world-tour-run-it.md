@@ -55,7 +55,7 @@ Picture the bowl filled with STAY, the fandom's name, every seat holding a Nachi
 
 The date is fixed: Saturday, December 12, 2026. This is a single Taipei stop on the RUN IT World Tour. Taipei Dome is the venue.
 
-The tour organiser publishes seating plans, ticket channels and entry rules on its official site and social accounts. Seat prices are posted there as well. Nothing on this page replaces those, and we don't print figures we haven't seen.
+The tour organiser publishes seating plans, ticket channels and entry rules on its official site and social accounts. Seat prices are posted there as well.
 
 For big K-pop dates in Taiwan, sales usually go through one authorised online ticketing platform. Resale outside that platform is where fans most often get burned, through duplicate e-tickets or tickets that never arrive.
 

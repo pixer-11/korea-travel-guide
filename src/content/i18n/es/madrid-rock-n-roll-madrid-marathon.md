@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-rock-n-roll-madrid-marathon
-srcHash: 'e7a9643fa7bc'
+srcHash: '909abc5719ff'
 title: 'Maratón Rock ''n'' Roll de Madrid: fechas, inscripciones y recorrido (Madrid)'
 description: La edición 2026 del Maratón Rock 'n' Roll de Madrid figura en el calendario para finales de 2026.
 quickAnswer: La edición 2026 del Maratón Rock 'n' Roll de Madrid figura en el calendario para finales de 2026. En la web oficial de la Rock 'n' Roll Running Series se publican la fecha exacta, las inscripciones (lo que para los corredores equivale a la «entrada») y el mapa del recorrido. Tradicionalmente, la carrera atraviesa el centro de Madrid y termina junto al parque de El Retiro. Verla desde la acera no cuesta nada.
@@ -26,7 +26,7 @@ Al pertenecer a este circuito internacional, la prueba atrae a corredores de tod
 
 ## Fechas, inscripciones y dónde consultar la información
 
-La edición de 2026 figura en el calendario para finales de 2026. La fecha exacta, las distancias, los enlaces de inscripción y el mapa del recorrido se publican en la web oficial de la Rock 'n' Roll Running Series. Es también allí donde se anuncian los precios y los límites de edad, motivo por el que esta guía no los incluye.
+La edición de 2026 figura en el calendario para finales de 2026. La fecha exacta, las distancias, los enlaces de inscripción y el mapa del recorrido se publican en la web oficial de la Rock 'n' Roll Running Series. En esa misma web se publican también los precios de inscripción y los límites de edad.
 
 Conviene tener en cuenta el calendario de años anteriores. Tradicionalmente, el maratón de Madrid se ha celebrado en primavera, a menudo a finales de abril. Desconfíe, por tanto, de las entradas de blogs y los hilos de foros antiguos que den una fecha primaveral. Para la edición actual, la referencia es la propia web de la carrera.
 

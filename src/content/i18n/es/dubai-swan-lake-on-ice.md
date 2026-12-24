@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-swan-lake-on-ice
-srcHash: 'e13c283a2640'
+srcHash: 'e707bfe5e084'
 title: 'El lago de los cisnes sobre hielo en Dubái: fechas, entradas y recinto'
 description: Las funciones de El lago de los cisnes sobre hielo en Dubái son en Dubai Opera, en Downtown Dubai, del jueves 14 al domingo 17 de enero de 2027.
 quickAnswer: Las funciones de El lago de los cisnes sobre hielo en Dubái son en Dubai Opera, en Downtown Dubai, del jueves 14 al domingo 17 de enero de 2027. Las entradas y el horario de las funciones se publican en dubaiopera.com. Para llegar en metro, la parada más cercana es Burj Khalifa/Dubai Mall, en la Línea Roja.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas y el recinto de El lago de los cisnes sobre hielo en Dubái?
     a: Las fechas son del jueves 14 al domingo 17 de enero de 2027. El recinto es Dubai Opera, situado en el Distrito de la Ópera (Opera District) de Downtown Dubai.
   - q: ¿Dónde se publican las entradas y los horarios?
-    a: En la página del espectáculo en dubaiopera.com, Dubai Opera publica los horarios de las funciones, el plano de la sala, los precios y los enlaces de compra. Aquí no se incluyen cifras, ya que la fuente fiable es la página oficial.
+    a: En la página del espectáculo en dubaiopera.com, Dubai Opera publica los horarios de las funciones, el plano de la sala, los precios y los enlaces de compra.
   - q: ¿Cuál es la estación de metro más cercana a Dubai Opera?
     a: Burj Khalifa/Dubai Mall, en la Línea Roja. Desde allí, una pasarela cubierta conduce hasta The Dubai Mall y después se llega a la Ópera caminando junto al lago Burj (Burj Lake). Desde el andén, la mayoría de la gente calcula entre 15 y 20 minutos.
   - q: ¿Hay alguna norma de vestimenta?

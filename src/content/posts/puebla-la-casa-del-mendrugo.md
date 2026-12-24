@@ -132,6 +132,6 @@ Meals in central Puebla are unhurried. The waiter won't bring the bill until you
 
 - **Tipping:** 10 to 15 percent is normal in Mexican sit-down restaurants. Say whether you want it added when you pay by card.
 - **Booking:** if you want a weekend table inside the busy window, reserve ahead or arrive early in the morning.
-- **Prices:** check the current menu at the table. Prices change, and we don't print them.
+- **Prices:** check the current menu at the table. Prices can change.
 
 The address puts you a few blocks east of the Zócalo and Puebla Cathedral. The Templo de la Compañía, the Jesuits' church on Calle 4 Sur, is a short walk north. To the south you'll find the antique stalls of the Callejón de los Sapos. You can walk to all of them, so plan the meal as one stop on a walk around the centre rather than a separate trip.

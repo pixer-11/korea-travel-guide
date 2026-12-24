@@ -51,7 +51,7 @@ eventVerifiedOn: '2026-12-01'
 
 Hedwig's Theme is probably the most recognisable celesta melody of the past 25 years. On Saturday, December 12, 2026, the Mystery Ensemble plays a multimedia tribute to the Harry Potter film music at Vakhtang Salaridze Concert Hall in Tbilisi.
 
-The format is a tribute concert. It is not a screening with a live orchestra or an official studio production. Expect live performance of the music with a visual layer alongside it. The programme and any running order belong to the ensemble, so this guide does not list pieces.
+The format is a tribute concert. It is not a screening with a live orchestra or an official studio production. Expect live performance of the music with a visual layer alongside it. The ensemble decides the programme and the order of the pieces.
 
 ## The scores behind the programme
 

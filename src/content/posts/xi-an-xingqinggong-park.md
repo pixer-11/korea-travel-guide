@@ -105,7 +105,7 @@ Budget an hour for a loop around the lake, or two if you want to sit, people-wat
 
 Xingqinggong was the primary residence of Emperor Xuanzong for much of his reign, and it's where a good chunk of the court drama around Yang Guifei, one of China's so-called Four Great Beauties, actually took place. Look for informational signage near the main pavilions; it's inconsistent in English, so having a basic grasp of the Xuanzong and Yang Guifei story before you arrive makes the walk mean a lot more.
 
-There's no admission gate charging a separate fee in the way a palace museum would; it functions as a public city park. Confirm current opening hours before visiting, since they're not listed here, but city parks in Xi'an typically open early and close in the evening.
+There's no admission gate charging a separate fee in the way a palace museum would; it functions as a public city park. Confirm current opening hours before visiting. City parks in Xi'an typically open early and close in the evening.
 
 ## Blending in with the morning regulars
 

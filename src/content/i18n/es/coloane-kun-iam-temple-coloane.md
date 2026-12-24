@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: coloane-kun-iam-temple-coloane
-srcHash: '68798f5528fd'
+srcHash: '4f9d34b0b11d'
 title: 'Templo de Kun Iam de Coloane: guía de viaje'
 description: En el antiguo pueblo de Coloane, al sur de Macao, se encuentra el Templo de Kun Iam, un pequeño santuario budista consagrado a la diosa de la Misericordia.
 quickAnswer: En el pueblo de Coloane, en el sur de Macao, se alza el Templo de Kun Iam, un pequeño santuario budista dedicado a la diosa de la Misericordia. Encaja sin esfuerzo en un paseo que pase por la capilla del pueblo, sus otros templos y las pastelerías de tartaletas de huevo. Bastan entre 15 y 20 minutos. Conviene ir con luz de día y no confundirlo con Kun Iam Tong, un templo mucho mayor situado en la península de Macao.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar al templo?
     a: Unos 15 a 20 minutos. Si lo combina con la Capilla de San Francisco Javier, el Templo de Tam Kung, el Templo de Tin Hau y Lord Stow's Bakery, tendrá media jornada completa en Coloane.
   - q: ¿Cuál es el mejor momento para visitarlo?
-    a: Un día laborable cualquiera y con luz de día. Las festividades de Kun Iam caen el día 19 de los meses lunares 2.º, 6.º y 9.º, cuando acuden más fieles. Como el horario de apertura no está confirmado, pregunte en el lugar antes de desplazarse expresamente.
+    a: Un día laborable cualquiera y con luz de día. Las festividades de Kun Iam caen el día 19 de los meses lunares 2.º, 6.º y 9.º, cuando acuden más fieles. Antes de desplazarse expresamente, infórmese en la zona sobre el horario de apertura.
   - q: ¿Hay normas para los visitantes dentro del templo?
     a: Vista con decoro y pase por encima del umbral elevado en lugar de pisarlo. No toque las ofrendas, deje espacio a los fieles y pida permiso antes de fotografiar a alguien que esté rezando.
 ---

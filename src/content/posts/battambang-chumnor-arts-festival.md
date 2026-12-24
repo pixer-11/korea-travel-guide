@@ -52,7 +52,7 @@ Battambang suits the idea. Phare Ponleu Selpak, the arts school founded in 1994 
 - **City:** Battambang, northwest Cambodia, on the Sangker River
 - **Theme:** community events and Khmer arts
 
-The organisers hold the venue, programme and entry information. This page doesn't repeat details we can't stand behind, so you won't find an invented lineup, start times or prices here.
+The organisers hold the venue, programme and entry information.
 
 December falls in Cambodia's cool, dry season. Rain is rare, days are warm, and evenings outdoors are comfortable. That matters for a festival where community events often spill into open-air spaces.
 

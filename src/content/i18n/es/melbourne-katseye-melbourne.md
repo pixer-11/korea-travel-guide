@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-katseye-melbourne
-srcHash: '054f915c4e84'
+srcHash: '6c3edf719aad'
 title: 'KATSEYE en Melbourne: fechas, entradas y recinto (Melbourne)'
 description: Las fechas de KATSEYE en Melbourne son el 23, 24 y 25 de febrero de 2027. Los tres conciertos son en el Rod Laver Arena, dentro de Melbourne Park, a poca distancia a pie al este del centro y de la estación de Flinders Street.
 quickAnswer: Las fechas de KATSEYE en Melbourne son el 23, 24 y 25 de febrero de 2027. Los tres conciertos son en el Rod Laver Arena, dentro de Melbourne Park, a un corto paseo al este del centro y de la estación de Flinders Street. En la página de eventos del sitio de Melbourne & Olympic Parks figuran los espectáculos del Rod Laver Arena con sus enlaces de venta de entradas. La mayoría del público llega en tranvía o en tren, ya que en las noches de evento los aparcamientos del recinto se llenan.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega al Rod Laver Arena?
     a: Desde la estación de Flinders Street hay unos 15 minutos a pie atravesando Birrarung Marr y cruzando el puente William Barak. La línea 70 del tranvía para justo delante del recinto, y las estaciones de Richmond y Jolimont quedan a poca distancia a pie. En las noches de concierto, las plazas de aparcamiento del recinto son escasas.
   - q: ¿Dónde se publican las entradas y la información de los conciertos?
-    a: En el sitio web de Melbourne & Olympic Parks figuran los eventos del Rod Laver Arena, junto con los enlaces de venta y las normas del recinto, como la política de bolsos. Ni el repertorio ni los horarios de actuación se recogen aquí.
+    a: En el sitio web de Melbourne & Olympic Parks figuran los eventos del Rod Laver Arena, junto con los enlaces de venta y las normas del recinto, como la política de bolsos.
   - q: ¿Qué tiempo hace en Melbourne a finales de febrero?
     a: 'Es el final del verano: hace calor, a veces mucho, y el tiempo es muy cambiante, ya que al anochecer puede entrar un viento fresco del sur. Como el recinto está cubierto, el tiempo solo influye en las colas y en el trayecto a pie de ida y vuelta. La mayoría de los habitantes de la ciudad lleva una prenda ligera de abrigo.'
   - q: ¿Dónde se puede comer cerca del Rod Laver Arena?
@@ -28,7 +28,7 @@ Las fechas de Melbourne son el 23, 24 y 25 de febrero de 2027, y las tres tienen
 
 KATSEYE es el grupo femenino global que HYBE y Geffen Records formaron a través de *The Debut: Dream Academy*, su programa de competición de 2023. Sus integrantes proceden de varios países. El grupo combina los métodos de formación del K-pop con un sonido pop estadounidense, y su primer lanzamiento, el EP de 2024 *SIS (Soft Is Strong)*, se abría con el sencillo «Debut».
 
-Los conciertos de Melbourne forman parte de la gira mundial del grupo. Aquí no se recoge ningún repertorio ni orden de canciones. Quienes siguen la gira suelen compartir en redes sociales las listas de canciones de las paradas anteriores, de modo que el público ya conoce los cortes de coreografía antes de que se apaguen las luces de la sala.
+Los conciertos de Melbourne forman parte de la gira mundial del grupo. Quienes siguen la gira suelen compartir en redes sociales las listas de canciones de las paradas anteriores, de modo que el público ya conoce los cortes de coreografía antes de que se apaguen las luces de la sala.
 
 ## El Rod Laver Arena y el paseo desde el centro
 

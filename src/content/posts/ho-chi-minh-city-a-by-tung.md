@@ -64,7 +64,7 @@ What does matter on the night:
 
 Treat this as a booking-only evening. Tasting-menu kitchens prepare for a known number of guests, and a buzzy new opening fills its seats quickly. Walking in on spec is a poor bet.
 
-Reserve through the restaurant's official channels. That is also where you should confirm the address, which nights it serves and the current menu price, because none of those are fixed facts we can print here. A new restaurant's details can still change.
+Reserve through the restaurant's official channels. That is also where you should confirm the address, which nights it serves and the current menu price. A new restaurant's details can still change.
 
 A few habits help in Saigon fine dining:
 

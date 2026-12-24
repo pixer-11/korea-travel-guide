@@ -58,7 +58,7 @@ Visitors usually stay in Ninh Kieu district. It is the walkable riverside core, 
 
 ## Start lines and the course
 
-The organiser publishes the start location, distance categories, cut-off times and race-kit collection details on its official race page. Registration also runs through that page. These details belong to the organiser, so this guide does not guess at them.
+The organiser publishes the start location, distance categories, cut-off times and race-kit collection details on its official race page. Registration also runs through that page.
 
 What is stable is the pattern. Road races in southern Vietnam start early in the morning to beat the heat, and the course closes by mid-morning. Runners typically collect bibs a day or two before. Most stay within a short ride of the start, because traffic closures make pre-dawn transport slow.
 

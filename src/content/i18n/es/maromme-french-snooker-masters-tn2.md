@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: maromme-french-snooker-masters-tn2
-srcHash: '352d92924a66'
+srcHash: '23315b809ff9'
 title: 'French Snooker Masters (TN2): fechas, entradas y sede (Maromme)'
 description: Las fechas de la edición de 2026 del French Snooker Masters (TN2) son el sábado 12 y el domingo 13 de diciembre de 2026, en Maromme, localidad situada en el extremo occidental de Ruan (Rouen), en Normandía.
 quickAnswer: Las fechas de la edición de 2026 del French Snooker Masters (TN2) son el sábado 12 y el domingo 13 de diciembre de 2026, en Maromme, en el extremo occidental de Ruan (Rouen), en Normandía. El torneo forma parte del circuito nacional francés de snooker. Sus organizadores publican la sede, las condiciones de acceso y la información para el público.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de evento es?
     a: Se trata de un torneo nacional (TN) del circuito francés de snooker. Es decir, snooker de competición nacional que se juega en una sala, no en un gran recinto con espectáculo, y el público sigue las partidas muy cerca de las mesas.
   - q: ¿Dónde se publica la información sobre la sede y el acceso?
-    a: Los organizadores del circuito nacional francés de snooker publican la dirección de la sede, el cuadro del torneo y la información para el público. Como aquí no figura ningún precio, cualquier tarifa de entrada la fijan ellos.
+    a: Los organizadores del circuito nacional francés de snooker publican la dirección de la sede, el cuadro del torneo y la información para el público. Si se cobra entrada, los organizadores fijan el precio.
   - q: ¿Qué más se puede hacer en los alrededores?
     a: Ruan queda a pocos minutos. En diciembre, su mercado navideño suele instalarse frente a la catedral de Notre-Dame, cerca del Gros-Horloge y de la plaza del Vieux-Marché.
 ---

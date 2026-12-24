@@ -56,7 +56,7 @@ For a lot of South American fans this is the nearest the tour gets. Dimash built
 
 Dimash Qudaibergen is a Kazakh singer known for a vocal range that runs from deep baritone to whistle-register notes. Many people outside Kazakhstan first saw him on the Chinese competition show *Singer* in 2017. His version of "SOS d'un terrien en détresse" there spread far beyond China.
 
-His repertoire mixes classical technique, pop and Kazakh folk. This guide doesn't list a setlist for any given night, so expect nothing in particular. His fans call themselves "Dears", and the community is famously international:
+His repertoire mixes classical technique, pop and Kazakh folk. His fans call themselves "Dears", and the community is famously international:
 
 - Fans travel from neighbouring countries for a single date.
 - National flags are a common sight in the crowd at his shows.

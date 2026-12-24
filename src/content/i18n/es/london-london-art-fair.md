@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-london-art-fair
-srcHash: 'e88c15317c98'
+srcHash: '485fe7faaec8'
 title: 'London Art Fair: fechas, entradas y sede (Londres)'
 description: Las fechas de la edición de 2027 de London Art Fair son del 20 al 24 de enero, en el Business Design Centre de Upper Street (Islington), con una velada de preestreno el 19 de enero.
 quickAnswer: Las fechas de la edición de 2027 de London Art Fair son del 20 al 24 de enero, en el Business Design Centre de Upper Street (Islington), con una velada de preestreno el 19 de enero. El organizador publica las entradas y la información para visitantes en londonartfair.co.uk. La parada de metro más próxima es Angel, en la línea Northern, a pocos minutos a pie de la entrada.
@@ -38,7 +38,7 @@ El horario de apertura de cada jornada, junto con las posibles sesiones nocturna
 
 ## Entradas y dónde encontrar la información
 
-El organizador publica las entradas, los horarios diarios y la información para visitantes en la página «Plan your visit» (planifique su visita) de londonartfair.co.uk. Al ser la única fuente sobre tipos de entrada y precios, aquí no se recoge ninguna cifra.
+El organizador publica las entradas, los horarios diarios y la información para visitantes en la página «Plan your visit» (planifique su visita) de londonartfair.co.uk. Esa página es la única fuente de información sobre los tipos de entrada y sus precios.
 
 En ediciones anteriores, la feria vendía entradas de día generales y, por separado, entradas para el preestreno. La combinación exacta para 2027 aparece en londonartfair.co.uk. Los asiduos suelen concebir la entrada como un plan de día completo: la nave es tan grande que, con una sola vuelta rápida, uno se deja sin ver la mitad de los estands.
 

@@ -51,7 +51,7 @@ The Philippines has one of the most committed K-pop audiences in Southeast Asia.
 
 ## Dates, tickets and where the show is
 
-The details sit in one place: the organiser publishes the date, venue, seat map and ticket links on its official tour pages. This guide gives the city and date but not a venue name, so nothing here should be read as naming the hall.
+The details sit in one place: the organiser publishes the date, venue, seat map and ticket links on its official tour pages.
 
 - **Date:** Saturday, November 28, 2026
 - **City:** Manila, Philippines

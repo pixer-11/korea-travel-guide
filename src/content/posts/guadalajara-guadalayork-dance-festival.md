@@ -30,7 +30,7 @@ faq:
   - q: What dance styles does the festival cover?
     a: Salsa, bachata, zouk and Afro-Cuban dance, with daytime workshops and evening social dancing. The organiser publishes the class schedule and teacher line-up through its own channels.
   - q: Where do tickets and passes come from?
-    a: The festival organiser sells passes and publishes ticket links and current pass types through its own channels. No prices are given here.
+    a: The festival organiser sells passes and publishes ticket links and current pass types through its own channels.
   - q: How do I get to Guadalajara for the festival?
     a: Most visitors fly into Guadalajara International Airport (GDL), south of the city. Authorised airport taxis and ride-hailing apps like Uber and DiDi connect to the hotel, and app cars are the usual way home after late socials.
   - q: What is there to do nearby between classes?

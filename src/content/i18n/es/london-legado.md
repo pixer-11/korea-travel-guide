@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-legado
-srcHash: '1edea83fc18a'
+srcHash: '8212e4223e03'
 title: 'Legado, en Londres: guía de viaje'
 description: Nieves Barragán Mohacho, la chef con estrella Michelin que está al frente de Sabor, en Mayfair, ha abierto en Shoreditch su nuevo restaurante londinense, Legado. Desde su inauguración, se ha convertido en una de las mesas más comentadas de la capital.
 quickAnswer: Nieves Barragán Mohacho, la chef con estrella Michelin que está al frente de Sabor, en Mayfair, ha abierto en Shoreditch su nuevo restaurante londinense, Legado. Desde su inauguración, se ha convertido en una de las mesas más comentadas de la capital. Conviene reservar con antelación y comprobar la dirección y el horario vigente en sus canales oficiales. Cuente con dedicarle toda una velada y con compartir los platos.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la estación más cercana a Legado?
     a: 'Shoreditch dispone de dos estaciones: Shoreditch High Street (London Overground) y Old Street (línea Northern). Liverpool Street queda a un corto paseo hacia el sur. Para saber cuál le conviene más, confirme la dirección exacta al reservar.'
   - q: ¿Cuál es el horario de Legado?
-    a: Consulte la web oficial del restaurante o su página de reservas antes de ir. En los locales recién abiertos el horario suele cambiar durante los primeros meses, por lo que no lo publicamos aquí.
+    a: Consulte la web oficial del restaurante o su página de reservas antes de ir. En los locales recién abiertos el horario suele cambiar durante los primeros meses.
   - q: ¿Qué más se puede hacer cerca de Legado, en Shoreditch?
     a: A poca distancia a pie se encuentran Brick Lane, Boxpark Shoreditch, Old Spitalfields Market y Redchurch Street. Los domingos por la mañana se celebra el mercado de flores de Columbia Road (Columbia Road Flower Market).
 ---
@@ -41,7 +41,7 @@ Su reputación es de dominio público. En Barrafina y en Sabor se dio a conocer 
 - Recetas centradas en el producto, en las que el ingrediente lleva la voz cantante
 - Comedores donde ver trabajar a los cocineros forma parte de la velada
 
-Aquí no publicamos la carta de Legado, y es a propósito: el restaurante es nuevo y es probable que el menú cambie. Consulte la carta actual en internet el mismo día en que reserve. Tenga en cuenta que el formato para compartir condicionará la manera de pedir. Si son dos, lo habitual es empezar con tres o cuatro platos y dejar margen para añadir más.
+Legado acaba de abrir y es probable que la carta cambie. Consulte la carta actual en internet el mismo día en que reserve. Tenga en cuenta que el formato para compartir condicionará la manera de pedir. Si son dos, lo habitual es empezar con tres o cuatro platos y dejar margen para añadir más.
 
 ## Cómo conseguir mesa en un restaurante recién inaugurado
 

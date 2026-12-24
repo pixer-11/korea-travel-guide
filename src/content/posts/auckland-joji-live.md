@@ -57,7 +57,7 @@ The songs people come for usually include:
 - **"Sanctuary"** and **"Run"**, from *Nectar* (2020)
 - **"Glimpse of Us"**, the 2022 piano ballad from *Smithereens* that became his biggest hit
 
-This guide doesn't list the setlist for this night, so treat that list as his catalogue, not a promise. Expect a crowd that knows every word of the quiet songs. An arena singing a piano ballad back at the stage is a big part of a Joji show.
+These songs are among Joji's best-known works. Expect a crowd that knows every word of the quiet songs. An arena singing a piano ballad back at the stage is a big part of a Joji show.
 
 Tommy Richman broke through in 2024 with "Million Dollar Baby", a falsetto-heavy track that took over short-form video that year. His set is the first part of the evening.
 

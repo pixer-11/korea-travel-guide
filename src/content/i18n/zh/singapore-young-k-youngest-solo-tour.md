@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-young-k-youngest-solo-tour
-srcHash: '72097e1c69bb'
+srcHash: '34f9f3118843'
 title: Young K「YOUNGEST」个人巡演新加坡站：日期、门票与场馆
 description: DAY6贝斯手Young K的首次个人海外巡演「YOUNGEST」，新加坡站日期为2027年1月23日，地点为波那维斯达（Buona Vista）的星宇剧场（The Star Theatre）。
 quickAnswer: 「YOUNGEST」是DAY6贝斯手Young K的首次个人海外巡演，新加坡站日期为2027年1月23日，地点为波那维斯达（Buona Vista）的星宇剧场（The Star Theatre）。门票和日程公布在ticketmaster.sg上；距离最近的地铁站是波那维斯达站，东西线和环线均可到达。
@@ -35,7 +35,7 @@ Young K在多伦多长大，在台上说英语毫不费力。这在新加坡相�
 - **场馆**：星宇剧场（The Star Theatre），星宇表演艺术中心（The Star Performing Arts Centre），1 Vista Exchange Green
 - **门票**：通过Ticketmaster Singapore在ticketmaster.sg发售
 
-座位图、票价分区和入场须知都公布在ticketmaster.sg上，本文不作罗列。本场演出的电子票转让和发放同样由Ticketmaster负责。歌迷吃亏上当，往往是在社交媒体上买了二手票，走官方平台才稳妥。
+座位图、票价分区和入场须知都公布在ticketmaster.sg上。本场演出的电子票转让和发放同样由Ticketmaster负责。歌迷吃亏上当，往往是在社交媒体上买了二手票，走官方平台才稳妥。
 
 ## 波那维斯达上方的三层看台
 

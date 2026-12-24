@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-lucy-concert
-srcHash: 'cbe7655ed9a8'
+srcHash: '619f973abc6d'
 title: 'Concierto de LUCY en Toronto: fecha, entradas y recinto'
 description: El concierto de LUCY en Toronto es el 4 de diciembre de 2026 en The Danforth Music Hall (147 Danforth Avenue), a pocos minutos a pie de la estación Broadview, en la línea 2 del TTC.
 quickAnswer: El concierto de LUCY en Toronto es el 4 de diciembre de 2026 en The Danforth Music Hall (147 Danforth Avenue), a pocos minutos a pie de la estación Broadview, en la línea 2 del TTC. La programación de la sala y los enlaces de venta de entradas figuran en su sitio web. Los aficionados suelen completar la velada cenando en alguno de los restaurantes del barrio griego (Greektown), repartidos a lo largo de Danforth.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de metro más cercana a The Danforth Music Hall?
     a: La estación Broadview (Broadview Station), en la línea 2 del TTC (Bloor–Danforth), a pocos minutos a pie hacia el este por Danforth Avenue. La estación Chester (Chester Station), una parada más al este, también queda a una distancia razonable a pie. Los torniquetes del TTC aceptan el pago acercando una tarjeta sin contacto o el teléfono.
   - q: ¿Dónde se venden las entradas?
-    a: El sitio web de The Danforth Music Hall recoge su programación y los enlaces oficiales de venta de entradas. Los precios y las zonas aparecen en la página de venta, no en esta guía.
+    a: El sitio web de The Danforth Music Hall recoge su programación y los enlaces oficiales de venta de entradas. Los precios y las zonas figuraban en la página de venta de entradas.
   - q: ¿El concierto es de pie o con asientos?
     a: En la mayoría de los conciertos, la sala cuenta con una pista de pie frente al escenario y con butacas fijas en el anfiteatro. El tipo de entrada indica a qué zona corresponde cada asistente.
   - q: ¿Dónde se puede comer cerca de la sala?
@@ -49,7 +49,7 @@ Para pasar los torniquetes del TTC basta con acercar una tarjeta de crédito sin
 
 El concierto es el viernes 4 de diciembre de 2026. La programación de la sala y los enlaces oficiales de venta de entradas figuran en el sitio web de The Danforth Music Hall. Comprar a través de esos enlaces evita pagar los recargos de la reventa, algo especialmente útil en una sala de este tamaño.
 
-Los horarios de apertura de puertas y de inicio del concierto cambian de un espectáculo a otro. Los precios de butaca y de pista aparecen en la propia página de venta, por lo que esta guía no los incluye.
+Los horarios de apertura de puertas y de inicio del concierto cambian de un espectáculo a otro. Los precios de butaca y de pista aparecen en la propia página de venta.
 
 ## Cómo suele ser una noche de banda coreana en Danforth
 

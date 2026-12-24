@@ -52,7 +52,7 @@ This edition is tied to Mérida's 485th anniversary. The Spanish founded the cit
 
 ## Registration, bibs and getting to the start
 
-A marathon has no ticket booth. For runners, the "ticket" is race registration. The organiser publishes entry details, categories and race-day rules on its official site, along with bib collection information. No price appears here because any figure would be a guess.
+A marathon has no ticket booth. For runners, the "ticket" is race registration. The organiser publishes entry details, categories and race-day rules on its official site, along with bib collection information.
 
 Spectators need nothing at all. The route runs on public streets, so watching costs nothing. Most visitors stay in the Centro Histórico or along Paseo de Montejo itself, which puts the start within walking distance. On race morning, road closures around the boulevard make walking easier than driving.
 

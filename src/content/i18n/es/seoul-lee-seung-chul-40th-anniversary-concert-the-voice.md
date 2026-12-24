@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-lee-seung-chul-40th-anniversary-concert-the-voice
-srcHash: '255cf418a641'
+srcHash: 'de80424bbc06'
 title: 'Concierto del 40.º aniversario de Lee Seung-chul, The Voice: fechas, entradas y recinto (Seúl)'
 description: El concierto del 40.º aniversario de Lee Seung-chul, The Voice, tiene como fechas del 4 al 6 de diciembre de 2026, en el KSPO Dome del Parque Olímpico de Seúl. Las entradas se venden a través del organizador del concierto y de su plataforma de venta asociada.
 quickAnswer: Las fechas del concierto del 40.º aniversario de Lee Seung-chul, The Voice, son del 4 al 6 de diciembre de 2026, en el KSPO Dome del Parque Olímpico de Seúl. Las entradas se venden a través del organizador del concierto y de su plataforma de venta asociada. La parada de metro más cercana es la estación Parque Olímpico (Olympic Park Station), de la línea 5. Al otro lado del parque, a poca distancia a pie, se encuentra la estación de Mongchontoseong, de la línea 8.
@@ -38,7 +38,7 @@ Las gradas del pabellón se elevan con mucha pendiente alrededor de una pista ce
 
 ## Entradas y asientos
 
-El organizador del concierto y su plataforma de venta asociada se encargan de los planos de asientos, los enlaces de compra y la hora de inicio de cada noche. Esta guía no indica precios. En Corea, el precio de las entradas de los conciertos suele variar según la zona: los asientos de pista son los más caros y los del anfiteatro superior, los más económicos.
+El organizador del concierto y su plataforma de venta asociada se encargan de los planos de asientos, los enlaces de compra y la hora de inicio de cada noche. En Corea, el precio de las entradas de los conciertos suele variar según la zona: los asientos de pista son los más caros y los del anfiteatro superior, los más económicos.
 
 Con tres noches, los aficionados tienen cierto margen para elegir. El público local suele decantarse por la última, la del 6 de diciembre, porque da por hecho que el concierto de cierre incluye algún bis adicional.
 

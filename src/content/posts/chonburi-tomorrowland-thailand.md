@@ -49,7 +49,7 @@ This is the brand's first full Asian outing. Until now, fans in the region have 
 
 The festival started in Boom in 2005. Brothers Manu and Michiel Beers founded it, and it built its name on two things: big electronic lineups and stage design that looks like theatre sets. Main stages are built around a story that changes from year to year. Fans fly in from more than a hundred countries.
 
-The Thai edition sits on that reputation. Expect a festival that cares about design as much as headliners, and a crowd that travels for it. This guide doesn't list the Thailand lineup or the stages.
+The Thai edition sits on that reputation. Expect a festival that cares about design as much as headliners, and a crowd that travels for it.
 
 ## Tickets, dates and where the details live
 
@@ -58,7 +58,7 @@ The official sources are simple to find:
 - **Dates:** December 11–13, 2026, three days
 - **Venue:** Wisdom Valley, Chonburi province
 - **Tickets and lineup:** the organiser publishes ticket links, the lineup and any packages on the official Tomorrowland website
-- **Prices:** shown on the official ticket pages, not repeated here
+- **Prices:** shown on the official ticket pages
 
 Tomorrowland usually sells several kinds of pass at its flagship events, from day tickets to full-weekend passes and travel bundles. In Belgium, demand has always outrun supply. Fans of the brand usually register on the official site and buy only through official channels, which avoids the resale scams that follow every big festival.
 

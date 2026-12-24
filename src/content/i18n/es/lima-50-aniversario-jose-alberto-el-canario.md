@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-50-aniversario-jose-alberto-el-canario
-srcHash: '7368fc0802c3'
+srcHash: '555148f2d050'
 title: '50 Aniversario José Alberto ''El Canario'': fechas, entradas y recinto (Lima)'
 description: El 50 Aniversario de José Alberto 'El Canario' es un concierto de salsa de una sola noche en Lima. Su fecha es el sábado 16 de enero de 2027, en la Explanada del Parque de la Exposición, en el Cercado de Lima.
 quickAnswer: El 50 Aniversario de José Alberto 'El Canario' es un concierto de salsa de una sola noche en Lima. Su fecha es el sábado 16 de enero de 2027, en la Explanada del Parque de la Exposición, en el Cercado de Lima. Las entradas y el horario del evento están publicados en Teleticket (compra.teleticket.com.pe). La mayoría del público llega al parque en taxi por aplicación o en el Metropolitano, que tiene la estación Estadio Nacional justo al lado.
@@ -29,7 +29,7 @@ La fecha es el sábado 16 de enero de 2027. El recinto es la Explanada del Parqu
 - **Recinto:** Explanada del Parque de la Exposición, Lima
 - **Entradas y horario:** Teleticket, en compra.teleticket.com.pe
 
-Las categorías de entradas, los precios, la hora de apertura de puertas y los posibles teloneros figuran en esa página de Teleticket. No los reproducimos aquí, ya que las cifras copiadas de segunda mano son precisamente las que acaban saliendo mal.
+Las categorías de entradas, los precios, la hora de apertura de puertas y los posibles teloneros figuran en esa página de Teleticket.
 
 ## El silbido detrás de "El Canario"
 
@@ -37,7 +37,7 @@ El apodo hay que tomarlo al pie de la letra. José Alberto silba, y lo hace en m
 
 Su carrera despegó en Típica 73, una de las enérgicas orquestas de salsa neoyorquinas de los años setenta. Más tarde emprendió el camino en solitario y se convirtió en una de las voces principales de la salsa romántica, ese estilo más suave y de letras de amor que dominó la radio latina desde finales de los ochenta.
 
-Un repertorio de cincuenta aniversario abarca, por tanto, mucho terreno. Puede incluir tanto la salsa bailable y cargada de metales de sus primeros años como los temas románticos, más pausados y pensados para corear. Esta guía no se pronuncia sobre el repertorio exacto: las listas de canciones que circulan de segunda mano son pura conjetura.
+Un repertorio de cincuenta aniversario abarca, por tanto, mucho terreno. Puede incluir tanto la salsa bailable y cargada de metales de sus primeros años como los temas románticos, más pausados y pensados para corear. Las listas de canciones que circulan de segunda mano son pura conjetura.
 
 ## Por qué Lima se vuelca con la salsa
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: iloilo-kasadyahan-festival
-srcHash: '81f6a5ae38b8'
+srcHash: 'd212d8505dfe'
 title: 'Festival Kasadyahan: fechas, entradas y recorrido (Iloilo)'
 description: La edición de 2027 del Festival Kasadyahan en Iloilo es el sábado 23 de enero de 2027, víspera del gran concurso dominical del fin de semana del Festival Dinagyang.
 quickAnswer: La edición de 2027 del Festival Kasadyahan en Iloilo es el sábado 23 de enero de 2027, víspera del gran concurso dominical del fin de semana del Festival Dinagyang. Se trata de un certamen regional de danza folclórica en el que comparsas de distintos municipios de Bisayas Occidentales (Western Visayas) bailan por las calles de la ciudad. Cualquiera puede verlo desde la acera, mientras que los asientos de las zonas del jurado suelen venderse aparte.
@@ -39,7 +39,7 @@ Hay dos maneras de presenciarlo.
 - **A lo largo del recorrido:** acceso libre. Uno se queda de pie o se sienta donde encuentre hueco y ve a los grupos mientras se desplazan de un puesto a otro.
 - **En las zonas del jurado:** normalmente hay tribunas o gradas con entrada de pago. Desde allí se aprecia la coreografía completa de cada comparsa desde el ángulo para el que fue concebida.
 
-No podemos indicar el precio de las entradas, ya que lo fijan los organizadores y figura junto a la venta de localidades. Las familias de la ciudad suelen convertir la acera en su butaca: llevan una esterilla o un taburete y se instalan allí toda la mañana.
+Los organizadores fijan el precio de las entradas y lo publican al poner las localidades a la venta. Las familias de la ciudad suelen convertir la acera en su butaca: llevan una esterilla o un taburete y se instalan allí toda la mañana.
 
 ## Cómo llegar a Iloilo el fin de semana del festival
 

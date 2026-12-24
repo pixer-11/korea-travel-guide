@@ -35,7 +35,7 @@ faq:
   - q: What's the easiest way to reach Scotiabank Arena?
     a: Union Station, served by TTC Line 1, GO Transit and the UP Express from Pearson Airport. The indoor PATH walkway connects the station to the arena, which helps on a February night.
   - q: Which songs is he known for?
-    a: '"Lemon", "Kick Back" from Chainsaw Man, "Peace Sign" from My Hero Academia and "Spinning Globe" from The Boy and the Heron. No setlist for the Toronto date is attached to this listing.'
+    a: '"Lemon", "Kick Back" from Chainsaw Man, "Peace Sign" from My Hero Academia and "Spinning Globe" from The Boy and the Heron.'
   - q: Where do out-of-town fans usually stay?
     a: Most stay near Union Station or in the Entertainment District along King Street West. Both are a short walk from the arena.
 aiGenerated: true
@@ -64,7 +64,7 @@ Western audiences mostly know him through anime and film:
 - **"Spinning Globe"**, the closing song of Miyazaki's *The Boy and the Heron*
 - **"Lemon"**, among the most-streamed Japanese songs of its era
 
-No setlist is attached to this listing. Expect a crowd that knows the Japanese lyrics and an anime fanbase that knows three songs by heart.
+Expect a crowd that knows the Japanese lyrics and an anime fanbase that knows three songs by heart.
 
 ## Reaching Bay Street in February
 

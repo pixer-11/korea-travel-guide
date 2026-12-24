@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-k-pop-fever
-srcHash: '3a877cbf7525'
+srcHash: 'e946802d2e18'
 title: 'K-Pop Fever: fechas, entradas y recinto (Estambul)'
 description: K-Pop Fever tiene una única función en Estambul, el 31 de enero de 2027. El escenario es el Turkcell Sahnesi de Zorlu PSM, el centro de artes escénicas del complejo Zorlu Center.
 quickAnswer: K-Pop Fever tiene una única función en Estambul, el 31 de enero de 2027. El escenario es el Turkcell Sahnesi de Zorlu PSM, el centro de artes escénicas del complejo Zorlu Center. Se trata de un espectáculo tributo en el que un elenco de 12 cantantes y bailarines interpreta grandes éxitos del K-pop con sus coreografías. Las entradas y los detalles del espectáculo están en zorlupsm.com.
@@ -30,7 +30,7 @@ El Turkcell Sahnesi es un auténtico auditorio teatral con gradas escalonadas, n
 
 Un espectáculo tributo está a medio camino entre el concierto y la revista escénica. Los 12 integrantes del elenco interpretan canciones y números de baile de todo el repertorio del género. El gran reclamo es la coreografía: una docena de cuerpos que alcanzan el mismo ángulo en el mismo compás, justo lo que los aficionados al K-pop pasan horas aprendiendo con vídeos de ensayos.
 
-Aquí no se publican ni el repertorio exacto ni la duración. Como la propia producción se presenta como internacional, cabe esperar un montaje concebido para viajar de gira y no una creación exclusiva para Estambul.
+Como la propia producción se presenta como internacional, cabe esperar un montaje concebido para viajar de gira y no una creación exclusiva para Estambul.
 
 ¿Quién acude? Los espectáculos tributo de este tipo suelen atraer a un público variado:
 

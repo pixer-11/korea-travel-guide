@@ -33,7 +33,7 @@ faq:
   - q: When and where is ENHYPEN's 'Blood Saga' concert in Abu Dhabi?
     a: The date is April 2, 2027, a Friday. The venue is Etihad Arena at Yas Bay on Yas Island, Abu Dhabi.
   - q: Where are tickets sold?
-    a: Tickets, seat maps and the event schedule are published on etihadarena.ae, Etihad Arena's official site. Prices appear there, not in this guide.
+    a: Tickets, seat maps and the event schedule are published on etihadarena.ae, Etihad Arena's official site. Ticket prices are also listed on the site.
   - q: How do people usually get to Etihad Arena?
     a: Most fans take a taxi, Uber or Careem. The drive from downtown Abu Dhabi is typically 25–35 minutes, and from Dubai a little over an hour. There is parking at Yas Bay for drivers.
   - q: Is this ENHYPEN's first concert in the Middle East?
@@ -58,7 +58,7 @@ The facts are short and fixed:
 - **Venue:** Etihad Arena, Yas Bay, Yas Island, Abu Dhabi
 - **Tickets and schedule:** published on etihadarena.ae, the arena's official site
 
-Seat maps, categories and door times all sit on etihadarena.ae. No price appears here on purpose, because the arena's ticket page is the only reliable source for one. Resale listings outside the official channel are a known risk at K-pop shows, so most fans stick to the arena's own sales.
+Seat maps, categories and door times all sit on etihadarena.ae. The arena's ticket page is the only reliable source for ticket prices. Resale listings outside the official channel are a known risk at K-pop shows, so most fans stick to the arena's own sales.
 
 ## Getting to Etihad Arena
 

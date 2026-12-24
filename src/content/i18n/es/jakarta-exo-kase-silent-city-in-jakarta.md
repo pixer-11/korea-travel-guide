@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-exo-kase-silent-city-in-jakarta
-srcHash: '041a6e2abe47'
+srcHash: 'df0b8366db16'
 title: 'EXO-KASE ''SILENT CITY'' en Yakarta: fechas, entradas y recinto'
 description: Con EXO-KASE 'SILENT CITY', Kai y Sehun llegan por primera vez a Indonesia con su gira de fan concerts. La cita en Yakarta es el 30 de enero de 2027 en el Beach City International Stadium, situado en Ancol, al norte de la ciudad.
 quickAnswer: Con EXO-KASE 'SILENT CITY', Kai y Sehun llegan por primera vez a Indonesia con su gira de fan concerts. La cita en Yakarta (Jakarta) es el 30 de enero de 2027 en el Beach City International Stadium, situado en Ancol, al norte de la ciudad. Las entradas y los planos de asientos están en la página oficial de venta del promotor, donde también figuran los precios vigentes. La mayoría de los fans llega a Ancol en coche o moto de aplicación o en Transjakarta. Antes de alcanzar el recinto, todos cruzan la puerta de acceso a Ancol.
@@ -22,7 +22,7 @@ faq:
 
 No se trata de un concierto completo de EXO, sino de un fan concert. EXO-KaSe es el dúo de Kai y Sehun, y 'SILENT CITY' es el nombre de su gira de fancons. La parada de Yakarta (Jakarta) tiene fecha el sábado 30 de enero de 2027 y supone la primera actuación de la pareja en Indonesia.
 
-Por lo general, un fancon tiene una dinámica distinta a la de un concierto convencional. Entre las actuaciones se intercalan charlas, juegos y momentos pensados para el público. Para las EXO-L que han seguido la carrera en solitario de Kai y los proyectos de Sehun, el gran atractivo es verlos juntos sobre el escenario. Por eso esta guía describe el formato del espectáculo y no una lista de canciones.
+Por lo general, un fancon tiene una dinámica distinta a la de un concierto convencional. Entre las actuaciones se intercalan charlas, juegos y momentos pensados para el público. Para las EXO-L que han seguido la carrera en solitario de Kai y los proyectos de Sehun, el gran atractivo es verlos juntos sobre el escenario.
 
 ## Beach City International Stadium
 

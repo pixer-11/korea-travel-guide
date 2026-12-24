@@ -71,7 +71,7 @@ The organiser's ticketing page carries everything that changes from show to show
 - any soundcheck or hi-touch add-ons attached to particular tiers
 - rules on recording, lightsticks and banners
 
-No price appears here, and that's deliberate. The ticketing page is the only place the real figure exists.
+The official ticket price is listed only on the ticketing page.
 
 Many Taiwanese ticketing platforms let buyers print or collect tickets at convenience-store kiosks. These are the ibon machines in 7-Eleven and FamiPort in FamilyMart. Overseas fans usually take this into account when picking a delivery method, because a kiosk pickup needs a local store visit on the trip.
 

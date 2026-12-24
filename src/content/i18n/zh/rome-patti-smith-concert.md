@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: rome-patti-smith-concert
-srcHash: '03dd3d6cea63'
+srcHash: '46e657091b20'
 title: 帕蒂·史密斯罗马演唱会：日期、门票与场馆
 description: 帕蒂·史密斯罗马演唱会的日期为2026年12月6日，地点是罗马音乐公园礼堂（Auditorium Parco della Musica），位于历史中心以北的弗拉米尼奥区（Flaminio）。
 quickAnswer: 帕蒂·史密斯罗马演唱会的日期为2026年12月6日，地点是罗马音乐公园礼堂（Auditorium Parco della Musica），位于历史中心以北的弗拉米尼奥区（Flaminio）。门票由礼堂自营的售票处和官网出售。大多数观众会先乘地铁A线到弗拉米尼奥站，再换乘2路有轨电车前往。
@@ -32,7 +32,7 @@ faq:
 - 往往演变成全场合唱的“People Have the Power”
 - “Dancing Barefoot”和“Pissing in a River”
 
-她还凭回忆录《只是孩子》（Just Kids）获得过美国国家图书奖，演唱会上常在歌曲之间穿插朗读和诗歌。本文没有列出这场演出的曲目单和乐队阵容，因此可以期待的是她的经典作品，而不是哪一首必唱的歌。
+她还凭回忆录《只是孩子》（Just Kids）获得过美国国家图书奖，演唱会上常在歌曲之间穿插朗读和诗歌。
 
 ## 前往Viale Pietro de Coubertin
 

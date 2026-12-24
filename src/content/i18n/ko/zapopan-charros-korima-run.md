@@ -1,10 +1,10 @@
 ---
 lang: ko
 slug: zapopan-charros-korima-run
-srcHash: '48f689528a28'
+srcHash: '78158820ff75'
 title: '차로스 코리마 런: 일정·참가 신청·장소 안내 (사포판)'
 description: 사포판의 차로스 코리마 런(Charros Kórima Run)은 3K와 5K로 구성된 자선 레이스입니다. 일정은 2027년 1월 24일 일요일, 장소는 아르코스 데 사포판 2a. 섹시온(Arcos de Zapopan 2a. Sección)입니다.
-quickAnswer: 사포판의 차로스 코리마 런(Charros Kórima Run)은 3K와 5K 두 종목으로 구성된 자선 레이스입니다. 일정은 2027년 1월 24일 일요일이고, 장소는 시 북부의 주택가인 아르코스 데 사포판 2a. 섹시온(Arcos de Zapopan 2a. Sección)입니다. 주최사는 아스데포르테(Asdeporte)이며, 참가 신청과 대회 세부 정보는 이 회사의 플랫폼에 공개되어 있습니다. 출발 시각과 참가비는 이 페이지에 싣지 않았습니다.
+quickAnswer: 사포판의 차로스 코리마 런(Charros Kórima Run)은 3K와 5K 두 종목으로 구성된 자선 레이스입니다. 일정은 2027년 1월 24일 일요일이고, 장소는 시 북부의 주택가인 아르코스 데 사포판 2a. 섹시온(Arcos de Zapopan 2a. Sección)입니다. 주최사는 아스데포르테(Asdeporte)이며, 참가 신청과 대회 세부 정보는 이 회사의 플랫폼에 공개되어 있습니다.
 faq:
   - q: 차로스 코리마 런의 일정과 장소는 어떻게 되나요?
     a: 일정은 2027년 1월 24일 일요일입니다. 장소는 할리스코주 사포판 북부의 주택가인 아르코스 데 사포판 2a. 섹시온(Arcos de Zapopan 2a. Sección)입니다.

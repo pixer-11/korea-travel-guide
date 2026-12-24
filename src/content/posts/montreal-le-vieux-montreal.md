@@ -1,6 +1,6 @@
 ---
 title: 'Le Vieux Montréal: Montreal Travel Guide (4.7★)'
-description: Le Vieux Montréal, the old quarter of Montreal, is pinned on this listing at Place d'Armes, the square facing Notre-Dame Basilica. 4.7★ (711 reviews). What visitors say, hours, and tips.
+description: Le Vieux Montréal is the old quarter of Montreal, and the best place to start is Place d'Armes, the square facing Notre-Dame Basilica. 4.7★ (711 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: hidden-gem
@@ -37,12 +37,7 @@ place:
 tags:
   - montreal
   - old quarter
-quickAnswer: >-
-  Le Vieux Montréal, the old quarter of Montreal, is pinned on this listing at
-  Place d'Armes, the square facing Notre-Dame Basilica. Take the Orange Line to
-  Place-d'Armes metro station and walk a few minutes downhill. Plan two to four
-  hours to cover the square, Rue Saint-Paul, Place Jacques-Cartier and the Old
-  Port on foot.
+quickAnswer: Le Vieux Montréal is the old quarter of Montreal, and the best place to start is Place d'Armes, the square facing Notre-Dame Basilica. Take the Orange Line to Place-d'Armes metro station and walk a few minutes downhill. Plan two to four hours to cover the square, Rue Saint-Paul, Place Jacques-Cartier and the Old Port on foot.
 faq:
   - q: What is the nearest metro station to Le Vieux Montréal at Place d'Armes?
     a: >-
@@ -75,16 +70,16 @@ faq:
       venue's current seasonal hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-02'
+updatedDate: '2026-12-24'
 ---
 
-Stand in the middle of Place d'Armes and turn slowly. In one full turn you take in close to three centuries of Montreal building: a Gothic Revival church front, a 17th-century seminary wall, a domed neoclassical bank and two early office towers. This listing is pinned to that square, and the square is the best place to begin Old Montreal.
+Stand in the middle of Place d'Armes and turn slowly. In one full turn you take in close to three centuries of Montreal building: a Gothic Revival church front, a 17th-century seminary wall, a domed neoclassical bank and two early office towers. There is no better place to begin Old Montreal.
 
 ## Starting on Place d'Armes
 
 The square is a paved rectangle around a single bronze monument. That statue is Paul de Chomedey de Maisonneuve, who founded the French settlement of Ville-Marie in 1642. Louis-Philippe Hébert sculpted it in the 1890s. The figures around its base are worth a closer look, and that includes the Iroquois figure on one corner.
 
-It is a working square, not a museum piece. Office workers cut across it, calèches (horse-drawn carriages) wait along the edges in the warmer months, and the steps of the basilica serve as everyone's meeting point. Sit on the base of the monument for a few minutes before you walk on. It shows you how the rest of the district is laid out.
+It is a working square, not a museum piece. Office workers cut across it, and the steps of the basilica serve as everyone's meeting point. Sit on the base of the monument for a few minutes before you walk on. It shows you how the rest of the district is laid out.
 
 ## Reading the Four Sides of the Square
 
@@ -129,12 +124,12 @@ A few practical habits:
 
 ## Seasons in the Old Stone Streets
 
-How the district feels depends heavily on the month. From late spring to early autumn the terraces on Place Jacques-Cartier fill up, street performers work the plazas, and the Old Port promenade is at its liveliest. That is also when calèches line Place d'Armes.
+How the district feels depends heavily on the month. From late spring to early autumn the terraces on Place Jacques-Cartier fill up, street performers work the plazas, and the Old Port promenade is at its liveliest. The horse-drawn carriages you see in older photos are gone: the city banned them from 2020.
 
 Winter is a different city. Montreal gets properly cold, and the cobbles can ice over, so walk carefully. The upside is that the stone facades look sharp under snow and the side streets are far quieter. Ducking into the basilica or Pointe-à-Callière is a good way to warm up between walks.
 
 Whatever the season, the quieter time on Place d'Armes tends to be early morning, before the walking tours and day visitors gather on the basilica steps. Evenings are worth seeing too: many facades in the old quarter are floodlit after dark.
 
-## Where This Listing Fits
+## A Few Hours or a Full Day
 
-This entry is fairly lightly reviewed, and that is a good reason to treat it as a starting pin rather than a single sight. Use Place d'Armes as the anchor, read the square, then let the slope carry you down to the river. A few hours covers the core. A full day lets you add a museum and a slow meal on Rue Saint-Paul.
+Use Place d'Armes as the anchor. Read the square, then let the slope carry you down to the river. A few hours covers the core. A full day lets you add a museum and a slow meal on Rue Saint-Paul.

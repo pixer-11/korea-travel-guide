@@ -22,12 +22,12 @@ gallery: []
 tags:
   - ho chi minh city
   - event
-quickAnswer: The Arena of Valor International Championship 2026 (AIC 2026) dates are December 3–27, 2026, in Ho Chi Minh City, Vietnam, where the game is known as Liên Quân Mobile. The organiser's channels carry the venue, match schedule and ticket links, and no ticket price appears in this guide.
+quickAnswer: The Arena of Valor International Championship 2026 (AIC 2026) dates are December 3–27, 2026, in Ho Chi Minh City, Vietnam, where the game is known as Liên Quân Mobile. The organiser's channels carry the venue, match schedule and ticket links.
 faq:
   - q: What are the dates of AIC 2026?
     a: The dates are December 3–27, 2026, and the whole tournament is in Ho Chi Minh City, Vietnam. The organiser's official Liên Quân Mobile channels carry the daily match schedule.
   - q: Where are AIC 2026 tickets and the venue listed?
-    a: Garena runs Arena of Valor in Vietnam under the name Liên Quân Mobile, and its official pages carry the venue details and ticket links. This guide gives no prices.
+    a: Garena runs Arena of Valor in Vietnam under the name Liên Quân Mobile, and its official pages carry the venue details and ticket links.
   - q: Which part of the tournament do travelling fans usually attend?
     a: Over a nearly four-week event, the knockout matches and the final usually sit toward the end of the window, before December 27. Fans who only want the decisive games tend to time their trip for that stretch.
   - q: How do I get from the airport to central Ho Chi Minh City?
@@ -53,11 +53,11 @@ The dates for AIC 2026 are December 3–27, 2026, and all of it is in Ho Chi Min
 
 Long esports events usually open with group or league-style matches and narrow into knockout rounds. That puts the biggest matches toward the end of the window. Fans travelling from abroad who want only the decisive series usually aim for the final stretch before December 27. Supporters of a particular team follow the bracket instead.
 
-The daily match order and the format belong to the organiser, and its official channels carry them. This guide does not list a lineup or start times.
+The daily match order and the format belong to the organiser, and its official channels carry them.
 
 ## Tickets and the venue
 
-AIC events have traditionally run under Garena, the game's publisher in Vietnam, and Liên Quân's official Vietnamese pages are where the venue, schedule and ticket links live. Those details are not reproduced here.
+AIC events have traditionally run under Garena, the game's publisher in Vietnam, and Liên Quân's official Vietnamese pages are where the venue, schedule and ticket links live.
 
 The same channels carry the livestream. A lot of Vietnamese fans watch the early days online and save the trip for the matches that matter most to them. Travellers who can't get into the hall still catch every game that way, with Vietnamese and English casts on the usual platforms.
 

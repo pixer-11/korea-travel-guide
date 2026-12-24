@@ -65,7 +65,7 @@ By the weekend, play narrows to fewer courts and the matches stretch longer. Sun
 
 ## Tickets, entry and the venue
 
-The organiser publishes the venue, the daily order of play and entry arrangements on its official channels. The Badminton World Federation's tournament calendar also lists the event with its draws and results. No prices or session times are given here.
+The organiser publishes the venue, the daily order of play and entry arrangements on its official channels. The Badminton World Federation's tournament calendar also lists the event with its draws and results.
 
 Order-of-play sheets at this level are usually set the evening before. Match times then depend on how long the previous matches run. A three-game women's doubles can push everything after it back by an hour, so courtside schedules are always approximate.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-somsak
-srcHash: '6a52314ecc6c'
+srcHash: '873e2baac479'
 title: 'Somsak en Bangkok: guía para visitantes'
 description: 'Somsak en Bangkok, Tailandia — un lugar nuevo y de moda: qué es, dónde está y cómo visitarlo.'
 quickAnswer: Somsak es un restaurante isaan (del noreste de Tailandia) de alto concepto en Ekkamai, Bangkok, creado por el equipo detrás de Fatboy Izakaya, construido en torno a una historia kitsch de un taxista ficticio de Bangkok que hizo fortuna en Escocia. Vale la pena ir por la decoración teatral y su versión ruidosa y festiva de los platos regionales tailandeses, más que por una cena tranquila. Espera un ambiente de bar-club, especialmente después de las 21:00. Reserva con antelación si es posible y confirma los horarios actuales, ya que los detalles de los lugares nuevos y de moda cambian rápido.
@@ -34,7 +34,7 @@ Dado el trazado en sois (callejones laterales) de la zona, conviene usar un pin 
 
 La comida isaan es la cocina del noreste de Tailandia — intensa, ácida, picante y a menudo a la parrilla o fermentada. En un restaurante con este concepto, se espera que el menú incluya los clásicos del género: som tam (ensalada de papaya verde), larb (ensalada de carne picada con hierbas y arroz tostado), carnes a la parrilla como moo yang o gai yang, y arroz glutinoso como acompañamiento base de todo.
 
-Como los platos y precios específicos de Somsak no se pudieron confirmar de forma independiente al momento de escribir esto, toma cualquier nombre de plato que veas en línea como una referencia y no como algo definitivo, y consulta el menú actual al llegar o a través de los canales propios del restaurante antes de hacerte expectativas sobre platos concretos.
+Toma los nombres de los platos que veas en internet como una referencia orientativa. Si tienes algún plato en mente, consulta la carta actual de Somsak al llegar o a través de los canales del restaurante.
 
 ## El ambiente: la cena como espectáculo
 

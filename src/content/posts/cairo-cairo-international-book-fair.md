@@ -31,7 +31,7 @@ faq:
   - q: What are the dates and venue of the Cairo International Book Fair 2027?
     a: The 58th edition is January 20 to February 2, 2027, at the Egypt International Exhibition Center in the Fifth Settlement, New Cairo. The State of Qatar is Guest of Honor.
   - q: Who organises the fair and where are ticket details?
-    a: The Egyptian General Book Organization organises it, and it is the source for ticket arrangements, opening times and the programme of talks and signings. No price is quoted here.
+    a: The Egyptian General Book Organization organises it, and it is the source for ticket arrangements, opening times and the programme of talks and signings.
   - q: How do visitors get to the Egypt International Exhibition Center?
     a: Most international visitors use ride-hailing apps like Uber or Careem, because the venue is in New Cairo, far east of downtown. Traffic decides how long the trip takes, so a ride outside rush hour is noticeably quicker.
   - q: When is the fair least crowded?

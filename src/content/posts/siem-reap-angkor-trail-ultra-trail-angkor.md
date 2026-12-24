@@ -50,7 +50,7 @@ This is a trail race, not a road marathon. The route runs through the Angkor Arc
 
 It pulls an international field. Runners fly in from across Asia, Europe and beyond, and that shapes the town for the weekend. Guesthouses fill with people carrying hydration vests, and breakfast conversations turn to cutoffs and foot care.
 
-The organiser publishes the race distances, start locations, cutoff times and entry links on its official site. Those details change from one edition to the next, so this guide does not repeat them.
+The organiser publishes the race distances, start locations, cutoff times and entry links on its official site. Those details change from one edition to the next.
 
 ## What Angkor feels like underfoot
 

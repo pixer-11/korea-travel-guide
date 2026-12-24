@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-sana-uluwatu
-srcHash: 'c83f1cdc8715'
+srcHash: '2ebca606b4c6'
 title: 'SANA Uluwatu: dónde comer en Bali'
 description: SANA Uluwatu es el restaurante australiano-asiático de servicio todo el día que funciona dentro del nuevo hotel NUJU, en Bingin, Uluwatu, y es una de las aperturas más comentadas de Bali en 2026.
 quickAnswer: SANA Uluwatu es el restaurante australiano-asiático de servicio todo el día que funciona dentro del nuevo hotel NUJU, en Bingin, Uluwatu, y es una de las aperturas más comentadas de Bali en 2026. Vale la pena ir por la teatral entrada junto a la carretera, por su carta que mezcla culturas y por la propuesta de postres; conviene reservar con antelación, ya que las mesas son muy solicitadas. Antes de ir, confirma directamente con NUJU los horarios vigentes y la política de reservas.
@@ -35,7 +35,7 @@ No esperes aquí una puesta de sol sobre el océano: SANA se encuentra en la car
 
 ## La comida: fusión australiana-asiática, con los postres como protagonistas
 
-La cocina de SANA se apoya en una carta australiana-asiática que combina platos occidentales típicos de brunch con sabores y técnicas asiáticas a lo largo de todo el servicio. Para esta guía no se confirmaron platos ni precios concretos, así que conviene consultar las publicaciones propias de SANA o la web del hotel NUJU antes de ir.
+La cocina de SANA se apoya en una carta australiana-asiática que combina platos occidentales típicos de brunch con sabores y técnicas asiáticas a lo largo de todo el servicio. Antes de ir, conviene consultar los platos y los precios en las publicaciones de SANA o en la web del hotel NUJU.
 
 Lo que aparece de forma constante en los primeros comentarios son los postres. Si solo vas a hacer una comida aquí, que sea una que termine con un dulce y no con un café rápido: son los postres los que están impulsando las visitas repetidas y las fotos.
 

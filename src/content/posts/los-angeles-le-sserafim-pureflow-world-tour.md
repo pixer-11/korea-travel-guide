@@ -46,7 +46,7 @@ draft: false
 
 The Los Angeles date is September 16, 2026. In the weeks after it, the Pureflow tour continues to Chicago, Washington DC, San Jose and Newark. That makes LA the West Coast night for most Southern California fans. San Jose is the only other stop in the state.
 
-Le Sserafim are a five-member South Korean group under Source Music, a HYBE label. The members are Kim Chaewon, Sakura, Huh Yunjin, Kazuha and Hong Eunchae. Since their 2022 debut with "Fearless", their catalogue has grown to include "Antifragile", "Unforgiven" and "Easy". This guide doesn't print a setlist for this show.
+Le Sserafim are a five-member South Korean group under Source Music, a HYBE label. The members are Kim Chaewon, Sakura, Huh Yunjin, Kazuha and Hong Eunchae. Since their 2022 debut with "Fearless", their catalogue has grown to include "Antifragile", "Unforgiven" and "Easy".
 
 ## Tickets, seats and resale
 

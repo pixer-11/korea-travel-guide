@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-city-ci-siamo
-srcHash: '3182aae8aace'
+srcHash: 'cb01ca68b9e8'
 title: Ci Siamo en la ciudad de Nueva York
 description: Ci Siamo es un restaurante italiano moderno del Union Square Hospitality Group de Danny Meyer, ubicado en la zona de Hudson Yards/Manhattan West, en Manhattan, conocido sobre todo por su Rigatoni Alla Gricia.
 quickAnswer: 'Ci Siamo es un restaurante italiano moderno del Union Square Hospitality Group de Danny Meyer, ubicado en la zona de Hudson Yards/Manhattan West, en Manhattan, conocido sobre todo por su Rigatoni Alla Gricia. Encabezó la lista Top 100 Places to Eat in the U.S. de Yelp en 2026, por lo que conseguir reserva es, sin duda, la parte más difícil de la visita: reserva con toda la anticipación que permita la plataforma y reconfirma el horario antes de ir.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué debería pedir?
     a: El Rigatoni Alla Gricia es el plato por el que más se conoce al restaurante y el que la mayoría de las reseñas señalan como imprescindible.
   - q: ¿Cuánto cuesta cenar?
-    a: Aquí no se detallan precios exactos, ya que el menú y los precios cambian; consulta el sitio oficial del restaurante o su ficha en Resy poco antes de tu visita.
+    a: El menú y los precios cambian, así que consulta el sitio oficial del restaurante o su ficha en Resy poco antes de tu visita.
   - q: ¿Qué más puedo hacer cerca?
     a: Combina tu comida con un paseo por las tiendas y la plaza pública de Hudson Yards, o continúa hacia el High Line, que pasa a solo unas cuadras.
 ---
@@ -34,7 +34,7 @@ En metro, la estación más cercana es 34th St–Hudson Yards, en la línea 7, q
 
 ## Qué esperar en la mesa
 
-El restaurante se centra en interpretaciones modernas de clásicos regionales italianos, más que en la tradición de salsa roja, con el Rigatoni Alla Gricia como plato estrella que vale la pena pedir en una primera visita. Más allá de eso, los detalles del menú —precios, rotaciones de temporada, formas de pasta además del plato insignia— cambian con la frecuencia suficiente como para que esta guía no se aventure a describirlos.
+El restaurante se centra en interpretaciones modernas de clásicos regionales italianos, más que en la tradición de salsa roja, con el Rigatoni Alla Gricia como plato estrella que vale la pena pedir en una primera visita. Los precios, los platos de temporada y los tipos de pasta que se ofrecen además del plato estrella cambian con frecuencia.
 
 Consulta el sitio oficial del restaurante o una plataforma de reservas como Resy la semana de tu visita para conocer la oferta vigente, ya que los restaurantes de USHG suelen ajustar sus menús por temporada.
 

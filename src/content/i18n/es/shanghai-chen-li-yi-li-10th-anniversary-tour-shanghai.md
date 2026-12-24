@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-chen-li-yi-li-10th-anniversary-tour-shanghai
-srcHash: '4bb411bd4f46'
+srcHash: '76d4b9f9eb3a'
 title: 'Gira del 10.º aniversario ''Yi Li'' de Chen Li en Shanghái: fechas, entradas y recinto (Shanghái)'
 description: La gira del 10.º aniversario 'Yi Li' de Chen Li tiene dos fechas en Shanghái, el 9 y el 10 de enero de 2027, y su recinto es el SPD Bank Oriental Sports Center, en Pudong.
 quickAnswer: La gira del 10.º aniversario 'Yi Li' de Chen Li tiene dos fechas en Shanghái, el 9 y el 10 de enero de 2027, y su recinto es el SPD Bank Oriental Sports Center, en Pudong. El pabellón cuenta con parada de metro propia, la estación Oriental Sports Center, donde paran las líneas 6, 8 y 11. En la China continental, las entradas para conciertos en pabellones suelen ser nominativas, por lo que los aficionados extranjeros normalmente las compran con los datos de su pasaporte.
@@ -22,7 +22,7 @@ faq:
 
 Las fechas de Shanghái son el 9 y el 10 de enero de 2027, es decir, un sábado y un domingo, y ambas noches forman parte de la gira 'Yi Li' con la que Chen Li conmemora su décimo aniversario. Los dos conciertos corresponden al SPD Bank Oriental Sports Center, situado en la orilla de Pudong del río Huangpu.
 
-Chen Li (陈粒) procede de la escena independiente china. Antes de emprender su carrera en solitario fue la voz principal del grupo Kongxiangjia, y en 2015 publicó su primer álbum, *Ru Ye*. Desde entonces, canciones como «Qimiao Nengli Ge» o «Xiao Ban» se han convertido para toda una generación en clásicos del karaoke y de las guitarras universitarias. Una gira de décimo aniversario supone un repaso a ese repertorio, pero el orden de las canciones es decisión exclusiva de la artista, de modo que esta guía no se aventura a adivinar el repertorio.
+Chen Li (陈粒) procede de la escena independiente china. Antes de emprender su carrera en solitario fue la voz principal del grupo Kongxiangjia, y en 2015 publicó su primer álbum, *Ru Ye*. Desde entonces, canciones como «Qimiao Nengli Ge» o «Xiao Ban» se han convertido para toda una generación en clásicos del karaoke y de las guitarras universitarias. Una gira de décimo aniversario supone un repaso a ese repertorio, y es la propia artista quien decide el orden de las canciones.
 
 ## Un pabellón a orillas del río
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jakarta-the-weeknd-after-hours-til-dawn-tour
-srcHash: '710928436cf0'
+srcHash: '120a31552372'
 title: 'The Weeknd en Yakarta: claves de la gira After Hours Til Dawn'
 description: La gira After Hours Til Dawn de The Weeknd tenía previstas dos fechas, el 26 y el 27 de septiembre de 2026, en el Estadio Internacional de Yakarta (Jakarta International Stadium). Iba a ser la primera parada del tour en el Sudeste Asiático.
-quickAnswer: La gira mundial AFTER HOURS TIL DAWN de The Weeknd tenía programadas dos noches en el Estadio Internacional de Yakarta (Jakarta International Stadium, JIS), el 26 y el 27 de septiembre de 2026. Con ellas, el tour iba a estrenarse en el Sudeste Asiático. Ambas fechas formaban una misma tanda de conciertos en Yakarta Norte, lo que obligaba a quienes venían de fuera a pasar varias noches en la ciudad. No llegaron a hacerse públicos ni el horario exacto de apertura de puertas ni detalles del repertorio o de las categorías de entradas. De las fechas de Yakarta se encargaba Live Nation Indonesia junto con el equipo de gira de The Weeknd.
+quickAnswer: La gira mundial AFTER HOURS TIL DAWN de The Weeknd tenía programadas dos noches en el Estadio Internacional de Yakarta (Jakarta International Stadium, JIS), el 26 y el 27 de septiembre de 2026. Con ellas, el tour iba a estrenarse en el Sudeste Asiático. Ambas fechas formaban una misma tanda de conciertos en Yakarta Norte, lo que obligaba a quienes venían de fuera a pasar varias noches en la ciudad. De las fechas de Yakarta se encargaba Live Nation Indonesia junto con el equipo de gira de The Weeknd.
 faq:
   - q: ¿Cuáles eran las fechas y la sede confirmadas?
     a: El 26 y el 27 de septiembre de 2026, en el Estadio Internacional de Yakarta (Jakarta International Stadium, JIS), situado en Tanjung Priok, en Yakarta Norte. Iba a ser la primera parada de la gira en el Sudeste Asiático.

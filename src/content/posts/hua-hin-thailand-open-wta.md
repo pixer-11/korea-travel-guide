@@ -51,7 +51,7 @@ The week builds from early rounds on the opening days to the singles and doubles
 
 ## Courts, tickets and the town around them
 
-Hua Hin has hosted WTA tennis before. Earlier editions of the Thailand Open and the Hua Hin Championships were played at True Arena Hua Hin, a hard-court complex inland from the beach strip. The wtatennis.com tournament page is the reference for this edition's venue and ticket links. No price is quoted here; the official ticket page carries current pricing.
+Hua Hin has hosted WTA tennis before. Earlier editions of the Thailand Open and the Hua Hin Championships were played at True Arena Hua Hin, a hard-court complex inland from the beach strip. The wtatennis.com tournament page is the reference for this edition's venue and ticket links. The official ticket page lists current prices.
 
 February is dry season on this stretch of the Gulf of Thailand. Days are sunny and hot, and outdoor stands get little shade around midday. Spectators usually bring:
 

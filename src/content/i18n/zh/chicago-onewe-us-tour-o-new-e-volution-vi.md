@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chicago-onewe-us-tour-o-new-e-volution-vi
-srcHash: 'c31cb53480a3'
+srcHash: 'a75a0bbacfdb'
 title: ONEWE美国巡演（O! NEW E!volution VI）芝加哥站：日期、门票与场馆
 description: ONEWE美国巡演（O! NEW E!volution VI）芝加哥站的日期为2027年1月15日（星期五），场馆为斯蒂庞克剧院（Studebaker Theater）。剧院位于卢普区（the Loop）南密歇根大道的美术大楼（Fine Arts Building）内。
 quickAnswer: ONEWE美国巡演（O! NEW E!volution VI）芝加哥站的日期为2027年1月15日（星期五），场馆为卢普区（the Loop）南密歇根大道美术大楼（Fine Arts Building）内的斯蒂庞克剧院（Studebaker Theater）。本次巡演共15座城市，于1月6日在纽约开幕，2月4日在西雅图收官。芝加哥站排在1月上旬，比纽约首站晚九天，离收官还早。离场馆最近的L线车站有Adams/Wabash、Harold Washington Library和Jackson。
@@ -75,7 +75,7 @@ K-pop演唱会有自己的一套惯例，在历史剧院看演出还会多出几
 - **拍摄礼仪。** 在这种前低后高的剧场里，整首歌都举着手机会挡住后排观众。大多数乐迷拍一两段就把手机放下。
 - **免费物料与交换。** 入口附近常有乐迷免费派发小卡和贴纸，接过一份并道声谢是基本礼貌。
 
-票务平台的结算页面列有当前各档票价和座位图，本文不提供具体价格。
+票务平台的结算页面列有当前各档票价和座位图。
 
 ## 演出前后
 

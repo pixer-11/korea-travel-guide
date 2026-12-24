@@ -57,7 +57,7 @@ The basics for this show are short.
 - **Promoter:** iME Indonesia
 - **Performer:** TXT (Tomorrow X Together)
 
-iME Indonesia is the promoter, so its official channels are where this concert's ticket links, seating plan and entry rules live. Door times, setlist and prices are not part of this guide. The promoter's announcements are the place for those, and resale listings outside its channels are where fans in Jakarta most often get burned.
+iME Indonesia is the promoter, so its official channels are where this concert's ticket links, seating plan and entry rules live. The promoter announces door times, the setlist and ticket prices. Resale listings outside its channels are where fans in Jakarta most often get burned.
 
 ## Inside BCIS at Ancol
 

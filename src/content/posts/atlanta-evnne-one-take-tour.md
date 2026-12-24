@@ -52,7 +52,7 @@ For fans in the Southeast, this is the nearby stop. People drive in from Charlot
 
 EVNNE is a boy group from Jellyfish Entertainment. Its members came out of the 2023 survival show *Boys Planet*, and the group debuted that September with the EP *Target: Me*.
 
-Their stage reputation rests on tight, high-energy choreography and a lot of vocal work during the dances. That's the kind of show "ONE TAKE" suggests: a performance meant to land in one go. Exact setlists and member line-ups shift from tour to tour, so this guide doesn't list who sings what.
+Their stage reputation rests on tight, high-energy choreography and a lot of vocal work during the dances. That's the kind of show "ONE TAKE" suggests: a performance meant to land in one go. Setlists and member line-ups vary from tour to tour.
 
 ## Tickets, venue and where the details live
 

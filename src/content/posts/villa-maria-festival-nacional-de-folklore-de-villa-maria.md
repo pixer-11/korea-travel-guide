@@ -58,7 +58,7 @@ Mid-February in central Córdoba is high summer. Nights are warm, and everything
 
 ## Tickets and the line-up
 
-Tickets for the 2027 edition are sold on feverup.com, the official ticket page. The nightly schedule and pricing are listed there too, and so are the different seating options. Prices are not given here, because the ticket page carries the current figures.
+Tickets for the 2027 edition are sold on feverup.com, the official ticket page. The nightly schedule and pricing are listed there too, and so are the different seating options. The ticket page shows current prices.
 
 Each night has its own bill, so people usually buy for the night with the acts they want rather than for the whole run. Argentine festival nights start late and finish late. Headliners often come on well after midnight, and crowds typically pace the evening around that.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-30th-istanbul-theatre-festival
-srcHash: '9eed833ae2d4'
+srcHash: '8df51398daac'
 title: '30.º Festival de Teatro de Estambul: fechas, entradas y sedes (Estambul)'
 description: El 30.º Festival de Teatro de Estambul tiene sus fechas del 22 de octubre al 3 de diciembre de 2026, con producciones turcas e internacionales repartidas por varias salas de la ciudad.
 quickAnswer: Las fechas del 30.º Festival de Teatro de Estambul son del 22 de octubre al 3 de diciembre de 2026. Su programa reúne producciones turcas e internacionales en distintas salas de la ciudad. Lo organiza el İKSV (Fundación de Cultura y Artes de Estambul), que publica en su web oficial la programación, las sedes y los enlaces de venta de entradas.
@@ -28,7 +28,7 @@ En la programación conviven compañías turcas y producciones internacionales, 
 
 El festival lo organiza el İKSV. Esta fundación sin ánimo de lucro, la Fundación de Cultura y Artes de Estambul, está detrás de los veteranos festivales de música, cine y jazz de la ciudad, así como de la Bienal de Estambul. Junto a todos ellos, el de teatro es una de las citas fijas del calendario cultural.
 
-En su web oficial, iksv.org, el organizador publica las fechas, la sala de cada función y los enlaces de venta de entradas. Es la única fuente fiable sobre el cartel de 2026. Esta guía no menciona producciones concretas, ya que anunciar la programación le corresponde al İKSV.
+En su web oficial, iksv.org, el organizador publica las fechas, la sala de cada función y los enlaces de venta de entradas. Es la única fuente fiable sobre el cartel de 2026. El İKSV se encarga de anunciar la programación.
 
 La sede del İKSV es el edificio Nejat Eczacıbaşı, en Şişhane, en lo alto de la cuesta que baja hacia Karaköy. Sirve de buena referencia para orientarse en Beyoğlu.
 

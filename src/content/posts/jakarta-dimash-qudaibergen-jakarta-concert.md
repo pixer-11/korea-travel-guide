@@ -40,7 +40,7 @@ faq:
   - q: Will the weather be a problem in December?
     a: The hall is indoors and air-conditioned. December is rainy season in Jakarta, though, and evening downpours are common, so fans usually carry an umbrella or poncho for the walk from the station.
   - q: What songs might Dimash perform?
-    a: The setlist isn't known. His best-known songs include "SOS d'un terrien en détresse", "Opera 2", "Daididau", "Love of Tired Swans" and "Stranger".
+    a: His best-known songs include "SOS d'un terrien en détresse", "Opera 2", "Daididau", "Love of Tired Swans" and "Stranger".
   - q: Where can I eat or stay near the venue?
     a: Plaza Senayan, Senayan City and FX Sudirman are all next to the GBK complex. Visitors usually stay along the Sudirman–Thamrin corridor or in SCBD, both easy to reach on the MRT.
 aiGenerated: true

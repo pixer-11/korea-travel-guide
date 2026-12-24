@@ -17,7 +17,7 @@ faq:
   - q: What should I order?
     a: The draw is the range of bluefin tuna preparations, from raw sashimi-style cuts to grilled and stewed versions. Ask staff about tasting formats to sample several cuts in one visit.
   - q: What are the opening hours and prices?
-    a: These weren't confirmed at the time of writing since the Madrid location recently opened. Check El Campero's official channels or call ahead before visiting.
+    a: The Madrid location opened recently, so check El Campero's official channels or call ahead for current hours and prices.
   - q: What's nearby if I want to combine this with sightseeing?
     a: Salamanca is close to Retiro Park and Madrid's main shopping streets, making it easy to pair a meal here with an afternoon of walking and browsing.
 aiGenerated: true
@@ -63,7 +63,7 @@ A few practical notes:
 - Confirm current opening hours and reservation policy the same day you plan to visit
 - Ask about tasting-style options if you want to sample multiple tuna cuts rather than committing to one dish
 
-Because menu composition and pricing weren't confirmed at the time of writing, treat any specific dish name or price you see elsewhere as provisional until you check the restaurant's own channels.
+Treat any dish names or prices you see elsewhere as provisional until you check the restaurant's own channels.
 
 ## How to visit like a local
 

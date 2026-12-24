@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chicago-katseye-wildworld-tour
-srcHash: '0e15428de67d'
+srcHash: 'e3d4a70e0473'
 title: KATSEYE Wildworld巡演芝加哥站：日期、门票与场馆
 description: KATSEYE Wildworld巡演芝加哥站的日程为2026年11月5日（星期四），场馆是位于芝加哥近西区（Near West Side）1901 W. Madison Street的联合中心（United Center）。
 quickAnswer: KATSEYE Wildworld巡演芝加哥站的日程为2026年11月5日（星期四），场馆是位于近西区（Near West Side）1901 W. Madison Street的联合中心（United Center）。场馆在卢普区（the Loop）以西约2英里处。大多数歌迷搭乘芝加哥交通局（CTA）的#19联合中心快线或#20麦迪逊线公交前往，也有人从绿线、粉线车站步行过去。
@@ -28,7 +28,7 @@ KATSEYE在联合中心的演出日期为2026年11月5日。这一天是星期四
 
 KATSEYE诞生于HYBE与格芬唱片（Geffen Records）联合打造的选秀节目《The Debut: Dream Academy》，节目面向全球招募成员。最终成团的这支女子组合，既有韩国偶像练习生体系的底子，又以美式流行为根基。成员来自多个国家，这一点在台下也听得出来：跟着合唱的歌迷口音五花八门。
 
-“Debut”“Touch”“Gnarly”等歌曲最早是在网上走红的。歌迷往往不光会唱，连舞蹈动作也烂熟于心。到了舞蹈段落，台下手机会齐刷刷举起来，应援口号也会准时响起。本文不列出巡演曲目单及嘉宾表演。
+“Debut”“Touch”“Gnarly”等歌曲最早是在网上走红的。歌迷往往不光会唱，连舞蹈动作也烂熟于心。到了舞蹈段落，台下手机会齐刷刷举起来，应援口号也会准时响起。
 
 ## 前往近西区
 
@@ -65,4 +65,3 @@ KATSEYE诞生于HYBE与格芬唱片（Geffen Records）联合打造的选秀节�
 
 基本信息很简单：KATSEYE、Wildworld巡演、联合中心，以及2026年11月5日。场馆演出及其官方购票链接刊登在联合中心的活动日程上。转售网站独立于这一官方首发渠道之外，大型粉丝群体的歌迷在重要场次前后常会互相提醒留意虚假票源。
 
-本文没有收录票价、开门时间和演出时长。

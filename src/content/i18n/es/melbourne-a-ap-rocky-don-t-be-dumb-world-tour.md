@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-a-ap-rocky-don-t-be-dumb-world-tour
-srcHash: 'c9d156907505'
+srcHash: '3b38eef6d81c'
 title: 'A$AP Rocky en Melbourne con el Don''t Be Dumb World Tour: fechas, entradas y recinto'
 description: El Don't Be Dumb World Tour de A$AP Rocky ocupa varias noches del Rod Laver Arena de Melbourne, del 5 al 7 de diciembre de 2026.
 quickAnswer: El Don't Be Dumb World Tour de A$AP Rocky ocupa varias noches del Rod Laver Arena de Melbourne, del 5 al 7 de diciembre de 2026. El recinto está en Melbourne Park, a poca distancia de Flinders Street, en el centro de la ciudad, tanto a pie como en tranvía. Los enlaces para comprar entradas se encuentran en la web del organizador de la gira y en la ficha del evento del propio recinto.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: Las entradas de cada noche se venden a través del organizador de la gira y en la página oficial del evento del recinto. Las páginas de reventa no oficiales son el origen habitual de las entradas no válidas.
   - q: ¿Quién abre los conciertos de A$AP Rocky en Melbourne?
-    a: Esta guía no incluye teloneros ni horarios. Figuran en la ficha oficial del evento.
+    a: Los teloneros y los horarios de actuación figuran en la ficha oficial del evento.
   - q: ¿Se puede pagar en efectivo en el recinto? ¿Hay que dejar propina?
     a: En los recintos de Melbourne lo habitual es pagar con tarjeta o con el móvil. En las barras y los puestos de comida no se esperan propinas. Si piensa comprar alcohol, lleve un documento de identidad con fotografía.
 ---
@@ -24,7 +24,7 @@ A$AP Rocky no se limita a una sola noche en Melbourne. Las fechas del Don't Be D
 
 Eso da margen para elegir. Cada noche es un concierto independiente con su propia entrada. Como principios de diciembre coincide con la cuenta atrás hacia la Navidad y con la llegada del verano, el público de Melbourne suele escoger la fecha que mejor encaja con sus planes de fin de semana.
 
-El rapero de Harlem se dio a conocer con el colectivo A$AP Mob. Su repertorio abarca desde la mixtape *Live.Love.A$AP* hasta *Long.Live.A$AP*, *At.Long.Last.A$AP* y *Testing*. Es un público que se sabe de memoria cada verso de "F**kin' Problems" y de "Praise the Lord (Da Shine)". Aquí no figuran teloneros ni horarios.
+El rapero de Harlem se dio a conocer con el colectivo A$AP Mob. Su repertorio abarca desde la mixtape *Live.Love.A$AP* hasta *Long.Live.A$AP*, *At.Long.Last.A$AP* y *Testing*. Es un público que se sabe de memoria cada verso de "F**kin' Problems" y de "Praise the Lord (Da Shine)".
 
 ## Un recinto a orillas del río
 

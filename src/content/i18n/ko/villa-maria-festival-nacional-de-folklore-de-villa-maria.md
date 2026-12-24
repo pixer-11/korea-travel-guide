@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: villa-maria-festival-nacional-de-folklore-de-villa-maria
-srcHash: '0775da341eac'
+srcHash: 'a27fb0fded89'
 title: '비야마리아 전국 민속 축제: 일정, 티켓, 공연장 안내 (비야마리아)'
 description: 제59회를 맞아 '국제 페냐 축제(Festival Internacional de Peñas)'라는 이름을 내건 비야마리아 전국 민속 축제(Festival Nacional de Folklore de Villa María)는 2027년 2월 11일(목)부터 2월 15일(월)까지 닷새 밤 일정입니다. 무대는 코르도바주 비야마리아의 안피테아트로 무니시팔 센테나리오(Anfiteatro Municipal Centenario)입니다.
 quickAnswer: 제59회를 맞아 '국제 페냐 축제(Festival Internacional de Peñas)'라는 이름을 내건 비야마리아 전국 민속 축제(Festival Nacional de Folklore de Villa María)는 2027년 2월 11일(목)부터 2월 15일(월)까지 닷새 밤 일정입니다. 장소는 코르도바주 비야마리아의 안피테아트로 무니시팔 센테나리오(Anfiteatro Municipal Centenario)입니다. 티켓과 공연 일정은 feverup.com에 올라와 있습니다.
@@ -35,7 +35,7 @@ faq:
 
 ## 티켓과 출연진
 
-2027년 축제 티켓은 공식 티켓 페이지인 feverup.com에서 판매합니다. 밤별 공연 일정과 가격, 좌석 종류도 같은 페이지에 나와 있습니다. 최신 가격은 티켓 페이지에서 볼 수 있으므로 이 글에서는 따로 소개하지 않습니다.
+2027년 축제 티켓은 공식 티켓 페이지인 feverup.com에서 판매합니다. 밤별 공연 일정과 가격, 좌석 종류도 같은 페이지에 나와 있습니다. 티켓 페이지에는 최신 가격이 표시됩니다.
 
 밤마다 출연진이 다르기 때문에 보통은 전 일정을 사기보다 보고 싶은 가수가 나오는 날의 티켓만 삽니다. 아르헨티나의 축제는 밤늦게 시작해서 밤늦게 끝납니다. 헤드라이너는 자정을 훌쩍 넘겨서야 무대에 서는 경우가 많고, 관객들도 대개 그 시간에 맞춰 저녁을 보냅니다.
 

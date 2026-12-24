@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-crown-australian-open-golf
-srcHash: '92a28fcbc28d'
+srcHash: '17592721911f'
 title: 'Crown Australian Open (golf): fechas, entradas y sede (Melbourne)'
 description: Las fechas del Crown Australian Open (golf) en Melbourne son del jueves 3 al lunes 7 de diciembre de 2026, dentro del calendario del DP World Tour.
 quickAnswer: Las fechas del Crown Australian Open (golf) en Melbourne son del jueves 3 al lunes 7 de diciembre de 2026, dentro del calendario del DP World Tour. Golf Australia, entidad organizadora, publica en la web oficial del torneo el campo anfitrión, el programa de cada jornada y los enlaces para adquirir entradas. Como la mayoría del público pasa el día entero en el campo, conviene vestirse pensando en el sol intenso y en el clima variable de Melbourne a comienzos del verano.
@@ -41,7 +41,7 @@ Golf Australia publica en la web oficial del torneo las modalidades de entrada, 
 - aparcamiento, autobuses lanzadera y transporte público
 - lista de objetos permitidos y prohibidos
 
-Allí se publican también los precios. No los indicamos en esta guía porque varían según la edición y el tipo de entrada.
+Allí se publican también los precios. Los precios varían según la edición y el tipo de entrada.
 
 ## La influencia del Sandbelt
 

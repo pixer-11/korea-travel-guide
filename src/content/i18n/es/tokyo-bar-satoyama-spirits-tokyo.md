@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-bar-satoyama-spirits-tokyo
-srcHash: '49a323fd8d1d'
+srcHash: 'ff576a4cedce'
 title: 'Bar Satoyama Spirits: guía de viaje de Tokio'
 description: 'Bar Satoyama Spirits Tokyo, en Tokio, Japón: un local nuevo y en auge. Qué es, dónde está y cómo visitarlo.'
 quickAnswer: 'Bar Satoyama Spirits Tokyo es un bar de 30 plazas cerca de la estación de Ebisu, inaugurado en agosto de 2026 en torno a una colaboración con el Instituto de Investigación Botánica de Japón. En lugar de ginebra, whisky o vermú importados, sus tragos se preparan con plantas silvestres, raíces, cortezas y hierbas recolectadas en los bosques japoneses. Conviene reservar con antelación: al tratarse de un local tan pequeño y tan nuevo, se llena rápido, y por ahora el horario no está publicado de forma oficial.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hace falta reserva?
     a: El bar tiene capacidad para unas 30 personas y despertó mucho interés al abrir en agosto de 2026, por lo que se recomienda encarecidamente reservar con antelación en vez de presentarse sin avisar.
   - q: ¿Cuáles son el horario y los precios?
-    a: No se publicaron ampliamente en el momento de la apertura y es posible que todavía estén ajustándose. Conviene confirmar directamente con el bar el horario vigente y los precios de la carta antes de ir.
+    a: Es posible que el bar aún esté ajustando el horario y los precios de la carta. Conviene confirmar directamente con el bar el horario vigente y los precios de la carta antes de ir.
   - q: ¿Qué más hay cerca para completar la noche?
     a: Ebisu está lleno de bares pequeños, puestos de yakitori e izakayas, así que es fácil combinar la visita a Satoyama Spirits con un recorrido más amplio de bares por el barrio.
 ---
@@ -39,7 +39,7 @@ Al tratarse de un bar nuevo construido en torno a plantas silvestres y de tempor
 - Pregunte al barman qué hay de temporada en ese momento, en lugar de pedir un cóctel clásico concreto: la selección de plantas rota constantemente.
 - Adopte un enfoque similar al del omakase: describa los sabores que le gustan (amargo, ahumado, floral) y deje que el personal le guíe.
 - Dado que solo hay 30 plazas y el bar sigue generando mucho interés tras su apertura, es mejor llamar o reservar en línea con antelación que presentarse esperando encontrar sitio.
-- Confirme el horario directamente antes de ir: no se publicó ampliamente en el momento de la apertura, y los bares nuevos suelen ajustar sus horarios durante los primeros meses.
+- Confirme el horario directamente con el bar antes de ir, ya que los bares nuevos suelen ajustar sus horarios durante los primeros meses.
 
 Las normas sobre pago en efectivo o con tarjeta varían de un bar a otro en Tokio, así que sigue siendo sensato llevar algo de efectivo de respaldo, incluso en un local tan orientado al concepto como este.
 
@@ -47,4 +47,4 @@ Las normas sobre pago en efectivo o con tarjeta varían de un bar a otro en Toki
 
 Como todavía no existen datos publicados sobre la afluencia en un bar tan nuevo, conviene guiarse por la lógica habitual: los bares pequeños de Tokio cerca de estaciones como Ebisu suelen llenarse rápido justo después del horario típico de salida del trabajo, aproximadamente a partir de las 19:00, una vez que se despeja la avalancha de trenes de la tarde en la estación.
 
-Ir un poco antes, poco después de la apertura de la tarde, probablemente ofrezca más margen para conversar de verdad con el barman sobre las plantas, en lugar de tener que alzar la voz en una sala de 30 plazas ya llena. Como el horario exacto no está confirmado, conviene revisar la información vigente del bar o llamar el mismo día con antelación.
+Ir un poco antes, poco después de la apertura de la tarde, probablemente ofrezca más margen para conversar de verdad con el barman sobre las plantas, en lugar de tener que alzar la voz en una sala de 30 plazas ya llena. El día de la visita, conviene consultar el horario actualizado del bar o llamar antes de ir.

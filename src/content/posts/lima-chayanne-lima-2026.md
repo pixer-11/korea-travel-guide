@@ -78,7 +78,7 @@ Weekday shows also shape the end of the night. Plenty of fans take the next morn
 
 ## Tickets and choosing a zone
 
-Tickets for this show are sold through its authorised ticket seller. Prices vary by zone, and the seller's page lists the current prices; this guide prints none. Peruvian stadium concerts are usually split into tiers, from premium pitch sections closest to the stage to the higher stands.
+Tickets for this show are sold through its authorised ticket seller. Prices varied by zone and were listed on the seller's page. Peruvian stadium concerts are usually split into tiers, from premium pitch sections closest to the stage to the higher stands.
 
 What each choice tends to mean in practice:
 

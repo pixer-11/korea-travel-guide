@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bangkok-cherry-olive-cocktail-club
-srcHash: '0bf3ea6da9c4'
+srcHash: '95a7c05fa13d'
 title: 'Cherry Olive Cocktail Club: guía de viaje de Bangkok'
 description: En Convent Road, en pleno distrito de Silom (Bangkok), abrió hace poco Cherry Olive Cocktail Club, una coctelería a pocos pasos de las estaciones BTS Sala Daeng y MRT Si Lom.
-quickAnswer: Cherry Olive Cocktail Club es una coctelería de reciente apertura situada en Convent Road, en el distrito de Silom de Bangkok, a pocos minutos a pie de las estaciones BTS Sala Daeng y MRT Si Lom. Bajo un mismo diseño retro de mármol y oro rosa conviven dos propuestas distintas, Cherry y Olive. En los B.A.D. Awards de 2026 se llevó el premio al Mejor Bar Nuevo. Como aquí no figuran ni el horario ni la política de reservas, conviene consultar los canales oficiales del local antes de ir.
+quickAnswer: Cherry Olive Cocktail Club es una coctelería de reciente apertura situada en Convent Road, en el distrito de Silom de Bangkok, a pocos minutos a pie de las estaciones BTS Sala Daeng y MRT Si Lom. Bajo un mismo diseño retro de mármol y oro rosa conviven dos propuestas distintas, Cherry y Olive. En los B.A.D. Awards de 2026 se llevó el premio al Mejor Bar Nuevo. Antes de ir, conviene consultar el horario y la política de reservas en los canales oficiales del local.
 faq:
   - q: ¿Dónde se encuentra Cherry Olive Cocktail Club en Bangkok?
     a: En Convent Road, en el distrito de Silom, la calle que une la calle Silom con la calle Sathorn. Las estaciones más próximas son BTS Sala Daeng (línea Silom) y MRT Si Lom (línea Azul).
@@ -37,7 +37,7 @@ Desde cualquiera de las dos estaciones se llega andando hasta el cruce de Conven
 
 ## Reservas, pagos y normas de la casa
 
-No es prudente confiar en encontrar sitio sin reserva, así que lo mejor es reservar con antelación. Tratándose de un bar nuevo y premiado, dar por hecho que habrá mesa libre un viernes sería un error. Antes de salir, confirme el horario vigente y el sistema de reservas en sus redes sociales oficiales. Ninguno de los dos datos se publica aquí, y los bares nuevos suelen modificar ambos durante su primer año.
+No es prudente confiar en encontrar sitio sin reserva, así que lo mejor es reservar con antelación. Tratándose de un bar nuevo y premiado, dar por hecho que habrá mesa libre un viernes sería un error. Antes de salir, confirme el horario vigente y el sistema de reservas en sus redes sociales oficiales. Los bares nuevos suelen modificar tanto el horario como el sistema de reservas durante su primer año.
 
 Así funcionan, por lo general, las coctelerías de Bangkok:
 - **Los precios suelen llevar «++»**: a la cifra de la carta se suman un recargo por servicio y el IVA, de modo que la cuenta final superará el precio indicado. Conviene leer la letra pequeña de la carta.

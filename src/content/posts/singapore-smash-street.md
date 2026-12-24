@@ -54,7 +54,7 @@ quickAnswer: >-
   reservations are needed before heading over.
 faq:
   - q: Do I need a reservation for Smash Street?
-    a: It's not confirmed whether reservations are required, but given the buzz around its sister restaurant Scarpetta, booking ahead (or arriving right at opening) is a smart precaution, especially for weekend meals.
+    a: Given the buzz around its sister restaurant Scarpetta, booking ahead or arriving right at opening is a smart precaution, especially for weekend meals.
   - q: What is Smash Street known for?
     a: It specializes in smash-burgers — thin beef patties pressed hard on a hot griddle for a crispy, caramelised crust — served on artisanal potato buns, from the team behind viral pasta bar Scarpetta.
   - q: When did Smash Street open?

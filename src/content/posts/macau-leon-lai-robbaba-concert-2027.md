@@ -63,7 +63,7 @@ That is a big change for a singer people remember for slow ballads and a calm st
 
 The concert runs on two nights: **Saturday 23 January** and **Sunday 24 January 2027**. Both shows are at **Galaxy Arena**, the indoor arena inside the Galaxy Macau resort on the Cotai Strip.
 
-Galaxy Macau is the organiser and the box office. Its ticketing page, galaxymacau.com/ticketing/event-list/, lists the event and links to tickets. It is also where seating plans and show times appear, so those details are not repeated here.
+Galaxy Macau is the organiser and the box office. Its ticketing page, galaxymacau.com/ticketing/event-list/, lists the event and links to tickets. The ticketing page also lists seating plans and show times.
 
 A weekend date suits the crowd. Fans from Hong Kong, Guangdong and further afield usually make a short break of it, staying one or two nights in Cotai.
 

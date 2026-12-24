@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sant-boi-de-llobregat-vii-elllobregat-open-chess
-srcHash: '829c29c23a7d'
+srcHash: '97dc335407be'
 title: 'VII Elllobregat Open de ajedrez: fechas, entradas y sede (Sant Boi de Llobregat)'
 description: Las fechas del VII Elllobregat Open de ajedrez son del 3 al 8 de diciembre de 2026, en Sant Boi de Llobregat, localidad situada justo al suroeste de Barcelona.
 quickAnswer: Las fechas del VII Elllobregat Open de ajedrez son del 3 al 8 de diciembre de 2026, en Sant Boi de Llobregat, justo al suroeste de Barcelona. Se trata de un torneo abierto del Circuito FIDE que reúne a unos 150 jugadores. Tanto el público como los participantes suelen llegar a Sant Boi en la línea Llobregat–Anoia de FGC, que sale de la plaza de España (Plaça Espanya).
@@ -39,7 +39,7 @@ Los jugadores con un presupuesto ajustado suelen alojarse en el propio Sant Boi 
 
 ## En la sala de juego
 
-La sede, los horarios de las rondas y las cuotas de inscripción los fija la organización, y esta guía no recoge cifras de ninguno de esos aspectos. En los abiertos con valoración FIDE que se disputan en España, el público suele poder seguir las primeras mesas desde detrás de un cordón o una barrera. Para quienes no pueden asistir, es habitual que las partidas se retransmitan en directo en pantallas o por internet.
+La sede, los horarios de las rondas y las cuotas de inscripción los fija la organización. En los abiertos con valoración FIDE que se disputan en España, el público suele poder seguir las primeras mesas desde detrás de un cordón o una barrera. Para quienes no pueden asistir, es habitual que las partidas se retransmitan en directo en pantallas o por internet.
 
 El funcionamiento de la sala se rige por las Leyes del Ajedrez de la FIDE:
 

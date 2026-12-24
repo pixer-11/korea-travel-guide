@@ -63,7 +63,7 @@ What to expect at a typical show:
 - **Props:** brushes, paper rolls, blow-up pool toys
 - **Movement:** a pit that takes up most of the floor, with a calmer edge at the back and sides
 
-The lineup, door time and set times come from the promoter, and this guide states none of them.
+The promoter was responsible for announcing the lineup, door time and set times.
 
 ## Moving with the Gutalax crowd
 

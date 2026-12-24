@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cappadocia-babayan-evi
-srcHash: '573f4b627e1e'
+srcHash: '4c1e534a67c1'
 title: Babayan Evi en Capadocia
 description: Babayan Evi es un restaurante tradicional capadocio que hizo historia en la primera Guía Michelin de la región (2026), obteniendo tanto un Bib Gourmand (buena comida a precios moderados) como una Estrella Verde (reconocimiento a una cocina sostenible y arraigada al terruño).
 quickAnswer: Babayan Evi es un restaurante tradicional capadocio que hizo historia en la primera Guía Michelin de la región (2026), obteniendo tanto un Bib Gourmand (buena comida a precios moderados) como una Estrella Verde (reconocimiento a una cocina sostenible y arraigada al terruño). Vale la pena buscarlo por sus generosos platos regionales de estilo casero, elaborados con productos locales en lugar de la típica oferta para turistas, pero conviene reservar con antelación, ya que el reconocimiento Michelin suele llenar las mesas rápidamente, y confirmar el horario actual antes de ir.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de comida sirve Babayan Evi?
     a: Cocina tradicional capadocia y anatolia de estilo casero, con porciones generosas y elaborada con ingredientes locales y de temporada; precisamente las cualidades que le valieron un Bib Gourmand y una Estrella Verde, en lugar de un formato fijo de menú degustación.
   - q: ¿Es caro Babayan Evi?
-    a: La distinción Bib Gourmand denota específicamente buena comida a precios moderados, así que se puede esperar una relación calidad-precio razonable frente a la alta cocina, aunque los precios exactos deben confirmarse directamente, ya que no se publicaron en detalle.
+    a: La distinción Bib Gourmand denota específicamente buena comida a precios moderados, así que se puede esperar una relación calidad-precio razonable frente a la alta cocina. Conviene confirmar los precios exactos directamente con el restaurante.
   - q: ¿Cuál es la mejor época del año para combinar una comida aquí con actividades turísticas?
     a: De abril a junio y de septiembre a noviembre el clima es suave, ideal para paseos en globo aerostático y caminatas por el valle, lo que convierte a estos meses en las ventanas más populares (y también más concurridas) para combinar con una comida capadocia.
 ---

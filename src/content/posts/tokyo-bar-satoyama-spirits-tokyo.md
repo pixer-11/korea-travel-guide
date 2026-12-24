@@ -19,30 +19,15 @@ quickAnswer: >-
   publicly yet.
 faq:
   - q: How do I get to Bar Satoyama Spirits?
-    a: >-
-      It's near Ebisu Station, reachable via the JR Yamanote line, JR Saikyo
-      line, or the Hibiya Metro line. Ebisu Garden Place and the surrounding bar
-      district are a short walk away.
+    a: It's near Ebisu Station, reachable via the JR Yamanote line, JR Saikyo line, or the Hibiya Metro line. Ebisu Garden Place and the surrounding bar district are a short walk away.
   - q: What kind of drinks does it serve?
-    a: >-
-      Cocktails and spirits made from wild-harvested Japanese forest botanicals,
-      roots, barks and herbs sourced through a partnership with the Japan
-      Botanical Research Institute, rather than imported gin, whisky or
-      vermouth.
+    a: Cocktails and spirits made from wild-harvested Japanese forest botanicals, roots, barks and herbs sourced through a partnership with the Japan Botanical Research Institute, rather than imported gin, whisky or vermouth.
   - q: Do I need a reservation?
-    a: >-
-      The bar only seats about 30 people and opened in August 2026 to a lot of
-      interest, so booking ahead is strongly recommended over walking in.
+    a: The bar only seats about 30 people and opened in August 2026 to a lot of interest, so booking ahead is strongly recommended over walking in.
   - q: What are the opening hours and prices?
-    a: >-
-      These weren't widely published at launch and may still be settling.
-      Confirm current hours and any menu pricing directly with the bar before
-      you visit.
+    a: The bar may still be adjusting its opening hours and menu prices. Confirm current hours and any menu pricing directly with the bar before you visit.
   - q: What else is nearby if I want to make a night of it?
-    a: >-
-      Ebisu is packed with small bars, yakitori counters and izakayas, so it's
-      easy to pair Satoyama Spirits with a wider bar crawl through the
-      neighborhood.
+    a: Ebisu is packed with small bars, yakitori counters and izakayas, so it's easy to pair Satoyama Spirits with a wider bar crawl through the neighborhood.
 aiGenerated: true
 place:
   id: ChIJT2PlwQiLGGARaqMGjRpEHtY
@@ -90,7 +75,7 @@ Because the bar is new and built around foraged, seasonal botanicals, don't expe
 - Ask the bartender what's currently in season rather than naming a specific classic cocktail; the botanical lineup rotates.
 - Treat it like an omakase approach to drinks: describe what flavors you like (bitter, smoky, floral) and let the staff steer you.
 - Given 30 seats and a lot of post-opening buzz, call or book online ahead rather than turning up hoping for space.
-- Confirm opening hours directly before you go; they weren't published widely at launch and new bars often adjust their schedule in the first months.
+- Confirm opening hours directly with the bar before you go, as new bars often adjust their hours in the first few months.
 
 Cash-or-card norms in Tokyo bars vary by venue; carrying some cash as backup is still sensible even at a concept-driven spot like this.
 
@@ -98,4 +83,4 @@ Cash-or-card norms in Tokyo bars vary by venue; carrying some cash as backup is 
 
 With no published crowd data yet for a bar this new, go by structure instead: small Tokyo bars near stations like Ebisu tend to fill up fast right after typical after-work hours, roughly from 7pm once the evening train crowd clears the station.
 
-An earlier visit, soon after opening for the evening, likely gives you more room to actually talk to the bartender about the botanicals rather than shouting over a packed 30-seat room. Since exact hours aren't confirmed, check the bar's current listing or call ahead the same day.
+An earlier visit, soon after opening for the evening, likely gives you more room to actually talk to the bartender about the botanicals rather than shouting over a packed 30-seat room. On the day of your visit, check the bar's current listing for opening hours or call ahead.

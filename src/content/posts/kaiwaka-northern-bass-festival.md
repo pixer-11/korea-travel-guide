@@ -29,7 +29,7 @@ faq:
   - q: How do I get to Kaiwaka from Auckland?
     a: Kaiwaka is on State Highway 1, roughly an hour and a half north of Auckland by car in clear traffic. Over New Year the road carries heavy holiday traffic, especially around Warkworth and Wellsford, so attendees usually allow extra time for the trip.
   - q: Where can I find tickets and the line-up?
-    a: The organiser publishes ticket options, the line-up, set times and site information on the official Northern Bass website. This guide doesn't list prices or artists.
+    a: The organiser publishes ticket options, the line-up, set times and site information on the official Northern Bass website.
   - q: What kind of music does Northern Bass play?
     a: Northern Bass is known for drum and bass and related bass-heavy electronic music, played on large sound systems across two days. The final night builds to the New Year's Eve countdown at midnight.
   - q: What is there to do near Kaiwaka after the festival?
@@ -67,7 +67,7 @@ SH1 north of Auckland is mostly a two-lane road. Around New Year it carries heav
 
 The dates are December 30–31, 2026. The organiser publishes ticket options, site maps, the set times and the line-up on the official Northern Bass website. That site is the reference point for entry conditions and anything you're allowed to bring.
 
-Musically, Northern Bass is known for drum and bass and the wider bass-music family. Expect big rigs, long sets and a crowd that turns up for the bass weight rather than for chart pop. The 2026 artists sit on the organiser's own pages, and this guide doesn't try to guess them.
+Musically, Northern Bass is known for drum and bass and the wider bass-music family. Expect big rigs, long sets and a crowd that turns up for the bass weight rather than for chart pop. The organiser lists the 2026 line-up on its own pages.
 
 ## Two days in a Northland field
 

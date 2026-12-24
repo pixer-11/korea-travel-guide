@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-gracie-abrams-the-look-at-my-life-tour-toronto
-srcHash: '2d889fc3ff33'
+srcHash: '5625336229c7'
 title: 格蕾西·艾布拉姆斯“The Look at My Life”巡演多伦多站：日期、门票与场馆（多伦多）
 description: 格蕾西·艾布拉姆斯“The Look at My Life”巡演多伦多站共两晚，日期为2027年2月18日和19日。两场都在丰业银行体育馆（Scotiabank Arena）举行，场馆地址为40 Bay Street，紧邻联合车站（Union Station）。
 quickAnswer: 格蕾西·艾布拉姆斯“The Look at My Life”巡演多伦多站的日期为2027年2月18日和19日，两晚均在丰业银行体育馆（Scotiabank Arena）举行。场馆地址为40 Bay Street，就在联合车站（Union Station）旁边。门票和日程信息由场馆活动日历和艺人官方渠道发布。大多数歌迷会从联合车站出发，经室内的PATH步行通道前往场馆，这样就不必在二月的严寒里走户外。
@@ -11,7 +11,7 @@ faq:
   - q: 丰业银行体育馆在哪里？怎么去？
     a: 丰业银行体育馆位于多伦多市中心40 Bay Street，紧挨着联合车站。联合车站有TTC地铁1号线、GO Transit通勤列车，还有从皮尔逊机场开来的UP Express机场快线。车站与场馆之间有一条带顶棚的PATH步行通道相连。
   - q: 门票和演出信息在哪里发布？
-    a: 购票链接和演出详情都发布在丰业银行体育馆的活动日历和格蕾西·艾布拉姆斯的官方渠道上，票价也在那里公布，本文不提供具体价格。
+    a: 购票链接、演出详情和票价都发布在丰业银行体育馆的活动日历和格蕾西·艾布拉姆斯的官方渠道上。
   - q: 二月去那里看演唱会该怎么穿？
     a: 最好分层穿搭。二月的多伦多气温远低于零度，但场馆坐满观众后会很暖和。从联合车站走室内的PATH通道进场，往往连最厚的外套都可以不穿。
   - q: 演出前在场馆附近可以去哪儿逛逛？

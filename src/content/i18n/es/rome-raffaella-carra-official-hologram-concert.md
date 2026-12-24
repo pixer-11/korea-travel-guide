@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-raffaella-carra-official-hologram-concert
-srcHash: 'ef56c2ac88ef'
+srcHash: '702afc9230e8'
 title: 'Concierto holográfico oficial de Raffaella Carrà: fechas, entradas y recinto (Roma)'
 description: El concierto holográfico oficial de Raffaella Carrà es el 28 de diciembre de 2026 en el Atlantico, en el barrio romano del EUR. Las entradas se venden para esa única fecha.
 quickAnswer: El concierto holográfico oficial de Raffaella Carrà es el 28 de diciembre de 2026 en el Atlantico, en el barrio romano del EUR, y las entradas se venden para esa única fecha. Se trata de un homenaje con holograma a la cantante y estrella televisiva nacida en Bolonia y fallecida en 2021. Por eso el público vive la noche a medio camino entre la fiesta de baile y el tributo a su memoria.
@@ -35,8 +35,6 @@ El atractivo de Carrà nunca fue patrimonio de una sola generación. Entre sus c
 - *Pedro*
 
 Además de en Italia, fue una gran estrella en España y en América Latina. Es también un icono LGBTQ+ desde hace décadas, y su melena rubia a lo *bob* con lentejuelas resulta un disfraz de homenaje muy sencillo. El público suele ser variado: hay abuelos que veían *Canzonissima* y seguidores jóvenes que la descubrieron gracias a *Ballo ballo* y a las remezclas de baile.
-
-Esta guía no detalla ni el orden exacto del repertorio ni los teloneros.
 
 ## Cómo llegar al Atlantico
 

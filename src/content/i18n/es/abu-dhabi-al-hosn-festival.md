@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-al-hosn-festival
-srcHash: '1c25c31e33d9'
+srcHash: 'e6f0052bb3ab'
 title: 'Festival Al Hosn: fechas, entradas y recinto (Abu Dabi)'
 description: Las fechas del Festival Al Hosn son del 15 al 30 de enero de 2027. Su recinto es el Al Hosn Cultural Site, en el centro de Abu Dabi, en torno a Qasr Al Hosn, el edificio de piedra más antiguo de la ciudad.
 quickAnswer: Las fechas del Festival Al Hosn son del 15 al 30 de enero de 2027. Su recinto es el Al Hosn Cultural Site, en pleno centro de Abu Dabi, alrededor de Qasr Al Hosn, el edificio de piedra más antiguo de la ciudad. Se trata de un festival anual dedicado al patrimonio y la cultura emiratíes. La mayoría de los visitantes le reservan una tarde de dos a tres horas y llegan en taxi, ya que Abu Dabi no tiene metro.
@@ -24,7 +24,7 @@ Entre torres de oficinas acristaladas se alza un fuerte blanco cuya explanada, d
 
 Las fechas son del 15 al 30 de enero de 2027. Todo el programa se desarrolla en el Al Hosn Cultural Site, el complejo amurallado que rodea Qasr Al Hosn en el centro de Abu Dabi.
 
-El festival rinde homenaje al patrimonio y la cultura emiratíes a través de la artesanía tradicional, los espectáculos, la gastronomía y la propia historia del fuerte. Son los organizadores quienes fijan el horario diario y cada una de las actividades. Esta guía no recoge los horarios ni la programación de esta edición.
+El festival rinde homenaje al patrimonio y la cultura emiratíes a través de la artesanía tradicional, los espectáculos, la gastronomía y la propia historia del fuerte. Son los organizadores quienes fijan el horario diario y cada una de las actividades.
 
 ## El fuerte que dio origen a una capital
 
@@ -76,6 +76,6 @@ Para continuar, la Corniche invita a un paseo junto al mar. Hacia el oeste, a po
 
 ## Entradas, horarios y dónde encontrar la información
 
-El Departamento de Cultura y Turismo de Abu Dabi gestiona el Al Hosn Cultural Site y es el organismo responsable del festival. Esta guía no recoge las condiciones de acceso, los precios de las entradas ni los horarios diarios de la edición de 2027. Esa información la publica el propio festival en los canales oficiales de Al Hosn y Visit Abu Dhabi.
+El Departamento de Cultura y Turismo de Abu Dabi gestiona el Al Hosn Cultural Site y es el organismo responsable del festival. El propio festival publica las condiciones de acceso, los precios de las entradas y los horarios diarios de la edición de 2027 en los canales oficiales de Al Hosn y Visit Abu Dhabi.
 
 Lo invariable es sencillo: las fechas son del 15 al 30 de enero de 2027, y el recinto es el Al Hosn Cultural Site, en el centro, alrededor del fuerte a partir del cual creció la ciudad.

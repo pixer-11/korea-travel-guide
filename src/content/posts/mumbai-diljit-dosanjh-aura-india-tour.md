@@ -57,7 +57,7 @@ The race course takes up a big open oval in south-central Mumbai, between Mahala
 - **Metro:** Line 3 (the Aqua Line) runs through this part of the city and links up with the suburban rail network.
 - **Road:** Mahalaxmi is reached along Keshavrao Khadye Marg and the Haji Ali stretch. Traffic around Haji Ali and Worli is heavy on a normal evening.
 
-The organiser publishes the dates, venue and ticket links on its official tour channels. No ticket prices or set times are given here.
+The organiser publishes the dates, venue and ticket links on its official tour channels.
 
 ## Concert night at Mahalaxmi
 

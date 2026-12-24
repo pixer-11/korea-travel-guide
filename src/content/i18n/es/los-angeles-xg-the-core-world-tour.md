@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-xg-the-core-world-tour
-srcHash: 'b2fa089148af'
+srcHash: 'bc65d8ae2d6d'
 title: 'XG The Core World Tour en Los Ángeles: fechas, entradas y recinto'
 description: La fecha de Los Ángeles de The Core World Tour de XG es el jueves 5 de noviembre de 2026, en el Crypto.com Arena del centro de la ciudad.
 quickAnswer: La fecha de Los Ángeles de The Core World Tour de XG es el jueves 5 de noviembre de 2026, en el Crypto.com Arena del centro de la ciudad. El recinto está en el 1111 South Figueroa Street, en el barrio de South Park. La estación Pico, con servicio de las líneas A y E del Metro, queda a pocos minutos a pie. El organizador publica los enlaces de venta de entradas en el sitio oficial de XG, y el pabellón vende sus eventos a través de AXS.
@@ -28,7 +28,7 @@ El pabellón se alza en el 1111 South Figueroa Street, en South Park, el extremo
 
 XG es un grupo japonés de siete integrantes: Jurin, Chisa, Hinata, Harvey, Juria, Maya y Cocona. Debutaron en 2022 con «Tippy Toes» bajo XGALX, el sello que fundó el productor Simon, conocido artísticamente como JAKOPS. Casi toda su música está cantada y rapeada en inglés, y se acerca más al hip-hop y al R&B que al pop luminoso de los grupos de ídolos.
 
-Sus seguidores se hacen llamar ALPHAZ. Entre las canciones que cimentaron su fama figuran «Shooting Star», «Left Right», «Woke Up» y «Puppet Show». Precisamente la coreografía de estos temas, muy cargada de rap, es lo que hace que sus directos den tanto que hablar. Como nadie ha publicado el repertorio de esta fecha, esta guía no se aventura a adivinarlo.
+Sus seguidores se hacen llamar ALPHAZ. Entre las canciones que cimentaron su fama figuran «Shooting Star», «Left Right», «Woke Up» y «Puppet Show». Precisamente la coreografía de estos temas, muy cargada de rap, es lo que hace que sus directos den tanto que hablar.
 
 ## Dentro del antiguo Staples Center
 

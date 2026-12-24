@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-museo-maximo-laura
-srcHash: '21565d177884'
+srcHash: '883c370e69c3'
 title: 'Museo Máximo Laura: guía de viaje de Cusco (4.9★)'
 description: En pleno centro de Cusco, en Santa Catalina Ancha 304 y a pocos pasos de la Plaza de Armas, el Museo Máximo Laura es un pequeño museo de tapices peruanos contemporáneos. Con una valoración de 4.9★ (309 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En Santa Catalina Ancha 304, en pleno centro de Cusco y a poca distancia a pie de la Plaza de Armas, se encuentra el Museo Máximo Laura, un pequeño museo dedicado a los tapices peruanos contemporáneos. Las horas más tranquilas son de 1pm a 2pm y de 6pm a 7pm. Los fines de semana conviene no llegar entre las 2pm y las 6pm. La mayoría de los visitantes dedica entre 45 minutos y una hora al recorrido, y por ahora el museo cierra a las 8pm de lunes a sábado.
@@ -56,4 +56,4 @@ Las grandes piezas tejidas se aprecian mejor sin prisas, y merece la pena cambia
 - **Pregunte en la entrada si se pueden hacer fotos.** Las normas pueden variar entre la colección permanente y las exposiciones temporales.
 - **Lea los títulos.** Muchas obras llevan el nombre de conceptos o fiestas andinas, y con frecuencia el título aclara las imágenes.
 
-Aquí no se indican precios. Las condiciones de entrada figuran en la puerta, y llevar algunos soles en billetes pequeños facilita los pagos en cualquier punto del centro histórico. Si los tapices le despiertan la curiosidad por las técnicas del tejido andino, en Cusco hay centros textiles donde los tejedores muestran cómo se trabaja en el telar de cintura. Combinar uno de ellos con este museo permite conocer la tradición y, a la vez, la versión contemporánea que le da un artista.
+Las condiciones de entrada figuran en la puerta, y llevar algunos soles en billetes pequeños facilita los pagos en cualquier punto del centro histórico. Si los tapices le despiertan la curiosidad por las técnicas del tejido andino, en Cusco hay centros textiles donde los tejedores muestran cómo se trabaja en el telar de cintura. Combinar uno de ellos con este museo permite conocer la tradición y, a la vez, la versión contemporánea que le da un artista.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-jethro-tull
-srcHash: 'f32ce89f65c9'
+srcHash: 'b52a53bce989'
 title: 杰叟罗·图尔伊斯坦布尔演出：日期、门票与场馆
 description: 杰叟罗·图尔（Jethro Tull）伊斯坦布尔演出的日程为2026年11月14日，地点是贝西克塔斯区佐尔卢中心内的表演艺术中心佐尔卢PSM（Zorlu PSM），具体在其Turkcell舞台。
 quickAnswer: 杰叟罗·图尔（Jethro Tull）伊斯坦布尔演出的日程为2026年11月14日，地点是佐尔卢PSM（Zorlu PSM）的Turkcell舞台。佐尔卢PSM是贝西克塔斯区佐尔卢中心（Zorlu Center）里的表演艺术中心。本场门票由佐尔卢PSM官网和售票处发售。从地铁M2线盖雷特泰佩站（Gayrettepe）或津吉尔利库尤（Zincirlikuyu）快速公交枢纽步行过去都不远。
@@ -28,7 +28,7 @@ faq:
 - 1972年专辑《厚如砖》（*Thick as a Brick*）中的选段，这张专辑原本就是一首贯穿整张唱片的长曲
 - 《活在过去》（Living in the Past）和《布雷舞曲》（Bourrée）
 
-伊斯坦布尔站的日期为2026年11月14日。本场的曲目单和巡演乐手阵容，本文不作介绍。
+伊斯坦布尔站的日期为2026年11月14日。
 
 ## 走进佐尔卢PSM的Turkcell舞台
 

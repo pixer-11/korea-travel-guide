@@ -99,7 +99,7 @@ On site, a few habits make the visit easier:
 - **Card is normal** in Canberra, including for café orders. Tipping is optional in Australia and nobody expects it.
 - **Treat the interiors like a museum.** Keep your hands off the furniture and follow the guide's lead on photos inside.
 - **Stay on paths near the outbuildings.** Some of them are old and fragile.
-- **Check the official site for entry and tour pricing.** It is posted there and not repeated here.
+- **Check the official site for entry and tour pricing.**
 
 ## Making a day of the Tharwa end
 

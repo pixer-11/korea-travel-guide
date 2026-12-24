@@ -51,7 +51,7 @@ December marks the start of Lima's summer. The low grey winter cloud usually beg
 
 ## Registration and race kits
 
-The start location, start time and entry fees are on the organiser's registration page. This guide gives none of them.
+The start location, start time and entry fees are on the organiser's registration page.
 
 Most Lima road races work the same way. Registration, called *la inscripción*, typically covers:
 

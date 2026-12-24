@@ -66,7 +66,7 @@ The essentials are short enough to list:
 - **Tickets:** published at evosingapore.gg/tickets
 - **Schedule and game list:** evosingapore.gg
 
-Evo has always had two ways in. Competitor passes let you enter the brackets, and spectator passes let you watch. The ticket page sets out which tiers exist and what each includes, along with current pricing. No figures are given here because only the organiser's page is authoritative.
+Evo has always had two ways in. Competitor passes let you enter the brackets, and spectator passes let you watch. The ticket page sets out which tiers exist and what each includes, along with current pricing. The organiser's page is the sole official source for prices.
 
 ## Inside the expo halls at Marina Bay Sands
 

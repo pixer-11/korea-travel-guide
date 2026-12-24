@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: taipei-fifty-fifty-concert
-srcHash: '69b5f1b2a042'
+srcHash: 'ac3385942f76'
 title: Fifty Fifty台北演唱会：日期、门票与场地
 description: Fifty Fifty台北演唱会的日期为2027年1月31日，场地为LEGACY TERA。
 quickAnswer: Fifty Fifty台北演唱会的日期为2027年1月31日，场地为LEGACY TERA。本场是“2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]”巡演的台湾站，门票、座位图和入场时间都公布在巡演主办方的售票页面上。这是一场粉丝见面演唱会，和常规巡演不同：现场除了演唱，还穿插聊天环节和粉丝互动，场地规模相当于一家Live House。
@@ -41,7 +41,7 @@ LEGACY TERA隶属LEGACY旗下的现场演出场馆系列。LEGACY在台北最早
 - 部分票档附带的彩排观看或击掌会等加购项目
 - 关于录像、应援棒和应援横幅的规定
 
-本文没有列出票价，这是有意为之。真实价格只在售票页面上才有。
+实际票价仅在售票页面上公布。
 
 台湾不少售票平台允许购票者在便利店的自助机上打印或领取门票，也就是7-Eleven的ibon机和全家便利店的FamiPort机。海外粉丝在选择取票方式时通常会考虑到这一点，因为便利店取票需要在行程中专门去一趟当地门店。
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-fernando-giant-lantern-festival-ligligan-parul
-srcHash: 'e3e43ccaef35'
+srcHash: '23b18f3a158b'
 title: 圣费尔南多巨型灯笼节（Ligligan Parul）：日期、门票与场地
 description: 邦板牙省圣费尔南多第118届巨型灯笼节（Ligligan Parul）的比赛之夜为2026年12月19日（星期六），地点在Robinsons Starmills Pampanga。
 quickAnswer: 邦板牙省（Pampanga）圣费尔南多（San Fernando）第118届巨型灯笼节（Ligligan Parul）的比赛之夜为2026年12月19日（星期六），地点在Robinsons Starmills Pampanga。巨型灯笼展期为2026年12月19日至2027年1月1日，错过比赛的游客在节日期间照样能看到这些灯笼。
@@ -35,7 +35,7 @@ faq:
 - **12月19日比赛之夜**：灯笼在满场观众面前依次点亮，接受评审打分。
 - **为期两周的展期**：完工的灯笼一直展出到元旦，观赏节奏通常从容一些。
 
-灯笼节由圣费尔南多市政府主办，每届的入场安排、票务（如有）和活动流程都由市旅游办公室发布。本文不列出价格。
+灯笼节由圣费尔南多市政府主办，每届的入场安排、票务（如有）和活动流程都由市旅游办公室发布。
 
 ## 转子如何让星星起舞
 

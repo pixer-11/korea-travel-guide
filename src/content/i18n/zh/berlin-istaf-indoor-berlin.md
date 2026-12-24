@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-istaf-indoor-berlin
-srcHash: '386b58e42731'
+srcHash: '30757b7ec5dc'
 title: 柏林ISTAF室内田径赛：日期、门票与场馆指南（柏林）
 description: 柏林ISTAF室内田径赛每年在柏林弗里德里希斯海因区的Uber Arena举办，2027年赛事定于2027年2月5日。
 quickAnswer: 柏林ISTAF室内田径赛（ISTAF Indoor Berlin）每年举办一届，场地位于柏林弗里德里希斯海因区（Friedrichshain）的Uber Arena，2027年赛事定于2027年2月5日。比赛日期和购票链接以主办方官网公布为准。场馆离华沙大街站（Warschauer Straße，S-Bahn及U1线）很近，步行即可到达。
@@ -35,7 +35,7 @@ ISTAF是德国田径界历史最悠久的赛事品牌之一。早在20世纪20�
 - **铅球**：在内场的投掷圈里进行
 - **中距离跑**：赛道是一圈紧凑的椭圆，弯道急、坡度大
 
-每年的参赛选手和完整赛程以主办方公布为准，本文不作罗列。
+每年的参赛选手和完整赛程以主办方公布为准。
 
 ## 怎样找到Uber Arena
 

@@ -60,7 +60,7 @@ What you can rely on:
 
 - **Dates:** December 18, 2026 to January 1, 2027.
 - **Format:** marching band performances spread through the city, not one fenced site.
-- **Lineup and times:** these come from the organiser's own schedule. This guide does not list them.
+- **Lineup and times:** these come from the organiser's own schedule.
 
 In past editions, outdoor marching performances on city streets drew the biggest crowds. Indoor concerts were run as separate events from the street programme.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: borjomi-borjomi-park
-srcHash: '9578300cb17a'
+srcHash: 'c7a1c5107d13'
 title: 'borjomi-park: guía de viaje (4.6★)'
 description: borjomi-park es una pequeña posada de Borjomi (Georgia), situada en 5 Ketevan Tsamebuli St y con valoraciones altas de forma constante.
-quickAnswer: borjomi-park es una pequeña posada de Borjomi (Georgia), situada en 5 Ketevan Tsamebuli St y con valoraciones altas de forma constante. Es una buena opción para quien busque una base tranquila desde la que visitar el parque de aguas minerales de la ciudad, las piscinas sulfurosas que hay garganta arriba y el Parque Nacional de Borjomi-Kharagauli. Aquí no figuran los horarios de apertura ni de registro de entrada, así que conviene confirmarlos con el anfitrión antes del viaje.
+quickAnswer: borjomi-park es una pequeña posada de Borjomi (Georgia), situada en 5 Ketevan Tsamebuli St y con valoraciones altas de forma constante. Es una buena opción para quien busque una base tranquila desde la que visitar el parque de aguas minerales de la ciudad, las piscinas sulfurosas que hay garganta arriba y el Parque Nacional de Borjomi-Kharagauli. Conviene confirmar los horarios de apertura y de registro de entrada con el anfitrión antes del viaje.
 faq:
   - q: ¿Es borjomi-park lo mismo que el Parque Central de Borjomi?
     a: No. borjomi-park figura como posada en 5 Ketevan Tsamebuli St. El Parque Central de Borjomi, también conocido como Parque de las Aguas Minerales, es el parque de manantiales y de la garganta de la ciudad. Antes de llegar, compruebe en el mapa la distancia que hay entre ambos.
@@ -15,14 +15,14 @@ faq:
   - q: ¿Qué hay que llevar a las piscinas sulfurosas?
     a: Lleve bañador, toalla, ropa de recambio y una botella vacía para llenarla de agua del manantial por el camino. Las piscinas están a unos 3 km por el sendero del parque y su horario cambia según la temporada, de modo que conviene informarse allí mismo antes de ir.
   - q: ¿A qué hora puedo registrarme?
-    a: Aquí no figuran los horarios de registro de entrada. Escriba al anfitrión a través de la plataforma de reserva para indicarle su hora de llegada, sobre todo si viaja en marshrutka, ya que es posible que no haya recepción las 24 horas.
+    a: Consulte con el anfitrión a qué hora puede hacer el registro de entrada. Escriba al anfitrión a través de la plataforma de reserva para indicarle su hora de llegada, sobre todo si viaja en marshrutka, ya que es posible que no haya recepción las 24 horas.
 ---
 
 ## Qué está reservando en realidad
 
 Lo primero es aclarar el nombre. Google clasifica borjomi-park como posada, con dirección en 5 Ketevan Tsamebuli St, y no como el célebre parque de aguas minerales de la ciudad. Las búsquedas de «parque de Borjomi» confunden ambos lugares continuamente, así que asegúrese de saber cuál de los dos le interesa.
 
-Se trata de un alojamiento pequeño, con un número moderado de reseñas y una puntuación alta muy constante entre sus huéspedes. Resulta, por tanto, un hallazgo más tranquilo que los grandes hoteles de la ribera. No podemos responder de las habitaciones, del desayuno ni de los servicios, por lo que le recomendamos consultar el anuncio actualizado. Lo que sí podemos describirle es la ciudad en la que despertará.
+Se trata de un alojamiento pequeño, con un número moderado de reseñas y una puntuación alta muy constante entre sus huéspedes. Resulta, por tanto, un hallazgo más tranquilo que los grandes hoteles de la ribera. Consulte el anuncio actualizado para conocer los detalles de las habitaciones, el desayuno y los servicios.
 
 ## Borjomi a la vuelta de la esquina
 

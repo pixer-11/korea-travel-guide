@@ -108,7 +108,7 @@ Some practical habits worth copying:
 
 - **Go up by bus or minibus and come down by tram.** You skip the busier uphill queue and still get the ride
 - **Pay with an Octopus card** on transport so you're not hunting for coins
-- **Check the ticket options at the terminus counters or on the official site.** Prices aren't printed here, and combined tram-and-deck tickets exist
+- **Check the ticket options at the terminus counters or on the official site.** Combined tickets are available for the tram and the observation deck
 - **Bring a layer.** It is noticeably cooler and windier at the summit than down in Central
 
 On the deck, people take turns at the railing. Take your photos, then step back so the next group can get to the edge.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cardiff-shree-swaminarayan-temple-cardiff
-srcHash: '6ccd223a544b'
+srcHash: '71a7c45c8f80'
 title: 卡迪夫 Shree Swaminarayan 神庙旅行指南（4.7★）
 description: 卡迪夫的 Shree Swaminarayan 神庙位于格兰奇敦与河滨区（Grangetown and Riverside）的 4 Merches Place，从卡迪夫中央车站往南步行片刻即到。评分 4.7★（233 条评价），本文汇总游客评价、开放时间和参观贴士。
 quickAnswer: 卡迪夫的 Shree Swaminarayan 神庙坐落在格兰奇敦与河滨区（Grangetown and Riverside）的 4 Merches Place，从卡迪夫中央车站（Cardiff Central）往南走几步就到。神庙每天分两个时段开放：目前每天早上 6:30–9:00 开门；傍晚工作日为下午4点–晚上7点，周末为下午4:00–6:45。请在开放时段内前往，进门前脱鞋，参观时间预留 30–45 分钟即可。
@@ -40,7 +40,7 @@ faq:
 
 两个时段氛围各异。Swaminarayan 派神庙的清晨，通常以一天中的第一场祈祷开始：神龛开启，信众向神像问安。早起的人，或打算接下来在市中心逛上一整天的游客，适合清晨前往。
 
-对多数旅行者来说，傍晚时段更方便。白天游完卡迪夫城堡或卡迪夫湾，正好顺路过来，白天上班的信众也多在这个时候前来。阿提（Arti）是神庙礼拜的一部分，即在神像前摇动灯火、伴以颂歌的仪式。具体的阿提时间这里没有公布，想观礼的话可以在门口问一问。
+对多数旅行者来说，傍晚时段更方便。白天游完卡迪夫城堡或卡迪夫湾，正好顺路过来，白天上班的信众也多在这个时候前来。阿提（Arti）是神庙礼拜的一部分，即在神像前摇动灯火、伴以颂歌的仪式。想观礼的话，可以在门口问一问阿提的具体时间。
 
 ## 怎么去 Merches Place
 

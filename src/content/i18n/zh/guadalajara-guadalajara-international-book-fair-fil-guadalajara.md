@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: guadalajara-guadalajara-international-book-fair-fil-guadalajara
-srcHash: '3d7da45dbaea'
+srcHash: 'd74341d4528d'
 title: 瓜达拉哈拉国际书展（FIL Guadalajara）：日期、门票与场馆（瓜达拉哈拉）
 description: 瓜达拉哈拉国际书展（FIL Guadalajara）的日程为2026年11月28日至12月6日，地点是位于马里亚诺·奥特罗大道（Avenida Mariano Otero）的城市会展中心瓜达拉哈拉博览中心（Expo Guadalajara）。
 quickAnswer: 瓜达拉哈拉国际书展（FIL Guadalajara）的日程为2026年11月28日至12月6日，地点是瓜达拉哈拉博览中心（Expo Guadalajara）。这座城市会展中心位于马里亚诺·奥特罗大道（Avenida Mariano Otero）。这一届是第40届，主宾国为意大利。作为全球规模最大的西班牙语出版盛会，书展的门票与活动安排均公布在官方网站fil.com.mx上。
@@ -56,7 +56,7 @@ faq:
 
 ## 门票及详情发布渠道
 
-书展由瓜达拉哈拉大学主办。日期、场馆信息、完整活动日程和当时的购票条款，都发布在官方网站fil.com.mx上。门票价格及各类优惠均在官网和博览中心售票窗口公布，本文不列具体金额。
+书展由瓜达拉哈拉大学主办。日期、场馆信息、完整活动日程和当时的购票条款，都发布在官方网站fil.com.mx上。门票价格及各类优惠均在官网和博览中心售票窗口公布。
 
 出版人、经纪人和图书馆员的专业资质认证与普通入场分开办理，同样通过书展官网进行。
 

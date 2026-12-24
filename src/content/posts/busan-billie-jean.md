@@ -15,7 +15,7 @@ faq:
   - q: Is Billie Jean a bar or a club?
     a: It's both. It runs as a stylish cocktail bar earlier in the evening, then turns into a late-night club. Ask the staff when the switch happens on the night you go.
   - q: What are the opening hours and do I need a reservation?
-    a: This guide doesn't list opening hours, and the venue opened recently, so its schedule may still change. Check its social media or message the venue directly to confirm hours and the reservation policy before you go.
+    a: The venue opened recently, so its hours may still change. Check its social media or message the venue directly to confirm hours and the reservation policy before you go.
   - q: What should I bring to get in?
     a: Bring your passport, because Korean clubs check ID and won't always accept foreign licences. Dress smart-casual and leave sportswear and flip-flops at the hotel.
   - q: How do I get back to my hotel after the club?
@@ -47,7 +47,7 @@ This matters for planning. You will never be far from dinner or a second stop. S
 
 Seomyeon Station is the transfer point for Busan Metro Line 1 (orange) and Line 2 (green). That makes it one of the easiest stations in the city to reach from Haeundae, Nampo-dong or Busan Station. The underground shopping arcade has many numbered exits, so choose your exit before you surface.
 
-This guide doesn't list a street address. Search "Billie Jean" in Naver Map or KakaoMap, which are far more accurate in Korea than Google Maps for walking directions. It is also worth trying the Korean spelling, 빌리진. Many Seomyeon bars sit on upper floors or in basements, so look up at the building signage as well as along the street.
+Search "Billie Jean" in Naver Map or KakaoMap, which are far more accurate in Korea than Google Maps for walking directions. It is also worth trying the Korean spelling, 빌리진. Many Seomyeon bars sit on upper floors or in basements, so look up at the building signage as well as along the street.
 
 ## Reading the evening
 
@@ -56,7 +56,7 @@ How your night goes depends mostly on when you arrive. These are the two modes t
 - **Earlier:** cocktail bar. Good for a date, a small group, or a drink after dinner while you can still hear each other.
 - **Late:** club. Louder and more crowded, the version of Billie Jean the local buzz is about.
 
-This guide doesn't list exact hours or the time the switch happens. Ask the staff when you arrive, or check the venue's social media on the day. New places often adjust their schedules in the first few months.
+For exact opening hours and the time of the switch, ask the staff when you arrive or check the venue's social media on the day. New places often adjust their schedules in the first few months.
 
 ## Getting in at a Seomyeon club
 

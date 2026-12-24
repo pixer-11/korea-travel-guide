@@ -61,7 +61,7 @@ The official Goa Marathon website has the race details, and it is the page to ch
 - **Bib Expo:** 21 to 23 January at SAG Ground
 - **Organiser:** El Shaddai Charitable Trust
 
-Prices and start times aren't printed here. Runners find them on the organiser's own pages, and those pages are the source to trust.
+The organiser publishes entry fees and start times on its own pages.
 
 ## Race morning in a Goan January
 

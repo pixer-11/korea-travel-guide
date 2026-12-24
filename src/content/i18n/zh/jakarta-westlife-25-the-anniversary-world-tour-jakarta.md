@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-westlife-25-the-anniversary-world-tour-jakarta
-srcHash: '0173c7014ea0'
+srcHash: '010da9a9ace6'
 title: 西城男孩25周年纪念世界巡演雅加达站：日期、门票与场馆（雅加达）
 description: 西城男孩25周年纪念世界巡演雅加达站的演出日期为2027年1月23日，地点是雅加达中区塞纳扬的格罗拉·蓬卡诺主体育场。主办方Sound Rhythm在westlifestadiumshowjkt.com发布门票和演出信息。
 quickAnswer: 西城男孩25周年纪念世界巡演雅加达站的演出日期为2027年1月23日，地点是雅加达中区塞纳扬（Senayan）的格罗拉·蓬卡诺主体育场（Gelora Bung Karno Main Stadium）。主办方Sound Rhythm在westlifestadiumshowjkt.com发布门票和演出信息。演出当晚开车进塞纳扬，路上会堵得寸步难行，所以乐迷一般沿苏迪曼大街（Jalan Sudirman）乘地铁或雅加达快速公交（TransJakarta）前往体育场。
@@ -28,7 +28,7 @@ faq:
 
 西城男孩在印度尼西亚走红已经很多年了。这支爱尔兰组合上世纪90年代末在斯莱戈（Sligo）组建，1999年推出首支单曲《Swear It Again》。25周年纪念活动正是从这首歌算起的。
 
-他们的歌天生适合万人合唱，台下几乎人人都会唱。乐队尚未公布歌单，不过乐迷多半是带着下面这些歌来的：
+他们的歌天生适合万人合唱，台下几乎人人都会唱。乐迷多半是带着下面这些歌来的：
 
 - 《Flying Without Wings》
 - 《My Love》

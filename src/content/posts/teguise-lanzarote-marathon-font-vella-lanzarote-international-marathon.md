@@ -48,7 +48,7 @@ On Saturday, December 5, 2026, the Lanzarote Marathon brings its races to that s
 
 The 2026 edition is held on Saturday, December 5, in Costa Teguise. The organiser publishes the race programme, distances, start times and entry links on the event's official website. That site is also where the rules on bib collection, age limits and cut-off times live.
 
-A marathon has no tickets in the concert sense. You register for a distance, and spectating along the roadside is free and open. Entry fees and category details are posted on the official site, and this guide does not repeat figures that change from year to year.
+A marathon has no tickets in the concert sense. You register for a distance, and spectating along the roadside is free and open. Entry fees and category details are posted on the official site. Fees change from year to year.
 
 International runners usually register online from home. Then they collect their bib and race pack in Costa Teguise in the day or two before the start.
 

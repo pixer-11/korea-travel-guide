@@ -34,7 +34,7 @@ faq:
   - q: Where does the Chicago date fall in the tour?
     a: 'The 2027 World Tour: NOCHE is a 10-city North American run. It opens in Seattle on January 9 and closes in New York on January 29, so Chicago comes in the second half.'
   - q: Where are ticket prices, seat maps and door times listed?
-    a: Ticket tiers, seat maps, door times and entry rules for the night sit with the official ticket listing for the Cermak Hall show. No figures are given in this guide.
+    a: Ticket tiers, seat maps, door times and entry rules for the night sit with the official ticket listing for the Cermak Hall show.
   - q: What do fans usually bring to a Wonho concert?
     a: Most carry the official lightstick and a phone battery pack. In January they also wear warm layers for the outdoor merch line. Many know the fanchants and carry small photocards or freebies to trade with other Wenee.
   - q: How do people usually get to and from the show in Chicago?
@@ -62,7 +62,7 @@ For fans across the Midwest, this is the stop within driving distance. People us
 
 Wonho made his name in Monsta X, where he stood out for his vocals and his stage presence. He debuted as a soloist in 2020 with the EP *Love Synonym #1: Right for Me*. Since then he has built a solo catalogue and a devoted international fanbase, known as Wenee.
 
-A NOCHE show is a Wonho solo concert, built on his own material and his own staging rather than a group reunion. The setlist and support acts are not covered here. Ticket tiers and door times sit with the tour's official ticket seller.
+A NOCHE show is a Wonho solo concert, built on his own material and his own staging rather than a group reunion. Ticket tiers and door times sit with the tour's official ticket seller.
 
 ## Cermak Hall on show night
 

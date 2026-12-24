@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-anuv-jain-dastakhat-world-tour
-srcHash: '9a45c79c83da'
+srcHash: 'c2748cda8b3c'
 title: 'Anuv Jain: Dastakhat World Tour en Dubái: fechas, entradas y recinto'
 description: El Dastakhat World Tour de Anuv Jain se anunció en Dubái para el 20 de noviembre de 2026, en el Dubai Millennium Amphitheatre de Expo City Dubai.
 quickAnswer: El Dastakhat World Tour de Anuv Jain se anunció en Dubái para el 20 de noviembre de 2026, en el Dubai Millennium Amphitheatre de Expo City Dubai. Era un recinto al aire libre, y la estación Expo 2020 de la Línea Roja (Red Line) del metro de Dubái daba servicio directo al lugar. Las categorías y los precios de las entradas los fijaba la ticketera oficial de la gira, por lo que no figuran en esta página.
@@ -13,7 +13,7 @@ faq:
   - q: ¿El recinto era cubierto o al aire libre?
     a: Al aire libre. El anfiteatro es descubierto y tiene gradas escalonadas. En noviembre las noches de Dubái suelen ser templadas, y mucha gente llevaba una prenda ligera para las últimas horas.
   - q: ¿Dónde figuraban los precios de las entradas?
-    a: Las categorías de asiento y los precios estaban en manos de la ticketera oficial de la gira. Esta guía no ofrece ninguna cifra.
+    a: Las categorías de asiento y los precios estaban en manos de la ticketera oficial de la gira.
   - q: ¿Qué más había para ver en Expo City Dubai?
     a: En el recinto se encontraban Al Wasl Plaza, con su cúpula de proyecciones, la fuente Surreal y la torre mirador Garden in the Sky. A lo largo de los paseos principales había también cafeterías y restaurantes.
 ---
@@ -24,7 +24,7 @@ La gira solo tenía una noche en Dubái. La fecha anunciada era el **20 de novie
 
 *Dastakhat* significa «firma» en hindi y en urdu. El título encaja con un compositor cuyo nombre ha llegado a evocar por sí solo un tipo de canción muy concreto: íntima, como escrita a mano y construida en torno a una sola guitarra. Cabía esperar un público que se supiera todas las letras de memoria.
 
-Las categorías de asiento y los precios estaban en manos de la ticketera oficial de la gira. Esta guía no publica cifras que no pueda respaldar.
+Las categorías de asiento y los precios estaban en manos de la ticketera oficial de la gira.
 
 ## La voz de «Baarishein»
 

@@ -26,7 +26,7 @@ faq:
   - q: What kind of food does Hakusi serve?
     a: It's a Japanese-influenced tasting-menu restaurant known for creative pairings, such as unagi with sansho pepper and basil. Expect a set multi-course format rather than an à la carte menu, with dishes likely to change seasonally.
   - q: How much does a meal at Hakusi cost?
-    a: Exact pricing isn't published here and can change, so confirm current menu pricing directly with the restaurant or your reservation platform before booking.
+    a: Prices can change, so check current menu prices with the restaurant or on your reservation platform before booking.
   - q: What's nearby if I want to make a day of it?
     a: Cheongdam-dong and neighboring Apgujeong are packed with flagship fashion boutiques, design-forward cafes, and galleries, making the area easy to combine with an afternoon of browsing before or after dinner.
 aiGenerated: true

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-jiin-omakase
-srcHash: '055e565ccb66'
+srcHash: '3b78c6a81291'
 title: 'Jiin Omakase: dónde comer en Singapur'
 description: Jiin Omakase es un restaurante de barra japonesa situado en Shaw Centre, en Orchard Road, inaugurado en mayo de 2026 por el Les Amis Group.
 quickAnswer: Jiin Omakase es un restaurante de barra japonesa situado en Shaw Centre, en Orchard Road, inaugurado en mayo de 2026 por el Les Amis Group. Su propuesta gira en torno a la hospitalidad omotenashi y a un menú que cambia según las microestaciones de Japón, de modo que lo que se sirve en junio no tiene nada que ver con lo que llegará en noviembre. Conviene reservar con antelación a través de los canales habituales del Les Amis Group y confirmar los horarios de servicio antes de ir, ya que una barra tan nueva suele llenarse rápido en cuanto se corre la voz.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué tipo de comida sirve Jiin?
     a: Omakase japonés centrado en marisco y pescado de primera calidad, con un menú que cambia según las microestaciones de Japón en lugar de seguir una carta fija durante todo el año.
   - q: ¿Cuál es el horario de apertura?
-    a: Todavía no está del todo definido en el momento de escribir esto, ya que el restaurante abrió apenas en mayo de 2026. Conviene confirmar directamente los horarios y turnos vigentes antes de planear la visita.
+    a: El restaurante abrió en mayo de 2026 y su horario aún puede cambiar. Conviene confirmar directamente los horarios y turnos vigentes antes de planear la visita.
   - q: ¿Qué hay cerca si llego antes de la hora?
     a: Scotts Square y Royal Plaza on Scotts están justo al lado, y ION Orchard queda a pocos minutos caminando por Orchard Road, ideal para pasear un rato antes del turno reservado.
 ---

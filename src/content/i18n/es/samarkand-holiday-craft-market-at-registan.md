@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: samarkand-holiday-craft-market-at-registan
-srcHash: '8e54349294f3'
+srcHash: '894ba8dd7ca2'
 title: 'Mercado Festivo de Artesanía del Registán: fechas, entradas y ubicación (Samarcanda)'
 description: Junto a la plaza del Registán, en pleno centro de Samarcanda, se instala cada invierno el Mercado Festivo de Artesanía del Registán, un mercado de temporada con entrada gratuita.
 quickAnswer: Junto a la plaza del Registán, en pleno centro de Samarcanda, se instala cada invierno el Mercado Festivo de Artesanía del Registán, un mercado de temporada con entrada gratuita. La edición de 2026 corresponde a diciembre de 2026, aunque los días concretos cambian de un año a otro. Para recorrer sus puestos de textiles bordados, cerámica, pintura en miniatura y joyería, o para presenciar las demostraciones de los artesanos, no hace falta entrada.
@@ -64,7 +64,7 @@ El invierno transforma la plaza. Diciembre es frío en Samarcanda: de día las t
 
 La recompensa es el sol bajo del invierno. Su luz rasante recorre los azulejos de las portadas y realza los azules. La fachada que más merece la pena observar es la de Sher-Dor, donde unas fieras con aspecto de tigre persiguen ciervos bajo rostros solares, una imagen insólita en un edificio religioso.
 
-Al caer la noche la plaza se ilumina y las fachadas cambian de carácter. Como esta guía no recoge un horario fijo del mercado, la coincidencia entre esa iluminación y los puestos abiertos es variable.
+Al caer la noche la plaza se ilumina y las fachadas cambian de carácter. El tiempo que coinciden la iluminación de la plaza y los puestos abiertos varía.
 
 ## Cómo llegar al Registán
 

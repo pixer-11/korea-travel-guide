@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-the-dome
-srcHash: 'a453c04fc633'
+srcHash: '0750089d280a'
 title: 'The Dome, en Shanghái: guía de viaje'
 description: En pleno Bund de Shanghái acaba de abrir The Dome, restaurante y bar de omakase japonés impulsado por The Fellas Group. Su cocina está a cargo del chef Terada-San.
 quickAnswer: En pleno Bund de Shanghái acaba de abrir The Dome, restaurante y bar de omakase japonés impulsado por The Fellas Group. Su cocina está a cargo del chef Terada-San. Lo ideal es reservarle una noche entera. Para llegar, tome las líneas 2 o 10 del metro hasta la estación de Nanjing Este (East Nanjing Road) y camine hacia el este hasta el paseo fluvial. Como la apertura es muy reciente, conviene reservar con antelación y consultar el horario directamente con el restaurante.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Dónde se encuentra The Dome y cómo se llega?
     a: Está en el Bund, el frente fluvial de Shanghái a orillas del Huangpu. La estación de metro más cercana es la de Nanjing Este (East Nanjing Road), en las líneas 2 y 10. Desde allí hay que recorrer hacia el este la calle peatonal de Nanjing hasta el río, un paseo de diez a quince minutos aproximadamente. Al reservar, pida al restaurante la dirección exacta.
   - q: ¿Es necesario reservar en The Dome?
-    a: Sí, cuente con ello. Un omakase siempre dispone de pocas plazas y, además, este restaurante acaba de abrir en una ubicación privilegiada. Reserve por los canales propios del restaurante y aproveche para comunicar cualquier alergia. Pregunte también si el bar admite clientes sin reserva, ya que no se ha hecho público.
+    a: Sí, cuente con ello. Un omakase siempre dispone de pocas plazas y, además, este restaurante acaba de abrir en una ubicación privilegiada. Reserve por los canales propios del restaurante y aproveche para comunicar cualquier alergia. Pregunte también si el bar admite clientes sin reserva.
   - q: ¿Qué tipo de cocina ofrece The Dome?
-    a: Omakase japonés elaborado por el chef Terada-San. Es él quien elige los platos y los sirve uno tras otro, de modo que no hay carta entre la que escoger. No mencionamos platos concretos porque aún no se ha publicado ningún menú.
+    a: Omakase japonés elaborado por el chef Terada-San. Es él quien elige los platos y los sirve uno tras otro, de modo que no hay carta entre la que escoger.
   - q: ¿Cuánto tiempo conviene reservar para la cena?
     a: Dedíquele la noche completa. El omakase consta de numerosos pases servidos a un ritmo pausado y, como The Dome también funciona como bar, muchos clientes se quedan después de cenar. Si quiere pasear por el malecón del Bund, sume ese rato antes de la cena.
   - q: ¿Cómo se paga? ¿Hay que dejar propina?
@@ -28,7 +28,7 @@ Justo frente a esa vista ha abierto sus puertas The Dome. Este restaurante y bar
 
 «Omakase» viene a significar «lo dejo en sus manos». Aquí no se pide nada de una carta. El chef decide qué se come y en qué orden, sirviendo un pase cada vez según la temporada y el mejor producto del día.
 
-En The Dome ese chef es Terada-San, y la cocina lleva su firma. Esta guía no detalla qué platos se sirven ni cuántos. Aun así, el propio formato permite adelantar algunas cosas que conviene saber antes de reservar:
+En The Dome ese chef es Terada-San, y la cocina lleva su firma. El propio formato permite adelantar algunas cosas que conviene saber antes de reservar:
 
 - **La cocina marca el ritmo.** Cada pase llega cuando está listo, por lo que un retraso obliga a acortar la experiencia o la detiene.
 - **Las restricciones alimentarias se comunican al reservar.** Una secuencia cerrada es difícil de modificar sobre la marcha, así que indique sus alergias o lo que no come en el momento de hacer la reserva.
@@ -38,7 +38,7 @@ En The Dome ese chef es Terada-San, y la cocina lleva su firma. Esta guía no de
 
 La segunda parte de la descripción tiene su importancia. Además de restaurante, The Dome es un bar, y sus promotores lo presentan como un local animado, no solemne.
 
-Eso cambia la manera de aprovecharlo. Hay salas de omakase que parecen templos silenciosos dedicados al pescado. Esta, en cambio, se plantea como un lugar donde quedarse después de cenar, de modo que resulta adecuada para una celebración, para ir en grupo o para tomar una última copa al terminar el último pase. Si prefiere tomar algo en lugar del menú completo, pregunte al reservar si el bar admite clientes sin reserva o funciona de forma independiente de la cena. Ese dato todavía no se ha publicado.
+Eso cambia la manera de aprovecharlo. Hay salas de omakase que parecen templos silenciosos dedicados al pescado. Esta, en cambio, se plantea como un lugar donde quedarse después de cenar, de modo que resulta adecuada para una celebración, para ir en grupo o para tomar una última copa al terminar el último pase. Si prefiere tomar algo en lugar del menú completo, pregunte al reservar si el bar admite clientes sin reserva o funciona de forma independiente de la cena.
 
 Detrás del proyecto está The Fellas Group. Para el cliente, esto significa que lo gestiona una empresa de hostelería y no un chef en solitario, algo que suele notarse en la oferta de bebidas y en el pulido del servicio.
 
@@ -50,7 +50,7 @@ Llegar al Bund es fácil; hacerlo en coche, no tanto. Por la noche, taxis y VTC 
 - **En VTC:** DiDi funciona en inglés y permite vincular tarjetas extranjeras. Fije como punto de destino el propio Bund y cuente con tráfico lento cerca del río.
 - **Desde Pudong:** tanto el Túnel Turístico del Bund (Bund Sightseeing Tunnel) como los transbordadores del Huangpu cruzan desde la orilla de Lujiazui.
 
-Esta guía no indica la dirección exacta. Confírmela con el restaurante al reservar y guárdela en chino en el móvil para enseñársela al conductor.
+Confirme la dirección exacta con el restaurante al reservar y guárdela en chino en el móvil para enseñársela al conductor.
 
 ## Reservar, pagar y disfrutar del omakase como es debido
 

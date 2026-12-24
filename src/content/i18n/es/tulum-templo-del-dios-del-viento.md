@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tulum-templo-del-dios-del-viento
-srcHash: '960e5dd9cdb3'
+srcHash: '31f68fd05c82'
 title: 'Templo del Dios del Viento: guía de viaje de Tulum (4.6★)'
 description: Dentro de la zona arqueológica de Tulum, en la Zona Hotelera, el pequeño Templo del Dios del Viento se alza sobre un promontorio rocoso que domina la caleta contigua a El Castillo. Con 4.6★ (109 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: El Templo del Dios del Viento es un pequeño santuario situado dentro de la zona arqueológica de Tulum, en la Zona Hotelera. Ocupa un promontorio rocoso sobre la caleta que se abre junto a El Castillo. Si busca las mejores fotos y la menor afluencia, preséntese en la entrada de las ruinas a la hora de apertura, antes de que lleguen los autobuses de excursiones procedentes de Cancún y Playa del Carmen. La visita completa al sitio requiere entre 1.5 y 2 horas. Como los horarios varían, conviene consultar la información oficial del INAH antes de ir.
@@ -36,7 +36,7 @@ Una vez dentro, el circuito bordea la antigua muralla hasta el borde del acantil
 
 ## Cómo disfrutar de las ruinas sin aglomeraciones
 
-Esta ficha recibe pocas reseñas en comparación con las ruinas principales, y en el mirador del templo se respira más calma que en la explanada de El Castillo. Esa tranquilidad, sin embargo, depende de la hora. Los autobuses de la Riviera Maya suelen llegar a media mañana; si cruza la entrada a la hora de apertura, encontrará el acantilado vacío y una luz baja y suave sobre la piedra.
+En el mirador del templo se respira más calma que en la explanada de El Castillo. Esa tranquilidad, sin embargo, depende de la hora. Los autobuses de la Riviera Maya suelen llegar a media mañana; si cruza la entrada a la hora de apertura, encontrará el acantilado vacío y una luz baja y suave sobre la piedra.
 
 Pasada la entrada apenas hay sombra, así que conviene llevar:
 

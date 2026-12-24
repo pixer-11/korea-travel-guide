@@ -88,7 +88,7 @@ Winter changes the square. December in Samarkand is cold. Days hover around free
 
 The low winter sun is the reward. It rakes across the tilework on the madrasa portals and brings out the blues. The Sher-Dor facade is the one to watch: its tiger-like beasts chase deer beneath sun faces, an unusual image for a religious building.
 
-The square is lit after dark, so the facades change character in the evening. The market's own hours aren't fixed in this guide, so how much of that overlaps with the stalls varies.
+The square is lit after dark, so the facades change character in the evening. How long the stalls stay open after the lights come on varies.
 
 ## Getting to Registan
 

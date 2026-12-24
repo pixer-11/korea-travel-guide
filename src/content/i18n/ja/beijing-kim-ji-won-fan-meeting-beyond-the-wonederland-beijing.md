@@ -1,10 +1,10 @@
 ---
 lang: ja
 slug: beijing-kim-ji-won-fan-meeting-beyond-the-wonederland-beijing
-srcHash: 'd478899e00d3'
+srcHash: 'a4bd4181a779'
 title: キム・ジウォン ファンミーティング「Beyond the Wonederland」北京公演：日程・チケット・会場（北京）
 description: キム・ジウォンのファンミーティング「Beyond the Wonederland」北京公演の日程は2027年1月16日です。チケットはUUTIXとWeChatで販売されています。
-quickAnswer: キム・ジウォンのファンミーティング「Beyond the Wonederland」北京公演の日程は2027年1月16日です。チケットはUUTIXとWeChatで販売されています。北京公演の主催はHighZium Studioです。同じタイトルを掲げた7都市のアジアツアーに続く公演です。会場名や座席表、料金区分はこのガイドには載せていません。いずれもチケット販売窓口に掲載されています。
+quickAnswer: キム・ジウォンのファンミーティング「Beyond the Wonederland」北京公演の日程は2027年1月16日です。チケットはUUTIXとWeChatで販売されています。北京公演の主催はHighZium Studioです。同じタイトルを掲げた7都市のアジアツアーに続く公演です。会場名や座席表、料金区分はチケット販売窓口に掲載されています。
 faq:
   - q: キム・ジウォンのファンミーティング「Beyond the Wonederland」北京公演はいつですか？
     a: 北京公演の日程は2027年1月16日（土）です。同じタイトルで巡った7都市のアジアツアーに続く公演です。
@@ -33,7 +33,7 @@ faq:
 - **主催：** HighZium Studio
 - **チケット販売：** UUTIX、WeChat
 
-会場や座席表、開演時間、料金区分は、いずれもチケット販売窓口に掲載されています。このガイドでは、それらの具体的な情報は扱っていません。UUTIXとWeChat以外で販売されているチケットは公式販売ではありません。
+会場や座席表、開演時間、料金区分は、いずれもチケット販売窓口に掲載されています。UUTIXとWeChat以外で販売されているチケットは公式販売ではありません。
 
 ## 会場ではどんなことが行われるのか
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: beijing-wangfujing-bookstore
-srcHash: '60d099ae3da9'
+srcHash: 'f8d9cb94d201'
 title: 'Librería Wangfujing: guía de viaje de Pekín'
 description: La Librería Wangfujing es una gran librería generalista situada en la calle Wangfujing, en el distrito de Dongcheng, en Pekín.
-quickAnswer: La Librería Wangfujing es una gran librería generalista situada en la calle Wangfujing, en el distrito de Dongcheng, en Pekín. Cuenta con un catálogo muy amplio de títulos en chino y una sección más pequeña en inglés. Baja en la estación de Wangfujing (líneas 1 y 8), reserva alrededor de una hora para la visita y consulta el horario antes de ir, ya que aquí no se ha podido confirmar ninguno.
+quickAnswer: La Librería Wangfujing es una gran librería generalista situada en la calle Wangfujing, en el distrito de Dongcheng, en Pekín. Cuenta con un catálogo muy amplio de títulos en chino y una sección más pequeña en inglés. Baja en la estación de Wangfujing (líneas 1 y 8), reserva alrededor de una hora para la visita y consulta el horario antes de ir.
 faq:
   - q: ¿Cómo se llega a la Librería Wangfujing?
     a: Toma la línea 1 o la línea 8 del metro de Pekín hasta la estación de Wangfujing y sigue las indicaciones hacia la calle Wangfujing. La librería está en el tramo peatonal de la calle, en el distrito de Dongcheng.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se paga?
     a: En Pekín lo normal es pagar con el móvil a través de Alipay o WeChat Pay, y ambas aplicaciones permiten a los visitantes extranjeros vincular una tarjeta emitida fuera de China. Lleva algo de efectivo como respaldo. No se espera propina.
   - q: ¿Cuál es el horario de apertura?
-    a: Para esta guía no se pudo confirmar ningún horario. Antes de planear la visita, comprueba un listado actualizado en un mapa o pregunta directamente en la tienda.
+    a: Antes de planear la visita, comprueba el horario actualizado en una aplicación de mapas o pregunta directamente en la tienda.
 ---
 
 ## Una librería en la calle comercial más concurrida de Pekín
@@ -52,4 +52,4 @@ El pago es lo que más puede complicarte las cosas. En Pekín, casi todo el mund
 
 En las librerías chinas es habitual quedarse un buen rato. No es raro ver a lectores sentados en el suelo o en los escalones leyendo un capítulo entero antes de decidirse a comprar, y nadie les pedirá que se muevan. Puedes hacer lo mismo si te apetece, pero procura dejar los pasillos libres para el resto de clientes.
 
-Para localizar una sección, muestra al personal el término en chino: 英文书 (libros en inglés) o 地图 (mapas). No se ha podido confirmar el horario para esta guía, así que conviene comprobarlo en una aplicación de mapas antes de salir. Las mañanas entre semana suelen ser más tranquilas que los fines de semana, cuando toda la calle se llena de compradores.
+Para localizar una sección, muestra al personal el término en chino: 英文书 (libros en inglés) o 地图 (mapas). Conviene comprobar el horario en una aplicación de mapas antes de salir. Las mañanas entre semana suelen ser más tranquilas que los fines de semana, cuando toda la calle se llena de compradores.

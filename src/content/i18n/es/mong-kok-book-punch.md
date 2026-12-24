@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: mong-kok-book-punch
-srcHash: 'a3abbadd4de3'
+srcHash: '724e485c0d86'
 title: 'Book Punch: guía de viaje de Mong Kok (4.7★)'
 description: En la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street, se esconde 一拳書館 Book Punch, una librería independiente del rincón de Tong Mi, en Mong Kok (Kowloon). Tiene una valoración de 4.7★ (216 reseñas). Aquí encontrará qué opinan los visitantes, información sobre el horario y consejos prácticos.
-quickAnswer: En el rincón de Tong Mi, en Mong Kok (Kowloon), la librería independiente 一拳書館 Book Punch ocupa la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street. Se llega en un breve paseo desde la estación de MTR de Prince Edward. Como aquí no figura su horario, conviene consultarlo antes de ir. La visita puede completarse con un paseo por Tai Nan Street en dirección a Sham Shui Po.
+quickAnswer: En el rincón de Tong Mi, en Mong Kok (Kowloon), la librería independiente 一拳書館 Book Punch ocupa la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street. Se llega en un breve paseo desde la estación de MTR de Prince Edward. Conviene consultar el horario antes de ir. La visita puede completarse con un paseo por Tai Nan Street en dirección a Sham Shui Po.
 faq:
   - q: ¿Dónde se encuentra exactamente Book Punch en Mong Kok?
     a: Ocupa la tercera planta (3/F) del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street, dentro de la zona de Tong Mi, donde Mong Kok se funde con Tai Kok Tsui. Busque 一拳書館 en el directorio del vestíbulo.
   - q: ¿Cuál es la estación de MTR más cercana?
     a: Lo habitual es llegar desde la estación de Prince Edward (líneas Tsuen Wan y Kwun Tong), a unos 10–15 minutos a pie en dirección oeste. Desde el suroeste, la estación de Olympic, en la línea Tung Chung, queda a una distancia parecida.
   - q: ¿Cuál es su horario de apertura?
-    a: Esta guía no indica el horario. Como las librerías independientes de planta alta pueden abrir de forma irregular, consulte la ficha de Google de la tienda o sus redes sociales el mismo día en que piense ir.
+    a: Como las librerías independientes de planta alta pueden abrir de forma irregular, consulte la ficha de Google de la tienda o sus redes sociales el mismo día en que piense ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para curiosear, entre 30–60 minutos. Encaja mejor como una parada dentro de un paseo de media jornada que incluya el Mercado de las Flores, el Jardín de los Pájaros y Tai Nan Street en dirección a Sham Shui Po.
   - q: ¿Qué más hay cerca?
@@ -59,7 +59,7 @@ Una pequeña librería en un piso alto se parece más a la sala de estar de algu
 
 En Hong Kong se paga con la tarjeta Octopus, en efectivo y, cada vez más, con monederos móviles. Cada pequeña librería independiente decide qué formas de pago acepta, así que lleve algo de efectivo por si acaso y pregunte en el mostrador. En los comercios de Hong Kong no se espera propina.
 
-Los horarios de estas librerías pueden ser irregulares, y aquí no figura ninguno. Consulte el mismo día las redes sociales de la tienda o su ficha de Google: subir tres plantas se hace largo si al llegar arriba la puerta está cerrada.
+Los horarios de estas librerías pueden ser irregulares. Consulte el mismo día las redes sociales de la tienda o su ficha de Google: subir tres plantas se hace largo si al llegar arriba la puerta está cerrada.
 
 ## Cómo combinarla con la calle de abajo
 

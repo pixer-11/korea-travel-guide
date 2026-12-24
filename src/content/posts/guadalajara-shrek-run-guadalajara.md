@@ -54,7 +54,7 @@ Expect a start corral full of green: face paint, felt ears, tutus and the occasi
 
 ## Start line, registration and kit
 
-Asdeporte publishes registration, the start and finish location, and the route on its official site and social accounts. Those channels are the source for anything this page does not state, including start times and prices.
+Asdeporte publishes registration, the start and finish location, and the route on its official site and social accounts. Asdeporte also publishes start times and entry fees through those channels.
 
 Asdeporte races usually include a kit pickup, called *entrega de kits*, in the days before the race. Runners collect their bib number there and usually the race shirt too. Most participants pin the bib to the front of their costume so photographers and timing mats can pick it up.
 

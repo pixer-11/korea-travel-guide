@@ -132,7 +132,7 @@ Arrive in that peak without a booking and you risk a wait or being turned away. 
 
 ## Reading the menu and the bill
 
-This is a mid-to-upscale meal by Berlin standards. Expect a proper evening out, not a noodle-bar price. We don't list prices or particular dishes here because they change. The current menu and prices are posted by the restaurant itself, so check them before you go if budget matters.
+This is a mid-to-upscale meal by Berlin standards. Expect a proper evening out, not a noodle-bar price. The dishes and prices change. The current menu and prices are posted by the restaurant itself, so check them before you go if budget matters.
 
 A few habits make the ordering easier:
 

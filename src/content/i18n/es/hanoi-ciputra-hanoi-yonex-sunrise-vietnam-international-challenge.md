@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hanoi-ciputra-hanoi-yonex-sunrise-vietnam-international-challenge
-srcHash: 'c6cc0741211e'
+srcHash: '870d5360f247'
 title: 'CIPUTRA HANOI – YONEX SUNRISE Vietnam International Challenge: fechas, entradas y sede (Hanói)'
 description: El CIPUTRA HANOI – YONEX SUNRISE Vietnam International Challenge es un torneo de bádminton de categoría International Challenge de la BWF. Las fechas de la edición de 2027 son del 16 al 21 de marzo, en Hanói.
 quickAnswer: El CIPUTRA HANOI – YONEX SUNRISE Vietnam International Challenge es un torneo de bádminton de categoría International Challenge de la BWF. Las fechas de la edición de 2027 son del 16 al 21 de marzo, en Hanói. La sede, el calendario y las condiciones de acceso figuran en los canales oficiales del organizador. Los partidos por las medallas de las cinco modalidades se juegan el domingo de clausura, 21 de marzo.
@@ -42,7 +42,7 @@ Al llegar el fin de semana, el juego se concentra en menos pistas y los partidos
 
 ## Entradas, acceso y sede
 
-La sede, el orden de juego diario y las condiciones de acceso figuran en los canales oficiales del organizador. El calendario de torneos de la Federación Mundial de Bádminton también incluye el evento, con sus cuadros y resultados. En esta guía no aparecen precios ni horarios de las sesiones.
+La sede, el orden de juego diario y las condiciones de acceso figuran en los canales oficiales del organizador. El calendario de torneos de la Federación Mundial de Bádminton también incluye el evento, con sus cuadros y resultados.
 
 En torneos de este nivel, el orden de juego suele fijarse la víspera, y el horario de cada partido depende de lo que duren los anteriores. Un dobles femenino a tres juegos puede retrasar una hora todo lo que viene después, así que los horarios de pista son siempre aproximados.
 

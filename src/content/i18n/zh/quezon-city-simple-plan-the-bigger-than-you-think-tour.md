@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: quezon-city-simple-plan-the-bigger-than-you-think-tour
-srcHash: '86bed14fedad'
+srcHash: '11bac45478a6'
 title: Simple Plan「Bigger Than You Think」巡演奎松市站：日期、门票与场馆
 description: Simple Plan「Bigger Than You Think」巡演奎松市站于2026年11月25日（星期三）在库巴奥（Cubao）的阿拉内塔体育馆举行。
 quickAnswer: 2026年11月25日（星期三），Simple Plan「Bigger Than You Think」巡演奎松市站在库巴奥（Cubao）的阿拉内塔体育馆（Araneta Coliseum）开唱。这座体育馆的演唱会门票向来由场馆旗下的老牌票务平台TicketNet发售。MRT-3和LRT-2线都设有阿拉内塔中心–库巴奥站，出站步行不远就能到达圆顶场馆。
@@ -34,7 +34,7 @@ faq:
 - **上层包厢区（Upper Box）**
 - **普通票区（General Admission）**：位于屋顶下方的最高一层
 
-这里的演唱会门票通常由体育馆自有的票务平台TicketNet发售。本页特意不介绍暖场嘉宾、入场时间和票价档位。
+这里的演唱会门票通常由体育馆自有的票务平台TicketNet发售。
 
 ## 如何前往阿拉内塔城
 

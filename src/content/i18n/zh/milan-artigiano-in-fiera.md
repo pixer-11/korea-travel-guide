@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: milan-artigiano-in-fiera
-srcHash: '83783e83e73b'
+srcHash: '578fc5b0b896'
 title: 米兰国际手工艺品博览会（Artigiano in Fiera）：日期、门票与场馆指南
 description: 2026年米兰国际手工艺品博览会（Artigiano in Fiera）日程为12月5日至13日，地点是位于米兰西北边缘的米兰国际展览中心（Fieramilano Rho-Pero），乘地铁1号线（红线）至Rho Fieramilano站即达。
 quickAnswer: 2026年米兰国际手工艺品博览会（Artigiano in Fiera）日程为12月5日至13日，举办地是米兰西北边缘的米兰国际展览中心（Fieramilano Rho-Pero），乘地铁1号线（红线）到Rho Fieramilano站即可抵达。这是一场规模庞大的手工艺品展会，来自世界各地的参展商带来各式手作好物，多数人会专门留出一整天来逛。门票和开放时间均公布在展会官网上。
@@ -32,7 +32,7 @@ faq:
 - **场馆**：米兰国际展览中心（Fieramilano Rho-Pero），位于米兰西北边缘的罗市（Rho）。
 - **门票与开放时间**：展会官网公布了门票详情和每日开放时间。
 
-本文不列出票价和开放时间。参展商名录和展馆地图同样可以在官网上找到。意大利大型展会的工作日和周末开放时间往往不同。
+参展商名录和展馆地图可以在官网上找到。意大利大型展会的工作日和周末开放时间往往不同。
 
 ## 搭乘红线直达Rho Fieramilano
 

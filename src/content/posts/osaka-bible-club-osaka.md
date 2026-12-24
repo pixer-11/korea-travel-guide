@@ -13,7 +13,7 @@ faq:
   - q: How do I get to Bible Club in Osaka?
     a: It's in the Shinsaibashi/Namba entertainment district, walkable from Shinsaibashi Station (Midosuji Line) or Namba Station (Midosuji, Sennichimae, and Nankai lines). Use a map app for the final stretch, as the surrounding lanes are dense and easy to mix up.
   - q: Do I need a reservation?
-    a: It's not confirmed whether reservations are required, but given its spot on the 2026 Asia's 100 Best Bars list, booking ahead where possible is a safe bet, especially on weekends. Check the bar's current booking policy before you go.
+    a: Given the bar's spot on the 2026 Asia's 100 Best Bars list, booking ahead where possible is a safe bet, especially on weekends. Check the bar's current booking policy before you go.
   - q: What's Bible Club known for?
     a: A retro American-style bar atmosphere paired with a notably rare and precious spirits collection, plus recognition on the 2026 Asia's 100 Best Bars list.
   - q: What time should I go?

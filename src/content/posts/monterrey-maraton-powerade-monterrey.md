@@ -60,7 +60,7 @@ You don't buy a ticket for a marathon. Runners register for a bib, and spectator
 
 Registration runs through the organiser's official site, which also lists any qualifying standards, age rules and the race-pack collection process. Big Mexican marathons usually hold a race expo in the days before the start. Runners pick up their bib, timing chip and shirt there, and they normally need photo ID and their registration confirmation.
 
-Fees are set by the organiser and posted with the registration form. This guide prints no figures because fees change between pricing tiers and editions.
+Fees are set by the organiser and posted with the registration form. Fees vary by pricing tier and edition.
 
 ## December under Cerro de la Silla
 

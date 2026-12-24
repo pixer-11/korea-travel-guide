@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seoul-chipotle-gangnam
-srcHash: '540ca8da28ae'
+srcHash: '5d45739c97aa'
 title: 'Chipotle Gangnam: guía de viaje de Seúl'
 description: Chipotle Gangnam es el primer restaurante que la cadena abre en Asia.
 quickAnswer: 'Chipotle Gangnam es el primer restaurante que la cadena abre en Asia. Inauguró sus puertas a principios de septiembre de 2026 en Gangnam, uno de los distritos de Seúl. Se trata de un local piloto gestionado en régimen de empresa conjunta que se ha hecho viral en las redes sociales coreanas, y hay quien habla de esperas de hasta tres horas: conviene llegar temprano o ir preparado para hacer cola. Antes de desplazarse, consulte el horario vigente y si existe alguna forma de reservar.'
 faq:
   - q: ¿Dónde se encuentra exactamente Chipotle Gangnam?
-    a: Está en el distrito seulense de Gangnam, a poca distancia a pie de la estación de Gangnam (Gangnam Station), en la línea 2. Cuando se redactó esta guía aún no se había confirmado la dirección exacta, así que le recomendamos consultarla en Naver Map o en los canales oficiales de Chipotle en Corea antes de ir.
+    a: Está en el distrito seulense de Gangnam, a poca distancia a pie de la estación de Gangnam (Gangnam Station), en la línea 2. Antes de ir, consulte la dirección exacta en Naver Map o en los canales oficiales de Chipotle en Corea.
   - q: ¿Cuánto hay que esperar?
     a: Desde su apertura, a principios de septiembre de 2026, algunos clientes han llegado a esperar hasta tres horas, en buena parte porque es el primer Chipotle de Asia. Cuente con largas colas, sobre todo los fines de semana y en las horas habituales de almuerzo y cena.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
@@ -34,7 +34,7 @@ Lo previsible es encontrarse con un público mayoritariamente local y joven. Le 
 
 ## Cómo llegar y cuándo ir
 
-El local se encuentra en el núcleo comercial de Gangnam, una zona muy densa a la que se llega a pie desde la estación de Gangnam (Gangnam Station). Esta parada de la línea 2 es uno de los puntos de transbordo con más tráfico de toda la red de metro. Cuando se redactó esta guía aún no se habían confirmado ni la dirección exacta ni el horario, así que le recomendamos consultar la ficha actualizada en Naver Map o en los canales oficiales de Chipotle en Corea antes de ir.
+El local se encuentra en el núcleo comercial de Gangnam, una zona muy densa a la que se llega a pie desde la estación de Gangnam (Gangnam Station). Esta parada de la línea 2 es uno de los puntos de transbordo con más tráfico de toda la red de metro. Antes de ir, consulte la dirección exacta y el horario vigente en Naver Map o en los canales oficiales de Chipotle en Corea.
 
 Con esperas de hasta tres horas, lo más sensato es organizar la visita teniéndolas en cuenta en lugar de intentar esquivarlas:
 
@@ -48,4 +48,4 @@ En Corea, la cultura de la cola es ordenada y se rige por reglas tácitas: se fo
 
 En las cadenas coreanas de comida rápida informal se paga casi siempre con tarjeta o con el móvil (Naver Pay, Kakao Pay, Samsung Pay). El efectivo ya rara vez es la opción habitual, aunque conviene llevar algo por si acaso.
 
-Al tratarse de un formato nuevo en Seúl, no presuponga que el proceso de pedido será idéntico al de un Chipotle de Estados Unidos. Fíjese en lo que hace la persona que tiene delante o, si es su primera vez, pida al personal que le explique cómo se monta el plato a lo largo del mostrador. Cuando se redactó esta guía no se habían confirmado ni la carta ni los precios, de modo que es mejor consultar el panel del local o la página oficial de Chipotle en Corea que esperar una carta calcada a la estadounidense.
+Al tratarse de un formato nuevo en Seúl, no presuponga que el proceso de pedido será idéntico al de un Chipotle de Estados Unidos. Fíjese en lo que hace la persona que tiene delante o, si es su primera vez, pida al personal que le explique cómo se monta el plato a lo largo del mostrador. Consulte la carta y los precios en el panel del local o en la página oficial de Chipotle en Corea, sin dar por hecho que la oferta sea idéntica a la estadounidense.

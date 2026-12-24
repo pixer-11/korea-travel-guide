@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-iron-maiden-with-megadeth
-srcHash: 'd6b2a959a5c2'
+srcHash: 'ef65a10ad65c'
 title: 'Iron Maiden y Megadeth en Auckland: fechas, entradas y recinto'
 description: Iron Maiden y Megadeth actuarán dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart.
 quickAnswer: Iron Maiden y Megadeth actuarán dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart. Las entradas para ambos conciertos de 2026 se venden a través del promotor del evento y de la cartelera oficial del propio Spark Arena. Desde la estación de Britomart se llega al recinto en unos 10–15 minutos a pie, y la mayoría del público acude en tren o caminando.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo suele llegar el público al Spark Arena?
     a: La mayoría va en tren o autobús hasta Britomart y desde allí camina hacia el este por Quay Street o Beach Road durante unos 10–15 minutos. Cerca del recinto hay poco aparcamiento y el tráfico avanza despacio tras el concierto, así que muchos aficionados prefieren dejar el coche en casa. En Auckland Transport se paga con la tarjeta AT HOP o con una tarjeta bancaria sin contacto.
   - q: ¿Dónde se venden las entradas para los conciertos de 2026 en Auckland?
-    a: Las entradas para ambas noches se venden a través del promotor del evento y de la cartelera del Spark Arena, donde también se indican las categorías de entradas y las normas de acceso. Esta guía no recoge precios.
+    a: Las entradas para ambas noches se venden a través del promotor del evento y de la cartelera del Spark Arena, donde también se indican las categorías de entradas y las normas de acceso.
   - q: ¿La pista es de pie o con asientos?
     a: En los conciertos de rock, la pista del Spark Arena suele ser de entrada general de pie, rodeada de gradas con asientos escalonados. Desde las gradas superiores se aprecia mejor el espectáculo completo, mientras que la pista es para quien busque el ambiente y el ruido.
   - q: ¿Qué más hay cerca del Spark Arena para antes o después del concierto?
@@ -31,8 +31,6 @@ Cuente con un mar de camisetas negras, donde los diseños de giras de los años 
 Lo que suele atraer a los seguidores de Megadeth es el trabajo de guitarra: un thrash rápido y técnico sobre el que gruñe la voz de Mustaine.
 
 Ambos públicos coinciden en buena medida. Muchos de los asistentes vieron a las dos bandas hace décadas, y no pocos vienen con los hijos a los que criaron escuchándolas. Un cartel doble como este se vive como una larga noche de metal, más que como un cabeza de cartel precedido de un telonero.
-
-Esta guía no recoge el orden de actuación, los horarios ni los repertorios. Esa información corresponde al promotor y al recinto.
 
 ## El interior del Spark Arena
 

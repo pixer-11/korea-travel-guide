@@ -8,14 +8,14 @@ pubDate: '2026-10-05'
 tags:
   - taipei
   - new & trending
-quickAnswer: Bar Mood Taipei (吧沐) is a cocktail bar in Taipei that was named among Asia's 50 Best Bars in 2026, known for drinks built on Taiwanese ingredients such as butter-washed gin and chrysanthemum whisky. Book ahead, and confirm the current address, hours and reservation policy on the bar's official channels before you go, since none were confirmed for this guide.
+quickAnswer: Bar Mood Taipei (吧沐) is a cocktail bar in Taipei that was named among Asia's 50 Best Bars in 2026, known for drinks built on Taiwanese ingredients such as butter-washed gin and chrysanthemum whisky. Book ahead, and confirm the current address, hours and reservation policy on the bar's official channels before you go.
 faq:
   - q: Do I need a reservation at Bar Mood Taipei?
     a: Book ahead. Since it was named among Asia's 50 Best Bars in 2026, seats are in higher demand. Use the bar's official booking link or social account, and confirm the current reservation policy there.
   - q: What is Bar Mood known for?
     a: Creative cocktails made with Taiwanese ingredients. Butter-washed gin (a fat-washing technique) and chrysanthemum-infused whisky are two of its best-known infusions.
   - q: What are the opening hours?
-    a: They weren't confirmed for this guide. Check the bar's official channels before you go, because hours at newly ranked bars often change.
+    a: Check the bar's official channels before you go, because hours at newly ranked bars often change.
   - q: Should I tip at Bar Mood?
     a: Tipping isn't customary in Taiwan, and many Taipei cocktail bars add a service charge to the bill. Check the bill before you leave anything extra.
   - q: How do I get home late at night?
@@ -44,14 +44,14 @@ Two infusions come up again and again when people describe the bar:
 
 Expect a drinks list built around ideas, not the classics. Each drink is tied to an ingredient, and the bartenders can explain why it's there. Ask what a drink is built on before you order. On a list like this, the name rarely tells you what's in the glass.
 
-This guide doesn't list the menu or prices, so treat anything you read secondhand with caution. The bar's own social channels are the most reliable place to see the current list. The prices are listed there too, or on the menu once you're seated. Coming here after a list like Asia's 50 Best is a cocktail-led evening, so don't plan it as a quick beer stop.
+Treat secondhand information about the menu and prices with caution. The bar's own social channels are the most reliable place to see the current list. The prices are listed there too, or on the menu once you're seated. Coming here after a list like Asia's 50 Best is a cocktail-led evening, so don't plan it as a quick beer stop.
 
 ## Booking, paying and the bill
 
 Bars on regional best-of lists in Taipei fill up quickly once the ranking is announced. Treat booking as standard practice, not a backup plan.
 
 - **Reserve ahead** through the bar's official booking link or social account. Have a fallback night in mind.
-- **Confirm the address and hours** on those same channels. They weren't verified for this guide, and new or newly famous bars often change both.
+- **Confirm the address and hours** on those same channels. New or newly famous bars often change both.
 - **Tipping isn't a custom in Taiwan.** Many Taipei cocktail bars add a service charge to the bill, so read it before you add anything.
 - **Cards** are widely accepted in Taipei's cocktail bars. Still, check when you book if you only carry one payment method.
 - **The legal drinking age** in Taiwan is 18. Carry ID.

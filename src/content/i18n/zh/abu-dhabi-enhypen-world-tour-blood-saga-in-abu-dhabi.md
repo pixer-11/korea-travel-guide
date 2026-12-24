@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: abu-dhabi-enhypen-world-tour-blood-saga-in-abu-dhabi
-srcHash: 'c8da3318dc6a'
+srcHash: 'aaf7f389c223'
 title: ENHYPEN世界巡演“Blood Saga”阿布扎比站：日期、门票与场馆（阿布扎比）
 description: ENHYPEN世界巡演“Blood Saga”阿布扎比站只有一场，日期为2027年4月2日，场馆是亚斯岛上的阿提哈德竞技场（Etihad Arena），门票通过etihadarena.ae发售。
 quickAnswer: ENHYPEN世界巡演“Blood Saga”阿布扎比站只有一场，日期为2027年4月2日，场馆是亚斯岛（Yas Island）上的阿提哈德竞技场（Etihad Arena），门票通过etihadarena.ae发售。这是ENHYPEN在中东的首场单独演唱会。粉丝一般打车或用网约车前往，就近在场馆旁的亚斯湾（Yas Bay）滨水区吃饭。
@@ -9,7 +9,7 @@ faq:
   - q: ENHYPEN“Blood Saga”阿布扎比演唱会在什么时间、什么地点举行？
     a: 演出日期为2027年4月2日，星期五。场馆是阿布扎比亚斯岛亚斯湾的阿提哈德竞技场（Etihad Arena）。
   - q: 门票在哪里发售？
-    a: 门票、座位图和活动日程都公布在阿提哈德竞技场官网etihadarena.ae上。票价以官网为准，本指南不列出。
+    a: 门票、座位图和活动日程都公布在阿提哈德竞技场官网etihadarena.ae上。票价也在官网公布。
   - q: 去阿提哈德竞技场一般怎么走？
     a: 大多数粉丝选择出租车、Uber或Careem。从阿布扎比市中心开车过去通常需要25–35分钟，从迪拜出发则一个多小时。自驾的话，亚斯湾设有停车场。
   - q: 这是ENHYPEN在中东的首场演唱会吗？
@@ -32,7 +32,7 @@ ENHYPEN的世界观向来带着“獠牙”。从选秀节目I-LAND出道至今�
 - **场馆：** 阿提哈德竞技场（Etihad Arena），位于阿布扎比亚斯岛亚斯湾（Yas Bay, Yas Island）
 - **门票与日程：** 公布在场馆官网etihadarena.ae
 
-座位图、票档和入场时间都可以在etihadarena.ae上查到。本文特意不写票价，因为唯一可靠的票价来源就是场馆的售票页面。K-pop演出中，官方渠道以外的转售票向来有风险，所以大多数粉丝只认场馆自己的售票。
+座位图、票档和入场时间都可以在etihadarena.ae上查到。场馆的售票页面是唯一可靠的票价信息来源。K-pop演出中，官方渠道以外的转售票向来有风险，所以大多数粉丝只认场馆自己的售票。
 
 ## 前往阿提哈德竞技场
 

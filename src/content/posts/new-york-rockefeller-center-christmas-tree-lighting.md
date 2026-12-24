@@ -55,7 +55,7 @@ The 2026 ceremony takes place on Wednesday, December 2. It is held on the plaza 
 
 Most of the evening is a televised concert. NBC's "Christmas in Rockefeller Center" special mixes live music with the countdown to the moment the tree lights up. Performers sing on staging around the plaza. The tree stays dark until the switch is thrown near the end of the broadcast.
 
-Rockefeller Center's official website is where information about the ceremony and the tree's season lives. This guide leaves out the broadcast lineup and running times.
+Rockefeller Center's official website is where information about the ceremony and the tree's season lives.
 
 ## Tickets, pens and standing room
 

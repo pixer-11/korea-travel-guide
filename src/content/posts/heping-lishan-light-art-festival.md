@@ -25,7 +25,7 @@ gallery: []
 tags:
   - heping
   - event
-quickAnswer: The Lishan Light Art Festival runs from December 5, 2026 to January 3, 2027 in the Lishan Scenic Area of Heping District, Taichung, the mountain village on the Central Cross-Island Highway between Taichung and Hualien. This guide lists no ticket price or booking platform, and admission details come from the organiser. Lishan sits close to 2,000 metres up, so most visitors stay the night and see the installations after the early winter dark.
+quickAnswer: The Lishan Light Art Festival runs from December 5, 2026 to January 3, 2027 in the Lishan Scenic Area of Heping District, Taichung, the mountain village on the Central Cross-Island Highway between Taichung and Hualien. Admission details come from the organiser. Lishan sits close to 2,000 metres up, so most visitors stay the night and see the installations after the early winter dark.
 faq:
   - q: When is the Lishan Light Art Festival 2026–27?
     a: It runs from December 5, 2026 to January 3, 2027 in the Lishan Scenic Area, Heping District, Taichung. That covers Christmas and New Year's Eve.
@@ -59,9 +59,9 @@ Because it lasts a full month, nobody has to aim for one night. Weekends and the
 
 ## Tickets and admission
 
-This guide does not list a ticket price, a booking platform or the installations. Admission terms are set by the festival organiser, and the organiser's own announcements are where they are published.
+Admission terms are set by the festival organiser, and the organiser's own announcements are where they are published.
 
-Some background helps here. Lishan belongs to the Tri-Mountain National Scenic Area, which is run by Taiwan's tourism authority. This guide doesn't claim that body runs the festival. Its visitor centres are still the usual place for practical information about the area.
+Lishan belongs to the Tri-Mountain National Scenic Area, which is run by Taiwan's tourism authority. The tourism authority's visitor centres are the usual place to find practical information about the area.
 
 ## Getting up the mountain
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-iris-wild-iris
-srcHash: '8cf089cd3fd7'
+srcHash: '529ee1c6f0cf'
 title: 'Iris & Wild Iris: guía de viaje de Bangkok'
 description: Iris & Wild Iris es un bar y restaurante en azotea de inspiración riviera que ocupa los pisos 29 y 30 del So/ Bangkok, en North Sathorn Road, frente al parque Lumphini.
 quickAnswer: 'Iris & Wild Iris es un bar y restaurante en azotea de inspiración riviera que ocupa los pisos 29 y 30 del So/ Bangkok, en North Sathorn Road, frente al parque Lumphini. Conviene reservar con antelación y llegar antes del atardecer: así verá el parque con luz de día y, después, la ciudad iluminada. Como el local es nuevo, tanto el horario como la política de reservas pueden cambiar, de modo que es recomendable confirmar ambos directamente antes de ir.'
@@ -30,7 +30,7 @@ Se inauguró en 2026 y no tardó en figurar entre las aperturas en altura más c
 
 La etiqueta oficial es «de inspiración riviera», y da una buena pista de lo que uno reserva: una azotea relajada, de aire costero y con un enfoque más bien europeo. No es una terraza de comida callejera tailandesa ni una pista de club con música atronadora.
 
-Para esta guía no se han podido confirmar la carta, la oferta de bebidas ni los precios, así que conviene consultar los canales propios del local antes de ir. Lo que sí se puede dar por seguro es el formato:
+Antes de ir, conviene consultar la carta, la oferta de bebidas y los precios en los canales oficiales del local. Lo que sí se puede dar por seguro es el formato:
 
 - **Dos plantas y dos nombres.** Restaurante y bar se reparten entre los pisos 29 y 30. Puede venir a cenar con calma o simplemente a tomar una copa con vistas.
 - **Un entorno hotelero.** Se sube a través del So/ Bangkok, un hotel de diseño ya consolidado. Cuente con un servicio propio de hotel y con precios acordes.

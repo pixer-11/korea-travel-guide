@@ -17,7 +17,7 @@ eventFactsAsked: true
 tags:
   - kaohsiung
   - event
-quickAnswer: 'Westlife 25: The Anniversary World Tour Kaohsiung is dated January 30, 2027, a Saturday, at Kaohsiung Arena in the city''s Zuoying District. The venue sits directly above Kaohsiung Arena Station (R14) on the MRT Red Line, which also serves the airport and the high-speed rail station. Tickets for Taiwanese arena shows usually go through the big local platforms, and no price appears here.'
+quickAnswer: 'Westlife 25: The Anniversary World Tour Kaohsiung is dated January 30, 2027, a Saturday, at Kaohsiung Arena in the city''s Zuoying District. The venue sits directly above Kaohsiung Arena Station (R14) on the MRT Red Line, which also serves the airport and the high-speed rail station. Tickets for Taiwanese arena shows usually go through the big local platforms.'
 faq:
   - q: When and where is Westlife playing in Kaohsiung?
     a: The date is Saturday, January 30, 2027, and the venue is Kaohsiung Arena (高雄巨蛋) on Bo'ai Road in Zuoying District. It is part of Westlife's 25th Anniversary World Tour.

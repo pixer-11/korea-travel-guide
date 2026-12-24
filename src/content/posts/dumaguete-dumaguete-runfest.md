@@ -24,7 +24,7 @@ gallery: []
 tags:
   - dumaguete
   - event
-quickAnswer: Dumaguete Runfest takes place on Sunday, December 13, 2026, based at Robinsons Dumaguete in Negros Oriental, with runners of all levels out on the streets of Dumaguete City. Registration (the race's tickets), race categories and start times are handled by the event organiser. This guide prints no fees or gun times. It covers the venue, how to get there and how a Dumaguete race morning usually goes.
+quickAnswer: Dumaguete Runfest takes place on Sunday, December 13, 2026, based at Robinsons Dumaguete in Negros Oriental, with runners of all levels out on the streets of Dumaguete City. Registration (the race's tickets), race categories and start times are handled by the event organiser.
 faq:
   - q: When and where is Dumaguete Runfest 2026?
     a: It takes place on Sunday, December 13, 2026. The base is Robinsons Dumaguete in Barangay Calindagan, Dumaguete City, Negros Oriental, and the race runs on the city's streets.
@@ -56,7 +56,7 @@ The event is based at Robinsons Dumaguete, the Robinsons mall in Barangay Calind
 - **Landmark:** every tricycle driver in the city knows it, so you only need to say "Robinsons".
 - **Afterwards:** once the mall opens for the day, there are food courts, a supermarket and air-conditioning.
 
-Race categories, distances, registration and the route are all handled by the event organiser. This guide doesn't list them, since those details weren't confirmed for us.
+Race categories, distances, registration and the route are all handled by the event organiser.
 
 ## Reaching Dumaguete for the weekend
 

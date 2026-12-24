@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-cherry-paris
-srcHash: '06111b0f4e2c'
+srcHash: '93e9d940b2f1'
 title: 'Cherry: guía de viaje de París'
 description: Cherry Paris es la trattoria ítaloamericana que hoy en día figura entre las reservas más difíciles de conseguir en la ciudad, conocida por sus banquetas rojas brillantes, sus luces de neón retro y una energía de trattoria neoyorquina poco habitual en el mapa gastronómico parisino.
 quickAnswer: Cherry Paris es la trattoria ítaloamericana que hoy en día figura entre las reservas más difíciles de conseguir en la ciudad, conocida por sus banquetas rojas brillantes, sus luces de neón retro y una energía de trattoria neoyorquina poco habitual en el mapa gastronómico parisino. Vale la pena ir por la pasta fresca, la burrata y los cócteles al estilo neoyorquino, y conviene reservar con antelación porque el local está muy de moda en este momento. Antes de ir, confirma directamente el horario actual y la política de reservas, ya que ambos pueden cambiar a medida que aumenta la demanda.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo es el ambiente en Cherry Paris?
     a: 'Está decorado al estilo de una trattoria neoyorquina: banquetas rojas brillantes, iluminación de neón retro y una energía ítaloamericana muy distinta a la de un bistró francés clásico o una trattoria de estilo romano.'
   - q: ¿Cuál es el horario de Cherry Paris?
-    a: El horario exacto no se ha podido confirmar para esta guía y es posible que aún esté ajustándose, ya que se trata de una apertura reciente. Conviene consultar la página oficial del restaurante o llamar antes de planear la visita.
+    a: El restaurante acaba de abrir y es posible que aún esté ajustando sus horarios. Conviene consultar la página oficial del restaurante o llamar antes de planear la visita.
   - q: ¿Es Cherry Paris un buen lugar para ir en grupo o en una cita?
     a: Funciona bien en ambos casos, aunque sus entrantes para compartir, como la burrata, y su barra centrada en la coctelería lo hacen más apto para un grupo o una noche animada en pareja que para una cena íntima y tranquila.
 ---
@@ -32,7 +32,7 @@ La reputación de la cocina se sostiene sobre dos platos que aparecen siempre qu
 
 La burrata suele llegar como entrante pensado para compartir, el tipo de plato que centra la mesa mientras todos repasan el resto de la carta. Aquí la pasta es la protagonista, no un plato de relleno antes de la proteína.
 
-Como para esta guía no se han podido confirmar los platos exactos ni los precios, conviene tomar esta descripción de la carta como punto de partida. Antes de reservar, es recomendable consultar la oferta y los precios actuales de Cherry, ya que una apertura reciente y tan de moda como esta suele ajustar su carta durante el primer año.
+Conviene tomar la descripción de la carta como orientación. Antes de reservar, es recomendable consultar la oferta y los precios actuales de Cherry, ya que una apertura reciente y tan de moda como esta suele ajustar su carta durante el primer año.
 
 ## Cócteles al estilo neoyorquino en la barra
 
@@ -56,7 +56,7 @@ Algunos puntos prácticos a tener en cuenta:
 
 - Trátalo como un restaurante que exige reserva previa, no como una opción para presentarse sin avisar, especialmente en los turnos de noche.
 - Llama directamente o utiliza el canal oficial de reservas del restaurante en lugar de fiarte de plataformas externas, que pueden no reflejar la disponibilidad real.
-- Confirma los días de apertura y los horarios de servicio antes de ir; para esta guía no se han podido verificar horarios concretos, y los restaurantes más nuevos suelen ajustarlos durante los primeros meses.
+- Confirma los días de apertura y los horarios de servicio antes de ir, ya que los restaurantes recién abiertos suelen ajustarlos durante los primeros meses.
 - Si no consigues mesa en el horario más solicitado, pregunta por turnos más tempranos o más tardíos, un recurso habitual en los locales de moda con un número fijo de mesas.
 
 ## Pedir como si fueras un habitual
@@ -69,6 +69,6 @@ Conviene vestirse pensando en una noche de fiesta y no en una cena informal. La 
 
 ## Cómo llegar y aprovechar la velada
 
-Esta guía no recoge los detalles concretos de transporte, así que conviene comprobar la dirección de Cherry frente a la estación de Metro más cercana antes de salir. Los distritos centrales de París cuentan con muy buena cobertura de varias líneas, y es muy probable que un restaurante tan de moda como este se encuentre a poca distancia a pie de alguna de ellas.
+Antes de salir, conviene comprobar qué estación de Metro queda más cerca de la dirección de Cherry. Los distritos centrales de París cuentan con muy buena cobertura de varias líneas, y es muy probable que un restaurante tan de moda como este se encuentre a poca distancia a pie de alguna de ellas.
 
 Conviene reservar tiempo, antes o después, para pasear por el barrio en el que se encuentra Cherry; un local con esta estética suele estar rodeado de otros bares y restaurantes que merece la pena descubrir en la misma calle o en la siguiente. Lo mejor es tratar la reserva como el punto de partida de la velada, no como el plan completo.

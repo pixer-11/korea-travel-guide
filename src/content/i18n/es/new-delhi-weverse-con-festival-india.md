@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-weverse-con-festival-india
-srcHash: 'e308a314338d'
+srcHash: 'd2764e436994'
 title: 'Weverse Con Festival India: fechas, entradas y recinto (Nueva Delhi)'
 description: La Weverse Con Festival India llega a Nueva Delhi los días 27-28 de marzo de 2027. Las entradas de la edición de 2027 se venden a través de los canales oficiales que HYBE ha habilitado para el evento.
 quickAnswer: Las fechas de la Weverse Con Festival India en Nueva Delhi son el 27-28 de marzo de 2027, y las entradas de la edición de 2027 se venden a través de los canales oficiales que HYBE ha habilitado para el evento. Con este festival de K-pop de dos días, HYBE desembarca por primera vez en la India. En el cartel figuran TXT, ENHYPEN, LE SSERAFIM y Hwasa, entre otros artistas.
@@ -36,7 +36,7 @@ No es un concierto único, sino un festival. A lo largo del fin de semana varios
 
 Todo lo relativo a este evento pasa por Weverse. En esa aplicación HYBE gestiona las membresías de fans y publica sus avisos, y también vende buena parte de sus entradas. Los seguidores de TXT, ENHYPEN y LE SSERAFIM ya suelen formar parte de las comunidades de esos artistas en la plataforma, que es donde aparecen los anuncios del festival.
 
-En los eventos de dos días de este tipo, lo habitual es vender entradas independientes para cada jornada. Como los artistas pueden variar de un día a otro, quien tiene un grupo favorito suele elegir el día en que actúa. Esta guía no recoge precios. Las categorías y tarifas vigentes figuran en la página oficial de venta de entradas.
+En los eventos de dos días de este tipo, lo habitual es vender entradas independientes para cada jornada. Como los artistas pueden variar de un día a otro, quien tiene un grupo favorito suele elegir el día en que actúa. Las categorías y tarifas vigentes figuran en la página oficial de venta de entradas.
 
 ## Cómo llegar a Nueva Delhi y moverse por la ciudad
 

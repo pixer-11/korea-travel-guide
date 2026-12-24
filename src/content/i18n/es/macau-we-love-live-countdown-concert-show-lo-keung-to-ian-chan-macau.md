@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-we-love-live-countdown-concert-show-lo-keung-to-ian-chan-macau
-srcHash: '7f8308e5512b'
+srcHash: 'e9d98f9269a4'
 title: 'WE LOVE LIVE Countdown Concert (Show Lo, Keung To, Ian Chan) en Macao: fechas, entradas y recinto'
 description: Las fechas del WE LOVE LIVE Countdown Concert (Show Lo, Keung To, Ian Chan) en Macao son el 31 de diciembre de 2026 y el 1 de enero de 2027. El recinto es el Studio City Event Centre, en Cotai (Macao).
 quickAnswer: Las fechas del WE LOVE LIVE Countdown Concert (Show Lo, Keung To, Ian Chan) en Macao son el 31 de diciembre de 2026 y el 1 de enero de 2027. El recinto es el Studio City Event Centre, en Cotai (Macao). Show Lo y Keung To encabezan el cartel, que completan Ian Chan, ROVER y Jacky Fan. Las entradas y el programa del evento están publicados en studiocity-macau.com.
@@ -71,7 +71,7 @@ La moneda de Macao es la pataca, aunque el dólar de Hong Kong se acepta en casi
 
 ## Entradas y acceso
 
-Las entradas y el programa están publicados en studiocity-macau.com, la página de eventos del propio Studio City. Los precios, los planos de asientos y el horario de apertura de puertas figuran allí, no en esta guía.
+Las entradas y el programa están publicados en studiocity-macau.com, la página de eventos del propio Studio City. Los precios, los planos de asientos y el horario de apertura de puertas también figuran allí.
 
 En los recintos de los complejos de Macao, las entradas se escanean en la puerta y, si están a nombre del asistente, suele pedirse un documento de identidad con fotografía. Por lo general, los bolsos se revisan a la entrada. A los visitantes extranjeros les sirve para ambos controles el mismo pasaporte presentado en inmigración. El acceso a las salas de juego de Macao está reservado a los adultos, pero el camino hasta el recinto no obliga a pisar la zona de juego.
 

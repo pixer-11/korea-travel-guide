@@ -40,7 +40,7 @@ faq:
   - q: Which MRT station is closest to Stadium Roar?
     a: Stadium MRT (CC6) on the Circle Line is the nearest station. Kallang MRT (EW10) on the East-West Line is a longer walk and is often less crowded after the show.
   - q: Where are tickets sold?
-    a: The Kallang Countdown organiser handles ticketing and entry conditions. This guide gives no prices or seating categories.
+    a: The Kallang Countdown organiser handles ticketing and entry conditions.
   - q: What should I bring for an outdoor New Year's Eve concert in Singapore?
     a: December is monsoon season, so attendees usually bring a poncho instead of an umbrella, plus a power bank and a contactless card or phone for the MRT. Highlight fans often carry the group's official lightstick.
 aiGenerated: true
@@ -80,7 +80,7 @@ Taxis and ride-hailing cars are a hard sell on New Year's Eve. Roads around the 
 
 ## Tickets, entry and what to expect inside
 
-The Kallang Countdown organiser handles ticketing and entry conditions. Prices and seating categories are not given here. Your ticket and the organiser's terms set what is allowed through the gates.
+The Kallang Countdown organiser handles ticketing and entry conditions. Your ticket and the organiser's terms set what is allowed through the gates.
 
 Expect bag checks at entry, as at most Sports Hub concerts. Large umbrellas, outside food and professional cameras are commonly restricted at Singapore stadium shows. Fans generally carry light: phone, card, power bank, and a lightstick if they own one.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: london-catch-the-young-ignite-evolve-europe-tour
-srcHash: 'f3166e4458bf'
+srcHash: '6b9a662debce'
 title: 'CATCH THE YOUNG Ignite Evolve Europe Tour: fechas, entradas y recinto (Londres)'
 description: La gira Ignite Evolve Europe Tour de CATCH THE YOUNG llega a Londres el domingo 22 de noviembre de 2026. El concierto es en The Steel Yard, una sala de la City de Londres situada bajo la estación de Cannon Street.
-quickAnswer: La gira Ignite Evolve Europe Tour de CATCH THE YOUNG llega a Londres el domingo 22 de noviembre de 2026. El concierto es en The Steel Yard, una sala de la City de Londres situada bajo la estación de Cannon Street. Las estaciones de metro más próximas son Cannon Street, Monument y Bank. Los enlaces de venta de entradas para la fecha londinense figuran en los canales oficiales del promotor de la gira y del grupo; esta guía no indica ningún precio.
+quickAnswer: La gira Ignite Evolve Europe Tour de CATCH THE YOUNG llega a Londres el domingo 22 de noviembre de 2026. El concierto es en The Steel Yard, una sala de la City de Londres situada bajo la estación de Cannon Street. Las estaciones de metro más próximas son Cannon Street, Monument y Bank. Los enlaces de venta de entradas para la fecha londinense figuran en los canales oficiales del promotor de la gira y del grupo.
 faq:
   - q: ¿Cuándo y dónde toca CATCH THE YOUNG en Londres?
     a: La fecha londinense del IGNITE EVOLVE Europe Tour es el domingo 22 de noviembre de 2026, en The Steel Yard. La sala ocupa los arcos ferroviarios que hay bajo la estación de Cannon Street, en Allhallows Lane, dentro de la City de Londres.
@@ -72,7 +72,7 @@ En las salas londinenses se paga con tarjeta. Tanto las barras como los puestos 
 
 La fecha de Londres es una de las paradas del IGNITE EVOLVE Europe Tour 2026 de CATCH THE YOUNG. Los enlaces de venta para este concierto figuran en los canales oficiales del promotor de la gira y del grupo, junto con el resto de fechas europeas.
 
-Esta guía no recoge precios, ni horarios de apertura de puertas ni de actuación. La reventa en webs no oficiales es un riesgo conocido en los conciertos pequeños de K-pop en Londres, y por eso la mayoría de los seguidores compra únicamente a través del enlace oficial.
+La reventa en webs no oficiales es un riesgo conocido en los conciertos pequeños de K-pop en Londres, y por eso la mayoría de los seguidores compra únicamente a través del enlace oficial.
 
 ## Alrededores de la sala, antes o después
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-5-seconds-of-summer-world-tour-asia-2026
-srcHash: 'df17daa3aa97'
+srcHash: '56f86fe04b07'
 title: '5 Seconds of Summer World Tour Asia 2026: fechas, entradas y recinto (Yakarta)'
 description: La gira 5 Seconds of Summer World Tour Asia 2026 pasa por Yakarta el 6 de diciembre de 2026, con concierto en el Indonesia Arena, dentro del complejo Gelora Bung Karno (GBK) de Senayan.
 quickAnswer: La gira 5 Seconds of Summer World Tour Asia 2026 pasa por Yakarta el 6 de diciembre de 2026. El concierto es en el Indonesia Arena, situado dentro del complejo Gelora Bung Karno (GBK) de Senayan. Las entradas se venden a través de los canales oficiales de la gira y del distribuidor autorizado del promotor local. Para llegar, lo más cómodo es la Línea Norte–Sur del MRT hasta las estaciones de Istora Mandiri o Senayan.
@@ -22,7 +22,7 @@ faq:
 
 Yakarta tiene una única fecha. Dentro de su gira asiática, 5 Seconds of Summer actúan el domingo 6 de diciembre de 2026 en el Indonesia Arena. Se trata del pabellón cubierto del complejo deportivo Gelora Bung Karno, en el barrio de Senayan (Yakarta Central), principal escenario de la ciudad para los grandes conciertos y eventos deportivos.
 
-El grupo nació en Sídney en 2011 y sigue saliendo de gira con sus cuatro miembros originales: Luke Hemmings, Michael Clifford, Calum Hood y Ashton Irwin. El público se sabrá de memoria cada verso de «She Looks So Perfect», «Amnesia» y «Youngblood». Esta guía no recoge el repertorio, los teloneros ni la hora de apertura de puertas.
+El grupo nació en Sídney en 2011 y sigue saliendo de gira con sus cuatro miembros originales: Luke Hemmings, Michael Clifford, Calum Hood y Ashton Irwin. El público se sabrá de memoria cada verso de «She Looks So Perfect», «Amnesia» y «Youngblood».
 
 Los enlaces de venta para el concierto de Yakarta están en los canales oficiales de la gira y en el distribuidor autorizado del promotor local. Las pulseras falsas suelen aparecer en las reventas de las redes sociales.
 

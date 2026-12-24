@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-newbeat-concert
-srcHash: 'b3424224d789'
+srcHash: '1817a3143832'
 title: 'Concierto de NEWBEAT en París: fecha, entradas y sala'
 description: NEWBEAT actuará en París el martes 15 de diciembre de 2026 en el Café de la Danse. Se trata de una pequeña sala de conciertos situada en el Passage Louis-Philippe, junto a la Bastilla, en el distrito 11.
 quickAnswer: NEWBEAT actuará en París el martes 15 de diciembre de 2026 en el Café de la Danse. Esta pequeña sala de conciertos se encuentra en el Passage Louis-Philippe, junto a la Bastilla, en el distrito 11. Las estaciones de Bastille (líneas 1, 5 y 8 del metro) y Ledru-Rollin (línea 8) quedan a pocos minutos a pie. En la página de venta del organizador figuran los enlaces de compra, la hora de apertura de puertas y las condiciones de acceso.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación de metro más cercana al Café de la Danse?
     a: La más cercana es Bastille, con las líneas 1, 5 y 8, a pocos minutos a pie por la rue de la Roquette. Ledru-Rollin, en la línea 8, también queda muy cerca, y la Gare de Lyon está a unos quince minutos andando.
   - q: ¿Dónde se puede consultar la información sobre las entradas?
-    a: Los enlaces de compra, la hora de apertura de puertas y las condiciones de acceso figuran en los anuncios del organizador y en la página de su socio oficial de venta. Los precios se publican allí y no en esta guía.
+    a: Los enlaces de compra, la hora de apertura de puertas y las condiciones de acceso figuran en los anuncios del organizador y en la página de su socio oficial de venta. Los precios también figuraban allí.
   - q: ¿Qué tamaño tiene la sala?
     a: El Café de la Danse es una sala pequeña con capacidad para unos cientos de personas, no para miles. Incluso desde el fondo se está cerca del escenario.
   - q: ¿Qué se puede hacer por la zona después del concierto?
@@ -42,7 +42,7 @@ Aparcar en la zona de la Bastilla es difícil y caro, por lo que la mayoría del
 
 ## Entradas e información oficial
 
-La fecha y la sala ya están confirmadas: el 15 de diciembre de 2026 en el Café de la Danse. Los enlaces de compra, la hora de apertura de puertas y las normas de edad o de acceso pueden consultarse en la página del socio oficial de venta y en los anuncios del organizador. Esta guía no indica precios.
+La fecha y la sala ya están confirmadas: el 15 de diciembre de 2026 en el Café de la Danse. Los enlaces de compra, la hora de apertura de puertas y las normas de edad o de acceso pueden consultarse en la página del socio oficial de venta y en los anuncios del organizador.
 
 Una sala tan pequeña pone a la venta un número limitado de entradas. Lo habitual entre los fans es comprarlas a través del enlace oficial y no en webs de reventa. Las entradas revendidas suelen incumplir las normas de la sala, y es posible que las nominativas o las digitales no puedan transferirse.
 

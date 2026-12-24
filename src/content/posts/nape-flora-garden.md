@@ -66,16 +66,16 @@ tags:
   - "park"
 quickAnswer: "Flora Garden (Jardim da Flora) is a free-to-wander park on Avenida de Sidónio Pais in Macau's NAPE listing, at the foot of Guia Hill, best known as the base of the tiny Guia Cable Car. The grounds are open 24 hours. On weekends the quietest window is 7am–8am, and from 10am to 9pm is when it fills up."
 faq:
-  - q: "When is the quietest time to visit Flora Garden?"
-    a: "On weekends it's calmest from 7am to 8am. Avoid 10am to 9pm on Saturdays and Sundays, when the garden is at its busiest and the cable car queue gets longer. We don't have weekday crowd figures."
-  - q: "Is Flora Garden open at night?"
-    a: "Yes. The park is listed as open 24 hours, every day. The Guia Cable Car runs on its own shorter schedule, so check its hours at the station before you go."
-  - q: "How long should I spend there?"
-    a: "Allow 30 to 45 minutes for the garden. Add an hour or more to ride the cable car up and look round Guia Fortress, Guia Chapel and Guia Lighthouse."
-  - q: "How do I get to Flora Garden?"
-    a: "The entrance is on Avenida de Sidónio Pais. City buses run along the avenue, and taxis know it as Jardim da Flora. You can also walk from Tap Seac Square."
-  - q: "What else is nearby?"
-    a: "Guia Fortress and its lighthouse are at the top of the cable car. Lou Lim Ieoc Garden and Tap Seac Square are a short walk away at street level."
+  - q: When is the quietest time to visit Flora Garden?
+    a: On weekends it's calmest from 7am to 8am. Avoid 10am to 9pm on Saturdays and Sundays, when the garden is at its busiest and the cable car queue gets longer.
+  - q: Is Flora Garden open at night?
+    a: Yes. The park is listed as open 24 hours, every day. The Guia Cable Car runs on its own shorter schedule, so check its hours at the station before you go.
+  - q: How long should I spend there?
+    a: Allow 30 to 45 minutes for the garden. Add an hour or more to ride the cable car up and look round Guia Fortress, Guia Chapel and Guia Lighthouse.
+  - q: How do I get to Flora Garden?
+    a: The entrance is on Avenida de Sidónio Pais. City buses run along the avenue, and taxis know it as Jardim da Flora. You can also walk from Tap Seac Square.
+  - q: What else is nearby?
+    a: Guia Fortress and its lighthouse are at the top of the cable car. Lou Lim Ieoc Garden and Tap Seac Square are a short walk away at street level.
 aiGenerated: true
 draft: false
 ---
@@ -114,7 +114,7 @@ The flower displays change with the seasons. Macau's cooler, drier months, rough
 
 The park itself is open 24 hours, every day. Weekends are another story. The calmest window is 7am–8am, so that's when to come if you want the paths mostly to yourself.
 
-Try not to arrive between 10am and 9pm on a Saturday or Sunday. That long stretch is when the garden is at its busiest, and the cable car queue grows with it. If a weekend is your only option, an early start pays off. We don't have weekday figures, so a weekday visit is your best bet beyond that.
+Try not to arrive between 10am and 9pm on a Saturday or Sunday. That long stretch is when the garden is at its busiest, and the cable car queue grows with it. If a weekend is your only option, an early start pays off. Otherwise, a weekday visit is your best bet.
 
 ## Getting there from NAPE and the centre
 

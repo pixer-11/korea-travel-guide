@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: cairo-amr-diab-cairo-concert
-srcHash: 'd68be89bc474'
+srcHash: '068d0e9dee6a'
 title: 'Concierto de Amr Diab en El Cairo: fechas, entradas y recinto'
 description: La fecha del concierto de Amr Diab en El Cairo es el jueves 3 de diciembre de 2026, en el Al Manara Arena de Nuevo Cairo (New Cairo). Las entradas las vende el promotor del espectáculo.
-quickAnswer: La fecha del concierto de Amr Diab en El Cairo es el jueves 3 de diciembre de 2026, en el Al Manara Arena de Nuevo Cairo (New Cairo), y las entradas las vende el promotor del espectáculo. El recinto queda en los barrios del este, lejos del centro, y la mayoría de los visitantes llega en Uber o Careem. Esta guía no recoge los precios de las entradas ni la hora de apertura de puertas.
+quickAnswer: La fecha del concierto de Amr Diab en El Cairo es el jueves 3 de diciembre de 2026, en el Al Manara Arena de Nuevo Cairo (New Cairo), y las entradas las vende el promotor del espectáculo. El recinto queda en los barrios del este, lejos del centro, y la mayoría de los visitantes llega en Uber o Careem.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Amr Diab en El Cairo?
     a: La fecha es el jueves 3 de diciembre de 2026, en el Al Manara Arena, un pabellón cubierto situado dentro de un complejo de congresos y exposiciones de Nuevo Cairo (New Cairo), al este del centro de El Cairo.
   - q: ¿Cómo se llega al Al Manara Arena desde el centro de El Cairo?
     a: El metro no llega a Nuevo Cairo, así que los visitantes van en Uber, en Careem, en un coche del hotel o con un conductor privado. Un jueves por la noche, el trayecto desde el centro (Downtown) o desde Zamalek supera a menudo con holgura la hora.
   - q: ¿Dónde se venden las entradas?
-    a: El promotor del espectáculo vende las entradas a través de su canal oficial. Los seguidores que compran solo al vendedor oficial evitan las entradas electrónicas falsas o duplicadas del mercado de reventa. Esta guía no recoge precios ni categorías.
+    a: El promotor del espectáculo vende las entradas a través de su canal oficial. Los seguidores que compran solo al vendedor oficial evitan las entradas electrónicas falsas o duplicadas del mercado de reventa.
   - q: ¿Qué conviene llevar?
     a: Los asistentes suelen llevar un documento de identidad con fotografía, el móvil cargado con la entrada electrónica, una prenda de abrigo ligera para la fresca noche de diciembre y algunos billetes pequeños de libras egipcias para las propinas y los vigilantes de los aparcamientos.
   - q: ¿Dónde es más cómodo alojarse para el concierto?
@@ -38,7 +38,7 @@ En Egipto el fin de semana es el viernes y el sábado, de modo que la noche del 
 
 ## Entradas, categorías y lo que se sabe
 
-El promotor es quien vende las entradas y fija las categorías de localidades. En los conciertos en pabellones de Egipto suele haber zonas de pie junto al escenario y sectores con asiento más atrás, y la categoría superior cuesta bastante más que las demás. Esta guía no indica precios ni hora de apertura de puertas. Las cifras reales figuran en la página de venta de entradas.
+El promotor es quien vende las entradas y fija las categorías de localidades. En los conciertos en pabellones de Egipto suele haber zonas de pie junto al escenario y sectores con asiento más atrás, y la categoría superior cuesta bastante más que las demás. Los precios figuraban en la página de venta de entradas.
 
 Las entradas para ver a Amr Diab en Egipto se agotan rápido y generan mucha reventa. Los seguidores que compran solo en el canal oficial evitan las entradas electrónicas duplicadas o falsas.
 

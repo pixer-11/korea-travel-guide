@@ -49,7 +49,7 @@ The festival has three strands. Exhibitions make up the core, and interactive di
 
 That mix shapes the day. Exhibitions you can walk at your own pace, stopping where something catches you. Lectures are fixed points, so visitors who come for a particular talk tend to build the rest of their visit around it.
 
-Nothing about the specific speakers or exhibitors is listed here, because we haven't verified them. Ticketing and programme details come from the festival organiser, not from the venue.
+Ticketing and programme details come from the festival organiser, not from the venue.
 
 ## The building everyone still calls PWTC
 

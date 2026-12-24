@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: thanh-hoa-vietnam-jungle-marathon-pu-luong
-srcHash: '93763a36e26c'
+srcHash: 'b059aca26409'
 title: 'Vietnam Jungle Marathon (Pu Luong): fechas, inscripciones y sede (Thanh Hoa)'
 description: La Vietnam Jungle Marathon (Pu Luong) es una carrera de montaña que recorre la Reserva Natural de Pu Luong, en la provincia de Thanh Hoa, a unas 4–5 horas por carretera al suroeste de Hanói.
 quickAnswer: La Vietnam Jungle Marathon (Pu Luong) es una carrera de montaña que recorre la Reserva Natural de Pu Luong, en la provincia de Thanh Hoa, a unas 4–5 horas por carretera al suroeste de Hanói. Forma parte de la Vietnam Trail Series y cuenta con el respaldo del Comité Popular Provincial de Thanh Hoa. En su web oficial, el organizador del circuito publica la fecha, las distancias y las inscripciones. Los corredores suelen alojarse en casas de familia y ecoalojamientos del distrito de Ba Thuoc.
 faq:
   - q: ¿Cuál es la fecha de la Vietnam Jungle Marathon (Pu Luong)?
-    a: La fecha exacta de la carrera la fija el organizador de la Vietnam Trail Series, que la publica en su web oficial junto con las distancias disponibles y los enlaces de inscripción. Esta guía no ofrece una fecha propia.
+    a: La fecha exacta de la carrera la fija el organizador de la Vietnam Trail Series, que la publica en su web oficial junto con las distancias disponibles y los enlaces de inscripción.
   - q: ¿Cómo se llega a Pu Luong desde Hanói?
     a: Por carretera. El trayecto ronda los 160–180 km y en coche o minibús suele durar 4–5 horas, a menudo pasando por Mai Chau. La mayoría de las casas de familia del distrito de Ba Thuoc organizan traslados, y los corredores suelen llegar la víspera de la carrera.
   - q: ¿Dónde se alojan los corredores?
@@ -26,7 +26,7 @@ No se trata de un maratón de asfalto, sino de una carrera de montaña. La mayor
 
 La prueba pertenece a la Vietnam Trail Series y cuenta con el apoyo del Comité Popular Provincial de Thanh Hoa. En una zona como esta, ese respaldo es decisivo: los caminos de los pueblos, los senderos de la reserva y los avituallamientos dependen de la colaboración de las autoridades locales y de las comunas que atraviesa el trazado.
 
-La fecha de la carrera, las distancias, los tiempos de corte y los enlaces de inscripción los publica el organizador del circuito en su web oficial. Esta guía no propone ninguna fecha propia; la de cada edición la fija el organizador.
+La fecha de la carrera, las distancias, los tiempos de corte y los enlaces de inscripción los publica el organizador del circuito en su web oficial. El organizador fija la fecha de cada edición.
 
 ## El terreno bajo las zapatillas
 

@@ -60,7 +60,7 @@ Hip-hop shows here usually run as a general-admission floor, with reserved seats
 - **Lower tiers:** closest seated view, angled toward the stage
 - **Upper tiers:** full view of the production and lighting rig
 
-Ticket links sit with the tour promoter and on Spark Arena's own events listing. Those pages also carry the support act, door times and set times. None of those are given here.
+Ticket links sit with the tour promoter and on Spark Arena's own events listing. Those pages also carry the support act, door times and set times.
 
 ## Getting there and getting home
 

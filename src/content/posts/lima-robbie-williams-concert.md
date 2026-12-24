@@ -40,7 +40,7 @@ faq:
   - q: What is the weather like in Lima in December?
     a: December is early summer in Lima. The grey garúa fog of the winter months has mostly lifted, and the coastal desert climate means rain is rare. Evenings near the Pacific cool down, so fans usually bring a light layer.
   - q: Where are tickets and gate times published?
-    a: Ticket sales, seating sections, prices and gate times come from the show's official promoter and its ticketing platform. This guide does not list them.
+    a: Ticket sales, seating sections, prices and gate times come from the show's official promoter and its ticketing platform.
   - q: What else is near the stadium?
     a: Parque de las Leyendas zoo and archaeological park is close by in San Miguel. Lima's historic centre, with Plaza Mayor, the Cathedral and the Monastery of San Francisco, is a short ride east.
 aiGenerated: true
@@ -68,7 +68,7 @@ The songs most of the stadium knows by heart:
 
 The 2024 biopic *Better Man*, in which he is played as a digitally rendered chimpanzee, brought his story to a younger audience. Expect that mix in the stands: fans who bought the singles on CD, plus their kids who found him through the film.
 
-Williams talks to the crowd constantly between songs, and the banter is a big part of the show. The setlist for Lima has not been published. The hits above are simply the core of his live act over many years.
+Williams talks to the crowd constantly between songs, and the banter is a big part of the show. The hits above are simply the core of his live act over many years.
 
 ## Estadio San Marcos and Ciudad Universitaria
 

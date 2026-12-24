@@ -34,7 +34,7 @@ faq:
   - q: How do I get to Samsung Hall at SM Aura?
     a: No train stops at the mall. Most fans take Grab or a taxi, or ride the BGC Bus from the Ayala area of Makati. Another route is a jeepney or van from MRT-3 Guadalupe to the Market! Market! terminal, which is across the road.
   - q: Who sets ticket tiers and seating?
-    a: The concert's organiser sets the ticket tiers, seating sections and prices. Prices differ by section, and no ticket prices appear in this guide.
+    a: The concert's organiser sets the ticket tiers, seating sections and prices. Prices differ by section.
   - q: What happens at a fan concert compared with a regular concert?
     a: K-pop fan concerts usually mix live performances with talk segments and audience interaction in a smaller venue. Samsung Hall's size keeps the whole audience fairly close to the stage.
   - q: Is there food near the venue?
@@ -71,7 +71,7 @@ Traffic is the real issue in December. Metro Manila roads get much heavier in th
 
 ## Tickets, seats and what the tiers mean
 
-Ticket tiers and prices are set by the concert's organiser. Prices differ by section, and no figure appears here.
+Ticket tiers and prices are set by the concert's organiser. Prices differ by section.
 
 At a hall this size, the most-wanted seats are the front sections nearest the stage. K-pop fan concerts often add benefits to higher tiers, such as group photos, send-offs or a sound check. Fans usually go by the tier description for this show rather than assuming a benefit carries over from another one.
 

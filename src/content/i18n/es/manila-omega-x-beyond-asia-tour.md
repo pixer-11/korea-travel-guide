@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manila-omega-x-beyond-asia-tour
-srcHash: '020b66d60297'
+srcHash: '164107a4e89f'
 title: 'OMEGA X Beyond Asia Tour en Manila: fecha, entradas y recinto'
 description: Manila figuraba en el calendario de la gira OMEGA X Beyond Asia Tour con una fecha, el sábado 28 de noviembre de 2026. Las entradas y los datos del recinto se publicaban en los canales oficiales del organizador.
 quickAnswer: Manila figuraba en el calendario de la gira OMEGA X Beyond Asia Tour con una fecha, el sábado 28 de noviembre de 2026. Las entradas y los datos del recinto se publicaban en los canales oficiales del organizador. Era la parada filipina de «Beyond», la primera gira asiática de este grupo masculino surcoreano. Como el concierto coincidía con el sábado del puente del Día de Bonifacio, tanto el tráfico de la ciudad como la demanda hotelera eran especialmente altos.
@@ -26,7 +26,7 @@ Filipinas cuenta con uno de los públicos de K-pop más entregados del Sudeste A
 
 ## Fecha, entradas y lugar del concierto
 
-Toda la información se concentraba en un mismo sitio: las páginas oficiales de la gira, donde el organizador publicaba la fecha, el recinto, el plano de asientos y los enlaces de venta. Esta guía recoge únicamente la ciudad y la fecha, sin mencionar ningún recinto, así que nada de lo aquí escrito debe entenderse como el nombre de la sala.
+Toda la información se concentraba en un mismo sitio: las páginas oficiales de la gira, donde el organizador publicaba la fecha, el recinto, el plano de asientos y los enlaces de venta.
 
 - **Fecha:** sábado 28 de noviembre de 2026
 - **Ciudad:** Manila (Filipinas)

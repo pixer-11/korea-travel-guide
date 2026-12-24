@@ -1,10 +1,10 @@
 ---
 lang: ja
 slug: kuala-lumpur-izna-who-dat-girl-tour
-srcHash: '11c9409770af'
+srcHash: '9e0adcf21ef3'
 title: izna「WHO DAT GIRL?」ツアー クアラルンプール公演：日程・チケット・会場ガイド
 description: izna「WHO DAT GIRL?」ツアーのクアラルンプール公演は2026年12月5日、会場はZepp クアラルンプール（Zepp Kuala Lumpur）です。K-POPガールズグループにとってはマレーシア初公演で、初のコンサートツアーのクアラルンプール公演にあたります。
-quickAnswer: izna「WHO DAT GIRL?」ツアーのクアラルンプール公演は2026年12月5日、会場はZepp クアラルンプール（Zepp Kuala Lumpur）です。K-POPガールズグループizna にとってはマレーシア初公演で、初のコンサートツアーのクアラルンプール公演にあたります。チケットと座席・エリア区分は、Zepp クアラルンプールのイベントカレンダー内にある公演ページに掲載されています。料金や開場時間、セットリストについては、このページでは扱っていません。
+quickAnswer: izna「WHO DAT GIRL?」ツアーのクアラルンプール公演は2026年12月5日、会場はZepp クアラルンプール（Zepp Kuala Lumpur）です。K-POPガールズグループizna にとってはマレーシア初公演で、初のコンサートツアーのクアラルンプール公演にあたります。チケットと座席・エリア区分は、Zepp クアラルンプールのイベントカレンダー内にある公演ページに掲載されています。
 faq:
   - q: izna「WHO DAT GIRL?」ツアーのクアラルンプール公演はいつ、どこですか？
     a: 公演日は2026年12月5日、会場はZepp クアラルンプールです。グループにとってはマレーシアで初めての公演で、初のコンサートツアー「WHO DAT GIRL?」の一環です。

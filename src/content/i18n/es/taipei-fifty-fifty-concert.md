@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-fifty-fifty-concert
-srcHash: '69b5f1b2a042'
+srcHash: 'ac3385942f76'
 title: 'Concierto de Fifty Fifty en Taipéi: fechas, entradas y recinto'
 description: El concierto de Fifty Fifty en Taipéi es el 31 de enero de 2027, en LEGACY TERA.
 quickAnswer: 'El concierto de Fifty Fifty en Taipéi es el 31 de enero de 2027, en LEGACY TERA. Es la parada taiwanesa de la gira ''2026-27 FIFTY FIFTY Asia Fancon Tour [Still LoBubble]''. Las entradas, el plano de asientos y el horario de apertura de puertas figuran en la página de venta del organizador de la gira. No se trata de un concierto de gira convencional, sino de un encuentro musical con los fans: el público puede esperar canciones intercaladas con charlas y actividades para los seguidores, todo ello en una sala del tamaño de un club de música en directo.'
@@ -43,7 +43,7 @@ Todo lo que varía de un concierto a otro está en la página de venta del organ
 - los extras vinculados a determinadas categorías, como la asistencia a la prueba de sonido o los saludos con choque de manos (hi-touch)
 - las normas sobre grabaciones, barras de luz (lightsticks) y pancartas
 
-Aquí no se indica ningún precio, y es intencionado: la cifra real solo figura en la página de venta.
+El precio de las entradas figura únicamente en la página de venta.
 
 Muchas plataformas de venta taiwanesas permiten imprimir o recoger las entradas en los terminales de las tiendas de conveniencia, es decir, las máquinas ibon de 7-Eleven y los FamiPort de FamilyMart. Los fans que viajan desde el extranjero suelen tenerlo en cuenta al elegir el método de entrega, porque recoger la entrada en un terminal obliga a pasar por una tienda durante el viaje.
 

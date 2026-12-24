@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kaikoura-kaikoura-lookout
-srcHash: '3940573befec'
+srcHash: '4abcf9d580db'
 title: 'Kaikoura Lookout: guía de viaje (4.7★)'
 description: En la colina que domina Kaikōura, en el 274 de Scarborough Street (South Bay), se encuentra el mirador Kaikoura Lookout. Con una valoración de 4.7★ (628 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador Kaikoura Lookout se alza sobre la ciudad de Kaikōura, en el 274 de Scarborough Street, en South Bay. Desde un único punto se contemplan las dos bahías, la península de Kaikōura y la cordillera Seaward Kaikōura. Los fines de semana, la franja más tranquila es de 7am a 9am. Conviene evitar el tramo de 12pm a 11pm, que es cuando más gente acude.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Kaikoura Lookout?
-    a: Los fines de semana, la mayor calma se da de 7am a 9am. Esos mismos días, procure no acudir entre las 12pm y las 11pm, cuando el pequeño aparcamiento se llena. No disponemos de datos de afluencia para los días laborables.
+    a: Los fines de semana, la mayor calma se da de 7am a 9am. Esos mismos días, procure no acudir entre las 12pm y las 11pm, cuando el pequeño aparcamiento se llena.
   - q: ¿Dónde se encuentra exactamente Kaikoura Lookout?
     a: Está en el 274 de Scarborough Street, South Bay, Kaikōura 7300, en la colina que domina el centro urbano. Desde el paseo marítimo (Esplanade) se llega con un breve trayecto en coche cuesta arriba.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -38,7 +38,7 @@ El mirador se encuentra en el 274 de Scarborough Street, South Bay, Kaikōura 73
 
 Según la información actual, el mirador abre las 24 horas, así que todo depende de la luz y de la afluencia. Los fines de semana, la mayor calma se da entre las 7am y las 9am. A primera hora, además, la vista luce especialmente: el sol asoma sobre el Pacífico e ilumina las laderas de las montañas.
 
-Evite los fines de semana de 12pm a 11pm. Es la franja de mayor afluencia, cuando las autocaravanas y los excursionistas de un día llenan el pequeño aparcamiento. No contamos con datos de afluencia para los días laborables. Aun así, fuera de las vacaciones escolares, el mirador pasa mucho más desapercibido que los barcos de avistamiento de ballenas que zarpan de la ciudad.
+Evite los fines de semana de 12pm a 11pm. Es la franja de mayor afluencia, cuando las autocaravanas y los excursionistas de un día llenan el pequeño aparcamiento. Fuera de las vacaciones escolares, el mirador pasa mucho más desapercibido que los barcos de avistamiento de ballenas que zarpan de la ciudad.
 
 Lo ideal son las mañanas despejadas y sin viento. Las nubes suelen posarse sobre la cordillera, de modo que conviene mirar el cielo antes de subir.
 

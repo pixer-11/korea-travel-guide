@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-wonderland-astana-winter-festival
-srcHash: '6b22ef26aec0'
+srcHash: '521603c9e478'
 title: 'Festival de Invierno Wonderland Astana: fechas, entradas y recinto (Astaná)'
 description: El Festival de Invierno Wonderland Astana llena la plaza situada frente al Astana Arena, en la avenida Turan de la Orilla Izquierda de Astaná. Las fechas de esta edición son del 1 de diciembre de 2026 al 27 de enero de 2027.
 quickAnswer: El Festival de Invierno Wonderland Astana llena la plaza situada frente al Astana Arena, en la avenida Turan de la Orilla Izquierda de Astaná. Las fechas de esta edición son del 1 de diciembre de 2026 al 27 de enero de 2027. Cuenta con una pista de hielo, toboganes de nieve, carruseles y varios espacios ambientados en Harry Potter. Lo organiza el Departamento de Cultura de la administración municipal de Astaná, que da a conocer el programa y la información sobre entradas a través de los canales oficiales de la ciudad.
@@ -35,7 +35,7 @@ Estas son las atracciones principales:
 - **Carruseles**: para los más pequeños, repartidos por el perímetro de la plaza
 - **Espacios ambientados en Harry Potter**: decorados inspirados en la estética de las películas
 
-El organizador es el Departamento de Cultura de la administración municipal de Astaná, que publica el programa, el horario diario y la información sobre entradas en los canales oficiales de la ciudad. En esta guía no figuran precios ni horarios de sesiones, ya que no hay ninguno establecido aquí. En eventos de este tipo, las tarifas de la pista y de las atracciones suelen anunciarse en los accesos.
+El organizador es el Departamento de Cultura de la administración municipal de Astaná, que publica el programa, el horario diario y la información sobre entradas en los canales oficiales de la ciudad. En eventos de este tipo, las tarifas de la pista y de las atracciones suelen anunciarse en los accesos.
 
 ## El Astana Arena y la Orilla Izquierda
 

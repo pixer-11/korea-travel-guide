@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: lima-galneryus-lima-2027
-srcHash: 'a0821bcff987'
+srcHash: '59463d72cdc4'
 title: Galneryus 2027利马演唱会：日期、门票与场馆（利马）
 description: Galneryus 2027利马演唱会是这支日本力量金属乐队在利马巴兰科区巴兰科会议中心（Centro de Convenciones Barranco）举办的单场演出，日期为2027年2月12日。
-quickAnswer: Galneryus 2027利马演唱会是这支日本力量金属乐队在利马巴兰科区巴兰科会议中心（Centro de Convenciones Barranco）举办的单场演出，日期为2027年2月12日。门票、入场时间和票价均以主办方官方售票渠道公布的信息为准，本文不列具体数字。外地乐迷大多住在巴兰科或相邻的米拉弗洛雷斯（Miraflores），再用打车软件叫车前往现场。
+quickAnswer: Galneryus 2027利马演唱会是这支日本力量金属乐队在利马巴兰科区巴兰科会议中心（Centro de Convenciones Barranco）举办的单场演出，日期为2027年2月12日。门票、入场时间和票价均以主办方官方售票渠道公布的信息为准。外地乐迷大多住在巴兰科或相邻的米拉弗洛雷斯（Miraflores），再用打车软件叫车前往现场。
 faq:
   - q: Galneryus利马演出的时间和地点是？
     a: 日期为2027年2月12日，场馆是巴兰科会议中心（Centro de Convenciones Barranco），位于利马南部海岸的巴兰科区。
@@ -50,7 +50,7 @@ Galneryus是一支力量金属乐队，21世纪初在大阪组建，核心人物
 
 ## 门票与利马演出的惯例
 
-在利马，国际摇滚和金属演出的门票由主办方的线上合作平台销售，本场的票价、座位分区和入场时间也在那里公布。本文不列任何数字，因为写出来也只是猜测。
+在利马，国际摇滚和金属演出的门票由主办方的线上合作平台销售，本场的票价、座位分区和入场时间也在那里公布。
 
 利马大多数演出都遵循几条惯例：
 

@@ -30,16 +30,16 @@ tags:
   - "historic site"
 quickAnswer: "The Temple of Horus in Aswan is a Google listing inside the Philae temple complex on Agilkia Island, the island of the Temple of Isis, which you reach by motorboat from Shellal marina near the Old Aswan Dam. Plan two to three hours including the boat. Don't confuse it with the large Temple of Horus at Edfu, which is a separate trip north toward Luxor."
 faq:
-  - q: "Is this the same as the Temple of Horus at Edfu?"
-    a: "No. This listing is inside the Philae complex on Agilkia Island near Aswan, where Horus appears in the birth house and a small ruined shrine. The large, intact Temple of Horus is at Edfu, between Aswan and Luxor, and is a separate trip."
-  - q: "How do I get to the Temple of Horus in Aswan?"
-    a: "Take a taxi or hired car to the Shellal marina, just south of the Old Aswan Dam. Buy your site ticket at the office there, then agree on a motorboat fare, including the return trip and waiting time, for the short crossing to Agilkia Island."
-  - q: "How long should I spend there?"
-    a: "Two to three hours covers the boat both ways and an unhurried walk past the Temple of Isis, the birth house, Hadrian's Gate and the Kiosk of Trajan."
-  - q: "What is the best time of day to go?"
-    a: "Early. Taking one of the first boats after opening usually gets you ahead of the mid-morning cruise groups and the strongest sun. Hours change through the year, so check the official site for current times."
-  - q: "What else can I combine it with?"
-    a: "The Unfinished Obelisk and the Aswan High Dam are both on the same southern route, and many drivers combine all three in a half day. Later, take a felucca to Elephantine Island or the Nubian villages on the West Bank."
+  - q: Is this the same as the Temple of Horus at Edfu?
+    a: No. This one is inside the Philae complex on Agilkia Island near Aswan, where Horus appears in the birth house and a small ruined shrine. The large, intact Temple of Horus is at Edfu, between Aswan and Luxor, and is a separate trip.
+  - q: How do I get to the Temple of Horus in Aswan?
+    a: Take a taxi or hired car to the Shellal marina, just south of the Old Aswan Dam. Buy your site ticket at the office there, then agree on a motorboat fare, including the return trip and waiting time, for the short crossing to Agilkia Island.
+  - q: How long should I spend there?
+    a: Two to three hours covers the boat both ways and an unhurried walk past the Temple of Isis, the birth house, Hadrian's Gate and the Kiosk of Trajan.
+  - q: What is the best time of day to go?
+    a: Early. Taking one of the first boats after opening usually gets you ahead of the mid-morning cruise groups and the strongest sun. Hours change through the year, so check the official site for current times.
+  - q: What else can I combine it with?
+    a: The Unfinished Obelisk and the Aswan High Dam are both on the same southern route, and many drivers combine all three in a half day. Later, take a felucca to Elephantine Island or the Nubian villages on the West Bank.
 aiGenerated: true
 draft: false
 ---

@@ -57,7 +57,7 @@ At junior events like this, the early days usually look like a production line. 
 
 ## Venue and tickets
 
-This guide doesn't name the venue. The BWF tournament calendar lists the venue, the draws and the results for every sanctioned event. Taipei's bigger senior tournament, the Taipei Open, is a separate event, so don't mix up the two.
+The BWF tournament calendar lists the venue, the draws and the results for every sanctioned event. Taipei's bigger senior tournament, the Taipei Open, is a separate event, so don't mix up the two.
 
 Ticketing at junior International Series events is usually low-key compared with the senior World Tour. Most of the crowd is coaches, team staff, parents and local club players, not paying fans. The organiser sets any admission policy, and the official tournament listing carries those details along with the order of play.
 

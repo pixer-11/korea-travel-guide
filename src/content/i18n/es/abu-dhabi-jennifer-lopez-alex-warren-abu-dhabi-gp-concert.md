@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-jennifer-lopez-alex-warren-abu-dhabi-gp-concert
-srcHash: 'f64639ac9fd6'
+srcHash: '87ca87346efb'
 title: 'Jennifer Lopez y Alex Warren en el concierto del GP de Abu Dabi: fechas, entradas y recinto (Abu Dabi)'
 description: El concierto de Jennifer Lopez y Alex Warren del Gran Premio de Abu Dabi tenía como fecha anunciada el viernes 4 de diciembre de 2026. El escenario era Etihad Live, el recinto de los conciertos posteriores a la carrera en la isla de Yas (Yas Island).
 quickAnswer: Para el concierto de Jennifer Lopez y Alex Warren del Gran Premio de Abu Dabi se anunció como fecha el viernes 4 de diciembre de 2026. Tendría lugar en Etihad Live, el recinto de los conciertos posteriores a la carrera, situado en la isla de Yas (Yas Island), en Abu Dabi. Era la segunda noche del ciclo de conciertos que acompañaba al Gran Premio. La organización publicaba las entradas y las condiciones de acceso en los canales oficiales del Gran Premio de Abu Dabi.
@@ -25,8 +25,6 @@ Detrás quedaban los focos del circuito y delante se alzaba el escenario, ante u
 En un mismo escenario coincidían dos trayectorias muy distintas. Jennifer Lopez aportaba décadas de éxitos en las listas, una larga carrera en el cine y unos espectáculos en directo centrados en el baile. Para ella no se trataba de un debut en Abu Dabi, sino de un regreso.
 
 Alex Warren había llegado a la música por un camino más reciente. Antes de que su canción "Ordinary" se convirtiera en uno de los mayores éxitos de 2025, ya había reunido una enorme base de seguidores como creador de contenido en internet. Al emparejarlo con Lopez, la noche reunía a dos públicos: quienes crecieron con "Jenny from the Block" y una generación más joven que descubrió a Warren a través del móvil.
-
-Esta guía no indica los horarios de actuación, el orden de salida ni la duración de cada concierto.
 
 ## Etihad Live y el fin de semana del Gran Premio
 

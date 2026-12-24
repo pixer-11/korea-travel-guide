@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-fred-again-india-tour-2026
-srcHash: 'a3ea1508acde'
+srcHash: '523a46b42514'
 title: 'Gira de Fred again.. por la India 2026: fechas, entradas y recinto (Mumbai)'
 description: La gira de Fred again.. por la India en 2026 llega al hipódromo de Mahalaxmi (Mahalaxmi Racecourse), en Mumbai, el 9 de diciembre de 2026. Es una de sus tres fechas en el país, junto con Delhi NCR y Bengaluru.
 quickAnswer: La gira de Fred again.. por la India en 2026 llega al hipódromo de Mahalaxmi (Mahalaxmi Racecourse), en Mumbai, el 9 de diciembre de 2026. Es una de sus tres fechas en el país, junto con Delhi NCR y Bengaluru. Con esta gira, el productor británico debuta en la India, y en Mumbai actúa sobre el césped al aire libre del antiguo hipódromo de la ciudad. La estación más cercana es Mahalaxmi, en la línea de cercanías Western Railway.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde actúa Fred again.. en Mumbai?
     a: Su concierto en el hipódromo de Mahalaxmi (Mahalaxmi Racecourse), en Mumbai, es el 9 de diciembre de 2026. Forma parte de una gira por tres ciudades de la India que incluye también Delhi NCR y Bengaluru.
   - q: ¿Dónde se venden las entradas?
-    a: 'En la web oficial de la gira figuran los enlaces de venta de cada ciudad, además de las categorías de entrada, los horarios de apertura de puertas y las normas de acceso. Aquí no se indica ningún precio: el vigente aparece en la página de venta.'
+    a: En la web oficial de la gira figuran los enlaces de venta de cada ciudad, además de las categorías de entrada, los horarios de apertura de puertas y las normas de acceso. El precio figura en la página de venta.
   - q: ¿Cuál es la estación de tren más cercana al hipódromo de Mahalaxmi?
     a: La estación de Mahalaxmi, en la línea de cercanías Western Railway, a poca distancia a pie del hipódromo. Allí paran los trenes lentos procedentes de Churchgate y de los barrios del oeste.
   - q: ¿Qué tiempo hace en Mumbai para un concierto en diciembre?

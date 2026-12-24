@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-sail-grand-prix
-srcHash: 'b41472e43726'
+srcHash: 'f0d61c26c39f'
 title: 'Gran Premio de Vela de Hong Kong: fechas, entradas y sede (Hong Kong)'
 description: Las fechas del Gran Premio de Vela de Hong Kong (Hong Kong Sail Grand Prix) son del 23 al 24 de enero de 2027. Los catamaranes F50 de SailGP compiten en el puerto Victoria (Victoria Harbour) desde su base en la terminal de cruceros de Kai Tak, en Kowloon.
-quickAnswer: Las fechas del Gran Premio de Vela de Hong Kong (Hong Kong Sail Grand Prix) son del 23 al 24 de enero de 2027. Los catamaranes F50 de SailGP compiten en el puerto Victoria (Victoria Harbour) con base en la terminal de cruceros de Kai Tak (Kai Tak Cruise Terminal), en Kowloon. La información sobre entradas y horarios corresponde al organizador, SailGP, que la ofrece en sus canales oficiales. Esta página no recoge precios ni horarios de las regatas.
+quickAnswer: Las fechas del Gran Premio de Vela de Hong Kong (Hong Kong Sail Grand Prix) son del 23 al 24 de enero de 2027. Los catamaranes F50 de SailGP compiten en el puerto Victoria (Victoria Harbour) con base en la terminal de cruceros de Kai Tak (Kai Tak Cruise Terminal), en Kowloon. La información sobre entradas y horarios corresponde al organizador, SailGP, que la ofrece en sus canales oficiales.
 faq:
   - q: ¿Cuándo es el Gran Premio de Vela de Hong Kong?
     a: Las fechas son del 23 al 24 de enero de 2027, y las regatas se disputan en el puerto Victoria.

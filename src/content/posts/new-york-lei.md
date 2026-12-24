@@ -17,7 +17,7 @@ faq:
   - q: What kind of food does Lei serve?
     a: Chinese home-style cooking paired with a dedicated wine list, a combination rare in Chinatown, where most restaurants don't run a serious wine program alongside home-cooked dishes.
   - q: How much does dinner cost?
-    a: Menu and pricing aren't published widely yet, so check directly with the restaurant before visiting rather than relying on secondhand estimates.
+    a: Ask the restaurant directly about the dinner menu and prices before visiting rather than relying on secondhand estimates.
   - q: What's nearby if I arrive early or need to wait?
     a: Chinatown's core streets, Mott, Mulberry and Grand, are within walking distance and packed with bakeries, tea shops and markets worth a wander before your table's ready.
 aiGenerated: true
@@ -49,7 +49,7 @@ Expect a smaller room, low-key from the street, easy to walk past if you're not 
 
 The kitchen leans into dishes that feel cooked rather than plated for effect: home-style Chinese cooking, the sort you'd get at a family table rather than a restaurant. The wine list is built to go with that food specifically, not bent to fit it as an afterthought.
 
-This guide doesn't list the menu or prices, so don't expect a rundown of dishes or dollar amounts. Check the current menu and price range directly with the restaurant before you go, since a kitchen this newly celebrated tends to adjust both as it settles in.
+Check the current menu and price range directly with the restaurant before you go, since a kitchen this newly celebrated tends to adjust both as it settles in.
 
 ## Booking a table without the frustration
 

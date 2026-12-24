@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: taipei-tvxq-concert
-srcHash: '3ef5771ae854'
+srcHash: '865550823782'
 title: 东方神起台北演唱会：日期、门票与场馆
 description: '东方神起台北演唱会实为成员最强昌珉的个人公演“Max Changmin Live Session: Resonance”，台北场日期为2027年1月23日，地点为Legacy TERA。'
-quickAnswer: '东方神起台北演唱会实为成员最强昌珉的个人公演，名为“Max Changmin Live Session: Resonance”。台北场日期为2027年1月23日，地点为Legacy TERA。此前1月9日有澳门场；这一轮巡演接在他的首尔公演之后，台北场结束后另有日本巡演。购票链接和场馆信息由场馆及主办方公布，本文不涉及票价。'
+quickAnswer: '东方神起台北演唱会实为成员最强昌珉的个人公演，名为“Max Changmin Live Session: Resonance”。台北场日期为2027年1月23日，地点为Legacy TERA。此前1月9日有澳门场；这一轮巡演接在他的首尔公演之后，台北场结束后另有日本巡演。购票链接和场馆信息由场馆及主办方公布。'
 faq:
   - q: 这是东方神起两位成员同台的完整演唱会吗？
     a: '不是。这是东方神起成员最强昌珉的个人公演，正式名称为“Max Changmin Live Session: Resonance”，允浩不在演出阵容中。'
@@ -54,7 +54,7 @@ Legacy TERA隶属于台北的Legacy系列音乐场馆。其中名气最大的Leg
 - **便利店取票很普遍**。许多购票者凭平台提供的代码，在任意一家7-Eleven的ibon机台上打印门票。
 - **转售受到严格监管**。台湾一直在严打黄牛，热门演出还会采用实名制购票。通过非官方渠道转售购票，风险实实在在。
 
-本文不列票价，各档价格均可在官方售票页面上看到。
+官方售票页面列出了各档票价。
 
 ## 珍珠红与仙后座的规矩
 

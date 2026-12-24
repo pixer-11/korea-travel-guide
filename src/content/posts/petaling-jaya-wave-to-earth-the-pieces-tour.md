@@ -25,7 +25,7 @@ gallery: []
 tags:
   - petaling jaya
   - event
-quickAnswer: wave to earth - the pieces tour plays Idea Live Arena in Petaling Jaya on 22 November 2026, bringing the South Korean indie trio back to Malaysia. Tickets, seating tiers and door times come from the tour's promoter, and this page prints no prices or set times. Most fans get there by Grab or Klang Valley rail and plan around late-November evening rain.
+quickAnswer: wave to earth - the pieces tour plays Idea Live Arena in Petaling Jaya on 22 November 2026, bringing the South Korean indie trio back to Malaysia. Ticket information, seating tiers and door times come from the tour's promoter. Most fans get there by Grab or Klang Valley rail and plan around late-November evening rain.
 faq:
   - q: When and where does wave to earth play in Malaysia on the pieces tour?
     a: wave to earth – the pieces tour plays Idea Live Arena in Petaling Jaya, Selangor, on 22 November 2026.
@@ -62,7 +62,7 @@ We list no opening act, setlist or show times here. Door times and the running o
 
 ## Tickets and seating
 
-Prices and tiers come from the promoter, not from this page. We print no figures. Any amount you see quoted secondhand is either from the official seller or a guess.
+The promoter sets the prices and seating tiers. Any amount you see quoted secondhand is either from the official seller or a guess.
 
 Resale is the usual risk at a sold-through K-indie show in the Klang Valley. Fans who bought through unofficial resellers sometimes find their e-ticket QR codes already scanned at the gate. Most regulars only trust the official platform and its own transfer tools, if it has any.
 

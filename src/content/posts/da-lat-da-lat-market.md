@@ -31,7 +31,7 @@ place:
 tags:
   - "da lat"
   - "local market"
-quickAnswer: "Da Lat Market (Chợ Đà Lạt) sits at 24 Nguyễn Thị Minh Khai in central Da Lat's Xuân Hương ward, a short walk uphill from Xuan Huong Lake. Come in daylight for dried fruit, artichoke tea and highland produce, then come back after dark when the street stalls out front fire up grilled rice paper and hot soy milk. Opening hours aren't listed here, so check before you go."
+quickAnswer: Da Lat Market (Chợ Đà Lạt) sits at 24 Nguyễn Thị Minh Khai in central Da Lat's Xuân Hương ward, a short walk uphill from Xuan Huong Lake. Come in daylight for dried fruit, artichoke tea and highland produce, then come back after dark when the street stalls out front fire up grilled rice paper and hot soy milk. Check opening hours before you go.
 faq:
   - q: "Where exactly is Da Lat Market?"
     a: "At 24 Nguyễn Thị Minh Khai, Xuân Hương ward, in central Da Lat. It's a few minutes' walk from Xuan Huong Lake and right beside Hoa Binh Square."

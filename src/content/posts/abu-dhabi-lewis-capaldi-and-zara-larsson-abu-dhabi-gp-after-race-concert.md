@@ -57,7 +57,7 @@ The pairing is a deliberate contrast. One act built a career on piano-led heartb
 
 Expect the mood to change between the two sets. Capaldi is known for slow, piano-led ballads that tend to turn into crowd singalongs.
 
-Larsson works at a faster tempo, built around dance-pop. This guide leaves out both setlists and the running order.
+Larsson works at a faster tempo, built around dance-pop.
 
 Capaldi is also known for the dry, self-mocking chat between songs. Talking is part of his show, and audiences tend to go quiet for it.
 
@@ -71,7 +71,7 @@ Being outdoors matters for comfort. Early December evenings in Abu Dhabi are usu
 
 This concert belongs to the Grand Prix calendar rather than a standalone tour. In past editions, Abu Dhabi Grand Prix tickets have included entry to the after-race concerts at Etihad Park. Fans have treated the music as part of the race-weekend package.
 
-Ticket sales for the Grand Prix and its concert series go through the official Abu Dhabi Grand Prix ticketing at Yas Marina Circuit. This guide leaves out prices, ticket tiers and any concert-only options. The series continues after this opening night, with other acts playing on the following evenings of the race weekend.
+Ticket sales for the Grand Prix and its concert series go through the official Abu Dhabi Grand Prix ticketing at Yas Marina Circuit. The series continues after this opening night, with other acts playing on the following evenings of the race weekend.
 
 ## Getting onto Yas Island
 

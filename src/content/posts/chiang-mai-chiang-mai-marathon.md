@@ -51,7 +51,7 @@ On Sunday, 20 December 2026, that square becomes the base of the Muang Thai Chia
 
 This is a point-to-point course. The marathon does not loop back to the city: its finish is at the King Naresuan monument in Mae Rim, a district on the northern edge of the Chiang Mai valley. That shape matters for anyone with friends or family watching, since the start and finish are far apart.
 
-The organiser publishes the full schedule on its official site, along with registration links, start times, the race categories and the course map. No entry fee appears here; the current figure is listed with the registration form.
+The organiser publishes the full schedule on its official site, along with registration links, start times, the race categories and the course map. The entry fee was listed alongside the registration form.
 
 Thai road races usually start in the dark to beat the heat. Runners typically gather at the start area well before the gun, while the square is still lit by streetlamps.
 

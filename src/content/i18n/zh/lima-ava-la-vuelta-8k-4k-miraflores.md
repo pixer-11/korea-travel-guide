@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lima-ava-la-vuelta-8k-4k-miraflores
-srcHash: '284cc34665a9'
+srcHash: 'f25245f3f840'
 title: AVA La Vuelta 米拉弗洛雷斯8K与4K跑：日期、报名与场地（利马）
 description: AVA La Vuelta 米拉弗洛雷斯8K与4K跑的举办日期为2026年12月20日（星期日），地点在秘鲁利马的米拉弗洛雷斯区（Miraflores）。
 quickAnswer: AVA La Vuelta 米拉弗洛雷斯8K与4K跑的举办日期为2026年12月20日（星期日），地点在秘鲁利马的米拉弗洛雷斯区（Miraflores）。赛事设有8K和4K两个公路组别。起点区域、起跑时间和报名信息均可在主办方的报名页面上查到。
@@ -28,7 +28,7 @@ AVA La Vuelta 的比赛日为2026年12月20日（星期日），地点在米拉�
 
 ## 报名与参赛包
 
-起点位置、起跑时间和报名费用都公布在主办方的报名页面上，本文不作介绍。
+起点位置、起跑时间和报名费用都公布在主办方的报名页面上。
 
 利马的公路跑赛事大多流程相似。报名（*la inscripción*）通常包含以下物品：
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-sankai-by-nagaya
-srcHash: '191e4853616b'
+srcHash: 'f62414d2ca35'
 title: 'Sankai by Nagaya: Guía de viaje de Estambul'
 description: Sankai by Nagaya es una barra omakase japonesa ubicada dentro del Bebek Hotel by The Stay, en el barrio de Bebek, sobre el Bósforo en Estambul, a cargo del chef con estrella Michelin Yoshizumi Nagaya.
 quickAnswer: 'Sankai by Nagaya es una barra omakase japonesa ubicada dentro del Bebek Hotel by The Stay, en el barrio de Bebek, sobre el Bósforo en Estambul, a cargo del chef con estrella Michelin Yoshizumi Nagaya. Es una experiencia gastronómica pequeña y de gran precisión, no un lugar para entrar sin reserva: reserva con antelación y confirma directamente con el hotel los horarios y turnos vigentes, ya que los detalles pueden cambiar mientras el concepto se consolida.'
@@ -11,9 +11,9 @@ faq:
   - q: ¿Necesito reserva?
     a: Sí, al tratarse de un concepto omakase de barra pequeña, los turnos son limitados, así que conviene reservar con antelación a través del Bebek Hotel en lugar de presentarse sin avisar.
   - q: ¿Cuánto cuesta?
-    a: Los precios aún no se han confirmado públicamente; contacta directamente con el hotel para conocer el precio actual del omakase antes de planificar tu visita.
+    a: Contacta directamente con el hotel para conocer el precio actual del omakase antes de planificar tu visita.
   - q: ¿Cuál es el horario de apertura?
-    a: Los horarios no están verificados aquí; consulta directamente con el Bebek Hotel by The Stay los horarios de servicio vigentes antes de acercarte.
+    a: Consulta directamente con el Bebek Hotel by The Stay los horarios de servicio vigentes antes de acercarte.
   - q: ¿Cómo llego a Bebek desde el centro de Estambul?
     a: Lo más sencillo es tomar un taxi o un servicio de transporte privado, que tarda entre 30 y 40 minutos aproximadamente desde Beyoğlu o la península histórica, según el tráfico; los autobuses que recorren la orilla del Bósforo por Cevdet Paşa Caddesi también dan servicio a la zona, aunque no hay un embarcadero de ferry directo en el propio Bebek.
   - q: ¿Qué más vale la pena hacer cerca?

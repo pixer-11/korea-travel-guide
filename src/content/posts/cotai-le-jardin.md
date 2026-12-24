@@ -85,6 +85,6 @@ Fit the park in between other things. The usual pattern is a mall or museum visi
 - **Carry an umbrella in summer.** Afternoon downpours and typhoon-season storms come in fast. Covered resort entrances are your nearest shelter.
 - **Keep your voice down.** People come here to get away from the casino-floor noise.
 - **Pay with Hong Kong dollars or patacas.** Both are accepted across Cotai, and cards work in the resorts. Small shops and taxis tend to prefer cash or local e-wallets like MPay.
-- **Check the official listing** if you want to know about events, closures or any entry charge. This guide doesn't list them.
+- **Check the official listing** if you want to know about events, closures or any entry charge.
 
 Afterwards, cross back to the resorts. The Parisian's half-scale Eiffel Tower and The Londoner's re-created Westminster-style façade are both on the same road, so you can finish your stop with a look at the Strip's set-piece architecture.

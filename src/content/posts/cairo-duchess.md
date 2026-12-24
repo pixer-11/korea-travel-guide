@@ -106,7 +106,7 @@ The long day means breakfast is not your only option. If you land on an evening 
 
 Treat this as a place built around the first meal of the day. Breakfast is the category it is known for, so that is what to plan around. Lunch and dinner come second.
 
-The menu is not printed here. The best approach is to ask your server what the kitchen is proudest of, and to look at the most recent photos on its Google listing before you go. Waiters in New Cairo restaurants generally speak some English. Menus in this part of the city are often printed in both Arabic and English.
+The best approach is to ask your server what the kitchen is proudest of, and to look at the most recent photos on its Google listing before you go. Waiters in New Cairo restaurants generally speak some English. Menus in this part of the city are often printed in both Arabic and English.
 
 If you want a traditional Egyptian breakfast, here are the words to recognise on any Cairo menu:
 

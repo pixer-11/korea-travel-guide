@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: abu-dhabi-elissa-live-at-space42-arena
-srcHash: '5c446ab04716'
+srcHash: '2261cf741d30'
 title: 'Elissa en directo en el Space42 Arena: fecha, entradas y recinto (Abu Dabi)'
 description: El concierto de Elissa en el Space42 Arena, en Al Raha Beach (Abu Dabi), está programado para el sábado 19 de diciembre de 2026.
-quickAnswer: El concierto de Elissa en el Space42 Arena, en Al Raha Beach (Abu Dabi), está programado para el sábado 19 de diciembre de 2026. Las entradas, las categorías de localidades y el horario de apertura de puertas dependen del vendedor oficial, por lo que esta guía no indica precios. Como Abu Dabi no tiene metro, la mayoría del público llega en taxi o con alguna aplicación de transporte.
+quickAnswer: El concierto de Elissa en el Space42 Arena, en Al Raha Beach (Abu Dabi), está programado para el sábado 19 de diciembre de 2026. El vendedor oficial gestionaba las entradas, las categorías de localidades y el horario de apertura de puertas. Como Abu Dabi no tiene metro, la mayoría del público llega en taxi o con alguna aplicación de transporte.
 faq:
   - q: ¿Cuándo y dónde actúa Elissa en Abu Dabi?
     a: La fecha del concierto es el sábado 19 de diciembre de 2026, en el Space42 Arena de Al Raha Beach, en Abu Dabi.

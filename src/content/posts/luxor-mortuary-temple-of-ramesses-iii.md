@@ -41,30 +41,15 @@ quickAnswer: >-
   check the current hours before you cross the Nile.
 faq:
   - q: Where exactly is the Mortuary Temple of Ramesses III?
-    a: >-
-      It is at Medinet Habu on Luxor's West Bank, in Al Bairat near Al Qarna. It
-      sits a short drive from the Colossi of Memnon, close to Deir el-Medina and
-      the Valley of the Queens.
+    a: It is at Medinet Habu on Luxor's West Bank, in Al Bairat near Al Qarna. It sits a short drive from the Colossi of Memnon, close to Deir el-Medina and the Valley of the Queens.
   - q: How do I get there from the East Bank?
-    a: >-
-      You can take the public ferry across the Nile from the corniche and then a
-      taxi. You can also drive over the Luxor Bridge, which is simplest with a
-      driver hired for the day.
+    a: You can take the public ferry across the Nile from the corniche and then a taxi. You can also drive over the Luxor Bridge, which is simplest with a driver hired for the day.
   - q: How long should I spend at Medinet Habu?
-    a: >-
-      Allow 1.5–2 hours. That gives you time for the pylons, both courts, the
-      painted reliefs, the small Amun temple and a walk around the outside to
-      see the Sea Peoples battle relief.
+    a: Allow 1.5–2 hours. That gives you time for the pylons, both courts, the painted reliefs, the small Amun temple and a walk around the outside to see the Sea Peoples battle relief.
   - q: When is the best time of day to visit?
-    a: >-
-      Early morning is coolest, because the open courts have little shade. The
-      first pylon also faces east and gets the morning light. Hours were not
-      confirmed for this guide, so check before you go.
+    a: Early morning is coolest, because the open courts have little shade. The first pylon also faces east and gets the morning light. Check the opening hours before you go.
   - q: Is it worth visiting if I've already seen Karnak?
-    a: >-
-      Yes. Its painted reliefs are among the best preserved in Luxor, and it
-      also has a fortified gate and war scenes you won't see at Karnak. It
-      usually draws far smaller crowds.
+    a: Yes. Its painted reliefs are among the best preserved in Luxor, and it also has a fortified gate and war scenes you won't see at Karnak. It usually draws far smaller crowds.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-11'
@@ -98,7 +83,7 @@ The temple sits at the edge of farmland and the village, close to several other 
 - Deir el-Medina, the workmen's village
 - the Valley of the Queens
 
-Medinet Habu fits easily into a day with Deir el-Medina and the Ramesseum, the mortuary temple of Ramesses II, for comparison. Opening hours were not confirmed for this guide, so check them before you set out.
+Medinet Habu fits easily into a day with Deir el-Medina and the Ramesseum, the mortuary temple of Ramesses II, for comparison. Check the opening hours before you set out.
 
 ## Dealing with the temple guardians
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-hayley-williams-paramore-mexico-city-show
-srcHash: '03b26957405d'
+srcHash: 'da5ede0cdf28'
 title: 'Concierto de Hayley Williams (Paramore) en la Ciudad de México: fecha, boletos y recinto (Ciudad de México)'
 description: El concierto de Hayley Williams (Paramore) en la Ciudad de México es el miércoles 13 de enero de 2027, en el Auditorio Nacional, sobre Paseo de la Reforma, en Chapultepec.
 quickAnswer: El concierto de Hayley Williams (Paramore) en la Ciudad de México es el miércoles 13 de enero de 2027, en el Auditorio Nacional, sobre Paseo de la Reforma, en Chapultepec. La vocalista de Paramore se presenta como solista. Los boletos se venden por los canales propios del recinto, cuyo calendario de eventos aparece en auditorio.com.mx. La estación de Metro más cercana es Auditorio, de la Línea 7, a pocos pasos de la entrada.
@@ -32,7 +32,7 @@ La fecha en la Ciudad de México pertenece a esa faceta solista. Es un concierto
 - **Formato:** concierto en solitario de Hayley Williams
 - **Información del evento:** el calendario y los enlaces de venta del recinto están en auditorio.com.mx
 
-Esta guía no recoge los horarios de apertura de puertas y de inicio, los teloneros ni los precios. Todos esos datos figuran en la página de venta de boletos.
+Los horarios de apertura de puertas y de inicio, los teloneros y los precios figuran en la página de venta de boletos.
 
 ## Dentro del Auditorio Nacional
 

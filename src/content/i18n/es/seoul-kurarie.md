@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-kurarie
-srcHash: 'b4bfdad88092'
+srcHash: '7996ee3f1b90'
 title: 'Kurarie (쿠라리에): guía de viaje de Seúl'
 description: 'Kurarie (쿠라리에) en Seúl, Corea del Sur, es un local nuevo y de moda: qué es, dónde se encuentra y cómo visitarlo.'
 quickAnswer: 'Kurarie es una cafetería de postres de reciente apertura y estética muy cuidada, ubicada en la calle Eonju-ro de Apgujeong y gestionada por Daewon Media. Su ambiente recuerda al de una elegante cafetería americana, donde la presentación artística importa más que servir un café rápido. Conviene planearla como una parada relajada de una o dos horas antes que como un lugar de paso rápido: si quieres conseguir mesa sin complicaciones, ve un día entre semana por la tarde. Antes de ir, confirma el horario y la política de reservas, ya que al tratarse de un local tan nuevo estos detalles pueden cambiar.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a Kurarie?
     a: Se encuentra en Eonju-ro, en el barrio de Apgujeong, dentro de Gangnam. Las estaciones de metro más cercanas son Apgujeong Station y Apgujeong Rodeo Station, ambas a poca distancia a pie. Al tratarse de una apertura reciente, conviene confirmar la dirección exacta en una aplicación de mapas.
   - q: ¿Es necesario reservar?
-    a: Todavía no se ha confirmado públicamente, pero al ser una cafetería de postres nueva y muy popular, conviene comprobar si existe un sistema de reservas o, en su defecto, contar con cierta espera, sobre todo los fines de semana.
+    a: Al ser una cafetería de postres nueva y muy popular, conviene comprobar si admite reservas o contar con cierta espera, sobre todo los fines de semana.
   - q: ¿Cuál es el mejor momento para ir?
     a: Las tardes entre semana suelen ser más tranquilas. Los fines de semana, Apgujeong se llena de gente de compras y de quienes recorren varias cafeterías, así que conviene llegar temprano si es posible.
   - q: ¿Cuánto tiempo conviene reservar para la visita?

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-nhang-nuong
-srcHash: 'f74ddc0aea77'
+srcHash: '229125f4d6e1'
 title: 'Nhắng Nướng: dónde comer en Da Nang'
 description: En la calle Ngô Quyền de Da Nang, Nhắng Nướng es una animada barbacoa local donde cada mesa asa su propio marisco y su carne sobre brasas, a precios bajos y rodeada de clientela vietnamita. Nuestro editor lo visitó en persona.
 quickAnswer: En la calle Ngô Quyền, dentro del distrito de Sơn Trà, en Da Nang, se encuentra Nhắng Nướng, un restaurante de barbacoa frecuentado por vecinos de la ciudad. Allí le colocan sobre la mesa un cubo con carbón al rojo vivo para que usted mismo ase el marisco y la carne. Nuestro editor encontró una carta amplia y precios económicos en un local lleno de comensales vietnamitas, y la parrilla resultó ser, sin duda, lo mejor de la experiencia. Conviene ir por la noche y con ropa que no le importe que acabe oliendo a humo.
@@ -44,4 +44,4 @@ Vaya por la noche, cuando las parrillas ya están encendidas y el patio se llena
 
 Pida una combinación de marisco y carne para compartir y encárguese usted mismo de ir dando la vuelta a la parrilla, porque la cocción corre por cuenta de cada mesa.
 
-Como los horarios no se publican de forma coherente, consulte la información más reciente en una aplicación de mapas antes de ir.
+Consulte el horario actualizado en una aplicación de mapas antes de ir.

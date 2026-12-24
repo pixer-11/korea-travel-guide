@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gori-gori-ethnographic-museum
-srcHash: '66a58a530775'
+srcHash: '50c3c4ee539b'
 title: 'Museo Etnográfico de Gori: guía de viaje (4.9★)'
 description: En pleno centro de Gori (Georgia), en el número 12 de la calle Kirion II, se encuentra el Museo Etnográfico, un pequeño museo de tradiciones populares muy bien valorado por sus visitantes.
 quickAnswer: En pleno centro de Gori (Georgia), en el número 12 de la calle Kirion II, se encuentra el Museo Etnográfico, un pequeño museo de tradiciones populares muy bien valorado por sus visitantes. Encaja sin esfuerzo en una visita que incluya el Museo de Stalin y la fortaleza de Gori. Hoy por hoy cierra los lunes; los martes abre a las 10am y de miércoles a domingo, a las 9:30am, y todos los días cierra a las 5:30pm. Como el horario varía según la temporada, conviene confirmarlo antes de ir.
@@ -28,7 +28,7 @@ Precisamente por eso merece la pena acercarse. El Museo Etnográfico de Gori ocu
 
 Lo que encontrará es un museo sobre la vida de la gente corriente, no sobre quienes la gobernaron. En Georgia, las colecciones etnográficas suelen dedicarse a la vida rural de una región concreta. En el caso de Gori, se trata de Shida Kartli, el corazón agrícola del valle del Mtkvari que rodea la ciudad.
 
-No disponemos de un inventario fiable de sus salas, y no vamos a inventarlo. Lo que sí puede hacer es entrar con preguntas preparadas. Estos son los hilos de los que vale la pena tirar en cualquier colección de arte popular georgiano:
+Entre con algunas preguntas en mente. Estos son los hilos de los que vale la pena tirar en cualquier colección de arte popular georgiano:
 
 - **El vino y el qvevri**, la vasija de barro que se entierra en el suelo y que los georgianos llevan milenios utilizando
 - **La indumentaria y los tejidos**, con sus diferencias de un valle a otro

@@ -69,7 +69,7 @@ On Saturday nights the Night Tube runs on parts of the Victoria, Jubilee, Centra
 
 ## Entry and what the organiser publishes
 
-Tickets come through the organiser. Its official site carries entry links for each distance, plus race-day details and the event's terms. Prices, start times and the venue all live there, and this guide prints none of them.
+Tickets come through the organiser. Its official site carries entry links for each distance, plus race-day details and the event's terms.
 
 For a first-timer choosing a distance, the honest maths is simple. A December 10k or half needs training through November's dark evenings. The 5k suits anyone who runs a few times a week already.
 

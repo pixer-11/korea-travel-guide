@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-k-pop-forever-world-tour-spain
-srcHash: '87d453be35e9'
+srcHash: '8c7d72b4fdcc'
 title: 'K-Pop Forever! World Tour en España: fechas, entradas y recinto (Madrid)'
 description: 'Fechas y entradas de K-Pop Forever! World Tour en España: la gira suma nuevos conciertos en Madrid para 2026.'
 quickAnswer: 'Fechas y entradas de K-Pop Forever! World Tour en España: la gira suma nuevos conciertos en Madrid para 2026. El anuncio solo concreta la ciudad y el año, sin fecha exacta ni recinto. En Madrid, las grandes giras de pop suelen pasar por el Movistar Arena, el Palacio Vistalegre o IFEMA, y a los tres se puede llegar en metro.'
@@ -22,7 +22,7 @@ faq:
 
 El anuncio es breve: la gira mundial K-Pop Forever! sumará nuevos conciertos en España, concretamente en Madrid y en 2026.
 
-No se ha comunicado ni el día ni el recinto. Tampoco se conocen el cartel, la duración del espectáculo ni el precio de las entradas, por lo que esta guía no incluye esos datos. Cualquier información más precisa corresponde al organizador de la gira, no a nosotros.
+El organizador de la gira es quien anuncia la fecha, el recinto, el cartel, la duración del espectáculo y el precio de las entradas.
 
 ## Dónde se celebran los grandes conciertos de Madrid
 

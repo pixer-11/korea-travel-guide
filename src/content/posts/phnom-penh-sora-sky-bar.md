@@ -17,7 +17,7 @@ faq:
   - q: What's the best time to go?
     a: Arrive shortly before sunset to watch the light change over the Tonle Sap and Mekong confluence, then stay into the evening as the city lights come on.
   - q: How much does it cost?
-    a: Menu and pricing weren't confirmed for this guide. Expect rates in line with a Rosewood-branded rooftop bar, and check current pricing with the hotel before you go.
+    a: Expect rates in line with a Rosewood-branded rooftop bar, and check current pricing with the hotel before you go.
   - q: What's nearby if I want to make a night of it?
     a: The hotel sits close to Phnom Penh's riverfront promenade, making it easy to combine a rooftop drink with a walk along the river before or after.
 aiGenerated: true
@@ -59,7 +59,7 @@ A few practical notes to work with:
 - Sunset is the peak moment. Arrive with light still in the sky, not after dark
 - Weekends and evenings following any awards news tend to fill fastest
 - Smart-casual is a safe bet for a hotel rooftop of this caliber
-- Menu items and prices weren't confirmed here, so check on arrival or via the hotel
+- Check the menu and prices on arrival or through the hotel
 
 ## How to visit like a local
 

@@ -72,4 +72,4 @@ If you have a beach day planned, it pairs well with time on the sand right in fr
 
 Go in the daytime, when the sea is bright. Seats near the open doors give the best view of the water.
 
-We could not confirm opening hours from an official source, so check a map app on the day before you go.
+Check the opening hours on a map app before setting off on the day of your visit.

@@ -17,7 +17,7 @@ faq:
   - q: What kind of food does Lotu serve?
     a: Seasonal menus served at a slow, countryside-style pace. The menu changes with the seasons, so check what's on when you book rather than relying on older online posts.
   - q: What are Lotu's opening hours?
-    a: The hours aren't confirmed here, and new restaurants often adjust their schedules early on. Check with the restaurant or the Hotel Palacio Bellas Artes before you go, including dates for the terrace DJ sessions.
+    a: New restaurants often adjust their opening hours early on. Check with the restaurant or the Hotel Palacio Bellas Artes before you go, including dates for the terrace DJ sessions.
   - q: What is there to do nearby?
     a: Combine a meal with a walk along La Concha bay and Monte Urgull, or go on to the pintxos bars of the Parte Vieja afterwards.
 aiGenerated: true
@@ -57,7 +57,7 @@ Some San Sebastián habits help here:
 - **Eat on Spanish time.** Locally, lunch usually starts around 2pm and dinner rarely before 9pm. An early table often means a half-empty room.
 - **Tip lightly.** Service is built into how Spain prices meals. Rounding up or leaving a little extra for good service is normal, and big percentage tips are not expected.
 - **Use a few words of Basque.** *Kaixo* (hello) and *eskerrik asko* (thank you) are noticed in Gipuzkoa, even though staff will switch to Spanish or English.
-- **Ask about the terrace.** DJ sessions run on their own schedule, which isn't published here. Confirm the date when you book if the music is the reason you're going.
+- **Ask about the terrace.** DJ sessions run on their own schedule. Confirm the date when you book if the music is the reason you're going.
 
 ## Around the evening
 

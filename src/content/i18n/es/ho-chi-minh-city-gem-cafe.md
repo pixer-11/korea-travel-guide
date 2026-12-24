@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-gem-cafe
-srcHash: 'a7c53fb4b425'
+srcHash: '5ad687a82bee'
 title: 'GEM Café: guía de viaje de Ciudad Ho Chi Minh'
 description: Dentro del GEM Center, en la calle Nguyễn Bỉnh Khiêm de Ciudad Ho Chi Minh, el GEM Café es un local elegante y con mucho ambiente que en las fiestas se viste de paisaje invernal nevado. Un buen sitio para una cita, visitado en persona por nuestro editor.
 quickAnswer: 'El GEM Café se encuentra dentro del GEM Center, un recinto para eventos situado en el número 8 de Nguyễn Bỉnh Khiêm, en el antiguo Distrito 1 de Ciudad Ho Chi Minh. A nuestro editor le pareció un local elegante y de ambiente encantador. Cuando lo visitamos, a finales de noviembre, lucía su decoración navideña: un paisaje invernal nevado con árboles escarchados, nieve de algodón y bolas plateadas colgando del techo. Es una buena opción para una cita, y muchos visitantes acuden sobre todo para hacerse fotos.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué se puede pedir?
     a: Nosotros tomamos un granizado de fresa, una bebida roja con hielo y una rama de canela, un dónut azul decorado con copos de nieve blancos y una tarta de queso tostada coronada con physalis. En el mostrador hay además una vitrina de bollería y otra de helados.
   - q: ¿Dónde está y qué horario tiene?
-    a: Se encuentra dentro del GEM Center, en el número 8 de Nguyễn Bỉnh Khiêm, en el antiguo Distrito 1, cerca del Zoológico y Jardín Botánico de Saigón (Saigon Zoo and Botanical Gardens). No pudimos confirmar el horario, que además puede variar en las fiestas, así que conviene consultarlo en una aplicación de mapas antes de ir.
+    a: Se encuentra dentro del GEM Center, en el número 8 de Nguyễn Bỉnh Khiêm, en el antiguo Distrito 1, cerca del Zoológico y Jardín Botánico de Saigón (Saigon Zoo and Botanical Gardens). El horario puede variar en las fiestas, así que conviene consultarlo en una aplicación de mapas antes de ir.
 ---
 
 ## Por qué ir
@@ -46,4 +46,4 @@ Como la sala se llena de gente haciéndose fotos, le conviene ir a primera hora 
 
 La decoración invernal es de temporada. Fuera de las fiestas, el aspecto de la sala puede ser muy distinto, así que, si el escenario nevado es lo que le atrae, consulte antes las redes sociales de la cafetería.
 
-No pudimos confirmar el horario de apertura, y los locales de este tipo suelen modificarlo en las fiestas o cuando hay eventos privados. Consúltelo en una aplicación de mapas antes de ir.
+Los locales de este tipo suelen modificar su horario de apertura en las fiestas o cuando hay eventos privados. Consúltelo en una aplicación de mapas antes de ir.

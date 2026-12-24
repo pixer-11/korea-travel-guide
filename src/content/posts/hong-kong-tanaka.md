@@ -18,7 +18,7 @@ faq:
   - q: What kind of menu does TANAKA serve?
     a: It's a Wagyu omakase built around Matsusaka beef from virgin female Japanese black cattle, served as a chef-led tasting sequence rather than an à la carte menu.
   - q: How much does a meal cost?
-    a: Pricing isn't published here since it can change; check directly with the restaurant or a booking platform for current rates before you go.
+    a: Prices can change, so check directly with the restaurant or a booking platform for current rates before you go.
   - q: How long should I expect to spend at dinner?
     a: Omakase counters of this size typically run a paced, multi-course sequence, so plan for a leisurely sit-down meal rather than a quick bite.
 aiGenerated: true

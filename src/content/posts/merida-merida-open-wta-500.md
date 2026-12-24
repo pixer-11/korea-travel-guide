@@ -71,7 +71,7 @@ Coming from the centre, plan for roughly half an hour each way, and more at week
 
 ## Tickets, sessions and the order of play
 
-The WTA is the sanctioning body and lists the Mérida Open on its tournament calendar at wtatennis.com. Ticket links come through the tournament's own channels. Prices aren't given here. The ticket platform shows current prices for each session and seating area.
+The WTA is the sanctioning body and lists the Mérida Open on its tournament calendar at wtatennis.com. Ticket links come through the tournament's own channels. The ticket platform shows current prices for each session and seating area.
 
 The daily order of play follows standard WTA practice. It goes out the evening before, once the previous day's matches are finished. Only the first match on each court has a fixed start time. Later matches are listed as "followed by", so their start depends on how long the earlier ones last.
 

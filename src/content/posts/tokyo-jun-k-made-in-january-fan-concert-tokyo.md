@@ -55,7 +55,7 @@ Two performances on one day split the audience into two smaller crowds. Fans who
 
 The title comes from his birthday. Jun. K, born Kim Min-jun in Busan, celebrates his birthday in mid-January, so a late-January concert works as a belated party with the fans.
 
-He is 2PM's main vocalist and one of the group's most active songwriters. He has also built a solo career in Japan that runs alongside his group work. A fan concert sits somewhere between a gig and a fan meeting. You can expect songs, plus talk segments where he speaks to the room in Japanese and Korean. The exact setlist and running order belong to the night itself, so this guide leaves them out.
+He is 2PM's main vocalist and one of the group's most active songwriters. He has also built a solo career in Japan that runs alongside his group work. A fan concert sits somewhere between a gig and a fan meeting. You can expect songs, plus talk segments where he speaks to the room in Japanese and Korean. The full setlist and running order are revealed on the night.
 
 ## The arena in Kamata
 

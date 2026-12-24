@@ -68,7 +68,7 @@ There are two ways to watch.
 - **Along the route:** open to the public. You stand or sit wherever there's space, and you see the groups as they move between stations.
 - **At the judging areas:** this is typically grandstand or bleacher seating, sold as tickets. You see each contingent's full choreography from the angle it was designed for.
 
-The ticket price isn't something we can give you. It's set by the organisers and appears with their seating sales. Families from the city usually treat the kerb as their seat: they bring a mat or a stool and settle in for the whole morning.
+The organisers set ticket prices and publish them when seats go on sale. Families from the city usually treat the kerb as their seat: they bring a mat or a stool and settle in for the whole morning.
 
 ## Reaching Iloilo City on festival weekend
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: teguise-lanzarote-marathon-font-vella-lanzarote-international-marathon
-srcHash: 'c589183831bc'
+srcHash: 'f93b243dabf1'
 title: 'Maratón de Lanzarote (Font Vella Lanzarote International Marathon): fechas, inscripciones y sede (Teguise)'
 description: El Maratón de Lanzarote (Font Vella Lanzarote International Marathon) es el sábado 5 de diciembre de 2026 en Costa Teguise. Esta localidad turística del municipio de Teguise se asoma al mar en la costa este de Lanzarote.
 quickAnswer: El Maratón de Lanzarote (Font Vella Lanzarote International Marathon) es el sábado 5 de diciembre de 2026 en Costa Teguise, la localidad costera del municipio de Teguise situada en la costa este de Lanzarote. El programa reúne un maratón, un medio maratón y varias carreras más cortas. En una prueba así, las inscripciones hacen las veces de entradas, y se tramitan a través de la web oficial del evento.
@@ -28,7 +28,7 @@ El sábado 5 de diciembre de 2026, el Maratón de Lanzarote lleva sus carreras a
 
 Las fechas de la edición de 2026 son el sábado 5 de diciembre, en Costa Teguise. En la web oficial del evento, la organización publica el programa, las distancias, los horarios de salida y los enlaces de inscripción. Allí figuran también las normas sobre la recogida de dorsales, los límites de edad y los tiempos de corte.
 
-Un maratón no vende entradas como un concierto. Lo que se hace es inscribirse en una distancia, y presenciar la carrera desde la calle es libre y gratuito. Las cuotas de inscripción y los detalles de cada categoría aparecen en la web oficial, por lo que esta guía no reproduce cifras que varían de un año a otro.
+Un maratón no vende entradas como un concierto. Lo que se hace es inscribirse en una distancia, y presenciar la carrera desde la calle es libre y gratuito. Las cuotas de inscripción y los detalles de cada categoría aparecen en la web oficial. Las cuotas varían de un año a otro.
 
 Quienes vienen del extranjero suelen inscribirse por internet desde casa. Uno o dos días antes de la salida, recogen en Costa Teguise el dorsal y la bolsa del corredor.
 

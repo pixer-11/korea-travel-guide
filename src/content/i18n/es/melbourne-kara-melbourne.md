@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: melbourne-kara-melbourne
-srcHash: '2efda4074cfa'
+srcHash: 'f42685b27f54'
 title: 'Kara Melbourne: fecha, entradas y sala (Melbourne)'
 description: Kara Melbourne es un único concierto de K-pop en Howler, la sala de Dawson Street, en Brunswick. La fecha es el sábado 16 de enero de 2027.
-quickAnswer: Kara Melbourne es un único concierto de K-pop en Howler, la sala de Dawson Street, en Brunswick. La fecha es el sábado 16 de enero de 2027. Howler queda a pocos minutos a pie tanto de la estación de Jewell, en la línea Upfield, como del tranvía de la ruta 19 (Route 19), que recorre Sydney Road. Las entradas para los conciertos de Howler suelen venderse a través de los enlaces de la propia web de la sala. En esta guía no figuran ni precios ni horarios.
+quickAnswer: Kara Melbourne es un único concierto de K-pop en Howler, la sala de Dawson Street, en Brunswick. La fecha es el sábado 16 de enero de 2027. Howler queda a pocos minutos a pie tanto de la estación de Jewell, en la línea Upfield, como del tranvía de la ruta 19 (Route 19), que recorre Sydney Road. Las entradas para los conciertos de Howler suelen venderse a través de los enlaces de la propia web de la sala.
 faq:
   - q: ¿Cuándo y dónde es Kara Melbourne?
     a: La fecha es el sábado 16 de enero de 2027 y el escenario es Howler, en 7–11 Dawson Street, Brunswick. La sala está junto a Sydney Road, en la zona norte más próxima al centro de Melbourne.
@@ -28,7 +28,7 @@ En 2022 volvieron con el sencillo «When I Move» para celebrar su 15.º anivers
 
 Melbourne tiene una sola fecha, el sábado 16 de enero de 2027, y la sala es Howler, en Brunswick.
 
-La venta de entradas para los conciertos de Howler suele hacerse a través de los enlaces de la web de la propia sala, donde figura su programación. Esta guía no recoge horarios, teloneros ni precios. Todos esos datos aparecen en la página del evento de la sala, igual que la edad mínima exigida, si la hubiera.
+La venta de entradas para los conciertos de Howler suele hacerse a través de los enlaces de la web de la propia sala, donde figura su programación. En la página del evento de la sala figuran los horarios, los teloneros, los precios y la edad mínima exigida, si la hubiera.
 
 Un sábado de mediados de enero cae en plenas vacaciones de verano en Melbourne. Llegan seguidores de otros estados y los pubs del norte de la ciudad se llenan, por eso quienes vienen de fuera suelen tener resuelto el alojamiento con mucha antelación.
 

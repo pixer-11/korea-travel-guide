@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-chai-of-the-tiger-indian-street-food
-srcHash: 'ca694cb478e7'
+srcHash: '26d66931b23c'
 title: 'CHAI OF THE TIGER (comida callejera india): dónde comer en Bali'
 description: CHAI OF THE TIGER es un pequeño local de comida callejera india en Tebesaya, Peliatan (justo al sureste del centro de Ubud), donde sirven chaat, kathi rolls y masala chai en un ambiente informal y sin pretensiones.
 quickAnswer: CHAI OF THE TIGER es un pequeño local de comida callejera india en Tebesaya, Peliatan (justo al sureste del centro de Ubud), donde sirven chaat, kathi rolls y masala chai en un ambiente informal y sin pretensiones. Ha conseguido una calificación de 4.6 con casi 800 reseñas sin convertirse en una atracción masiva para turistas, así que conviene ir a almorzar o a cenar temprano, esperar un menú compacto de clásicos callejeros indios en lugar de una carta completa de curry-house, y llevar efectivo de reserva aunque acepten tarjetas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué tipo de comida sirven?
     a: Comida callejera india (chaat, kathi rolls, samosas y masala chai) en lugar de una carta completa de restaurante de curry y biryani. Las porciones están pensadas para pedir varios platos y compartir.
   - q: ¿Cuánto cuesta una comida?
-    a: Los precios no se publican de forma fiable aquí, ya que los menús de comida callejera cambian; espera precios informales, tipo tentempié, típicos de los cafés de Ubud, y confirma los precios actuales al llegar.
+    a: Puedes esperar precios similares a los de un tentempié en los cafés de Ubud. Como los menús de comida callejera cambian, confirma los precios al llegar.
   - q: ¿Hay mucha gente y conviene reservar?
     a: Tiene muy buena valoración (4.6 con ~795 reseñas) pero sigue siendo poco conocido, así que en general no hace falta reservar; solo evita el tramo de mayor afluencia del almuerzo, de 12:30 a 13:30, para conseguir mesa más fácilmente.
   - q: ¿Qué más hay cerca?

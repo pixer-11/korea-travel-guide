@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taiyuan-wtt-contender-taiyuan-2027
-srcHash: '8f66c7ca353f'
+srcHash: '6d2de860b279'
 title: 'WTT Contender Taiyuan 2027: fechas, entradas y sede (Taiyuan)'
 description: Las fechas del WTT Contender Taiyuan 2027 son del 2 al 7 de marzo de 2027, y la sede es el Centro Deportivo Binhe de Taiyuan, en la capital de la provincia china de Shanxi.
 quickAnswer: Las fechas del WTT Contender Taiyuan 2027 son del 2 al 7 de marzo de 2027, y la sede es el Centro Deportivo Binhe de Taiyuan (Taiyuan Binhe Sports Center), en Taiyuan, capital de la provincia china de Shanxi. El organizador es World Table Tennis (WTT), que publica las entradas y el programa diario en worldtabletennis.com.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el WTT Contender Taiyuan 2027?
     a: Las fechas son del 2 al 7 de marzo de 2027, y la sede es el Centro Deportivo Binhe de Taiyuan, en Taiyuan (provincia de Shanxi, China). El organizador es World Table Tennis (WTT).
   - q: ¿Dónde se publican las entradas y el calendario de partidos?
-    a: World Table Tennis publica en su web oficial, worldtabletennis.com, la información sobre entradas, los cuadros y el orden de juego de cada día. Allí figuran también los precios, que esta guía no recoge.
+    a: World Table Tennis publica en su web oficial, worldtabletennis.com, la información sobre entradas, los cuadros y el orden de juego de cada día. Allí figuran también los precios.
   - q: ¿Cómo llegan a Taiyuan los visitantes internacionales?
     a: La mayoría aterriza en el Aeropuerto Internacional de Taiyuan-Wusu o llega en tren de alta velocidad a la estación de Taiyuan Sur, situada en la línea que une la ciudad con Pekín y Xi'an. Desde cualquiera de los dos puntos, el trayecto hasta el Centro Deportivo Binhe puede hacerse en taxi o con aplicaciones de vehículos con conductor.
   - q: ¿Qué días son los mejores para el público?

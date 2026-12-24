@@ -22,7 +22,7 @@ gallery: []
 tags:
   - uvurkhangai
   - event
-quickAnswer: The Orkhon Waterfall Ice Festival takes place on December 5-6, 2026 at the frozen Orkhon Waterfall in Uvurkhangai province, Mongolia, where ice climbers take on the frozen face of the falls. Entry and ticket details come from the festival organiser; no prices are given here. Most visitors treat it as a two- or three-day trip from Ulaanbaatar by 4x4, usually stopping in Kharkhorin.
+quickAnswer: The Orkhon Waterfall Ice Festival takes place on December 5-6, 2026 at the frozen Orkhon Waterfall in Uvurkhangai province, Mongolia, where ice climbers take on the frozen face of the falls. Entry and ticket details come from the festival organiser. Most visitors treat it as a two- or three-day trip from Ulaanbaatar by 4x4, usually stopping in Kharkhorin.
 faq:
   - q: When is the Orkhon Waterfall Ice Festival in 2026?
     a: It takes place on December 5-6, 2026, at the frozen Orkhon Waterfall in Uvurkhangai province. It opens Mongolia's winter festival season, which runs from early December to March.
@@ -54,7 +54,7 @@ These are the essentials:
 - **What happens:** an annual ice-climbing festival on the waterfall itself
 - **Season:** the festival opens Mongolia's winter festival season, which runs from early December to March
 
-Entry and ticket arrangements come from the festival organiser. This guide does not carry prices or start times. Many visitors come as part of an organised winter tour, and the operator handles transport, lodging and festival access as one package.
+Entry and ticket arrangements come from the festival organiser. Many visitors come as part of an organised winter tour, and the operator handles transport, lodging and festival access as one package.
 
 ## The gorge and the climb
 

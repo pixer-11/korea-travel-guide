@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-manzushir-monastery
-srcHash: 'ea880650fafa'
+srcHash: '5cc3c346fee9'
 title: 'Monasterio de Manzushir: guía de viaje de Ulán Bator (4.6★)'
 description: En la ladera sur del Bogd Khan Uul, a pocos minutos en coche por encima de Zuunmod y a unos 45 km al sur del centro de Ulán Bator, se alzan las ruinas del monasterio budista de Manzushir, del siglo XVIII. Con 4.6★ (467 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En la ladera sur del Bogd Khan Uul, a pocos minutos en coche por encima de Zuunmod y a unos 45 km al sur del centro de Ulán Bator (Ulaanbaatar), se conservan las ruinas del monasterio budista de Manzushir, fundado en el siglo XVIII. Conviene reservarle media jornada: primero, una visita al pequeño museo y al caldero de bronce; después, la subida hasta las pinturas rupestres que dominan las ruinas. Recibe muchos menos visitantes que los templos de la capital, de modo que rara vez se llena, ni siquiera un fin de semana de verano.'
@@ -38,7 +38,7 @@ La mayoría de los visitantes hace una excursión de un día desde Ulán Bator:
 - **En transporte público:** desde Ulán Bator salen autobuses y microbuses hacia Zuunmod. Para los últimos kilómetros, lo más práctico es un taxi local.
 - **A pie:** los senderistas con experiencia cruzan el Bogd Khan Uul desde el lado de la ciudad, con salida cerca de Zaisan. La travesía ocupa una jornada entera y los senderos del bosque están mal señalizados, por lo que conviene ir con un guía o con un track de GPS.
 
-La entrada se paga en la puerta, donde figura el precio vigente. Como aquí no podemos confirmar el horario, consúltelo antes de ir, sobre todo fuera del verano. Calcule entre 2 y 3 horas de visita. De junio a septiembre encontrará el bosque verde y los caminos secos; en invierno también puede visitarse, pero hace frío y hay hielo.
+La entrada se paga en la puerta, donde figura el precio vigente. Consulte el horario antes de ir, sobre todo fuera del verano. Calcule entre 2 y 3 horas de visita. De junio a septiembre encontrará el bosque verde y los caminos secos; en invierno también puede visitarse, pero hace frío y hay hielo.
 
 ## Recorrer el lugar a la manera mongola
 

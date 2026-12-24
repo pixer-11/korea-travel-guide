@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-hayley-williams-paramore-mexico-city-show
-srcHash: '03b26957405d'
+srcHash: 'da5ede0cdf28'
 title: 海莉·威廉姆斯（帕拉摩尔乐队）墨西哥城演出：日期、门票与场馆（墨西哥城）
 description: 海莉·威廉姆斯（帕拉摩尔乐队）墨西哥城演出的日期为2027年1月13日（星期三），地点是查普尔特佩克改革大道旁的国家礼堂（Auditorio Nacional）。
 quickAnswer: 海莉·威廉姆斯（帕拉摩尔乐队）墨西哥城演出的日期为2027年1月13日（星期三），地点是查普尔特佩克改革大道旁的国家礼堂（Auditorio Nacional）。这是帕拉摩尔主唱的个人专场，门票通过场馆自有渠道发售，场馆演出日程公布在 auditorio.com.mx 上。离场馆最近的地铁站是7号线的 Auditorio 站，出站步行到入口很近。
@@ -32,7 +32,7 @@ faq:
 - **演出形式：** 海莉·威廉姆斯个人专场
 - **演出信息：** 场馆演出日程及购票链接见 auditorio.com.mx
 
-本文不涉及入场时间、开演时间、暖场嘉宾和票价，这些信息都公布在票务页面上。
+入场时间、开演时间、暖场嘉宾和票价都公布在票务页面上。
 
 ## 走进国家礼堂
 

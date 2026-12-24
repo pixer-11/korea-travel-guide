@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-londoner-galleries
-srcHash: '77090f7c46a6'
+srcHash: '165f19f1fbe2'
 title: 'Londoner Galleries: guía de viaje de Cotai'
 description: En The Londoner Macao, sobre el Cotai Strip de Macao, se encuentra Londoner Galleries, un pequeño espacio de arte muy bien valorado que casi nunca figura en los itinerarios de los visitantes.
 quickAnswer: En The Londoner Macao, sobre el Cotai Strip de Macao, se encuentra Londoner Galleries, un pequeño espacio de arte muy bien valorado que casi nunca figura en los itinerarios de los visitantes. Para llegar, introduzca su plus code (4HW7+FX) en Google Maps. Antes de ir, consulte el horario vigente y la exposición en curso, y aproveche para combinar la visita con un paseo por el Strip o una breve escapada a la Vila da Taipa (Taipa Village).
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 30 y 60 minutos. La primera vez, añada unos diez minutos más para dar con la galería dentro del complejo. Lo ideal es combinarla con otros atractivos del Cotai Strip o con una visita a la Vila da Taipa.
   - q: ¿Cuál es el horario de apertura?
-    a: En esta guía no figura un horario fijo, y las galerías pequeñas suelen modificarlo de una exposición a otra. Antes de hacer el desplazamiento expresamente, consúltelo en internet o pregunte al conserje del hotel.
+    a: Las galerías pequeñas suelen modificar su horario de una exposición a otra. Antes de hacer el desplazamiento expresamente, consúltelo en internet o pregunte al conserje del hotel.
   - q: ¿Qué más hay cerca?
     a: Muy cerca se encuentran The Venetian Macao, famoso por sus canales interiores con góndolas, y The Parisian Macao, con su torre Eiffel a media escala. A un breve trayecto en taxi queda la Vila da Taipa, donde se encuentran la Rua do Cunha y el Museo Casas de Taipa (Taipa Houses–Museum).
 ---

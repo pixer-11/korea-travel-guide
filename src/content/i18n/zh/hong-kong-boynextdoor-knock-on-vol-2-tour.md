@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hong-kong-boynextdoor-knock-on-vol-2-tour
-srcHash: 'daf7df66f99c'
+srcHash: 'c30348a648eb'
 title: BoyNextDoor「Knock On Vol.2」巡演香港站：日期、门票与场馆
 description: BoyNextDoor「Knock On Vol.2」巡演横跨2026至2027年，香港站的日程为2026年底。
 quickAnswer: BoyNextDoor「Knock On Vol.2」巡演横跨2026至2027年，香港站的日程为2026年底。该团上一次在香港开唱是首次亚洲巡演期间，场地是机场旁的亚洲国际博览馆（AsiaWorld-Expo）。具体日期、场馆和购票链接由主办方在官方巡演渠道公布。
@@ -22,7 +22,7 @@ faq:
 
 基本信息如下：KOZ Entertainment旗下六人男团BoyNextDoor推出了「Knock On Vol.2」巡演，演出横跨2026和2027两年，香港也在其中，时间为2026年底。
 
-这个名字读起来就像续集的片名。「Vol.2」承接的是该团首轮亚洲场馆巡演，香港站则把这段故事带回了他们曾经登台的城市。本文没有列出这一轮的具体日期和场馆。因此，本页只介绍无论如何都适用的内容：他们以前在哪里演出过，香港的大型演出场馆是什么情况，以及演出当晚通常是什么样子。
+这个名字读起来就像续集的片名。「Vol.2」承接的是该团首轮亚洲场馆巡演，香港站则把这段故事带回了他们曾经登台的城市。
 
 日期、场馆和购票链接都由主办方在官方巡演渠道公布，座位图和售票规则也只以这些渠道为准。
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-blaze-bayley-lima
-srcHash: '568b1e76382b'
+srcHash: 'fb9b0576958e'
 title: 'Blaze Bayley Lima: fechas, entradas y recinto (Lima)'
 description: Blaze Bayley Lima es un concierto en solitario del antiguo vocalista de Iron Maiden. Según las entradas, la fecha es el domingo 17 de enero de 2027, en el Centro de Convenciones Festiva de Lima.
 quickAnswer: Blaze Bayley Lima es un concierto en solitario del antiguo vocalista de Iron Maiden. Según las entradas, la fecha es el domingo 17 de enero de 2027, en el Centro de Convenciones Festiva de Lima. Se trata de un espectáculo bajo techo, en una sala de convenciones y ante un público metalero muy fiel. La mayoría de los visitantes se aloja en Miraflores o Barranco y llega al recinto en taxi por aplicación.
@@ -34,7 +34,7 @@ La cita en Lima es el domingo 17 de enero de 2027. El recinto es el Centro de Co
 
 La diferencia no es menor. En sus giras por el Perú, Iron Maiden llena el Estadio Nacional. Un concierto de Bayley tiene otra escala: una pista de pie frente al escenario y un público lo bastante cerca como para ver el rostro del cantante. A una voz que vive del dramatismo y de la intensidad a corta distancia, ese formato le sienta bien.
 
-Esta guía no recoge los horarios de apertura de puertas ni de salida al escenario. Figuran en la entrada y en los anuncios del promotor. Además, un concierto en domingo por la noche supone para casi todo el público madrugar el lunes, así que la velada suele terminar a una hora razonable.
+Los horarios de apertura de puertas y de salida al escenario figuran en la entrada y en los anuncios del promotor. Además, un concierto en domingo por la noche supone para casi todo el público madrugar el lunes, así que la velada suele terminar a una hora razonable.
 
 ## Entradas y dónde está la información
 

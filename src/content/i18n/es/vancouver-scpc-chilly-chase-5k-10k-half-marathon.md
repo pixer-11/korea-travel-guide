@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-scpc-chilly-chase-5k-10k-half-marathon
-srcHash: 'b065fd419b38'
+srcHash: 'f3e7d1199444'
 title: 'SCPC Chilly Chase 5K, 10K y media maratón: fechas, inscripciones y lugar (Vancouver)'
 description: La SCPC Chilly Chase de Vancouver, con pruebas de 5K, 10K y media maratón, tiene su jornada de carrera el domingo 24 de enero de 2027 en el Seawall, el paseo marítimo de la ciudad.
 quickAnswer: La SCPC Chilly Chase de Vancouver, con pruebas de 5K, 10K y media maratón, tiene su jornada de carrera el domingo 24 de enero de 2027 en el Seawall, el paseo marítimo de la ciudad. Esta es la 22.ª edición anual, y las tres distancias comparten un recorrido de ida y vuelta. En la web oficial de la carrera, el organizador ofrece la inscripción, los horarios de salida y el mapa del recorrido.
@@ -32,7 +32,7 @@ El firme es de asfalto llano, flanqueado por un muro de piedra, y el agua acompa
 
 ## Inscripción, horarios de salida y mapa del recorrido
 
-En su web oficial de la carrera, el organizador publica la inscripción, los horarios de salida de cada distancia y el mapa del recorrido, junto con las cuotas de participación. Esa información no se reproduce aquí.
+En su web oficial de la carrera, el organizador publica la inscripción, los horarios de salida de cada distancia y el mapa del recorrido, junto con las cuotas de participación.
 
 Como el trazado vuelve sobre sí mismo, los corredores de 5K, 10K y media maratón comparten el mismo tramo de paseo cerca de la salida. Cada distancia solo se separa de las demás al llegar a su propio punto de giro. Ya de regreso, quienes corren la media maratón suelen cruzarse con participantes que todavía van en sentido de ida.
 

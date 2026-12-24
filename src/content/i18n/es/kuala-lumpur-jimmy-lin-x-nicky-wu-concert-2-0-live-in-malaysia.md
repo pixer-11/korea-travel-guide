@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kuala-lumpur-jimmy-lin-x-nicky-wu-concert-2-0-live-in-malaysia
-srcHash: 'a3da7742f839'
+srcHash: '01393b2c9d50'
 title: 'Jimmy Lin x Nicky Wu Concert 2.0 Live in Malaysia: fechas, entradas y recinto (Kuala Lumpur)'
 description: El Jimmy Lin x Nicky Wu Concert 2.0 Live in Malaysia es el 19 de diciembre de 2026 en el Arena of Stars de Resorts World Genting, en Genting Highlands. El recinto queda a una hora en coche de Kuala Lumpur.
-quickAnswer: El Jimmy Lin x Nicky Wu Concert 2.0 Live in Malaysia es el 19 de diciembre de 2026 en el Arena of Stars de Resorts World Genting, situado en Genting Highlands, a una hora en coche de Kuala Lumpur. Las entradas, los planos de asientos y los precios dependen del organizador del concierto y de su plataforma de venta, por lo que en esta guía no figura ninguna cifra. La mayoría de los seguidores que vienen desde KL suben a la montaña en autobús exprés o en el teleférico Awana SkyWay, y pasan la noche en la cima.
+quickAnswer: El Jimmy Lin x Nicky Wu Concert 2.0 Live in Malaysia es el 19 de diciembre de 2026 en el Arena of Stars de Resorts World Genting, situado en Genting Highlands, a una hora en coche de Kuala Lumpur. El organizador del concierto y su plataforma de venta gestionaban las entradas, los planos de asientos y los precios. La mayoría de los seguidores que vienen desde KL suben a la montaña en autobús exprés o en el teleférico Awana SkyWay, y pasan la noche en la cima.
 faq:
   - q: ¿Cuándo y dónde es el Jimmy Lin x Nicky Wu Concert 2.0 en Malasia?
     a: La fecha es el 19 de diciembre de 2026 y el escenario es el Arena of Stars de Resorts World Genting, en la cima de Genting Highlands. El lugar está a una hora en coche, aproximadamente, al noreste de Kuala Lumpur.

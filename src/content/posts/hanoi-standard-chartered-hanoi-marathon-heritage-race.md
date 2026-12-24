@@ -60,7 +60,7 @@ The weekend was planned in two parts:
 
 Big-city marathons usually hand out bibs at the expo, so November 7 was the last full day for collection before the race.
 
-Bib collection at races like this commonly requires photo ID, and some events also ask for a signed medical form. Race distances, start times, the start and finish location and entry fees are not covered here.
+Bib collection at races like this commonly requires photo ID, and some events also ask for a signed medical form.
 
 ## Running Hanoi in November
 

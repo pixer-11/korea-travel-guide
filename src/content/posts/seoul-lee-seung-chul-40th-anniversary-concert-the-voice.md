@@ -64,7 +64,7 @@ The arena's seating rises steeply from a central floor. Upper-tier seats look do
 
 ## Tickets and seating
 
-Seat maps, ticket links and the start time for each night sit with the concert's organiser and its ticketing partner. This guide gives no prices. Korean concert tickets are usually priced by section, with floor seats at the top and upper-tier seats at the bottom.
+Seat maps, ticket links and the start time for each night sit with the concert's organiser and its ticketing partner. Korean concert tickets are usually priced by section, with floor seats at the top and upper-tier seats at the bottom.
 
 Three nights give fans some choice. Domestic fans often go for the final night, December 6, on the assumption that the closing show carries the extra encore.
 

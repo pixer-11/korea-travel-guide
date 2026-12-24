@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-boynextdoor-knock-on-vol-2-tour
-srcHash: 'daf7df66f99c'
+srcHash: 'c30348a648eb'
 title: 'Gira Knock On Vol.2 de BoyNextDoor: fechas, entradas y recinto (Hong Kong)'
 description: La gira Knock On Vol.2 de BoyNextDoor, que se extendía de 2026 a 2027, incluía una parada en Hong Kong anunciada para finales de 2026.
 quickAnswer: La gira Knock On Vol.2 de BoyNextDoor, que se extendía de 2026 a 2027, incluía una parada en Hong Kong anunciada para finales de 2026. En su primera gira asiática, el anterior concierto del grupo en la ciudad tenía como sede el AsiaWorld-Expo, junto al aeropuerto. El organizador publicaba la fecha exacta, el recinto y los enlaces de venta de entradas en los canales oficiales de la gira.
@@ -22,9 +22,7 @@ faq:
 
 Estos son los datos básicos. BoyNextDoor, el grupo de seis integrantes de KOZ Entertainment, tenía en marcha la gira Knock On Vol.2 a lo largo de 2026 y 2027. Hong Kong figuraba en el recorrido, con fecha a finales de 2026.
 
-El nombre funciona como el título de una secuela. «Vol.2» da continuidad a la primera serie de conciertos del grupo en grandes pabellones asiáticos, y la parada de Hong Kong prolongaba esa historia en una ciudad que ya conocían. Esta guía no precisa ni el día exacto ni el recinto de esta edición.
-
-Por eso, esta página se centra en lo que vale en cualquier caso: el recinto de su visita anterior, el funcionamiento de los grandes espacios de conciertos de Hong Kong y el ambiente habitual de una noche de concierto en la ciudad.
+El nombre funciona como el título de una secuela. «Vol.2» da continuidad a la primera serie de conciertos del grupo en grandes pabellones asiáticos, y la parada de Hong Kong prolongaba esa historia en una ciudad que ya conocían.
 
 El organizador publicaba las fechas, el recinto y los enlaces de venta de entradas en los canales oficiales de la gira. Solo en ellos se podían consultar los planos de asientos y las condiciones de venta.
 

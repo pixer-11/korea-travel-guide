@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-garmin-run-hong-kong-run-asia-series
-srcHash: 'eed569b921c1'
+srcHash: '7a8c3ae00b9c'
 title: 'Garmin Run Hong Kong (Run Asia Series): fechas, inscripciones y sede (Hong Kong)'
 description: La Garmin Run Hong Kong (Run Asia Series) es una carrera en ruta con distancias de 3K, 10K y 21K en Ma On Shan, en los Nuevos Territorios de Hong Kong. La edición de 2026 corresponde al domingo 20 de diciembre de 2026.
 quickAnswer: La Garmin Run Hong Kong (Run Asia Series) es una carrera en ruta con distancias de 3K, 10K y 21K en Ma On Shan, en los Nuevos Territorios de Hong Kong. La edición de 2026 corresponde al domingo 20 de diciembre de 2026. En el sitio oficial de la Garmin Run Asia Series, el organizador publica el recorrido, los horarios de salida y los enlaces de inscripción. La mayoría de los corredores llega a Ma On Shan en la línea Tuen Ma del MTR.
@@ -32,7 +32,7 @@ Cada una de las tres distancias está pensada para un tipo de corredor distinto:
 - **10K:** la opción habitual de quienes corren con regularidad y buscan una marca rápida sin sufrir demasiado.
 - **21K:** la media maratón, una auténtica prueba de fondo que ocupa casi toda la mañana.
 
-En el sitio oficial de la Garmin Run Asia Series, el organizador publica los recorridos, los horarios de salida y los detalles de inscripción de cada distancia. Esta guía no añade nada a esa información, de modo que el plano del circuito y el reglamento hay que buscarlos en dicho sitio.
+En el sitio oficial de la Garmin Run Asia Series, el organizador publica los recorridos, los horarios de salida y los detalles de inscripción de cada distancia. En ese mismo sitio figuran el plano del circuito y el reglamento.
 
 ## Cómo llegar a Ma On Shan en MTR
 

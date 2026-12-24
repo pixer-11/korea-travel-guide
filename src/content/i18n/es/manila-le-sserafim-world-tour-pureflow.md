@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manila-le-sserafim-world-tour-pureflow
-srcHash: 'e3abb772fa49'
+srcHash: 'd0681a1305de'
 title: 'LE SSERAFIM World Tour PUREFLOW en Manila: fechas, entradas y recinto'
 description: La gira mundial PUREFLOW de LE SSERAFIM llega a Manila el 5 y 6 de diciembre de 2026 con dos noches en el SM Mall of Asia Arena, situado en la ciudad de Pasay, a orillas de la bahía de Manila.
 quickAnswer: La gira mundial PUREFLOW de LE SSERAFIM llega a Manila el 5 y 6 de diciembre de 2026 con dos noches en el SM Mall of Asia Arena, situado en la ciudad de Pasay, a orillas de la bahía de Manila. De las entradas y la distribución de asientos se encargan el organizador de la gira y su plataforma de venta asociada. Como ningún tren para junto al recinto, la mayoría del público llega en Grab, en taxi o en el autobús EDSA Carousel.
@@ -28,7 +28,7 @@ Este quinteto debutó en 2022 de la mano de Source Music y HYBE, y lo integran K
 
 Inaugurado en 2012, este moderno pabellón en forma de cuenco se reconoce por su cubierta curva de tono claro, situada en el extremo del complejo Mall of Asia que da a la bahía. En formato de concierto admite unas 20.000 personas, y sus gradas se elevan con una pendiente pronunciada. Gracias a esa inclinación, desde los palcos superiores se ve mejor de lo que cabría esperar.
 
-El organizador publica el plano de asientos y las categorías de entradas a través de su plataforma de venta asociada. Aquí no se indican precios. En la página de venta aparecen todas las zonas, desde la pista o las secciones de pie hasta las filas de entrada general que quedan junto al techo.
+El organizador publica el plano de asientos y las categorías de entradas a través de su plataforma de venta asociada. En la página de venta aparecen todas las zonas, desde la pista o las secciones de pie hasta las filas de entrada general que quedan junto al techo.
 
 - **Palco inferior y superior:** asientos numerados en los laterales y en el fondo.
 - **Entrada general:** la grada más alta y la opción más económica, con una vista completa del mar de barras luminosas.

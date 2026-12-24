@@ -17,7 +17,7 @@ faq:
   - q: Do I need a reservation?
     a: It's a good idea. As a newly opened, high-profile arrival, tables can fill quickly in the first weeks; call ahead or check for online booking rather than walking in.
   - q: What are the opening hours?
-    a: Not confirmed here since hours at new openings can still be settling in. Check directly with the restaurant or the Sattva Knowledge City directory before you go.
+    a: Newly opened restaurants may still be adjusting their hours. Check directly with the restaurant or the Sattva Knowledge City directory before you go.
   - q: Is this the same menu as the Bangkok original?
     a: Not entirely. The signature Phad Thai carries over, but eight dishes on the Hyderabad menu were created exclusively for this location and aren't on the Bangkok menu.
 aiGenerated: true

@@ -31,7 +31,7 @@ faq:
   - q: When is the Epik High 3.0 Tour in Dallas?
     a: The Dallas show is on Tuesday, October 13, 2026. It follows the tour's Boston and Chicago stops in early October 2026.
   - q: Where is the Dallas show held?
-    a: This guide doesn't name the Dallas venue. The ticket listing for the October 13 date carries the venue name, door time and entry policies.
+    a: The ticket listing for the October 13 date carries the venue name, door time and entry policies.
   - q: Which airport is best for the Dallas concert?
     a: 'Dallas Love Field is closer to the city centre. DFW International has more flights. Both connect to downtown on DART light rail: DFW directly on the Orange Line, and Love Field by shuttle to Inwood/Love Field station.'
   - q: Where do fans eat Korean food before the show?
@@ -65,7 +65,7 @@ The group has played Coachella twice, in 2016 and again in 2022. Fans who saw th
 
 ## About the Dallas venue
 
-This guide doesn't name a venue for the Dallas date. The ticket listing for the October 13 stop carries the venue name, the door time and any age policy.
+The ticket listing for the October 13 stop carries the venue name, the door time and any age policy.
 
 Most touring concerts in Dallas play one of a few clusters. Deep Ellum, east of downtown, has the mid-size music halls. Downtown and the Fair Park area have the bigger rooms. Across the wider metroplex, shows also land in suburban amphitheatres and arenas, so the city name on a ticket doesn't always mean central Dallas.
 

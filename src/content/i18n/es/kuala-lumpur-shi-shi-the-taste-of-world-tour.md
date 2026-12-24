@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-shi-shi-the-taste-of-world-tour
-srcHash: '58c1fb1c041a'
+srcHash: 'c1e8d7421352'
 title: 'Shi Shi y su gira mundial [The Taste Of…]: fecha, entradas y recinto en Kuala Lumpur'
 description: La gira mundial [The Taste Of…] de Shi Shi (孫盛希) pasa por Zepp Kuala Lumpur, dentro del complejo Bukit Bintang City Centre, el 6 de diciembre de 2026.
 quickAnswer: La gira mundial [The Taste Of…] de Shi Shi (孫盛希) pasa por Zepp Kuala Lumpur, dentro del complejo Bukit Bintang City Centre, el 6 de diciembre de 2026. Las categorías de entrada y la distribución de los asientos figuran en la página de venta del promotor de la gira. Desde la estación de Hang Tuah, con servicio de LRT y KL Monorail, se llega a la sala en un breve paseo.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la estación más próxima a Zepp Kuala Lumpur?
     a: La más cercana es la de Hang Tuah, donde paran las líneas Ampang y Sri Petaling del LRT y el KL Monorail. Desde allí, el BBCC queda a poca distancia a pie. Otra alternativa es la estación Merdeka, en la línea Kajang del MRT.
   - q: ¿Dónde se publican los precios de las entradas y los planos de asientos?
-    a: Las categorías y los precios de las entradas los fija el promotor de la gira, que los publica en su página de venta. En esta guía no se indica ninguna cifra.
+    a: Las categorías y los precios de las entradas los fija el promotor de la gira, que los publica en su página de venta.
   - q: ¿Cómo se organiza el acceso con entrada de pie en Zepp?
     a: En los conciertos de Zepp, quienes tienen entrada de pie suelen acceder por bloques, según el número de fila impreso en la entrada. Quienes tienen asiento van directamente a su sección.
   - q: ¿Dónde se puede comer cerca de la sala?
@@ -30,7 +30,7 @@ Zepp KL pertenece a la cadena japonesa de salas de conciertos Zepp. Se encuentra
 
 La sala sigue el esquema habitual de Zepp: una pista llana para el público de pie que llega hasta el escenario y, detrás y en altura, una zona de asientos elevados. La categoría de la entrada determina en qué parte de la sala se ubica cada espectador. Desde la pista se está cerca del escenario; desde los asientos elevados, la vista es despejada y sin obstáculos.
 
-Las categorías y los precios de las entradas los establece el promotor de la gira, que los publica en su página de venta. En esta guía no se indica ninguna cifra.
+Las categorías y los precios de las entradas los establece el promotor de la gira, que los publica en su página de venta.
 
 ## Cómo llegar al BBCC en tren
 

@@ -21,11 +21,11 @@ faq:
   - q: Do I need a reservation at Sandì?
     a: Given how much buzz it's generating ahead of Milan's 2026 Olympics-era dining boom, yes. Book ahead through their official channel rather than risking a walk-in, especially for evening service.
   - q: What kind of food does Sandì serve?
-    a: It reinterprets Italian classics rather than inventing an entirely new cuisine, but specific dishes and prices weren't confirmed, so ask your server about current menu items on the day.
+    a: It reinterprets Italian classics rather than inventing an entirely new cuisine. Ask your server what's on the menu that day.
   - q: What's the design story behind the space?
     a: It occupies a former 1960s bakery, refitted with green marine granite and dark wood details inspired by 1990s Milanese bars — a deliberate mix of retro bones and design-forward materials.
   - q: How do I get to Sandì?
-    a: It's in central Milan, reachable via the city's metro network followed by a short walk; confirm the exact address and nearest stop on a map before you set out, since specifics weren't verified here.
+    a: It's in central Milan, reachable via the city's metro network followed by a short walk. Confirm the exact address and nearest stop on a map before you set out.
   - q: When's the best time to visit to avoid crowds?
     a: As a newly trending opening, weekend dinner service is likely the busiest; an early weeknight booking is generally your best bet for a calmer visit, though you should confirm current hours before planning around this.
 aiGenerated: true
@@ -48,13 +48,13 @@ The result is a place that reads as both polished and personal: you get the mate
 
 Sandì sits within Milan's dense central restaurant scene, the kind of address you fold into a day of wandering rather than trek out for specially. As with most buzzy central Milan openings, the practical route is public transport, Milan's efficient metro network puts most of the city center within a short walk of a station, followed by the last few minutes on foot, letting you clock the building's former-bakery facade before you go in.
 
-Because exact address details and transit stops can shift or weren't confirmed here, check the restaurant's current listing or map pin the day before you go, and build in a little slack: this is not a strip-mall location you can find on autopilot.
+Address details and transit stops can change, so check the restaurant's current listing or map pin the day before you go. Allow a little extra time, as this is not a strip-mall location you can find on autopilot.
 
 ## When to go
 
 Newly opened, heavily discussed restaurants in Milan tend to follow a predictable arc: reservations get hard to come by fast, especially for evening service on weekends, and word-of-mouth plus press coverage compresses the busy window even further in the first months after opening. If you have flexibility, an early evening booking on a weeknight is generally the calmer option at places like this, before the later dinner rush sets in.
 
-This guide doesn't list opening days, service times or the booking policy, so treat any assumption about hours as unreliable, call, check their site, or check a booking platform directly before you plan your evening around it.
+Before planning your evening, check opening days, service times and booking policies by phone, on the restaurant's website or on a booking platform.
 
 ## What to expect at the table
 

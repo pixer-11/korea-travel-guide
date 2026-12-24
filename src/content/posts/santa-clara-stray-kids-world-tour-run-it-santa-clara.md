@@ -55,7 +55,7 @@ Levi's Stadium is the home of the San Francisco 49ers. It sits in the flat, offi
 
 The ticketing partner is Live Nation. The event page at livenation.com carries the ticket links, seating options and venue information for this date. Fans in the STAY fandom usually treat it as the single reference point for this show.
 
-Resale prices for big K-pop stadium dates swing a lot. The safest tickets are the ones bought through the official livenation.com page or the stadium's own linked channels. The prices are posted there and not repeated here.
+Resale prices for big K-pop stadium dates swing a lot. The safest tickets are the ones bought through the official livenation.com page or the stadium's own linked channels. Ticket prices are posted there.
 
 ## Getting to Levi's Stadium
 

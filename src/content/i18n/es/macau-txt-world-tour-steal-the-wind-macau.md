@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-txt-world-tour-steal-the-wind-macau
-srcHash: '3b06cd6d5666'
+srcHash: '233a56985e8a'
 title: 'Gira mundial STEAL THE WIND de TXT en Macao: fechas, entradas y recinto'
 description: La gira mundial STEAL THE WIND de TXT pasa por Macao del 20 al 22 de noviembre de 2026. Los conciertos se celebran en el Galaxy Arena, el recinto cubierto del complejo Galaxy Macau, en Cotai, y la información sobre fechas y entradas se difunde por los canales oficiales de la gira.
 quickAnswer: La gira mundial STEAL THE WIND de TXT pasa por Macao del 20 al 22 de noviembre de 2026. Los conciertos se celebran en el Galaxy Arena, el recinto cubierto del complejo Galaxy Macau, en Cotai, y la información sobre fechas y entradas se difunde por los canales oficiales de la gira. La mayoría de los fans viaja desde Hong Kong en ferri o en el autobús del puente y completa el trayecto con el lanzadera del complejo o con el metro ligero. Muchos optan por pasar la noche en Cotai o en Taipa.
@@ -22,7 +22,7 @@ faq:
 
 Tomorrow X Together lleva STEAL THE WIND a Macao durante tres noches: el 20, el 21 y el 22 de noviembre de 2026, todas ellas en el Galaxy Arena. Que una gira mundial se detenga tanto tiempo en una sola ciudad no es habitual. Se explica por la cantidad de fans de Hong Kong, de China continental y del resto del Sudeste Asiático que pueden plantarse en Macao en una sola tarde.
 
-Los cinco integrantes del grupo participan en la gira: Soobin, Yeonjun, Beomgyu, Taehyun y Hueningkai. BIGHIT MUSIC, el sello de TXT, publica los avisos de la gira en la comunidad del grupo en Weverse. Allí suelen consultar los fans las normas del día del concierto y los detalles del espectáculo. En esta página no encontrará un repertorio ni unos horarios de inicio inventados.
+Los cinco integrantes del grupo participan en la gira: Soobin, Yeonjun, Beomgyu, Taehyun y Hueningkai. BIGHIT MUSIC, el sello de TXT, publica los avisos de la gira en la comunidad del grupo en Weverse. Allí suelen consultar los fans las normas del día del concierto y los detalles del espectáculo.
 
 ## El recinto
 

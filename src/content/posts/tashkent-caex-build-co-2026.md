@@ -50,7 +50,7 @@ A building trade fair of this kind fills its halls with construction kit. Stands
 
 The show was scheduled for Thursday to Saturday. November 19 and 20 were working weekdays, and those are usually the days when trade fairs like this do most of their serious business: procurement teams, contractors and distributors walking the aisles with lists.
 
-The Saturday of a show like this tends to feel looser. Exhibitors often use the last day to see the rest of the show and follow up on earlier meetings before stands come down. Daily opening times, the hall layout and the exhibitor list are not covered here.
+The Saturday of a show like this tends to feel looser. Exhibitors often use the last day to see the rest of the show and follow up on earlier meetings before stands come down.
 
 ## Getting to CAEx Uzbekistan
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cottbus-k-pop-live-die-hits-die-moves-die-show
-srcHash: 'f8eebea3d0c0'
+srcHash: '66dfa51b1b60'
 title: 'K-Pop Live! - Die Hits. Die Moves. Die Show.: fechas, entradas y recinto (Cottbus)'
 description: Toda la información sobre la fecha de K-Pop Live! - Die Hits. Die Moves. Die Show. en Cottbus.
 quickAnswer: K-Pop Live! - Die Hits. Die Moves. Die Show. tiene fecha en Cottbus el 20 de enero de 2027, en la Stadthalle Cottbus, situada en la Berliner Platz, en pleno centro de la ciudad. Se trata de un espectáculo de homenaje en gira, producido por Sweeney Production, cuyos éxitos y coreografías se inspiran en grupos como Blackpink y Twice. Las entradas para Cottbus se venden en la página del evento en berlin.de.
@@ -22,7 +22,7 @@ faq:
 
 Conviene dejar algo claro desde el principio: esta es una producción de homenaje, de modo que sobre el escenario no estarán las integrantes de Blackpink ni de Twice. Un elenco en gira interpreta canciones y coreografías inspiradas en esos grupos y en el repertorio del K-pop en general. El subtítulo en alemán resume bien la propuesta: los éxitos, los movimientos, el espectáculo.
 
-La gira corre a cargo de Sweeney Production, y la fecha de Cottbus es el 20 de enero de 2027. Esta guía no detalla ni el reparto ni el repertorio; lo más acertado es entender la velada como una sucesión de números de baile, no como el concierto de un artista concreto.
+La gira corre a cargo de Sweeney Production, y la fecha de Cottbus es el 20 de enero de 2027. La velada se parece más a una sucesión de números de baile que al concierto de un artista concreto.
 
 ## La Stadthalle Cottbus, en la Berliner Platz
 

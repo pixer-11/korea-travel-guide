@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-pentagon-10th-anniversary-tour
-srcHash: 'e0bd1017b1cd'
+srcHash: '85b1457e27b5'
 title: 'Gira del 10.º aniversario de Pentagon: fechas, entradas y recinto (París)'
 description: La gira del 10.º aniversario de Pentagon tenía fecha en París el 6 de noviembre de 2026. El escenario era Le Trabendo, una sala de conciertos con público de pie situada en el Parc de la Villette (distrito 19).
 quickAnswer: La gira del 10.º aniversario de Pentagon tenía fecha en París el 6 de noviembre de 2026. El escenario era Le Trabendo, una sala de conciertos con público de pie situada en el Parc de la Villette (distrito 19). La organización de la gira se encargaba de las entradas y del horario de apertura de puertas. La estación de metro más cercana es Porte de Pantin, en la línea 5.
@@ -22,7 +22,7 @@ faq:
 
 La fecha anunciada era el viernes 6 de noviembre de 2026. Pentagon debutó en octubre de 2016 de la mano de Cube Entertainment, de modo que esta cita en París coincidía de lleno con el décimo aniversario del grupo. Universe, su base de fans, lo ha acompañado desde «Gorilla» hasta «Shine», el sencillo de 2018 que acabó siendo su canción más conocida.
 
-En Le Trabendo caben unos cientos de personas, una cifra modesta para una parada de una gira de K-pop. Por eso la visibilidad es buena desde cualquier punto de la pista. Para esta fecha no se dio a conocer ni el repertorio ni el telonero ni la duración del concierto, y esta guía no aventura nada al respecto.
+En Le Trabendo caben unos cientos de personas, una cifra modesta para una parada de una gira de K-pop. Por eso la visibilidad es buena desde cualquier punto de la pista.
 
 ## Le Trabendo, en pleno Parc de la Villette
 
@@ -51,4 +51,4 @@ En el bar y en el guardarropa (*vestiaire*), lo normal en París es pagar con ta
 
 El Parc de la Villette se puede recorrer gratis y está iluminado de noche. Sus *folies* de acero rojo, obra del arquitecto Bernard Tschumi, sirven de referencia para orientarse camino de Le Trabendo. El Canal de l'Ourcq atraviesa el parque, y en sus orillas hay bares y sitios de comida rápida a pocos minutos de la entrada.
 
-Los fans que llegan de fuera de París suelen alojarse cerca de la Gare de l'Est o de la Gare du Nord, desde donde la línea 5 lleva directamente a Porte de Pantin sin transbordos. Los detalles sobre las entradas y el acceso a esta fecha corrían a cargo de la organización de la gira. Los precios figuraban en la página oficial de venta; esta guía no ofrece ninguno.
+Los fans que llegan de fuera de París suelen alojarse cerca de la Gare de l'Est o de la Gare du Nord, desde donde la línea 5 lleva directamente a Porte de Pantin sin transbordos. Los detalles sobre las entradas y el acceso a esta fecha corrían a cargo de la organización de la gira.

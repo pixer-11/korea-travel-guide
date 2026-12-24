@@ -69,7 +69,7 @@ Keupstraße is lined with Turkish bakeries, grills and cafés. Many gig-goers ea
 
 ## Tickets and timing
 
-The band's tour announcements and the Club Volta event listing carry the ticket links and door times for this show. No support acts or set times are given here.
+The band's tour announcements and the Club Volta event listing carry the ticket links and door times for this show.
 
 The date falls in the days just before Cologne's street carnival. Weiberfastnacht is Thursday, February 4, 2027, and Rosenmontag is February 8. Hotels in the centre usually fill and get pricier that week. Visitors coming from out of town often stay in Deutz or Mülheim, both a short ride from the venue.
 

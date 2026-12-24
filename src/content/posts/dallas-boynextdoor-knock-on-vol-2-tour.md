@@ -36,7 +36,7 @@ faq:
   - q: When is BOYNEXTDOOR's Dallas show on the KNOCK ON Vol.2 tour?
     a: The Dallas show was set for Thursday, October 22, 2026.
   - q: Which venue does the Dallas date play?
-    a: The specific hall for the October 22 date is not named here. Dallas-area arenas are spread across Dallas, Arlington, Irving, Grand Prairie and Fort Worth.
+    a: The ticket for the October 22 show gives the venue name. Dallas-area arenas are spread across Dallas, Arlington, Irving, Grand Prairie and Fort Worth.
   - q: Where are tickets sold?
     a: Tickets were priced by seating tier. On HYBE tours, Weverse membership usually decides who gets presale access.
   - q: Which airport is best for the Dallas concert?

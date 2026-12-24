@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu
-srcHash: '48b5732c6288'
+srcHash: '0929b10229d8'
 title: 'Carrera en Memoria de Uğur Mumcu (Uğur Mumcu Yol Koşusu): fechas, inscripción y sede (Estambul)'
 description: La 16.ª Carrera en Memoria de Uğur Mumcu (Uğur Mumcu Yol Koşusu), en el distrito estambulí de Kartal, tiene fecha el 24 de enero de 2027. La salida y la meta están en Kartal Sahil Meydanı, a orillas del Mármara, en la parte asiática.
 quickAnswer: La 16.ª Carrera en Memoria de Uğur Mumcu (Uğur Mumcu Yol Koşusu), en el distrito estambulí de Kartal, tiene fecha el 24 de enero de 2027. La salida y la meta están en Kartal Sahil Meydanı, a orillas del Mármara, en la parte asiática de la ciudad. La organizan el Ayuntamiento de Kartal y Team Kronos, mientras que la inscripción, el cronometraje y los resultados corren a cargo de PassTiming en passtiming.org.
@@ -53,4 +53,4 @@ Lo que suelen hacer los participantes:
 - Quedarse a la ceremonia que tiene lugar junto a la meta. Por tratarse de un aniversario, la mañana tiene tanto de homenaje como de competición, y lo normal es guardar un tono sereno y respetuoso en los momentos de recuerdo.
 - Entrar en calor después en los jardines de té y cafés del paseo marítimo de Kartal, donde el *çay* se sirve en el pequeño vaso con forma de tulipán.
 
-En los cafés de Kartal se acepta tarjeta casi en todas partes, mientras que los pequeños puestos de la orilla suelen preferir efectivo o un pago rápido sin contacto. Los precios de cada categoría figuran en la página del evento de PassTiming y no se recogen aquí.
+En los cafés de Kartal se acepta tarjeta casi en todas partes, mientras que los pequeños puestos de la orilla suelen preferir efectivo o un pago rápido sin contacto. Los precios de cada categoría figuran en la página del evento de PassTiming.

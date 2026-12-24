@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tskaltubo-magnolia
-srcHash: 'a1beb9bfa9a0'
+srcHash: '0973aa5fe392'
 title: 'Magnolia: guía de viaje de Tskaltubo (4.3★)'
 description: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Tiene una valoración de 4.3★ (845 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Su horario actual es poco habitual. Los lunes, miércoles, viernes y domingos no cierra en todo el día, mientras que los martes, jueves y sábados abre de 11:00 a 00:00. Por eso es uno de los pocos sitios de esta tranquila localidad donde se puede cenar tarde después de visitar las cuevas o los baños, siempre que se elija bien la noche.
@@ -39,7 +39,7 @@ Este es el horario que muestra Google esta semana, sin garantía de que se mante
 
 ## Qué buscar en la mesa
 
-Esta guía no recoge la carta de Magnolia, así que los platos que siguen son especialidades de la región por las que puede preguntar, no una lista de lo que seguro encontrará. Tskaltubo pertenece a Imericia, cuya cocina tiene personalidad propia dentro de la gastronomía georgiana.
+Los siguientes platos son especialidades de la región por las que puede preguntar en Magnolia, aunque su disponibilidad puede variar. Tskaltubo pertenece a Imericia, cuya cocina tiene personalidad propia dentro de la gastronomía georgiana.
 
 - **Imeruli khachapuri:** el pan con queso que lleva el nombre de la región. A diferencia de la versión adjara, con forma de barca, es una torta redonda y cerrada rellena de queso imeretiano en salmuera
 - **Pkhali:** pastas de nueces y verduras, a menudo de espinacas o remolacha, coronadas con granos de granada

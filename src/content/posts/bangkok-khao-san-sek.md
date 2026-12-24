@@ -52,7 +52,7 @@ faq:
   - q: What kind of food does Khao San Sek serve?
     a: It's a Thai restaurant led by Chef Pam built around five foundational ingredients — rice, chili, coconut, fish sauce, and palm sugar — described as a masterclass approach rather than a typical fusion or tourist-menu concept.
   - q: How much does a meal cost?
-    a: Exact pricing hasn't been published widely yet since this is a new opening. Expect pricing in line with a chef-driven concept restaurant rather than casual street food, and confirm current menu pricing directly before visiting.
+    a: Expect pricing in line with a chef-driven concept restaurant rather than casual street food, and confirm current menu pricing directly before visiting.
   - q: When is the best time to visit?
     a: Bangkok's cooler season, roughly November through February, is generally the most comfortable time to dine out and explore the city, though as a trending new restaurant, Khao San Sek may be busy year-round. Reserve regardless of season.
   - q: How long should I plan for a meal here?
@@ -72,7 +72,7 @@ Critics describing it as a "masterclass" suggests a kitchen more interested in t
 
 The five-ingredient framing is the core of the concept. Instead of treating rice as a side or fish sauce as a background seasoning, the kitchen appears to foreground each element as its own subject, likely meaning dishes built to showcase, say, the texture and variety of Thai rice, or the layered sweetness of palm sugar against chili heat. This kind of ingredient-driven storytelling is common in high-end Japanese and Nordic kitchens but less frequently attempted with Thai staples, which is part of why it's drawing attention from local critics rather than just tourist reviews.
 
-Because the restaurant is new, a full menu hasn't been widely published yet, so go in expecting a chef-driven, possibly seasonal or evolving lineup rather than a fixed laminated menu of pad thai and green curry standards.
+At this new restaurant, expect a chef-driven menu that may change with the seasons or evolve over time, rather than a fixed laminated menu of pad thai and green curry standards.
 
 ## Planning your visit
 
@@ -80,7 +80,7 @@ Given the Top Tables recognition, expect Khao San Sek to fill up, especially on 
 
 If reservations aren't yet bookable online, calling ahead or checking recent local coverage (BK Magazine, Bangkok-based food Instagram accounts, or Google's live business profile) is the safer bet than showing up unannounced.
 
-Budget-wise, treat this as a mid-to-upper-tier dining experience rather than a street-food-priced meal, chef-led concept restaurants in Bangkok built around a curated tasting approach typically sit above casual eatery pricing, though exact prices weren't confirmed at time of writing. Plan for a proper sit-down meal of at least 90 minutes to two hours if the format leans toward a tasting progression through the five core ingredients.
+Budget for a mid-to-upper-tier meal rather than street-food prices. Chef-led restaurants in Bangkok that specialise in tasting menus typically cost more than casual eateries. Plan for a proper sit-down meal of at least 90 minutes to two hours if the format leans toward a tasting progression through the five core ingredients.
 
 ## Getting there and making a day of it
 

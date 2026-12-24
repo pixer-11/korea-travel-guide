@@ -17,14 +17,14 @@ eventFactsAsked: true
 tags:
   - taipei
   - event
-quickAnswer: NCT 127 Taipei is a concert at Taipei Arena in Taipei's Songshan District, and the date is January 2, 2027, as part of the group's ongoing world tour. The arena sits beside Taipei Arena Station on the MRT Green Line, so most fans arrive and leave by metro. Ticket links and show-day rules come from the promoter's official channels; this guide does not name a price.
+quickAnswer: NCT 127 Taipei is a concert at Taipei Arena in Taipei's Songshan District, and the date is January 2, 2027, as part of the group's ongoing world tour. The arena sits beside Taipei Arena Station on the MRT Green Line, so most fans arrive and leave by metro. Ticket links and show-day rules come from the promoter's official channels.
 faq:
   - q: When and where is NCT 127 Taipei?
     a: The date is January 2, 2027, and the venue is Taipei Arena, at Nanjing East Road Section 4 and Dunhua North Road in Songshan District. It's part of NCT 127's ongoing world tour.
   - q: How do I get to Taipei Arena?
     a: Take the MRT Green Line (Songshan–Xindian) to Taipei Arena Station (G16), which exits onto the arena plaza. Nanjing Fuxing (Green and Brown lines) is a short walk away and is quieter after the show.
   - q: Where are tickets and show-day details published?
-    a: The promoter's official channels publish ticket links, seating maps and entry rules, and SM Entertainment's tour announcements list the Taipei stop. In Taiwan, tickets are often collected at convenience-store kiosks such as 7-Eleven's ibon machines. No price is given here; the official ticket page shows the current figures.
+    a: The promoter's official channels publish ticket links, seating maps and entry rules, and SM Entertainment's tour announcements list the Taipei stop. In Taiwan, tickets are often collected at convenience-store kiosks such as 7-Eleven's ibon machines. The official ticket page shows current prices.
   - q: Where do fans usually stay for a Taipei Arena concert?
     a: Most stay along the Green or Brown MRT lines, around Nanjing Fuxing, Zhongshan or Taipei Main Station. Taipei Main Station has the Airport MRT link to Taoyuan.
   - q: What is there to do near Taipei Arena after the show?
@@ -75,7 +75,7 @@ There's one source of truth. The promoter's official channels publish ticket lin
 
 In Taiwan, concert tickets are often collected as printed tickets from convenience-store kiosks such as 7-Eleven's ibon machines. Many ticketing systems also use real-name registration. Overseas fans usually sort out collection in Taiwan before show day, because a passport name that doesn't match the booking causes trouble at the gate.
 
-This page lists no price. The current figures appear on the official ticket page and nowhere else.
+Current prices appear only on the official ticket page.
 
 ## Lightsticks, freebies and the plaza ritual
 

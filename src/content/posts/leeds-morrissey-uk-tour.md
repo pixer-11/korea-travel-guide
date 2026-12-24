@@ -62,8 +62,6 @@ The Leeds date is Saturday, December 19, 2026, the last of the five. The tour's 
 
 The venue is the First Direct Bank Arena on Claypit Lane, at the northern edge of the city centre. Until 2025 it was called First Direct Arena. Its floor is a flat standing pit. Above it, tiered seating curves around the room in a horseshoe, so every seat faces the stage.
 
-Prices aren't covered here. They appear on the ticket listing itself.
-
 ## Reaching the arena side of the city
 
 Leeds is a walkable city, and most people attending a city-centre show get there on foot.

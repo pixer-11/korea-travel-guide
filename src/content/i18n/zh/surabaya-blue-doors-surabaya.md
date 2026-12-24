@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: surabaya-blue-doors-surabaya
-srcHash: '25c6df6daede'
+srcHash: '439ae46f0270'
 title: Blue Doors：泗水（Surabaya）旅行指南
 description: Blue Doors Surabaya 是位于德加尔萨里（Tegalsari）Jl. Imam Bonjol 街上的一家网红咖啡馆，从泗水市中心打车或叫网约车即可轻松抵达。
 quickAnswer: Blue Doors Surabaya 是位于德加尔萨里（Tegalsari）Jl. Imam Bonjol 街上的一家网红咖啡馆，从泗水市中心打车或叫网约车即可轻松抵达，最佳到访时间是工作日的上午或下午稍晚时段，这样可以在没有人群的情况下欣赏它蓝白相间的外墙和有树荫的庭院。建议预留一到两个小时用来喝咖啡、吃早午餐和拍照。它也很适合与在 DR. Soetomo/Darmo 一带殖民时期街区的漫步行程搭配。
@@ -9,7 +9,7 @@ faq:
   - q: 没有车的话，怎么去 Blue Doors Surabaya？
     a: 可以使用 Gojek 或 Grab（印度尼西亚主流的网约车软件）前往 Tegalsari 的 Jl. Imam Bonjol No. 21——这是一条知名街道，司机很容易识别。计价出租车同样方便好用。
   - q: 消费大概多少？如何支付？
-    a: 由于菜单会不时变动，这里不公布具体价格，但整体价位与泗水的精品咖啡馆水平相当。现金、银行卡以及 QRIS 手机支付通常都可以使用；到店后请以当前菜单价格为准。
+    a: 菜单会不时变动，但整体价位与泗水一般的精品咖啡馆相当。现金、银行卡以及 QRIS 手机支付通常都可以使用；到店后请以当前菜单价格为准。
   - q: 什么时候去可以避开人群？
     a: 开门后不久的工作日上午，或午后人少的时段，是最安静的时间段。周末下午到傍晚则是人流量最大的时候，很多人会来这里拍照和享用早午餐。
   - q: 应该安排多长时间参观？

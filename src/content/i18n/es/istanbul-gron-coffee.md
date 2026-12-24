@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-gron-coffee
-srcHash: 'a463c8c83b51'
+srcHash: '36809cdb3f43'
 title: 'GRŌN Coffee: guía de viaje de Estambul'
 description: GRŌN Coffee es una cafetería recién inaugurada en Kadıköy, en el lado asiático de Estambul, que ya se ha ganado una fiel clientela local gracias a su café de precisión y a un menú moderno que equilibra lo saludable con lo indulgente.
 quickAnswer: GRŌN Coffee es una cafetería recién inaugurada en Kadıköy, en el lado asiático de Estambul, que ya se ha ganado una fiel clientela local gracias a su café de precisión y a un menú moderno que equilibra lo saludable con lo indulgente. Admite mascotas, tiene un ambiente lo bastante informal como para pasar una tarde con el portátil, y conviene visitarla fuera del ajetreo del brunch de fin de semana. Antes de acercarse, conviene confirmar el horario actual y si hace falta reservar, ya que al tratarse de un local tan nuevo los detalles pueden cambiar rápido.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente GRŌN Coffee?
     a: Se encuentra en Kadıköy, en el lado asiático de Estambul, un barrio al que se llega en ferry desde Eminönü, Karaköy o Beşiktaş, o bien a través del metro Marmaray/M4.
   - q: ¿Hace falta reservar?
-    a: No hay confirmación clara al respecto, dado lo nuevo que es el local; conviene llamar o consultar con antelación, sobre todo para las visitas de fin de semana, ya que la demanda ha crecido rápidamente.
+    a: Conviene llamar o consultar con antelación si hace falta reservar, sobre todo para las visitas de fin de semana, ya que la demanda ha crecido rápidamente.
   - q: ¿Es un buen sitio para trabajar con el portátil?
     a: Sí, su distribución moderna y abierta se presta tanto a visitas en solitario como a quedarse un buen rato, aunque conviene confirmar con el personal si se planea permanecer mucho tiempo en horas de mayor afluencia.
   - q: ¿Puedo llevar a mi perro?

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-delhi-weverse-con-festival-india
-srcHash: 'e308a314338d'
+srcHash: 'd2764e436994'
 title: Weverse Con Festival印度站：日期、门票与场地（新德里）
 description: Weverse Con Festival印度站在新德里举办，日程为2027年3月27日至28日。本届门票通过HYBE为该活动开设的官方渠道发售。
 quickAnswer: Weverse Con Festival印度站在新德里举办，日程为2027年3月27日至28日。本届门票通过HYBE为该活动开设的官方渠道发售。这是HYBE首次在印度举办的K-pop音乐节，为期两天，阵容包括TXT、ENHYPEN、LE SSERAFIM、华莎（Hwasa）等艺人。
@@ -36,7 +36,7 @@ faq:
 
 这场活动的大本营就是Weverse。HYBE的粉丝会员、公告以及大部分票务都通过Weverse应用运作。TXT、ENHYPEN和LE SSERAFIM的粉丝通常早已在应用里关注了这些艺人的社区，音乐节的各类公告也会在那里发布。
 
-这类为期两天的活动，一般按天分别售票。每天的演出阵容可能不同，所以只钟情某一组合的粉丝，通常会选择该组合登台的那一天。本文不列出票价，现行票档与价格以官方票务页面为准。
+这类为期两天的活动，一般按天分别售票。每天的演出阵容可能不同，所以只钟情某一组合的粉丝，通常会选择该组合登台的那一天。现行票档与价格以官方票务页面为准。
 
 ## 前往新德里及市内交通
 

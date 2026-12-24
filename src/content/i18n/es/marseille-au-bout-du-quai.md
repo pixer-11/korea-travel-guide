@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marseille-au-bout-du-quai
-srcHash: 'd2825d8bc7e9'
+srcHash: '8673dd2b94d6'
 title: 'Au Bout Du Quai: dónde comer en Marsella'
 description: Au Bout Du Quai es un restaurante mediterráneo de pescado situado en el Vieux-Port (puerto viejo) de Marsella, dentro de la reciente oleada de aperturas a lo largo del puerto.
 quickAnswer: Au Bout Du Quai es un restaurante mediterráneo de pescado situado en el Vieux-Port (puerto viejo) de Marsella, dentro de la reciente oleada de aperturas a lo largo del puerto. Es conocido por su pescado fresco, comprado directamente a pescadores locales, y por una terraza de 80 plazas frente al agua. Conviene reservar con antelación, sobre todo para conseguir mesa en la terraza a la hora del atardecer, y confirmar el horario vigente antes de ir.
@@ -46,7 +46,7 @@ Si se llega desde el barrio del Panier, el paseo es un sencillo descenso que pas
 
 Dado el origen de los productos, este es un local al que ir por el pescado más que por una cocina provenzal cargada de carne. Cabe esperar pescado entero, a la parrilla o al horno, con preparaciones mediterráneas clásicas que dejan que la frescura sea la protagonista del plato, y probablemente algún guiño a las tradiciones cercanas a la bullabesa por las que este puerto es famoso.
 
-Como en el momento de redactar esta guía no se pudo confirmar la carta exacta ni los precios, conviene tratar cualquier nombre de plato concreto que se vea en internet como una referencia puntual y no como una garantía. Los restaurantes de pescado basados en la captura del día suelen variar su oferta según la temporada y según lo que traigan las barcas.
+Los platos que vea en internet sirven de referencia sobre lo que se ofrecía en ese momento. Los restaurantes de pescado basados en la captura del día suelen variar su oferta según la temporada y según lo que traigan las barcas.
 
 ## Cómo visitarlo como un local
 

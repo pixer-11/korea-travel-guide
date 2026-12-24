@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-smith-wollensky
-srcHash: '95652edd3811'
+srcHash: '883e11448900'
 title: Smith & Wollensky llega a Tokio
 description: 'Smith & Wollensky en Tokio, Japón —un local nuevo y muy comentado—: qué es, dónde está y cómo visitarlo.'
 quickAnswer: Smith & Wollensky, el legendario asador neoyorquino, ha abierto su primer local en Japón en Ginza, repartido en tres plantas, donde sirve steaks USDA Prime madurados en seco con la característica hospitalidad americana de la marca. Es un lugar de moda que conviene reservar con antelación, ideal para una cena entre semana o para un almuerzo de fin de semana más tranquilo. Reserva con tiempo y confirma el horario vigente antes de ir, ya que los detalles pueden cambiar en los primeros meses tras una apertura de esta envergadura.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a Smith & Wollensky en Ginza?
     a: El acceso más sencillo es a través de la estación de Ginza, servida por las líneas de metro Ginza, Marunouchi e Hibiya, o bien por las cercanas estaciones de Higashi-Ginza y Yurakucho. Conviene confirmar de antemano el edificio y la entrada exactos, ya que Ginza tiene muchos escaparates de lujo con un aspecto muy similar.
   - q: ¿Qué conviene pedir allí?
-    a: El gran reclamo es el steak USDA Prime madurado en seco, la especialidad que hizo famosa a la marca Smith & Wollensky en Nueva York. Los platos concretos de la carta y los precios para el local de Tokio aún no están confirmados, así que conviene revisar el menú actual directamente antes de ir.
+    a: El gran reclamo es el steak USDA Prime madurado en seco, la especialidad que hizo famosa a la marca Smith & Wollensky en Nueva York. Antes de ir, conviene consultar los platos y precios en la carta actualizada del restaurante de Tokio.
   - q: ¿Cuál es el mejor momento para ir y evitar las aglomeraciones?
     a: Los almuerzos entre semana o las cenas tempranas en días laborables suelen ser más tranquilos que las noches de viernes y sábado, que normalmente registran la mayor demanda en los mejores asadores de Ginza, y más aún en una apertura tan comentada como esta.
   - q: ¿Qué más hay cerca para aprovechar el día?
@@ -34,7 +34,7 @@ Como la dirección exacta y los detalles del edificio pueden ser fáciles de con
 
 La distribución en tres plantas sugiere espacios diferenciados para distintas ocasiones: probablemente una planta de bar o lounge para tomar algo de manera informal, un comedor principal para la experiencia completa de asador y, posiblemente, una planta privada o para eventos, siguiendo la configuración habitual de otros locales de Smith & Wollensky en el mundo. Cabe esperar que el protagonista sea el característico steak USDA Prime madurado en seco de la marca, acompañado de las guarniciones clásicas de asador y las entradas de marisco por las que la cadena es conocida internacionalmente.
 
-Todavía no hay detalles confirmados sobre platos concretos ni precios, así que conviene tomar cualquier carta que circule por internet como una simple orientación y no como algo definitivo, y revisar la oferta actual directamente a través de los canales oficiales del restaurante antes de la visita.
+Conviene tomar las cartas que circulan por internet como orientación y consultar la carta y los precios vigentes en los canales oficiales del restaurante antes de la visita.
 
 ## Mejor momento para ir
 

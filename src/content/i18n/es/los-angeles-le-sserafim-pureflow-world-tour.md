@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-le-sserafim-pureflow-world-tour
-srcHash: '4521d168fe25'
+srcHash: '562e829093b5'
 title: 'Gira mundial Pureflow de Le Sserafim: fechas, entradas y recinto (Los Ángeles)'
 description: La fecha anunciada para el concierto de Le Sserafim en Los Ángeles dentro de la gira mundial Pureflow era el miércoles 16 de septiembre de 2026.
 quickAnswer: La fecha anunciada para el concierto de Los Ángeles de la gira mundial Pureflow de Le Sserafim era el miércoles 16 de septiembre de 2026. El organizador publicó en su web oficial las fechas, el recinto y los enlaces de venta de entradas. En las semanas siguientes, la gira continuaba por Estados Unidos con paradas en Chicago, Washington D. C., San José y Newark.
@@ -22,7 +22,7 @@ faq:
 
 La cita de Los Ángeles era el 16 de septiembre de 2026. En las semanas posteriores, la gira Pureflow seguía hacia Chicago, Washington D. C., San José y Newark. Para la mayoría de los fans del sur de California, aquella era por tanto la noche de la Costa Oeste. La única otra parada en el estado era San José.
 
-Le Sserafim es un grupo surcoreano de cinco integrantes que pertenece a Source Music, un sello de HYBE. Lo forman Kim Chaewon, Sakura, Huh Yunjin, Kazuha y Hong Eunchae. Debutaron en 2022 con «Fearless» y desde entonces su repertorio fue sumando títulos como «Antifragile», «Unforgiven» y «Easy». Aquí no se recoge el repertorio de este concierto.
+Le Sserafim es un grupo surcoreano de cinco integrantes que pertenece a Source Music, un sello de HYBE. Lo forman Kim Chaewon, Sakura, Huh Yunjin, Kazuha y Hong Eunchae. Debutaron en 2022 con «Fearless» y desde entonces su repertorio fue sumando títulos como «Antifragile», «Unforgiven» y «Easy».
 
 ## Entradas, localidades y reventa
 

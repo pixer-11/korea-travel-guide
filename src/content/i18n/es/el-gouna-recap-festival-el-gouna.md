@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: el-gouna-recap-festival-el-gouna
-srcHash: 'f385f85ba581'
+srcHash: 'd9be612f2ffc'
 title: 'Recap Festival El Gouna: fechas, entradas y recintos (El Gouna)'
 description: En El Gouna, en la costa egipcia del mar Rojo, Recap Festival El Gouna celebra el Año Nuevo con música electrónica y cultura. Las fechas de esta edición son del 29 de diciembre de 2026 al 2 de enero de 2027.
 quickAnswer: En El Gouna, en la costa egipcia del mar Rojo, Recap Festival El Gouna celebra el Año Nuevo con música electrónica y cultura. Las fechas de esta edición son del 29 de diciembre de 2026 al 2 de enero de 2027. Más de 30 artistas actúan entre el Gouna Concert Hall y los espacios de playa de la localidad. La mayoría de los visitantes llega en avión al Aeropuerto Internacional de Hurghada, a una media hora en coche hacia el sur, y se queda las cinco noches para no perderse la Nochevieja.
@@ -31,7 +31,7 @@ Los dos tipos de recinto ofrecen experiencias muy distintas:
 - **Gouna Concert Hall**: un espacio cubierto, con público sentado o de pie, reservado a las sesiones que piden un buen equipo de sonido y paredes alrededor.
 - **Espacios de playa**: al aire libre, con arena bajo los pies y el agua a pocos pasos; aquí el viento que llega del mar al caer la tarde forma parte de la noche.
 
-La organización publica en los canales oficiales del festival el cartel completo, los horarios y el reparto por recintos. En esta guía no figuran artistas: consulte los canales oficiales del festival para conocer el cartel completo y los horarios.
+La organización publica en los canales oficiales del festival el cartel completo, los horarios y el reparto por recintos.
 
 ## Una localidad hecha a la medida
 

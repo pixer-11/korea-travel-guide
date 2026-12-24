@@ -47,7 +47,7 @@ What sets the room apart from a standard chophouse:
 - **Live music.** It's part of the evening, so expect a soundtrack rather than a hushed dining room.
 - **Sports-fan energy.** The concept channels Kansas City's football culture, which makes the room louder than old-school steakhouses.
 
-The restaurant hasn't published a full menu or prices that we can confirm, so check the official website or reservation listing for current cuts and pricing. Expect a high-end bill. A5 Wagyu is among the most expensive beef in the world wherever it's served.
+Check the official website or reservation listing for current cuts and pricing. Expect a high-end bill. A5 Wagyu is among the most expensive beef in the world wherever it's served.
 
 ## Booking a table on a Chiefs weekend
 

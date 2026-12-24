@@ -47,7 +47,7 @@ draft: false
 
 Be clear on one thing first. This is a tribute production, so the members of Blackpink and Twice are not on stage. A touring cast performs songs and choreography inspired by those groups and the wider K-pop catalogue. The German subtitle sets out the deal: the hits, the moves, the show.
 
-Sweeney Production runs the tour. The Cottbus date is January 20, 2027. The cast list and setlist aren't covered here, and the show is best treated as a night of dance numbers rather than a concert by any one named artist.
+Sweeney Production runs the tour. The Cottbus date is January 20, 2027. The show is best described as a night of dance numbers rather than a concert by any one artist.
 
 ## Stadthalle Cottbus on Berliner Platz
 

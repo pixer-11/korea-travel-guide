@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-tsutaya-books-daikanyama
-srcHash: 'cc49bab68cdf'
+srcHash: '46a8f7408641'
 title: 'Tsutaya Books Daikanyama: guía de viaje de Tokio (4.5★)'
 description: 'En Daikanyama (Shibuya), a unos cinco minutos a pie de la estación de Daikanyama de la línea Tokyu Toyoko, Tsutaya Books Daikanyama reúne librería y cafetería en tres edificios. Valoración de 4.5★ (10,041 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Daikanyama, dentro del distrito de Shibuya, Tsutaya Books Daikanyama ocupa tres edificios donde conviven librería y cafetería. Se llega en unos cinco minutos a pie desde la estación de Daikanyama, en la línea Tokyu Toyoko. El horario actual es de 9am–10pm. Para recorrer sus estanterías con calma, lo mejor es ir a primera hora, antes de que llegue la multitud de compradores del fin de semana. Reserve entre 1–2 horas para la visita, o algo más si piensa instalarse en la cafetería con un montón de revistas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario?
     a: Según Google, abre de lunes a domingo de 9:00am a 10:00pm. Como el horario puede variar, conviene consultar la página oficial de T-Site si piensa ir a última hora.
   - q: ¿Cuándo hay menos gente?
-    a: No disponemos de previsiones de afluencia para esta librería. Aun así, quien llega poco después de la apertura de las 9am, cuando la mayoría de las tiendas vecinas siguen cerradas, suele librarse del gentío de las tardes de fin de semana. Una visita entre semana al anochecer es otra alternativa tranquila.
+    a: Quien llega poco después de la apertura de las 9am, cuando la mayoría de las tiendas vecinas siguen cerradas, suele librarse del gentío de las tardes de fin de semana. Una visita entre semana al anochecer es otra alternativa tranquila.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 1–2 horas para recorrer Magazine Street, curiosear las secciones temáticas de los tres edificios y hacer una pausa en la cafetería. Si además quiere conocer Hillside Terrace, la casa Kyu-Asakura y Nakameguro, sume medio día.
   - q: ¿Hay libros en inglés?

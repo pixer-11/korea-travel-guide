@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: abu-dhabi-ludovico-einaudi-uae-national-orchestra
-srcHash: '20d0d16cbd8d'
+srcHash: 'fe9ca57b0e58'
 title: 'Ludovico Einaudi y la Orquesta Nacional de los EAU: fechas, entradas y recinto (Abu Dabi)'
 description: El piano del compositor italiano Ludovico Einaudi se une a una orquesta completa, la Orquesta Nacional de los Emiratos Árabes Unidos, en el Etihad Arena de la isla de Yas, en Abu Dabi, el domingo 24 de enero de 2027.
-quickAnswer: El piano del compositor italiano Ludovico Einaudi se une a una orquesta completa, la Orquesta Nacional de los Emiratos Árabes Unidos (UAE National Orchestra), en el Etihad Arena de la isla de Yas (Yas Island), en Abu Dabi, el domingo 24 de enero de 2027. El recinto se levanta frente al mar, en el paseo de Yas Bay. Queda a pocos minutos en coche del aeropuerto internacional de Abu Dabi y a una media hora del centro de la ciudad. Esta página no recoge ni precios de las entradas ni horarios; esa información corresponde a los canales oficiales del recinto.
+quickAnswer: El piano del compositor italiano Ludovico Einaudi se une a una orquesta completa, la Orquesta Nacional de los Emiratos Árabes Unidos (UAE National Orchestra), en el Etihad Arena de la isla de Yas (Yas Island), en Abu Dabi, el domingo 24 de enero de 2027. El recinto se levanta frente al mar, en el paseo de Yas Bay. Queda a pocos minutos en coche del aeropuerto internacional de Abu Dabi y a una media hora del centro de la ciudad. El recinto publica los precios de las entradas y los horarios del concierto en sus canales oficiales.
 faq:
   - q: ¿Cuándo y dónde actúa Ludovico Einaudi con la Orquesta Nacional de los Emiratos Árabes Unidos?
     a: La fecha del concierto es el domingo 24 de enero de 2027, en el Etihad Arena, situado en el frente marítimo de Yas Bay, en la isla de Yas (Abu Dabi).
   - q: ¿Dónde se venden las entradas?
-    a: Las entradas para los espectáculos del Etihad Arena suelen venderse en la página web oficial del recinto, donde figuran las categorías de entrada, los planos de asientos y las normas de acceso. Esta página no recoge los precios; las cifras vigentes aparecen en la ficha oficial.
+    a: Las entradas para los espectáculos del Etihad Arena suelen venderse en la página web oficial del recinto, donde figuran las categorías de entrada, los planos de asientos y las normas de acceso. Los precios vigentes figuran en la ficha oficial del concierto.
   - q: ¿Cómo se llega al Etihad Arena desde Abu Dabi o desde Dubái?
     a: La mayoría del público llega en coche, en taxi o con Careem o Uber. Desde el centro de Abu Dabi hay unos 30 minutos, y desde el aeropuerto, un trayecto corto. Desde Dubái, por carretera suele tardarse algo más de una hora. Alrededor de Yas Bay hay aparcamiento.
   - q: ¿El público está sentado? ¿Qué ropa conviene llevar?
@@ -35,7 +35,7 @@ Sus obras más conocidas resultan familiares incluso para quien no sabría decir
 - **«Una Mattina»** e **«I Giorni»**, de sus primeros discos en solitario
 - **«Le Onde»** y **«Divenire»**; esta última encaja de forma natural con una gran formación orquestal
 
-Esta página no incluye el repertorio del concierto. Las piezas citadas son las que su público suele esperar, no un programa anunciado.
+Las piezas citadas son las que su público suele esperar, no un programa anunciado.
 
 ## El Etihad Arena, en Yas Bay
 
@@ -70,7 +70,7 @@ Este público guarda un silencio que no se ve en los conciertos de rock en grand
 - **Quien llega tarde, espera.** En los conciertos orquestales con público sentado, los acomodadores suelen retener a los rezagados hasta una pausa entre piezas.
 - **Vestimenta, elegante pero informal.** En Abu Dabi se espera una indumentaria recatada en los lugares públicos, y con el aire acondicionado del recinto conviene llevar una prenda ligera de abrigo.
 
-La venta de entradas para los espectáculos del Etihad Arena suele hacerse a través de la página web oficial del recinto. Allí figuran las categorías de entrada, los planos de asientos y las normas de acceso de este concierto. Esta página no recoge los precios; las cifras vigentes aparecen en la ficha oficial. La reventa fuera de los canales oficiales es donde los aficionados se llevan más disgustos.
+La venta de entradas para los espectáculos del Etihad Arena suele hacerse a través de la página web oficial del recinto. Allí figuran las categorías de entrada, los planos de asientos y las normas de acceso de este concierto. Los precios vigentes figuran en la ficha oficial del concierto. La reventa fuera de los canales oficiales es donde los aficionados se llevan más disgustos.
 
 Las normas sobre bolsos en los grandes recintos de los Emiratos suelen ser estrictas. Lo más práctico es llevar solo un bolso pequeño, porque una mochila llena o un equipo fotográfico retrasan el paso por el control de seguridad.
 

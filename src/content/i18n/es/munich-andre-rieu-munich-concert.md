@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-andre-rieu-munich-concert
-srcHash: 'f898ffa90df5'
+srcHash: '27cb9c8cb1b4'
 title: 'Concierto de André Rieu en Múnich: fecha, entradas y recinto'
 description: El concierto de André Rieu en Múnich tiene fecha el viernes 15 de enero de 2027 en el Olympiahalle München, situado en el Olympiapark, al norte del centro de la ciudad.
 quickAnswer: El concierto de André Rieu en Múnich tiene fecha el viernes 15 de enero de 2027 en el Olympiahalle München, situado en el Olympiapark, al norte del centro de la ciudad. En press.andrerieu.com, el organizador publica las fechas de la gira y los enlaces de venta de entradas. Desde la estación de metro (U-Bahn) Olympiazentrum, en la línea U3, hasta el pabellón hay un breve paseo.
@@ -28,7 +28,7 @@ El concierto de Múnich forma parte de la gira invernal de Rieu por Alemania. En
 
 El concierto de Múnich es el viernes 15 de enero de 2027. El escenario es el Olympiahalle München, el pabellón cubierto del Olympiapark, en el norte de la ciudad.
 
-En press.andrerieu.com, el organizador publica las fechas de la gira y los enlaces de venta de entradas. Las horas de inicio y los planos de asientos no figuran en esta guía, sino junto a la oferta de entradas. En la misma web aparecen también los precios de cada categoría de asiento.
+En press.andrerieu.com, el organizador publica las fechas de la gira y los enlaces de venta de entradas. Junto a la oferta de entradas figuran las horas de inicio, los planos de asientos y los precios de cada categoría de asiento.
 
 A la hora de elegir sitio, los compradores suelen fijarse en lo siguiente:
 

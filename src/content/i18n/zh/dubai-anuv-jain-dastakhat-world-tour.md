@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: dubai-anuv-jain-dastakhat-world-tour
-srcHash: '9a45c79c83da'
+srcHash: 'c2748cda8b3c'
 title: Anuv Jain“Dastakhat”世界巡演迪拜站：日期、门票与场馆
 description: Anuv Jain“Dastakhat”世界巡演迪拜站的演出日期为2026年11月20日，地点是迪拜世博城的迪拜千禧圆形剧场。
 quickAnswer: Anuv Jain“Dastakhat”世界巡演迪拜站的日程为2026年11月20日，地点在迪拜世博城（Expo City Dubai）内的迪拜千禧圆形剧场（Dubai Millennium Amphitheatre）。场馆为露天设计，迪拜地铁红线的世博2020站（Expo 2020）直达园区。票档和票价均由巡演票务方制定，本页没有列出。
@@ -13,7 +13,7 @@ faq:
   - q: 场馆是室内还是室外？
     a: 是室外场馆。这座圆形剧场为露天阶梯式座位。迪拜11月的夜晚通常比较温和，不少人会带一件薄外套，以备夜深时穿。
   - q: 票价在哪里公布？
-    a: 座位分区和票价都由巡演票务方掌握，本指南不提供任何具体数字。
+    a: 座位分区和票价都由巡演票务方掌握。
   - q: 迪拜世博城还有什么可看的？
     a: 园区里有带投影穹顶的瓦斯尔广场（Al Wasl Plaza）、名为Surreal的水景装置，以及空中花园（Garden in the Sky）观景塔。主步道两旁也开着不少咖啡馆和餐厅。
 ---
@@ -24,7 +24,7 @@ faq:
 
 “Dastakhat”在印地语和乌尔都语里是“签名”的意思。用这个词给他的巡演命名再贴切不过：Anuv Jain这个名字，几乎已经成了某一类歌的代名词——安静、像手写的一样，一把吉他撑起整首歌。来看演出的观众，大多早已把每句歌词烂熟于心。
 
-座位分区和票价由巡演票务方掌握。没有把握的数字，本指南一概不登。
+座位分区和票价由巡演票务方掌握。
 
 ## 《Baarishein》背后的声音
 

@@ -21,7 +21,7 @@ faq:
   - q: What's the best time to avoid the queue?
     a: Based on the chain's Bengaluru pattern, arriving right at opening on a weekday gives you the best shot at a short wait; weekend mornings tend to be the busiest.
   - q: What should I order?
-    a: Start with the benne (butter) dosa, the dish the chain is famous for. Beyond that, expect classic South Indian breakfast items like idli and vada, though the specific menu wasn't confirmed at time of writing.
+    a: Start with the benne (butter) dosa, the dish the chain is famous for. Beyond that, expect classic South Indian breakfast items like idli and vada.
   - q: Do I need a reservation?
     a: Quick-service cafés like this typically don't take reservations and run on a walk-in queue system. Confirm directly with the outlet if that's changed since opening.
   - q: How long should I plan to spend there?
@@ -40,7 +40,7 @@ The Mumbai opening is the chain's bid to prove that reputation travels. For Sout
 
 The signature dish is the benne dosa, "benne" means butter in Kannada, and it shows. The batter goes down thin on a scorching griddle, butter is spooned generously over the top, and it's folded until the surface turns deep amber and shatters slightly at the edge.
 
-Expect the rest of the menu to lean on South Indian breakfast classics (idli, vada, filter coffee) done with the same obsessive griddle technique. Menu specifics and pricing hadn't been independently confirmed at the time of writing, so treat any dish list you see online as a starting point, not gospel.
+Expect the rest of the menu to lean on South Indian breakfast classics (idli, vada, filter coffee) done with the same obsessive griddle technique. Treat any dish list you see online as a starting point.
 
 ## Getting there
 

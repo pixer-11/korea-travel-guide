@@ -65,7 +65,7 @@ faq:
   - q: Can I just walk in without a booking?
     a: It's risky given the demand, but arriving right at opening on a weekday, or trying for a bar/counter seat, gives you the best chance if you don't have a reservation.
   - q: What should I order or expect to pay?
-    a: Specific menu items and prices haven't been confirmed for this location yet, so check the restaurant's official channels close to your visit rather than relying on outdated or unofficial listings.
+    a: Check the restaurant's official channels for the current menu and prices close to your visit rather than relying on outdated or unofficial listings.
 aiGenerated: true
 draft: false
 updatedDate: '2026-11-27'
@@ -89,7 +89,7 @@ If you're staying anywhere near the city center, a taxi or rideshare will likely
 
 Don't go in expecting a hushed, candlelit trattoria. Big Mamma restaurants are designed to feel like a party, think bold, maximalist decor, close-set tables, and noise levels that make it a better fit for a group celebration than a quiet first date. The open kitchen is part of the show, so ask for a seat near it if you want to watch plates go out.
 
-Because the group hasn't published detailed specifics for this Barcelona location beyond its concept and instant popularity, avoid assuming menu items, prices, or exact hours, those details are exactly the kind that change fast at a newly opened restaurant riding this much demand. Check the restaurant's official website or verified social accounts the same week you plan to dine, and reconfirm your reservation the day before.
+Avoid making assumptions about the menu, prices or opening hours. All three can change quickly at a newly opened restaurant in such high demand. Check the restaurant's official website or verified social accounts the same week you plan to dine, and reconfirm your reservation the day before.
 
 ## Reservations and timing
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-broken-mouth
-srcHash: 'd27d7d2d209f'
+srcHash: '409fdeeae7a9'
 title: 'Broken Mouth: guía de viaje de Los Ángeles'
 description: Broken Mouth es el food hall de moda en Los Ángeles que irrumpió en el puesto n.º 7 de la lista Top 100 Restaurantes de Yelp de 2026, reuniendo bajo un mismo techo a varios puestos independientes.
 quickAnswer: Broken Mouth es el food hall de moda en Los Ángeles que irrumpió en el puesto n.º 7 de la lista Top 100 Restaurantes de Yelp de 2026, reuniendo bajo un mismo techo a varios puestos independientes. Conviene ir un día entre semana justo después de la apertura o a media tarde para evitar lo peor de las aglomeraciones, y confirmar antes de acercarse el horario vigente y la política de reservas, ya que un lugar que crece tan rápido puede cambiar detalles de un día para otro.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
     a: Lo ideal es llegar justo a la apertura entre semana o aprovechar la franja de media tarde, entre el almuerzo y la cena. Las noches de fin de semana son cuando un local recién posicionado en el ranking atrae a más gente.
   - q: ¿Cuánto cuesta comer en Broken Mouth?
-    a: Los precios varían según el puesto y no se han podido confirmar de forma independiente en esta guía; es mejor revisar los menús vigentes directamente en el local o en sus canales oficiales en lugar de fiarse de estimaciones de terceros.
+    a: Los precios varían según el puesto. Es mejor revisar los menús vigentes directamente en el local o en sus canales oficiales en lugar de fiarse de estimaciones de terceros.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Conviene calcular al menos una hora para recorrer varios puestos, hacer fila y encontrar sitio para sentarse. Si se quiere probar comida de más de dos vendedores, hará falta más tiempo.
   - q: ¿Se puede llegar a Broken Mouth fácilmente sin coche?

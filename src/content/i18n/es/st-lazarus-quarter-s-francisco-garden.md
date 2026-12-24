@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: st-lazarus-quarter-s-francisco-garden
-srcHash: '95580503ef93'
+srcHash: '8921127cffc7'
 title: 'Jardín de San Francisco: guía de viaje por el barrio de San Lázaro (4.2★)'
 description: En la Estrada Nova, dentro del barrio de San Lázaro de Macao, se encuentra el Jardín de San Francisco, un pequeño jardín público que suele considerarse el más antiguo de la ciudad y cuyos orígenes se remontan al siglo XVI. Con una valoración de 4.2★ (218 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En la Estrada Nova, dentro del barrio de San Lázaro de Macao, se encuentra el Jardín de San Francisco (Jardim de S. Francisco), un pequeño jardín público. Suele considerarse el más antiguo de la ciudad, y sus orígenes se remontan al siglo XVI. Según la información actual, abre las 24 horas y la entrada es gratuita. Cuenta con una pequeña biblioteca, un bar y un parque infantil. Calcule entre 30 y 60 minutos para hacer allí una pausa tranquila entre las visitas del casco antiguo.
@@ -44,7 +44,7 @@ Consejos prácticos:
 
 Ante todo, se trata de un espacio de barrio, de modo que las normas de cortesía son sencillas. Comparta los bancos y hable en voz baja cerca de la biblioteca. El parque infantil es para los niños: no lo utilice como fondo para sus fotos mientras haya pequeños jugando. Hay papeleras a su disposición, y en Macao las normas contra el vertido de basura se aplican con rigor.
 
-Según Google, actualmente el jardín abre las 24 horas. Entienda que ese horario corresponde al acceso al recinto y no a sus servicios. La biblioteca y el bar tienen sus propios horarios, más reducidos, que no se publican aquí; compruébelos el mismo día antes de organizar su visita en torno a ellos. Tenga en cuenta, además, que en Macao el horario de los parques puede cambiar por tareas de mantenimiento o en días festivos.
+Según Google, actualmente el jardín abre las 24 horas. Entienda que ese horario corresponde al acceso al recinto y no a sus servicios. La biblioteca y el bar tienen sus propios horarios, más reducidos. Compruébelos el mismo día antes de organizar su visita en torno a ellos. Tenga en cuenta, además, que en Macao el horario de los parques puede cambiar por tareas de mantenimiento o en días festivos.
 
 En cuanto a los pagos, lo más probable es que el bar acepte patacas de Macao o dólares de Hong Kong, ya que ambas monedas circulan a la par. Muchos pequeños comercios de Macao admiten también pagos con el móvil, como MPay. Aun así, lleve algo de efectivo para las compras pequeñas. Los precios están expuestos en el mostrador y no se espera propina.
 

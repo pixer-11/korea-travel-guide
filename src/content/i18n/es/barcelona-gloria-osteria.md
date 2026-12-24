@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-gloria-osteria
-srcHash: '6edadc32a6de'
+srcHash: '0fbbf762a193'
 title: Gloria Osteria en Barcelona
 description: Gloria Osteria es el debut en Barcelona de Big Mamma, el grupo de restaurantes franco-italiano conocido por convertir la osteria clásica en un evento vanguardista y lleno de energía.
 quickAnswer: Gloria Osteria es el debut en Barcelona de Big Mamma, el grupo de restaurantes franco-italiano conocido por convertir la osteria clásica en un evento vanguardista y lleno de energía. Abrió con tanta demanda que se llenó por completo en su primera semana, así que conviene reservar online con bastante antelación o intentar entrar sin reserva justo a la hora de apertura por si hay alguna cancelación. Hay que esperar un comedor animado y muy fotogénico, centrado en la comida reconfortante italiana, más que el ambiente tranquilo y clásico de una trattoria de toda la vida.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Puedo entrar directamente sin reserva?
     a: Es arriesgado dada la demanda, pero llegar justo a la hora de apertura entre semana, o intentar conseguir un sitio en la barra o el mostrador, te da las mejores opciones si no tienes reserva.
   - q: ¿Qué debería pedir o cuánto debería esperar pagar?
-    a: Los platos concretos y los precios de este local aún no se han confirmado, así que conviene consultar los canales oficiales del restaurante cerca de la fecha de tu visita en lugar de fiarte de listados desactualizados o no oficiales.
+    a: Consulta la carta y los precios de este local en los canales oficiales del restaurante cerca de la fecha de tu visita en lugar de fiarte de listados desactualizados o no oficiales.
 ---
 
 ## Por qué Gloria Osteria es noticia ahora
@@ -36,7 +36,7 @@ Si te alojas cerca del centro de la ciudad, un taxi o un vehículo de plataforma
 
 No vayas esperando una trattoria silenciosa e iluminada con velas. Los restaurantes de Big Mamma están pensados para sentirse como una fiesta — piensa en una decoración maximalista y atrevida, mesas muy juntas y un nivel de ruido que encaja mejor con una celebración en grupo que con una cita tranquila. La cocina abierta forma parte del espectáculo, así que pide una mesa cerca de ella si quieres ver salir los platos.
 
-Como el grupo no ha publicado detalles concretos sobre este local de Barcelona más allá de su concepto y su popularidad instantánea, evita dar por sentado los platos de la carta, los precios o los horarios exactos. Son precisamente el tipo de datos que cambian rápido en un restaurante recién abierto con tanta demanda. Consulta la web oficial del restaurante o sus cuentas verificadas en redes sociales la misma semana en que planeas ir, y reconfirma tu reserva el día antes.
+Evita dar por sentados los platos de la carta, los precios o los horarios exactos. Son precisamente el tipo de datos que cambian rápido en un restaurante recién abierto con tanta demanda. Consulta la web oficial del restaurante o sus cuentas verificadas en redes sociales la misma semana en que planeas ir, y reconfirma tu reserva el día antes.
 
 ## Reservas y cuándo ir
 

@@ -56,7 +56,7 @@ The show is part of Westlife's 25th-anniversary world tour, and the promoter is 
 
 Westlife have been a fixture in Indonesia for a long time. The Irish group formed in Sligo in the late 1990s, and their first single, "Swear It Again", came out in 1999. That release is the starting point for the 25th-anniversary celebrations.
 
-Their catalogue is built for crowds that know every word. Expect fans to come with these songs in their heads, though the band hasn't published a setlist:
+Their catalogue is built for crowds that know every word. Fans are likely to arrive with these songs in their heads:
 
 - "Flying Without Wings"
 - "My Love"

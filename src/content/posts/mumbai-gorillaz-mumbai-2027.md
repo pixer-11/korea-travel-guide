@@ -58,7 +58,7 @@ That pairing of live music and animation is the reason the shows feel more like 
 
 Mumbai gets a single show. Gorillaz plays Jio World Garden, BKC, on Wednesday, January 27, 2027, as one stop on the band's first-ever tour of India.
 
-The tour also visits Bengaluru and Guwahati. For many fans in western India, this date is the closest the band has ever played. Gorillaz lists its tour dates on gorillaz.com, and the show's ticketing page carries the prices and seating categories. No figures appear here because prices belong to the seller.
+The tour also visits Bengaluru and Guwahati. For many fans in western India, this date is the closest the band has ever played. Gorillaz lists its tour dates on gorillaz.com, and the show's ticketing page carries the prices and seating categories. The ticket seller sets the prices.
 
 The setlist is the band's business, and it changes from tour to tour. Earlier tours have mixed the big singles with whatever the current record is. Those singles include "Clint Eastwood", "Feel Good Inc.", "DARE" and "On Melancholy Hill".
 

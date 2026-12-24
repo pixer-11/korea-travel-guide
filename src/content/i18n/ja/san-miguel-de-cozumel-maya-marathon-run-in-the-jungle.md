@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: san-miguel-de-cozumel-maya-marathon-run-in-the-jungle
-srcHash: '7a4db9b21fe0'
+srcHash: 'ae591ad88879'
 title: マヤ・マラソン「Run in the Jungle」の日程・チケット・会場ガイド（サン・ミゲル・デ・コスメル）
 description: マヤ・マラソン「Run in the Jungle」は、メキシコのサン・ミゲル・デ・コスメルを拠点とする数日間のランニング旅行です。会期は2026年12月11日〜15日、レース当日は12月13日（日）です。
 quickAnswer: マヤ・マラソン「Run in the Jungle」（Maya Marathon - Run in the Jungle）は、メキシコのサン・ミゲル・デ・コスメル（San Miguel de Cozumel）に滞在しながら走る数日間のランニング旅行です。会期は2026年12月11日〜15日、レース当日は12月13日（日）です。種目はフルマラソン、ハーフマラソン、10kmの3つから選べます。パッケージの詳細とエントリー方法は、主催者のWild Marathonがwildmarathon.com/mayamarathon/で公開しています。
@@ -28,7 +28,7 @@ faq:
 - ハーフマラソン
 - 10km
 
-レース前の数日はカリブ海の暑さに体を慣らす期間に、レース後の数日は疲れを癒やす期間に充てられます。旅程、エントリー方法、パッケージに含まれる内容は、主催者のWild Marathonがwildmarathon.com/mayamarathon/で公開しています。料金を決めているのはこのサイトだけなので、ここでは料金を掲載していません。
+レース前の数日はカリブ海の暑さに体を慣らす期間に、レース後の数日は疲れを癒やす期間に充てられます。旅程、エントリー方法、パッケージに含まれる内容は、主催者のWild Marathonがwildmarathon.com/mayamarathon/で公開しています。料金は主催者の公式サイトでのみ決まります。
 
 ## 拠点は島の小さな町
 

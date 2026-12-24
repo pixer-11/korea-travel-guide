@@ -70,7 +70,7 @@ Repetto left in the mid-1990s. Pezzali kept the 883 name into the early 2000s an
 - "La regola dell'amico"
 - "Tieni il tempo"
 
-No setlist is given here, so treat that as the songbook, not a running order. What is reliably true is the crowd. It spans parents who bought the cassettes and teenagers who found the songs later, and the choruses usually come back from the stands louder than from the stage.
+The songs above are a selection from his repertoire and do not indicate the running order. What is reliably true is the crowd. It spans parents who bought the cassettes and teenagers who found the songs later, and the choruses usually come back from the stands louder than from the stage.
 
 ## Getting to Santa Giulia
 
@@ -110,4 +110,4 @@ Out-of-town fans usually stay either near Centrale or around Porta Romana. Both 
 
 ## Where the details live
 
-The organiser publishes the date, door times and ticket links on its official site. Max Pezzali's own channels carry his tour dates. Unipol Dome's site covers venue rules, accessibility and bag policy. This guide does not list prices or set times: those belong to the organiser and the arena.
+The organiser publishes the date, door times and ticket links on its official site. Max Pezzali's own channels carry his tour dates. Unipol Dome's site covers venue rules, accessibility and bag policy. The organiser and the arena are the sources for ticket prices and set times.

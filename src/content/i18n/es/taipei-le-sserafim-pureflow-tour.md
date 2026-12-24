@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-le-sserafim-pureflow-tour
-srcHash: '46096fe328e7'
+srcHash: '65b6d0f00000'
 title: 'Gira Pureflow de LE SSERAFIM en Taipéi: fechas, entradas y recinto'
 description: 'La gira Pureflow de LE SSERAFIM llega al Taipei Arena, en el distrito de Songshan de Taipéi, el 14 y el 15 de noviembre de 2026, con dos conciertos en noches consecutivas: un sábado y un domingo.'
 quickAnswer: 'La gira Pureflow de LE SSERAFIM llega al Taipei Arena, en el distrito de Songshan de Taipéi, el 14 y el 15 de noviembre de 2026, con dos conciertos en noches consecutivas: un sábado y un domingo. Las entradas y los planos de asientos no dependen de la taquilla del recinto, sino de la página de venta del promotor. Lo más cómodo para llegar es el metro (MRT): basta con bajarse en la estación Taipei Arena, en la línea verde Songshan–Xindian.'
@@ -34,7 +34,7 @@ El edificio alberga además una pista de hielo, Taipei Arena Ice Land, así que 
 
 ## Entradas, asientos y dónde consultar los detalles
 
-En los conciertos del Taipei Arena, las entradas no las gestiona el propio recinto, sino el promotor y su plataforma de venta asociada. En la página de venta se publican, para cada noche, el plano de asientos, las categorías de precio y las normas de acceso, incluidos los requisitos de identificación y los objetos permitidos en el interior. Esta guía no recoge precios.
+En los conciertos del Taipei Arena, las entradas no las gestiona el propio recinto, sino el promotor y su plataforma de venta asociada. En la página de venta se publican, para cada noche, el plano de asientos, las categorías de precio y las normas de acceso, incluidos los requisitos de identificación y los objetos permitidos en el interior.
 
 Algunas indicaciones prácticas válidas para los conciertos de este recinto:
 

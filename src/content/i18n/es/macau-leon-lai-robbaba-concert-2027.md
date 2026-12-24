@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-leon-lai-robbaba-concert-2027
-srcHash: 'f159ae2c5e82'
+srcHash: '91d28f20940b'
 title: 'Concierto ROBBABA de Leon Lai 2027: fechas, entradas y recinto (Macao)'
 description: El sábado 23 y el domingo 24 de enero de 2027, el concierto ROBBABA de Leon Lai sube al escenario del Galaxy Arena, en el complejo Galaxy Macau de Cotai (Macao).
 quickAnswer: El sábado 23 y el domingo 24 de enero de 2027, el concierto ROBBABA de Leon Lai sube al escenario del Galaxy Arena, en el complejo Galaxy Macau de Cotai (Macao). La organización corre a cargo de Galaxy Macau, que publica las entradas, los detalles del espectáculo y la distribución de los asientos en su página de venta de galaxymacau.com. Se trata de una producción escénica de temática pirata planteada como una «búsqueda musical del tesoro». En el calendario del cantopop de ese enero, ninguna otra cita se parece tanto a una escapada de fin de semana.
@@ -28,7 +28,7 @@ Para un cantante al que el público asocia con baladas lentas y una presencia se
 
 Hay dos funciones: el **sábado 23 de enero** y el **domingo 24 de enero de 2027**. Ambas son en el **Galaxy Arena**, el pabellón cubierto que alberga el complejo Galaxy Macau, en el Cotai Strip.
 
-Galaxy Macau ejerce a la vez de organizador y de taquilla. Su página de venta, galaxymacau.com/ticketing/event-list/, recoge el evento y enlaza con las entradas. Allí aparecen también los planos de asientos y los horarios, por lo que esos datos no se repiten aquí.
+Galaxy Macau ejerce a la vez de organizador y de taquilla. Su página de venta, galaxymacau.com/ticketing/event-list/, recoge el evento y enlaza con las entradas. Allí aparecen también los planos de asientos y los horarios.
 
 Que las fechas caigan en fin de semana viene bien al público. Los aficionados de Hong Kong, de Guangdong y de lugares más lejanos suelen convertir el concierto en una escapada breve, con una o dos noches de estancia en Cotai.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: rome-raffaella-carra-official-hologram-concert
-srcHash: 'ef56c2ac88ef'
+srcHash: '702afc9230e8'
 title: 拉法埃拉·卡拉官方全息演唱会：日期、门票与场馆（罗马）
 description: 拉法埃拉·卡拉官方全息演唱会的举办地是罗马EUR区的Atlantico，日期为2026年12月28日。门票只针对这一场发售。
 quickAnswer: 拉法埃拉·卡拉官方全息演唱会的举办地是罗马EUR区的Atlantico，日期为2026年12月28日。门票只针对这一场发售。卡拉出生于博洛尼亚，是歌手，也是电视明星，2021年辞世。这场演出用全息影像向她致敬，所以现场既像一场舞会，也像一场追思会。
@@ -35,8 +35,6 @@ faq:
 - 《*Pedro*》
 
 她不仅在意大利红极一时，在西班牙和拉丁美洲同样是超级巨星。她也是LGBTQ+群体心中由来已久的偶像。想向她致敬，只需一头金色波波头，再加一身亮片。现场观众的年龄层很广，既有当年看《*Canzonissima*》长大的爷爷奶奶，也有通过《*Ballo ballo*》和舞曲混音认识她的年轻歌迷。
-
-本文不列举具体曲目顺序和暖场嘉宾。
 
 ## 怎么去Atlantico
 

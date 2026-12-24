@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-two-door-cinema-club-15th-anniversary-tour
-srcHash: '31ac64b99a98'
+srcHash: '88345656696b'
 title: 'Gira del 15.º aniversario de Two Door Cinema Club en Singapur: fechas, entradas y recinto'
 description: La gira del 15.º aniversario de Two Door Cinema Club pasa por Singapur el 4 de diciembre de 2026. El concierto es en Fort Canning Green, la gran explanada de césped del parque Fort Canning.
 quickAnswer: La gira del 15.º aniversario de Two Door Cinema Club pasa por Singapur el 4 de diciembre de 2026. El escenario es Fort Canning Green, la explanada de césped al aire libre del parque Fort Canning (Fort Canning Park). Las estaciones de MRT más cercanas son Dhoby Ghaut, Fort Canning y Clarke Quay. Los enlaces de venta de entradas figuran en la ficha del promotor y en el calendario de la gira que publica la web oficial del grupo.
@@ -26,7 +26,7 @@ El grupo nació en Bangor, en el condado de Down. Su música es luminosa y rápi
 
 ## Las canciones que el público espera
 
-Las giras de aniversario suelen apoyarse en los discos que dieron a conocer a la banda. Como nadie ha publicado el repertorio de este concierto, esta guía no se aventura a adivinarlo. Estos son los temas que los seguidores suelen esperar:
+Las giras de aniversario suelen apoyarse en los discos que dieron a conocer a la banda. Estos son los temas que los seguidores suelen esperar:
 
 - "What You Know"
 - "Undercover Martyn"
@@ -65,6 +65,6 @@ En el otro extremo del parque, Dhoby Ghaut desemboca directamente en Orchard Roa
 
 ## Entradas y dónde encontrar la información
 
-Los enlaces de venta de entradas para esta fecha en Singapur figuran en la ficha del promotor del concierto. Por su parte, la web oficial del grupo recoge el calendario completo de la gira del 15.º aniversario. Esta guía no indica precios ni horarios. Las categorías de entrada y la hora de apertura de puertas las fija el promotor y aparecen impresas en la propia entrada.
+Los enlaces de venta de entradas para esta fecha en Singapur figuran en la ficha del promotor del concierto. Por su parte, la web oficial del grupo recoge el calendario completo de la gira del 15.º aniversario. Las categorías de entrada y la hora de apertura de puertas las fija el promotor y aparecen impresas en la propia entrada.
 
 La mayoría de los seguidores que llegan en avión desde otros puntos de la región se alojan cerca de Clarke Quay, City Hall u Orchard. Todas estas zonas quedan a un corto trayecto en MRT o a un paseo de la explanada, algo que se agradece en una noche que termina con miles de personas saliendo a la vez.

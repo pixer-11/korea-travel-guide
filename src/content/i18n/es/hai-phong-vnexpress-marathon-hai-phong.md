@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hai-phong-vnexpress-marathon-hai-phong
-srcHash: 'de780bf12452'
+srcHash: '27b9d20c7eaf'
 title: 'VnExpress Marathon Hai Phong: fechas, inscripciones y sede (Hai Phong)'
 description: 'La fecha de la VnExpress Marathon Hai Phong en su edición de 2026 es el 27 de diciembre. La carrera recorre Hai Phong, ciudad portuaria del norte de Vietnam, y ofrece cuatro distancias: maratón, media maratón, 10 km y 5 km.'
 quickAnswer: 'La fecha de la VnExpress Marathon Hai Phong en su edición de 2026 es el 27 de diciembre. La prueba recorre Hai Phong, ciudad portuaria del norte de Vietnam, y ofrece cuatro distancias: maratón, media maratón, 10 km y 5 km. En la web oficial de VnExpress Marathon, a cargo del organizador, figuran las inscripciones, el lugar de salida y meta y el mapa del recorrido. La mayoría de los corredores de fuera llegan desde Hanói por autopista o en tren, o bien en avión hasta el Aeropuerto Internacional de Cat Bi.'
@@ -37,7 +37,7 @@ En las carreras en ruta vietnamitas, las distancias largas suelen salir a oscura
 
 ## Dónde consultar sede, recorrido e inscripciones
 
-En su web oficial de VnExpress Marathon, el organizador publica las fechas, el lugar de salida y meta, el mapa del recorrido y los enlaces de inscripción. Aquí las «entradas» son en realidad inscripciones: uno se apunta a una distancia, no compra un asiento. Los precios y los posibles cupos por categoría aparecen en esa misma página de inscripción; esta guía no da cifras.
+En su web oficial de VnExpress Marathon, el organizador publica las fechas, el lugar de salida y meta, el mapa del recorrido y los enlaces de inscripción. Aquí las «entradas» son en realidad inscripciones: uno se apunta a una distancia, no compra un asiento. Los precios y los posibles cupos por categoría aparecen en esa misma página de inscripción.
 
 El público no necesita entrada. El circuito discurre por calles abiertas y cualquiera puede situarse a lo largo de él. La mayoría de los acompañantes se concentra cerca de la meta, donde los corredores llegan agrupados y se hacen las fotos de llegada.
 

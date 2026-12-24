@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cancun-cancun-marathon
-srcHash: 'e4b4f7fbf042'
+srcHash: '8a59cbad7d1c'
 title: 'Maratón de Cancún: fechas, inscripciones y sede (Cancún)'
 description: El Maratón de Cancún es una carrera nocturna por la Zona Hotelera de Cancún, con fecha el sábado 5 de diciembre de 2026 y con pruebas de maratón, medio maratón y distancias más cortas.
 quickAnswer: El Maratón de Cancún es una carrera nocturna que recorre la Zona Hotelera de Cancún. La fecha de la edición de 2026 es el sábado 5 de diciembre de 2026, con pruebas de maratón, medio maratón y distancias más cortas. Asdeporte, la empresa organizadora, publica en la página oficial de la carrera la hora de salida, el recorrido y las inscripciones.
@@ -82,6 +82,6 @@ Después de un maratón, muchos corredores prefieren pasar el día tumbados en l
 
 ## Dónde encontrar la información
 
-Hay una única fuente de referencia: la página oficial de la carrera de Asdeporte, que recoge la hora de salida, el recorrido, las distancias y las inscripciones del Maratón de Cancún. Los precios de los hoteles, las tarifas de taxi y la entrega de la bolsa del corredor dependen de sus respectivos proveedores, y aquí no se indica ninguno de esos datos.
+Hay una única fuente de referencia: la página oficial de la carrera de Asdeporte, que recoge la hora de salida, el recorrido, las distancias y las inscripciones del Maratón de Cancún. Los precios de los hoteles, las tarifas de taxi y la entrega de la bolsa del corredor dependen de sus respectivos proveedores.
 
 Lo que no cambia de un año a otro es el escenario: un bulevar llano e iluminado sobre una franja de arena entre la laguna y el mar, recorrido en una noche de diciembre en la que el calor ya ha dado tregua.

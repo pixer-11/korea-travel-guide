@@ -65,8 +65,8 @@ BTS tour information comes from BigHit Music, the group's label under HYBE. Fan-
 
 The practical details:
 
-- **Prices:** the official ticketing page carries them, so this guide prints no figures.
-- **Times:** the promoter's schedule is the same on all three days. Venue gates and the merchandise area open at 11 am, general doors at 4:30 pm, and the show starts at 7 pm Jakarta time. Set length is not listed.
+- **Prices:** listed on the official ticketing page.
+- **Times:** the promoter's schedule is the same on all three days. Venue gates and the merchandise area open at 11 am, general doors at 4:30 pm, and the show starts at 7 pm Jakarta time.
 - **Resale:** fans often warn each other about fake tickets passed around on social media and in chat groups. Indonesian promoters usually tie tickets to the buyer's name and ID.
 
 ## The venue: Gelora Bung Karno Main Stadium

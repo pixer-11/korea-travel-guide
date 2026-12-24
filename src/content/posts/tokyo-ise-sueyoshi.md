@@ -54,7 +54,7 @@ faq:
   - q: How do I get to Ise Sueyoshi?
     a: It's on the 3rd floor of the Mizuno Building in Nishiazabu, Minato City. The closest stations are Roppongi (Hibiya and Oedo Lines) or Hiroo (Hibiya Line), each about a 10-15 minute walk, but a taxi directly to the address is easiest, especially after dark.
   - q: How much does a meal cost?
-    a: Exact course pricing isn't published consistently and can change seasonally, so confirm current rates when you reserve. Expect a premium, special-occasion price point typical of Tokyo's top-tier kaiseki restaurants.
+    a: Course prices can change with the seasons, so confirm current rates when you reserve. Expect a premium, special-occasion price point typical of Tokyo's top-tier kaiseki restaurants.
   - q: How long does dinner take?
     a: Multi-course kaiseki dinners typically run two to three hours, paced by the kitchen, so build in a relaxed evening rather than squeezing it between other plans.
   - q: What should I wear and is it good for special occasions?

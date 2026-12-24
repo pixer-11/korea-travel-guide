@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-2027-sabre-fencing-world-cup-tashkent
-srcHash: '9241cd13a3ec'
+srcHash: '5b2fe8a00a15'
 title: 'Copa del Mundo de Sable 2027 en Taskent: fechas, entradas y sede (Taskent)'
 description: 'Las fechas de la Copa del Mundo de Sable 2027 en Taskent son del 28 al 31 de enero de 2027: cuatro días de competición internacional de sable en la capital de Uzbekistán.'
 quickAnswer: 'Las fechas de la Copa del Mundo de Sable 2027 en Taskent son del 28 al 31 de enero de 2027: cuatro días en los que tiradores de sable de todo el mundo compiten en la capital de Uzbekistán. La Federación Internacional de Esgrima (FIE) publica en su calendario de competiciones la sede, el programa y la información de inscripción de cada etapa de la Copa del Mundo. A finales de enero, en Taskent las temperaturas rondan los cero grados, por lo que la mayoría de los visitantes combinan los asaltos con visitas a lugares cubiertos y desplazamientos en metro.'
@@ -32,7 +32,7 @@ Las Copas del Mundo suelen seguir siempre el mismo ritmo:
 
 ## Fechas, entradas y sede
 
-La FIE publica en su calendario de competiciones la sede, el horario y los datos de inscripción de cada Copa del Mundo, junto con la federación nacional que organiza la etapa. Esta guía no trata la venta de entradas ni indica precios o pabellón.
+La FIE publica en su calendario de competiciones la sede, el horario y los datos de inscripción de cada Copa del Mundo, junto con la federación nacional que organiza la etapa.
 
 En las Copas del Mundo, las jornadas de las primeras rondas suelen tener poco público, y las gradas se llenan sobre todo de entrenadores y compañeros de equipo. Quien busca ambiente suele reservarse para los asaltos por las medallas, cuando una sola pista recibe los focos y toda la atención del pabellón.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puebla-la-casa-del-mendrugo
-srcHash: '3544c3c0d757'
+srcHash: '79567116eea7'
 title: 'La Casa del Mendrugo: dónde comer en Puebla (4.7★)'
 description: En el Centro de Puebla, en Calle 4 Sur 304, La Casa del Mendrugo ofrece cocina poblana y española a precios moderados dentro de un antiguo colegio jesuita que alberga además un museo. Tiene 4.7★ (13,598 reseñas). Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: Instalado en un antiguo colegio jesuita que cuenta con su propio museo, La Casa del Mendrugo es un restaurante de precio medio situado en Calle 4 Sur 304, en el Centro de Puebla, donde se sirve cocina poblana y española. Entre semana hay tranquilidad de 8am a 11pm. El fin de semana conviene llegar entre las 8am y las 11am, porque de 11am a 9pm se llena; tenga en cuenta, además, que el domingo cierra a las 6pm.
@@ -53,6 +53,6 @@ En el centro de Puebla se come sin prisa. El mesero no traerá la cuenta hasta q
 
 - **Propinas:** en los restaurantes mexicanos con servicio a la mesa lo habitual es dejar entre el 10 y el 15 por ciento. Si paga con tarjeta, indique si desea que se la incluyan.
 - **Reservas:** para conseguir mesa el fin de semana en las horas de más afluencia, reserve con antelación o llegue temprano por la mañana.
-- **Precios:** consulte la carta vigente en la mesa. Como los precios cambian, no los publicamos.
+- **Precios:** consulte la carta vigente en la mesa. Los precios pueden variar.
 
 Desde esta dirección, el Zócalo y la Catedral de Puebla quedan a pocas cuadras hacia el oeste. Un corto paseo hacia el norte lleva al Templo de la Compañía, la iglesia de los jesuitas en Calle 4 Sur, y al sur se encuentran los puestos de antigüedades del Callejón de los Sapos. Todo queda a distancia caminable, así que lo ideal es incluir la comida como una parada más dentro de un recorrido a pie por el centro, en lugar de hacer un viaje aparte.

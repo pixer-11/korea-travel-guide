@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: surabaya-alun-alun-surabaya
-srcHash: 'bbe5da11e650'
+srcHash: '8390eaa85852'
 title: 'Alun - Alun: guía de viaje de Surabaya (4.8★)'
 description: 'Alun - Alun Surabaya es la plaza pública de la ciudad. Se encuentra en Jl. Gubernur Suryo, en Embong Kaliasin (Genteng), en pleno centro de Surabaya, junto al edificio colonial Balai Pemuda y a pocos pasos de Jalan Tunjungan. 4.8★ (12,582 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Alun - Alun Surabaya es la plaza pública de la ciudad. Se encuentra en Jl. Gubernur Suryo, en Embong Kaliasin (Genteng), en pleno centro de Surabaya, junto al edificio colonial Balai Pemuda y a pocos pasos de Jalan Tunjungan. Como es un lugar muy conocido y concurrido, conviene ir al anochecer, cuando el calor afloja, y combinar la visita con Tunjungan y Gedung Negara Grahadi. Antes de salir, consulte los horarios y la programación vigentes.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde está exactamente Alun-Alun Surabaya?
     a: En Jl. Gubernur Suryo, en Embong Kaliasin (distrito de Genteng), en el centro de Surabaya, al lado del edificio colonial Balai Pemuda. En Gojek o Grab basta con buscar «Alun-Alun Surabaya» o «Balai Pemuda».
   - q: ¿Cuál es el mejor momento para ir?
-    a: Al final de la tarde y por la noche. A esas horas el calor da tregua y la plaza se llena de familias que salen a pasear. No hay horarios fiables publicados para la planta interior, así que conviene consultar los canales del ayuntamiento antes de ir.
+    a: Al final de la tarde y por la noche. A esas horas el calor da tregua y la plaza se llena de familias que salen a pasear. Antes de ir, conviene consultar el horario de la planta interior en los canales del ayuntamiento.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: La plaza en sí se recorre en unos 45 minutos o una hora. Si después sigue a pie hasta Jalan Tunjungan y Gedung Negara Grahadi, resérvese la noche entera.
   - q: ¿Es un rincón tranquilo y poco conocido?
@@ -34,7 +34,7 @@ Lo que ocurre aquí depende del calendario. Un día cualquiera se viene a pasear
 
 En Surabaya hace calor y hay mucha humedad durante casi todo el año. Al mediodía, el pavimento al descubierto resulta agotador. Por eso la mayoría de la gente viene al final de la tarde o por la noche, cuando el sol ya está bajo y se encienden las luces en torno a Balai Pemuda. Es también entonces cuando la plaza más se parece a un alun-alun tradicional, repleta de familias y grupos de amigos que salen a pasear.
 
-No hay horarios de apertura fiables publicados, y es posible que el acceso a la planta interior no coincida con el de la explanada. Infórmese antes de ir, sobre todo en días festivos. Para la plaza en sí, calcule entre 45 minutos y una hora. Si piensa recorrer también las calles cercanas, resérvese la noche.
+Es posible que el horario de acceso a la planta interior no coincida con el de la explanada. Infórmese antes de ir, sobre todo en días festivos. Para la plaza en sí, calcule entre 45 minutos y una hora. Si piensa recorrer también las calles cercanas, resérvese la noche.
 
 ## Cómo llegar por Genteng
 

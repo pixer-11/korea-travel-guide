@@ -36,7 +36,7 @@ faq:
   - q: How do I get to Galaxy Arena from Hong Kong?
     a: Most visitors take a ferry to the Taipa Ferry Terminal, which is closest to Cotai, or a shuttle bus across the Hong Kong–Zhuhai–Macau Bridge. From either one, the last leg is a resort shuttle, taxi or the Taipa line of the Macau light rail.
   - q: Where can I find seat maps and ticket prices?
-    a: Seat maps and price tiers are posted on the ticketing page for the Macau show, and tour dates and links sit on the tour's official channels. No price is given in this guide.
+    a: Seat maps and price tiers are posted on the ticketing page for the Macau show, and tour dates and links sit on the tour's official channels.
   - q: What do fans usually bring to an OMEGA X concert?
     a: Most carry the official lightstick, which arena systems often sync for colour effects. Many also bring a printed fanchant guide and a small bag that passes security quickly. Camera and recording rules are set per show and announced at the venue.
   - q: What else is near Galaxy Arena?
@@ -73,7 +73,7 @@ The big Cotai resorts have long run free shuttle buses from the ferry terminals 
 
 ## Seats, tickets and the tour page
 
-Tour dates and ticket links live on the tour's official channels. Seat maps and price tiers are posted on the ticketing page for the Macau show. No price appears here.
+Tour dates and ticket links live on the tour's official channels. Seat maps and price tiers are posted on the ticketing page for the Macau show.
 
 Arena K-pop shows usually split the floor into standing or seated blocks close to the stage, with tiered seating rising behind them. Fans who care most about sightlines tend to compare the seat map against the stage layout before choosing a section. Extended stages and catwalks can make some side seats better than they first look.
 

@@ -17,7 +17,7 @@ faq:
   - q: Can you buy the ceramics at Mozmoji?
     a: Yes. The caf√© doubles as a ceramics shop, and the handcrafted pieces on display are for sale.
   - q: Do I need to book, and what are the opening hours?
-    a: This guide doesn't list hours or a booking policy. Check Mozmoji's own social media or listing for current hours and seating rules before you go, especially at weekends.
+    a: Check Mozmoji's own social media or listing for current hours and seating rules before you go, especially at weekends.
   - q: What else is nearby?
     a: Sri Mariamman Temple, Jamae Mosque and Buddha Tooth Relic Temple are all on or near South Bridge Road. Maxwell Food Centre is also a short walk away, at the southern end.
 aiGenerated: true
@@ -54,7 +54,7 @@ Look up the exact street number before you set off. The road is long, and a caf√
 
 ## What to order and what to look at
 
-People come for the pour-over coffee and the desserts. This guide doesn't list the menu, so check what's on the counter when you arrive. Seasonal items and drinks may change.
+People come for the pour-over coffee and the desserts. Check what's on the counter when you arrive. Seasonal items and drinks may change.
 
 Plan for about an hour. That's enough time for a drink, a dessert and a slow look at the ceramics on both floors. If you want to buy a piece, give it extra time. Handmade work varies from piece to piece, so pick each one up and check the glaze and the base.
 

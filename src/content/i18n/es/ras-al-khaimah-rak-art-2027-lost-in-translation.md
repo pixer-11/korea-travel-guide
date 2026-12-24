@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ras-al-khaimah-rak-art-2027-lost-in-translation
-srcHash: 'cc4d4f75efe6'
+srcHash: 'c0f3b693e8dd'
 title: 'RAK Art 2027: Lost in Translation: fechas, entradas y sede (Ras al Jaima)'
 description: 'RAK Art 2027: Lost in Translation es el festival de arte invernal de Ras al Jaima. Las fechas de esta edición son del 22 de enero al 14 de febrero de 2027, en la aldea patrimonial de Al Jazeera Al Hamra, un antiguo pueblo perlero de piedra coralina abandonado, situado justo al sur de la ciudad.'
 quickAnswer: 'RAK Art 2027: Lost in Translation es el festival de arte invernal de Ras al Jaima (Ras Al Khaimah). Las fechas de la edición de 2027 son del 22 de enero al 14 de febrero de 2027, y su sede es la aldea patrimonial de Al Jazeera Al Hamra (Al Jazeera Al Hamra Heritage Village), un antiguo pueblo perlero de piedra coralina abandonado, situado justo al sur de la ciudad. El programa y la información sobre entradas, si la hay, figuran en la web y las redes sociales del propio festival. La mayoría de los visitantes le dedica entre dos y tres horas, normalmente a última hora de la tarde, cuando la luz se suaviza sobre los viejos muros.'
@@ -28,7 +28,7 @@ El tema de la edición de 2027 es «Lost in Translation», y su patrocinador pri
 
 El calendario abarca del 22 de enero al 14 de febrero de 2027. El programa, los horarios de apertura y la información sobre entradas, si la hay, figuran en la web y las redes sociales del propio festival.
 
-Esta guía no menciona artistas, espectáculos ni precios concretos, ya que ninguno de esos datos puede darse con certeza. Lo que sí es seguro:
+Lo que sí es seguro:
 
 - **Nombre:** RAK Art 2027: Lost in Translation
 - **Patrocinador principal:** RAKBANK

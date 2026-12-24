@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-westlife-25-the-anniversary-world-tour-jakarta
-srcHash: '0173c7014ea0'
+srcHash: '010da9a9ace6'
 title: 'Westlife 25: The Anniversary World Tour en Yakarta: fechas, entradas y recinto (Yakarta)'
 description: 'La parada en Yakarta de Westlife 25: The Anniversary World Tour es el 23 de enero de 2027 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Sound Rhythm, la promotora, publica las entradas y los detalles del espectáculo en westlifestadiumshowjkt.com.'
 quickAnswer: 'La parada en Yakarta de Westlife 25: The Anniversary World Tour es el 23 de enero de 2027 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Sound Rhythm, la promotora, publica las entradas y los detalles del espectáculo en westlifestadiumshowjkt.com. Como en noche de estadio el tráfico en coche hacia Senayan avanza con muchísima lentitud, el público suele llegar en MRT o en TransJakarta por la avenida Jalan Sudirman.'
@@ -28,7 +28,7 @@ El concierto forma parte de la gira mundial con la que Westlife conmemora su 25.
 
 Hace mucho tiempo que Westlife es un nombre de referencia en Indonesia. El grupo irlandés se formó en Sligo a finales de los años noventa, y en 1999 salió su primer sencillo, "Swear It Again". Con ese lanzamiento arranca la cuenta de los 25 años que ahora se celebran.
 
-Su repertorio parece pensado para un público que se sabe todas las letras. Aunque la banda no ha dado a conocer el repertorio, es de esperar que los asistentes acudan con estas canciones en la cabeza:
+Su repertorio parece pensado para un público que se sabe todas las letras. Es de esperar que los asistentes acudan con estas canciones en la cabeza:
 
 - "Flying Without Wings"
 - "My Love"

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: darwin-burnett-house
-srcHash: '4d59b9dd9f52'
+srcHash: '6b03167cc780'
 title: 'Burnett House: guía de viaje de Darwin (4.5★)'
 description: 'En lo alto de Myilly Point, sobre Mindil Beach, en el barrio de Larrakeyah (Darwin), se alza Burnett House: una vivienda de 1938 ya restaurada y la única casa de dos plantas del arquitecto Beni Burnett que sigue en pie. Tiene 4.5★ (100 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.'
 quickAnswer: Burnett House es una vivienda de 1938 ya restaurada que se encuentra en Larrakeyah (Darwin), en lo alto de Myilly Point y sobre Mindil Beach. Es además la única casa de dos plantas del arquitecto Beni Burnett que se conserva. Actualmente las visitas se hacen de lunes a sábado, de 10am a 1pm, y los domingos permanece cerrada. Lo ideal es llegar a media mañana y dedicarle aproximadamente una hora. Después puede bajar a pie hasta Mindil Beach.
@@ -49,7 +49,7 @@ Estos son algunos detalles que los vecinos conocen y que los visitantes suelen p
 
 - **Llegue a las 10am o poco después.** Solo abre tres horas al día, de modo que si llega a mediodía le quedará muy poco tiempo. No la incluya en sus planes del domingo.
 - **Haga preguntas.** Las visitas son guiadas, y tanto los voluntarios como el personal suelen conocer bien la casa. Si les pregunta por la inclinación de las lamas o por el ciclón, aprovechará mucho más la visita.
-- **Infórmese antes sobre el pago.** Esta guía no indica ningún precio. La tarifa vigente y las formas de pago aparecen en la web del National Trust y en la entrada.
+- **Infórmese antes sobre el pago.** La tarifa vigente y las formas de pago aparecen en la web del National Trust y en la entrada.
 - **Vístase para el trópico.** Es una casa diseñada para que circule el aire, no para el aire acondicionado. Lleve ropa ligera y agua, sobre todo entre noviembre y abril, cuando la estación húmeda vuelve el ambiente pesado.
 
 ## La mejor época para visitarla

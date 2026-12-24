@@ -15,7 +15,7 @@ faq:
   - q: Do I need a reservation?
     a: Yes, as a newly opened, high-profile restaurant it fills quickly, especially Thursday and Friday evenings. Book ahead online or by phone and reconfirm the day of your visit.
   - q: What kind of food does it serve?
-    a: Mediterranean fine dining in the style of the original London restaurant, with an emphasis on seafood and shared plates, though exact menu items aren't confirmed publicly yet.
+    a: Mediterranean fine dining in the style of the original London restaurant, with an emphasis on seafood and shared plates.
   - q: What should I wear?
     a: Smart, polished attire is expected — think collared shirts and dresses rather than casual beachwear, in keeping with the restaurant's upscale, velvet-lined interior.
   - q: How do I get to Al Maryah Island?

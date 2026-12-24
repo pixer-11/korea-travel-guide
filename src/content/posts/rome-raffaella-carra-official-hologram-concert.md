@@ -63,8 +63,6 @@ Carrà's appeal never belonged to one generation. Her catalogue includes:
 
 She was a superstar in Spain and Latin America as well as Italy. She is also a long-standing LGBTQ+ icon, and the blonde bob plus sequins are an easy tribute outfit. Expect a mixed audience: grandparents who watched *Canzonissima*, and younger fans who know her through *Ballo ballo* and dance remixes.
 
-This guide doesn't list the exact running order or support acts.
-
 ## Finding Atlantico
 
 Atlantico is a concert club on Viale dell'Oceano Atlantico in EUR. EUR is the planned district of travertine-clad boulevards south of the historic centre, laid out under Mussolini for a world's fair that never happened.

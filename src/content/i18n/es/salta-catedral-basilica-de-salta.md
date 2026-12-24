@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: salta-catedral-basilica-de-salta
-srcHash: '4f7f56775728'
+srcHash: 'afa165e94e56'
 title: 'Catedral Basílica de Salta: guía de viaje (4.8★)'
 description: En el lado norte de la Plaza 9 de Julio, la plaza principal del centro de Salta, se alza la Catedral Basílica de Salta, en España 558. Con 4.8★ (9,211 reseñas), aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: La Catedral Basílica de Salta ocupa el lado norte de la Plaza 9 de Julio, la plaza principal del centro de Salta, en España 558. Es una catedral en pleno culto, de fachada rosada e interior dorado, y cierra al mediodía. Los fines de semana hay menos gente de 8am a 9am y de 5pm a 6pm. Conviene evitar las franjas de 10am a 12pm y de 7pm a 9pm.
@@ -55,7 +55,7 @@ Como la catedral cierra a mitad del día, conviene planificar la visita en torno
 
 Los fines de semana, la afluencia es menor de 8am a 9am y de 5pm a 6pm. Dado que los domingos las puertas no se abren hasta las 5:30pm, esa franja de la tarde se reduce en media hora. Procure no llegar de 10am a 12pm ni de 7pm a 9pm durante el fin de semana: son las horas de mayor movimiento, en parte porque coinciden con las celebraciones religiosas.
 
-No disponemos de datos de afluencia para los días laborables. Entre semana, una visita poco después de la reapertura de la tarde encaja perfectamente entre el almuerzo y la cena.
+Entre semana, una visita poco después de la reapertura de la tarde encaja perfectamente entre el almuerzo y la cena.
 
 ## Si entra durante la misa
 

@@ -66,7 +66,7 @@ What to watch for from your seat:
 
 The European Handball Federation (EHF) organises the championship. Its official EHF EURO site is where the full match schedule, the Antalya venue and the ticket links live. Group-stage days at EHF EUROs usually stack two or more matches on the same court. Ticketing has often been sold by session, so one ticket covers several games.
 
-Prices are not listed here. The ticketing page linked from the EHF site shows the current categories. Most fans pick seats along the long sides of the court, where the speed of the counter-attacks is easiest to follow.
+The ticketing page linked from the EHF site shows the current categories. Most fans pick seats along the long sides of the court, where the speed of the counter-attacks is easiest to follow.
 
 ## Reaching Antalya and moving around
 

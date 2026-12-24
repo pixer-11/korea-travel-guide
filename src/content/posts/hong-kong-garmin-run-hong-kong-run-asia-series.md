@@ -56,7 +56,7 @@ Each of the three distances suits a different runner:
 - **10K:** the usual choice for regular runners after a quick, comfortable time.
 - **21K:** the half marathon, a proper test that takes most of the morning.
 
-The organiser publishes the routes, start times and entry details for each distance on the Garmin Run Asia Series official site. Nothing in this guide adds to those, so the site is the source for the course map and the rules.
+The organiser publishes the routes, start times and entry details for each distance on the Garmin Run Asia Series official site. The site also carries the course map and the rules.
 
 ## Reaching Ma On Shan by MTR
 

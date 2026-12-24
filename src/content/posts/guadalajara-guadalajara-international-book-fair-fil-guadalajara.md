@@ -81,7 +81,7 @@ Flying in, you land at Guadalajara International Airport (Miguel Hidalgo y Costi
 
 ## Tickets and where the details live
 
-The University of Guadalajara runs the fair. Its official site, fil.com.mx, is where the dates, the venue information, the full programme and current ticket terms are kept. Entry prices and any discount categories are posted there and at the Expo ticket windows. This guide does not quote a figure.
+The University of Guadalajara runs the fair. Its official site, fil.com.mx, is where the dates, the venue information, the full programme and current ticket terms are kept. Entry prices and any discount categories are posted there and at the Expo ticket windows.
 
 Professional accreditation for publishers, agents and librarians is a separate process from general admission. It is also handled through the fair's site.
 

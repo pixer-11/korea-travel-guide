@@ -15,7 +15,7 @@ faq:
   - q: What should I order?
     a: The signature item is the Bobby's Smash Burger, made with Angus beef pressed thin on the griddle for a crisp seared crust. It's the dish the brand built its reputation on.
   - q: Do I need a reservation?
-    a: Policy wasn't confirmed at time of writing. Check Bobby's Burgers' official social media the day you plan to visit, since a newly opened, high-buzz spot may shift between walk-in only and bookable seating.
+    a: Check Bobby's Burgers' official social media the day you plan to visit, since a newly opened, high-buzz spot may shift between walk-in only and bookable seating.
   - q: How do I avoid a long wait?
     a: Aim for right at mall opening or a weekday lunch lull rather than weekend evenings, when TRX foot traffic and the burger's online popularity both peak.
   - q: Is it good for a full day out?
@@ -54,7 +54,7 @@ A brand-new, heavily hyped opening like this tends to see its sharpest crowds in
 - Check whether Bobby's Burgers is taking reservations via its social media before heading over; a trending opening often starts walk-in only, then adds booking once volume settles.
 - If reservations aren't available, arriving right when the mall opens or during a weekday lunch lull usually beats the crowd better than a weekend evening visit.
 - Have a backup plan inside The Exchange TRX; large malls like this have plenty of other dining options if the wait runs long.
-- Pricing and full menu details weren't confirmed at time of writing, so treat any online screenshots as provisional and check the current board in person.
+- Treat online screenshots as provisional and check the menu and prices on the board in person.
 
 Payment at Malaysian mall restaurants is almost always cash and card, with e-wallet options increasingly common; don't assume any one method without checking at the counter first.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: tashkent-kaleo-tashkent
-srcHash: '9a38f2bf57a7'
+srcHash: 'f098b2c0d13e'
 title: 'KALEO en Taskent: fechas, entradas y recinto (Taskent)'
 description: KALEO Taskent es el concierto que la banda islandesa de rock KALEO ofrece en el Humo Arena de Taskent (Uzbekistán) el 27 de noviembre de 2026.
-quickAnswer: KALEO Taskent es el concierto que la banda islandesa de rock KALEO ofrece en el Humo Arena de Taskent (Uzbekistán) el 27 de noviembre de 2026. La información sobre las entradas corresponde al promotor del concierto, por lo que en esta guía no figuran precios. La mayoría del público llega al recinto en taxi y, como se trata de una noche de finales de noviembre, suele ir bien abrigada con varias capas de ropa.
+quickAnswer: KALEO Taskent es el concierto que la banda islandesa de rock KALEO ofrece en el Humo Arena de Taskent (Uzbekistán) el 27 de noviembre de 2026. La información sobre las entradas corresponde al promotor del concierto. La mayoría del público llega al recinto en taxi y, como se trata de una noche de finales de noviembre, suele ir bien abrigada con varias capas de ropa.
 faq:
   - q: ¿Cuándo y dónde actúa KALEO en Taskent?
     a: KALEO actúa en el Humo Arena de Taskent (Uzbekistán) el 27 de noviembre de 2026. Es el mayor pabellón cubierto de la ciudad.
   - q: ¿Qué canciones suele tocar KALEO en directo?
-    a: Su repertorio suele apoyarse en el álbum A/B, de 2016, con temas como «Way Down We Go», «No Good» y «All the Pretty Girls», además de canciones de Surface Sounds, de 2021. No se conoce el repertorio exacto de este concierto.
+    a: Su repertorio suele apoyarse en el álbum A/B, de 2016, con temas como «Way Down We Go», «No Good» y «All the Pretty Girls», además de canciones de Surface Sounds, de 2021.
   - q: ¿Cómo llega la gente al Humo Arena?
     a: La mayoría de los asistentes va en taxi a través de Yandex Go, la principal aplicación de vehículos con conductor de Taskent, que admite pago en efectivo o con tarjeta. Al terminar el concierto, muchos se alejan unas cuantas calles de las puertas principales antes de pedir el coche, y así los recogen antes.
   - q: ¿Qué ropa conviene llevar a un concierto en Taskent a finales de noviembre?

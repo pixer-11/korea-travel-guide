@@ -38,7 +38,7 @@ faq:
   - q: Is there another Australian date?
     a: Yes. The tour plays Rod Laver Arena in Melbourne on Friday, December 11, 2026, two days before the Sydney show.
   - q: Where are tickets and seat maps listed?
-    a: Ticket links, the seat map and entry rules are on the tour's official ticketing page. Venue-wide policies such as bag rules and accessibility are on Afterpay Arena's website. Neither price nor set times are given here.
+    a: Ticket links, the seat map and entry rules are on the tour's official ticketing page. Venue-wide policies such as bag rules and accessibility are on Afterpay Arena's website.
   - q: How do people get to the arena?
     a: Most fans use Sydney's public transport. You tap on and off with an Opal card or a contactless bank card or phone. After the show, expect a queue at the station.
   - q: Do fans bring lightsticks and freebies?

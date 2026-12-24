@@ -22,7 +22,7 @@ faq:
   - q: How do I get to Exhibition Place by public transit?
     a: Take the 509 Harbourfront streetcar from Union Station, or the 511 Bathurst from Bathurst station, to Exhibition Loop. GO Transit's Lakeshore West line stops at Exhibition station, one stop from Union. Both run on a holiday schedule on New Year's Day.
   - q: Where do registration details and course information live?
-    a: The organiser publishes registration, start times and course details on the official race page. Entry fees are posted there too, so this guide doesn't list any figures.
+    a: The organiser publishes registration, start times and course details on the official race page. Entry fees are posted there too.
   - q: What should I wear for a January race on the Toronto waterfront?
     a: Expect below-freezing temperatures and wind off Lake Ontario. Runners usually wear a wicking base layer, a windproof shell, gloves, ear cover and grippy shoes, and keep dry layers in a bag for after the finish.
 aiGenerated: true
@@ -47,7 +47,7 @@ eventOrganizer:
 
 The Toronto Resolution Run starts 2027 at a jog. It is a 5K road race held at Exhibition Place on January 1, 2027. That's the morning most of the city is still asleep, and it's a deliberate way to turn a resolution into a finish time before lunch.
 
-A 5K suits the date. Experienced runners can push for a time, and newer runners can complete it at an easy pace. Walkers get round too. Distance and date are the fixed points. The organiser publishes registration, start times and course details on its official race page, and this guide sticks to what holds true either way.
+A 5K suits the date. Experienced runners can push for a time, and newer runners can complete it at an easy pace. Walkers get round too. Distance and date are the fixed points. The organiser publishes registration information, start times and course details on its official race page.
 
 ## Exhibition Place in midwinter
 

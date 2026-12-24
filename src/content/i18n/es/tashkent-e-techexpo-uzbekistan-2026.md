@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-e-techexpo-uzbekistan-2026
-srcHash: 'e4e9ecacbec0'
+srcHash: 'fdf0b70953a3'
 title: 'E-TechExpo Uzbekistan 2026: fechas, entradas y sede (Taskent)'
 description: Las fechas anunciadas de E-TechExpo Uzbekistan 2026 eran del 10 al 12 de noviembre de 2026, en Uzexpocentre, el recinto ferial nacional de Taskent.
 quickAnswer: Las fechas anunciadas de E-TechExpo Uzbekistan 2026 eran del 10 al 12 de noviembre de 2026, con sede en Uzexpocentre, el recinto ferial nacional de Taskent. Correspondía a la quinta edición, la del aniversario, de esta exposición internacional de electrónica, ingeniería eléctrica y tecnologías innovadoras. Todo lo relativo a entradas y registro de visitantes dependía del organizador del evento. El recinto quedaba a pocos minutos a pie de la estación de metro Bodomzor.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué temática abarcaba la exposición?
     a: Se trataba de la quinta edición, la del aniversario, de la Exposición Internacional de Electrónica, Ingeniería Eléctrica y Tecnologías Innovadoras. Entre la oferta de los expositores figuraban componentes, cables, iluminación, equipos de potencia, automatización y otras tecnologías afines.
   - q: ¿Quién gestionaba las entradas y el registro de visitantes?
-    a: De las entradas y del registro de visitantes se encargaba el organizador del evento. Aquí no figura ningún precio; cualquier coste lo fijaba el propio organizador.
+    a: De las entradas y del registro de visitantes se encargaba el organizador del evento. Cualquier coste lo fijaba el propio organizador.
   - q: ¿Qué había para hacer cerca del recinto?
     a: El Jardín Japonés y la Torre de Televisión de Taskent quedaban justo al lado. La plaza Amir Timur y el bazar Chorsu estaban a un breve trayecto en metro o en taxi.
 ---

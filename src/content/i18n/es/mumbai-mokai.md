@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-mokai
-srcHash: '404731e2a04e'
+srcHash: 'f9baa6169d43'
 title: 'Mokai: guía de viaje de Mumbai'
 description: Mokai es un local nuevo a medio camino entre cafetería y galería de arte en Pali Hill, Mumbai, construido en torno a una escultura de origami de casi tres metros con forma de ola y al primer bar de matcha "flotante" de India.
 quickAnswer: Mokai es un local nuevo a medio camino entre cafetería y galería de arte en Pali Hill, Mumbai, construido en torno a una escultura de origami de casi tres metros con forma de ola y al primer bar de matcha "flotante" de India. Se ha convertido en una de las aperturas más fotografiadas de la ciudad, así que las mañanas entre semana o las primeras horas de la tarde son el mejor momento para visitarlo con más tranquilidad. Al tratarse de una apertura reciente, conviene llamar antes o consultar sus redes sociales para confirmar el horario actual y si hace falta reservar mesa.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Por qué es conocido Mokai?
     a: Destaca por una instalación de origami con forma de ola de casi tres metros que cuelga sobre la zona de mesas, y por el primer bar de matcha flotante de India, una combinación de cafetería y arte de estilo galería.
   - q: ¿Hace falta reservar?
-    a: No se pudo confirmar este dato en el momento de escribir esta guía, ya que Mokai es una apertura muy reciente. Conviene revisar su Instagram o su ficha de Google, o llamar con antelación, sobre todo para visitas de fin de semana.
+    a: Mokai acaba de abrir, así que conviene consultar su Instagram o su ficha de Google o llamar para saber si hace falta reservar, sobre todo los fines de semana.
   - q: ¿Cuál es el mejor momento para ir y evitar aglomeraciones?
     a: Al ser un local nuevo y muy comentado, es probable que las tardes de fin de semana sean las más concurridas una vez que las fotos empiecen a circular en redes. Llegar entre semana, poco después de la apertura, suele ser la opción más segura para disfrutarlo con calma.
   - q: ¿Qué más hay cerca?
@@ -38,7 +38,7 @@ No se trata de una cafetería con algo de arte en las paredes: está concebida b
 
 Pali Hill es uno de los barrios de Mumbai con más sensibilidad por el diseño, encajado entre las calles comerciales de Bandra West y las calles más antiguas de bungalows que le dan a la zona su carácter más tranquilo y frondoso. Mokai encaja a la perfección en esa tendencia de aperturas de autor que convierten el propio espacio en la atracción principal.
 
-Al tratarse de una apertura reciente, no se pudo confirmar en el momento de escribir esta guía el horario exacto ni si es necesario reservar. Antes de ir:
+Como el local acaba de abrir, conviene consultar el horario y preguntar si hace falta reservar. Antes de ir:
 
 - Revisa el Instagram o la ficha de Google de Mokai para conocer el horario vigente
 - Llama con antelación si tienes pensada una hora concreta, sobre todo para las tardes de fin de semana

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gold-coast-gold-coast-marathon-ballot-opens
-srcHash: 'e106d87e2dfa'
+srcHash: '552fe6f49fe4'
 title: 黄金海岸马拉松开放抽签：日期、参赛名额与场地（黄金海岸）
 description: 黄金海岸马拉松开放抽签：2027年参赛名额（相当于这项赛事的“门票”）通过免费抽签分配，抽签开放时间为2026年12月8日至2027年1月8日，比赛周末日程为2027年7月3日至4日。
 quickAnswer: 黄金海岸马拉松开放抽签：2027年参赛名额（相当于这项赛事的“门票”）通过免费抽签分配，抽签开放时间为2026年12月8日至2027年1月8日，比赛周末日程为2027年7月3日至4日。起终点区设在黄金海岸南港的布罗德沃特公园（Broadwater Parklands）。抽签详情由昆士兰赛事管理公司（Events Management Queensland）发布在goldcoastmarathon.com.au/enter/上。
@@ -26,7 +26,7 @@ faq:
 
 比赛周末为2027年7月3日至4日，主办方是昆士兰赛事管理公司（Events Management Queensland）。官网goldcoastmarathon.com.au上既有报名页面goldcoastmarathon.com.au/enter/，也有各类赛事信息。
 
-各距离项目的报名费同样公布在官网上。由于收费每年都有调整，本文不作列举。
+各距离项目的报名费同样公布在官网上。报名费每年都会调整。
 
 ## 南港布罗德沃特公园
 

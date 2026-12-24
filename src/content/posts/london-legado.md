@@ -17,7 +17,7 @@ faq:
   - q: Which station is closest to Legado?
     a: Shoreditch High Street (London Overground) and Old Street (Northern line) both serve Shoreditch, and Liverpool Street is a short walk south. Confirm the exact address when you book to pick the closest one.
   - q: What are Legado's opening hours?
-    a: Check the restaurant's official website or booking page before you go. Hours at new openings often change in the first months, so we don't print them here.
+    a: Check the restaurant's official website or booking page before you go. New restaurants often change their hours in the first few months.
   - q: What else is there to do near Legado in Shoreditch?
     a: Brick Lane, Boxpark Shoreditch, Old Spitalfields Market and Redchurch Street are all within walking distance. Columbia Road Flower Market runs on Sunday mornings.
 aiGenerated: true
@@ -54,7 +54,7 @@ Her reputation is a matter of public record. At Barrafina and Sabor, she became 
 - Produce-led dishes where the ingredient does most of the talking
 - Rooms where watching the cooks is part of the evening
 
-Legado's menu has not been published here on purpose, because it is new and likely to change. Read the current menu online the day you book. Expect the sharing format to shape how you order. If you are a table of two, three or four dishes in a first round usually leaves room to add more.
+Legado recently opened, so the menu is likely to change. Read the current menu online the day you book. Expect the sharing format to shape how you order. If you are a table of two, three or four dishes in a first round usually leaves room to add more.
 
 ## Booking a table at a new opening
 

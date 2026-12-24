@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taichung-sur
-srcHash: '74cf7f5376fc'
+srcHash: 'acf2e4946e54'
 title: 'Sur: guía de viaje de Taichung'
 description: Sur es un restaurante de Taichung, Taiwán, centrado en la sostenibilidad, que acaba de recibir una Estrella Verde MICHELIN en la guía 2026 por su enfoque medioambiental de la alta cocina.
 quickAnswer: Sur es un restaurante de Taichung, Taiwán, centrado en la sostenibilidad, que acaba de recibir una Estrella Verde MICHELIN en la guía 2026 por su enfoque medioambiental de la alta cocina. Se trata de un espacio pequeño en el que reservar es prácticamente obligatorio, así que conviene hacerlo con antelación y confirmar directamente con el restaurante el horario vigente antes de planear el viaje. Lo mejor es reservar una noche entera libre, en lugar de intentar encajar la visita entre otras paradas de Taichung.
@@ -48,12 +48,12 @@ Lo recomendable es llamar o escribir con antelación en lugar de presentarse sin
 
 Taichung se encuentra aproximadamente a mitad de la costa oeste de Taiwán, y se llega en Tren de Alta Velocidad (HSR) desde Taipéi en cerca de una hora, o desde Kaohsiung en un tiempo similar. La estación de HSR conecta con el centro de la ciudad mediante tren local o autobús, así que conviene tener en cuenta ese último tramo al calcular la hora de la reserva para cenar.
 
-Dado que aquí no se confirman los horarios exactos, conviene dejar un margen. Lo mejor es comprobar directamente los días y horarios de servicio de Sur antes de viajar, preferiblemente cerca de la fecha de la visita y no con semanas de antelación, ya que los restaurantes pequeños ajustan sus horarios con más frecuencia que los grandes.
+Conviene dejar un margen de tiempo. Lo mejor es comprobar directamente los días y horarios de servicio de Sur antes de viajar, preferiblemente cerca de la fecha de la visita y no con semanas de antelación, ya que los restaurantes pequeños ajustan sus horarios con más frecuencia que los grandes.
 
 ## Comer con verdadero interés
 
 Una cocina con Estrella Verde suele recompensar a los comensales que llegan con curiosidad y sin prisas. Si el formato del servicio lo permite, vale la pena preguntar al camarero de dónde viene un ingrediente concreto o por qué ha cambiado un plato desde la temporada anterior; en un lugar así, esa pregunta suele obtener una respuesta genuina.
 
-Esta guía no indica si en Sur se admite pago en efectivo o con tarjeta, cuáles son las costumbres en cuanto a propinas ni qué código de vestimenta se espera, y en Taiwán estos tres aspectos varían de un restaurante a otro. Lo mejor es preguntarlo al hacer la reserva, u observar lo que hacen otros comensales si se llega con algo de antelación.
+En Taiwán, las formas de pago aceptadas, las costumbres en cuanto a propinas y el código de vestimenta varían de un restaurante a otro. Lo mejor es preguntarlo al hacer la reserva, u observar lo que hacen otros comensales si se llega con algo de antelación.
 
 Llegar unos minutos antes de la hora reservada, en lugar de justo a tiempo, suele facilitar el arranque del servicio en salas pequeñas y de funcionamiento tan cuidado como esta.

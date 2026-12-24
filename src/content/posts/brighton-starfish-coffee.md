@@ -122,7 +122,7 @@ Some reasoning on timing:
 
 Paying is simple by UK standards. Contactless card and phone payments are the norm across Brighton cafés, and many have gone fully cashless, so don't count on paying in coins. Tipping is optional in the UK. Around 10% is customary where there's table service, but check the bill first: if a service charge is already included, you don't need to add more.
 
-Prices and the current menu are best checked on the menu itself or the restaurant's own pages. They change, and we'd rather send you there than guess.
+Prices and the current menu are best checked on the menu itself or the restaurant's own pages. Both prices and menu items can change.
 
 ## Pairing it with Queen's Park and Kemp Town
 

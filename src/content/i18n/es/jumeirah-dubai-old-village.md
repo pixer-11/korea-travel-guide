@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jumeirah-dubai-old-village
-srcHash: '6ce579634da9'
+srcHash: '97c1fa81a550'
 title: 'Dubai Old Village (Pueblo Antiguo de Dubái): Guía de viaje (4.6★)'
 description: 'Dubai Old Village, en Al Hamriya, en el lado de Bur Dubai del Dubai Creek, es un barrio histórico reconstruido con edificios de piedra coralina y yeso que muestra cómo era Dubái antes del boom petrolero. 4.6★ (1,164 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dubai Old Village, en Al Hamriya, en el lado de Bur Dubai del Dubai Creek, es un barrio histórico reconstruido con edificios de piedra coralina y yeso que muestra cómo era Dubái antes del boom petrolero. Pasa bastante desapercibido en comparación con Al Fahidi y Al Seef, así que muchas veces tendrá los callejones para usted solo. Calcule entre 45 minutos y una hora, idealmente durante las horas más frescas de la mañana o al final de la tarde.
@@ -38,7 +38,7 @@ Conviene llevar agua, ya que hay muy poca sombra una vez que se dejan atrás las
 
 La dirección es 7865+X46, Al Hamriya, Dubái, y conviene ubicarla mediante GPS o una aplicación de transporte privado, más que fiarse de la señalización de las calles. Los taxis y los servicios como Careem o Uber son las opciones prácticas, ya que no hay ninguna estación de metro a poca distancia a pie.
 
-Conviene ir temprano por la mañana o después de las 4 de la tarde para evitar el sol directo, sobre todo fuera de los meses de invierno (de noviembre a marzo), cuando el calor del mediodía hace incómodo quedarse mucho tiempo. No se dispone aquí de información confirmada sobre horarios de apertura, así que es recomendable llamar antes o consultar con la conserjería del hotel antes de salir.
+Conviene ir temprano por la mañana o después de las 4 de la tarde para evitar el sol directo, sobre todo fuera de los meses de invierno (de noviembre a marzo), cuando el calor del mediodía hace incómodo quedarse mucho tiempo. Antes de salir, conviene consultar el horario de apertura por teléfono o en la conserjería del hotel.
 
 Si se quiere aprovechar la visita para media jornada, se puede combinar con un paseo junto al cercano Creek o una parada en el frente de playa de Jumeirah.
 

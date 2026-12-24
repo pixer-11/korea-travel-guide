@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: macau-2026-le-sserafim-tour-pureflow-in-macau
-srcHash: 'f8895fe38e26'
+srcHash: 'f1c1b4437dda'
 title: 2026 LE SSERAFIM「PUREFLOW」巡演澳门站：日期、门票与场馆（澳门）
 description: 2026年11月7日和8日，LE SSERAFIM「PUREFLOW」巡演澳门站在路氹澳门银河度假城内的银河综艺馆（Galaxy Arena）连演两场。
 quickAnswer: 2026年11月7日和8日，LE SSERAFIM「PUREFLOW」巡演澳门站在路氹澳门银河度假城内的银河综艺馆（Galaxy Arena）连演两场。这次世界巡演是组合的第二次巡演，也是为新专辑造势，这两晚就是澳门站。门票事宜由巡演主办方和场馆负责。多数粉丝会顺势在路氹金光大道过个短周末。
@@ -85,4 +85,4 @@ faq:
 
 PUREFLOW澳门站的日期、场馆信息和购票链接，都可以在巡演主办方和银河综艺馆的官方渠道查到。整个世界巡演的消息，则由LE SSERAFIM的官方渠道发布，这些渠道由HYBE旗下的经纪公司Source Music运营。
 
-票价和座位图只以上述官方渠道公布的为准，因此本指南对两者均不作列举。大型K-pop演出的门票也常有非官方转售。粉丝之所以坚持走官方渠道，是因为不经官方渠道购买的门票可能会被场馆拒绝入场。
+票价和座位图只以上述官方渠道公布的为准。大型K-pop演出的门票也常有非官方转售。粉丝之所以坚持走官方渠道，是因为不经官方渠道购买的门票可能会被场馆拒绝入场。

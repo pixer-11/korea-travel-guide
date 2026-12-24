@@ -54,13 +54,13 @@ Expect the guitar to lead. Clark plays her own lead parts, often on the signatur
 
 ## Tickets and where they live
 
-The official source is the tour page on ilovestvincent.com. It lists the Shanghai date alongside the rest of the run, with the ticket link for Echoland. No price appears here because none has been published in a form worth repeating; the ticket link carries the current figures.
+The official source is the tour page on ilovestvincent.com. It lists the Shanghai date alongside the rest of the run, with the ticket link for Echoland. The ticket link shows current prices.
 
 A few things shape the night:
 
 - **Opener:** Chen Jingfei (Jingfei) is the billed special guest.
 - **Day:** a Wednesday, so most of the crowd comes straight from work.
-- **Running order:** door and stage times sit with the ticket listing, not in this guide.
+- **Running order:** door and stage times are listed on the ticketing page.
 
 ## Getting through the door at Echoland
 

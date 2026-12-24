@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: shenzhen-billie-jean-king-cup-finals
-srcHash: '7c79742bcda4'
+srcHash: '327a25fb4545'
 title: 'Finales de la Copa Billie Jean King en Shenzhen: lo que hay que saber'
 description: Las Finales de la Copa Billie Jean King, la gran competición internacional por equipos del tenis femenino, estaban previstas en Shenzhen (China) del 22 al 27 de septiembre de 2026.
-quickAnswer: Las Finales de la Copa Billie Jean King (Billie Jean King Cup Finals) estaban previstas en Shenzhen (China) del 22 al 27 de septiembre de 2026. Es la competición internacional por equipos más importante del tenis femenino. No llegaron a hacerse públicos ni la sede, ni los horarios de las sesiones, ni las fechas de venta de entradas de esta edición. Durante esa semana se iban a disputar tanto la fase de grupos como las rondas eliminatorias, así que ver ambas etapas del torneo exigía pasar entre dos y tres días en Shenzhen.
+quickAnswer: Las Finales de la Copa Billie Jean King (Billie Jean King Cup Finals) estaban previstas en Shenzhen (China) del 22 al 27 de septiembre de 2026. Es la competición internacional por equipos más importante del tenis femenino. Durante esa semana se iban a disputar tanto la fase de grupos como las rondas eliminatorias, así que ver ambas etapas del torneo exigía pasar entre dos y tres días en Shenzhen.
 faq:
   - q: ¿En qué fechas exactas se celebraban las Finales de la Copa Billie Jean King en Shenzhen?
     a: El evento estaba previsto del 22 al 27 de septiembre de 2026. Esas fueron las fechas anunciadas, pero el calendario detallado de cada jornada nunca se publicó.

@@ -36,7 +36,7 @@ faq:
   - q: What distances can I run?
     a: This edition offers a half marathon, a 10km and a 5km. Over 8,000 runners take part across the three races.
   - q: Where is registration information published?
-    a: The organiser publishes registration, bib collection and race-day timings on its official site. Fees are listed there too; this guide quotes no figures.
+    a: The organiser publishes registration, bib collection and race-day timings on its official site. Fees are listed there too.
   - q: What is the weather like in early April?
     a: Mornings are usually cool and middays hot. Spring khamaseen winds can bring dust, so runners often carry water and protect their eyes.
 aiGenerated: true
@@ -51,7 +51,7 @@ The 14th Cairo Marathon is held on Friday, April 2, 2027. Friday is the start of
 - **10km**: popular with club runners and first-timers moving up
 - **5km**: the family and casual-runner option
 
-Despite the "marathon" in the title, this guide lists no full 42.2km distance for this edition. The half is the longest race on the day.
+Despite the "marathon" in the title, the half marathon is the longest race at this edition.
 
 ## Why Heliopolis works for running
 

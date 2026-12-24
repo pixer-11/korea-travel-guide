@@ -61,11 +61,11 @@ The Hong Kong date is January 27, 2027, which is a Wednesday. The venue is AsiaW
 
 The hall is a flat-floored, column-free box. It has a raised stage at one end, so standing and seated zones depend on how the promoter lays out the floor. On a level floor, people near the back mostly watch the screens. Fans who want a clear sightline of the stage itself usually go for raised seating or the front blocks.
 
-Westlife formed in Sligo, Ireland, in 1998. Their run of UK number ones includes "Swear It Again", "Flying Without Wings", "My Love" and "Uptown Girl". "You Raise Me Up" became their signature anthem across Asia. The band split in 2012 and reunited in 2018, and they have toured the region regularly since. The set list and support act for this night aren't listed here, so don't treat any song above as a promise.
+Westlife formed in Sligo, Ireland, in 1998. Their run of UK number ones includes "Swear It Again", "Flying Without Wings", "My Love" and "Uptown Girl". "You Raise Me Up" became their signature anthem across Asia. The band split in 2012 and reunited in 2018, and they have toured the region regularly since. None of these hits is guaranteed to be on the set list for the night.
 
 ## Where the tickets live
 
-The prices, seating zones and door times are listed with the promoter's official ticketing for the Hong Kong show. Nothing on this page sets a price. Fans who are serious about it use only the official outlet and ignore resale posts on social media, where fake Hong Kong concert tickets show up regularly.
+The prices, seating zones and door times are listed with the promoter's official ticketing for the Hong Kong show. Fans who are serious about it use only the official outlet and ignore resale posts on social media, where fake Hong Kong concert tickets show up regularly.
 
 Ticketed shows at AsiaWorld-Expo often come as e-tickets or collected tickets tied to the buyer's name. Bring the same photo ID you bought with. Hong Kong venues also tend to be strict about the following:
 

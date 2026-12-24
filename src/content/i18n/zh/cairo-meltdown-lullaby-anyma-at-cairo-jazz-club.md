@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cairo-meltdown-lullaby-anyma-at-cairo-jazz-club
-srcHash: '392d18d2fe89'
+srcHash: '87f9b034d233'
 title: Meltdown Lullaby（Anyma）开罗爵士俱乐部专场：日期、门票与场地（开罗）
 description: Meltdown Lullaby（Anyma）是Anyma在开罗爵士俱乐部610（Cairo Jazz Club 610）的单场演出，日期为2027年1月9日（星期六）。
 quickAnswer: Meltdown Lullaby（Anyma）是Anyma在开罗爵士俱乐部610（Cairo Jazz Club 610）的单场演出，日期为2027年1月9日（星期六）。该场地的门票和当晚演出信息，由开罗爵士俱乐部在其官网和社交账号上发布。地铁不通610，大多数人打Uber或Careem前往。
@@ -11,7 +11,7 @@ faq:
   - q: 怎么去开罗爵士俱乐部610？
     a: 开罗地铁不通谢赫扎耶德（Sheikh Zayed）一带，所以大多数人打Uber或Careem前往。从扎马利克或市中心出发，车子要先过尼罗河，再沿七月二十六日走廊（26th of July Corridor）一路向西。
   - q: 门票和演出信息在哪里发布？
-    a: 开罗爵士俱乐部在自家官网和社交账号上发布每晚的演出安排和购票链接，Anyma本人的各个平台也会公布巡演日程。票价以这些渠道为准，本页不提供。
+    a: 开罗爵士俱乐部在自家官网和社交账号上发布每晚的演出安排和购票链接，Anyma本人的各个平台也会公布巡演日程。票价以这些渠道公布的信息为准。
   - q: Anyma的演出是什么风格？
     a: 音乐是Afterlife一派的旋律科技舞曲，配上铬色金属人像、机器人形象等大型视觉影像。这是一场以制作为核心的演出，并非简单的DJ打碟。
   - q: 去开罗爵士俱乐部一般穿什么、带什么？
@@ -21,8 +21,6 @@ faq:
 ## 一个夜晚，一位主角
 
 日期为2027年1月9日（星期六），演出名为Meltdown Lullaby，登台的是Anyma，场地为开罗爵士俱乐部610（Cairo Jazz Club 610）。“崩溃”与“摇篮曲”这两个意象放在一个标题里，恰好贴合Anyma的招牌风格：旋律科技舞曲层层铺垫、缓缓推进，最后在宏大而宣泄式的drop中彻底释放。
-
-本页只介绍已知的内容：艺人、场地，以及怎么去。演出时间和暖场嘉宾目前没有公布，这里也不做猜测。
 
 ## 台上的人是谁
 

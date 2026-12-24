@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-aida-garifullina-murat-karahan-new-year-concert
-srcHash: '6ee32c58fd86'
+srcHash: '3db581326bc7'
 title: 'Concierto de Año Nuevo de Aida Garifullina y Murat Karahan en Estambul: fecha, entradas y recinto'
 description: El concierto de Año Nuevo de Aida Garifullina y Murat Karahan en Estambul tiene fecha el 8 de enero de 2027, en el Turkcell Basketball Development Center. Las entradas se venden en la página oficial del concierto.
 quickAnswer: El concierto de Año Nuevo de Aida Garifullina y Murat Karahan en Estambul tiene fecha el 8 de enero de 2027, en el Turkcell Basketball Development Center. Las entradas se venden en la página oficial del concierto. Una soprano ruso-tártara y un tenor turco protagonizan esta velada clásico-popular de Año Nuevo, en la que las arias de ópera se alternan con canciones más populares.
@@ -44,7 +44,7 @@ Esto tiene algunas consecuencias prácticas:
 
 ## Fechas y entradas
 
-Hay una única fecha: el **8 de enero de 2027**, en el Turkcell Basketball Development Center. En la página oficial de venta de entradas del concierto figuran las categorías de localidades, los precios y el horario de apertura de puertas. Aquí no se indica ningún importe, porque nunca se publicó ninguno de una forma que esta guía pudiera respaldar.
+Hay una única fecha: el **8 de enero de 2027**, en el Turkcell Basketball Development Center. En la página oficial de venta de entradas del concierto figuran las categorías de localidades, los precios y el horario de apertura de puertas.
 
 Al comprar, los sistemas de venta de entradas turcos suelen pedir el número del documento de identidad o del pasaporte. Muchos visitantes llevan encima ese mismo documento la noche del concierto, ya que en Turquía a veces se comprueba en el acceso el nombre que figura en la entrada.
 

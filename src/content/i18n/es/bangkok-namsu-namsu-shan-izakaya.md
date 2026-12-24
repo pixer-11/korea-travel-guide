@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-namsu-namsu-shan-izakaya
-srcHash: 'a8325b1fd77c'
+srcHash: 'e51175dacaf1'
 title: 'Namsu (Namsu Shan Izakaya): guía de viaje de Bangkok'
 description: Namsu (Namsu Shan Izakaya) es un izakaya de cocina shan con espíritu japonés, dirigido por la chef Honey Rae Zenang.
 quickAnswer: Namsu (Namsu Shan Izakaya) es un izakaya de cocina shan con espíritu japonés, dirigido por la chef Honey Rae Zenang. Hace poco se trasladó a la planta superior del Rangoon Tea House, cerca de Thong Lor, en Bangkok. Lo ideal es ir por la noche y probar los sabores del Triángulo de Oro con alguno de los sakes de su carta, una de las más amplias de la ciudad. Como el traslado es reciente, conviene confirmar el horario y reservar antes de salir.
@@ -28,7 +28,7 @@ Ambos locales casan bien, porque las dos cocinas miran hacia Myanmar. En concret
 
 En un izakaya, la bebida es lo principal y la comida va detrás. Los platillos llegan de pocos en pocos, se comparten en la mesa y se sigue pidiendo a medida que avanza la noche. La chef Honey Rae Zenang aplica esta fórmula a los sabores shan.
 
-Por lo general, la cocina shan se apoya en unos cuantos pilares: los fideos de arroz, los condimentos a base de tomate, la soja fermentada, las hierbas frescas y un toque ácido. Se parece mucho a la cocina del norte de Tailandia y a la de Yunnan, aunque no es ninguna de las dos. Esta guía no recoge la carta de Namsu, así que le recomendamos leerla allí mismo en lugar de llegar con un plato concreto en mente.
+Por lo general, la cocina shan se apoya en unos cuantos pilares: los fideos de arroz, los condimentos a base de tomate, la soja fermentada, las hierbas frescas y un toque ácido. Se parece mucho a la cocina del norte de Tailandia y a la de Yunnan, aunque no es ninguna de las dos. Elija entre los platos de la carta de esa noche en lugar de llegar con un plato concreto en mente.
 
 Con lo que sí puede contar es con la idea que lo sustenta: comida de taberna de un extremo de Asia y bebidas del otro, pensadas para disfrutarse sin prisa a lo largo de varias tandas.
 
@@ -52,7 +52,7 @@ El soi de Thong Lor es largo y las noches de Bangkok son húmedas. Si la direcci
 
 ## Reservar, pedir y pagar en el piso de arriba
 
-Un izakaya con una carta de sakes seria y una chef de renombre es de esos locales que llenan las mesas por la noche, y el reciente traslado no hace sino aumentar el interés. En lugar de presentarse sin más, escriba o reserve con antelación y aproveche ese mismo mensaje para confirmar el horario actual. Esta guía no lo recoge, y los locales nuevos suelen modificarlo durante los primeros meses.
+Un izakaya con una carta de sakes seria y una chef de renombre es de esos locales que llenan las mesas por la noche, y el reciente traslado no hace sino aumentar el interés. En lugar de presentarse sin más, escriba o reserve con antelación y aproveche ese mismo mensaje para confirmar el horario actual. Los locales nuevos suelen modificar su horario durante los primeros meses.
 
 Una vez sentado:
 - **Pida por tandas.** Empiece con una bebida y dos o tres platillos y vaya añadiendo más. Así es como funciona un izakaya, y además evita que la mesa se llene de platos que se enfrían.

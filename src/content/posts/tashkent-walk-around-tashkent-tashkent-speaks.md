@@ -14,7 +14,7 @@ gallery: []
 tags:
   - tashkent
   - event
-quickAnswer: Walk around Tashkent – "Tashkent Speaks" is a guided cultural walking tour along the Anhor embankment in central Tashkent, dated October 8, 2026, with more dates running through the season. It belongs to the city's ongoing cultural events programme. Tickets and the meeting point come from the event's organiser, and this page gives no price.
+quickAnswer: Walk around Tashkent – "Tashkent Speaks" is a guided cultural walking tour along the Anhor embankment in central Tashkent, dated October 8, 2026, with more dates running through the season. It belongs to the city's ongoing cultural events programme.
 faq:
   - q: When is Walk around Tashkent – "Tashkent Speaks" held?
     a: The announced date is October 8, 2026. It is a recurring walk, with further dates running through the season as part of Tashkent's cultural events programme.
@@ -56,7 +56,7 @@ The nearest metro stops are **Mustaqillik Maydoni** and **Paxtakor**, both on th
 
 ## Dates and tickets
 
-The announced date is **October 8, 2026**, with repeat walks scheduled through the season. Ticketing and the exact meeting point sit with the event's organiser within the city cultural programme. This page names no price.
+The announced date is **October 8, 2026**, with repeat walks scheduled through the season. Ticketing and the exact meeting point sit with the event's organiser within the city cultural programme.
 
 October is among Tashkent's most comfortable walking months. Summer heat has broken, days are usually mild and evenings turn cool, so attendees generally bring a light layer. The canal-side plane trees start to colour through the month. A walk along the embankment typically covers a few kilometres at an easy pace on flat paving.
 

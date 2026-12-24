@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stanley-stanley-market
-srcHash: '1cb8f7b9dc13'
+srcHash: 'b0c678a3bdf7'
 title: 'Mercado de Stanley: Guía de Viaje (4,0★)'
 description: 'El mercado de Stanley es un laberinto de callejones estrechos y techados en el sur de la isla de Hong Kong, repleto de puestos que venden ropa, seda, souvenirs y imitaciones de marcas de diseñador. 4,0★ (8.795 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado de Stanley es un laberinto de callejones estrechos y techados en el sur de la isla de Hong Kong, repleto de puestos que venden ropa, seda, souvenirs y imitaciones de marcas de diseñador. Tanto entre semana como los fines de semana, el tramo más tranquilo va de las 10:00 a las 19:00; basta con evitar la aglomeración del fin de semana entre las 12:00 y las 17:00. Dedícale una hora o dos y luego baja paseando hasta el paseo marítimo de Stanley, que es donde realmente vale la pena.
@@ -17,9 +17,6 @@ faq:
   - q: ¿Qué otros lugares vale la pena visitar cerca, después del mercado?
     a: A poca distancia a pie se encuentran el paseo marítimo de Stanley, la reubicada Murray House, un edificio de la época colonial con restaurantes con vista al puerto, y el Templo de Tin Hau, junto al mar.
 ---
-
-**Cómo se hizo esta guía:** Revisada por un editor, con asistencia de IA. Los datos provienen de la información en vivo de Google Places; las imágenes son con licencia o de dominio público. Consulta nuestra [política editorial](/about).
-
 ## Por qué vale la pena visitar el mercado de Stanley
 
 A este mercado se viene por el laberinto, no por la mercancía. En el instante en que uno se desvía de Stanley Main Street hacia el callejón techado, la luz baja de golpe, el techo se cierra sobre la cabeza y los puestos aprietan desde ambos lados, vendiendo de todo, desde vestidos cheongsam hasta fundas para móvil.

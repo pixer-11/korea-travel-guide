@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: puerto-iguazu-devil-s-throat
-srcHash: '1afa51b84f9c'
+srcHash: 'c71f8f5c7182'
 title: 'Garganta del Diablo: guía de viaje desde Puerto Iguazú (4.9★)'
 description: La Garganta del Diablo es el mayor salto de las Cataratas del Iguazú. Con 4.9★ (662 reseñas), aquí encontrará la opinión de los visitantes, información sobre horarios y consejos prácticos.
 quickAnswer: La Garganta del Diablo es el mayor salto de las Cataratas del Iguazú. Se encuentra dentro del Parque Nacional Iguazú, a unos 18 km de Puerto Iguazú, y se llega a ella en el tren de la selva del parque y recorriendo después una larga pasarela sobre el río. Conviene tomar el primer tren de la mañana, antes de que empiecen a llegar los grupos, e ir preparado para terminar empapado.
@@ -38,7 +38,7 @@ El caudal varía a lo largo del año. Cuando ha llovido mucho río arriba, la Ga
 
 La luz de la mañana suele favorecer la visita, y en los días soleados es habitual ver arcoíris en el rocío. Algunas noches al mes, el parque organiza además paseos guiados de luna llena hasta la Garganta. Sus fechas dependen del calendario lunar, así que consulte la web oficial del Parque Nacional Iguazú antes de organizar su viaje en torno a uno de ellos.
 
-Esta guía no recoge los horarios de apertura ni la frecuencia de los trenes, que además pueden cambiar. Verifique ambos datos en la web oficial antes de viajar.
+Los horarios de apertura y la frecuencia de los trenes pueden cambiar. Verifique ambos datos en la web oficial antes de viajar.
 
 ## Cómo organizarse en un parque con una sola línea de tren
 

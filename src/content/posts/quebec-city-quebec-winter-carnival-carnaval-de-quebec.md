@@ -68,7 +68,7 @@ Out-of-town visitors usually arrive through Jean Lesage International Airport or
 
 Carnival tickets aren't paper. The pass is the **Bonhomme effigy**, a small plastic figure of the mascot that clips onto your jacket. It lets you into the paid sites for the whole festival, and staff check that it's visible as you walk in.
 
-The Carnaval de Québec organisation publishes the dates, site maps, programme and where to buy effigies on its official website. The price appears there too, and this guide doesn't quote one. Some outdoor events, including the parades along public streets, are open to everyone, effigy or not.
+The Carnaval de Québec organisation publishes the dates, site maps, programme and where to buy effigies on its official website. The price appears there too. Some outdoor events, including the parades along public streets, are open to everyone, effigy or not.
 
 ## Effigy out, layers on
 

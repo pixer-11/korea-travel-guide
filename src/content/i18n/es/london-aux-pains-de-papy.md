@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: london-aux-pains-de-papy
-srcHash: '68f7d4060746'
+srcHash: '0f90bb8844e8'
 title: 'Aux pains de papy: guía de viaje de Londres (4.7★)'
 description: 'En el 279 de Gray''s Inn Road, en King''s Cross (Londres), a un paseo al sur de la estación de King''s Cross St Pancras, se encuentra Aux pains de papy, una pequeña panadería francesa de precios económicos. 4.7★ (1,292 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el 279 de Gray's Inn Road, en King's Cross (Londres), se encuentra Aux pains de papy, una pequeña panadería francesa de precios económicos a la que se llega fácilmente a pie desde la estación de King's Cross St Pancras, situada al norte. En su reducido local se venden bollería, dulces y bocadillos, pero apenas hay asientos, así que lo más sensato es pedir para llevar. Como aquí no figuran los horarios, conviene consultarlos antes de ir.
+quickAnswer: En el 279 de Gray's Inn Road, en King's Cross (Londres), se encuentra Aux pains de papy, una pequeña panadería francesa de precios económicos a la que se llega fácilmente a pie desde la estación de King's Cross St Pancras, situada al norte. En su reducido local se venden bollería, dulces y bocadillos, pero apenas hay asientos, así que lo más sensato es pedir para llevar. Conviene consultar el horario antes de ir.
 faq:
   - q: ¿Cómo se llega a Aux pains de papy?
     a: Tome el metro hasta King's Cross St Pancras, donde paran las líneas Victoria, Northern, Piccadilly, Circle, Hammersmith & City y Metropolitan. Desde allí, baje a pie por Gray's Inn Road en dirección sur durante unos 5–10 minutos hasta llegar al número 279 (código postal WC1X 8QF).
   - q: ¿Se puede comer sentado en el local?
     a: Solo unas pocas personas. El local es un rincón diminuto con muy pocos asientos, por lo que es mejor pedir para llevar. Granary Square, las escalinatas del Regent's Canal y St George's Gardens quedan a poca distancia a pie.
   - q: ¿Cuál es el mejor momento para ir?
-    a: No hay previsión de afluencia para esta panadería. Como ocurre en la mayoría de las panaderías, el mostrador suele estar mejor surtido a primera hora y, a medida que avanza el día, los productos más solicitados pueden agotarse. Los horarios no figuran aquí, de modo que conviene consultarlos antes de ir.
+    a: Como ocurre en la mayoría de las panaderías, el mostrador suele estar mejor surtido a primera hora y, a medida que avanza el día, los productos más solicitados pueden agotarse. Conviene consultar el horario antes de ir.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Para pedir y marcharse bastan 10–15 minutos. Si consigue sitio para sentarse, cuente con una media hora.
   - q: ¿Qué hay cerca?

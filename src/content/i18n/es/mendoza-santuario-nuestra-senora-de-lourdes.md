@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mendoza-santuario-nuestra-senora-de-lourdes
-srcHash: '34530733b45d'
+srcHash: '5edadd027a7f'
 title: 'Santuario Nuestra Señora de Lourdes: guía de viaje de Mendoza'
 description: En El Challao, al pie de los cerros que se alzan al noroeste del centro de Mendoza, se encuentran la iglesia y la gruta de peregrinación del Santuario Nuestra Señora de Lourdes (P. Julio Valicenti 3530). Con una valoración de 4.7★ (12,654 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En El Challao, sobre las laderas que se alzan al noroeste del centro de Mendoza, se levantan la iglesia y la gruta de peregrinación del Santuario Nuestra Señora de Lourdes, en P. Julio Valicenti 3530. Entre semana, los momentos más tranquilos van de 9 a. m. a 11 a. m. y de 8 p. m. a 9 p. m. Durante el fin de semana conviene evitar las franjas de 10 a. m. a 2 p. m. y de 4 p. m. a 8 p. m., que son las de mayor afluencia. Como los horarios de apertura no están confirmados, le recomendamos verificarlos antes de ir.
@@ -58,7 +58,7 @@ La afluencia de visitantes sigue un patrón claro. Entre semana, los momentos m�
 
 Procure no llegar un sábado o un domingo entre las 10 a. m. y las 2 p. m., ni entre las 4 p. m. y las 8 p. m. Son las horas de mayor concurrencia, en las que las familias y los grupos turísticos llenan la gruta y el estacionamiento. Ir una mañana entre semana tiene otra ventaja: evitará recorrer el sendero sin sombra en las horas más calurosas de una tarde de verano mendocina.
 
-Los horarios de apertura no están confirmados y pueden variar por las celebraciones y las festividades. Consúltelos antes de ir, sobre todo si quiere aprovechar alguna de las franjas de la noche.
+Los horarios de apertura pueden variar por las celebraciones y las festividades. Consúltelos antes de ir, sobre todo si quiere aprovechar alguna de las franjas de la noche.
 
 ## Cómo comportarse en la gruta
 

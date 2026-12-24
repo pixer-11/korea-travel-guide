@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-bigbang-20th-anniversary-world-tour
-srcHash: '8f44efedad81'
+srcHash: 'e68ca9641d31'
 title: 'Gira mundial del 20.º aniversario de BIGBANG: fechas, entradas y recinto (Londres)'
 description: La gira mundial del 20.º aniversario de BIGBANG tenía su fecha londinense el 26 de septiembre de 2026, en el Tottenham Hotspur Stadium, situado en Tottenham, al norte de Londres.
 quickAnswer: La gira mundial del 20.º aniversario de BIGBANG tenía su fecha londinense el 26 de septiembre de 2026, en el Tottenham Hotspur Stadium, situado en Tottenham, al norte de Londres. Era la primera gira del grupo desde 2017. Las entradas para 2026 se vendían a través de los canales oficiales de la gira y no en el propio estadio la noche del concierto. La parada de tren más cercana es White Hart Lane, en la red del Overground. En metro, la mayoría de los fans optaba por Tottenham Hale, en la línea Victoria.
@@ -24,7 +24,7 @@ Lo que da sentido a esta cita es el largo paréntesis. La gira mundial con la qu
 
 El grupo debutó en 2006 de la mano de YG Entertainment. Desde la marcha de T.O.P en 2023, la formación en activo la integran G-Dragon, Taeyang y Daesung. Para muchos fans del Reino Unido era la primera ocasión de verlos en su propio país, sin tener que viajar a Seúl ni a alguna fecha en un pabellón europeo.
 
-Si un público de semejante tamaño responde, es por el repertorio que el grupo ha ido acumulando en estas dos décadas. Fuera del círculo del K-pop, las canciones que más gente reconoce son «Haru Haru», «Lies», «Fantastic Baby» y «Bang Bang Bang». Aquí no se recoge ningún repertorio, de modo que deben entenderse como los temas más conocidos del grupo y no como un anticipo del orden de la noche.
+Si un público de semejante tamaño responde, es por el repertorio que el grupo ha ido acumulando en estas dos décadas. Fuera del círculo del K-pop, las canciones que más gente reconoce son «Haru Haru», «Lies», «Fantastic Baby» y «Bang Bang Bang».
 
 ## El estadio de la High Road
 

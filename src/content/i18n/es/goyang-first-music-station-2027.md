@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goyang-first-music-station-2027
-srcHash: 'fb43bc0c8fce'
+srcHash: '47b31408e7ef'
 title: 'First Music Station 2027: fechas, entradas y recinto (Goyang)'
 description: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027, y el recinto es el KINTEX, situado en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl.
 quickAnswer: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027. El recinto es el KINTEX, en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl. Según diversos medios, AxMxP figura entre los artistas de esas fechas. En su web oficial, la organización publica los enlaces de venta de entradas y el cartel completo. La mayoría de los fans llega en la línea 3 del metro de Seúl hasta la estación de Daehwa.
@@ -48,7 +48,7 @@ Al terminar un concierto, la parada de taxis situada frente al KINTEX se llena e
 
 ## Entradas y cartel
 
-La organización publica los enlaces de venta, las opciones de asiento o de pista y los precios vigentes en su web oficial y en la página de su plataforma de venta asociada. Esta guía no recoge precios: la cifra actualizada figura en esa página.
+La organización publica los enlaces de venta, las opciones de asiento o de pista y los precios vigentes en su web oficial y en la página de su plataforma de venta asociada.
 
 En Corea, la venta de entradas para conciertos suele hacerse a través de plataformas locales, que cuentan con versiones globales en inglés para los compradores del extranjero. Muchos eventos coreanos vinculan cada entrada al nombre de quien la compra. Es habitual que el personal de acceso pida un documento de identidad con fotografía que coincida con la reserva, por lo que los fans extranjeros suelen llevar el pasaporte original y no una fotocopia.
 

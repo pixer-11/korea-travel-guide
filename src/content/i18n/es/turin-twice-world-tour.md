@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-twice-world-tour
-srcHash: '12915a92ede9'
+srcHash: 'a4034da2a4e6'
 title: 'Gira mundial de TWICE en Turín: fechas, entradas y recinto'
 description: La gira mundial de TWICE tenía fecha en Turín el 20 de mayo de 2026. El escenario era el Inalpi Arena, el pabellón olímpico de la ciudad, situado en el barrio de Santa Rita, al suroeste del centro.
 quickAnswer: La gira mundial de TWICE tenía fecha en Turín el 20 de mayo de 2026. El escenario era el Inalpi Arena, el pabellón olímpico cubierto de la ciudad, en el barrio de Santa Rita, al suroeste del centro. El organizador publicó en su web oficial los enlaces de venta de entradas y las normas de acceso para la cita turinesa. Desde la estación de Porta Nuova, la mayoría de los fans llegaban al recinto en tranvía o autobús de GTT, o bien en taxi.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde era el concierto de TWICE en Turín?
     a: Dentro de su gira mundial, TWICE anunció un concierto en el Inalpi Arena de Turín el 20 de mayo de 2026. El recinto es el antiguo Palasport Olimpico, en el barrio de Santa Rita, junto al Stadio Olimpico Grande Torino.
   - q: ¿Dónde se publicaron las entradas y los detalles del concierto?
-    a: El organizador publicó en su web oficial los enlaces de venta, el horario de apertura de puertas y las normas de acceso para la fecha de Turín. En esta guía no figuran ni precios ni horarios.
+    a: El organizador publicó en su web oficial los enlaces de venta, el horario de apertura de puertas y las normas de acceso para la fecha de Turín.
   - q: ¿Cómo se llega al Inalpi Arena desde la estación de tren?
     a: El pabellón se encuentra a unos 3 km al suroeste de Torino Porta Nuova. Los tranvías y autobuses de GTT comunican el centro con la zona del estadio, y en Porta Nuova y Porta Susa hay paradas de taxi. A pie, el trayecto por el barrio de Crocetta dura unos 40 minutos.
   - q: ¿Qué llevan los fans a un concierto de TWICE?
@@ -22,7 +22,7 @@ faq:
 
 El grupo femenino de K-pop TWICE anunció una única noche en Turín como parte de su gira mundial. La fecha anunciada era el 20 de mayo de 2026, y el escenario, el Inalpi Arena. TWICE pertenece a la agencia JYP Entertainment y debutó en Seúl en 2015. Sus seguidores se hacen llamar ONCE.
 
-En su web oficial, el organizador publicó los detalles del repertorio, el horario de apertura de puertas y los enlaces de venta de entradas. Esta guía se centra en el recinto, en la ciudad y en cómo suele transcurrir una noche de concierto.
+En su web oficial, el organizador publicó los detalles del repertorio, el horario de apertura de puertas y los enlaces de venta de entradas.
 
 ## El Inalpi Arena por dentro
 

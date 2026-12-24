@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tainan-moonrock-cafe
-srcHash: '4cc3ad04240b'
+srcHash: '3140ea33c0c6'
 title: 'Moonrock Cafe: guía de viaje de Tainan'
 description: Moonrock Cafe es una elegante coctelería de luz tenue situada en Tainan (Taiwán).
 quickAnswer: Moonrock Cafe es una elegante coctelería de luz tenue situada en Tainan (Taiwán). Aunque el nombre invite a pensar lo contrario, aquí no se viene a tomar café. El local figura en la lista Asia's 50 Best Bars 2026 y es famoso por su whisky flambeado con sabor a beicon, que se acompaña de platos como los raviolis de foie gras. Un reconocimiento así llena las mesas enseguida, de modo que conviene consultar el horario vigente y reservar antes de ir.
@@ -49,4 +49,4 @@ Lo ideal es cenar primero comida callejera y dejar el bar para más tarde. La cu
 
 Consulte la dirección en las redes sociales del propio bar, ya que al buscar «Moonrock Cafe» en un mapa pueden aparecer cafeterías diurnas con nombres parecidos. Si llega en tren de alta velocidad, se bajará en la estación de Tainan de esa línea (HSR Tainan Station), situada en Guiren, bastante lejos del centro. Desde allí, la línea Shalun le llevará en unos 25 minutos a la estación de ferrocarril de Tainan.
 
-En Tainan la moto es la reina, pero la legislación taiwanesa sobre alcohol al volante es estricta y se aplica con rigor. Para volver, tome un taxi o un Uber: ambos funcionan en toda la ciudad. Antes de salir, compruebe el horario del bar en sus páginas oficiales, pues no estaba confirmado cuando se redactó esta guía.
+En Tainan la moto es la reina, pero la legislación taiwanesa sobre alcohol al volante es estricta y se aplica con rigor. Para volver, tome un taxi o un Uber: ambos funcionan en toda la ciudad. Antes de salir, compruebe el horario del bar en sus páginas oficiales.

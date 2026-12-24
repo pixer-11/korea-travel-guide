@@ -55,11 +55,11 @@ Running it over a full weekend means you get days as well as nights. Most out-of
 
 Tickets and the schedule are published on biletebi.ge, in the concerts section of the site's English version. Biletebi is the platform Georgians use for most concerts and live events, and it takes international bank cards.
 
-Prices and running times are on that listing, so they aren't repeated here. Festival-goers usually keep the e-ticket on their phone with a screenshot as backup, because mobile data can drop inside a packed venue.
+Prices and running times are on that listing. Festival-goers usually keep the e-ticket on their phone with a screenshot as backup, because mobile data can drop inside a packed venue.
 
 ## Junkyard: the venue
 
-Junkyard is the festival's home for all three nights. The exact address and door details appear with the event listing on biletebi.ge. That listing is the most reliable source, since the venue's layout and entrance arrangements are not described here.
+Junkyard is the festival's home for all three nights. The exact address and door details appear with the event listing on biletebi.ge. That listing is the most reliable source.
 
 Like most venues in the city, it sits within Tbilisi's compact urban core rather than out in a field. That matters in February. Nobody is camping, there is no mud, and between sets your hotel is a taxi ride away, not a shuttle bus.
 

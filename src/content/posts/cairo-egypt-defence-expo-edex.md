@@ -60,7 +60,7 @@ Most visitors base themselves in New Cairo and the Fifth Settlement, or near the
 
 ## Registration and badges
 
-There is no general-admission ticket to buy at the gate. Access runs through registration for industry professionals, government and military delegations, and accredited media. The organiser publishes the dates, visitor categories and registration links on the official EDEX website, and no price is given here.
+There is no general-admission ticket to buy at the gate. Access runs through registration for industry professionals, government and military delegations, and accredited media. The organiser publishes the dates, visitor categories and registration links on the official EDEX website.
 
 Badge collection involves identity checks. International attendees usually carry the passport they registered with, and security screening at the entrance is thorough. Large bags slow the process, so regulars tend to carry a slim briefcase or nothing at all.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-egypt-defence-expo-edex
-srcHash: '5a62812c64f7'
+srcHash: '9351dbb6b6bd'
 title: 'Egypt Defence Expo (EDEX): fechas, entradas y recinto (El Cairo)'
 description: La Egypt Defence Expo (EDEX), la feria internacional bienal de defensa y seguridad de Egipto, tiene su edición de 2026 programada para diciembre en el Centro Internacional de Exposiciones de Egipto, en Nuevo Cairo.
 quickAnswer: La edición de 2026 de la Egypt Defence Expo (EDEX) está programada para diciembre de 2026 en el Centro Internacional de Exposiciones de Egipto (Egypt International Exhibition Centre), en Nuevo Cairo. Este recinto acoge cada dos años la feria internacional de defensa y seguridad del país. No se venden entradas en taquilla, ya que el acceso exige inscribirse como visitante profesional. Las fechas exactas y los enlaces de inscripción figuran en la web oficial de EDEX, donde los publica el organizador.
@@ -37,7 +37,7 @@ La mayoría de los visitantes se aloja en Nuevo Cairo y el Quinto Asentamiento (
 
 ## Inscripción y acreditaciones
 
-En la entrada no se vende ninguna entrada general. El acceso exige inscribirse y está reservado a profesionales del sector, delegaciones gubernamentales y militares y prensa acreditada. El organizador publica en la web oficial de EDEX las fechas, las categorías de visitante y los enlaces de inscripción; esta guía no indica precios.
+En la entrada no se vende ninguna entrada general. El acceso exige inscribirse y está reservado a profesionales del sector, delegaciones gubernamentales y militares y prensa acreditada. El organizador publica en la web oficial de EDEX las fechas, las categorías de visitante y los enlaces de inscripción.
 
 Para recoger la acreditación hay que pasar un control de identidad. Los asistentes internacionales suelen llevar el pasaporte con el que se inscribieron, y en la entrada el control de seguridad es minucioso. Como los bolsos grandes ralentizan el trámite, los habituales prefieren llevar un maletín fino o ir sin nada.
 

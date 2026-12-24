@@ -103,7 +103,7 @@ The top terrace is enclosed by a protective mesh fence. Photographers usually pu
 
 The square is crowded from morning to evening, and the tower's staircase backs up quickly. It's one of the most-climbed monuments in Florence. At the moment the doors open at 8:15am and close at 6:45pm. These hours change with the season and on some holidays, so check the official Duomo site for this month's times.
 
-On weekends, the quietest stretch is usually 9am–10am. Try not to arrive between 10am and 11am, or between 3pm and 6pm. That's when the stairwell slows to a shuffle and the terrace gets crowded with people waiting at the fence. We don't have reliable weekday patterns, but arriving soon after opening is the safest bet on any day.
+On weekends, the quietest stretch is usually 9am–10am. Try not to arrive between 10am and 11am, or between 3pm and 6pm. That's when the stairwell slows to a shuffle and the terrace gets crowded with people waiting at the fence. Arriving soon after opening is the safest bet on any day.
 
 Late afternoon brings warmer light on the dome, but on weekends it overlaps with the busy hours. Expect to queue for it.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: buenos-aires-daniel-caesar
-srcHash: '125daf10bb90'
+srcHash: '31716cc4abca'
 title: 丹尼尔·凯撒布宜诺斯艾利斯演唱会：日期、门票与场馆
 description: 丹尼尔·凯撒布宜诺斯艾利斯站的演出日期为2026年12月5日，地点是奥夫拉斯体育馆（Estadio Obras Sanitarias）。场馆位于临河的努涅斯区（Núñez），地处解放者大道（Avenida del Libertador）。
 quickAnswer: 丹尼尔·凯撒布宜诺斯艾利斯站的演出日期为2026年12月5日，地点是临河的努涅斯区（Núñez）解放者大道（Avenida del Libertador）上的奥夫拉斯体育馆（Estadio Obras Sanitarias）。这座室内场馆被当地人称作“摇滚圣殿”（el Templo del Rock），规模比附近几座大球场小得多。前往观演的人通常搭乘米特雷线火车（Tren Mitre）到努涅斯站，或者坐沿解放者大道行驶的公交车（colectivo）。
@@ -34,7 +34,7 @@ faq:
 - ***NEVER ENOUGH***（2023）：收录《Always》和《Let Me Go》。
 - **合作曲目**：与贾斯汀·比伯、Giveon合作的《Peaches》为他赢得了更广泛的流行乐听众。
 
-本文不提供具体歌单。可以预期的是，这会是一场带有福音色彩、以人声和吉他为核心的演出，而非以舞美制作取胜。
+可以预期的是，这会是一场带有福音色彩、以人声和吉他为核心的演出，而非以舞美制作取胜。
 
 ## 走进“摇滚圣殿”
 

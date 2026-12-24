@@ -52,7 +52,7 @@ The timing came from diplomacy. Festival Lotus was scheduled alongside the Franc
 
 November is the start of the dry season. The rains ease off and the humidity drops, which makes it one of the more comfortable months for walking around Angkor. Summit weeks usually bring delegations, press and extra security. Central hotels tend to fill up, and some roads can close at short notice.
 
-## Tickets, Sessions and What This Guide Leaves Out
+## Tickets and Sessions
 
 With almost three weeks on the calendar, the festival was designed less as a single concert and more as a place to drop into. No single headline night anchored the announcement.
 

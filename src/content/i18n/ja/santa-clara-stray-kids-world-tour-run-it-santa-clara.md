@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: santa-clara-stray-kids-world-tour-run-it-santa-clara
-srcHash: '80f99c63a5ed'
+srcHash: '9b65cacbc54f'
 title: Stray Kids World Tour [RUN IT] - Santa Clara：日程・チケット・会場ガイド（サンタクララ）
 description: Stray Kids World Tour [RUN IT] - Santa Clara は、カリフォルニア州サンタクララのリーバイス・スタジアム（Levi's Stadium）でのスタジアム公演です。日程は2027年5月22日です。
 quickAnswer: Stray Kids World Tour [RUN IT] - Santa Clara は、カリフォルニア州サンタクララのリーバイス・スタジアム（Levi's Stadium）でのスタジアム公演で、日程は2027年5月22日です。チケットとイベントの詳細は、livenation.com にあるライブ・ネイション（Live Nation）のイベントページに掲載されています。ファンの多くは、VTAライトレールか近郊列車でスタジアムすぐそばのグレート・アメリカ駅へ向かいます。
@@ -28,7 +28,7 @@ faq:
 
 チケット販売を担当するのはライブ・ネイション（Live Nation）です。livenation.com のイベントページには、この公演のチケットへのリンク、座席の種類、会場情報が掲載されています。ファンダム「STAY」のファンの間では、このページが本公演の情報源として一本化されているのが通例です。
 
-K-POPの大規模スタジアム公演では、リセール価格の変動が激しくなりがちです。最も安心なのは、公式の livenation.com のページか、そこからリンクされたスタジアム公式の窓口で購入したチケットです。価格はそちらに掲載されているため、ここでは記載していません。
+K-POPの大規模スタジアム公演では、リセール価格の変動が激しくなりがちです。最も安心なのは、公式の livenation.com のページか、そこからリンクされたスタジアム公式の窓口で購入したチケットです。チケットの価格もそちらに掲載されています。
 
 ## リーバイス・スタジアムへのアクセス
 

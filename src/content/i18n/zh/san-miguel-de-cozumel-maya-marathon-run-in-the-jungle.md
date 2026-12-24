@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-miguel-de-cozumel-maya-marathon-run-in-the-jungle
-srcHash: '7a4db9b21fe0'
+srcHash: 'ae591ad88879'
 title: 玛雅马拉松——丛林奔跑（Maya Marathon - Run in the Jungle）：日期、报名与举办地（圣米格尔-德科苏梅尔）
 description: 玛雅马拉松——丛林奔跑是一项为期多天的跑步度假行程，大本营设在墨西哥圣米格尔-德科苏梅尔（San Miguel de Cozumel），日程为2026年12月11日至15日，比赛日为12月13日（星期日）。
 quickAnswer: 玛雅马拉松——丛林奔跑（Maya Marathon - Run in the Jungle）是一项为期多天的跑步度假行程，大本营设在墨西哥圣米格尔-德科苏梅尔（San Miguel de Cozumel），日程为2026年12月11日至15日，比赛日为12月13日（星期日）。跑者可在全程马拉松、半程马拉松和10公里三个项目中任选其一。行程套餐详情及报名信息由主办方Wild Marathon发布在wildmarathon.com/mayamarathon/上。
@@ -28,7 +28,7 @@ faq:
 - 半程马拉松
 - 10公里
 
-赛前几天可以让身体慢慢适应加勒比海的炎热，赛后几天则留给恢复。行程安排、报名方式以及套餐所含内容，均由主办方Wild Marathon发布在wildmarathon.com/mayamarathon/上。价格只在该网站上公布，因此本文不作列出。
+赛前几天可以让身体慢慢适应加勒比海的炎热，赛后几天则留给恢复。行程安排、报名方式以及套餐所含内容，均由主办方Wild Marathon发布在wildmarathon.com/mayamarathon/上。价格只在该网站上公布。
 
 ## 以海岛小城为大本营
 

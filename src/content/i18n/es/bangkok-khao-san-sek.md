@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-khao-san-sek
-srcHash: 'b0c953208678'
+srcHash: '9cf61dc30662'
 title: Khao San Sek en Bangkok
 description: 'Khao San Sek es un restaurante de Bangkok recién inaugurado y liderado por la chef Pam que ya está dando de qué hablar por colocar en el centro de cada plato los cinco ingredientes fundamentales de Tailandia: arroz, chile, coco, salsa de pescado y azúcar de palma.'
 quickAnswer: 'Khao San Sek es un restaurante de Bangkok recién inaugurado y liderado por la chef Pam que ya está dando de qué hablar por colocar en el centro de cada plato los cinco ingredientes fundamentales de Tailandia: arroz, chile, coco, salsa de pescado y azúcar de palma. Como fue nombrado la apertura más interesante del año en la lista Top Tables 2026 de BK Magazine, es de esperar que la demanda de mesas sea alta, así que conviene llamar o reservar en línea con anticipación en lugar de presentarse sin aviso. Conviene pensarlo como una comida de destino y no como algo rápido, y confirmar directamente con el restaurante los horarios vigentes y su política de reservas antes de ir.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué tipo de comida sirve Khao San Sek?
     a: Es un restaurante tailandés liderado por la chef Pam y construido en torno a cinco ingredientes fundamentales —arroz, chile, coco, salsa de pescado y azúcar de palma—, con un enfoque descrito como una auténtica clase magistral y no como una fusión típica ni un menú pensado para turistas.
   - q: ¿Cuánto cuesta una comida?
-    a: Al tratarse de una apertura reciente, todavía no se han publicado precios exactos de forma amplia. Conviene esperar tarifas propias de un restaurante conceptual liderado por un chef, más que de comida callejera informal, y confirmar directamente los precios del menú vigente antes de la visita.
+    a: Conviene esperar tarifas propias de un restaurante conceptual liderado por un chef, más que de comida callejera informal, y confirmar directamente los precios del menú vigente antes de la visita.
   - q: ¿Cuál es la mejor época para visitarlo?
     a: La temporada fresca de Bangkok, aproximadamente de noviembre a febrero, suele ser la más agradable para salir a comer y recorrer la ciudad, aunque al ser un restaurante nuevo y muy comentado, Khao San Sek puede estar lleno durante todo el año, por lo que conviene reservar sin importar la temporada.
   - q: ¿Cuánto tiempo debo planear para una comida aquí?
@@ -30,7 +30,7 @@ El eje del concepto es precisamente ese enfoque en cinco ingredientes. En vez de
 
 Este tipo de narrativa centrada en el ingrediente es común en la alta cocina japonesa y nórdica, pero rara vez se aplica a los productos básicos tailandeses, lo que en parte explica por qué está atrayendo la atención de la crítica local y no solo reseñas turísticas.
 
-Como el restaurante es nuevo, todavía no se ha publicado un menú completo, así que conviene ir con la expectativa de una propuesta guiada por el chef, posiblemente de temporada o en evolución, y no de una carta fija con los clásicos pad thai y curry verde.
+En este restaurante recién abierto cabe esperar una propuesta guiada por el chef, que podría cambiar con las temporadas o evolucionar con el tiempo, en lugar de una carta fija con los clásicos pad thai y curry verde.
 
 ## Cómo planear tu visita
 
@@ -38,7 +38,7 @@ Dado el reconocimiento de Top Tables, es de esperar que Khao San Sek se llene r�
 
 Si todavía no es posible reservar en línea, lo más seguro es llamar con anticipación o revisar la cobertura local reciente —BK Magazine, cuentas de Instagram gastronómicas de Bangkok o el perfil comercial en vivo de Google— en lugar de presentarse sin previo aviso.
 
-En cuanto al presupuesto, conviene pensarlo como una experiencia gastronómica de nivel medio-alto y no como una comida a precio de puesto callejero: los restaurantes conceptuales liderados por un chef en Bangkok, construidos alrededor de una propuesta degustativa y curada, suelen ubicarse por encima del precio de un local informal, aunque al momento de escribir esto no se habían confirmado precios exactos.
+En cuanto al presupuesto, conviene contar con una comida de gama media-alta, lejos de los precios de un puesto callejero. En Bangkok, los restaurantes que ofrecen menús degustación diseñados por el chef suelen ser más caros que los locales informales.
 
 Conviene reservar al menos entre 90 minutos y dos horas para una comida propiamente sentada, si el formato tiende hacia una progresión degustativa a través de los cinco ingredientes centrales.
 

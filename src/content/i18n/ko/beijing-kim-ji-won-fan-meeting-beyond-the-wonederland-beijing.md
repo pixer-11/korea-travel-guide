@@ -1,10 +1,10 @@
 ---
 lang: ko
 slug: beijing-kim-ji-won-fan-meeting-beyond-the-wonederland-beijing
-srcHash: 'd478899e00d3'
+srcHash: 'a4bd4181a779'
 title: '김지원 팬미팅 ''Beyond the Wonederland'' 베이징: 일정, 티켓, 공연장 안내 (베이징)'
 description: 김지원 팬미팅 'Beyond the Wonederland' 베이징 일정은 2027년 1월 16일이며, 티켓 판매처는 UUTIX와 위챗(WeChat)입니다.
-quickAnswer: 김지원 팬미팅 'Beyond the Wonederland' 베이징 일정은 2027년 1월 16일이며, 티켓 판매처는 UUTIX와 위챗(WeChat)입니다. 베이징 공연 주최는 하이지움 스튜디오(HighZium Studio)입니다. 같은 이름으로 아시아 7개 도시를 돈 투어에 뒤이은 일정입니다. 공연장 이름과 좌석 배치도, 가격대는 이 가이드가 아니라 티켓 판매처에 나와 있습니다.
+quickAnswer: 김지원 팬미팅 'Beyond the Wonederland' 베이징 일정은 2027년 1월 16일이며, 티켓 판매처는 UUTIX와 위챗(WeChat)입니다. 베이징 공연 주최는 하이지움 스튜디오(HighZium Studio)입니다. 같은 이름으로 아시아 7개 도시를 돈 투어에 뒤이은 일정입니다. 공연장 이름과 좌석 배치도, 가격대는 티켓 판매처에 나와 있습니다.
 faq:
   - q: 김지원 팬미팅 'Beyond the Wonederland' 베이징 일정은 언제입니까?
     a: 베이징 일정은 2027년 1월 16일 토요일입니다. 같은 제목으로 아시아 7개 도시를 도는 투어에 뒤이은 일정입니다.
@@ -33,7 +33,7 @@ faq:
 - **주최:** 하이지움 스튜디오(HighZium Studio)
 - **티켓 판매처:** UUTIX, 위챗(WeChat)
 
-공연장과 좌석 배치, 시작 시각, 가격대는 모두 티켓 판매처에 나와 있습니다. 이 가이드에는 이에 관한 수치를 싣지 않았습니다. UUTIX와 위챗 외의 곳에서 판매하는 티켓은 공식 판매분이 아닙니다.
+공연장과 좌석 배치, 시작 시각, 가격대는 모두 티켓 판매처에 나와 있습니다. UUTIX와 위챗 외의 곳에서 판매하는 티켓은 공식 판매분이 아닙니다.
 
 ## 공연장 안에서는
 

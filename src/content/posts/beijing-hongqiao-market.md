@@ -33,7 +33,7 @@ place:
 tags:
   - "beijing"
   - "local market"
-quickAnswer: "Hongqiao Market is a multi-storey indoor market in Dongcheng, Beijing, directly across Tiantan Donglu from the east gate of the Temple of Heaven, and it is best known for pearls. Take Line 5 to Tiantandongmen Station, give yourself 1.5 to 2 hours, and expect to haggle on every purchase. Opening hours aren't listed here, so check them before you go."
+quickAnswer: Hongqiao Market is a multi-storey indoor market in Dongcheng, Beijing, directly across Tiantan Donglu from the east gate of the Temple of Heaven, and it is best known for pearls. Take Line 5 to Tiantandongmen Station, give yourself 1.5 to 2 hours, and expect to haggle on every purchase. Check the market's opening hours before you go.
 faq:
   - q: "How do I get to Hongqiao Market by subway?"
     a: "Take Line 5 to Tiantandongmen Station (Temple of Heaven East Gate). The market is a short walk away on Tiantan Donglu, opposite the temple's east entrance. From Wangfujing, transfer to Line 5 at Dongdan (Line 1) or Chongwenmen (Line 2)."

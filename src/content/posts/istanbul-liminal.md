@@ -49,7 +49,7 @@ The best-known result is "Another Perspective," a reworking of the Negroni. If y
 
 Suadiye sits on the Marmara coast side of Kadıköy, one of several beachfront-adjacent neighbourhoods that have gentrified steadily over the past decade without losing their residential character. It's reachable from central Istanbul via the Marmaray rail line or a ferry to Kadıköy proper followed by a taxi or dolmuş (shared minibus) onward, since Suadiye itself sits a bit further along the coast than the main Kadıköy ferry terminal.
 
-Because the bar is genuinely new, exact opening hours weren't published clearly enough to state with confidence here. Check the venue's current hours and whether reservations are needed before you go, especially on a weekend, since new openings in Istanbul tend to fill fast in their first year while word is still spreading.
+The bar has only just opened. Check the venue's current hours and whether reservations are needed before you go, especially on a weekend, since new openings in Istanbul tend to fill fast in their first year while word is still spreading.
 
 ## Why it's part of Suadiye's changing scene
 

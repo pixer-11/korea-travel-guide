@@ -71,7 +71,7 @@ From the outside, the Hong Kong Coliseum is a concrete pyramid balanced on its p
 
 Most Cantonese pop concerts here use a centre stage, with seating rising steeply on all four sides. Because there's no back wall, there are few truly bad seats. Higher rows show you the whole stage and the lighting rig. The floor and lower blocks put you within a few rows of the performer as the stage turns or he walks its edges.
 
-The venue is run by Hong Kong's Leisure and Cultural Services Department. Prices, the seating plan and resale rules sit with the ticketing platform the promoter uses for this tour. This page lists none of them.
+The venue is run by Hong Kong's Leisure and Cultural Services Department. Prices, the seating plan and resale rules sit with the ticketing platform the promoter uses for this tour.
 
 ## Getting to Hung Hom
 

@@ -34,7 +34,7 @@ faq:
   - q: How do I get to KINTEX from Seoul?
     a: Take Seoul Subway Line 3 to Daehwa Station, the end of the line, then walk or take a short taxi to KINTEX. The trip from central Seoul takes about an hour. From Gimpo Airport, a taxi is the most direct option.
   - q: Who is performing at SBS Gayo Daejeon 2026?
-    a: The show features top K-pop acts, and SBS announces the lineup through its official channels. This guide doesn't list individual names.
+    a: The show features top K-pop acts, and SBS announces the lineup through its official channels.
   - q: Where should I stay for the show?
     a: Most visitors stay in Ilsan, around Jeongbalsan, Juyeop or the KINTEX area. That avoids the long late-night trip back to central Seoul after the broadcast ends.
   - q: What is the weather like in Goyang in late December?
@@ -52,7 +52,7 @@ Gayo Daejeon is a fixture of the Korean holiday season. Families watch it on tel
 
 ## What the Night Looks Like
 
-The show runs as a long broadcast, not a standard concert. Expect a stack of acts with short sets, collaboration stages and special performances put together for the year-end slot. SBS announces the specific lineup through its own channels, and this guide doesn't guess at it.
+The show runs as a long broadcast, not a standard concert. Expect a stack of acts with short sets, collaboration stages and special performances put together for the year-end slot. SBS announces the specific lineup through its own channels.
 
 Because it is live television, the pacing belongs to the broadcast:
 

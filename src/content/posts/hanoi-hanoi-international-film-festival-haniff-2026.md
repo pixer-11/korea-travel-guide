@@ -55,7 +55,7 @@ The calendar has two fixed bookends. The opening ceremony falls on the first eve
 
 The days in between are for films. In past editions, screenings ran at several cinemas across the city at the same time, from morning into the evening. Panel discussions and industry talks with visiting filmmakers ran alongside them.
 
-The full film list and screening schedule are published by the festival itself. This guide doesn't list titles or times.
+The full film list and screening schedule are published by the festival itself.
 
 ## The Vietnam National Convention Center
 
