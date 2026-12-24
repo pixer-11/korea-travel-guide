@@ -75,18 +75,19 @@ tags:
   - "night view"
 quickAnswer: "John-Suwan Viewpoint sits on Koh Tao's southern tip above Chalok Baan Kao. A short, steep scramble over granite boulders takes you to a lookout over two bays at once. It's calmest from 7am–9am on any day. On weekends, avoid 11am–7pm, when the top boulders fill up."
 faq:
-  - q: "When is the quietest time to visit John-Suwan Viewpoint?"
-    a: "The usual forecast is quietest from 7am–9am every day, and again in the evening: 9pm–11pm on weekdays and 8pm–11pm on weekends. Avoid 11am–7pm on weekends, when the summit boulders are busiest."
-  - q: "How hard is the hike?"
-    a: "It's short but steep. You climb dirt steps and then scramble over boulders, using fixed ropes in places. Most fit people reach the top in 15–20 minutes. Wear shoes with real grip, not flip-flops."
-  - q: "How do I get to the trailhead?"
-    a: "It's at the end of the road beyond Chalok Baan Kao on Koh Tao's south coast, near Freedom Beach. A taxi or scooter from the Mae Haad pier takes about 15 minutes. Take the last steep stretch carefully."
-  - q: "How long should I allow?"
-    a: "Allow 1–1.5 hours for the climb up, time on the top and the walk down. Add a swim at Freedom Beach or breakfast in Chalok Baan Kao if you want to make a morning of it."
-  - q: "Do I need to pay to enter?"
-    a: "Yes, you pay at the booth by the entrance, where the current price is posted. Bring Thai baht in cash."
+  - q: When is the quietest time to visit John-Suwan Viewpoint?
+    a: The summit is usually quietest from 7am to 9am, any day of the week. Avoid 11am–7pm on weekends, when the summit boulders are busiest.
+  - q: How hard is the hike?
+    a: It's short but steep. You climb dirt steps and then scramble over boulders, using fixed ropes in places. Most fit people reach the top in 15–20 minutes. Wear shoes with real grip, not flip-flops.
+  - q: How do I get to the trailhead?
+    a: It's at the end of the road beyond Chalok Baan Kao on Koh Tao's south coast, near Freedom Beach. A taxi or scooter from the Mae Haad pier takes about 15 minutes. Take the last steep stretch carefully.
+  - q: How long should I allow?
+    a: Allow 1–1.5 hours for the climb up, time on the top and the walk down. Add a swim at Freedom Beach or breakfast in Chalok Baan Kao if you want to make a morning of it.
+  - q: Do I need to pay to enter?
+    a: Yes, you pay at the booth by the entrance, where the current price is posted. Bring Thai baht in cash.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two bays from one boulder
@@ -111,7 +112,7 @@ Most fit walkers reach the top in 15–20 minutes. Coming down is harder on the 
 
 Timing matters more here than anywhere else on the island. On both weekdays and weekends, the quietest stretch is 7am–9am, while the rock is still cool and the light falls low across Shark Bay. Steer clear of 11am–7pm on weekends. That's when people queue for the summit boulder and the narrow rope sections get jammed both ways.
 
-Evenings are also forecast to be quiet: 9pm–11pm on weekdays and 8pm–11pm on weekends. Google lists the trail as open around the clock. Even so, scrambling over boulders in the dark is risky, so only try it with a proper headlamp and a companion. Hours can change, so check at the entrance.
+On weekdays, the busiest stretch usually runs from 11am to 6pm. The trail is open around the clock. Even so, scrambling over boulders in the dark is risky, so only try it with a proper headlamp and a companion. Hours can change, so check at the entrance.
 
 How it works on the ground:
 

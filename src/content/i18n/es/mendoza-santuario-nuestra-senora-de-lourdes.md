@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mendoza-santuario-nuestra-senora-de-lourdes
-srcHash: '5edadd027a7f'
+srcHash: '961d47d30831'
 title: 'Santuario Nuestra Señora de Lourdes: guía de viaje de Mendoza'
 description: En El Challao, al pie de los cerros que se alzan al noroeste del centro de Mendoza, se encuentran la iglesia y la gruta de peregrinación del Santuario Nuestra Señora de Lourdes (P. Julio Valicenti 3530). Con una valoración de 4.7★ (12,654 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En El Challao, sobre las laderas que se alzan al noroeste del centro de Mendoza, se levantan la iglesia y la gruta de peregrinación del Santuario Nuestra Señora de Lourdes, en P. Julio Valicenti 3530. Entre semana, los momentos más tranquilos van de 9 a. m. a 11 a. m. y de 8 p. m. a 9 p. m. Durante el fin de semana conviene evitar las franjas de 10 a. m. a 2 p. m. y de 4 p. m. a 8 p. m., que son las de mayor afluencia. Como los horarios de apertura no están confirmados, le recomendamos verificarlos antes de ir.
+quickAnswer: En El Challao, sobre las laderas que se alzan al noroeste del centro de Mendoza, se levantan la iglesia y la gruta de peregrinación del Santuario Nuestra Señora de Lourdes, en P. Julio Valicenti 3530. El santuario suele estar más tranquilo entre semana, de 9 a. m. a 11 a. m. Durante el fin de semana conviene evitar las franjas de 10 a. m. a 2 p. m. y de 4 p. m. a 8 p. m., que son las de mayor afluencia. Consulte el horario de apertura antes de salir hacia El Challao.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Santuario Nuestra Señora de Lourdes?
-    a: Entre semana hay menos gente de 9 a. m. a 11 a. m. y de 8 p. m. a 9 p. m. El fin de semana, la única franja tranquila es la de 8 p. m. a 9 p. m. Las horas de mayor afluencia del sábado y el domingo van de 10 a. m. a 2 p. m. y de 4 p. m. a 8 p. m., así que conviene evitarlas. Los horarios de apertura no están confirmados, de modo que es mejor consultarlos antes de ir.
+    a: De lunes a viernes suele haber menos gente de 9 a. m. a 11 a. m. Si va en fin de semana, procure llegar antes de las 10 a. m. Las horas de mayor afluencia del sábado y el domingo van de 10 a. m. a 2 p. m. y de 4 p. m. a 8 p. m., así que conviene evitarlas. Compruebe a qué hora abre el santuario el día de su visita.
   - q: ¿Cómo se llega al santuario desde el centro de Mendoza?
     a: El santuario está en P. Julio Valicenti 3530, en El Challao, al noroeste del centro. Lo más sencillo es ir en taxi o en un vehículo de aplicación. También llegan colectivos urbanos, pero el pasaje se abona con la tarjeta recargable SUBE. Antes de salir, consulte el recorrido vigente en una aplicación de transporte.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
@@ -54,11 +54,11 @@ Si se encuentra en Mendoza en esas fechas, verá el santuario en su momento de m
 
 ## Cuándo ir para encontrar calma
 
-La afluencia de visitantes sigue un patrón claro. Entre semana, los momentos más tranquilos son de 9 a. m. a 11 a. m. y, de nuevo, de 8 p. m. a 9 p. m. El fin de semana, la única franja serena va de 8 p. m. a 9 p. m.
+Para visitar la gruta con calma, vaya entre semana de 9 a. m. a 11 a. m., cuando suele haber menos visitantes. Los fines de semana conviene llegar antes de las 10 a. m., cuando empieza a llegar más gente.
 
 Procure no llegar un sábado o un domingo entre las 10 a. m. y las 2 p. m., ni entre las 4 p. m. y las 8 p. m. Son las horas de mayor concurrencia, en las que las familias y los grupos turísticos llenan la gruta y el estacionamiento. Ir una mañana entre semana tiene otra ventaja: evitará recorrer el sendero sin sombra en las horas más calurosas de una tarde de verano mendocina.
 
-Los horarios de apertura pueden variar por las celebraciones y las festividades. Consúltelos antes de ir, sobre todo si quiere aprovechar alguna de las franjas de la noche.
+Los horarios de apertura pueden variar por las celebraciones y las festividades. Compruebe el horario del día antes de subir al santuario.
 
 ## Cómo comportarse en la gruta
 

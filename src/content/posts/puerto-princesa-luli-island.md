@@ -54,27 +54,21 @@ place:
 tags:
   - puerto princesa
   - top attraction
-quickAnswer: >-
-  Luli Island is a sliver of white sandbar off Puerto Princesa that only fully
-  appears at low tide, reachable by a 30–40 minute boat ride from Honda Bay's
-  Santa Lourdes wharf. It's usually visited as part of an Honda Bay
-  island-hopping tour alongside Starfish Island or Cowrie Island. Weekend crowds
-  peak between 8am and 3pm, so aim for an early departure or, if you're staying
-  nearby overnight, the quieter evening stretch.
+quickAnswer: Luli Island is a sliver of white sandbar off Puerto Princesa that only fully appears at low tide, reachable by a 30–40 minute boat ride from Honda Bay's Santa Lourdes wharf. It's usually visited as part of an Honda Bay island-hopping tour alongside Starfish Island or Cowrie Island. Weekend crowds usually peak between 8am and 3pm, so ask your boat operator about an early departure.
 faq:
   - q: How do I get to Luli Island from Puerto Princesa?
     a: Take a tricycle or Grab to Santa Lourdes Wharf (about 20 minutes from downtown), then join a Honda Bay island-hopping boat tour, which takes roughly 30–40 minutes to reach Luli Island.
   - q: How much does it cost to visit?
     a: Expect to pay a Puerto Princesa eco-tourism fee at the wharf, a boat tour package fee, and a small separate entrance fee on Luli Island itself. Bring cash in small bills, since exact costs vary by season and operator.
   - q: When is the best time to visit Luli Island?
-    a: Go early on a low-tide morning for the full sandbar. Weekends get crowded between 8am and 3pm, so an early departure helps you beat the rush; the calmest window overall is 9pm–11pm, though that's mainly relevant if you're staying overnight nearby.
+    a: Go early on a low-tide morning for the full sandbar. Ask for an early boat if you can. The island is usually busiest from 9am to 1pm on weekdays and from 8am to 3pm on weekends.
   - q: How long should I plan to spend there?
     a: Most tours allot about an hour at Luli Island as part of a longer Honda Bay itinerary covering two or three islands total. It's not usually a full standalone day trip.
   - q: Can I visit Luli Island on its own, without a group tour?
     a: It's possible to charter a private boat from Santa Lourdes Wharf, but most visitors combine it with nearby islands like Starfish or Cowrie Island in one package for better value.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -116,7 +110,7 @@ Luli Island isn't a well-known name outside Palawan travel circles, so it stays 
 - Pay your Puerto Princesa eco-tourism fee at the city tourism office or wharf booth in cash
 - Tip your boat crew directly in cash at the end of the trip. It's the norm, not an obligation written anywhere
 - Check the tide schedule the night before; a high-tide arrival means a much smaller sandbar
-- The evening lull, 9pm–11pm, only applies if you're overnighting nearby, most day-trippers never see the island this calm since boats stop running by late afternoon
+- If you're going on a weekday, ask about reaching the sandbar before 9am, when the island usually starts getting busy
 
 The biggest mistake visitors make is treating Luli Island as a standalone destination worth a dedicated trip. It's a short, worthwhile pause within a longer Honda Bay itinerary. Plan your day around the whole bay, not just this one sandbar.
 

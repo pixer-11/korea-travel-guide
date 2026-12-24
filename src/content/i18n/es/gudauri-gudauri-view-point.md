@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: gudauri-gudauri-view-point
-srcHash: 'a84025eb557f'
+srcHash: 'd6c68eebd9ec'
 title: 'Mirador de Gudauri: guía de viaje (4.8★)'
 description: 'Junto a la Carretera Militar Georgiana, poco al norte de Gudauri, el Monumento a la Amistad Ruso-Georgiana despliega su arco de hormigón pintado sobre un profundo valle del Gran Cáucaso. 4.8★ (10,460 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Poco al norte de Gudauri, junto a la Carretera Militar Georgiana, se encuentra el mirador de Gudauri. Allí el Monumento a la Amistad Ruso-Georgiana, de hormigón pintado, traza su curva sobre un profundo valle del Gran Cáucaso. Al tratarse de un mirador al aire libre, puede visitarse a cualquier hora, aunque el momento más tranquilo suele ser de 7am a 8am. Conviene evitar los fines de semana entre las 11am y las 6pm, cuando las furgonetas de excursiones y el tráfico que va a Kazbegi abarrotan el apartadero.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador de Gudauri?
-    a: Entre semana, las horas más tranquilas suelen ser de 7am a 8am y de 9pm a 11pm. Los fines de semana, las franjas de calma son de 7am a 8am y de 10pm a 11pm. Evite los fines de semana entre las 11am y las 6pm, que es el periodo de mayor afluencia.
+    a: El mirador suele estar más tranquilo de 7am a 8am, incluso los fines de semana. Evite los fines de semana entre las 11am y las 6pm, que es el periodo de mayor afluencia.
   - q: ¿Cómo se llega al mirador de Gudauri desde Tiflis?
     a: En coche, tome la Carretera Militar Georgiana hacia el norte, en dirección a Stepantsminda, y calcule entre dos y dos horas y media de trayecto. También puede subir a una marshrutka con destino a Stepantsminda en la estación de autobuses de Didube y pedir que le dejen en el monumento. Otra opción es apuntarse a una excursión de un día a Kazbegi, ya que la mayoría paran aquí.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -56,7 +56,7 @@ Por esta carretera circulan también camiones pesados con destino a Upper Lars. 
 
 ## Cómo esquivar el gentío del fin de semana
 
-Al ser un simple mirador junto a la carretera, el lugar está abierto las 24 horas del día. Lo que de verdad importa es saber cuándo está tranquilo, y la pauta es clara. Entre semana, las franjas más calmadas suelen ser de 7am a 8am y de 9pm a 11pm. Los fines de semana se repite el patrón, con la salvedad de que la calma nocturna empieza a las 10pm y se prolonga hasta las 11pm.
+Al ser un simple mirador junto a la carretera, el lugar está abierto las 24 horas del día. Lo que de verdad importa es saber cuándo está tranquilo, y la pauta es clara. Tanto entre semana como los fines de semana, suele haber menos gente de 7am a 8am.
 
 Procure no llegar entre las 11am y las 6pm un sábado o un domingo. A esas horas se acumulan los grupos organizados y los excursionistas que van a Kazbegi, y el aparcamiento se llena. Si sale temprano desde Gudauri, tendrá los mosaicos para usted solo y una luz baja y rasante sobre el valle.
 

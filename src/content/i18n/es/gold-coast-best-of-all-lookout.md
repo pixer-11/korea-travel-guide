@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-best-of-all-lookout
-srcHash: '924cc4b73fee'
+srcHash: '383d24d9699f'
 title: 'Best of All Lookout: guía de viaje de Gold Coast (4.8★)'
 description: En el interior montañoso de Gold Coast, al final de Repeater Station Road, en el Parque Nacional Springbrook, se encuentra Best of All Lookout, a una hora o algo más en coche desde la costa. Con 4.8★ (1,456 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el interior montañoso de Gold Coast, justo donde termina Repeater Station Road, en el Parque Nacional Springbrook, se encuentra Best of All Lookout. Desde la costa se llega en coche en una hora o algo más. Un breve paseo por la selva, de unos 600 metros entre ida y vuelta, pasa junto a centenarias hayas antárticas y desemboca en una plataforma con barandilla. Desde ella se contemplan el valle del Tweed, el Wollumbin (Mount Warning) y la costa en dirección a Byron Bay. Los fines de semana, entre las 9am y las 7pm, suele haber más gente, así que, si puede, vaya un día laborable por la mañana.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto dura el paseo hasta Best of All Lookout?
     a: Desde el aparcamiento situado al final de Repeater Station Road parte un sendero corto, de unos 600 metros entre ida y vuelta. La mayoría de la gente lo recorre en 20–30 minutos, a los que conviene sumar el tiempo que se pase junto a las hayas antárticas y en la plataforma.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Por lo general, de 8pm a 10pm los días laborables y de 7pm a 11pm los fines de semana. Si quiere disfrutar de las vistas con luz natural, procure no llegar un fin de semana entre las 9am y las 7pm, ya que es cuando el pequeño aparcamiento suele llenarse. Para ir de día, la mejor opción es una mañana entre semana.
+    a: Entre semana, llegue antes de las 11am, ya que suele haber más gente de 11am a 4pm. Los fines de semana, procure llegar antes de las 9am. Si quiere disfrutar de las vistas con luz natural, procure no llegar un fin de semana entre las 9am y las 7pm, ya que es cuando el pequeño aparcamiento suele llenarse. Para ir de día, la mejor opción es una mañana entre semana.
   - q: ¿Cómo se llega a Best of All Lookout desde Gold Coast?
     a: Hay que conducir hacia el interior pasando por Mudgeeraba y subir por la sinuosa Springbrook Road. Una vez en la meseta, tome Repeater Station Road y sígala hasta el final. Calcule una hora o algo más desde el centro de Gold Coast. Como no hay transporte público, quien no disponga de coche tendrá que contratar una excursión.
   - q: ¿Qué se ve desde el mirador?
@@ -58,7 +58,7 @@ Aunque el mirador es muy conocido, sigue dando la sensación de ser un hallazgo:
 
 - **Evite los fines de semana entre las 9am y las 7pm.** Es entonces cuando suele llenarse el aparcamiento y se forman colas junto a la barandilla para hacer fotos.
 - **Para ver el paisaje con luz natural, vaya entre semana.** A primera hora de la mañana, antes de que suban los excursionistas de un día, la meseta está en su momento más tranquilo.
-- **Las franjas más tranquilas son nocturnas:** por lo general, de 8pm a 10pm los días laborables y de 7pm a 11pm los fines de semana. Actualmente Google indica que el mirador está abierto las 24 horas. Como no hay luces de ningún pueblo cerca, una noche despejada puede ser lo bastante oscura para observar bien las estrellas. Lleve una linterna para el sendero del bosque.
+- **Adelántese a los excursionistas.** El mirador suele empezar a llenarse a las 11am entre semana y a las 9am los fines de semana. El mirador está abierto las 24 horas. Como no hay luces de ningún pueblo cerca, una noche despejada puede ser lo bastante oscura para observar bien las estrellas. Lleve una linterna para el sendero del bosque.
 - **Respete los turnos en la barandilla.** La plataforma es reducida, así que retírese cuando haya terminado de mirar.
 - **No deje nada atrás.** Se trata de un parque nacional sin papeleras en el sendero, de modo que llévese su basura.
 

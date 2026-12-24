@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-joan-of-arc-garden
-srcHash: 'b60b5d1b5ecd'
+srcHash: 'eabbb2baf6d4'
 title: 'Jardín Juana de Arco: guía de viaje de la ciudad de Quebec (4.7★)'
 description: En el borde de las Llanuras de Abraham, a un paso de la Grande Allée y a unos 15 minutos a pie de la Puerta Saint-Louis de la ciudad amurallada, se encuentra el Jardín Juana de Arco (Jardin Jeanne-d'Arc), un jardín floral de trazado formal. Con 4.7★ (871 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
 quickAnswer: El Jardín Juana de Arco (Jardin Jeanne-d'Arc) es un jardín floral de trazado formal situado en el borde de las Llanuras de Abraham, junto a la Grande Allée de la ciudad de Quebec y a unos 15 minutos a pie de la Puerta Saint-Louis de la ciudad amurallada. Los fines de semana, las horas más tranquilas van de 9am a 11am, mientras que la mayor afluencia se concentra entre las 11am y las 3pm. Calcule entre 20 y 40 minutos de visita, o algo más si decide continuar por el Parque de los Campos de Batalla.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Dónde se encuentra exactamente el Jardín Juana de Arco en la ciudad de Quebec?
     a: Está en el borde de las Llanuras de Abraham (Parque Nacional de los Campos de Batalla), entre la Avenue Wilfrid-Laurier y el parque, a pocas manzanas de la Grande Allée. Desde la Puerta Saint-Louis se llega en unos 15 minutos a pie en dirección oeste.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: En fin de semana, las horas más tranquilas son de 9am a 11am, de 5pm a 6pm y de 7pm a 11pm. Entre semana, la hora con menos gente es de 10pm a 11pm. Conviene evitar los fines de semana entre las 11am y las 3pm, la franja de mayor afluencia.
+    a: Los fines de semana suele haber menos gente de 9am a 11am y de 5pm a 6pm. Entre semana no suele haber una hora punta, así que puede ir cuando le convenga. Conviene evitar los fines de semana entre las 11am y las 3pm, la franja de mayor afluencia.
   - q: ¿Cuándo lucen mejor las flores?
     a: Los macizos florecen desde finales de la primavera hasta principios del otoño, y las plantaciones van cambiando a medida que avanza la temporada. En invierno, la nieve cubre el jardín y solo puede contemplarse la estatua.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para recorrer el jardín bastan entre 20 y 40 minutos. Si desea seguir caminando por las Llanuras de Abraham hasta las torres Martello y los miradores sobre el río, añada una hora o más.
   - q: ¿Está abierto el jardín por la noche?
-    a: Actualmente, Google indica que abre las 24 horas. No obstante, las condiciones del parque pueden variar según la estación, por lo que es aconsejable consultar la web de la Comisión de los Campos de Batalla Nacionales antes de una visita nocturna.
+    a: Sí, el jardín abre las 24 horas. No obstante, las condiciones del parque pueden variar según la estación, por lo que es aconsejable consultar la web de la Comisión de los Campos de Batalla Nacionales antes de una visita nocturna.
 ---
 
 ## Un caballo de bronce entre arriates bien recortados
@@ -38,7 +38,7 @@ El paseo, por aceras llanas, dura unos 15 minutos. Si prefiere no caminar, los a
 
 Este es uno de los rincones más tranquilos de la ciudad de Quebec. La mayoría de los visitantes se dirige directamente al Château Frontenac y a las calles del Petit-Champlain, de modo que no es raro tener un banco para usted solo. Los fines de semana, sin embargo, la situación cambia. Procure no llegar entre las 11am y las 3pm del sábado o el domingo, cuando los senderos se llenan de paseantes y de grupos que se detienen a hacer fotos.
 
-En fin de semana, las franjas más tranquilas son de 9am–11am, de 5pm–6pm y de 7pm–11pm. Entre semana, según las previsiones, la hora con menos gente es de 10pm–11pm. Actualmente, Google indica que el jardín abre las 24 horas. Aun así, el horario y la iluminación del parque pueden variar según la estación, por lo que conviene consultar la web de la Comisión de los Campos de Batalla Nacionales antes de acudir a última hora.
+Para recorrer los parterres con calma el fin de semana, vaya de 9am a 11am o de 5pm a 6pm, cuando los senderos suelen estar más despejados. De lunes a viernes puede incluir el jardín en su paseo sin preocuparse por las horas punta. El jardín permanece abierto día y noche. Aun así, el horario y la iluminación del parque pueden variar según la estación, por lo que conviene consultar la web de la Comisión de los Campos de Batalla Nacionales antes de acudir a última hora.
 
 ## Normas de cortesía en el jardín de las Llanuras
 

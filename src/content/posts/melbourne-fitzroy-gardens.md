@@ -76,33 +76,18 @@ quickAnswer: >-
   yourself, and avoid 10am–7pm on weekends, when it is at its busiest.
 faq:
   - q: When is the quietest time to visit Fitzroy Gardens?
-    a: >-
-      On weekends it is quietest from 7am to 8am. On weekdays the quietest
-      window is 10pm to 11pm, though the cottage and Conservatory are closed by
-      then. Avoid 10am to 7pm on weekends, which is the busiest stretch.
+    a: On weekends it is quietest from 7am to 8am. On weekdays, arrive before 10am to avoid the busiest part of the day, which usually lasts until 4pm. Avoid 10am to 7pm on weekends, which is the busiest stretch.
   - q: How do I get to Fitzroy Gardens by public transport?
-    a: >-
-      Take a City Loop train to Parliament Station, exit via Macarthur Street
-      and walk east a few minutes. Jolimont Station is near the southeast
-      corner, and trams 48 and 75 run along Wellington Parade.
+    a: Take a City Loop train to Parliament Station, exit via Macarthur Street and walk east a few minutes. Jolimont Station is near the southeast corner, and trams 48 and 75 run along Wellington Parade.
   - q: Is Fitzroy Gardens open all the time?
-    a: >-
-      The park is open 24 hours, every day. Cooks' Cottage and the Conservatory
-      have their own hours, so check the City of Melbourne website before
-      planning around them.
+    a: The park is open 24 hours, every day. Cooks' Cottage and the Conservatory have their own hours, so check the City of Melbourne website before planning around them.
   - q: How long should I spend at Fitzroy Gardens?
-    a: >-
-      Allow one to two hours to walk the main avenues and see Cooks' Cottage,
-      the Conservatory, the Tudor Village and the Fairies' Tree. Add more time
-      if you go inside the cottage or stay for a picnic.
+    a: Allow one to two hours to walk the main avenues and see Cooks' Cottage, the Conservatory, the Tudor Village and the Fairies' Tree. Add more time if you go inside the cottage or stay for a picnic.
   - q: What is near Fitzroy Gardens?
-    a: >-
-      Treasury Gardens is directly west, St Patrick's Cathedral is a short walk
-      north, and the Melbourne Cricket Ground is about 15 minutes south through
-      Yarra Park.
+    a: Treasury Gardens is directly west, St Patrick's Cathedral is a short walk north, and the Melbourne Cricket Ground is about 15 minutes south through Yarra Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-09'
+updatedDate: '2026-12-24'
 ---
 
 ## Elm avenues on a flag-shaped plan
@@ -125,7 +110,7 @@ The gardens are compact enough to cover in a single loop. These are the fixed po
 
 Timing matters more here than anywhere else in East Melbourne. Weekends are busiest from 10am to 7pm, when picnic groups take over the lawns and queues build at Cooks' Cottage. Arrive between 7am and 8am on a Saturday or Sunday and the elm avenues are mostly empty. Joggers and dog walkers will be your only company.
 
-On weekdays the quietest time is 10pm to 11pm. That suits a late walk under the trees, but the cottage and Conservatory will be shut.
+On weekdays the gardens tend to be busiest from 10am to 4pm. For a walk under the elms, come before 10am or after 4pm.
 
 Some practical habits:
 

@@ -69,18 +69,19 @@ tags:
   - "viewpoint"
 quickAnswer: "The Vancouver Seawall is a stone-edged waterfront path that runs about 28 km from Coal Harbour through Stanley Park and English Bay to False Creek and Kitsilano. Its best-known stretch is the roughly 9 km loop around Stanley Park. For the best time, go between 7am and 8am on a weekday. On weekends, avoid 9am–7pm, when the wall is at its most crowded."
 faq:
-  - q: "How long does it take to walk or cycle the Vancouver Seawall?"
-    a: "The Stanley Park loop is about 9 km. It takes 2–3 hours on foot with stops, or about an hour by bike. The whole seawall is about 28 km, so most people only do one section in a day."
-  - q: "When is the quietest time to visit the Vancouver Seawall?"
-    a: "BestTime's forecast of typical foot traffic puts the quietest weekday window at 7am–8am and the quietest weekend window at 8pm–11pm. Avoid 9am–7pm on weekends, when it is usually at its busiest."
-  - q: "Which direction should I ride around Stanley Park?"
-    a: "Cyclists, skaters and scooter riders must go counter-clockwise on the Stanley Park seawall, starting from Coal Harbour and finishing at English Bay. Pedestrians can walk in either direction on their side of the path."
-  - q: "How do I get to the seawall without a car?"
-    a: "Waterfront Station (Expo Line, Canada Line, SeaBus) and Burrard Station (Expo Line) are both a short walk from the Coal Harbour stretch. The 19 bus runs to Stanley Park, and Denman Street in the West End has bike rental shops close to the park entrance."
-  - q: "What can I see along the Stanley Park section?"
-    a: "Highlights include Deadman's Island, the Nine O'Clock Gun, the Brockton Point lighthouse and totem poles, and the Girl in a Wetsuit statue. Further on are Lumberman's Arch, the underside of Lions Gate Bridge, Siwash Rock, and Third and Second Beach, before the loop reaches English Bay."
+  - q: How long does it take to walk or cycle the Vancouver Seawall?
+    a: The Stanley Park loop is about 9 km. It takes 2–3 hours on foot with stops, or about an hour by bike. The whole seawall is about 28 km, so most people only do one section in a day.
+  - q: When is the quietest time to visit the Vancouver Seawall?
+    a: The path is usually quietest on weekdays from 7am to 8am. On weekends, start before 9am. Avoid 9am–7pm on weekends, when it is usually at its busiest.
+  - q: Which direction should I ride around Stanley Park?
+    a: Cyclists, skaters and scooter riders must go counter-clockwise on the Stanley Park seawall, starting from Coal Harbour and finishing at English Bay. Pedestrians can walk in either direction on their side of the path.
+  - q: How do I get to the seawall without a car?
+    a: Waterfront Station (Expo Line, Canada Line, SeaBus) and Burrard Station (Expo Line) are both a short walk from the Coal Harbour stretch. The 19 bus runs to Stanley Park, and Denman Street in the West End has bike rental shops close to the park entrance.
+  - q: What can I see along the Stanley Park section?
+    a: Highlights include Deadman's Island, the Nine O'Clock Gun, the Brockton Point lighthouse and totem poles, and the Girl in a Wetsuit statue. Further on are Lumberman's Arch, the underside of Lions Gate Bridge, Siwash Rock, and Third and Second Beach, before the loop reaches English Bay.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Granite on one side, the Pacific on the other
@@ -130,11 +131,11 @@ Off-leash dogs aren't allowed on the seawall, and cyclists who go the wrong way 
 
 ## Timing the loop around the crowds
 
-According to BestTime's forecast of typical foot traffic, the calmest weekday window is 7am–8am. At that hour you mostly share the path with runners, and the light comes in low over Burrard Inlet.
+On weekdays, the seawall tends to be at its quietest from 7am to 8am. At that hour you mostly share the path with runners, and the light comes in low over Burrard Inlet.
 
-Weekends are a different story. Try not to arrive between 9am and 7pm on a Saturday or Sunday. That's when rental bikes, strollers and tour groups fill both lanes, and the stretches near Second Beach and English Bay are slowest. The quietest weekend hours are 8pm–11pm.
+Weekends are a different story. Try not to arrive between 9am and 7pm on a Saturday or Sunday. That's when rental bikes, strollers and tour groups fill both lanes, and the stretches near Second Beach and English Bay are slowest. For a weekend walk, get underway before 9am.
 
-Google currently lists the seawall as open 24 hours. Some forested sections of the Stanley Park loop are dimly lit after dark, though. For a weekend evening walk, stick to the lit English Bay and Coal Harbour stretches, or go out on summer evenings while it's still light. Winter storms sometimes damage sections and close them for repairs. The Vancouver Park Board site lists any current closures.
+The seawall is open day and night. Some forested sections of the Stanley Park loop are dimly lit after dark, though. For a weekend evening walk, stick to the lit English Bay and Coal Harbour stretches, or go out on summer evenings while it's still light. Winter storms sometimes damage sections and close them for repairs. The Vancouver Park Board site lists any current closures.
 
 ## Getting onto the wall
 

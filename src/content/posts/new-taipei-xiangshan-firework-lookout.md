@@ -57,20 +57,21 @@ place:
 tags:
   - "new taipei"
   - "night view"
-quickAnswer: "Xiangshan Firework Lookout is an open-air viewpoint on Xiangshan (Elephant Mountain) in Taipei's Xinyi District, looking straight at Taipei 101. Take the Red Line to Xiangshan Station and climb the trail. On weekends it's usually calmest from 11am–5pm and 10pm–11pm, and busiest from 8am–9am."
+quickAnswer: Xiangshan Firework Lookout is an open-air viewpoint on Xiangshan (Elephant Mountain) in Taipei's Xinyi District, looking straight at Taipei 101. Take the Red Line to Xiangshan Station and climb the trail. On weekends the lookout is usually quietest from 11am–5pm and busiest from 8am–9am.
 faq:
-  - q: "How do I get to Xiangshan Firework Lookout?"
-    a: "Take the Taipei Metro Red Line (Tamsui–Xinyi Line) to Xiangshan Station, the end of the line. Walk to the Elephant Mountain trailhead near Xiangshan Park, then climb the stone stairs up the hill."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's typically calmest from 11am–5pm and from 10pm–11pm. Try not to go between 8am and 9am on Saturdays and Sundays, when morning hikers crowd the trail."
-  - q: "Is it open at night?"
-    a: "Google currently lists it as open 24 hours. It's an outdoor hillside, though, so weather and special events can change access. Bring a torch for the dark stairs on the way down."
-  - q: "Can I watch the New Year's Eve fireworks from here?"
-    a: "Yes. The view of the Taipei 101 midnight fireworks is what the lookout is known for. Expect every spot on Xiangshan to fill hours ahead, so arrive in the afternoon with water and something to sit on."
-  - q: "How hard is the climb?"
-    a: "The Elephant Mountain trail is mostly steep stone steps with handrails. It's short but sweaty in Taipei's humidity. Take water and go at your own pace."
+  - q: How do I get to Xiangshan Firework Lookout?
+    a: Take the Taipei Metro Red Line (Tamsui–Xinyi Line) to Xiangshan Station, the end of the line. Walk to the Elephant Mountain trailhead near Xiangshan Park, then climb the stone stairs up the hill.
+  - q: When is the quietest time to visit?
+    a: On Saturdays and Sundays, you'll usually find the fewest people at the lookout between 11am and 5pm. Try not to go between 8am and 9am on Saturdays and Sundays, when morning hikers crowd the trail.
+  - q: Is it open at night?
+    a: Yes, the lookout is open 24 hours a day. It's an outdoor hillside, though, so weather and special events can change access. Bring a torch for the dark stairs on the way down.
+  - q: Can I watch the New Year's Eve fireworks from here?
+    a: Yes. The view of the Taipei 101 midnight fireworks is what the lookout is known for. Expect every spot on Xiangshan to fill hours ahead, so arrive in the afternoon with water and something to sit on.
+  - q: How hard is the climb?
+    a: The Elephant Mountain trail is mostly steep stone steps with handrails. It's short but sweaty in Taipei's humidity. Take water and go at your own pace.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Taipei 101 fills the view here. It rises from the grid of Xinyi District below you, so close that you can count its stacked segments. Xiangshan Firework Lookout is one of the open viewing spots on Xiangshan, the hill English speakers call Elephant Mountain. The name tells you what it's for: watching the city's biggest fireworks from above, without a ticket or a rooftop bar.
@@ -95,7 +96,7 @@ Things worth carrying:
 
 ## Day, dusk or midnight
 
-Google currently lists the lookout as open 24 hours. It's an outdoor hillside, though, so trail conditions, typhoon closures and special-event arrangements can change that. Check before a late-night trip.
+The lookout is open day and night. It's an outdoor hillside, though, so trail conditions, typhoon closures and special-event arrangements can change that. Check before a late-night trip.
 
 Daytime gives you the clearest look at the basin: the river, the low hills around the city and the tower's shape against the sky. Dusk is when most people come, to watch Taipei 101 and the office blocks light up one by one. After dark, the stairs get dim and slippery, so take the descent slowly.
 
@@ -107,7 +108,7 @@ If you want the experience without the crush, come on an ordinary evening. The s
 
 ## Timing the climb so you have the ledge to yourself
 
-On weekends, the lookout is typically quietest from **11am–5pm** and again from **10pm–11pm**. Try not to arrive between **8am and 9am** on Saturday or Sunday. That's when early hikers pack the stairs and the viewpoints, and you'll be waiting to squeeze onto the steps.
+On weekends, the ledge tends to be least crowded from **11am–5pm**. Try not to arrive between **8am and 9am** on Saturday or Sunday. That's when early hikers pack the stairs and the viewpoints, and you'll be waiting to squeeze onto the steps.
 
 Some trail habits to keep in mind:
 - Keep right on the stairs and step aside to let faster climbers pass. Many of them are regulars doing laps.

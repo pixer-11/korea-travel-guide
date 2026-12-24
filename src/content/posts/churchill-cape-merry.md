@@ -57,38 +57,21 @@ place:
 tags:
   - churchill
   - top attraction
-quickAnswer: >-
-  Cape Merry is the rocky point at the mouth of the Churchill River in
-  Churchill, Manitoba, with an 18th-century stone gun battery and a view across
-  the water to Prince of Wales Fort. In July and August it's one of the best
-  places on land to watch beluga whales. Come by vehicle rather than on foot
-  because of polar bears, and on weekdays aim for 8pm–9pm, when it's quietest.
+quickAnswer: Cape Merry is the rocky point at the mouth of the Churchill River in Churchill, Manitoba, with an 18th-century stone gun battery and a view across the water to Prince of Wales Fort. In July and August it's one of the best places on land to watch beluga whales. Come by vehicle rather than on foot because of polar bears. On weekdays there's usually no particular rush hour.
 faq:
   - q: How do I get to Cape Merry from Churchill town?
-    a: >-
-      Drive, take a taxi or join a tour along Cape Merry Road to the river
-      mouth, past the grain port. Don't walk, because polar bears use this
-      shoreline.
+    a: Drive, take a taxi or join a tour along Cape Merry Road to the river mouth, past the grain port. Don't walk, because polar bears use this shoreline.
   - q: When is the quietest time to visit Cape Merry?
-    a: >-
-      On weekdays it's quietest 8pm–9pm. On weekends it's quietest 3pm–7pm.
-      Avoid weekend slots at 8am–9am, 12pm–1pm, 2pm–3pm and 7pm–11pm, when it's
-      busiest.
+    a: Weekday crowds tend to be fairly even throughout the day. On weekends it's usually quietest from 3pm to 7pm. Avoid weekend slots at 8am–9am, 12pm–1pm, 2pm–3pm and 7pm–11pm, when it's busiest.
   - q: Can I see beluga whales from Cape Merry?
-    a: >-
-      Yes, mostly in July and August, when thousands of belugas come into the
-      Churchill River estuary. Bring binoculars.
+    a: Yes, mostly in July and August, when thousands of belugas come into the Churchill River estuary. Bring binoculars.
   - q: How long should I spend at Cape Merry?
-    a: >-
-      About 45 minutes to an hour for the battery and the view. Stay longer if
-      belugas are surfacing.
+    a: About 45 minutes to an hour for the battery and the view. Stay longer if belugas are surfacing.
   - q: Can I visit Prince of Wales Fort from Cape Merry?
-    a: >-
-      No. You see it across the river, but you can only reach it by boat tour
-      from Churchill's port.
+    a: No. You see it across the river, but you can only reach it by boat tour from Churchill's port.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-21'
+updatedDate: '2026-12-24'
 ---
 ## Bare rock where the river meets the bay
 
@@ -110,10 +93,10 @@ There's more on the water than on the land.
 
 Don't walk out from town. Bears move along this shoreline, especially in October and November while they wait for the bay to freeze, and the rocks give them plenty of cover. Get here by car, taxi or tour van. In summer Parks Canada usually staffs the site. Outside that season, nobody is watching for you.
 
-Google currently lists the site as open 24 hours. That only means it's an open outdoor site, not that staff are there. Parks Canada's website has this season's interpretive programme.
+Cape Merry is open 24 hours a day. That only means it's an open outdoor site, not that staff are there. Parks Canada's website has this season's interpretive programme.
 
 Crowds are easy to plan around:
-- **Quietest on weekdays:** 8pm–9pm.
+- **Weekdays:** there's usually no clear peak, so you can plan around the daylight.
 - **Quietest on weekends:** 3pm–7pm.
 - **Avoid on weekends:** late morning and midday, when the point fills up.
 

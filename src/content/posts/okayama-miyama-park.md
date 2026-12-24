@@ -69,33 +69,18 @@ quickAnswer: >-
   weekday for a calmer daytime walk.
 faq:
   - q: When is the quietest time to visit Miyama Park?
-    a: >-
-      The foot-traffic forecast puts the quietest times at 10pm–11pm on weekdays and
-      9pm–11pm on weekends. Weekends are busy from 8am to 5pm, so for a calm
-      walk in daylight, go on a weekday.
+    a: Try a weekday before 10am, as the park tends to be busiest from 10am to 3pm on weekdays. Weekends are busy from 8am to 5pm, so for a calm walk in daylight, go on a weekday.
   - q: How do I get to Miyama Park from Okayama city?
-    a: >-
-      Take the JR Uno Line from Okayama Station to Tamano, which takes roughly
-      an hour. The park is uphill in the Tai district, so a taxi or car is
-      easiest for the last stretch. Most locals drive.
+    a: Take the JR Uno Line from Okayama Station to Tamano, which takes roughly an hour. The park is uphill in the Tai district, so a taxi or car is easiest for the last stretch. Most locals drive.
   - q: How long should I spend there?
-    a: >-
-      Allow one to two hours to walk around the duck pond and the tree-lined
-      paths. Add more time if you have children on the playground or if you
-      visit the neighbouring Miyama English Garden.
+    a: Allow one to two hours to walk around the duck pond and the tree-lined paths. Add more time if you have children on the playground or if you visit the neighbouring Miyama English Garden.
   - q: Is the park open at night?
-    a: >-
-      The grounds are currently listed as open 24 hours. The late evening is the
-      quietest time, but it's dark, so bring a light and treat it as a stroll,
-      not sightseeing.
+    a: Yes, the park is open 24 hours a day. Bring a torch if you're walking after dark. You'll see more of the pond and trees in daylight.
   - q: What's nearby?
-    a: >-
-      Uno Port in Tamano is the ferry terminal for Naoshima and the other
-      Setouchi art islands, so the park fits easily into a day trip there.
-      Miyama English Garden is at the park's edge.
+    a: Uno Port in Tamano is the ferry terminal for Naoshima and the other Setouchi art islands, so the park fits easily into a day trip there. Miyama English Garden is at the park's edge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-14'
+updatedDate: '2026-12-24'
 ---
 
 ## A pond, a playground and paths under trees
@@ -120,12 +105,12 @@ Most local visitors come by car. On busy weekends the car parks fill along with 
 
 ## Timing around the weekend crowd
 
-The grounds are currently listed as open 24 hours. Typical foot traffic shows weekends stay busy from 8am to 5pm. On a Saturday or Sunday, that covers every daylight hour you'd want for walking.
+The park is open day and night. On weekends it usually stays busy from 8am to 5pm. On a Saturday or Sunday, that covers every daylight hour you'd want for walking.
 
-If you can, go on a weekday instead. The quietest windows in the forecast come late:
+If you can, go on a weekday instead. To avoid the crowds, plan your walk around the hours when the paths usually fill up.
 
-- **Weekdays:** 10pm–11pm
-- **Weekends:** 9pm–11pm
+- **Weekdays:** 10am–3pm
+- **Weekends:** 8am–5pm
 
 After dark the paths are a different place. Bring a torch, and don't expect a sightseeing night walk. For the pond and the trees, a weekday morning is the practical choice. If a weekend is your only option, the busy period ends at 5pm, so a late-afternoon visit is better than arriving at 8am with every family in Tamano.
 

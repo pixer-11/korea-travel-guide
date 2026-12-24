@@ -72,12 +72,12 @@ place:
 tags:
   - nuremberg
   - top attraction
-quickAnswer: The Imperial Castle of Nuremberg (Kaiserburg) stands on the sandstone ridge at the northern edge of Nuremberg's Altstadt, at Burg 17. It is quietest between 10am and 11am on weekdays, and any weekday is your best chance at that window. Avoid weekends between 11am and 4pm, which covers every hour after the first one.
+quickAnswer: The Imperial Castle of Nuremberg (Kaiserburg) stands on the sandstone ridge at the northern edge of Nuremberg's Altstadt, at Burg 17. The castle is open from 9am to 6pm between 26 March and 3 October and from 10am to 4pm between 4 October and 25 March. It closes on 1 January, Shrove Tuesday and 24, 25 and 31 December. Weekday mornings before 11am are the quietest time, and weekends are busiest from 11am to 4pm.
 faq:
   - q: When is the quietest time to visit the Imperial Castle of Nuremberg?
-    a: Weekdays between 10am and 11am. On Monday to Wednesday the castle opens at 10am, so you get that whole window. On Thursday and Friday it also opens at 10am. Avoid weekends from 11am to 4pm, the busiest stretch.
+    a: On weekdays, from opening until about 11am. Weekends are busiest from 11am to 4pm, so on a Saturday or Sunday be at the gate when it opens.
   - q: What are the opening hours?
-    a: Monday to Sunday, 10am to 4pm. Late in the week, the 4pm close means an afternoon arrival leaves little time.
+    a: Daily from 9am to 6pm between 26 March and 3 October, and from 10am to 4pm between 4 October and 25 March. Last entry is about an hour before closing. The castle is shut on 24, 25 and 31 December, 1 January and Shrove Tuesday.
   - q: How long should I spend at the castle?
     a: Two to three hours covers the palace, Double Chapel, museum, Deep Well demonstration and Sinwell Tower. A walk through the free courtyards and the Freiung viewpoint takes under an hour.
   - q: How do I get to the castle?
@@ -99,12 +99,12 @@ What you climb today is really two complexes joined along the ridge. The Kaiserb
 
 ## What's inside the walls
 
-Paying for a ticket gets you into the parts behind closed doors. The outer courtyards are free to walk.
+The outer courtyards are free to walk around. The palace, museum, well and tower need a ticket.
 
-- **The Palas (royal palace):** the great hall and imperial chambers, kept deliberately bare. The timber ceilings and stone floors show you how the emperors' rooms were laid out.
+- **The Palas (royal palace):** the Knights' Hall, the Imperial Hall and the emperors' rooms, with an exhibition upstairs on how the Holy Roman Empire worked.
 - **The Double Chapel (Doppelkapelle):** a Romanesque chapel on two levels. The emperor heard Mass from the upper storey while his household stood below, and an opening between the floors connects them.
-- **The castle museum:** displays of medieval weapons, armour and the workings of imperial rule, which put the bare rooms in context.
-- **The Castle Garden (Burggarten):** terraced gardens along the walls, opened seasonally, so check before you plan around them.
+- **The castle museum:** armour, shields, firearms and other weapons show how fighting for a castle changed over the centuries.
+- **The Castle Garden (Burggarten):** terraced gardens along the walls, open from 26 March to the end of October and shut for the winter.
 
 Allow two to three hours if you want the palace, the museum, the well and the tower. A walk around the courtyards and viewpoints takes under an hour.
 
@@ -114,27 +114,29 @@ Two features here go in opposite directions, and both reveal how a hilltop castl
 
 The Deep Well (Tiefer Brunnen) was cut straight down through the sandstone to reach groundwater, roughly 50 metres below the courtyard. Without it the garrison had no water. You see it on a short guided demonstration rather than on your own: a guide lowers a light into the shaft and pours water so you can count the seconds until it lands. Groups gather at set intervals, so ask at the ticket desk when the next one runs.
 
-The Sinwell Tower (Sinwellturm) is the round keep rising above the inner courtyard. Its stairs are narrow, a real squeeze when two-way traffic meets. From the top you can see the whole old town: the red-tiled roofs, the twin spires of St Sebaldus and St Lorenz, and the line of the city walls bending away south.
+The Sinwell Tower (Sinwellturm) is the round keep at the eastern end of the outer courtyard. Its stairs are narrow, a real squeeze when two-way traffic meets. From the top you can see the whole old town: the red-tiled roofs, the twin spires of St Sebaldus and St Lorenz, and the line of the city walls bending away south.
 
 ## Timing the climb around the crowds
 
-The hours change halfway through the week, and that shapes your whole visit:
+The hours change twice a year and are the same every day of the week:
 
-- **Monday to Sunday:** 10am to 4pm
+- **26 March to 3 October:** 9am to 6pm
+- **4 October to 25 March:** 10am to 4pm
 
-The calmest weekday window is between 10am and 11am. On Monday, Tuesday or Wednesday you get that full hour, because the gates open at 10am. On Thursday and Friday the doors also open at 10am, so one quiet hour is left.
+Last entry is about an hour before closing. The castle is shut on 24, 25 and 31 December, 1 January and Shrove Tuesday.
 
-Weekends are the hard part. From 11am to 4pm is the busiest stretch, and that is everything except the first hour of opening. If Saturday or Sunday is your only option, be at the gate at 10am and head straight for the Sinwell Tower before the stairs clog. On a late-week day, closing at 4pm means an afternoon visit runs out quickly. Don't come after lunch expecting to see everything.
+On weekdays the calmest stretch runs from opening until about 11am. That is two hours in summer and only one in winter, so be there when the gates open.
+
+Weekends are the hard part. The busiest stretch is 11am to 4pm, which in winter is everything except the first hour. If Saturday or Sunday is your only option, be at the gate when it opens and head straight for the Sinwell Tower before the stairs clog. From 4 October to 25 March the castle closes at 4pm and lets the last people in at about 3pm, so come before lunch if you want to see everything.
 
 ## Getting your ticket and moving through
 
-The Kaiserburg is run by the Bavarian Palace Department, which publishes current ticket options and prices on its official site. They are also posted at the ticket office inside the walls. Buy there before you start, because the palace, museum, well and tower are all checked against the same ticket.
+The Kaiserburg is run by the Bavarian Palace Department, which publishes current ticket options and prices on its official site. They are also posted at the ticket office inside the walls. There are no online tickets, so buy there before you start. One combination ticket covers the palace, museum, well and tower, or you can buy the palace with the museum, or the well with the tower.
 
 A few habits make the visit smoother:
 
 - **Arrive on foot.** The lanes up from the Hauptmarkt along Burgstraße take about ten minutes and are steep cobbles all the way. There is no sensible driving route to the gate.
 - **Do the well before the crowds build.** Demonstration groups fill up faster later in the day.
-- **Climb the tower first on busy days.** The stairwell is where queues actually form.
 - **Keep your voice down in the Double Chapel.** It is still a consecrated space.
 - **Leave big bags behind.** The tower stairs and narrow passages are hard work with a backpack.
 
@@ -148,4 +150,4 @@ On the way down, the square at the Tiergärtnertor sits right below the castle's
 
 If you have half a day in Nuremberg, start at the castle and walk downhill. Since you'll be coming down the slope, the old town goes in order: Kaiserburg, Tiergärtnertor, Dürer House, St Sebaldus, Hauptmarkt, then over the Pegnitz toward St Lorenz.
 
-Choose Monday to Wednesday if you can. You get the 10am opening, the longest quiet window and a 4pm close, so nothing is rushed.
+Come on a weekday if you can, and be there at opening. You see the castle at its calmest, and the rest of the day is left for the old town below.

@@ -1,9 +1,6 @@
 ---
 title: 'Neuschwanstein Castle: Füssen Travel Guide (4.6★)'
-description: >-
-  Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in
-  Schwangau, about 10 minutes by bus from Füssen. 4.6★ (119,271 reviews). What
-  visitors say, hours, and tips.
+description: Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in Schwangau. The bus from Füssen takes about 15 minutes to the village, and the climb starts there. 4.6★ (119,271 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Füssen
 category: hidden-gem
@@ -75,14 +72,14 @@ place:
 tags:
   - füssen
   - hidden gem
-quickAnswer: Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in Schwangau, about 10 minutes by bus from Füssen. Book a timed tour online in advance and plan about half a day, including the uphill walk and Marienbrücke. It's quietest on weekdays across its 10am–4pm opening hours; on weekends, try not to visit between 11am and 4pm.
+quickAnswer: Neuschwanstein Castle sits on a crag above the village of Hohenschwangau in Schwangau. The bus from Füssen takes about 15 minutes to the village, and the climb starts there. Book a timed tour online in advance and plan about half a day, including the uphill walk and Marienbrücke. The castle is open daily from 9am to 6pm between 20 March and 15 October and from 10am to 4pm between 16 October and 19 March, except on 24, 25 and 31 December and 1 January. Weekday mornings before 11am are the quietest time, and weekends are busiest from 11am to 4pm.
 faq:
   - q: When is the quietest time to visit Neuschwanstein Castle?
-    a: Weekdays are calmest across the full opening window of 10am–4pm. On weekends it's busiest between 11am and 4pm, so try to avoid that stretch.
+    a: Weekday mornings before 11am. On weekends it's busiest between 11am and 4pm, so book one of the first tours of the day if you can.
   - q: How do I get to Neuschwanstein from Füssen?
-    a: Take bus 73 or 78 from Füssen station to Hohenschwangau, which takes about 10 minutes. From there, walk uphill for 30 to 40 minutes, take a horse carriage, or ride the shuttle bus to near Marienbrücke.
+    a: Take bus 73 or 78 from Füssen station to Hohenschwangau and allow about 15 minutes for the ride. From there, walk uphill for 30 to 40 minutes, take a horse carriage, or ride the shuttle bus to near Marienbrücke.
   - q: Do I need to book tickets in advance?
-    a: Yes, especially in summer and on weekends. Tickets are timed to a guided tour slot. Book through the Bavarian Palace Administration's official site, which also posts current prices, and collect them at the ticket centre in Hohenschwangau.
+    a: 'You don''t have to, but do it in summer and on weekends, when tours sell out. Every ticket is for a set tour time, and the ticket centre in the village sells a limited number for the same day from 8am. Book in the official online shop of the Ticket Center Hohenschwangau, which also shows current prices. There is nothing to print or collect: the QR code on your phone is scanned at the entrance.'
   - q: How long should I plan for a visit?
     a: Allow about four hours from Hohenschwangau and back. That covers the climb, the roughly 30-minute tour and Marienbrücke. Add Hohenschwangau Castle and the Alpsee and you have a full day.
   - q: Can I take photos inside?
@@ -100,21 +97,21 @@ That outline went on to inspire Disney's Sleeping Beauty Castle, which helps exp
 
 ## Getting from Füssen to the gate
 
-Most people arrive by regional train from Munich, which takes about two hours, ending at Füssen station. From the bus stop outside, buses 73 and 78 run to Hohenschwangau in roughly ten minutes. The address is Neuschwansteinstraße 20, Schwangau, but the village below is where everything starts.
+Most people arrive by regional train from Munich, which takes about two hours, ending at Füssen station. From the bus stop outside, allow about 15 minutes to reach Hohenschwangau on bus 73 or 78. The address is Neuschwansteinstraße 20, Schwangau, but the village below is where everything starts.
 
 From Hohenschwangau you have three ways up:
 
 - **On foot:** a steady uphill road of about 30 to 40 minutes. It's paved, shaded in parts and steeper than it looks.
-- **Horse carriage:** these drop you just below the castle, leaving a short final climb.
-- **Shuttle bus:** stops near Marienbrücke, so you walk downhill to the castle afterward.
+- **Horse carriage:** it stops below the castle. From there it's another 450 metres uphill, about 10 to 15 minutes on foot.
+- **Shuttle bus:** it stops near Marienbrücke, above the castle. From there a steep path leads down to the entrance in 10 to 15 minutes. The bus doesn't run when there is snow or ice on the road, or on 24, 25 and 31 December and 1 January.
 
 Leave plenty of slack. Tour times are strict, and the climb is longer than the map suggests.
 
 ## Inside the furnished rooms
 
-You can only see the interior on a guided tour, which runs about 30 minutes and climbs a lot of stairs. Groups move through the rooms on a fixed schedule. Photography is not allowed inside.
+You can only see the interior on a guided tour, which runs about 30 minutes and climbs a lot of stairs. Groups move through the rooms on a fixed schedule. Photography is not allowed inside, and rucksacks, pushchairs and child carriers have to stay out.
 
-Two rooms tend to stay with people. The Throne Room rises two storeys and has a mosaic floor, but no throne: it was never delivered. The Singers' Hall fills most of an upper floor and is painted with scenes from the legends Wagner used in his operas. Ludwig was devoted to Wagner, and his tastes show in nearly every room.
+Two rooms tend to stay with people. The Throne Room rises two storeys and has a mosaic floor, but no throne: the king died before it was made. The Singers' Hall fills most of an upper floor and is painted with scenes from the legends Wagner used in his operas. Ludwig was devoted to Wagner, and his tastes show in nearly every room.
 
 ## Marienbrücke and the view everyone wants
 
@@ -124,15 +121,15 @@ The bridge gets crowded and is sometimes closed in winter or for repairs. Check 
 
 ## Booking, timing and the queue at Hohenschwangau
 
-Tickets are timed and tied to a tour slot, and summer days sell out. Book online in advance through the Bavarian Palace Administration's official site, which also posts current prices. Collect or confirm your tickets at the ticket centre in Hohenschwangau, not up at the castle.
+Tickets are timed and tied to a tour slot, and summer days sell out. Book ahead in the official online shop of the Ticket Center Hohenschwangau, which also shows current prices. There is nothing to print or collect, because the QR code on your phone is scanned at the castle. If the online tickets are gone, the ticket centre in the village sells a limited number for the same day from 8am. Most days those run out before noon, so be there when it opens.
 
 Timing matters more here than almost anywhere in Bavaria:
 
-- **Weekdays** are calmest across the full opening window, 10am–4pm.
-- **Weekends** get crowded from 11am–4pm. Try not to start your climb in that window, or you'll queue at the shuttle stops and on the bridge.
-- **Opening hours** are listed daily from 10am to 4pm. Hours often shorten in winter, so check the official site before an off-season trip.
+- **Weekdays** are calmest before 11am.
+- **Weekends** are busiest from 11am to 4pm. Take one of the first tours if you can, or you'll queue at the shuttle stops and on the bridge.
+- **Opening hours** are 9am to 6pm from 20 March to 15 October, and 10am to 4pm from 16 October to 19 March. The castle is shut on 24, 25 and 31 December and 1 January.
 
-At your entry time, a turnstile at the gate scans your ticket. If you're late, you miss the tour. Germans tend to arrive early and wait patiently, and doing the same saves you a lot of stress.
+At your entry time, a turnstile at the gate scans your ticket. If you're late, you miss the tour. Get to the gate with time to spare and you'll save yourself a lot of stress.
 
 ## Rounding out the day below
 

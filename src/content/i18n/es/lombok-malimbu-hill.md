@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: lombok-malimbu-hill
-srcHash: 'bfc3bfce58f5'
+srcHash: 'bd714e5ce862'
 title: 'Colina de Malimbu: guía de viaje de Lombok (4.6★)'
 description: 'En la carretera costera que une Senggigi con Pemenang, al norte de Lombok, la colina de Malimbu (Malimbu Hill) es un mirador al borde del camino desde el que se contemplan al norte las tres islas Gili y, al oeste, el estrecho que lleva a Bali. 4.6★ (1,310 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'La colina de Malimbu (Malimbu Hill) es un mirador al borde de la carretera costera que une Senggigi con Pemenang, en el norte de Lombok. Desde allí se divisan al norte las tres islas Gili y, al oeste, el estrecho que lleva a Bali. Para ver el atardecer, conviene ir entre semana: los fines de semana, las horas de mayor afluencia son de 8am a 10am y de 3pm a 8pm, mientras que la franja más tranquila es la de 10pm a 11pm, ya de noche. Calcule entre 30 y 60 minutos de visita, sin contar el trayecto.'
+quickAnswer: La colina de Malimbu (Malimbu Hill) es un mirador al borde de la carretera costera que une Senggigi con Pemenang, en el norte de Lombok. Desde allí se divisan al norte las tres islas Gili y, al oeste, el estrecho que lleva a Bali. Para ver el atardecer, vaya entre semana. Los fines de semana suele haber más gente de 8am a 10am y de 3pm a 8pm. Calcule entre 30 y 60 minutos de visita, sin contar el trayecto.
 faq:
   - q: ¿Dónde se encuentra exactamente la colina de Malimbu?
     a: Es un mirador situado junto a la carretera costera, en la aldea de Malaka, distrito de Pemenang, en el norte de Lombok. Queda entre Senggigi, al sur, y el puerto de Bangsal, al norte, de donde zarpan los barcos hacia las Gili.
   - q: ¿Cuál es el momento más tranquilo para visitar la colina de Malimbu?
-    a: Los fines de semana suele haber menos gente entre las 10pm y las 11pm. La mayor afluencia se concentra de 8am a 10am y de 3pm a 8pm, franja que incluye el atardecer; por eso, si quiere disfrutar de la puesta de sol sin aglomeraciones, es preferible ir entre semana.
+    a: El fin de semana, procure llegar después de las 10am, cuando suele pasar la aglomeración de la mañana, y antes de las 3pm. La mayor afluencia se concentra de 8am a 10am y de 3pm a 8pm, franja que incluye el atardecer; por eso, si quiere disfrutar de la puesta de sol sin aglomeraciones, es preferible ir entre semana.
   - q: ¿Merece la pena ir al atardecer?
     a: Sí. El sol se pone sobre el estrecho de Lombok, en dirección a Bali, mientras al norte se recortan las siluetas de las islas Gili, y en las tardes despejadas se distingue el monte Agung. Los fines de semana, cuente con encontrar mucha gente a esa hora.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -38,9 +38,9 @@ La mayoría de los visitantes llega en moto de alquiler o con un conductor contr
 
 Casi todo el mundo viene por el atardecer. El sol desciende hacia Bali e ilumina el estrecho mientras las Gili se convierten en siluetas. Es también, precisamente, cuando el lugar se llena.
 
-Los fines de semana, las horas de mayor afluencia suelen ser de 8am a 10am y de 3pm a 8pm. Como esta segunda franja abarca toda la hora dorada y la puesta de sol, si quiere encontrar sitio junto al murete, evite llegar un fin de semana después de media tarde. El momento más tranquilo del fin de semana suele ser de 10pm a 11pm, cuando ya solo se ven el mar oscuro, las luces de las islas y, en las noches sin luna, un cielo cuajado de estrellas.
+Los fines de semana, las horas de mayor afluencia suelen ser de 8am a 10am y de 3pm a 8pm. Como esta segunda franja abarca toda la hora dorada y la puesta de sol, si quiere encontrar sitio junto al murete, evite llegar un fin de semana después de media tarde. De noche solo se ven el mar oscuro, las luces de las islas y, en las noches sin luna, un cielo cuajado de estrellas.
 
-Para ver el atardecer sin multitudes, venga entre semana. Por la mañana la luz es más suave y llega por la espalda, lo que favorece las fotos de los colores del arrecife. Google indica actualmente que el mirador abre las 24 horas, algo lógico en un apartadero sin puerta junto a la carretera.
+Para ver el atardecer sin multitudes, venga entre semana. Por la mañana la luz es más suave y llega por la espalda, lo que favorece las fotos de los colores del arrecife. El apartadero junto a la carretera no tiene puerta y puede entrar a cualquier hora.
 
 ## Junto al murete: aparcamiento, cocos y buenos modales
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: koh-tao-john-suwan-viewpoint
-srcHash: 'e5fa27125eb4'
+srcHash: 'e56d5cdf5801'
 title: 'Mirador John-Suwan: guía de viaje de Koh Tao (4.7★)'
 description: En el extremo sur de Koh Tao, por encima de Chalok Baan Kao, se alza el mirador John-Suwan. Con 4.7★ (3,585 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: El mirador John-Suwan se encuentra en el extremo sur de Koh Tao, por encima de Chalok Baan Kao. Tras una subida corta y empinada entre rocas de granito, se llega a un punto desde el que se contemplan dos bahías a la vez. Cualquier día de la semana, la hora más tranquila es de 7am–9am. Los fines de semana conviene evitar la franja de 11am–7pm, cuando las rocas de la cima se llenan de gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador John-Suwan?
-    a: 'Según la previsión habitual, hay menos gente todos los días de 7am–9am y también por la noche: de 9pm–11pm entre semana y de 8pm–11pm los fines de semana. Los fines de semana es mejor evitar la franja de 11am–7pm, cuando las rocas de la cima registran más afluencia.'
+    a: En la cima suele haber menos gente de 7am a 9am, tanto entre semana como los fines de semana. Los fines de semana es mejor evitar la franja de 11am–7pm, cuando las rocas de la cima registran más afluencia.
   - q: ¿Qué dificultad tiene la subida?
     a: Es corta, pero empinada. Primero se suben unos escalones de tierra y después hay que trepar por las rocas, en algunos tramos con ayuda de cuerdas fijas. Una persona en buena forma suele llegar arriba en 15–20 minutos. Lleve calzado con buen agarre y nunca chanclas.
   - q: ¿Cómo se llega al inicio del sendero?
@@ -40,7 +40,7 @@ Quien esté en buena forma suele llegar arriba en 15–20 minutos. La bajada cas
 
 En ningún otro lugar de la isla importa tanto elegir bien la hora. Tanto entre semana como los fines de semana, el momento más tranquilo es de 7am–9am, cuando la roca aún está fresca y la luz entra rasante sobre Shark Bay. Los fines de semana, evite la franja de 11am–7pm: a esas horas se forman colas para subir a la roca de la cima y los estrechos tramos con cuerdas se atascan en ambos sentidos.
 
-Según la previsión, por la noche también hay poca gente: de 9pm–11pm entre semana y de 8pm–11pm los fines de semana. Google indica que el sendero está abierto las 24 horas. Aun así, trepar por las rocas a oscuras es arriesgado, de modo que solo debería intentarlo con una buena linterna frontal y acompañado. Los horarios pueden cambiar, así que confírmelos en la entrada.
+Entre semana, la mayor afluencia suele concentrarse de 11am a 6pm. El sendero está abierto las 24 horas. Aun así, trepar por las rocas a oscuras es arriesgado, de modo que solo debería intentarlo con una buena linterna frontal y acompañado. Los horarios pueden cambiar, así que confírmelos en la entrada.
 
 Consejos prácticos sobre el terreno:
 

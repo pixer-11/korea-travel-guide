@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cinque-terre-manarola-viewpoint
-srcHash: '5409d6f7ea87'
+srcHash: '1b7bd89eeed1'
 title: 'Mirador de Manarola: guía de viaje de Cinque Terre (4.9★)'
 description: 'En la Via Belvedere de Manarola, en Cinque Terre, un sendero bordea el promontorio y ofrece la imagen clásica del pueblo, con sus casas de colores pastel escalonadas sobre el puerto. Valoración de 4.9★ (1,743 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la Via Belvedere de Manarola, en Cinque Terre, el mirador es un sendero curvo que rodea el promontorio y desde el que se obtiene la fotografía clásica del pueblo, con sus casas de colores pastel escalonadas hasta el puerto. Se trata de un paseo público y gratuito, sin ningún tipo de acceso controlado. Según las previsiones, las horas más tranquilas van de 7am a 9am y de 9pm a 11pm. Conviene evitar los fines de semana entre las 10am y las 7pm, cuando la barandilla suele estar abarrotada.
+quickAnswer: En la Via Belvedere de Manarola, en Cinque Terre, el mirador es un sendero curvo que rodea el promontorio y desde el que se obtiene la fotografía clásica del pueblo, con sus casas de colores pastel escalonadas hasta el puerto. Se trata de un paseo público y gratuito, sin ningún tipo de acceso controlado. El paseo suele estar más tranquilo de 7am a 9am. Conviene evitar los fines de semana entre las 10am y las 7pm, cuando la barandilla suele estar abarrotada.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador de Manarola?
-    a: Según la previsión de BestTime, la afluencia suele ser menor entre las 7am y las 9am y entre las 9pm y las 11pm, tanto entre semana como en fin de semana. La franja de mayor afluencia, que conviene evitar, corresponde a los fines de semana entre las 10am y las 7pm.
+    a: Tanto entre semana como los fines de semana, suele haber menos gente entre las 7am y las 9am. La franja de mayor afluencia, que conviene evitar, corresponde a los fines de semana entre las 10am y las 7pm.
   - q: ¿Cómo se llega al mirador de Manarola desde la estación de tren?
     a: Desde la estación de Manarola, un túnel peatonal conduce al pueblo; desde allí se baja por la Via Discovolo hasta el puerto. A continuación hay que seguir el sendero hacia la derecha, rodeando el promontorio por la Via Belvedere. El trayecto dura unos diez minutos.
   - q: ¿Cuál es la mejor luz para hacer fotografías?
@@ -40,9 +40,9 @@ Sin paradas, el paseo desde la estación dura unos diez minutos. Ir en coche no 
 
 Aquí, elegir bien el momento lo cambia todo. Las casas miran aproximadamente hacia el oeste, de modo que a última hora de la tarde y al atardecer las fachadas se tiñen de tonos cálidos. Por eso mismo todo el mundo acude a la misma hora.
 
-Según la previsión de BestTime, los momentos más tranquilos suelen ser de 7am a 9am y de 9pm a 11pm, sin diferencias entre días laborables y fines de semana. Los fines de semana, procure no llegar entre las 10am y las 7pm: es cuando los excursionistas de un día procedentes de La Spezia y los grupos de los cruceros se agolpan en tres filas junto a la barandilla.
+Si quiere más espacio junto a la barandilla, venga de 7am a 9am, que suele ser la franja más tranquila cualquier día de la semana. Los fines de semana, procure no llegar entre las 10am y las 7pm: es cuando los excursionistas de un día procedentes de La Spezia y los grupos de los cruceros se agolpan en tres filas junto a la barandilla.
 
-Google indica actualmente que el lugar está abierto las 24 horas, algo lógico tratándose de un camino público. Quedan, pues, dos buenas opciones:
+El camino público está abierto las 24 horas. Quedan, pues, dos buenas opciones:
 
 - **A primera hora de la mañana:** luz suave, sendero vacío y un puerto que empieza a despertar.
 - **Al caer la noche:** las ventanas se iluminan y las multitudes ya se han marchado.

@@ -65,36 +65,21 @@ place:
 tags:
   - malaga
   - park
-quickAnswer: >-
-  Jardines de Pedro Luis Alonso sits right by Málaga's Ayuntamiento (city hall)
-  in the Distrito Centro, a small, formal garden of clipped hedges, rose beds
-  and a lily pond that's open 24 hours and free to enter. It's calmest on
-  weekends from 7am to 8am and 1pm to 4pm; weekday evenings from 9pm to 11pm are
-  also quiet. Give it 15-20 minutes on your way to the Alcazaba or the port.
+quickAnswer: Jardines de Pedro Luis Alonso sits right by Málaga's Ayuntamiento (city hall) in the Distrito Centro, a small, formal garden of clipped hedges, rose beds and a lily pond that's open 24 hours and free to enter. The garden is usually quietest at weekends from 7am to 8am and 1pm to 4pm. On weekdays, avoid the morning rush from 7am to 9am. Give it 15-20 minutes on your way to the Alcazaba or the port.
 faq:
   - q: Is Jardines de Pedro Luis Alonso free to enter?
-    a: >-
-      Yes, it's an open public garden with no ticket or gate, accessible 24
-      hours a day.
+    a: Yes, it's an open public garden with no ticket or gate, accessible 24 hours a day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekends from 7am to 8am and 1pm to 4pm are calmest; on weekdays, 9pm to
-      11pm sees the fewest visitors.
+    a: For a quiet visit, try a weekend between 7am and 8am or between 1pm and 4pm. On weekdays, come after 9am, when the morning rush usually ends.
   - q: How long should I spend here?
-    a: >-
-      15-20 minutes is enough for most visitors; longer if you want to sit by
-      the lily pond.
+    a: 15-20 minutes is enough for most visitors; longer if you want to sit by the lily pond.
   - q: What's nearby?
-    a: >-
-      The Alcazaba fortress, Málaga Cathedral, Plaza de la Marina and the port
-      are all within a 5-10 minute walk.
+    a: The Alcazaba fortress, Málaga Cathedral, Plaza de la Marina and the port are all within a 5-10 minute walk.
   - q: Is it stroller and wheelchair accessible?
-    a: >-
-      Yes, the paths are flat gravel and paved, with no steps between the main
-      garden levels.
+    a: Yes, the paths are flat gravel and paved, with no steps between the main garden levels.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2026-12-24'
 ---
 
 ## What you're looking at
@@ -112,14 +97,14 @@ The address is C. Guillén Sotelo, 31, in Distrito Centro, directly in front of 
 The garden never closes; it's open 24 hours every day of the week, though there's no lighting drama at night, just streetlamps and the building floodlights next door.
 
 - Quietest weekend window: 7am-8am and 1pm-4pm
-- Quietest weekday window: 9pm-11pm
+- Usual weekday peak: 7am-9am
 - Busiest weekend stretch: 9am-12pm, 6pm-7pm and 8pm-10pm, when cruise groups and Alcazaba visitors pass through
 
 If you're combining it with the Alcazaba or Gibralfaro, come early on a weekend morning before the heat and the tour groups both arrive.
 
 ## Beating the crowds without losing the roses
 
-Málaga cruise ships tend to dock mid-morning, and their groups walk this exact corridor between the port and the Alcazaba entrance. Weekend mornings from 7am to 8am, or weekdays from 9pm to 11pm after the evening paseo crowd, are your gaps.
+Málaga cruise ships tend to dock mid-morning, and their groups walk this exact corridor between the port and the Alcazaba entrance. At weekends, you'll usually see fewer people on the paths from 7am to 8am or from 1pm to 4pm. On weekdays, skip the 7am to 9am rush.
 
 It's rated as one of the better-loved green spots in central Málaga without being a locals-only secret; expect Spanish families and tourists mixed evenly on any given afternoon.
 

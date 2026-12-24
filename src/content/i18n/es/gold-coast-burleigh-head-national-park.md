@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: gold-coast-burleigh-head-national-park
-srcHash: 'fba5fd97014a'
+srcHash: '9b23db2c5ff1'
 title: 'Parque Nacional Burleigh Head: guía de viaje de la Gold Coast (4.8★)'
 description: En el promontorio que cierra por el sur Burleigh Heads, en la Gold Coast, se encuentra el Parque Nacional Burleigh Head, con acceso desde Goodwin Terrace. Tiene una valoración de 4.8★ (4,008 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
-quickAnswer: El Parque Nacional Burleigh Head ocupa el promontorio del extremo sur de Burleigh Heads, en la Gold Coast, y se accede a él desde Goodwin Terrace. Abre las 24 horas, pero los fines de semana hay mucha gente entre las 8am–7pm, así que es mejor elegir un día laborable. La franja más tranquila prevista es la de 9pm–11pm entre semana, más adecuada para un paseo corto que para el recorrido completo.
+quickAnswer: El Parque Nacional Burleigh Head ocupa el promontorio del extremo sur de Burleigh Heads, en la Gold Coast, y se accede a él desde Goodwin Terrace. Abre las 24 horas, pero los fines de semana hay mucha gente entre las 8am–7pm, así que es mejor elegir un día laborable. Para hacer el recorrido completo, salga antes de las 11am y evite así las horas de mayor afluencia entre semana, que suelen ser de 11am a 2pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Parque Nacional Burleigh Head?
-    a: Entre semana, la franja más tranquila es la de 9pm–11pm. Los fines de semana hay mucha gente entre las 8am–7pm, por lo que para hacer el recorrido completo lo más práctico es ir de día en un día laborable.
+    a: Entre semana, vaya antes de las 11am o después de las 2pm para evitar la aglomeración habitual del mediodía. Los fines de semana hay mucha gente entre las 8am–7pm, por lo que para hacer el recorrido completo lo más práctico es ir de día en un día laborable.
   - q: ¿Cuánto se tarda en recorrer Burleigh Head?
     a: Ir por el sendero Oceanview y volver por el circuito de la selva lleva alrededor de una hora, algo más si se detiene en el mirador Tumgun.
   - q: ¿Dónde se puede aparcar para visitar el Parque Nacional Burleigh Head?
@@ -49,7 +49,7 @@ Lleve agua, ya que en los senderos no hay dónde comprarla. No se admiten perros
 
 El parque no cierra nunca, pero los fines de semana se abarrota. Sábados y domingos, la mayor afluencia se concentra entre las 8am–7pm, y a esas horas por el sendero Oceanview circulan cochecitos de bebé, corredores y grupos organizados codo con codo. Si puede, venga un día laborable.
 
-Entre semana, la franja más tranquila es la de 9pm–11pm. Como los senderos no están iluminados, aproveche ese momento para dar un paseo corto con linterna hasta los primeros miradores, y no para hacer el circuito completo.
+Entre semana suele haber más gente de 11am a 2pm. Los senderos no tienen iluminación, así que calcule tiempo suficiente para terminar el circuito con luz de día.
 
 Así lo aprovecha la gente del lugar:
 

@@ -58,20 +58,21 @@ place:
 tags:
   - "lombok"
   - "night view"
-quickAnswer: "Malimbu Hill is a free-standing roadside viewpoint on the coast road between Senggigi and Pemenang in North Lombok, looking north over the three Gili islands and west across the strait towards Bali. Go on a weekday for sunset: on weekends it's busiest 8am–10am and 3pm–8pm, and quietest late at night (10pm–11pm). Plan on 30–60 minutes, plus the drive."
+quickAnswer: Malimbu Hill is a free-standing roadside viewpoint on the coast road between Senggigi and Pemenang in North Lombok, looking north over the three Gili islands and west across the strait towards Bali. Go on a weekday for sunset. Weekends are usually busiest from 8am to 10am and from 3pm to 8pm. Plan on 30–60 minutes, plus the drive.
 faq:
-  - q: "Where exactly is Malimbu Hill?"
-    a: "It's a roadside viewpoint on the coastal road in Malaka village, Pemenang district, North Lombok. It sits between Senggigi to the south and Bangsal harbour (for Gili boats) to the north."
-  - q: "When is the quietest time to visit Malimbu Hill?"
-    a: "On weekends it's usually quietest between 10pm and 11pm. It's busiest 8am–10am and 3pm–8pm, which includes sunset, so a weekday is the better choice if you want sunset without the crowds."
-  - q: "Is it worth going at sunset?"
-    a: "Yes. The sun sets towards Bali over the Lombok Strait, with the Gili islands silhouetted to the north, and on clear evenings Mount Agung is visible. On weekends, expect a crowd at that hour."
-  - q: "How long should I spend there?"
-    a: "About 30 minutes is enough for the view and photos. Allow up to an hour if you're waiting for sunset with a coconut at one of the stalls."
-  - q: "How do I get there without my own transport?"
-    a: "Hire a driver or rent a scooter in Senggigi; there's no practical public transport on this stretch. It fits easily into a transfer between Senggigi and Bangsal harbour."
+  - q: Where exactly is Malimbu Hill?
+    a: It's a roadside viewpoint on the coastal road in Malaka village, Pemenang district, North Lombok. It sits between Senggigi to the south and Bangsal harbour (for Gili boats) to the north.
+  - q: When is the quietest time to visit Malimbu Hill?
+    a: At weekends, aim to arrive after the morning rush ends at 10am and before crowds usually build again at 3pm. It's busiest 8am–10am and 3pm–8pm, which includes sunset, so a weekday is the better choice if you want sunset without the crowds.
+  - q: Is it worth going at sunset?
+    a: Yes. The sun sets towards Bali over the Lombok Strait, with the Gili islands silhouetted to the north, and on clear evenings Mount Agung is visible. On weekends, expect a crowd at that hour.
+  - q: How long should I spend there?
+    a: About 30 minutes is enough for the view and photos. Allow up to an hour if you're waiting for sunset with a coconut at one of the stalls.
+  - q: How do I get there without my own transport?
+    a: Hire a driver or rent a scooter in Senggigi; there's no practical public transport on this stretch. It fits easily into a transfer between Senggigi and Bangsal harbour.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Where the coast road bends over the sea
@@ -94,9 +95,9 @@ Most visitors come by rented scooter or with a hired driver. There's no public t
 
 Sunset is the reason most people come. The sun drops towards Bali and lights up the strait, while the Gilis turn into silhouettes. It's also exactly when the place fills up.
 
-On weekends the busiest hours are usually 8am–10am and 3pm–8pm. That second window covers the whole of golden hour and sunset, so try not to arrive at the weekend after mid-afternoon if you want room at the wall. The quietest weekend slot tends to be 10pm–11pm. By then you're looking at dark sea, island lights and, on a moonless night, a lot of stars.
+On weekends the busiest hours are usually 8am–10am and 3pm–8pm. That second window covers the whole of golden hour and sunset, so try not to arrive at the weekend after mid-afternoon if you want room at the wall. At night you're looking at dark sea, island lights and, on a moonless night, a lot of stars.
 
-For sunset without the crowds, come on a weekday. Morning light is softer and comes from behind you, which suits photos of the reef colours below. Google currently lists the viewpoint as open 24 hours, which makes sense for a roadside lay-by with no gate.
+For sunset without the crowds, come on a weekday. Morning light is softer and comes from behind you, which suits photos of the reef colours below. The roadside lay-by has no gate and is open day and night.
 
 ## At the wall: parking, coconuts and manners
 

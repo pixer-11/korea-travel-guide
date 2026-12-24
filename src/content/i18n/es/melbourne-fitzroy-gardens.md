@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: melbourne-fitzroy-gardens
-srcHash: '8e3b77393a9a'
+srcHash: '5a17f7f5dc2d'
 title: 'Fitzroy Gardens: guía de viaje de Melbourne (4.7★)'
 description: 'En Wellington Parade, en East Melbourne, se extiende Fitzroy Gardens, un parque histórico de 26 hectáreas abierto las 24 horas y a pocos minutos a pie de la estación Parliament. Tiene una valoración de 4.7★ (7,135 reseñas): aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.'
 quickAnswer: En Wellington Parade, en East Melbourne, se extiende Fitzroy Gardens, un parque histórico de 26 hectáreas abierto las 24 horas y a pocos minutos a pie de la estación Parliament. Conviene reservar una o dos horas para recorrer sus avenidas de olmos y visitar Cooks' Cottage, el Conservatorio y la aldea Tudor en miniatura. Los fines de semana, quien llegue entre las 7am y las 8am lo tendrá casi para sí solo; en cambio, es mejor evitar la franja de 10am a 7pm, la de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Fitzroy Gardens?
-    a: Los fines de semana, la mayor tranquilidad se da entre las 7am y las 8am. Entre semana, la franja más tranquila es de 10pm a 11pm, aunque a esa hora la casa y el Conservatorio ya están cerrados. Conviene evitar el horario de 10am a 7pm de los fines de semana, que es el de mayor afluencia.
+    a: Los fines de semana, la mayor tranquilidad se da entre las 7am y las 8am. Entre semana, procure llegar antes de las 10am, ya que suele haber más gente de 10am a 4pm. Conviene evitar el horario de 10am a 7pm de los fines de semana, que es el de mayor afluencia.
   - q: ¿Cómo se llega a Fitzroy Gardens en transporte público?
     a: Tome un tren de la línea City Loop hasta la estación Parliament, salga por Macarthur Street y camine unos minutos hacia el este. Cerca de la esquina sudeste se encuentra la estación Jolimont, y por Wellington Parade circulan los tranvías 48 y 75.
   - q: ¿Fitzroy Gardens está siempre abierto?
@@ -38,7 +38,7 @@ Los jardines son lo bastante pequeños para verlos en un único circuito. Estos 
 
 En ningún otro lugar de East Melbourne importa tanto elegir bien la hora. Los fines de semana, la máxima afluencia se concentra entre las 10am y las 7pm: los grupos de pícnic invaden el césped y se forman colas ante Cooks' Cottage. Si llega un sábado o un domingo entre las 7am y las 8am, encontrará las avenidas de olmos casi vacías, sin más compañía que la de quienes salen a correr o a pasear al perro.
 
-Entre semana, el momento más tranquilo es de 10pm a 11pm. Es una buena hora para pasear bajo los árboles, pero tanto la casa como el Conservatorio estarán ya cerrados.
+De lunes a viernes suele haber más gente de 10am a 4pm. Para pasear con calma bajo los olmos, venga antes de las 10am o después de las 4pm.
 
 Algunas costumbres prácticas:
 

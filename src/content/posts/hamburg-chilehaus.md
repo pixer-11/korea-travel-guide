@@ -74,43 +74,21 @@ place:
 tags:
   - hamburg
   - old quarter
-quickAnswer: >-
-  Chilehaus is a 1920s brick office block in Hamburg's Kontorhausviertel
-  (Altstadt), a short walk from Meßberg U-Bahn station on the U1. Its pointed
-  eastern corner looks like a ship's bow. It's part of the UNESCO-listed
-  Speicherstadt and Kontorhaus District, and you can look at the outside at any
-  hour. Crowds are thinnest between 10pm and 11pm on weekdays, and on weekends
-  between 7am and 1pm or between 6pm and 11pm.
+quickAnswer: Chilehaus is a 1920s brick office block in Hamburg's Kontorhausviertel (Altstadt), a short walk from Meßberg U-Bahn station on the U1. Its pointed eastern corner looks like a ship's bow. It's part of the UNESCO-listed Speicherstadt and Kontorhaus District, and you can look at the outside at any hour. Weekdays are usually busiest from 8am to 6pm. At weekends, the quietest times tend to be 7am to 1pm and 6pm to 7pm.
 faq:
   - q: When is the quietest time to visit Chilehaus?
-    a: >-
-      On weekdays it's calmest between 10pm and 11pm. On weekends it's quietest
-      from 7am to 1pm and from 6pm to 11pm. Early weekend mornings are best for
-      photos with few people in them.
+    a: For a quieter visit, come at the weekend between 7am and 1pm or between 6pm and 7pm. On weekdays, foot traffic usually peaks between 8am and 6pm. Early weekend mornings are best for photos with few people in them.
   - q: Which U-Bahn station is closest to Chilehaus?
-    a: >-
-      Meßberg on the U1 is the closest, a couple of minutes on foot.
-      Steinstraße, also on the U1, is nearly as close. From Hamburg Hauptbahnhof
-      it's an easy walk of about 10–15 minutes.
+    a: Meßberg on the U1 is the closest, a couple of minutes on foot. Steinstraße, also on the U1, is nearly as close. From Hamburg Hauptbahnhof it's an easy walk of about 10–15 minutes.
   - q: Can you go inside Chilehaus?
-    a: >-
-      Yes, you can walk the public areas: the Fischertwiete passage, the arcades
-      and the inner courtyards, plus the ground-floor shops and restaurants. The
-      upper floors are private offices, and the shops keep their own hours.
+    a: 'Yes, you can walk the public areas: the Fischertwiete passage, the arcades and the inner courtyards, plus the ground-floor shops and restaurants. The upper floors are private offices, and the shops keep their own hours.'
   - q: How long should I spend at Chilehaus?
-    a: >-
-      Allow 30–45 minutes for the bow, the curved Pumpen façade and the
-      courtyards. If you add the rest of the Kontorhausviertel and the
-      Speicherstadt next door, it easily fills half a day.
+    a: Allow 30–45 minutes for the bow, the curved Pumpen façade and the courtyards. If you add the rest of the Kontorhausviertel and the Speicherstadt next door, it easily fills half a day.
   - q: What is there to see near Chilehaus?
-    a: >-
-      Next to it are Sprinkenhof and Messberghof, two more 1920s brick office
-      blocks. The Speicherstadt warehouse district and Miniatur Wunderland are
-      just south across the canal. St. Jacobi church is on the walk to the main
-      station.
+    a: Next to it are Sprinkenhof and Messberghof, two more 1920s brick office blocks. The Speicherstadt warehouse district and Miniatur Wunderland are just south across the canal. St. Jacobi church is on the walk to the main station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-28'
+updatedDate: '2026-12-24'
 ---
 
 ## A ship made of brick
@@ -135,7 +113,7 @@ Look closely at the brick itself. Höger used millions of clinker bricks that va
 
 ## Through the Fischertwiete arches
 
-The street Fischertwiete runs straight through the building under tall arches. The listed address, Fischertwiete 2A, is in this passage. Walking through gives you a sense of how big the block is: the structure spans a public street and wraps around inner courtyards.
+The street Fischertwiete runs straight through the building under tall arches. You'll find Fischertwiete 2A in this passage. Walking through gives you a sense of how big the block is: the structure spans a public street and wraps around inner courtyards.
 
 The courtyards show the same brick as the outside, but enclosed, with the walls rising on all sides. On the ground floor you'll find shops, cafés and restaurants. The upper floors are still working offices.
 
@@ -145,13 +123,13 @@ The building's inside was not made for tourists, and the people who work there n
 
 - **Stick to the public areas.** The arcades, the passage and the courtyards are fine to wander. Upper-floor corridors belong to tenants, so don't go up the stairs to look around.
 - **Keep doorways clear.** Office workers come and go through the entrances on weekday mornings and at lunch. Step aside for your photos.
-- **Shops keep their own hours.** Google lists Chilehaus as open 24 hours at the moment, but that means the exterior and passage. The ground-floor businesses set their own schedules, so check those separately.
+- **Shops keep their own hours.** You can see the exterior and walk through the passage at any hour. The ground-floor businesses set their own schedules, so check those separately.
 - **Pay as you would elsewhere in Hamburg.** Cards are widely taken, though some smaller cafés still prefer cash. Rounding up the bill is the normal way to tip.
 - **Use the German name.** Locals say "Chilehaus" with a German "ch", roughly "CHEE-leh-house". Ask for the Kontorhausviertel if you need directions.
 
 ## When the street goes quiet
 
-Foot-traffic data gives a clear pattern. On weekdays the quietest window is 10pm to 11pm, when the offices are empty. On weekends it's calm from 7am to 1pm and again from 6pm to 11pm.
+On weekdays, the passage is usually busiest from 8am to 6pm. For a quieter walk through the arcades, try a weekend between 7am and 1pm or from 6pm to 7pm.
 
 For photos, an early weekend morning is the best choice. You get the bow and the Pumpen curve with few people in the frame, and the light is soft on the brick. Avoid weekday office hours if you want empty arcades.
 

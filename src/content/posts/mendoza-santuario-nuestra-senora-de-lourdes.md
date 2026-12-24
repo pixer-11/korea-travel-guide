@@ -50,43 +50,21 @@ place:
 tags:
   - mendoza
   - historic site
-quickAnswer: >-
-  Santuario Nuestra Señora de Lourdes is a hillside pilgrimage church and grotto
-  in El Challao, in the foothills northwest of central Mendoza, at P. Julio
-  Valicenti 3530. It's quietest on weekdays between 9am and 11am and from 8pm to
-  9pm. Avoid weekends between 10am and 2pm and between 4pm and 8pm, when it's
-  busiest. Opening hours aren't confirmed, so check them before you make the
-  trip.
+quickAnswer: Santuario Nuestra Señora de Lourdes is a hillside pilgrimage church and grotto in El Challao, in the foothills northwest of central Mendoza, at P. Julio Valicenti 3530. The sanctuary is usually quietest on weekdays between 9am and 11am. Avoid weekends between 10am and 2pm and between 4pm and 8pm, when it's busiest. Check the opening hours before making the trip to El Challao.
 faq:
   - q: When is the quietest time to visit Santuario Nuestra Señora de Lourdes?
-    a: >-
-      On weekdays it's quietest from 9am to 11am and from 8pm to 9pm. On
-      weekends the calm window is 8pm to 9pm. Avoid weekends between 10am and
-      2pm and between 4pm and 8pm, which are the busiest times. Opening hours
-      aren't confirmed, so check before you go.
+    a: You'll usually find the fewest people here from 9am to 11am on weekdays. If you're coming on a weekend, aim to arrive before 10am. Avoid weekends between 10am and 2pm and between 4pm and 8pm, which are the busiest times. Check when the sanctuary opens on the day you plan to visit.
   - q: How do I get to the sanctuary from downtown Mendoza?
-    a: >-
-      It's in El Challao, northwest of the city centre, at P. Julio Valicenti
-      3530. A taxi or rideshare is the easiest way. City buses also reach El
-      Challao, but you pay with a rechargeable SUBE card. Check the current
-      route in a transit app before you leave.
+    a: It's in El Challao, northwest of the city centre, at P. Julio Valicenti 3530. A taxi or rideshare is the easiest way. City buses also reach El Challao, but you pay with a rechargeable SUBE card. Check the current route in a transit app before you leave.
   - q: How long should I spend there?
-    a: >-
-      One to two hours covers the grotto, the church and the view. Allow more if
-      you want to walk the hillside Stations of the Cross path or attend Mass.
+    a: One to two hours covers the grotto, the church and the view. Allow more if you want to walk the hillside Stations of the Cross path or attend Mass.
   - q: What happens on February 11?
-    a: >-
-      It's the feast day of Our Lady of Lourdes and the focus of Mendoza's
-      best-known pilgrimage, with crowds of faithful walking up to El Challao.
-      It's a powerful sight, but expect heavy crowds and traffic.
+    a: It's the feast day of Our Lady of Lourdes and the focus of Mendoza's best-known pilgrimage, with crowds of faithful walking up to El Challao. It's a powerful sight, but expect heavy crowds and traffic.
   - q: Is there a dress code?
-    a: >-
-      It's an active shrine, so modest clothing is expected inside the church:
-      covered shoulders and no hat. Keep your voice down at the grotto, and
-      don't take photos during Mass.
+    a: 'It''s an active shrine, so modest clothing is expected inside the church: covered shoulders and no hat. Keep your voice down at the grotto, and don''t take photos during Mass.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-26'
+updatedDate: '2026-12-24'
 ---
 
 ## A grotto on the edge of the precordillera
@@ -125,11 +103,11 @@ If you're in town then, you'll see the sanctuary at its most alive, and also at 
 
 ## Timing a calm visit
 
-The foot-traffic pattern is clear. On weekdays it's calmest between 9am and 11am, and again between 8pm and 9pm. On weekends the only quiet window is 8pm to 9pm.
+For a quiet visit to the grotto, try a weekday between 9am and 11am, when the sanctuary tends to be at its calmest. On weekends, get there before the crowds start arriving around 10am.
 
 Try not to arrive on a Saturday or Sunday between 10am and 2pm, or between 4pm and 8pm. Those are the busiest stretches, when families and tour groups fill the grotto and the parking. A weekday morning also spares you the hottest part of a Mendoza summer afternoon on the exposed path.
 
-Opening hours can change for services and feast days. Check before you go, especially if you're aiming for one of the evening windows.
+Opening hours can change for services and feast days. Check the day's opening hours before heading up the hill.
 
 ## Behaving well at the grotto
 

@@ -63,18 +63,19 @@ tags:
   - "park"
 quickAnswer: "Brandywine Falls Provincial Park sits beside Highway 99 a short drive south of Whistler. A flat forest walk from the parking lot ends at a fenced platform above a 70-metre waterfall dropping over volcanic rock. Arrive between 7am and 8am for the quietest views, and avoid weekends between 9am and 6pm, when the trail and lot are at their busiest."
 faq:
-  - q: "When is the quietest time to visit Brandywine Falls?"
-    a: "7am–8am is quietest every day of the week. 9pm–11pm is also quiet, but check BC Parks access times before going in the evening. Avoid weekends from 9am to 6pm, when crowds and parking pressure peak."
-  - q: "How long is the walk to Brandywine Falls?"
-    a: "It's about 1 km each way on a mostly flat gravel trail. The route crosses a creek bridge and an active rail line. Allow 30–60 minutes in total."
-  - q: "How do I get there from Whistler?"
-    a: "Drive south on Highway 99 (Sea-to-Sky Highway) for roughly 15 minutes and turn at the signed BC Parks entrance. Cyclists can also reach it on the Sea to Sky Trail."
-  - q: "What is the best season to see the falls?"
-    a: "Late spring and early summer bring the heaviest snowmelt flow. Winter can bring ice formations, but access varies, so check BC Parks notices first."
-  - q: "Can I bring my dog?"
-    a: "Yes, on a leash, as in all BC provincial parks. Keep your dog close at the rail crossing and the cliff-top viewpoints."
+  - q: When is the quietest time to visit Brandywine Falls?
+    a: 7am–8am is quietest every day of the week. Check BC Parks for access times before an evening visit. Avoid weekends from 9am to 6pm, when crowds and parking pressure peak.
+  - q: How long is the walk to Brandywine Falls?
+    a: It's about 1 km each way on a mostly flat gravel trail. The route crosses a creek bridge and an active rail line. Allow 30–60 minutes in total.
+  - q: How do I get there from Whistler?
+    a: Drive south on Highway 99 (Sea-to-Sky Highway) for roughly 15 minutes and turn at the signed BC Parks entrance. Cyclists can also reach it on the Sea to Sky Trail.
+  - q: What is the best season to see the falls?
+    a: Late spring and early summer bring the heaviest snowmelt flow. Winter can bring ice formations, but access varies, so check BC Parks notices first.
+  - q: Can I bring my dog?
+    a: Yes, on a leash, as in all BC provincial parks. Keep your dog close at the rail crossing and the cliff-top viewpoints.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A 70-metre drop into a basalt bowl
@@ -99,7 +100,7 @@ The path is mostly level gravel and fine for kids. Wheelchairs and strollers can
 
 This is a well-known roadside stop on every Vancouver–Whistler day trip, so timing matters more than anything else. Weekends from 9am to 6pm are the busiest stretch. That's when the lot fills, people double-park along the entrance road and you wait your turn at the platform railing.
 
-The quietest window is 7am to 8am, on weekdays and weekends alike. Early light also falls well on the east-facing wall. The data also shows 9pm to 11pm as quiet. Check BC Parks for gate and access times before planning an evening visit, and never walk the rail crossing after dark.
+The quietest window is 7am to 8am, on weekdays and weekends alike. Early light also falls well on the east-facing wall.  Check BC Parks for gate and access times before planning an evening visit, and never walk the rail crossing after dark.
 
 - Stay behind the fences. The cliff edges are unstable, and people have died going past the barriers for a better photo.
 - Keep dogs on a leash, as in all BC provincial parks.

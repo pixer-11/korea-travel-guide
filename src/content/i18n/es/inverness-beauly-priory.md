@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: inverness-beauly-priory
-srcHash: '848f0d04af6d'
+srcHash: '3aa0f5aac67a'
 title: 'Priorato de Beauly: guía de viaje de Inverness (4.4★)'
 description: En el pueblo de Beauly, a unas 12 millas al oeste de Inverness y a pocos minutos a pie de la estación de tren, se conservan las ruinas sin techo de una iglesia del siglo XIII rodeadas de su cementerio. Con una valoración de 4.4★ (1,509 reseñas), recogemos las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: El priorato de Beauly (Beauly Priory) es una iglesia del siglo XIII en ruinas y sin techo, rodeada de su cementerio. Se encuentra en el pueblo de Beauly, a unas 12 millas al oeste de Inverness y a pocos minutos a pie de la estación de tren. Según Google, el recinto está abierto las 24 horas. Para encontrarlo tranquilo, lo mejor es ir cualquier día entre las 7am–8am o a partir de las 7pm. La franja de mayor afluencia son los fines de semana entre las 10am y las 6pm.
+quickAnswer: El priorato de Beauly (Beauly Priory) es una iglesia del siglo XIII en ruinas y sin techo, rodeada de su cementerio. Se encuentra en el pueblo de Beauly, a unas 12 millas al oeste de Inverness y a pocos minutos a pie de la estación de tren. El recinto está abierto las 24 horas. Cualquier día de la semana, suele haber menos gente de 7am a 8am. La franja de mayor afluencia son los fines de semana entre las 10am y las 6pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el priorato de Beauly?
-    a: De lunes a viernes, las horas más tranquilas son las 7am–8am, las 7pm–8pm y las 10pm–11pm. Los fines de semana conviene ir entre las 7am–8am o entre las 7pm y las 11pm. Evite los sábados y domingos de 10am a 6pm, que es cuando más gente hay.
+    a: Vaya entre las 7am y las 8am. Es la hora más tranquila tanto entre semana como los fines de semana en la mayoría de los casos. Evite los sábados y domingos de 10am a 6pm, que es cuando más gente hay.
   - q: ¿Cómo se llega al priorato de Beauly desde Inverness?
     a: En coche, el trayecto por la A862 hacia el oeste ronda las 12 millas. Lo mejor es aparcar en el pueblo de Beauly y continuar a pie. También puede tomar un tren de la Far North Line hasta la estación de Beauly, a un corto paseo del priorato.
   - q: ¿Cuánto tiempo hay que dedicar a la visita?
     a: Para recorrer las ruinas y el cementerio bastan entre 30 y 45 minutos. Si le apetece tomar un café en la plaza del pueblo o pasear junto al río Beauly, reserve algo más de tiempo.
   - q: ¿El priorato de Beauly está siempre abierto?
-    a: Según Google, el recinto está abierto las 24 horas. Sin embargo, al tratarse de un monumento gestionado por Historic Environment Scotland, las condiciones de acceso pueden variar, así que conviene consultar la web de HES antes de ir.
+    a: Puede entrar en el recinto a cualquier hora. Sin embargo, al tratarse de un monumento gestionado por Historic Environment Scotland, las condiciones de acceso pueden variar, así que conviene consultar la web de HES antes de ir.
   - q: ¿Quién fundó el priorato de Beauly?
     a: Se fundó hacia 1230 para los valliscaulianos, una pequeña orden monástica procedente de Borgoña, en Francia. Más tarde pasó a manos cistercienses y, tras la Reforma, dejó de tener uso religioso.
 ---
@@ -47,9 +47,9 @@ El terreno es de césped irregular, con algunos escalones bajos, y se reblandece
 
 Los fines de semana, entre las 10am y las 6pm, el priorato alcanza su máxima afluencia. Es la franja en la que llegan los autocares y los excursionistas de Inverness, y un recinto tan pequeño se llena enseguida. Encuadrar una foto a través del arco de una ventana resulta complicado cuando otras veinte personas intentan hacer lo mismo.
 
-Entre semana, los momentos más tranquilos son las 7am–8am, las 7pm–8pm y las 10pm–11pm. Los fines de semana, lo ideal es ir entre las 7am–8am o en cualquier momento entre las 7pm y las 11pm. En verano, los largos días de las Tierras Altas permiten visitarlo cómodamente por la tarde. En invierno, en cambio, a esas horas ya es noche cerrada, así que lleve una linterna y mire bien dónde pisa.
+El priorato suele estar más tranquilo entre las 7am y las 8am, incluso los sábados y domingos. En verano, los largos días de las Tierras Altas permiten visitarlo cómodamente por la tarde. En invierno, en cambio, a esas horas ya es noche cerrada, así que lleve una linterna y mire bien dónde pisa.
 
-Según Google, el recinto está abierto las 24 horas. No obstante, se trata de un monumento de Historic Environment Scotland y las condiciones de acceso pueden cambiar según la temporada o tras los daños causados por un temporal. Antes de ponerse en camino, consulte la página oficial de Historic Environment Scotland.
+El recinto del priorato permanece abierto día y noche. No obstante, se trata de un monumento de Historic Environment Scotland y las condiciones de acceso pueden cambiar según la temporada o tras los daños causados por un temporal. Antes de ponerse en camino, consulte la página oficial de Historic Environment Scotland.
 
 ## Un cementerio que sigue en uso
 

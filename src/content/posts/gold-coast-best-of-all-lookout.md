@@ -66,18 +66,19 @@ tags:
   - "viewpoint"
 quickAnswer: "Best of All Lookout sits at the very end of Repeater Station Road in Springbrook National Park, in the Gold Coast hinterland, about an hour or more by car from the coast. A short rainforest walk of roughly 600 metres return, past ancient Antarctic beech trees, leads to a railed platform over the Tweed Valley, Wollumbin (Mount Warning) and the coast towards Byron Bay. Weekends between 9am and 7pm are usually the busiest, so come on a weekday morning if you can."
 faq:
-  - q: "How long is the walk to Best of All Lookout?"
-    a: "It's a short track of roughly 600 metres return from the car park at the end of Repeater Station Road. Most people take 20–30 minutes, plus extra time at the Antarctic beech trees and the platform."
-  - q: "When is the quietest time to visit?"
-    a: "Usually 8pm–10pm on weekdays and 7pm–11pm on weekends. For daylight views, try not to arrive on a weekend between 9am and 7pm, when the small car park typically fills. A weekday morning is the better daytime choice."
-  - q: "How do I get to Best of All Lookout from the Gold Coast?"
-    a: "Drive inland via Mudgeeraba and up the winding Springbrook Road. On the plateau, turn onto Repeater Station Road and follow it to the end. Allow an hour or more from central Gold Coast. There's no public transport, so without a car you'll need a tour."
-  - q: "What can you see from the lookout?"
-    a: "Wollumbin (Mount Warning) rises straight ahead from the floor of the ancient Tweed volcano's caldera. Below it lies the Tweed Valley, and on clear days the coastline stretches towards Byron Bay. Low cloud can hide the whole view, so check the forecast first."
-  - q: "What else is nearby in Springbrook?"
-    a: "On the same plateau you'll find Purling Brook Falls, Canyon Lookout and Goomoolahra Falls. The Natural Bridge section of the park, known for its rock arch and glow-worms, is reached by a separate road."
+  - q: How long is the walk to Best of All Lookout?
+    a: It's a short track of roughly 600 metres return from the car park at the end of Repeater Station Road. Most people take 20–30 minutes, plus extra time at the Antarctic beech trees and the platform.
+  - q: When is the quietest time to visit?
+    a: On weekdays, come before 11am to miss the usual 11am to 4pm peak. On weekends, try to arrive before 9am. For daylight views, try not to arrive on a weekend between 9am and 7pm, when the small car park typically fills. A weekday morning is the better daytime choice.
+  - q: How do I get to Best of All Lookout from the Gold Coast?
+    a: Drive inland via Mudgeeraba and up the winding Springbrook Road. On the plateau, turn onto Repeater Station Road and follow it to the end. Allow an hour or more from central Gold Coast. There's no public transport, so without a car you'll need a tour.
+  - q: What can you see from the lookout?
+    a: Wollumbin (Mount Warning) rises straight ahead from the floor of the ancient Tweed volcano's caldera. Below it lies the Tweed Valley, and on clear days the coastline stretches towards Byron Bay. Low cloud can hide the whole view, so check the forecast first.
+  - q: What else is nearby in Springbrook?
+    a: On the same plateau you'll find Purling Brook Falls, Canyon Lookout and Goomoolahra Falls. The Natural Bridge section of the park, known for its rock arch and glow-worms, is reached by a separate road.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## The edge of the plateau
@@ -120,7 +121,7 @@ The lookout is well known but still feels like a find: it sits at the far end of
 
 - **Avoid weekends between 9am and 7pm.** That's typically when the car park fills and people queue at the railing for photos.
 - **Go on a weekday for daylight views.** Early in the morning, the plateau is at its quietest before the day-trippers drive up.
-- **The quietest windows are at night:** usually 8pm–10pm on weekdays and 7pm–11pm on weekends. Google lists the lookout as open 24 hours at the moment. With no town lights nearby, a clear night up here can be dark enough for good stargazing. Bring a torch for the forest track.
+- **Arrive before the rush.** The lookout usually starts getting busy around 11am on weekdays and 9am on weekends. The lookout is open 24 hours a day. With no town lights nearby, a clear night up here can be dark enough for good stargazing. Bring a torch for the forest track.
 - **Take turns at the railing.** The platform is compact, so step back once you've had your look.
 - **Leave nothing behind.** This is a national park with no bins on the track, so carry out your rubbish.
 

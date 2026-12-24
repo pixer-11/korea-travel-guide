@@ -61,20 +61,21 @@ place:
 tags:
   - "gold coast"
   - "park"
-quickAnswer: "Burleigh Head National Park sits on the headland at the southern end of Burleigh Heads on the Gold Coast, reached from Goodwin Terrace. It is open 24 hours, but weekends are busy from 8am–7pm, so pick a weekday. The quietest window in the forecast is weekdays from 9pm–11pm, which suits a short stroll rather than a full walk."
+quickAnswer: Burleigh Head National Park sits on the headland at the southern end of Burleigh Heads on the Gold Coast, reached from Goodwin Terrace. It is open 24 hours, but weekends are busy from 8am–7pm, so pick a weekday. For the full walk, start before 11am to avoid the usual weekday peak from 11am to 2pm.
 faq:
-  - q: "When is the quietest time to visit Burleigh Head National Park?"
-    a: "On weekdays the quietest window is 9pm–11pm. On weekends it's busy from 8am–7pm, so a weekday daytime visit is the practical choice for the full walk."
-  - q: "How long does the walk around Burleigh Head take?"
-    a: "Doing the Oceanview track out and the Rainforest circuit back takes about an hour, more if you stop at Tumgun Lookout."
-  - q: "Where do I park for Burleigh Head National Park?"
-    a: "Use Goodwin Terrace at the Burleigh Heads end or the Tallebudgera Creek end off the Gold Coast Highway. Goodwin Terrace fills early on sunny weekends."
-  - q: "Can I see whales or koalas?"
-    a: "Humpback whales pass offshore from roughly June to November and are best watched from Tumgun Lookout. Koalas live in the park but are hard to spot. Brush turkeys and lace monitors are common."
-  - q: "What else is nearby?"
-    a: "The Jellurgal Aboriginal Cultural Centre is at the creek end. The Burleigh Heads beachfront and shops are just north of Goodwin Terrace, and Tallebudgera Creek is good for a calmer swim."
+  - q: When is the quietest time to visit Burleigh Head National Park?
+    a: On weekdays, try to arrive before 11am or after 2pm to miss the usual midday rush. On weekends it's busy from 8am–7pm, so a weekday daytime visit is the practical choice for the full walk.
+  - q: How long does the walk around Burleigh Head take?
+    a: Doing the Oceanview track out and the Rainforest circuit back takes about an hour, more if you stop at Tumgun Lookout.
+  - q: Where do I park for Burleigh Head National Park?
+    a: Use Goodwin Terrace at the Burleigh Heads end or the Tallebudgera Creek end off the Gold Coast Highway. Goodwin Terrace fills early on sunny weekends.
+  - q: Can I see whales or koalas?
+    a: Humpback whales pass offshore from roughly June to November and are best watched from Tumgun Lookout. Koalas live in the park but are hard to spot. Brush turkeys and lace monitors are common.
+  - q: What else is nearby?
+    a: The Jellurgal Aboriginal Cultural Centre is at the creek end. The Burleigh Heads beachfront and shops are just north of Goodwin Terrace, and Tallebudgera Creek is good for a calmer swim.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A volcanic headland between two beaches
@@ -108,7 +109,7 @@ Bring water, because there's nowhere to buy it along the tracks. Dogs aren't all
 
 The park never closes, but weekends are crowded. On Saturdays and Sundays it's busiest from 8am–7pm. During those hours the Oceanview track carries prams, runners and tour groups shoulder to shoulder. If you can, come on a weekday.
 
-On weekdays the quietest window is 9pm–11pm. The tracks aren't lit, so use that time for a short walk to the first lookouts with a torch, not the full loop.
+Weekday crowds usually peak between 11am and 2pm. The tracks aren't lit, so allow enough daylight to finish the full loop.
 
 How the locals use it:
 

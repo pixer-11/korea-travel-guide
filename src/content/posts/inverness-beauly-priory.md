@@ -68,20 +68,21 @@ place:
 tags:
   - "inverness"
   - "old quarter"
-quickAnswer: "Beauly Priory is a roofless 13th-century church ruin and graveyard in the village of Beauly, about 12 miles west of Inverness and a few minutes' walk from Beauly railway station. Google currently lists the grounds as open 24 hours. The quietest times are 7am–8am on any day and after 7pm. Weekends between 10am and 6pm are the busiest stretch."
+quickAnswer: Beauly Priory is a roofless 13th-century church ruin and graveyard in the village of Beauly, about 12 miles west of Inverness and a few minutes' walk from Beauly railway station. The grounds are open day and night. Any day of the week, 7am–8am is usually the quietest hour. Weekends between 10am and 6pm are the busiest stretch.
 faq:
-  - q: "When is the quietest time to visit Beauly Priory?"
-    a: "On weekdays, the quietest times are 7am–8am, 7pm–8pm and 10pm–11pm. At weekends, go at 7am–8am or between 7pm and 11pm. Avoid weekends from 10am to 6pm, which is the busiest period."
-  - q: "How do I get to Beauly Priory from Inverness?"
-    a: "By car, it's about 12 miles west on the A862. Park in Beauly village and walk. You can also take a Far North Line train to Beauly station, which is a short walk from the priory."
-  - q: "How long should I spend at Beauly Priory?"
-    a: "Allow 30 to 45 minutes for the ruins and graveyard. Add time for a coffee in the village square or a walk by the River Beauly."
-  - q: "Is Beauly Priory open all the time?"
-    a: "Google currently lists the grounds as open 24 hours. It's a Historic Environment Scotland site, though, and access can change, so check the HES website before you visit."
-  - q: "Who built Beauly Priory?"
-    a: "It was founded around 1230 for the Valliscaulians, a small monastic order from Burgundy in France. It later became Cistercian and fell out of religious use after the Reformation."
+  - q: When is the quietest time to visit Beauly Priory?
+    a: Aim for 7am–8am on a weekday or at the weekend. That's usually when the fewest people are on the grounds. Avoid weekends from 10am to 6pm, which is the busiest period.
+  - q: How do I get to Beauly Priory from Inverness?
+    a: By car, it's about 12 miles west on the A862. Park in Beauly village and walk. You can also take a Far North Line train to Beauly station, which is a short walk from the priory.
+  - q: How long should I spend at Beauly Priory?
+    a: Allow 30 to 45 minutes for the ruins and graveyard. Add time for a coffee in the village square or a walk by the River Beauly.
+  - q: Is Beauly Priory open all the time?
+    a: You can visit the grounds at any hour. It's a Historic Environment Scotland site, though, and access can change, so check the HES website before you visit.
+  - q: Who built Beauly Priory?
+    a: It was founded around 1230 for the Valliscaulians, a small monastic order from Burgundy in France. It later became Cistercian and fell out of religious use after the Reformation.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A church with no roof
@@ -113,9 +114,9 @@ The ground is uneven turf with low steps, and it gets soft after rain. Sturdy fo
 
 Weekends between 10am and 6pm are when the priory is busiest. Coaches and day-trippers from Inverness arrive in that window, and the small site fills up fast. It's hard to frame a photo through a window arch when twenty other people are doing the same.
 
-The calmest weekday windows are 7am–8am, 7pm–8pm and 10pm–11pm. At weekends, aim for 7am–8am or any time from 7pm to 11pm. In the Highland summer, long daylight makes an evening visit easy. In winter it will be fully dark by then, so bring a torch and watch your footing.
+The priory tends to be quietest from 7am to 8am, even at weekends. In the Highland summer, long daylight makes an evening visit easy. In winter it will be fully dark by then, so bring a torch and watch your footing.
 
-Google currently shows the grounds as open 24 hours. The site is a Historic Environment Scotland monument, though, and access arrangements can change with the season or after storm damage. Check the official Historic Environment Scotland page before you set off.
+The priory grounds are open 24 hours a day. The site is a Historic Environment Scotland monument, though, and access arrangements can change with the season or after storm damage. Check the official Historic Environment Scotland page before you set off.
 
 ## Visiting a graveyard that is still a graveyard
 

@@ -71,20 +71,21 @@ place:
 tags:
   - "kaikoura"
   - "viewpoint"
-quickAnswer: "Point Kean Viewpoint sits at the very end of Fyffe Quay on the Kaikōura Peninsula, about 4km from Kaikōura town. It's the car park, rock shelf and seal colony where the Peninsula Walkway begins. Weekdays 7am–8am are usually the quietest, and on weekends it's busiest 9am–6pm, so come early or late."
+quickAnswer: Point Kean Viewpoint sits at the very end of Fyffe Quay on the Kaikōura Peninsula, about 4km from Kaikōura town. It's the car park, rock shelf and seal colony where the Peninsula Walkway begins. Weekdays are usually quietest from 7am to 8am. At weekends, arrive before 9am to miss the busiest stretch, 9am–6pm.
 faq:
-  - q: "When is the quietest time to visit Point Kean Viewpoint?"
-    a: "On weekdays it's usually quietest 7am–8am and 8pm–11pm. On weekends, 8pm–11pm is the calm window. Avoid weekends 9am–6pm, when it's typically busiest."
-  - q: "How close can I get to the seals at Point Kean?"
-    a: "Keep at least 20 metres away, as the Department of Conservation recommends. Never stand between a seal and the sea. Seals also sleep on the grass and paths, so look before every step."
-  - q: "How do I get to Point Kean from Kaikōura town?"
-    a: "Follow the Esplanade and Fyffe Quay east for about 4km to the car park at the end of the road (40 Fyffe Quay). It's a short drive or a flat waterfront walk or bike ride."
-  - q: "How long should I spend at Point Kean?"
-    a: "Allow 30–45 minutes for the reef and seal colony. Allow a half-day if you add the Kaikōura Peninsula Walkway along the clifftops toward South Bay."
-  - q: "Can I walk the shoreline from Point Kean to South Bay?"
-    a: "Only at low tide, so check tide times first. The clifftop track is the all-tide option and starts near the Point Kean car park."
+  - q: When is the quietest time to visit Point Kean Viewpoint?
+    a: You'll usually find the fewest people here on weekdays from 7am to 8am. If you're coming at the weekend, aim to get here before 9am. Avoid weekends 9am–6pm, when it's typically busiest.
+  - q: How close can I get to the seals at Point Kean?
+    a: Keep at least 20 metres away, as the Department of Conservation recommends. Never stand between a seal and the sea. Seals also sleep on the grass and paths, so look before every step.
+  - q: How do I get to Point Kean from Kaikōura town?
+    a: Follow the Esplanade and Fyffe Quay east for about 4km to the car park at the end of the road (40 Fyffe Quay). It's a short drive or a flat waterfront walk or bike ride.
+  - q: How long should I spend at Point Kean?
+    a: Allow 30–45 minutes for the reef and seal colony. Allow a half-day if you add the Kaikōura Peninsula Walkway along the clifftops toward South Bay.
+  - q: Can I walk the shoreline from Point Kean to South Bay?
+    a: Only at low tide, so check tide times first. The clifftop track is the all-tide option and starts near the Point Kean car park.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 The road just stops. Fyffe Quay runs out along the Kaikōura Peninsula, past the old wharf and the last houses, and ends in a gravel car park. Beyond it are grey limestone reef, kelp and seals lying on the rocks. Behind you, the Seaward Kaikōura Range rises almost straight out of the bay, often with snow on it in winter.
@@ -113,9 +114,9 @@ The colony is a short stroll from your car, so it's easy to treat it casually. P
 
 ## When the car park empties
 
-The viewpoint is currently listed as open 24 hours. In practice it's an unlit, unfenced shoreline, so after dark you're walking near sleeping seals with a torch.
+The viewpoint is open day and night. In practice it's an unlit, unfenced shoreline, so after dark you're walking near sleeping seals with a torch.
 
-Crowds follow a clear pattern. On weekdays it's usually calmest 7am–8am, and again 8pm–11pm. On weekends, try not to arrive between 9am and 6pm, when the car park fills and the reef gets crowded. The weekend evening window of 8pm–11pm is the quiet alternative, and summer light lasts long enough to use some of it.
+Crowds follow a clear pattern. On weekdays, the reef is usually quietest between 7am and 8am. On weekends, try not to arrive between 9am and 6pm, when the car park fills and the reef gets crowded. For a weekend visit, get to the car park before 9am.
 
 Early morning works especially well. The peninsula looks out over open ocean, and seals are often still settled before the day-trippers arrive. Outside the busy hours it really does feel like a quiet corner, even though it's well known.
 

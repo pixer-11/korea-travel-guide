@@ -61,18 +61,19 @@ tags:
   - "park"
 quickAnswer: "Joan of Arc Garden (Jardin Jeanne-d'Arc) is a formal flower garden on the edge of the Plains of Abraham, just off Grande Allée in Quebec City, about a 15-minute walk from the Saint-Louis Gate of the old walled city. On weekends it's calmest between 9am and 11am, and it's busiest from 11am to 3pm. Plan on 20 to 40 minutes, longer if you carry on into Battlefields Park."
 faq:
-  - q: "Where exactly is Joan of Arc Garden in Quebec City?"
-    a: "It sits on the edge of the Plains of Abraham (National Battlefields Park), between Avenue Wilfrid-Laurier and the park, a few blocks off Grande Allée. It's about a 15-minute walk west of the Saint-Louis Gate."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's quietest from 9am to 11am, 5pm to 6pm and 7pm to 11pm. On weekdays the quietest hour is 10pm to 11pm. Avoid weekends from 11am to 3pm, which is the busiest stretch."
-  - q: "When are the flowers at their best?"
-    a: "The beds bloom from late spring through early autumn, and the plantings change as the season goes on. In winter the garden is snow-covered and only the statue is on show."
-  - q: "How long should I spend there?"
-    a: "Allow 20 to 40 minutes for the garden itself. Add an hour or more if you want to walk on across the Plains of Abraham to the Martello towers and the river lookouts."
-  - q: "Is the garden open at night?"
-    a: "Google currently lists it as open 24 hours. Park conditions can change with the season, so check the National Battlefields Commission website before an evening visit."
+  - q: Where exactly is Joan of Arc Garden in Quebec City?
+    a: It sits on the edge of the Plains of Abraham (National Battlefields Park), between Avenue Wilfrid-Laurier and the park, a few blocks off Grande Allée. It's about a 15-minute walk west of the Saint-Louis Gate.
+  - q: When is the quietest time to visit?
+    a: On weekends the garden is usually quietest from 9am to 11am and from 5pm to 6pm. On weekdays there's no particular rush to plan around. Avoid weekends from 11am to 3pm, which is the busiest stretch.
+  - q: When are the flowers at their best?
+    a: The beds bloom from late spring through early autumn, and the plantings change as the season goes on. In winter the garden is snow-covered and only the statue is on show.
+  - q: How long should I spend there?
+    a: Allow 20 to 40 minutes for the garden itself. Add an hour or more if you want to walk on across the Plains of Abraham to the Martello towers and the river lookouts.
+  - q: Is the garden open at night?
+    a: Yes, the garden is open 24 hours a day. Park conditions can change with the season, so check the National Battlefields Commission website before an evening visit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Bronze horse, clipped borders
@@ -95,7 +96,7 @@ The walk takes about 15 minutes on flat pavement. City buses run along Grande Al
 
 This is one of the quieter corners of Quebec City. Most visitors head straight for the Château Frontenac and the Petit-Champlain streets, so you can often have a bench here to yourself. Weekends change that. Try not to arrive between 11am and 3pm on Saturday or Sunday, when strollers and photo groups fill the paths.
 
-On weekends the calm windows are 9am–11am, 5pm–6pm and 7pm–11pm. On weekdays the forecast puts the quietest hour at 10pm–11pm. Google currently lists the garden as open 24 hours. Park hours and lighting can still change with the season, so check the National Battlefields Commission site before a late visit.
+For a weekend walk among the flowerbeds, try 9am–11am or 5pm–6pm, when the paths tend to be quietest. On weekdays you can fit the garden into your walk without having to dodge a rush. The garden is open day and night. Park hours and lighting can still change with the season, so check the National Battlefields Commission site before a late visit.
 
 ## Garden manners on the Plains
 

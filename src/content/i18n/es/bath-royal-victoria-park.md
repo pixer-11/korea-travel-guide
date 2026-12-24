@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bath-royal-victoria-park
-srcHash: '1b51aac4b3bd'
+srcHash: 'f5d46e9f58d5'
 title: 'Royal Victoria Park: guía de viaje de Bath (4.6★)'
 description: 'En Marlborough Lane, justo debajo del Royal Crescent, se extiende el Royal Victoria Park, un gran parque victoriano de Bath con amplias praderas, jardín botánico, skate park, zonas infantiles, estanque de barcas y pistas de tenis. 4.6★ (8,534 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Justo debajo del Royal Crescent, en Marlborough Lane, se encuentra el Royal Victoria Park, un gran parque victoriano de Bath. Cuenta con amplias praderas, jardín botánico, skate park, zonas infantiles, estanque de barcas y pistas de tenis. Según Google, ahora mismo abre las 24 horas. Los fines de semana, la mayor afluencia se concentra entre las 10am y las 7pm. Si busca un paseo tranquilo, vaya un sábado o un domingo entre las 7am y las 8am.
+quickAnswer: Justo debajo del Royal Crescent, en Marlborough Lane, se encuentra el Royal Victoria Park, un gran parque victoriano de Bath. Cuenta con amplias praderas, jardín botánico, skate park, zonas infantiles, estanque de barcas y pistas de tenis. El parque abre las 24 horas. Los fines de semana, la mayor afluencia se concentra entre las 10am y las 7pm. Si busca un paseo tranquilo, vaya un sábado o un domingo entre las 7am y las 8am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Royal Victoria Park?
-    a: Los fines de semana, la calma llega de 7am a 8am y vuelve de 10pm a 11pm. Entre semana, la hora más tranquila va de 10pm a 11pm. Conviene evitar la franja de 10am a 7pm del fin de semana, que es la de más gente.
+    a: Los fines de semana suele haber menos gente de 7am a 8am. Entre semana, vaya por la mañana para evitar la mayor afluencia, de 12pm a 5pm. Conviene evitar la franja de 10am a 7pm del fin de semana, que es la de más gente.
   - q: ¿Cómo se llega al Royal Victoria Park desde la estación de Bath Spa?
     a: A pie se tarda unos 20–25 minutos en dirección oeste. Puede cruzar el centro de la ciudad pasando por el Circus o bien seguir la Upper Bristol Road. La entrada principal del parque está en Marlborough Lane, BA1 2NQ.
   - q: ¿Hay aparcamiento en el Royal Victoria Park?
@@ -44,9 +44,9 @@ Tanto el Circus como el Royal Crescent quedan a pocos minutos a pie, y muchos vi
 
 ## La pradera sin aglomeraciones
 
-Según Google, el parque abre actualmente las 24 horas, todos los días de la semana. Las instalaciones interiores, como los Botanical Gardens, el estanque de barcas o las pistas, siguen sus propios horarios de temporada, así que consulte la web del ayuntamiento para conocer los de este mes.
+El parque permanece abierto día y noche, todos los días de la semana. Las instalaciones interiores, como los Botanical Gardens, el estanque de barcas o las pistas, siguen sus propios horarios de temporada, así que consulte la web del ayuntamiento para conocer los de este mes.
 
-Los fines de semana hay mucha gente. Cuente con que las praderas estén en su momento de mayor afluencia durante las horas centrales del día los sábados y domingos, cuando las mantas de picnic cubren el césped bajo el Crescent y se forman colas en la zona infantil. El momento más tranquilo del fin de semana va de 7am a 8am, cuando los senderos son casi exclusivamente de quienes pasean al perro o salen a correr. Entre semana, la calma llega tarde, de 10pm a 11pm.
+Los fines de semana hay mucha gente. Cuente con que las praderas estén en su momento de mayor afluencia durante las horas centrales del día los sábados y domingos, cuando las mantas de picnic cubren el césped bajo el Crescent y se forman colas en la zona infantil. El momento más tranquilo del fin de semana va de 7am a 8am, cuando los senderos son casi exclusivamente de quienes pasean al perro o salen a correr. Entre semana, las praderas suelen llenarse de 12pm a 5pm, así que conviene pasear antes del mediodía.
 
 Algunas costumbres que vale la pena imitar:
 
@@ -55,4 +55,4 @@ Algunas costumbres que vale la pena imitar:
 - Traiga el picnic desde el centro, porque dentro del parque los quioscos y cafeterías son escasos y funcionan con horario de temporada.
 - Los fines de semana de verano, reserve pista de tenis con antelación en lugar de confiar en encontrar una libre.
 
-Un paseo a última hora de la tarde entre semana le regala el Crescent iluminado y una pradera casi desierta.
+Al anochecer entre semana, desde la pradera se ve el Crescent iluminado.

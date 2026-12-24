@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hamburg-chilehaus
-srcHash: 'cd3769ede349'
+srcHash: '469a5b820a23'
 title: 'Chilehaus: guía de viaje de Hamburgo (4.6★)'
 description: En pleno Kontorhausviertel (Altstadt) de Hamburgo, a pocos pasos de la estación de U-Bahn Meßberg (línea U1), se alza el Chilehaus, un edificio de oficinas de ladrillo de los años veinte. Con 4.6★ (4,043 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: El Chilehaus es un edificio de oficinas de ladrillo levantado en los años veinte en el Kontorhausviertel (Altstadt) de Hamburgo, a poca distancia a pie de la estación de U-Bahn Meßberg, en la línea U1. Su esquina oriental, terminada en punta, recuerda la proa de un barco. Forma parte del conjunto de la Speicherstadt y el barrio de los Kontorhaus, declarado Patrimonio de la Humanidad por la UNESCO, y su exterior puede contemplarse a cualquier hora. Entre semana hay menos gente de 10pm a 11pm; los fines de semana, de 7am a 1pm o de 6pm a 11pm.
+quickAnswer: El Chilehaus es un edificio de oficinas de ladrillo levantado en los años veinte en el Kontorhausviertel (Altstadt) de Hamburgo, a poca distancia a pie de la estación de U-Bahn Meßberg, en la línea U1. Su esquina oriental, terminada en punta, recuerda la proa de un barco. Forma parte del conjunto de la Speicherstadt y el barrio de los Kontorhaus, declarado Patrimonio de la Humanidad por la UNESCO, y su exterior puede contemplarse a cualquier hora. Entre semana suele haber más gente de 8am a 6pm. Los fines de semana, las horas más tranquilas suelen ser de 7am a 1pm y de 6pm a 7pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Chilehaus?
-    a: Entre semana, la franja más tranquila es de 10pm a 11pm. Los fines de semana hay menos gente de 7am a 1pm y de 6pm a 11pm. Para hacer fotos con poca gente, lo ideal es ir temprano un sábado o un domingo.
+    a: Si busca tranquilidad, vaya el fin de semana de 7am a 1pm o de 6pm a 7pm. Entre semana, el mayor trasiego suele concentrarse de 8am a 6pm. Para hacer fotos con poca gente, lo ideal es ir temprano un sábado o un domingo.
   - q: ¿Qué estación de U-Bahn queda más cerca del Chilehaus?
     a: La más próxima es Meßberg, en la línea U1, a un par de minutos a pie. Steinstraße, también en la U1, está casi igual de cerca. Desde Hamburg Hauptbahnhof se llega dando un agradable paseo de unos 10–15 minutos.
   - q: ¿Se puede entrar en el Chilehaus?
@@ -40,7 +40,7 @@ Merece la pena fijarse también en el propio ladrillo. Höger empleó millones d
 
 ## Bajo los arcos de Fischertwiete
 
-La calle Fischertwiete atraviesa el edificio de lado a lado bajo unos arcos altísimos. En este pasaje está la dirección oficial, Fischertwiete 2A. Al cruzarlo se percibe la magnitud del bloque, cuya estructura salva una calle pública y envuelve varios patios interiores.
+La calle Fischertwiete atraviesa el edificio de lado a lado bajo unos arcos altísimos. El número 2A de Fischertwiete está en este pasaje. Al cruzarlo se percibe la magnitud del bloque, cuya estructura salva una calle pública y envuelve varios patios interiores.
 
 En los patios se repite el ladrillo del exterior, aunque aquí los muros se elevan por los cuatro costados y crean un espacio cerrado. La planta baja alberga tiendas, cafeterías y restaurantes, y las superiores siguen ocupadas por oficinas en activo.
 
@@ -50,13 +50,13 @@ El interior no se concibió para el turismo, y quienes trabajan allí se fijan e
 
 - **No salga de las zonas públicas.** Por las galerías porticadas, el pasaje y los patios se puede pasear libremente. Los pasillos de las plantas superiores pertenecen a los inquilinos, así que no suba por las escaleras a curiosear.
 - **Deje libres las puertas.** Entre semana, a primera hora y a mediodía, los oficinistas entran y salen continuamente. Hágase a un lado para sacar sus fotos.
-- **Las tiendas tienen su propio horario.** Actualmente Google indica que el Chilehaus abre las 24 horas, pero eso se refiere al exterior y al pasaje. Los negocios de la planta baja fijan sus propios horarios, de modo que conviene consultarlos por separado.
+- **Las tiendas tienen su propio horario.** Puede ver el exterior y recorrer el pasaje a cualquier hora. Los negocios de la planta baja fijan sus propios horarios, de modo que conviene consultarlos por separado.
 - **Pague como en el resto de Hamburgo.** Las tarjetas se aceptan en casi todas partes, aunque algunas cafeterías pequeñas aún prefieren el efectivo. Lo habitual como propina es redondear la cuenta.
 - **Use el nombre alemán.** Los hamburgueses dicen «Chilehaus» con la «ch» alemana, algo parecido a «JÍ-le-jaus». Si necesita indicaciones, pregunte por el Kontorhausviertel.
 
 ## Cuando la calle se queda en calma
 
-Los datos de afluencia muestran una pauta clara. Entre semana, el momento más tranquilo es de 10pm a 11pm, cuando las oficinas ya están vacías. Los fines de semana hay calma de 7am a 1pm y de nuevo de 6pm a 11pm.
+Entre semana, el pasaje suele estar más concurrido de 8am a 6pm. Para recorrer los soportales con calma, venga el fin de semana de 7am a 1pm o de 6pm a 7pm.
 
 Para fotografiarlo, lo mejor es ir temprano un sábado o un domingo. Así captará la proa y la curva de Pumpen sin apenas gente en el encuadre y con una luz suave sobre el ladrillo. Si quiere las galerías vacías, evite el horario de oficina entre semana.
 

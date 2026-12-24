@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: busan-yongdusan-park
-srcHash: '95f0dba60771'
+srcHash: '54e57b7f303a'
 title: 'Parque Yongdusan: Guía de viaje de Busan (4,3★)'
 description: El parque Yongdusan es el espacio verde en la colina de Busan situado en Jung-gu, conocido sobre todo por la Torre de Busan y sus vistas de la ciudad y el puerto. 4,3★ (6.710 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: 'El parque Yongdusan es el espacio verde en la colina de Busan situado en Jung-gu, conocido sobre todo por la Torre de Busan y sus vistas de la ciudad y el puerto. Está abierto las 24 horas, así que aprovecha para ir temprano: los fines de semana el momento más tranquilo es entre las 7 y las 8 de la mañana, mientras que las mañanas y tardes de días de semana (7am–8am y 10pm–11pm) también se mantienen manejables. Evita la avalancha de 10am a 9pm los fines de semana si quieres disfrutar de las escaleras mecánicas y los miradores sin agobios.'
+quickAnswer: El parque Yongdusan es el espacio verde en la colina de Busan situado en Jung-gu, conocido sobre todo por la Torre de Busan y sus vistas de la ciudad y el puerto. El parque está abierto las 24 horas y suele estar más tranquilo de 7am a 8am, tanto entre semana como los fines de semana. Evita la avalancha de 10am a 9pm los fines de semana si quieres disfrutar de las escaleras mecánicas y los miradores sin agobios.
 faq:
   - q: ¿Cómo llego al parque Yongdusan en metro?
     a: Toma la Línea 1 del Metro de Busan hasta la estación Nampo y sal por la Salida 7; te deja justo al pie de la colina.
   - q: ¿Hay que pagar entrada para el parque?
     a: No, los terrenos del parque son gratuitos y están abiertos las 24 horas. Solo el mirador de la Torre de Busan requiere una entrada aparte; conviene revisar el precio actual antes de ir, ya que puede cambiar.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana lo más tranquilo es de 7am a 8am y de 10pm a 11pm. Los fines de semana, el único tramo tranquilo es temprano, de 7am a 8am, antes de que llegue la multitud.
+    a: Entre semana suele haber menos visitantes de 7am a 8am. Los fines de semana, el único tramo tranquilo es temprano, de 7am a 8am, antes de que llegue la multitud.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Calcula entre 45 minutos y una hora para recorrer los senderos y monumentos del parque, más otros 30-40 minutos si subes a la Torre de Busan.
   - q: ¿Qué hay cerca si quiero hacer de esto una media jornada?
@@ -50,7 +50,7 @@ Reserva un buen rato, sin prisas, si solo vas a recorrer las terrazas y monument
 
 ## Cuándo ir para la mejor luz y menos multitudes
 
-Entre semana, los niveles de afluencia se mantienen manejables fuera del pico de 12pm a 5pm, y las horas más tranquilas son de 7am a 8am y de 10pm a 11pm, así que hay bastante flexibilidad si tu horario es flexible.
+Entre semana, el parque suele estar más tranquilo de 7am a 8am y recibe más visitantes de 12pm a 5pm.
 
 Los fines de semana son otra historia. El parque se llena de verdad entre las 10am y las 9pm, con grupos turísticos y familias ocupando las terrazas principales y la fila para la torre.
 

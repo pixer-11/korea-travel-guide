@@ -70,40 +70,21 @@ place:
 tags:
   - perth
   - park
-quickAnswer: >-
-  Kings Park and Botanic Garden in Perth sits on Mount Eliza, just west of the
-  CBD at Fraser Ave, with views over the Swan River, the State War Memorial and
-  the Western Australian Botanic Garden. It is open 24 hours. Weekdays are quiet
-  from 7am to 8am and from 10pm to 11pm, but on weekends only 7am–8am is calm, and it stays busy from
-  9am to 10pm.
+quickAnswer: Kings Park and Botanic Garden in Perth sits on Mount Eliza, just west of the CBD at Fraser Ave, with views over the Swan River, the State War Memorial and the Western Australian Botanic Garden. It is open 24 hours. The park is usually quietest from 7am to 8am every day. On weekends it tends to stay busy from 9am to 10pm.
 faq:
   - q: When is the quietest time to visit Kings Park?
-    a: >-
-      On weekdays it is quiet from 7am to 8am and from 10pm to 11pm. On weekends only
-      7am–8am is calm. Avoid weekends between 9am and 10pm, the busiest stretch.
+    a: On weekdays, 7am to 8am is usually the quietest hour. On weekends only 7am–8am is calm. Avoid weekends between 9am and 10pm, the busiest stretch.
   - q: Is Kings Park open at night?
-    a: >-
-      Yes. The park is open 24 hours every day, and sunset and evening views
-      from the Fraser Avenue lookout are popular. Paths through the bushland are
-      best walked in daylight.
+    a: Yes. The park is open 24 hours every day, and sunset and evening views from the Fraser Avenue lookout are popular. Paths through the bushland are best walked in daylight.
   - q: How do I get to Kings Park from Perth CBD?
-    a: >-
-      Walk west up St Georges Terrace and Mount Street, or climb Jacob's Ladder
-      off Cliff Street. Transperth bus route 935 also runs from the city. Check
-      the Transperth journey planner for current stops.
+    a: Walk west up St Georges Terrace and Mount Street, or climb Jacob's Ladder off Cliff Street. Transperth bus route 935 also runs from the city. Check the Transperth journey planner for current stops.
   - q: How long should I spend at Kings Park?
-    a: >-
-      Allow two to three hours for Fraser Avenue, the State War Memorial, the
-      Federation Walkway and the Botanic Garden. Allow half a day if you add a
-      picnic, the bush trails or the Rio Tinto Naturescape with children.
+    a: Allow two to three hours for Fraser Avenue, the State War Memorial, the Federation Walkway and the Botanic Garden. Allow half a day if you add a picnic, the bush trails or the Rio Tinto Naturescape with children.
   - q: When is wildflower season at Kings Park?
-    a: >-
-      Roughly August to October. The Kings Park Festival in September is built
-      around the flowering season. Check the official Kings Park website for
-      each year's dates.
+    a: Roughly August to October. The Kings Park Festival in September is built around the flowering season. Check the official Kings Park website for each year's dates.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2026-12-24'
 ---
 
 ## A city park that is mostly bush
@@ -166,7 +147,7 @@ The cafés and restaurant on Fraser Avenue are handy for coffee. Prices are on t
 
 ## Timing your visit around the crowds
 
-The park never closes, so timing is about crowds, not locked gates. On weekdays it is quiet from 7am to 8am and again from 10pm to 11pm, with only 12pm to 1pm busy, so most weekday hours outside lunch give you easier parking and a calmer bridge than a weekend.
+The park never closes, so timing is about crowds, not locked gates. On weekdays the park tends to be quietest from 7am to 8am and busiest from 12pm to 1pm. Outside that lunch hour, parking is usually easier and the bridge less crowded than on weekends.
 
 Weekends are a different story. Only 7am–8am is calm. From 9am to 10pm the weekend crowd is out, the lawns are full, Fraser Avenue parking is tight, and the Federation Walkway queues at its narrow points.
 

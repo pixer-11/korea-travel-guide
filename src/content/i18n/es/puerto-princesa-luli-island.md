@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: puerto-princesa-luli-island
-srcHash: 'f601b9dc14fa'
+srcHash: 'd84c5a79a3a4'
 title: 'Isla Luli: Guía de viaje de Puerto Princesa (4.3★)'
 description: 'La isla Luli es una franja de arena blanca frente a Puerto Princesa que solo aparece por completo con la marea baja, a la que se llega tras un viaje en bote de 30 a 40 minutos desde el muelle de Santa Lourdes, en la bahía de Honda. 4.3★ (1.048 reseñas): esto es lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La isla Luli es una franja de arena blanca frente a Puerto Princesa que solo aparece por completo con la marea baja, a la que se llega tras un viaje en bote de 30 a 40 minutos desde el muelle de Santa Lourdes, en la bahía de Honda. Normalmente se visita como parte de un tour de island-hopping por la bahía de Honda, junto con la isla Starfish o la isla Cowrie. Los fines de semana la afluencia llega a su punto máximo entre las 8am y las 3pm, así que conviene salir temprano o, si te alojas cerca y pasas la noche, aprovechar el tramo más tranquilo de la tarde-noche.
+quickAnswer: La isla Luli es una franja de arena blanca frente a Puerto Princesa que solo aparece por completo con la marea baja, a la que se llega tras un viaje en bote de 30 a 40 minutos desde el muelle de Santa Lourdes, en la bahía de Honda. Normalmente se visita como parte de un tour de island-hopping por la bahía de Honda, junto con la isla Starfish o la isla Cowrie. Los fines de semana suele haber más gente entre las 8am y las 3pm. Pregunte al operador de la excursión si puede salir temprano.
 faq:
   - q: ¿Cómo llego a la isla Luli desde Puerto Princesa?
     a: Toma un triciclo o un Grab hasta el muelle de Santa Lourdes (unos 20 minutos desde el centro) y súbete a un tour en bote de island-hopping por la bahía de Honda, que tarda aproximadamente entre 30 y 40 minutos en llegar a la isla Luli.
   - q: ¿Cuánto cuesta la visita?
     a: En el muelle deberás pagar la tasa de ecoturismo de Puerto Princesa, además de la tarifa del paquete del tour en bote y una pequeña tarifa de entrada aparte ya en la propia isla Luli. Lleva efectivo en billetes pequeños, ya que el costo exacto varía según la temporada y el operador.
   - q: ¿Cuál es el mejor momento para visitar la isla Luli?
-    a: Ve temprano en una mañana de marea baja para ver la franja de arena completa. Los fines de semana se llena entre las 8am y las 3pm, así que salir temprano ayuda a evitar las aglomeraciones; el momento más tranquilo en general es entre las 9pm y las 11pm, aunque eso solo importa si te quedas a dormir cerca.
+    a: Ve temprano en una mañana de marea baja para ver la franja de arena completa. Si puede, reserve un bote que salga temprano. La isla suele estar más concurrida de 9am a 1pm entre semana y de 8am a 3pm los fines de semana.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los tours dedican alrededor de una hora a la isla Luli dentro de un itinerario más largo por la bahía de Honda que cubre dos o tres islas en total; no suele ser una excursión completa por sí sola.
   - q: ¿Puedo visitar la isla Luli por mi cuenta, sin un tour grupal?
@@ -57,7 +57,7 @@ La isla Luli no es un nombre muy conocido fuera de los círculos de viajeros de 
 - Paga tu tasa de ecoturismo de Puerto Princesa en efectivo, ya sea en la oficina de turismo de la ciudad o en la caseta del muelle
 - Da propina en efectivo directamente a la tripulación del bote al final del recorrido; es la costumbre, no una obligación escrita en ningún lado
 - Revisa la tabla de mareas la noche anterior: llegar con marea alta significa una franja de arena mucho más pequeña
-- La calma de la tarde-noche, entre las 9pm y las 11pm, solo aplica si te quedas a dormir cerca; la mayoría de los que visitan por el día nunca ven la isla tan tranquila, ya que los botes dejan de operar hacia el final de la tarde
+- Si va entre semana, pregunte si puede llegar al banco de arena antes de las 9am, cuando suele empezar a llegar más gente
 
 El error más común de los visitantes es tratar la isla Luli como un destino independiente que merece un viaje dedicado. En realidad es una parada breve y valiosa dentro de un itinerario más amplio por la bahía de Honda: conviene planear el día pensando en toda la bahía, no solo en esta franja de arena.
 

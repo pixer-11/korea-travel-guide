@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chiba-aobanomori-park
-srcHash: '01243ab462dc'
+srcHash: '35b5b17a7309'
 title: 'Parque Aobanomori: Guía de viaje de Chiba (4,1★)'
 description: 'El parque Aobanomori, en el distrito de Chuo, Chiba, es un gran parque público con una identidad dividida en dos: por un lado, un jardín formal de estilo occidental con rosas y flores; por otro, un jardín japonés con estanques y senderos para pasear, además de un museo de historia natural en su interior. 4,1★ (2.806 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El parque Aobanomori, en el distrito de Chuo, Chiba, es un gran parque público con una identidad dividida en dos: por un lado, un jardín formal de estilo occidental con rosas y flores; por otro, un jardín japonés con estanques y senderos para pasear, además de un museo de historia natural en su interior. Permanece abierto las veinticuatro horas, alcanza su mayor afluencia los fines de semana de 9:00 a 18:00 y es más tranquilo bien entrada la noche (de 21:00 a 23:00 entre semana, de 22:00 a 23:00 los fines de semana). La mejor época para visitarlo va de finales de marzo a principios de abril, cuando florecen los cerezos, o en febrero, para ver los ciruelos en flor.'
+quickAnswer: 'El parque Aobanomori, en el distrito de Chuo, Chiba, es un gran parque público con una identidad dividida en dos: por un lado, un jardín formal de estilo occidental con rosas y flores; por otro, un jardín japonés con estanques y senderos para pasear, además de un museo de historia natural en su interior. Permanece abierto las veinticuatro horas y suele recibir más visitantes de 10:00 a 15:00 entre semana y de 9:00 a 18:00 los fines de semana. La mejor época para visitarlo va de finales de marzo a principios de abril, cuando florecen los cerezos, o en febrero, para ver los ciruelos en flor.'
 faq:
   - q: ¿Cómo llego al parque Aobanomori desde la estación de Chiba?
     a: El parque no está directamente en una línea de tren, así que hay que tomar un autobús local hacia la zona de Aoba-cho o un breve trayecto en taxi desde la estación de Chiba. También se llega fácilmente en coche, ya que cuenta con aparcamiento propio, aunque este se llena en los fines de semana de máxima floración de los cerezos.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Está abierto el parque por la noche?
     a: Sí, los terrenos del parque permanecen abiertos las veinticuatro horas todos los días. El museo de historia natural, en cambio, tiene un horario propio y más limitado, por lo que no estará disponible para una visita nocturna.
   - q: ¿Cuándo hay menos gente en el parque Aobanomori?
-    a: Los momentos más tranquilos son de 21:00 a 23:00 entre semana y de 22:00 a 23:00 los fines de semana. La mayor afluencia se da los fines de semana entre las 9:00 y las 18:00, especialmente en temporada de floración.
+    a: Para adelantarse a la hora en que suele llegar más gente, vaya antes de las 10:00 entre semana o de las 9:00 los fines de semana. La mayor afluencia se da los fines de semana entre las 9:00 y las 18:00, especialmente en temporada de floración.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de las visitas duran entre 45 minutos y 2 horas, dependiendo de si se incluye el museo de historia natural y del tiempo que se dedique a cada sección del jardín.
 ---
@@ -47,9 +47,9 @@ La mayoría de los visitantes pasa entre cuarenta y cinco minutos y dos horas en
 
 ## Las aglomeraciones de fin de semana y cuándo evitarlas
 
-El patrón previsto aquí es sencillo: el parque suele llenarse los fines de semana entre las 9:00 y las 18:00, especialmente de familias con niños pequeños y grupos que recorren el circuito fotográfico de temporada bajo los árboles en flor. Para dar un paseo más tranquilo, el tramo más silencioso entre semana va de 21:00 a 23:00, y los fines de semana se reduce a la franja de 22:00 a 23:00.
+Los fines de semana, entre las 9:00 y las 18:00, el parque suele llenarse de familias con niños pequeños y de grupos que van de árbol en árbol haciendo fotos durante la floración. Para pasear con más calma, venga un día laborable antes de las 10:00 o después de las 15:00, cuando suele bajar la afluencia.
 
-Como el propio parque permanece abierto las veinticuatro horas todos los días, un paseo nocturno es perfectamente posible y no resulta inusual entre los vecinos que terminan de correr o sacan al perro después de cenar, aunque para entonces el museo y cualquier puesto de comida de temporada llevarán mucho tiempo cerrados. Si se busca ver la floración y disfrutar de tranquilidad al mismo tiempo en plena temporada alta, una mañana temprano entre semana es la mejor opción intermedia; la franja de 21:00 a 23:00 funciona bien para pasear por los jardines en general, pero no para ver las flores con buena luz.
+Como el propio parque permanece abierto las veinticuatro horas todos los días, un paseo nocturno es perfectamente posible y no resulta inusual entre los vecinos que terminan de correr o sacan al perro después de cenar, aunque para entonces el museo y cualquier puesto de comida de temporada llevarán mucho tiempo cerrados. En plena floración, vaya un día laborable antes de las 10:00 para ver las flores con luz de mañana, antes de que suelan llenarse los senderos.
 
 ## Cómo llegar sin coche
 

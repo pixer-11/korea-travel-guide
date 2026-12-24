@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lake-louise-banff-national-park
-srcHash: 'd60206a2832b'
+srcHash: 'e434ba244469'
 title: 'Parque Nacional Banff: guía de viaje del lago Louise (4.8★)'
 description: El lago Louise, en el Parque Nacional Banff (Alberta), se alimenta de un glaciar y está a 57 km al oeste del pueblo de Banff, con acceso desde la autopista Transcanadiense. En su extremo se alza el glaciar Victoria y en su orilla, el Fairmont Chateau Lake Louise. Tiene una valoración de 4.8★ (29,742 reseñas), y aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En el Parque Nacional Banff (Alberta), a 57 km al oeste del pueblo de Banff y con acceso desde la autopista Transcanadiense, se encuentra el lago Louise, alimentado por las aguas de un glaciar. El glaciar Victoria cierra su extremo más lejano, mientras que en la orilla se levanta el Fairmont Chateau Lake Louise. Como el aparcamiento junto al lago se llena muy temprano, conviene tomar el autobús lanzadera de Parks Canada o llegar fuera de las franjas de mayor afluencia del fin de semana. Los sábados y domingos, el momento más tranquilo suele ser de 7pm a 9pm. Es mejor evitar las franjas de 7am–8am, 9am–10am, 11am–12pm, 2pm–6pm y 9pm–11pm.
+quickAnswer: En el Parque Nacional Banff (Alberta), a 57 km al oeste del pueblo de Banff y con acceso desde la autopista Transcanadiense, se encuentra el lago Louise, alimentado por las aguas de un glaciar. El glaciar Victoria cierra su extremo más lejano, mientras que en la orilla se levanta el Fairmont Chateau Lake Louise. En verano, el aparcamiento junto al lago suele llenarse temprano, así que reserve con antelación una plaza en el autobús lanzadera de Parks Canada.
 faq:
-  - q: ¿Cuál es el momento más tranquilo para visitar el lago Louise?
-    a: Durante el fin de semana, la franja más tranquila suele ser de 7pm a 9pm. Las horas de mayor afluencia de los sábados y domingos suelen ser 7am–8am, 9am–10am, 11am–12pm, 2pm–6pm y 9pm–11pm, así que es preferible evitarlas.
+  - q: ¿Cómo conviene organizar la llegada al lago Louise en verano?
+    a: Reserve por internet una plaza en la lanzadera Park and Ride de Parks Canada. El aparcamiento de la orilla suele llenarse temprano y, cuando se completa, el personal ya no deja entrar más coches.
   - q: ¿Cómo se llega al lago Louise desde Banff o Calgary?
     a: Hay que tomar la autopista Transcanadiense (Highway 1). El lago queda a unos 57 km al oeste del pueblo de Banff y a unas dos horas en coche desde Calgary. Como el aparcamiento se llena pronto, en verano la forma más fiable de llegar a la orilla es el servicio lanzadera Park and Ride de Parks Canada.
   - q: ¿En qué época el lago Louise luce color turquesa en lugar de estar helado?
@@ -54,7 +54,7 @@ En invierno, el paisaje no tiene nada que ver. El lago se congela lo suficiente 
 
 ## Cuándo ir a la orilla y al aparcamiento
 
-Este es uno de los miradores más concurridos de las Rocosas canadienses, y la afluencia sigue una pauta. Si va en fin de semana, procure no llegar entre 7am–8am, 9am–10am, 11am–12pm, 2pm–6pm ni 9pm–11pm, que son las franjas habituales de más gente. Por eso, un sábado ni siquiera madrugar para ver el amanecer garantiza encontrar el lugar vacío. El momento más tranquilo del fin de semana suele ser de 7pm a 9pm. A esas horas ya se han marchado los autocares turísticos y la luz del atardecer incide sobre el glaciar.
+Este es uno de los miradores más concurridos de las Rocosas canadienses. Un sábado puede encontrar a mucha gente en la orilla incluso al amanecer. Al atardecer, la luz ilumina el glaciar Victoria.
 
 Algunas costumbres que ayudan sobre el terreno:
 

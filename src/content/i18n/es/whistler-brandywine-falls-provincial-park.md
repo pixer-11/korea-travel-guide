@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: whistler-brandywine-falls-provincial-park
-srcHash: '2bb367db94a1'
+srcHash: '2815ff44814a'
 title: 'Parque Provincial Brandywine Falls: guía de viaje desde Whistler'
 description: A pocos minutos al sur de Whistler, junto a la Highway 99, se encuentra el Parque Provincial Brandywine Falls. Con 4.7★ (3,291 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber antes de ir.
 quickAnswer: El Parque Provincial Brandywine Falls se encuentra junto a la Highway 99, a poca distancia en coche al sur de Whistler. Desde el aparcamiento, un paseo llano por el bosque conduce hasta una plataforma vallada que se asoma a una cascada de 70 metros, cuyas aguas se precipitan sobre roca volcánica. Si busca tranquilidad, llegue entre las 7am y las 8am. Los fines de semana, entre las 9am y las 6pm, el sendero y el aparcamiento registran la mayor afluencia, así que es mejor evitar esa franja.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Brandywine Falls?
-    a: 'Cualquier día de la semana, la franja más tranquila es la de 7am a 8am. Entre las 9pm y las 11pm también hay poca gente, aunque antes de una visita nocturna conviene consultar los horarios de acceso de BC Parks. Los fines de semana, de 9am a 6pm, es preferible no ir: es cuando más visitantes hay y más cuesta aparcar.'
+    a: 'Cualquier día de la semana, la franja más tranquila es la de 7am a 8am. Si piensa ir al anochecer, consulte antes los horarios de acceso de BC Parks. Los fines de semana, de 9am a 6pm, es preferible no ir: es cuando más visitantes hay y más cuesta aparcar.'
   - q: ¿Cuánto se tarda en llegar a pie hasta Brandywine Falls?
     a: Son aproximadamente 1 km por trayecto, por un sendero de grava casi llano que atraviesa un puente sobre el arroyo y una vía férrea en servicio. Cuente con dedicar entre 30 y 60 minutos a toda la visita.
   - q: ¿Cómo se llega desde Whistler?
@@ -40,7 +40,7 @@ El camino, de grava y casi llano en su totalidad, es apto para niños. Con algo 
 
 Ninguna excursión de un día entre Vancouver y Whistler se salta esta conocida parada junto a la carretera, de modo que elegir bien la hora es lo más importante. La mayor afluencia se concentra los fines de semana de 9am a 6pm. A esas horas el aparcamiento se llena, hay coches en doble fila a lo largo del camino de acceso y hay que esperar turno para asomarse a la barandilla de la plataforma.
 
-Tanto entre semana como en fin de semana, la franja más tranquila es la de 7am a 8am, cuando además la luz de primera hora ilumina bien la pared orientada al este. Según los datos, de 9pm a 11pm también hay poca gente. Si piensa venir por la tarde-noche, consulte antes en BC Parks los horarios de la barrera y de acceso, y no cruce nunca la vía del tren cuando ya haya oscurecido.
+Tanto entre semana como en fin de semana, la franja más tranquila es la de 7am a 8am, cuando además la luz de primera hora ilumina bien la pared orientada al este.  Si piensa venir por la tarde-noche, consulte antes en BC Parks los horarios de la barrera y de acceso, y no cruce nunca la vía del tren cuando ya haya oscurecido.
 
 - No traspase las vallas. Los bordes del acantilado son inestables, y ha habido quien ha perdido la vida al saltarse las barreras en busca de una foto mejor.
 - Lleve siempre al perro con correa, como en todos los parques provinciales de la Columbia Británica.

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kep-kep-national-park
-srcHash: 'dbdd397c8952'
+srcHash: "9483eb45b7be"
 title: 'Parque Nacional de Kep: Guía de viaje (4,2★)'
 description: 'El Parque Nacional de Kep es un pequeño parque costero de colina en el sur de Camboya, fácil de recorrer a pie y conocido por su sendero circular de cresta, sus miradores al mar y una pagoda en lo alto. 4,2★ (439 opiniones): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque Nacional de Kep es un pequeño parque costero de colina en el sur de Camboya, fácil de recorrer a pie y conocido por su sendero circular de cresta, sus miradores al mar y una pagoda en lo alto. Calcule entre dos y tres horas para completar el circuito, use calzado adecuado y lleve su propia agua. Los fines de semana el parque está más tranquilo de 19:00 a 20:00, mientras que las llegadas alcanzan su pico de 9:00 a 11:00, de 13:00 a 14:00, de 15:00 a 19:00 y de 21:00 a 23:00; por eso conviene empezar temprano o aprovechar la franja de 19:00 a 20:00 para evitar las multitudes.
+quickAnswer: El Parque Nacional de Kep es un pequeño parque costero de colina en el sur de Camboya, fácil de recorrer a pie y conocido por su sendero circular de cresta, sus miradores al mar y una pagoda en lo alto. Calcule entre dos y tres horas para completar el circuito, use calzado adecuado y lleve su propia agua. Entre semana suele haber poca gente. Empiece a caminar a primera hora de la mañana, antes de que apriete el calor.
 faq:
   - q: ¿Cuánto se tarda en recorrer el Parque Nacional de Kep?
     a: El circuito completo de la cresta tiene unos 8 km y lleva entre 2 y 3 horas a un ritmo relajado. Una caminata más corta hasta el primer mirador y de vuelta lleva menos de una hora.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Los fines de semana, el parque está más tranquilo entre las 19:00 y las 20:00. Las llegadas alcanzan su pico de 9:00 a 11:00, de 13:00 a 14:00, de 15:00 a 19:00 y de 21:00 a 23:00, así que conviene planificar en torno a esas franjas si quiere tener el sendero para usted.
+    a: Para caminar con tranquilidad, vaya entre semana, cuando el sendero rara vez se llena. A primera hora de la mañana se camina mejor porque todavía no hace tanto calor.
   - q: ¿Es necesario reservar o pagar entrada?
     a: No existe un sistema formal de reservas. Lleve efectivo pequeño para cualquier donación de entrada y para el café cerca del inicio del sendero, ya que en la colina no se puede pagar con tarjeta.
   - q: ¿Cómo se llega al Parque Nacional de Kep sin coche?
@@ -42,9 +42,9 @@ El sendero es de tierra compacta y raíces, con sombra en largos tramos pero tot
 
 ## Cuándo ir
 
-La mañana temprano es el momento más agradable para caminar, antes de que el calor se acumule bajo el dosel arbóreo. La previsión de afluencia añade un matiz: los fines de semana, las visitas son más ligeras de 19:00 a 20:00, mientras que los tramos de mayor actividad van de 9:00 a 11:00, de 13:00 a 14:00, de 15:00 a 19:00 y de 21:00 a 23:00.
+La mañana temprano es el momento más agradable para caminar, antes de que el calor se acumule bajo el dosel arbóreo.
 
-Si va a visitarlo en fin de semana, empiece antes de las 9:00 en lugar de a media mañana. Entre semana el parque casi nunca se siente concurrido: sigue siendo un destino poco conocido en comparación con la playa y el mercado de cangrejos de Kep, así que es poco probable que tenga que disputarse espacio en el sendero, sea cual sea el momento en que vaya.
+ Entre semana el parque casi nunca se siente concurrido: sigue siendo un destino poco conocido en comparación con la playa y el mercado de cangrejos de Kep, así que es poco probable que tenga que disputarse espacio en el sendero, sea cual sea el momento en que vaya.
 
 La temporada seca, aproximadamente de noviembre a abril, ofrece las vistas más despejadas y el terreno más firme. En los meses de lluvia el sendero de tierra se vuelve resbaladizo y las nubes pueden tapar los mejores miradores.
 

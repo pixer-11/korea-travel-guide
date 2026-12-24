@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: malacca-melaka-botanical-garden
-srcHash: '9c9b5f0872d2'
+srcHash: 'e0276033968c'
 title: 'Jardín Botánico de Melaka: Guía de Viaje de Malaca (4.4★)'
 description: 'El Jardín Botánico de Melaka, en Ayer Keroh, es un extenso espacio verde para correr, andar en bicicleta, hacer picnic y observar macacos de cola larga, abierto las 24 horas. 4.4★ (2,575 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Botánico de Melaka, en Ayer Keroh, es un extenso espacio verde para correr, andar en bicicleta, hacer picnic y observar macacos de cola larga, abierto las 24 horas todos los días. Conviene ir temprano por la mañana para disfrutar del aire fresco y el canto de los pájaros, o después de las 9 de la noche, cualquier día, si se busca encontrar los senderos casi vacíos. Los fines de semana, entre las 7 a. m. y las 7 p. m., el parque recibe la mayor afluencia de visitantes, así que conviene planificar en torno a ese horario si se prefiere tranquilidad.
+quickAnswer: El Jardín Botánico de Melaka, en Ayer Keroh, es un extenso espacio verde para correr, andar en bicicleta, hacer picnic y observar macacos de cola larga, abierto las 24 horas todos los días. Venga temprano entre semana para disfrutar del aire fresco y el canto de los pájaros, antes de que aumente la afluencia, como suele ocurrir de 9 a 10 de la mañana. Los fines de semana, entre las 7 a. m. y las 7 p. m., el parque recibe la mayor afluencia de visitantes, así que conviene planificar en torno a ese horario si se prefiere tranquilidad.
 faq:
   - q: ¿Cómo se llega al Jardín Botánico de Melaka sin coche?
     a: No hay línea directa de tren ni autobús, así que la opción más sencilla es tomar un Grab o un taxi desde el centro de Malaca, con un trayecto de unos 15 a 20 minutos.
   - q: ¿Cuál es el mejor horario para evitar las multitudes?
-    a: El parque está más tranquilo entre las 9 y las 11 de la noche, tanto entre semana como los fines de semana. Las tardes de fin de semana, de 7 a. m. a 7 p. m., son el tramo con más afluencia.
+    a: Vaya entre semana antes de las 9 de la mañana. De lunes a viernes suele haber más gente de 9 a 10 de la mañana. Las tardes de fin de semana, de 7 a. m. a 7 p. m., son el tramo con más afluencia.
   - q: ¿Es seguro estar cerca de los monos?
     a: Los macacos de cola larga son habituales cerca de las zonas de picnic y los árboles. Conviene llevar la comida bien guardada y nunca darles de comer con la mano; es mejor observarlos a distancia.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -44,13 +44,13 @@ El parque ocupa una extensión considerable, así que conviene decidir de antema
 - **Observación de macacos** entre los árboles, siempre a distancia y sin alimentarlos
 - **Zonas de picnic** bajo el dosel de los rain trees, ideales para llevar el almuerzo
 
-Como el parque permanece abierto las 24 horas todos los días, no hay filas en taquilla ni prisas por el cierre. Aun así, tras el anochecer algunos tramos quedan en penumbra y silenciosos, por lo que las visitas de día resultan más cómodas si se va por primera vez.
+Como el parque permanece abierto las 24 horas todos los días, no hay filas en taquilla ni prisas por el cierre. Al anochecer, algunos tramos quedan en penumbra, así que le resultará más cómodo recorrer el parque de día si es su primera visita.
 
 ## Cuándo ir
 
 Las mañanas son el mejor momento. Antes de las 9 de la mañana el aire todavía está fresco, los macacos están activos y a la vista, y la luz que se filtra entre el follaje ofrece las mejores condiciones para tomar fotografías.
 
-Los fines de semana, entre las 7 a. m. y las 7 p. m., el parque vive su momento de mayor afluencia, con familias, grupos de ciclistas y visitantes de picnic ocupando los prados. Para encontrar los senderos casi vacíos, tanto entre semana como los fines de semana la afluencia baja notablemente entre las 9 y las 11 de la noche.
+Los fines de semana, entre las 7 a. m. y las 7 p. m., el parque vive su momento de mayor afluencia, con familias, grupos de ciclistas y visitantes de picnic ocupando los prados. Para recorrer los senderos con más calma, elija un día laborable y evite la hora de mayor afluencia, que suele ser de 9 a 10 de la mañana.
 
 Al mediodía, las zonas de césped abierto pueden resultar húmedas y muy expuestas al sol, así que conviene priorizar los circuitos bajo los árboles si se visita después de las 11 de la mañana.
 
@@ -58,7 +58,7 @@ Al mediodía, las zonas de césped abierto pueden resultar húmedas y muy expues
 
 Los habitantes de Malaca lo consideran un espacio de ejercicio y de encuentro familiar, no una atracción turística para tachar de una lista, y conviene planificar la visita con esa misma mentalidad.
 
-- **Elija bien el horario**: llegue antes de las 9 de la mañana para disfrutar del aire fresco y ver la fauna activa, o después de las 9 de la noche para encontrar los senderos casi vacíos (cualquier día de la semana).
+- **Elija bien el horario**: llegue antes de las 9 de la mañana para disfrutar del aire fresco y ver la fauna activa. Entre semana, así suele evitar también la aglomeración de la mañana.
 - **Evite la avalancha de la tarde del fin de semana**: entre las 7 a. m. y las 7 p. m. de sábados y domingos es cuando se concentra la mayor cantidad de gente.
 - **Lleve su propia bicicleta o alquile una cerca de la entrada**, en lugar de dar por hecho que siempre habrá alquiler disponible en el lugar.
 - **Lleve efectivo en billetes pequeños** para los puestos que venden bebidas y snacks cerca de las zonas de picnic.

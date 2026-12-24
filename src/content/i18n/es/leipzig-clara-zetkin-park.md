@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: leipzig-clara-zetkin-park
-srcHash: '6ba2b624739c'
+srcHash: 'ea11aead624c'
 title: 'Clara-Zetkin-Park: guía de viaje de Leipzig (4.7★)'
 description: El Clara-Zetkin-Park es el gran parque central de Leipzig. Se llega dando un paseo corto hacia el suroeste desde el centro (Innenstadt), entre los barrios de Südvorstadt y Schleußig, y permanece abierto las 24 horas con entrada gratuita. Tiene una valoración de 4.7★ (10,029 reseñas); aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: A un paseo corto al suroeste del centro (Innenstadt), entre los barrios de Südvorstadt y Schleußig, se extiende el Clara-Zetkin-Park, el gran parque central de Leipzig. Abre las 24 horas y la entrada es gratuita. Entre sus atractivos figuran senderos boscosos, un templete histórico donde se celebran conciertos en verano, un café al aire libre y un monumento a Schubert. Los fines de semana, la mayor afluencia se concentra de 11am a 8pm; si prefiere disfrutar del césped casi en solitario, acuda antes de las 11am o después de las 8pm.
+quickAnswer: A un paseo corto al suroeste del centro (Innenstadt), entre los barrios de Südvorstadt y Schleußig, se extiende el Clara-Zetkin-Park, el gran parque central de Leipzig. Abre las 24 horas y la entrada es gratuita. Entre sus atractivos figuran senderos boscosos, un templete histórico donde se celebran conciertos en verano, un café al aire libre y un monumento a Schubert. Los fines de semana suele haber más gente de 11am a 8pm. Si quiere tener más espacio en el césped, venga antes de las 11am.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Clara-Zetkin-Park?
-    a: Según los datos de afluencia de fin de semana, el periodo de mayor concurrencia va de 11am–8pm. Las franjas tranquilas del fin de semana figuran como 7am–8am y 10pm–11pm, de modo que la experiencia más sosegada se obtiene de 7am–8am o de 10pm–11pm. No hay datos disponibles para los días laborables.
+    a: Los fines de semana, el parque suele estar más tranquilo de 7am a 8am y más concurrido de 11am a 8pm. Entre semana, venga antes de las 3pm para evitar las horas de mayor afluencia, de 3pm a 7pm.
   - q: ¿Cómo se llega al Clara-Zetkin-Park desde el centro de Leipzig?
     a: Desde el Nuevo Ayuntamiento (Neues Rathaus), camine hacia el suroeste atravesando el Johannapark; el trayecto dura aproximadamente entre 15 y 20 minutos. Otra opción es tomar el tranvía 10 u 11 por la Karl-Liebknecht-Straße y caminar después hacia el oeste hasta el parque.
   - q: ¿Abre el Clara-Zetkin-Park por la noche?
-    a: Sí. Según la información disponible, el parque abre las 24 horas todos los días, y las tardes de verano en la Sachsenbrücke gozan de gran popularidad.
+    a: Sí. El parque abre las 24 horas todos los días, y las tardes de verano en la Sachsenbrücke gozan de gran popularidad.
   - q: ¿Cuánto tiempo conviene dedicar al parque?
     a: Con una o dos horas basta para dar una vuelta por la Anton-Bruckner-Allee y pasar junto al templete, el monumento a Schubert y el café. Si desea hacer un pícnic o pasar la tarde en la Sachsenbrücke, reserve más tiempo.
   - q: ¿Qué se puede hacer en los alrededores?
@@ -38,7 +38,7 @@ Otras formas de llegar:
 - **En bicicleta:** Leipzig es una ciudad llana y los caminos del parque son amplios. Muchos vecinos no lo visitan como destino, sino que lo cruzan a diario de camino al trabajo.
 - **Desde Schleußig:** al lado occidental se accede por los puentes que salvan el canal de crecidas del Elster. Quien llega por aquí entra en el parque junto al agua.
 
-La dirección oficial es simplemente Mitte, 04107 Leipzig. Como no existe una entrada única, lo más práctico es acceder por el lado más cercano a su alojamiento.
+La dirección del parque es Mitte, 04107 Leipzig. Como no existe una entrada única, lo más práctico es acceder por el lado más cercano a su alojamiento.
 
 ## Qué encontrará a lo largo de los senderos
 
@@ -63,12 +63,12 @@ Si solo dispone de una tarde en la ciudad, recorra la avenida hasta el puente y 
 
 Se trata de uno de los espacios verdes más concurridos de Leipzig. En las horas punta, las praderas más próximas al café y al templete se llenan por completo.
 
-Según los datos de afluencia de fin de semana, el tramo de mayor concurrencia va de **11am–8pm**. No conviene presentarse en plena tarde de un sábado soleado con la esperanza de encontrar una pradera vacía. Las franjas más tranquilas del fin de semana figuran como **7am–8am** y **10pm–11pm**, y la calma se concentra en los dos extremos del día.
+Los sábados y domingos suele haber más gente de **11am a 8pm**. No conviene presentarse en plena tarde de un sábado soleado con la esperanza de encontrar una pradera vacía. Para pasear con calma el fin de semana, venga de **7am a 8am**, cuando suele haber menos gente.
 
 - **Antes de las 11am:** paseadores de perros, corredores y rocío sobre la hierba. Es un buen momento para hacer fotografías a lo largo de la avenida.
-- **Después de las 8pm:** el público diurno se dispersa y, en las noches de verano, el puente atrae a una concurrencia distinta y más desenfadada.
+- **Noches de verano:** el puente atrae a un público distinto y más desenfadado.
 
-No hay datos disponibles para los días laborables. Las mejores épocas son la primavera, con los árboles en flor, y los largos días de junio y julio. En otoño, el bosque se tiñe de color.
+Entre semana, el parque suele llenarse más de 3pm a 7pm. Las mejores épocas son la primavera, con los árboles en flor, y los largos días de junio y julio. En otoño, el bosque se tiñe de color.
 
 ## Cómo compartir el césped al estilo de Leipzig
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kaikoura-point-kean-viewpoint
-srcHash: '4b13da00f46c'
+srcHash: 'd4031cae395e'
 title: 'Mirador de Point Kean: guía de viaje de Kaikoura (4.7★)'
 description: En el extremo de Fyffe Quay, en la península de Kaikōura y a unos 4km del pueblo, se encuentra el mirador de Point Kean. Con una valoración de 4.7★ (1,373 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: El mirador de Point Kean se encuentra en el extremo de Fyffe Quay, en la península de Kaikōura, a unos 4km del pueblo de Kaikōura. Allí están el aparcamiento, la plataforma rocosa y la colonia de lobos marinos, y allí comienza también el sendero de la península (Peninsula Walkway). Entre semana, la franja más tranquila suele ser de 7am a 8am; los fines de semana, la mayor afluencia se concentra de 9am a 6pm, así que conviene ir temprano o a última hora.
+quickAnswer: El mirador de Point Kean se encuentra en el extremo de Fyffe Quay, en la península de Kaikōura, a unos 4km del pueblo de Kaikōura. Allí están el aparcamiento, la plataforma rocosa y la colonia de lobos marinos, y allí comienza también el sendero de la península (Peninsula Walkway). Entre semana suele haber menos gente de 7am a 8am. Los fines de semana, llegue antes de las 9am para evitar las horas de mayor afluencia, de 9am a 6pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador de Point Kean?
-    a: Entre semana suele haber menos gente de 7am a 8am y de 8pm a 11pm. Los fines de semana, la franja tranquila es de 8pm a 11pm. Evite los fines de semana de 9am a 6pm, que es cuando suele haber más afluencia.
+    a: De lunes a viernes, el mirador suele estar más tranquilo de 7am a 8am. Si va el fin de semana, procure llegar antes de las 9am. Evite los fines de semana de 9am a 6pm, que es cuando suele haber más afluencia.
   - q: ¿A qué distancia puedo acercarme a los lobos marinos de Point Kean?
     a: El Departamento de Conservación recomienda mantenerse al menos a 20 metros. Nunca se interponga entre un lobo marino y el mar. Como también duermen sobre la hierba y en los caminos, mire bien antes de cada paso.
   - q: ¿Cómo se llega a Point Kean desde el pueblo de Kaikōura?
@@ -44,9 +44,9 @@ Como la colonia está a un corto paseo del coche, es fácil tomársela a la lige
 
 ## Cuando se vacía el aparcamiento
 
-Según la información actual, el mirador está abierto las 24 horas. En la práctica, se trata de una orilla sin iluminación ni vallas, de modo que de noche caminará con una linterna cerca de lobos marinos dormidos.
+El mirador está abierto las 24 horas. En la práctica, se trata de una orilla sin iluminación ni vallas, de modo que de noche caminará con una linterna cerca de lobos marinos dormidos.
 
-La afluencia sigue una pauta clara. Entre semana, los momentos más tranquilos suelen ser de 7am a 8am y, de nuevo, de 8pm a 11pm. Los fines de semana, procure no llegar entre las 9am y las 6pm, cuando el aparcamiento se llena y el arrecife se abarrota. La alternativa tranquila del fin de semana es la franja de 8pm a 11pm, y en verano hay luz suficiente para aprovechar parte de ella.
+La afluencia sigue una pauta clara. Entre semana, el arrecife suele estar más tranquilo de 7am a 8am. Los fines de semana, procure no llegar entre las 9am y las 6pm, cuando el aparcamiento se llena y el arrecife se abarrota. El fin de semana, procure estar en el aparcamiento antes de las 9am.
 
 Las primeras horas de la mañana resultan especialmente agradables. La península mira al océano abierto, y a menudo los lobos marinos siguen tranquilos antes de que lleguen los excursionistas de un día. Fuera de las horas punta, el lugar parece de verdad un rincón apacible, por muy conocido que sea.
 

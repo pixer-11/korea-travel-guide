@@ -1,51 +1,61 @@
 ---
 lang: es
 slug: paris-eiffel-tower
-srcHash: '039e9d198309'
+srcHash: '26b3bce0f78a'
 title: 'Torre Eiffel: guía de viaje de París'
-description: Compra las entradas con hora asignada por internet con antelación (la reserva se abre entre 60 y 90 días antes) y visita la torre a la apertura (9:00) o después del atardecer para ver el espectáculo de luces.
-quickAnswer: Compra las entradas con hora asignada por internet con antelación (la reserva se abre entre 60 y 90 días antes) y visita la torre a la apertura (9:00) o después del atardecer para ver el espectáculo de luces. Reserva entre 2 y 3 horas, incluidas las colas de seguridad, y si buscas una opción más económica, rápida y activa que la cola del ascensor, elige subir por las escaleras hasta el segundo piso. Las estaciones de metro más cercanas son Bir-Hakeim (línea 6) y Trocadéro (línea 9), ambas a poca distancia a pie y con vistas clásicas para fotografiar.
+description: La Torre Eiffel abre todos los días del año. Las entradas con ascensor se pueden reservar por internet con hasta 60 días de antelación. Llegue antes de las 11am para encontrar menos cola y quédese de noche para verla destellar a cada hora en punto. 4.7★ (499,212 reseñas).
+quickAnswer: 'Reserve cuanto antes la entrada con hora en la web oficial: las de ascensor salen a la venta 60 días antes. Cualquier día de la semana, lo más tranquilo es antes de las 11am; los sábados y domingos hay mucha gente de 2pm a 11pm. Calcule al menos dos horas y media para subir hasta arriba. La estación más cercana es Champ de Mars–Tour Eiffel, del RER C, a 5 minutos a pie. Desde Bir-Hakeim, en la línea 6 del metro, son unos 10 minutos.'
 faq:
   - q: ¿Cómo se llega a la Torre Eiffel en metro?
-    a: Toma la línea 6 hasta Bir-Hakeim o la línea 9 hasta Trocadéro; ambas estaciones están a poca distancia a pie de la torre. El RER C hasta Champ de Mars–Tour Eiffel es otra buena opción.
+    a: Por la línea 6, baje en Bir-Hakeim y camine unos 10 minutos; por la línea 8, baje en École Militaire y camine unos 15. El RER C le deja más cerca, en Champ de Mars–Tour Eiffel, a 5 minutos a pie. Desde Trocadéro, en la línea 9, son unos 20 minutos, pero al salir de la estación tendrá delante la vista más conocida de la torre.
   - q: ¿Conviene reservar las entradas con antelación?
-    a: Sí. La reserva por internet se abre entre 60 y 90 días antes, y las colas sin reserva pueden superar la hora de espera. Las entradas para subir por las escaleras hasta el segundo piso suelen ser más baratas y tener menos gente que las del ascensor.
+    a: Sí. En la web oficial se elige el día y la hora. Las entradas con ascensor se ponen a la venta 60 días antes y las de escaleras, más cerca de la fecha. Si ya no quedan por internet para el día que quiere, la taquilla de la torre vende entradas para subir en ese momento, hasta que se agotan.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Calcula entre 2 y 3 horas en total, sumando el control de seguridad obligatorio en la entrada y la espera en las colas del ascensor o de las escaleras.
+    a: Al menos dos horas y media para subir hasta arriba, o una hora y media si se queda en la segunda planta. Llegue entre 15 y 20 minutos antes de la hora reservada para pasar el primer control de seguridad. Los fines de semana, cuente además con la cola de los ascensores.
   - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: Justo a la apertura, a las 9:00, o después del atardecer, cuando la torre está iluminada y el espectáculo de luces destella durante cinco minutos cada hora hasta la medianoche.
+    a: 'Antes de las 11am, sea el día que sea. Los fines de semana, la mayor afluencia va de 2pm a 11pm. Si quiere ver las luces, venga de noche: la torre destella durante los cinco primeros minutos de cada hora hasta que cierra.'
   - q: ¿Merece la pena subir por las escaleras en lugar de tomar el ascensor?
-    a: Las escaleras (unos 300-400 escalones) solo llegan al segundo piso y suelen ser más rápidas y baratas que las entradas de ascensor; la cima, por encima de ese nivel, solo es accesible en ascensor.
+    a: Si está en forma, sí. Son 674 escalones hasta la segunda planta, y la entrada de escaleras es la más barata. Los visitantes solo pueden subir a pie hasta ahí. Para seguir hasta arriba necesita una entrada que incluya el ascensor desde esa planta.
 ---
 
-## Por qué ir
+## Cómo conseguir la entrada
 
-La torre de hierro forjado de Gustave Eiffel domina el perfil de París desde que se construyó como pieza central de la Exposición Universal de 1889, en conmemoración del centenario de la Revolución Francesa. Con sus 330 metros de altura, fue la estructura artificial más alta del mundo durante más de 40 años y sigue siendo el hito de ingeniería más reconocible de Europa.
+Las entradas se compran en la web oficial, toureiffel.paris, para un día y una hora concretos. Las de ascensor salen a la venta 60 días antes y las de escaleras, más cerca de la fecha. Si viaja en verano o en Navidad, apúntese el día en el calendario. Hay tres formas de subir:
 
-Con una valoración de 4,7 sobre casi medio millón de reseñas, no se trata solo de un lugar para hacerse una foto: el entramado de hierro, los tres niveles de observación y las vistas panorámicas sobre el Sena y el Champ de Mars siguen justificando tanto el entusiasmo como las colas.
+- **Por las escaleras hasta la segunda planta:** son 674 escalones, 327 de ellos hasta la primera. Es la entrada más barata.
+- **En ascensor hasta la segunda planta:** sin esfuerzo, y a la mejor altura para reconocer calles y monumentos.
+- **Hasta arriba del todo:** en ascensor desde el suelo, o a pie hasta la segunda planta y en ascensor desde allí. Las escaleras que siguen por encima de la segunda planta no están abiertas al público.
 
-## Cómo llegar
+Si ya no quedan entradas por internet para la fecha que desea, pruebe en la taquilla que hay al pie de la torre. Las vende para subir en ese momento, hasta que se agotan. Cuando la cima está llena, deja de vender entradas para llegar hasta ella.
 
-La torre se encuentra en Av. Gustave Eiffel, 75007 París, en la orilla izquierda, entre el Champ de Mars y el Sena. Las dos estaciones de metro principales para llegar son Bir-Hakeim (línea 6), que te deja justo al pie de la torre tras cruzar el puente de Bir-Hakeim, y Trocadéro (línea 9), desde donde se obtiene, posiblemente, la mejor vista de postal clásica, desde la Explanada del Trocadéro, en la orilla opuesta.
+## Qué hay en cada planta
 
-El RER C también para en Champ de Mars–Tour Eiffel, una opción útil si vienes desde Versalles o desde las afueras de la orilla izquierda. Las líneas de autobús 42, 69 y 82 también tienen parada cerca. No se recomienda ir en coche, ya que el aparcamiento en el distrito VII es escaso y caro; si prefieres moverte en barco, el Batobus (el servicio de barcaza del Sena) también para junto a la torre.
+La empresa de Gustave Eiffel levantó la torre para la Exposición Universal de París de 1889. Fue la construcción más alta del mundo hasta que el edificio Chrysler de Nueva York la superó en 1930, y hoy, con las antenas, mide 330 metros. Puede bajarse en tres niveles:
 
-## Qué ver y hacer
+- **Primera planta, 57 m:** el suelo de cristal, una pequeña exposición sobre la torre y un restaurante, Madame Brasserie.
+- **Segunda planta, 116 m:** se ve todo París y aún se distinguen Notre-Dame y Los Inválidos. En esta planta está Le Jules Verne, el restaurante con estrella Michelin, que tiene su propio ascensor y gestiona aparte las reservas.
+- **Arriba, 276 m:** un bar de champán y el antiguo despacho de Eiffel, con figuras de cera del ingeniero, de su hija Claire y de Thomas Edison.
 
-Hay tres niveles abiertos al público: la primera planta (57 m), la segunda planta (115 m) y la cima (276 m). La primera y la segunda planta cuentan con tramos de suelo de cristal, exposiciones sobre la historia de la torre y la ingeniería de Eiffel, y un bar de champán en lo alto. Los visitantes pueden subir directamente en ascensor o, como opción más económica y a menudo más rápida, subir a pie hasta la segunda planta (unos 300-400 escalones) y desde allí tomar el ascensor para llegar a la cima, a la que solo se puede acceder en ascensor.
-
-En la tercera planta se encuentra el despacho restaurado de Gustave Eiffel, con figuras de cera del propio Eiffel y de Thomas Edison, y merece una visita rápida. Para quienes buscan comer sentados con vistas, la torre alberga la Madame Brasserie en la primera planta y el restaurante Le Jules Verne, con estrella Michelin, en la segunda (ambos requieren reserva aparte con bastante antelación).
-
-Por la noche, la torre destella durante cinco minutos cada hora, en las últimas temporadas hasta la medianoche (conviene confirmar los horarios en la web oficial, ya que pueden cambiar); este espectáculo de luces es distinto de su iluminación dorada permanente.
+La cima cierra por sus trabajos anuales de mantenimiento del 4 de enero al 5 de febrero de 2027. La primera y la segunda planta siguen abiertas. Otros días también puede cerrar por viento fuerte, nieve o hielo, así que consulte la web la mañana de la visita.
 
 ## Cuándo ir
 
-Las dos mejores franjas horarias son primera hora de la mañana, justo a la apertura (las 9:00 en las últimas temporadas, aunque conviene confirmar el horario vigente), y última hora de la tarde, tras el atardecer. Los días de semana de julio y agosto son los que registran mayor afluencia y colas de seguridad más largas. Los meses de invierno (de noviembre a febrero, salvo el ajetreo de las vacaciones de diciembre y enero) son notablemente más tranquilos, y la torre, a veces cubierta de escarcha o niebla, tiene su propio encanto en esa época.
+La torre abre todos los días del año, normalmente de 9:30am a 11:45pm, y en verano de 9am a 12:45am. El último ascensor hasta arriba sale a las 10:30pm, o a las 11pm en verano.
 
-Para fotografiar, la hora azul justo después del atardecer permite captar la torre iluminada contra un cielo que todavía conserva algo de luz, y las terrazas del Trocadéro o los prados del Champ de Mars son los miradores habituales, sin necesidad de entrada alguna. Si vas a subir, calcula unas 2-3 horas en el lugar, incluido el control de seguridad por el que pasan todos los visitantes en los pilares de entrada.
+Lo más tranquilo son las primeras horas, hasta las 11am más o menos, tanto entre semana como en fin de semana. Los sábados y domingos, la mayor afluencia va de 2pm a 11pm. Si quiere ver desde arriba la puesta de sol en fin de semana, cuente con hacer cola en cada ascensor.
 
-## Alrededores y consejos
+Para hacer fotos, llegue hacia la puesta de sol y espere a que se enciendan las luces doradas. Se encienden al anochecer, cuando el cielo aún conserva algo de azul. Para eso no necesita entrada: colóquese en la terraza de Trocadéro o en el césped del Champ de Mars. Cuando ya es de noche, la torre destella durante los cinco primeros minutos de cada hora hasta que cierra. Donde mejor se ve es desde abajo o desde la otra orilla del río.
 
-El Champ de Mars, el extenso prado que se extiende hacia la Escuela Militar (École Militaire), es un lugar ideal para hacer un pícnic con vistas a la torre y es donde se reúnen las multitudes para ver los fuegos artificiales del 14 de julio, Día de la Bastilla. El Museo del Quai Branly y las orillas del Sena están a poca distancia a pie, y un crucero por el Sena que parte del cercano Port de la Bourdonnais es una manera muy popular de ver la torre desde el agua.
+## Cómo llegar
 
-Realmente conviene comprar las entradas por internet con antelación, directamente en la web oficial de la Torre Eiffel, ya que las colas sin reserva pueden superar la hora de espera incluso fuera de temporada alta; las entradas para las escaleras suelen publicarse por separado y tienden a tener colas más cortas que las del ascensor. Conviene comprobar siempre los horarios y precios vigentes antes de la visita, ya que ambos varían según la temporada.
+- **RER C** hasta Champ de Mars–Tour Eiffel: 5 minutos a pie. Es la misma línea que viene de Versalles.
+- **Línea 6 del metro** hasta Bir-Hakeim: unos 10 minutos.
+- **Línea 8 del metro** hasta École Militaire: unos 15 minutos, casi todos por el Champ de Mars.
+- **Línea 9 del metro** hasta Trocadéro: unos 20 minutos, bajando por los jardines y cruzando el Pont d'Iéna con la torre siempre de frente.
+- **Autobuses** 30, 42, 69, 82 y 86: las paradas están a menos de 10 minutos a pie.
+
+Hay dos entradas, la sur (1) y la este (2). En ellas todo el mundo pasa un control de seguridad, y hay otro antes de los ascensores y las escaleras. Deje las maletas en el hotel o en la estación: no se admite equipaje grande y en la torre no hay consigna.
+
+## Alrededor de la torre
+
+El Champ de Mars es el parque de césped que se extiende entre la torre y la École Militaire, el sitio clásico para hacer un pícnic con vistas a la torre. Se llena de gente con los fuegos artificiales de la fiesta nacional, que suelen ser el 14 de julio. Confirme la fecha en la web del Ayuntamiento de París. El Musée du Quai Branly queda a un corto paseo por la orilla. Los cruceros por el Sena salen del Port de la Bourdonnais, al pie de la torre, donde también para el Batobus, el barco de línea del río.

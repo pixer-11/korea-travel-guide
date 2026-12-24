@@ -62,41 +62,21 @@ place:
 tags:
   - el nido
   - park
-quickAnswer: >-
-  Cadlao Lagoon is a quiet, jade-green pocket of water tucked against Cadlao
-  Island's cliffs, reachable only by boat from El Nido town. It's not on the
-  standard Island Hopping A-D routes, so go with a private banca or ask a tour
-  operator to add it — weekend mornings 7am–8am or the 5pm–10pm weekend window
-  are calmest. Budget half a day round-trip including boat time and swimming.
+quickAnswer: Cadlao Lagoon is a quiet, jade-green pocket of water tucked against Cadlao Island's cliffs, reachable only by boat from El Nido town. It's not on the standard Island Hopping A-D routes, so go with a private banca or ask a tour operator to add it. On weekends the lagoon is usually quietest from 7am to 8am and from 5pm to 7pm. Budget half a day round-trip including boat time and swimming.
 faq:
   - q: How do I get to Cadlao Lagoon?
-    a: >-
-      Only by boat — charter a private banca from El Nido town or Corong-Corong
-      beach, or book a customized tour, since it's not included on the standard
-      Island Hopping Tour A–D routes. The ride takes about 20–30 minutes each
-      way.
+    a: Only by boat — charter a private banca from El Nido town or Corong-Corong beach, or book a customized tour, since it's not included on the standard Island Hopping Tour A–D routes. The ride takes about 20–30 minutes each way.
   - q: Is there an entrance fee?
-    a: >-
-      There's no formal ticket booth or fixed admission; costs are wrapped into
-      whatever you negotiate for the boat charter or private tour.
+    a: There's no formal ticket booth or fixed admission; costs are wrapped into whatever you negotiate for the boat charter or private tour.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, it stays calm from 7am to 10pm, with the busiest window
-      between 9am and 4pm. Weekdays, 8pm–9pm is quietest, though most boats run
-      only during daylight, so an early morning start is your best bet.
+    a: On weekends, aim for 7am–8am or 5pm–7pm, when the lagoon is usually quietest. The busiest stretches are usually 9am–12pm and 2pm–4pm. On weekdays, try to arrive before the 10am–11am rush. Most boats only run during daylight.
   - q: How long should I plan to spend there?
-    a: >-
-      Most visitors spend 30–60 minutes swimming and exploring the lagoon
-      itself, plus travel time — figure on a half-day outing round-trip from El
-      Nido town.
+    a: Most visitors spend 30–60 minutes swimming and exploring the lagoon itself, plus travel time — figure on a half-day outing round-trip from El Nido town.
   - q: What should I bring?
-    a: >-
-      Reef-safe sunscreen applied before boarding, water shoes for any rocky
-      scrambling, a dry bag for electronics, and your own water and snacks,
-      since there are no facilities or vendors at the lagoon.
+    a: Reef-safe sunscreen applied before boarding, water shoes for any rocky scrambling, a dry bag for electronics, and your own water and snacks, since there are no facilities or vendors at the lagoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-03'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 

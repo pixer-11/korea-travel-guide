@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: new-taipei-xiangshan-firework-lookout
-srcHash: '6ce176790780'
+srcHash: 'd5522e544cac'
 title: 'Mirador de fuegos artificiales de Xiangshan: guía de viaje de Nuevo Taipéi (4.7★)'
 description: En la colina de Xiangshan (montaña del Elefante), en el distrito de Xinyi de Taipéi, este mirador al aire libre se asoma directamente al Taipei 101. Tiene una valoración de 4.7★ (262 reseñas). Le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
-quickAnswer: En la colina de Xiangshan, conocida como montaña del Elefante, en el distrito de Xinyi de Taipéi, se encuentra el mirador de fuegos artificiales de Xiangshan (Xiangshan Firework Lookout). Este mirador al aire libre tiene el Taipei 101 justo enfrente. Para llegar, tome la Línea Roja hasta la estación Xiangshan y suba después por el sendero. Los fines de semana suele haber más tranquilidad de 11am–5pm y de 10pm–11pm, mientras que la mayor afluencia se concentra de 8am–9am.
+quickAnswer: En la colina de Xiangshan, conocida como montaña del Elefante, en el distrito de Xinyi de Taipéi, se encuentra el mirador de fuegos artificiales de Xiangshan (Xiangshan Firework Lookout). Este mirador al aire libre tiene el Taipei 101 justo enfrente. Para llegar, tome la Línea Roja hasta la estación Xiangshan y suba después por el sendero. Los fines de semana, el mirador suele estar más tranquilo de 11am a 5pm y más concurrido de 8am a 9am.
 faq:
   - q: ¿Cómo se llega al mirador de fuegos artificiales de Xiangshan?
     a: Tome la Línea Roja del metro de Taipéi (línea Tamsui–Xinyi) hasta la estación Xiangshan, que es la última parada. Desde allí, camine hasta el inicio del sendero de la montaña del Elefante, junto al parque Xiangshan, y suba por las escaleras de piedra de la colina.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Los fines de semana suele haber más calma de 11am–5pm y de 10pm–11pm. Evite ir los sábados y domingos entre las 8am and 9am, cuando los senderistas madrugadores llenan el sendero.
+    a: Los sábados y domingos suele haber menos gente entre las 11am y las 5pm. Evite ir los sábados y domingos entre las 8am and 9am, cuando los senderistas madrugadores llenan el sendero.
   - q: ¿Está abierto por la noche?
-    a: Según Google, el mirador está abierto las 24 horas. Aun así, al tratarse de una ladera al aire libre, el tiempo y los eventos especiales pueden alterar el acceso. Lleve una linterna para bajar por las escaleras a oscuras.
+    a: Sí, el mirador abre las 24 horas. Aun así, al tratarse de una ladera al aire libre, el tiempo y los eventos especiales pueden alterar el acceso. Lleve una linterna para bajar por las escaleras a oscuras.
   - q: ¿Se pueden ver desde aquí los fuegos artificiales de Nochevieja?
     a: Sí. El mirador es famoso precisamente por sus vistas a los fuegos artificiales que se lanzan desde el Taipei 101 a medianoche. Cuente con que todos los rincones de Xiangshan se llenarán con horas de antelación, así que llegue por la tarde con agua y algo sobre lo que sentarse.
   - q: ¿Es muy dura la subida?
@@ -42,7 +42,7 @@ Conviene llevar:
 
 ## De día, al atardecer o a medianoche
 
-Según Google, el mirador está abierto las 24 horas. Al tratarse de una ladera al aire libre, sin embargo, el estado del sendero, los cierres por tifón o los dispositivos de los grandes eventos pueden alterar el acceso. Infórmese antes de subir a altas horas de la noche.
+El mirador está abierto día y noche. Al tratarse de una ladera al aire libre, sin embargo, el estado del sendero, los cierres por tifón o los dispositivos de los grandes eventos pueden alterar el acceso. Infórmese antes de subir a altas horas de la noche.
 
 Con luz diurna se aprecia mejor la cuenca: el río, las colinas bajas que rodean la ciudad y la silueta de la torre recortada contra el cielo. Aun así, la mayoría de los visitantes acude al atardecer para ver cómo se van iluminando, uno tras otro, el Taipei 101 y los edificios de oficinas. Cuando oscurece, las escaleras quedan en penumbra y resbalan, así que baje sin prisas.
 
@@ -54,7 +54,7 @@ Si prefiere vivir la experiencia sin aglomeraciones, venga cualquier otra noche.
 
 ## Cuándo subir para tener la cornisa casi para usted
 
-Los fines de semana, los momentos más tranquilos suelen ser de **11am–5pm** y, de nuevo, de **10pm–11pm**. Procure no llegar entre las **8am and 9am** del sábado o el domingo. A esas horas, los senderistas madrugadores abarrotan las escaleras y los miradores, y le tocará esperar para hacerse un hueco en los escalones.
+Para disfrutar de las vistas con más espacio, suba el fin de semana entre las **11am y las 5pm**, cuando suele haber menos gente. Procure no llegar entre las **8am and 9am** del sábado o el domingo. A esas horas, los senderistas madrugadores abarrotan las escaleras y los miradores, y le tocará esperar para hacerse un hueco en los escalones.
 
 Algunas normas de conducta en el sendero:
 - Circule por la derecha en las escaleras y apártese para dejar pasar a quienes suben más rápido, muchos de ellos habituales que encadenan vueltas.

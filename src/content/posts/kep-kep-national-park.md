@@ -47,41 +47,21 @@ place:
 tags:
   - kep
   - Kep National Park
-quickAnswer: >-
-  Kep National Park is a small, walkable coastal hill park in southern Cambodia,
-  best known for its circular ridge trail, sea viewpoints, and a hilltop pagoda.
-  Budget two to three hours for the full loop, wear real shoes, and bring your
-  own water. Weekends are quietest from 7pm to 8pm — arrivals peak from 9am to
-  11am, 1pm to 2pm, 3pm to 7pm and 9pm to 11pm, so an early start or that 7pm to
-  8pm lull avoids the crowds.
+quickAnswer: Kep National Park is a small, walkable coastal hill park in southern Cambodia, best known for its circular ridge trail, sea viewpoints, and a hilltop pagoda. Budget two to three hours for the full loop, wear real shoes, and bring your own water. The park is usually quiet on weekdays. Start early in the morning to get some walking in before the heat builds.
 faq:
   - q: How long does it take to walk Kep National Park?
-    a: >-
-      The full ridge loop is around 8km and takes about 2-3 hours at a relaxed
-      pace. A shorter walk to the first viewpoint and back takes under an hour.
+    a: The full ridge loop is around 8km and takes about 2-3 hours at a relaxed pace. A shorter walk to the first viewpoint and back takes under an hour.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, the park is calmest between 7pm and 8pm. Arrivals peak from
-      9am to 11am, 1pm to 2pm, 3pm to 7pm and 9pm to 11pm, so plan around those
-      stretches if you want the trail to yourself.
+    a: Choose a weekday if you want a quiet walk. The trail rarely feels crowded then, and early mornings are usually the most comfortable time to walk.
   - q: Do I need to book or pay an entrance fee?
-    a: >-
-      There's no formal booking system. Bring small cash for any entrance
-      donation and for the cafe near the trailhead, since there's no card
-      payment on the hill.
+    a: There's no formal booking system. Bring small cash for any entrance donation and for the cafe near the trailhead, since there's no card payment on the hill.
   - q: How do I get to Kep National Park without a car?
-    a: >-
-      Most visitors reach it by tuk-tuk or rented scooter from Kep town, a short
-      ride from the crab market and seafront guesthouses. There's no public
-      shuttle or train service to the trailhead.
+    a: Most visitors reach it by tuk-tuk or rented scooter from Kep town, a short ride from the crab market and seafront guesthouses. There's no public shuttle or train service to the trailhead.
   - q: What should I bring for the walk?
-    a: >-
-      Closed, grippy shoes, your own water, and sun protection for the exposed
-      viewpoints. The trail is shaded in parts but the lookout clearings get
-      full sun.
+    a: Closed, grippy shoes, your own water, and sun protection for the exposed viewpoints. The trail is shaded in parts but the lookout clearings get full sun.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 
@@ -107,9 +87,9 @@ The trail surface is packed dirt and root, shaded for long stretches but exposed
 
 ## When to go
 
-Early morning is the most comfortable time to walk, before the heat builds under the canopy. The crowd forecast adds a twist: on weekends visits are lightest from 7pm to 8pm, while the busiest stretches run from 9am to 11am, 1pm to 2pm, 3pm to 7pm and 9pm to 11pm.
+Early morning is the most comfortable time to walk, before the heat builds under the canopy.
 
-If you're coming on a weekend, aim to start before 9am rather than mid-morning. On weekdays the park rarely feels crowded at all. It's still very much an under-the-radar stop compared to Kep's beach and crab market, so you're unlikely to be jostling for space on the trail regardless of when you go.
+ On weekdays the park rarely feels crowded at all. It's still very much an under-the-radar stop compared to Kep's beach and crab market, so you're unlikely to be jostling for space on the trail regardless of when you go.
 
 Dry season, roughly November through April, gives you the clearest views and driest footing. Rainy months make the dirt trail slick and can close off the best lookout points in cloud.
 

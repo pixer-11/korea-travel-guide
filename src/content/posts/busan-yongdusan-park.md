@@ -68,34 +68,21 @@ place:
 tags:
   - busan
   - park
-quickAnswer: Yongdusan Park is Busan's hilltop green space in Jung-gu, best known for Busan Tower and its city-and-harbor views. It's open 24 hours, so slip in early. Weekends are calmest between 7am and 8am, while weekday mornings and evenings (7am–8am and 10pm–11pm) stay manageable too. Avoid the 10am–9pm weekend crush if you want the escalators and viewpoints to yourself.
+quickAnswer: Yongdusan Park is Busan's hilltop green space in Jung-gu, best known for Busan Tower and its city-and-harbor views. It's open 24 hours, so slip in early. The park is usually quietest between 7am and 8am, both on weekdays and at weekends. Avoid the 10am–9pm weekend crush if you want the escalators and viewpoints to yourself.
 faq:
   - q: How do I get to Yongdusan Park by subway?
-    a: >-
-      Take Busan Metro Line 1 to Nampo Station and leave via Exit 7 — it puts
-      you right at the base of the hill.
+    a: Take Busan Metro Line 1 to Nampo Station and leave via Exit 7 — it puts you right at the base of the hill.
   - q: Is there an entrance fee for the park?
-    a: >-
-      No, the park grounds are free and open 24 hours. Only Busan Tower's
-      observation deck requires a separate ticket, check current pricing before
-      you go since it can change.
+    a: No, the park grounds are free and open 24 hours. Only Busan Tower's observation deck requires a separate ticket, check current pricing before you go since it can change.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekdays it's calmest from 7am to 8am and from 10pm to 11pm. On
-      weekends, the only quiet stretch is early, 7am to 8am, before crowds
-      build.
+    a: On weekdays you'll usually find the fewest people from 7am to 8am. On weekends, the only quiet stretch is early, 7am to 8am, before crowds build.
   - q: How long should I plan to spend there?
-    a: >-
-      Budget 45 minutes to an hour for the park's paths and monuments, plus
-      another 30-40 minutes if you go up Busan Tower.
+    a: Budget 45 minutes to an hour for the park's paths and monuments, plus another 30-40 minutes if you go up Busan Tower.
   - q: What's nearby if I want to make a half-day of it?
-    a: >-
-      Nampo-dong's shopping streets and Gukje Market are both a short walk
-      downhill, making it easy to pair the park with a longer wander through
-      central Busan.
+    a: Nampo-dong's shopping streets and Gukje Market are both a short walk downhill, making it easy to pair the park with a longer wander through central Busan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2026-12-24'
 ---
 ## Why Yongdusan Park anchors a Busan visit
 
@@ -129,7 +116,7 @@ Give yourself a relaxed stretch of time if you're just wandering the terraces an
 
 ## When to go for the best light and fewest crowds
 
-Weekday crowd levels stay manageable outside the 12pm to 5pm peak, and the calmest hours are 7am to 8am and 10pm to 11pm, so there's real flexibility if your schedule is loose.
+On weekdays the park is usually quietest from 7am to 8am and busiest from 12pm to 5pm.
 
 Weekends are a different story. The park gets genuinely busy from 10am to 9pm, with tour groups and families filling the main terraces and the tower's ticket line.
 

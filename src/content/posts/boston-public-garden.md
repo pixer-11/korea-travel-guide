@@ -72,31 +72,18 @@ quickAnswer: >-
   you queue for a swan boat ride.
 faq:
   - q: How much time should I budget for the Public Garden?
-    a: >-
-      30 to 45 minutes for a full walking loop, longer if you queue for a swan
-      boat ride, which adds another 15 to 20 minutes including the wait.
+    a: 30 to 45 minutes for a full walking loop, longer if you queue for a swan boat ride, which adds another 15 to 20 minutes including the wait.
   - q: When is the Public Garden least crowded?
-    a: >-
-      Late at night, between 10pm and 11pm on weekdays, is the quietest window,
-      though most amenities are closed by then. For an active visit, weekend
-      mornings before 11am are calmer than the 11am-to-8pm weekend rush.
+    a: Weekdays are usually calmer overall. On weekends, the garden tends to be quietest from 7am to 8am. For an active visit, weekend mornings before 11am are calmer than the 11am-to-8pm weekend rush.
   - q: Do the swan boats run year-round?
-    a: >-
-      No, they operate seasonally, typically spring through early autumn,
-      weather dependent. Check ahead if you're visiting in winter, as the lagoon
-      is not in operation then.
+    a: No, they operate seasonally, typically spring through early autumn, weather dependent. Check ahead if you're visiting in winter, as the lagoon is not in operation then.
   - q: How do I get to the Public Garden by public transit?
-    a: >-
-      Take the Green Line (B, C, D, or E branch) to Arlington Street Station,
-      which lets out right at the park's main entrance near the George
-      Washington statue.
+    a: Take the Green Line (B, C, D, or E branch) to Arlington Street Station, which lets out right at the park's main entrance near the George Washington statue.
   - q: Is the Public Garden connected to Boston Common?
-    a: >-
-      Yes, they sit directly adjacent across Charles Street and are typically
-      visited together as one continuous walk.
+    a: Yes, they sit directly adjacent across Charles Street and are typically visited together as one continuous walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-17'
+updatedDate: '2026-12-24'
 ---
 Cross Charles Street from Boston Common and the ground changes under your feet. Boston Common is trampled grass and open lawn; the Public Garden, laid out in 1837 as the first public botanical garden in the United States, is curving gravel paths, cast-iron fencing and beds that are actually planted on a schedule, tulips in spring, cannas and salvia by midsummer.
 
@@ -128,7 +115,7 @@ If you're traveling with children, this is the moment to slow down: it's low-eff
 
 The Public Garden is one of the most visited green spaces in Boston, and its foot traffic follows a predictable rhythm. Weekends get heaviest between 11am and 8pm, when the lagoon paths, the swan boat dock and the duckling statue all back up with visitors at once.
 
-Weekdays are calmer throughout, and the quietest stretch of all is late at night, between 10pm and 11pm, though the park's charm at that hour is more about empty benches than active sightseeing since the swan boats and most amenities are long closed by then. For a livelier but still manageable visit, weekend mornings before 11am are your best window, before the midday surge of visitors arrives.
+The garden tends to be calmer on weekdays, especially before the busiest stretch from 12pm to 6pm. On Saturdays and Sundays, the paths are usually quietest from 7am to 8am. For a livelier but still manageable visit, weekend mornings before 11am are your best window, before the midday surge of visitors arrives.
 
 If your priority is photos without strangers in the background, arrive right at opening on a weekday. If you want the swan boats and don't mind company, a weekday afternoon splits the difference nicely.
 

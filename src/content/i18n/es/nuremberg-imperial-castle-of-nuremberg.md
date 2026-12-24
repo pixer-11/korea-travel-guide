@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: nuremberg-imperial-castle-of-nuremberg
-srcHash: '208e7f610f7d'
+srcHash: 'f6d2eed09b5e'
 title: 'Castillo Imperial de Núremberg: guía de viaje (4.7★)'
-description: En Burg 17, sobre la cresta de arenisca que cierra por el norte el casco antiguo (Altstadt), se alza el Castillo Imperial de Núremberg (Kaiserburg). Con 4.6★ y 44,072 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En Burg 17, sobre la cresta de arenisca que cierra por el norte el casco antiguo (Altstadt), se alza el Castillo Imperial de Núremberg (Kaiserburg). La franja más tranquila es la de 9am a 11am entre semana. De lunes a miércoles abre a las 9am, así que esos días tendrá más posibilidades de aprovecharla. Conviene evitar los fines de semana de 11am a 4pm, es decir, todo el horario salvo la primera hora.
+description: En Burg 17, sobre la cresta de arenisca que cierra por el norte el casco antiguo (Altstadt), se alza el Castillo Imperial de Núremberg (Kaiserburg). Con una valoración de 4.7★ (44,719 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
+quickAnswer: En Burg 17, sobre la cresta de arenisca que cierra por el norte el casco antiguo (Altstadt), se alza el Castillo Imperial de Núremberg (Kaiserburg). Abre de 9am a 6pm del 26 de marzo al 3 de octubre y de 10am a 4pm del 4 de octubre al 25 de marzo. Cierra el 1 de enero, el martes de Carnaval y el 24, el 25 y el 31 de diciembre. Lo más tranquilo son las mañanas entre semana antes de las 11am; los fines de semana, la mayor afluencia va de 11am a 4pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Castillo Imperial de Núremberg?
-    a: Entre semana, de 9am a 11am. Como de lunes a miércoles el castillo abre a las 9am, esos días podrá disfrutar de la franja completa, mientras que jueves y viernes la apertura es a las 10am. Los fines de semana, evite el tramo de 11am a 4pm, que es el de mayor afluencia.
+    a: Entre semana, desde la apertura hasta las 11am, más o menos. Los fines de semana, la mayor afluencia va de 11am a 4pm, así que el sábado o el domingo conviene estar en la puerta a la hora de apertura.
   - q: ¿Cuál es el horario de apertura?
-    a: De lunes a miércoles abre de 9am a 6pm, y de jueves a domingo, de 10am a 4pm. En la segunda mitad de la semana se cierra a las 4pm, de modo que quien llegue por la tarde dispondrá de poco tiempo.
+    a: Del 26 de marzo al 3 de octubre abre todos los días de 9am a 6pm, y del 4 de octubre al 25 de marzo, de 10am a 4pm. La última entrada es aproximadamente una hora antes del cierre. Cierra el 24, el 25 y el 31 de diciembre, el 1 de enero y el martes de Carnaval.
   - q: ¿Cuánto tiempo hace falta para recorrer el castillo?
     a: Para ver el palacio, la Capilla Doble, el museo, la demostración del Pozo Profundo y la torre Sinwell bastan dos o tres horas. Si solo quiere pasear por los patios gratuitos y subir al mirador de la Freiung, necesitará menos de una hora.
   - q: ¿Cómo se llega al castillo?
@@ -18,7 +18,7 @@ faq:
     a: Justo debajo de las murallas occidentales quedan la plaza del Tiergärtnertor y la Casa de Alberto Durero. Bajando la cuesta, a pocos minutos a pie, se llega a la iglesia de San Sebaldo y al Hauptmarkt, con la Fuente Bonita (Schöner Brunnen). En Adviento, esta plaza acoge además el Christkindlesmarkt.
 ---
 
-En el casco antiguo de Núremberg, todas las calles parecen inclinarse hacia el castillo. Basta con dejar atrás el Hauptmarkt rumbo al norte para que el empedrado empiece a subir. Las casas de entramado se van estrechando a ambos lados hasta que, en lo alto de la colina, aparece una muralla de arenisca rojiza. Es el Castillo Imperial, la Kaiserburg, uno de los palacios fortificados más importantes del Sacro Imperio Romano Germánico. Hoy sigue siendo el eje en torno al cual se dibuja toda la silueta de la ciudad.
+En el casco antiguo de Núremberg, todas las calles parecen inclinarse hacia el castillo. Basta con dejar atrás el Hauptmarkt rumbo al norte para que el empedrado empiece a subir. La calle se estrecha entre casas de entramado de madera hasta que, en lo alto de la colina, aparece una muralla de arenisca rojiza. Es el Castillo Imperial, la Kaiserburg, uno de los palacios fortificados más importantes del Sacro Imperio Romano Germánico. Hoy sigue siendo el eje en torno al cual se dibuja toda la silueta de la ciudad.
 
 ## Un palacio para emperadores itinerantes
 
@@ -28,12 +28,12 @@ Lo que hoy se recorre son, en realidad, dos conjuntos unidos a lo largo de la cr
 
 ## Qué hay dentro de las murallas
 
-Los patios exteriores pueden recorrerse gratis, pero para entrar en las estancias cerradas hay que comprar la entrada.
+Puede recorrer los patios exteriores gratis. Para visitar el palacio, el museo, el pozo y la torre necesita entrada.
 
-- **El Palas (palacio real):** comprende el gran salón y los aposentos imperiales, que se han dejado desnudos a propósito. Los techos de madera y los suelos de piedra permiten hacerse una idea de cómo se distribuían las habitaciones de los emperadores.
+- **El Palas (palacio real):** comprende la Sala de los Caballeros, el Salón Imperial y los aposentos del emperador. La exposición permanente de la planta superior explica cómo funcionaba el Sacro Imperio Romano Germánico.
 - **La Capilla Doble (Doppelkapelle):** esta capilla románica tiene dos niveles comunicados por una abertura. El emperador oía misa desde el piso superior y su séquito permanecía abajo.
-- **El museo del castillo:** expone armas y armaduras medievales y explica el funcionamiento del poder imperial, lo que ayuda a entender las salas vacías.
-- **El jardín del castillo (Burggarten):** se trata de unos jardines escalonados junto a las murallas. Solo abren en determinadas temporadas, así que compruébelo antes de incluirlos en sus planes.
+- **El museo del castillo:** a través de armaduras, escudos, armas de fuego y otras piezas, repasa la historia del castillo y la evolución de las técnicas de asedio.
+- **El jardín del castillo (Burggarten):** se trata de unos jardines escalonados junto a las murallas. Abren del 26 de marzo a finales de octubre y cierran en invierno.
 
 Si quiere ver el palacio, el museo, el pozo y la torre, reserve entre dos y tres horas. Para un paseo por los patios y los miradores basta con menos de una hora.
 
@@ -43,28 +43,29 @@ Hay dos elementos que apuntan en direcciones opuestas y que, sin embargo, muestr
 
 Para alcanzar el agua subterránea, el Pozo Profundo (Tiefer Brunnen) se excavó en vertical a través de la arenisca, hasta unos 50 metros por debajo del patio. Sin él, la guarnición no habría tenido agua. No se visita por libre, sino en una breve demostración guiada. El guía hace descender una luz por el pozo y luego vierte agua para que usted cuente los segundos que tarda en llegar al fondo. Los grupos se forman a intervalos fijos, así que pregunte en la taquilla a qué hora es la siguiente.
 
-La torre Sinwell (Sinwellturm) es la torre del homenaje circular que domina el patio interior. Su escalera es tan angosta que cuesta pasar cuando alguien baja mientras otros suben. Desde arriba se contempla todo el casco antiguo, con sus tejados de teja roja, las agujas gemelas de San Sebaldo y de San Lorenzo y el trazado de la muralla, que se curva hacia el sur.
+La torre Sinwell (Sinwellturm) es una torre del homenaje de planta circular situada en el extremo oriental del patio exterior. Su escalera es tan angosta que cuesta pasar cuando alguien baja mientras otros suben. Desde arriba se contempla todo el casco antiguo, con sus tejados de teja roja, las agujas gemelas de San Sebaldo y de San Lorenzo y el trazado de la muralla, que se curva hacia el sur.
 
 ## Cómo esquivar las aglomeraciones
 
-A mitad de semana cambia el horario, algo que condiciona toda la visita:
+El horario cambia dos veces al año y es el mismo todos los días de la semana:
 
-- **De lunes a miércoles:** de 9am a 6pm
-- **De jueves a domingo:** de 10am a 4pm
+- **Del 26 de marzo al 3 de octubre:** de 9am a 6pm
+- **Del 4 de octubre al 25 de marzo:** de 10am a 4pm
 
-Según nuestros datos de afluencia, la franja más tranquila entre semana va de 9am a 11am. Los lunes, martes y miércoles se pueden aprovechar esas dos horas completas, porque las puertas se abren a las 9am. Los jueves y viernes, en cambio, la apertura es a las 10am y solo queda una hora tranquila.
+La última entrada es aproximadamente una hora antes del cierre. El castillo cierra el 24, el 25 y el 31 de diciembre, el 1 de enero y el martes de Carnaval.
 
-Lo complicado son los fines de semana. El tramo de mayor afluencia va de 11am a 4pm, es decir, todo el horario salvo la primera hora. Si solo puede ir en sábado o domingo, llegue a la entrada a las 10am y diríjase directamente a la torre Sinwell antes de que se atasque la escalera. En la segunda mitad de la semana se cierra a las 4pm, por lo que una visita de tarde se queda corta enseguida. No espere verlo todo si llega después de comer.
+Entre semana, el rato más tranquilo va desde la apertura hasta las 11am, más o menos. Son dos horas en verano y solo una en invierno, así que llegue cuando se abran las puertas.
+
+Lo complicado son los fines de semana. El tramo de mayor afluencia va de 11am a 4pm, que en invierno es todo el horario salvo la primera hora. Si solo puede ir en sábado o domingo, llegue a la hora de apertura y diríjase directamente a la torre Sinwell antes de que se atasque la escalera. Del 4 de octubre al 25 de marzo, el castillo cierra a las 4pm y la última entrada es hacia las 3pm. Si quiere verlo todo, llegue antes de comer.
 
 ## La entrada y el recorrido
 
-La Kaiserburg depende de la Administración Bávara de Palacios (Bayerische Schlösserverwaltung). En su web oficial se publican las modalidades de entrada y los precios vigentes, que también figuran en la taquilla situada dentro de las murallas. Compre allí la entrada antes de empezar, porque el mismo billete se controla en el palacio, el museo, el pozo y la torre.
+La Kaiserburg depende de la Administración Bávara de Palacios (Bayerische Schlösserverwaltung). En su web oficial se publican las modalidades de entrada y los precios vigentes, que también figuran en la taquilla situada dentro de las murallas. No se venden por internet, así que compre allí la entrada antes de empezar. La combinada incluye el palacio, el museo, el pozo y la torre; también las hay solo para el palacio y el museo, o solo para el pozo y la torre.
 
-Algunas costumbres hacen la visita más llevadera:
+Unos consejos para que la visita resulte más llevadera:
 
 - **Suba a pie.** Desde el Hauptmarkt, las callejuelas de la Burgstraße se recorren en unos diez minutos, con empedrado empinado todo el camino. No existe una ruta razonable en coche hasta la entrada.
 - **Vaya al pozo antes de que llegue el gentío.** A medida que avanza el día, los grupos de la demostración se llenan antes.
-- **En los días de mucha afluencia, empiece por la torre.** Es en su escalera donde de verdad se forman las colas.
 - **Hable en voz baja en la Capilla Doble.** Sigue siendo un espacio consagrado.
 - **Deje el equipaje voluminoso.** Con mochila, la escalera de la torre y los pasadizos estrechos resultan muy incómodos.
 
@@ -80,4 +81,4 @@ En Adviento, el Christkindlesmarkt ocupa la plaza, y el castillo que corona la c
 
 Si dispone de medio día en Núremberg, empiece por el castillo y vaya bajando. Al descender por la ladera, el casco antiguo se recorre en orden: la Kaiserburg, el Tiergärtnertor, la Casa de Durero, San Sebaldo y el Hauptmarkt. Desde allí se cruza el Pegnitz en dirección a San Lorenzo (St. Lorenz).
 
-Si puede, elija un día de lunes a miércoles. El castillo abre a las 9am y cierra a las 6pm, y la franja tranquila es la más larga de la semana, así que podrá hacerlo todo sin prisas.
+Si puede, vaya entre semana y llegue a la hora de apertura. Verá el castillo en su momento más tranquilo y le quedará el resto del día para el casco antiguo, ladera abajo.

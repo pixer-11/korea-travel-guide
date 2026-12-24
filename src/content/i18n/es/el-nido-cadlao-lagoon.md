@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: el-nido-cadlao-lagoon
-srcHash: 'b880be6ae4e0'
+srcHash: '9d2f0cffdb1a'
 title: 'Laguna de Cadlao: Guía de viaje de El Nido (4.8★)'
 description: 'La laguna de Cadlao es un tranquilo rincón de agua color jade escondido entre los acantilados de la isla Cadlao, al que solo se llega en barco desde el pueblo de El Nido. 4.8★ (232 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La laguna de Cadlao es un tranquilo rincón de agua color jade escondido entre los acantilados de la isla Cadlao, al que solo se llega en barco desde el pueblo de El Nido. No forma parte de las rutas estándar de Island Hopping A-D, así que conviene ir en una banca privada o pedirle a un operador turístico que la incluya en el recorrido; las mañanas de fin de semana de 7 h a 8 h o la franja de fin de semana de 17 h a 22 h son los momentos más tranquilos. Calcule medio día para la excursión completa, incluyendo el trayecto en barco y el tiempo de baño.
+quickAnswer: La laguna de Cadlao es un tranquilo rincón de agua color jade escondido entre los acantilados de la isla Cadlao, al que solo se llega en barco desde el pueblo de El Nido. No forma parte de las rutas estándar de Island Hopping A-D, así que conviene ir en una banca privada o pedirle a un operador turístico que la incluya en el recorrido. Los fines de semana la laguna suele estar más tranquila de 7 h a 8 h y de 17 h a 19 h. Calcule medio día para la excursión completa, incluyendo el trayecto en barco y el tiempo de baño.
 faq:
   - q: ¿Cómo se llega a la laguna de Cadlao?
     a: 'Solo en barco: hay que fletar una banca privada desde el pueblo de El Nido o la playa de Corong-Corong, o reservar un tour personalizado, ya que no está incluida en las rutas estándar del Island Hopping Tour A-D. El trayecto dura entre 20 y 30 minutos en cada dirección.'
   - q: ¿Hay que pagar entrada?
     a: No existe una taquilla formal ni una tarifa fija; el costo queda incluido en lo que se negocie por el alquiler del barco o el tour privado.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Los fines de semana, el ambiente se mantiene tranquilo de 7 h a 22 h, aunque la franja de mayor afluencia va de 9 h a 16 h. Entre semana, el momento más tranquilo es de 20 h a 21 h, aunque la mayoría de los barcos solo operan durante el día, así que lo mejor es salir temprano por la mañana.
+    a: Los fines de semana suele haber menos gente de 7 h a 8 h y de 17 h a 19 h, y más de 9 h a 12 h y de 14 h a 16 h. Entre semana, procure llegar antes de las 10 h, pues de 10 h a 11 h suele haber más visitantes. La mayoría de los barcos solo navegan de día.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: La mayoría de los visitantes pasa entre 30 y 60 minutos nadando y explorando la laguna, sin contar el tiempo de traslado; en total, hay que calcular una excursión de medio día de ida y vuelta desde el pueblo de El Nido.
   - q: ¿Qué hay que llevar?

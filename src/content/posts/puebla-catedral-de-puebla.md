@@ -71,15 +71,10 @@ place:
 tags:
   - puebla
   - historic site
-quickAnswer: >-
-  Catedral de Puebla stands on the south side of the Zócalo in Puebla's Centro
-  Histórico, and it is free to walk in when no service is running; give it 45
-  minutes to an hour. By typical foot traffic, the quietest windows are 7am–8am
-  and 8pm–11pm on both weekdays and weekends, while weekends get busiest from
-  8am–8pm. So for the calmest nave, go on a weekday.
+quickAnswer: Catedral de Puebla stands on the south side of the Zócalo in Puebla's Centro Histórico, and it is free to walk in when no service is running; give it 45 minutes to an hour. The cathedral is usually quietest from 7am–8am on weekdays and weekends. On Saturdays and Sundays it's busiest from 8am–8pm. So for the calmest nave, go on a weekday.
 faq:
   - q: When is the quietest time to visit Catedral de Puebla?
-    a: Typical foot-traffic data puts the quietest windows at 7am–8am and 8pm–11pm on both weekdays and weekends. Weekends are busiest from 8am–8pm, so a weekday visit is the calmest option.
+    a: You'll usually find the fewest people in the cathedral between 7am and 8am, whatever day you visit. Weekends are busiest from 8am–8pm, so a weekday visit is the calmest option.
   - q: How long should I spend inside?
     a: Around 45 minutes to an hour covers the nave, the octagonal high altar, the Altar de los Reyes and the side chapels. Allow longer if you also want to see the Biblioteca Palafoxiana next door.
   - q: Can I visit during Mass?
@@ -90,7 +85,7 @@ faq:
     a: The Biblioteca Palafoxiana is right behind the cathedral. The Templo de Santo Domingo and its Capilla del Rosario are a few blocks north on 5 de Mayo. Callejón de los Sapos and the Barrio del Artista are a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-05'
+updatedDate: '2026-12-24'
 ---
 
 Two grey stone towers rise over the Zócalo, and they are visible from most of the centre's straight colonial streets. They belong to the Basílica Catedral de Nuestra Señora de la Inmaculada Concepción, which everyone simply calls the Catedral de Puebla. It is one of the most-reviewed sights in the city and consistently well rated. Expect company.
@@ -122,7 +117,7 @@ Nobody asks you to believe it. But it explains the angel imagery you will find a
 
 ## Timing your visit around the crowds
 
-The foot-traffic forecast is unusually clear here. The quietest windows run from 7am–8am and 8pm–11pm on weekdays and on weekends. That covers essentially the whole day, so the real deciding factor is which day you choose.
+The nave tends to be quietest from 7am–8am any day of the week. If you come later on a weekday, the busiest hours are usually 12pm–3pm and 5pm–6pm.
 
 Weekends are the problem. From 8am–8pm on Saturdays and Sundays, the cathedral is at its busiest, with families, tour groups and Mass-goers all in the nave together. If you only have a weekend, try to avoid the middle of that window. A weekday visit gives you the chapels with far fewer people in your sightline.
 

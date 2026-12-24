@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-vancouver-seawall
-srcHash: '2c25fa9bbb36'
+srcHash: '9c136d1cd7ae'
 title: 'Seawall de Vancouver: guía de viaje (4.8★)'
 description: 'Con su borde de piedra, el Seawall de Vancouver recorre unos 28 km de costa desde Coal Harbour hasta False Creek y Kitsilano, pasando por Stanley Park y English Bay. Valoración de 4.8★ (3,052 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Con su borde de piedra, el Seawall de Vancouver recorre unos 28 km de costa desde Coal Harbour hasta False Creek y Kitsilano, pasando por Stanley Park y English Bay. Su tramo más conocido es la vuelta de aproximadamente 9 km a Stanley Park. El mejor momento para visitarlo es entre las 7am y las 8am de un día laborable. Los fines de semana conviene evitar la franja de 9am–7pm, cuando registra la mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto se tarda en recorrer el Seawall de Vancouver a pie o en bicicleta?
     a: La vuelta a Stanley Park mide unos 9 km. A pie, y con paradas, lleva de 2 a 3 horas; en bicicleta, alrededor de una hora. El Seawall completo tiene unos 28 km, de modo que la mayoría de la gente se limita a recorrer un solo tramo en un día.
   - q: ¿Cuándo hay menos gente en el Seawall de Vancouver?
-    a: Según la previsión de afluencia habitual de BestTime, la franja más tranquila entre semana es de 7am–8am, y el fin de semana, de 8pm–11pm. Los sábados y domingos es mejor evitar el horario de 9am–7pm, que suele ser el de mayor concurrencia.
+    a: Entre semana suele haber menos gente de 7am a 8am. Los fines de semana, empiece el recorrido antes de las 9am. Los sábados y domingos es mejor evitar el horario de 9am–7pm, que suele ser el de mayor concurrencia.
   - q: ¿En qué sentido hay que circular alrededor de Stanley Park?
     a: 'En el Seawall de Stanley Park, ciclistas, patinadores y usuarios de patinete deben circular en sentido contrario a las agujas del reloj: se sale de Coal Harbour y se termina en English Bay. Los peatones pueden caminar en cualquier sentido por el lado que les corresponde.'
   - q: ¿Cómo se llega al Seawall sin coche?
@@ -65,11 +65,11 @@ En el Seawall no se permiten perros sueltos, y a los ciclistas que circulan en s
 
 ## Cómo esquivar las aglomeraciones
 
-Según la previsión de afluencia habitual de BestTime, la franja más tranquila entre semana es de 7am–8am. A esa hora el camino se comparte sobre todo con corredores, y la luz entra rasante sobre Burrard Inlet.
+De lunes a viernes, el paseo suele estar más tranquilo entre las 7am y las 8am. A esa hora el camino se comparte sobre todo con corredores, y la luz entra rasante sobre Burrard Inlet.
 
-Los fines de semana son otra historia. Procure no llegar entre las 9am y las 7pm de un sábado o un domingo: es cuando las bicicletas de alquiler, los cochecitos y los grupos organizados llenan ambos carriles, y los tramos cercanos a Second Beach y English Bay se vuelven los más lentos. Las horas más tranquilas del fin de semana son de 8pm–11pm.
+Los fines de semana son otra historia. Procure no llegar entre las 9am y las 7pm de un sábado o un domingo: es cuando las bicicletas de alquiler, los cochecitos y los grupos organizados llenan ambos carriles, y los tramos cercanos a Second Beach y English Bay se vuelven los más lentos. Si va a pie el fin de semana, procure estar ya en el paseo antes de las 9am.
 
-Google indica actualmente que el Seawall está abierto las 24 horas. Aun así, algunos tramos boscosos de la vuelta a Stanley Park quedan poco iluminados al caer la noche. Para un paseo nocturno de fin de semana, lo mejor es limitarse a los tramos iluminados de English Bay y Coal Harbour, o salir en las tardes de verano mientras aún hay luz. Los temporales de invierno dañan a veces algunos tramos, que se cierran entonces por reparaciones. La web del Vancouver Park Board informa de los cierres vigentes.
+El Seawall está abierto las 24 horas. Aun así, algunos tramos boscosos de la vuelta a Stanley Park quedan poco iluminados al caer la noche. Para un paseo nocturno de fin de semana, lo mejor es limitarse a los tramos iluminados de English Bay y Coal Harbour, o salir en las tardes de verano mientras aún hay luz. Los temporales de invierno dañan a veces algunos tramos, que se cierran entonces por reparaciones. La web del Vancouver Park Board informa de los cierres vigentes.
 
 ## Cómo acceder al muro
 
