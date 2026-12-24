@@ -6,7 +6,7 @@
 // 범인으로 지목된 사고다. 그래서 오탐(FP) 케이스가 진짜 검출(TP) 케이스만큼
 // 중요하다 — 검사기를 손질할 때마다 이 파일을 돌린다.
 //   node scripts/audit-hours-claims.test.mjs
-import { hoursProblems } from './audit-hours-claims.mjs';
+import { hoursFindings, hoursProblems } from './audit-hours-claims.mjs';
 
 const post = (hours, body, name) => `---
 title: T
@@ -306,7 +306,25 @@ const cases = [
     'From March 20 to September 30, gates open at 7:30am; it is quieter then.'), 0],
 ];
 
+// A person's reading outranks this audit until the table moves (2026-12-24: the
+// repair "corrected" the closing day of the museum next door).
+const READ = post(FORT, 'The museum next door is closed Sundays.');
+const day = new Date().toISOString().slice(0, 10);
+const read = [
+  ['nobody read it (must FLAG)', { checked: {}, moved: {} }, 1],
+  ['read by a person, hours as they were (should be CLEAN)', { checked: { fort: day }, moved: {} }, 0],
+  ['read by a person, table moved since (must FLAG)', { checked: { fort: day }, moved: { 'fort.md': { was: [] } } }, 1],
+  ['read two years ago (must FLAG)', { checked: { fort: '2024-01-01' }, moved: {} }, 1],
+  ['another guide was read (must FLAG)', { checked: { castle: day }, moved: {} }, 1],
+];
+
 let fail = 0;
+for (const [name, known, want] of read) {
+  const got = hoursFindings('fort', READ, known);
+  const ok = want ? got.length >= want : got.length === 0;
+  console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}`);
+  if (!ok) fail++;
+}
 for (const [name, raw, wantMin] of cases) {
   const got = hoursProblems(raw);
   const ok = wantMin === 0 ? got.length === 0 : got.length >= wantMin;

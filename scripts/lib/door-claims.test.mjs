@@ -181,3 +181,13 @@ test('a rewording may not turn the doors round', () => {
   assert.equal(doorsTurned('It is open until 5pm.', said), null);
   assert.equal(doorsTurned('Come at 9am.', said), null);
 });
+
+test('a noun takes the day beside it, and a long list costs no time', () => {
+  const at = (s) => doorTimes(s).map((c) => [c.role, c.text, c.days.join()]);
+  assert.deepEqual(at('The 10am opening on Thursday leaves time for breakfast.'), [['opens', '10am', 'Thursday']]);
+  assert.deepEqual(at('On Fridays the 8pm close leaves time for dinner.'), [['closes', '8pm', 'Friday']]);
+  assert.deepEqual(at('The 5pm closing time suits families.'), [['closes', '5pm', '']]);
+  const from = performance.now();
+  doorTimes(`It opens ${'early '.repeat(60)}bad 4pm.`);
+  assert.ok(performance.now() - from < 200);
+});

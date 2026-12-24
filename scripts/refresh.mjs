@@ -37,7 +37,7 @@
 // ─────────────────────────────────────────────────────────────
 import { isAlwaysVisitable } from './lib/always-visitable.mjs';
 import { hoursAreOurs } from './lib/hours-owner.mjs';
-import { noteMoved, readableWeek, recheckHours } from './lib/hours-recheck.mjs';
+import { noteArrived, noteMoved, readableWeek, recheckHours } from './lib/hours-recheck.mjs';
 import { lastLooked, refreshQueue } from './lib/refresh-order.mjs';
 import './lib/env.mjs';
 import { readFile, writeFile, readdir } from 'node:fs/promises';
@@ -169,6 +169,7 @@ async function main() {
       console.log(`  🕒  hours ${hours.change}: ${file} — ${line(place.openingHours)} → ${line(fresh.openingHours)}`);
       if (hours.place !== place) {
         if (place.openingHours?.length) noteMoved(cursor.moved, file, place.openingHours, hoursReadOn);
+        else if (hours.change === 'added') noteArrived(cursor.moved, file, today);
         parsed.data.place = hours.place;
         changed = true;
       }

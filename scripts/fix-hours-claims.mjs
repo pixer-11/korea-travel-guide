@@ -1,22 +1,29 @@
 // Put right the sentences the venue's opening hours contradict.
 //
-// audit-hours-claims.mjs finds them; this fixes them. The hours are the fact, so
-// the PROSE is what changes, never the table. Two kinds of guide come here:
-//   · one the audit flags: the text sends readers to a closed door;
-//   · one whose hours moved in the daily re-check (data/refresh-cursor.json,
-//     `moved`), when the text still gives a time of the old table. "Closes at
-//     5pm" in a guide to a place now open until 6 contradicts nothing, and it is
-//     wrong all the same.
+// The hours are the fact, so the PROSE is what changes, never the table. The
+// guides that come here are those whose hours moved in the daily re-check
+// (data/refresh-cursor.json, `moved`), when the text still gives a time of the
+// old table. "Closes at 5pm" in a guide to a place now open until 6 contradicts
+// nothing, and it is wrong all the same.
+//
+// A guide the audit flags beside the very table it was written from is NOT taken
+// on. audit-hours-claims.mjs reads every clock time as the place's own, and the
+// first live run (2026-12-24) "corrected" the timetable of the road to a temple,
+// the start of a light show and the closing day of the museum next door. The gate
+// holds a new guide it flags, and that one comes with --drafts; for the rest the
+// audit names them and a person looks. A guide that had no hours until now is on
+// the same list, with no table to compare: what the audit finds came with them.
 //
 // Until 2026-12-24 the whole article was rewritten: about seven cents a guide,
 // and the four translations again in full, because nothing recorded what had
 // changed. Now only the sentences about hours are sent (lib/hours-sentences.mjs),
-// code puts the answers back, and the change is recorded so that translate-posts
-// patches the translations instead of buying them again.
+// code puts the answers back, the paragraphs that changed are read once more as a
+// whole, and the change is recorded so that translate-posts patches the
+// translations instead of buying them again. About three and a half cents a guide.
 //
-//   node scripts/fix-hours-claims.mjs            # every guide of the two kinds
+//   node scripts/fix-hours-claims.mjs            # every guide whose hours moved
 //   node scripts/fix-hours-claims.mjs --dry      # show the rewrites, change nothing
-//   node scripts/fix-hours-claims.mjs --only=a,b
+//   node scripts/fix-hours-claims.mjs --only=a,b # of those, these (backfill-details)
 //   node scripts/fix-hours-claims.mjs --drafts   # held guides too (repair-held-posts)
 import './lib/env.mjs';
 import Anthropic from '@anthropic-ai/sdk';
@@ -26,8 +33,9 @@ import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { hoursProblems } from './audit-hours-claims.mjs';
 import { editFrontmatter, readFrontmatter, splitFrontmatter } from './lib/frontmatter-edit.mjs';
-import { crowdLine, hoursItems, hoursPrompt, repairHoursText, staleHints } from './lib/hours-sentences.mjs';
-import { oldTables, sameHours } from './lib/hours-recheck.mjs';
+import { crowdLine, hoursItems, hoursPrompt, linesOf, readingPrompt, repairHoursText, staleHints } from './lib/hours-sentences.mjs';
+import { hoursArrived, oldTables, sameHours } from './lib/hours-recheck.mjs';
+import { factsChecked, loadFactsChecked } from './lib/facts-checked.mjs';
 import { readAnswers, SENTENCES_TOOL } from './lib/sentence-swap.mjs';
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
 import { fieldDiff, recordRepair, pruneRecords, loadRecords, saveRecords } from './lib/prose-patch.mjs';
@@ -35,8 +43,11 @@ import { srcHashOfPostFile } from './lib/src-hash.mjs';
 
 const DIR = 'src/content/posts';
 const MODEL = process.env.WRITER_MODEL || 'claude-sonnet-5';
+// The changed paragraphs are read once more as a whole, by the model that writes
+// the guides: about a cent, for the few hundred words that changed.
+const READER = process.env.READER_MODEL || 'claude-opus-5-5';
 // A model that refuses a forced tool call is asked for it in words (lib/writer.mjs).
-const NO_FORCED_TOOL = /opus-5-5|fable-5|mythos-5/.test(MODEL);
+const NO_FORCED_TOOL = /opus-5-5|fable-5|mythos-5/;
 const dry = process.argv.includes('--dry');
 const drafts = process.argv.includes('--drafts');
 const only = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7)
@@ -73,7 +84,6 @@ const guideOf = (raw, fm) => ({
   description: fm.description ?? '', quickAnswer: fm.quickAnswer ?? '', faq: fm.faq ?? [],
   body: splitFrontmatter(raw).body.replace(/\r\n/g, '\n'),
 });
-const linesOf = (g) => [g.description, g.quickAnswer, g.body, ...g.faq.flatMap((x) => [x?.q, x?.a])].filter(Boolean).join('\n').split('\n');
 
 /** The file with the guide's text in it, every other byte as it was. */
 function fileWith(raw, before, g) {
@@ -87,16 +97,26 @@ function fileWith(raw, before, g) {
   return head.slice(0, head.length - splitFrontmatter(head).body.length) + body;
 }
 
-const queue = [];
+/** What the audit says of the guide beside another table, without the table it quotes. */
+const bare = (p) => p.replace(/ \([^()]*… \)$/, '');
+const flaggedBeside = (raw, fm, table) => new Set(hoursProblems(editFrontmatter(raw, { place: { ...fm.place, openingHours: table } })).map(bare));
+
+const checked = loadFactsChecked();
+const queue = [], alone = [];
 let rested = 0;
 for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   const slug = f.slice(0, -3);
   if (only.length && !only.includes(slug)) continue;
   const raw = readFileSync(join(DIR, f), 'utf8');
   if (!drafts && /^draft:\s*true\s*$/m.test(raw)) continue;
-  const problems = hoursProblems(raw);
-  const tables = oldTables(movedList[f]);
-  if (!problems.length && !tables.length) continue;
+  const flagged = hoursProblems(raw);
+  const tables = oldTables(movedList[f]), arrived = hoursArrived(movedList[f]);
+  if (!flagged.length && !tables.length) { crossOff(f); continue; }
+  if (!tables.length && factsChecked(checked, slug)) {
+    if (only.length || arrived) console.log(`  ✗ ${f}: not attempted, a person read its facts against official pages`);
+    continue;
+  }
+  if (!tables.length && !arrived && !drafts) { alone.push(slug); continue; }
   const fm = readFrontmatter(raw);
   const now = fm?.place?.openingHours ?? [];
   const office = Boolean(tables.length && !now.length && fm?.place?.hoursOmitted);
@@ -104,11 +124,17 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   const was = office || now.length ? tables.filter((t) => !sameHours(t, now)) : [];
   const moved = was.length ? { was, wasRead: was[0] === tables[0] ? monthYear(movedList[f].read) : '', office } : null;
   const before = guideOf(raw, fm);
-  const hints = moved ? staleHints(hoursItems(before, { office }).map((x) => x.sentence), moved.was, now) : [];
+  // What the audit said beside every older table as well is not the move's doing:
+  // the bus still leaves at 6:25am.
+  const olds = moved && !office ? moved.was.map((t) => flaggedBeside(raw, fm, t)) : [];
+  const caused = (list) => (olds.length ? list.filter((p) => !olds.every((o) => o.has(bare(p)))) : list);
+  const problems = caused(flagged);
+  const hints = moved ? staleHints(hoursItems(before, { office, was: moved.was, now }).map((x) => x.sentence), moved.was, now) : [];
   if (!problems.length && !hints.length) { crossOff(f); continue; } // the text never quoted what moved
   if (remembered(slug, raw)) { rested++; continue; }
-  queue.push({ f, slug, raw, fm, now, before, moved, problems, hints, crowds: office ? '' : crowdLine(fm?.place?.busyness, now) });
+  queue.push({ f, slug, raw, fm, now, before, moved, problems, caused, hints, crowds: office ? '' : crowdLine(fm?.place?.busyness, now) });
 }
+if (alone.length) console.log(`${alone.length} flagged guide(s) whose hours did not move, left for a person: ${alone.join(', ')}`);
 for (const f of Object.keys(movedList)) if (!existsSync(join(DIR, f))) crossOff(f);
 if (rested) console.log(`${rested} post(s) left alone: the same text already failed this repair (${MEMO})`);
 
@@ -126,41 +152,49 @@ const today = monthYear(new Date());
 
 let answered = 0;
 /** One request; its answers, or an error when the reply is not a list of them. */
-async function ask({ fm, now, moved, crowds }, items, findings, hints) {
-  const prompt = hoursPrompt(items, {
-    name: fm.place?.name || fm.title, where: [fm.region, fm.country].filter(Boolean).join(', '),
-    now, was: moved?.was, wasRead: moved?.wasRead, today, findings, hints, crowds, office: Boolean(moved?.office), style: HOUSE_STYLE,
-  });
+async function request(model, prompt, count) {
+  const loose = NO_FORCED_TOOL.test(model);
   const msg = await client.messages.create({
-    model: MODEL,
-    max_tokens: NO_FORCED_TOOL ? 8000 : 4000,
+    model,
+    max_tokens: loose ? 8000 : 4000,
     tools: [SENTENCES_TOOL],
-    tool_choice: NO_FORCED_TOOL ? { type: 'auto' } : { type: 'tool', name: SENTENCES_TOOL.name },
-    messages: [{ role: 'user', content: prompt + (NO_FORCED_TOOL ? `\n\nAnswer ONLY by calling the ${SENTENCES_TOOL.name} tool. Do not reply with plain text.` : '') }],
+    tool_choice: loose ? { type: 'auto' } : { type: 'tool', name: SENTENCES_TOOL.name },
+    messages: [{ role: 'user', content: prompt + (loose ? `\n\nAnswer ONLY by calling the ${SENTENCES_TOOL.name} tool. Do not reply with plain text.` : '') }],
   });
   if (msg.stop_reason === 'max_tokens') throw new Error('reply cut at max_tokens');
   const use = msg.content.find((b) => b.type === 'tool_use');
   if (!use) throw new Error(`no ${SENTENCES_TOOL.name} call came back (${msg.stop_reason})`);
-  const answers = readAnswers(use.input, items.length);
+  return readAnswers(use.input, count);
+}
+const about = ({ fm, now, moved, crowds }) => ({
+  name: fm.place?.name || fm.title, where: [fm.region, fm.country].filter(Boolean).join(', '),
+  now, today, crowds, office: Boolean(moved?.office), style: HOUSE_STYLE,
+});
+async function ask(post, items, findings, hints) {
+  const answers = await request(MODEL, hoursPrompt(items, { ...about(post), was: post.moved?.was, wasRead: post.moved?.wasRead, findings, hints }), items.length);
   answered++;
   return answers;
 }
+/** The corrections stand without it, so a reading that fails is only a line in the log. */
+const read = (post, items) => request(READER, readingPrompt(items, about(post)), items.length)
+  .catch((e) => { console.log(`  · ${post.f}: not read through: ${e.message}`); return []; });
 
 const patches = loadRecords();
 let fixed = 0, failed = 0, patchesDirty = false;
 if (only.length) for (const { f } of queue.slice(MAX)) console.log(`  ✗ ${f}: not attempted, ${MAX} guides a run`);
 for (const post of queue.slice(0, MAX)) {
-  const { f, slug, raw, fm, before, now, moved, problems, hints, crowds } = post;
+  const { f, slug, raw, fm, before, now, moved, problems, caused, hints, crowds } = post;
   try {
     const r = await repairHoursText(before, {
       problems, hints, now, was: moved?.was, office: Boolean(moved?.office), busyness: fm.place?.busyness,
       facts: [...now, crowds, fm.place?.name, fm.title, fm.region, fm.country].filter(Boolean).join('\n'),
-      problemsOf: (g) => hoursProblems(fileWith(raw, before, g)),
+      problemsOf: (g) => caused(hoursProblems(fileWith(raw, before, g))), flagsOf: (g) => hoursProblems(fileWith(raw, before, g)),
       ask: (items, findings, leads) => ask(post, items, findings, leads),
+      read: (items) => read(post, items),
     });
     // Every sentence that went in agrees with the hours on its own, and nothing in
-    // r.left is new (repairHoursText refuses both), so an unfinished repair is
-    // still a better guide than the one before it.
+    // r.left is new (repairHoursText refuses both): what is done may stay while the
+    // rest waits.
     const done = !r.left.length && !r.notUsed.length;
     const text = fileWith(raw, before, r.guide);
     if (text !== raw && dry) {
@@ -191,6 +225,7 @@ for (const post of queue.slice(0, MAX)) {
     crossOff(f);
     if (memo[slug] && !dry && !drafts) { delete memo[slug]; memoDirty = true; }
     console.log(`  ✓ ${f}: ${r.rewrote} sentence(s) rewritten, ${r.cut} cut${moved ? (moved.office ? ', office hours taken off' : ', hours moved') : ''}`);
+    for (const s of r.apart) console.log(`    still tells days apart: ${s.slice(0, 200)}`);
     fixed++;
   } catch (e) {
     console.log(`  ✗ ${f}: ${e.message}`);

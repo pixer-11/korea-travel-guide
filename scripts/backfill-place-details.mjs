@@ -29,6 +29,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { fetchPlaceReviewSignals } from './lib/places.mjs';
 import { clampBusynessInRaw } from './lib/busyness-clamp.mjs';
 import { officeHoursReason } from './lib/public-place-hours.mjs';
+import { noteArrived } from './lib/hours-recheck.mjs';
 
 const DIR = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const ITINERARIES_DIR = fileURLToPath(new URL('../src/content/itineraries/', import.meta.url));
@@ -163,6 +164,7 @@ async function main() {
   // 429 is worth retrying tomorrow, which is what the workflow's retire step keys off.
   const QUOTA_STREAK_STOP = 5;
   let failStreak = 0, lastFailure = null;
+  const withHours = []; // guides that got their hours in this run
 
   for (const f of files) {
     if (processed >= EFFECTIVE_LIMIT) break;
@@ -303,6 +305,7 @@ async function main() {
           continue;
         }
         await writeFile(p, out, 'utf8');
+        if (/^ {2}openingHours:/m.test(inject)) withHours.push(f);
       }
     }
   }
@@ -311,6 +314,15 @@ async function main() {
   // left, rather than what it hopes is left.
   await recordPlaces('backfill', processed);
   if (APPLY) await writeFile(NODATA_FILE, JSON.stringify(noDataLog, null, 1) + '\n', 'utf8');
+  // Their text was written without hours: fix-hours-claims reads it against the
+  // new ones. A guide that only got a phone number is none of its business.
+  if (withHours.length) {
+    const CURSOR = 'data/refresh-cursor.json';
+    const cursor = existsSync(CURSOR) ? JSON.parse(await readFile(CURSOR, 'utf8')) : {};
+    cursor.moved ??= {};
+    for (const f of withHours) noteArrived(cursor.moved, f, new Date().toISOString().slice(0, 10));
+    await writeFile(CURSOR, JSON.stringify(cursor, null, 2) + '\n', 'utf8');
+  }
 
   console.log(
     // NOTE: 'updated N' must stay FIRST on this line — the workflow greps the

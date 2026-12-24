@@ -19,12 +19,14 @@
 // Also exported as hoursProblems(raw) so other patrols can re-check a single
 // post before republishing it — the alt-photo patrol once un-drafted two posts
 // the HOURS gate had quarantined, because draft:true carries no reason and the
-// patrol assumed every draft it could fix was a photo quarantine.
-import { readdirSync, readFileSync } from 'fs';
+// patrol assumed every draft it could fix was a photo quarantine. They ask
+// hoursFindings(slug, raw), which leaves out what a person has settled.
+import { existsSync, readdirSync, readFileSync } from 'fs';
 import { join } from 'path';
 import yaml from 'js-yaml';
 import { clampBusynessHours } from '../src/lib/hours.mjs';
 import { requireExamined } from './lib/examined.mjs';
+import { factsChecked, loadFactsChecked } from './lib/facts-checked.mjs';
 
 const DIR = 'src/content/posts';
 const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -400,6 +402,27 @@ export function hoursProblems(raw) {
   return [...new Set(found)];
 }
 
+// Which guides a person read against official pages, and which tables have moved
+// since the text was last read against them (data/refresh-cursor.json).
+let settled = null;
+const CURSOR = 'data/refresh-cursor.json';
+
+/**
+ * hoursProblems, less what a person has settled. This audit cannot tell whose
+ * doors a sentence is about: the timetable of the road to a temple, the start of
+ * a light show and the closing day of the museum next door all read as the
+ * place's own. On 2026-12-24 the nightly repair "corrected" exactly those three in
+ * guides that had been read against official pages the day before. Such a guide
+ * (lib/facts-checked.mjs) is right about its hours until the table moves.
+ */
+export function hoursFindings(slug, raw, known = null) {
+  const found = hoursProblems(raw);
+  if (!found.length) return found;
+  if (!known) settled ??= { checked: loadFactsChecked(), moved: (existsSync(CURSOR) ? JSON.parse(readFileSync(CURSOR, 'utf8')) : {}).moved ?? {} };
+  const { checked, moved } = known ?? settled;
+  return factsChecked(checked, slug) && !moved[`${slug}.md`] ? [] : found;
+}
+
 /**
  * Stored busyness hours that fall at-or-after closing (or before opening) for
  * their weekday/weekend group. Kept SEPARATE from hoursProblems on purpose:
@@ -437,11 +460,13 @@ if (process.argv[1]?.endsWith('audit-hours-claims.mjs')) {
   const files = readdirSync(DIR).filter((f) => f.endsWith('.md'));
   const issues = [];
   const bzIssues = [];
+  const overruled = [];
   for (const f of files) {
     const raw = readFileSync(join(DIR, f), 'utf8');
     if (!includeDrafts && /^draft:\s*true\s*$/m.test(raw)) continue;
-    const found = hoursProblems(raw);
+    const found = hoursFindings(f.slice(0, -3), raw);
     if (found.length) issues.push({ f, found });
+    else if (hoursProblems(raw).length) overruled.push(f.slice(0, -3));
     const bz = busynessProblems(raw);
     if (bz.length) bzIssues.push({ f, found: bz });
   }
@@ -457,6 +482,7 @@ if (process.argv[1]?.endsWith('audit-hours-claims.mjs')) {
     console.log(`BUSYNESS-OUTSIDE-HOURS: ${i.f}`);
     if (verbose) i.found.forEach((x) => console.log(`    ${x}`));
   }
+  if (overruled.length) console.log(`(${overruled.length} flagged guide(s) were read by a person against official pages, and that stands: ${overruled.join(', ')})`);
   requireExamined(files.length, '글', 'src/content/posts 가 비어 있나?');
   const total = issues.length + bzIssues.length;
   console.log(total

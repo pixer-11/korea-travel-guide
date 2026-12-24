@@ -40,7 +40,7 @@ import { candidateBudget, DEAD_END_REFUSALS, SHARED_HERO_WANT } from './lib/cand
 import { eventProperName, eventAcronym } from '../src/lib/eventName.mjs';
 import { venuePhotoCandidates, openversePhotos } from './lib/photo-sources.mjs';
 import { verifyHeroImage, auditHeroImage } from './lib/vision-check.mjs';
-import { hoursProblems } from './audit-hours-claims.mjs';
+import { hoursFindings } from './audit-hours-claims.mjs';
 import { isPatrolTarget, isPhotolessLive, NON_PHOTO_HOLD } from './lib/patrol-target.mjs';
 import { twinIndex } from './lib/live-event-twins.mjs';
 import { liveTwinIndex, liveTwinOf, noteLive } from './lib/live-twin.mjs';
@@ -795,7 +795,7 @@ for (const f of files) {
     let out = `---\n${yaml.dump(data, { lineWidth: -1, noRefs: true, sortKeys: false })}---\n${content}`;
     // Drafts that carry no reason (older holds): re-run the hours check and
     // keep the draft when the prose still fights the fact box.
-    const otherHolds = wasDraft && !heldByGate ? hoursProblems(out) : [];
+    const otherHolds = wasDraft && !heldByGate ? hoursFindings(slug, out) : [];
     if (otherHolds.length) {
       data.draft = true;
       out = `---\n${yaml.dump(data, { lineWidth: -1, noRefs: true, sortKeys: false })}---\n${content}`;

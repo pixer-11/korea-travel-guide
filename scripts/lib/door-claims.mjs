@@ -71,9 +71,9 @@ export function daysNamed(sentence) {
 // Words that may stand between a door word and its time without making it the
 // time of something else: "open daily from around 9am", "closes on Fridays at 8pm".
 const MONTH = '(?:jan(?:uary)?|feb(?:ruary)?|march|april|may|june|july|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)';
-// One separator at a time: `[…]+` inside a repeated group has two ways to read
-// every ", " and takes for ever on a long list.
-const LINK = new RegExp(String.raw`^(?:[\s,(:/&*_–—-]|\b(?:at|by|from|between|about|around|sharp|[a-z]{3,}ly|usual|same|simple|regular|every|each|both|all|day|days|week|year(?:-round)?|night|morning|mornings|evening|evenings|on|in|the|a|of|and|or|to|through|until|till|is|are|run|runs|keeps?|going|start|starts|begin|begins|end|ends|finish|finishes|as|early|late|later|earlier|only|just|again|for|lunch|dinner|breakfast|time|times|hours?|doors?|gates?|set|listed|posted|seven|except|apart from|weekdays?|weekends?|summer|winter|spring|autumn|fall|season|months?|noon|midnight|midday|${SHORT}|am|pm|[ap]\.m\.|\d{1,2}(?::\d{2})?(?:am|pm)?)(?![a-z])|${NAME}|\b${MONTH}\b)*$`, 'i');
+// One separator at a time, and no word that is also a word in -ly ("early"):
+// two ways to read a link double the work with every link of a long list.
+const LINK = new RegExp(String.raw`^(?:[\s,(:/&*_–—-]|\b(?:at|by|from|between|about|around|sharp|[a-z]{3,}ly|usual|same|simple|regular|every|each|both|all|day|days|week|year(?:-round)?|night|morning|mornings|evening|evenings|on|in|the|a|of|and|or|to|through|until|till|is|are|run|runs|keeps?|going|start|starts|begin|begins|end|ends|finish|finishes|as|late|later|earlier|only|just|again|for|lunch|dinner|breakfast|time|times|hours?|doors?|gates?|set|listed|posted|seven|except|apart from|weekdays?|weekends?|summer|winter|spring|autumn|fall|season|months?|noon|midnight|midday|${SHORT}|am|pm|[ap]\.m\.|\d{1,2}(?::\d{2})?(?:am|pm)?)(?![a-z])|${NAME}|\b${MONTH}\b)*$`, 'i');
 const DOOR_WORD = /\blast (?:entry|entries|admissions?)\b|\b(?:re-?)?open(?:s|ed|ing)?\b|\bclos(?:es|ed|ing|ure)\b|\bclose\b(?!\s+(?:to|by|at hand)\b)|\bshut(?:s|ting)?\b|\bhours\b/gi;
 // "The busiest weekend hours run from 9am to 3pm" are not the doors'.
 const OTHER_HOURS = /\b(?:bus(?:y|ier|iest)|calm(?:er|est)?|quiet(?:er|est)?|peak|off-peak|rush|hot(?:ter|test)?|warm(?:er|est)?|cool(?:er|est)?|best|good|golden|evening|morning|afternoon|midday|lunch|dinner|brunch|daylight|daytime|night|early|late|later|last|first|final|few|two|three|four|several|crowd(?:ed|s)?|prime|popular|comfortable|heaviest|after-work|avoid|\d+)(?:\s+[\w-]+){0,2}\s*$/i;
@@ -131,8 +131,9 @@ export function doorTimes(sentence) {
     const word = words.filter((x) => x.end <= t.index).at(-1);
     const same = prev && word && prev.word === word;
     const add = (role, x, days = [], till = null) => { out.push({ role, text: x.text, index: x.index, mins: x.mins, days, ...(till && { till }) }); prev = { ...(prev?.word === word ? prev : {}), word, end: stop, [role]: x.mins[0] }; };
-    const noun = pair ? null : /^\s*(opening|close|closing|closure|last (?:entry|admission))\b(?!\s*(?:window|hours|period))/i.exec(s.slice(end))?.[1].toLowerCase();
-    if (noun) { add(noun === 'opening' ? 'opens' : /^last/.test(noun) ? 'last' : 'closes', t); continue; }
+    const said = pair ? null : /^\s*(opening|close|closing|closure|last (?:entry|admission))\b(?!\s*(?:window|hours|period))/i.exec(s.slice(end)), noun = said?.[1].toLowerCase();
+    // "The 10am opening on Thursday": the day stands behind the noun, or before it all.
+    if (noun) { add(noun === 'opening' ? 'opens' : /^last/.test(noun) ? 'last' : 'closes', t, daysBeside(s, t.index, end + said[0].length)); continue; }
     if (!word) continue;
     const link = s.slice(word.end, t.index), before = s.slice(0, word.at);
     if (!LINK.test(link) || /\b24[\s-]?hours?\b/i.test(link) || /^\s*hour\b/i.test(s.slice(stop))) continue;

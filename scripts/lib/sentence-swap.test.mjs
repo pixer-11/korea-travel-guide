@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { applySentences, readAnswers, refuseReplacement, sentenceList, sentencesOf, SENTENCES_TOOL } from './sentence-swap.mjs';
+import { applySentences, lostFact, readAnswers, refuseReplacement, sentenceList, sentencesOf, SENTENCES_TOOL } from './sentence-swap.mjs';
 
 const guide = () => ({
   title: 'Old Palace', description: 'Gates close at 6pm. Go early.', quickAnswer: 'The palace opens at 9am. It has a moat.',
@@ -194,4 +194,14 @@ test('nine in the evening is not known from nine in the morning, nor a price in 
   for (const s of ['It closes at 5pm, with entry at ten pounds.', 'It closes at 5pm; bring twenty-five Egyptian pounds.', 'Bring a few euros.']) assert.match(refuseReplacement(item, s) ?? '', /money|not speak of/, s);
   const market = { sentence: 'Buy a pound of mangoes.', paragraph: 'Buy a pound of mangoes at 9am.', field: 'body' };
   assert.equal(refuseReplacement(market, 'At 9am, buy a pound of mangoes.'), null);
+});
+
+test('a fact is kept as a whole word, not as part of another', () => {
+  assert.equal(lostFact('Take bus 7 from platform 17.', 'Leave from platform 17.'), '7');
+  assert.equal(lostFact('Take bus 7 from platform 17.', 'Bus 7 leaves from platform 17.'), null);
+  assert.equal(lostFact('It opens at 9:00am.', 'Be there at 9.'), null, 'nine is nine');
+  // A name that opens the sentence is known by its capital elsewhere in the guide.
+  const guide = 'The train from Kyoto takes an hour.';
+  assert.equal(lostFact('Kyoto is a short ride away.', 'It is a short ride away.', guide), 'Kyoto');
+  assert.equal(lostFact('Weekdays are calm.', 'It is calm on any day.', guide), null);
 });

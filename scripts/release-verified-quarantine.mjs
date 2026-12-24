@@ -24,7 +24,7 @@
 //  Two independent gates must both pass, matching the patrol's own rule:
 //    1. vision approves the CURRENT hero (existing:true — the bar for a photo
 //       already on the page, not for choosing a new one);
-//    2. hoursProblems() is clean — a photo fix lifts only the photo hold, and
+//    2. hoursFindings() is clean — a photo fix lifts only the photo hold, and
 //       republishing a post whose prose contradicts its own opening hours is
 //       the mistake of 2026-07-31.
 //  heldReason posts are skipped outright: those are hours/content quarantines
@@ -41,7 +41,7 @@ import matter from 'gray-matter';
 import yaml from 'js-yaml';
 import { verifyHeroImage, auditHeroImage } from './lib/vision-check.mjs';
 import { judgeCandidate, loadWorld } from './lib/commons-identity.mjs';
-import { hoursProblems } from './audit-hours-claims.mjs';
+import { hoursFindings } from './audit-hours-claims.mjs';
 import { wrongVenueCredit } from './lib/photo-credit-identity.mjs';
 import { writeAuditStoreSync } from './lib/visual-audit-store.mjs';
 
@@ -164,7 +164,7 @@ for (const f of readdirSync(POSTS).filter((x) => x.endsWith('.md'))) {
   const next = { ...data };
   delete next.draft;
   const out = `---\n${yaml.dump(next, { lineWidth: -1, noRefs: true, sortKeys: false })}---\n${content}`;
-  const holds = hoursProblems(out);
+  const holds = hoursFindings(slug, out);
   if (holds.length) {
     kept.push({ slug, why: `photo OK but hours hold remains: ${holds[0]}` });
     continue;

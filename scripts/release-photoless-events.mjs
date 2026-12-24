@@ -29,7 +29,7 @@ import matter from 'gray-matter';
 import { isEventPast } from '../src/lib/eventStatus.ts';
 import { twinIndex } from './lib/live-event-twins.mjs';
 import { NON_PHOTO_HOLD } from './lib/patrol-target.mjs';
-import { hoursProblems } from './audit-hours-claims.mjs';
+import { hoursFindings } from './audit-hours-claims.mjs';
 
 const POSTS = 'src/content/posts';
 const DRY = process.env.DRY === '1';
@@ -90,7 +90,7 @@ for (const f of files) {
   if (d.heroImage?.url) {
     // Only when the hold really is about the photo. Anything the hours check
     // still objects to keeps its quarantine, hero and all.
-    if (hoursProblems(raw).length) { skipped.hasHero++; continue; }
+    if (hoursFindings(f.replace(/\.md$/, ''), raw).length) { skipped.hasHero++; continue; }
     strippedHero = String(d.heroImage.url);
   }
   // No point publishing an event that already finished — it would go straight

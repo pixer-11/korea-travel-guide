@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { crowdLine, hoursItems, hoursPrompt, isHoursSentence, refuseHoursText, repairHoursText, staleHints } from './hours-sentences.mjs';
+import { changedItems, crowdLine, hoursItems, hoursPrompt, isHoursSentence, readingPrompt, refuseHoursText, repairHoursText, setApart, staleHints } from './hours-sentences.mjs';
 import { hoursProblems } from '../audit-hours-claims.mjs';
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
@@ -251,7 +251,7 @@ test('what is left over goes back once, with the reason, and never a third time'
 });
 
 test('an answer that makes it worse is thrown away; silence means the text is right', async () => {
-  const worse = await repairHoursText(guide(), { problems: [], hints: ['h'], facts: '6', problemsOf: sixes, ask: async () => [{ n: 2, text: 'Come at 6pm, when the gates open.' }] });
+  const worse = await repairHoursText(guide(), { problems: [], hints: ['h'], was: summer, facts: '6', problemsOf: sixes, ask: async () => [{ n: 2, text: 'Come at 6pm, when the gates open.' }] });
   assert.deepEqual(worse.guide, guide());
   assert.match(worse.notUsed[0].why, /does not agree with the hours: says 6pm/);
   let calls = 0;
@@ -287,7 +287,7 @@ test('refused once and then left out is still a wish; given back unchanged it is
   const run = async (second) => {
     let n = 0;
     return repairHoursText({ description: 'x', quickAnswer: 'A palace.', body: 'Bring water. It closes at 5pm.', faq: [] }, {
-      problems: [], hints: ['h'], now: week('9:00 AM – 6:00 PM'), facts: '9 6', problemsOf: () => [],
+      problems: [], hints: ['h'], was: week('9:00 AM – 5:00 PM'), now: week('9:00 AM – 6:00 PM'), facts: '9 6', problemsOf: () => [],
       ask: async (items) => (n++ ? second(items) : [{ n: 1, text: 'It closes at 7pm.' }]),
     });
   };
@@ -299,7 +299,8 @@ test('refused once and then left out is still a wish; given back unchanged it is
 
 test('a question goes with its answer only when the office\'s hours went', async () => {
   const g = { description: '', quickAnswer: '', body: 'x', faq: [{ q: 'Open?', a: 'Closed at weekends.' }, { q: 'b', a: 'b' }, { q: 'c', a: 'c' }, { q: 'd', a: 'd' }] };
-  const run = (office) => repairHoursText(g, { problems: [], hints: ['h'], problemsOf: () => [], office, ask: async () => [{ n: 1, text: '' }] });
+  const desk = DAYS.map((d, i) => `${d}: ${i < 5 ? '9:00 AM – 5:00 PM' : 'Closed'}`);
+  const run = (office) => repairHoursText(g, { problems: [], hints: ['h'], problemsOf: () => [], office, was: desk, now: office ? [] : week('9:00 AM – 5:00 PM'), ask: async () => [{ n: 1, text: '' }] });
   const gone = (await run(true)).guide;
   assert.deepEqual(gone.faq, g.faq.slice(1), 'and the marks the questions carry on the way are gone too');
   const kept = await run(false);
@@ -361,4 +362,211 @@ test('noon is a clock time and is measured like one', () => {
   assert.match(refuseHoursText('It closes at 5pm and is quietest from noon to 1pm.', item, { now: winter, busyness: b }) ?? '', /noon to 1pm/);
   const midday = { sentence: 'It is busiest at midday and closes at 6pm.', paragraph: 'It is busiest at midday and closes at 6pm.' };
   assert.equal(refuseHoursText('It is busiest at noon and closes at 5pm.', midday, { now: winter }), null);
+});
+
+// The first live run, 2026-12-24.
+test('days that no longer differ are not told apart', () => {
+  const was = DAYS.map((d, i) => `${d}: ${i < 3 ? '9:00 AM – 6:00 PM' : '10:00 AM – 4:00 PM'}`), now = week('10:00 AM – 4:00 PM');
+  assert.deepEqual(setApart('On Monday to Wednesday the castle opens at 10am.', { now, old: [was] })?.others, DAYS.slice(3));
+  assert.deepEqual(setApart('On Thursday and Friday it also opens at 10am.', { now, old: [was] })?.days, ['Thursday', 'Friday']);
+  for (const s of ['Monday to Sunday, 10am to 4pm.', 'It opens at 10am.', 'Weekdays between 10am and 11am are quietest.', 'On Mondays the café closes for lunch.']) assert.equal(setApart(s, { now, old: [was] }), null, s);
+  // Still two kinds of days, or never two: the sentence keeps its days.
+  assert.equal(setApart('On Monday to Wednesday it opens at 9am.', { now: was, old: [now] }), null);
+  assert.equal(setApart('On weekdays it opens at 10am.', { now, old: [week('9:00 AM – 6:00 PM')] }), null);
+  // One end can differ while the other does not.
+  const friday = now.map((l) => (l.startsWith('Friday') ? 'Friday: 10:00 AM – 8:00 PM' : l)), long = was.map((l) => (l.startsWith('Friday') ? 'Friday: 9:00 AM – 8:00 PM' : l));
+  assert.equal(setApart('On Fridays it closes at 8pm.', { now: friday, old: [long] }), null);
+  assert.ok(setApart('On Fridays it opens at 10am.', { now: friday, old: [long] }));
+  // A day off that is gone: "Tuesday to Sunday" leaves out a Monday that is open.
+  assert.deepEqual(setApart('Open Tuesday to Sunday, 10am to 4pm.', { now, old: [now.map((l) => (l.startsWith('Monday') ? 'Monday: Closed' : l))] })?.others, ['Monday']);
+
+  const item = { sentence: 'On Monday to Wednesday the castle opens at 9am, so you get that whole window.', paragraph: 'x' };
+  assert.match(refuseHoursText('On Monday to Wednesday the castle opens at 10am, so you get that whole window.', item, { now, was }) ?? '', /hours of their own, and Thursday, Friday, Saturday, Sunday have the same ones now/);
+  assert.equal(refuseHoursText('The castle opens at 10am every day.', item, { now, was }), null);
+  assert.match(hint('On Thursday and Friday it opens at 10am.', was, now), /tells Thursday, Friday from the rest, and Monday, Tuesday, Wednesday have the same hours now/, 'the weekend had them before, too');
+  assert.match(hint('Choose Monday to Wednesday if you can.', was, now), /singles out Monday, Tuesday, Wednesday, and Thursday, Friday, Saturday, Sunday have the same hours now/);
+  assert.equal(hint('Choose Monday to Wednesday to miss the crowds.', was, now), '', 'crowds are measured, not opening hours');
+  assert.equal(hint('Choose Monday to Wednesday if you can.', was, was), '');
+  assert.equal(hint('Choose a Tuesday if you can.', was, now), '', 'not the days the old table told apart');
+  assert.match(hint('Late in the week, the 4pm close leaves little time.', was, now), /tells late in the week from the rest, and the other open days have the same hours now/);
+  assert.equal(hint('Late in the week, the 4pm close leaves little time.', was, was), '');
+  assert.equal(hint('It is open 10am to 4pm, with no midweek closure.', now, week('10:00 AM – 4:00 PM')), '', 'the days never differed');
+  // Such a sentence names no time and no door, and travels all the same.
+  const g = { description: '', quickAnswer: '', body: 'Choose Monday to Wednesday if you can.', faq: [] };
+  assert.equal(hoursItems(g).length, 0);
+  assert.equal(hoursItems(g, { was, now }).length, 1);
+  assert.equal(hoursItems({ ...g, body: 'Choose Mon-Wed if you can.' }, { was, now }).length, 1);
+  assert.match(hint('The 10am opening on Thursday leaves time for breakfast.', was, now), /tells Thursday from the rest/);
+});
+
+test('days picked for their hours, and days that only happen to be the same ones', () => {
+  const was = DAYS.map((d, i) => `${d}: ${i < 3 ? '9:00 AM – 6:00 PM' : '10:00 AM – 4:00 PM'}`), now = week('10:00 AM – 4:00 PM');
+  for (const s of ['The museum next door has free exhibits on Monday to Wednesday.', 'Street musicians play from Monday to Wednesday.']) assert.equal(hint(s, was, now), '', s);
+  for (const s of ['Monday to Wednesday are the long days.', '**Monday to Wednesday:** 10am to 4pm', 'Pick Monday to Wednesday.']) assert.match(hint(s, was, now), /singles out Monday, Tuesday, Wednesday/, s);
+  // The picked days must still go together, and be open.
+  const shut = now.map((l) => (l.startsWith('Tuesday') ? 'Tuesday: Closed' : l)), odd = now.map((l) => (l.startsWith('Tuesday') ? 'Tuesday: 9:00 AM – 6:00 PM' : l));
+  assert.match(hint('Choose Monday to Wednesday if you can.', was, shut), /the doors stay shut on Tuesday now/);
+  assert.match(hint('Choose Monday to Wednesday if you can.', was, odd), /their hours are no longer the same/);
+  // Several days in one sentence: clause by clause.
+  const sunday = DAYS.map((d) => `${d}: ${d === 'Monday' ? 'Closed' : d === 'Sunday' ? '10:00 AM – 3:00 PM' : '10:00 AM – 4:00 PM'}`), same = sunday.map((l) => l.replace('3:00', '4:00'));
+  assert.match(hint('It is closed on Mondays, and Sunday hours are shorter than on other days.', sunday, same), /singles out Sunday/);
+  assert.equal(hint('It is closed on Mondays, and Sunday hours are shorter than on other days.', sunday, sunday), '');
+  assert.equal(hint('For the calmest visit, choose Monday to Wednesday.', was, now), '', 'picked for the crowds');
+  // A day that is shut by now may be called shut.
+  assert.equal(refuseHoursText('Closed on Sundays, so check the hours for Saturday.', { sentence: 'Sunday hours are shorter.', paragraph: 'x' }, { now: same.map((l) => (l.startsWith('Sunday') ? 'Sunday: Closed' : l)), was: sunday }), null);
+  // Neither a day nor a time in it, and wrong all the same.
+  for (const s of ['The hours change halfway through the week, and that shapes your whole visit:', 'Hours vary by day, so check before you plan around them.', 'The tower keeps different hours depending on the day:', 'It opens at 10am every day, but closing times change through the week:']) {
+    assert.match(hint(s, was, now), /tells the days from the rest, and all of them have the same hours now/, s);
+    assert.equal(hoursItems({ description: '', quickAnswer: '', faq: [], body: s }, { was, now }).length, 1, s);
+    assert.equal(hint(s, was, was), '', s);
+    assert.equal(hint(s, now, week('10:00 AM – 5:00 PM')), '', s);
+  }
+  for (const s of ['Hours can change around holidays, so check on the day.', 'Opening hours change with the season, not by day.', 'The weather can change through the day.']) assert.equal(hint(s, was, now), '', s);
+  // A replacement may not do it either.
+  const item = { sentence: 'Choose Monday to Wednesday for the longer hours.', paragraph: 'x' };
+  assert.match(refuseHoursText('Choose Monday to Wednesday if you can.', item, { now, was }) ?? '', /singles out/);
+  assert.equal(refuseHoursText('Any day gives you the same hours.', item, { now, was }), null);
+});
+
+test('a time to come that is now closing time is a lead', () => {
+  const short = week('10:00 AM – 4:00 PM');
+  assert.match(hint('Arrive by 4pm and you have two hours.', summer, short), /says 4pm: the doors now shut at or before that/);
+  assert.match(hint('Get there around 3:30pm.', summer, short), /says 3:30pm: the doors now shut within the hour/);
+  assert.equal(hint('Arrive by 2pm and you have two hours.', summer, short), '');
+  assert.equal(hint('It is quietest from 3pm to 4pm.', summer, short), '', 'the last hour is an hour');
+  assert.match(hint('It is quietest from 3pm to 5pm.', summer, short), /says 5pm: the doors now shut at or before that/);
+  assert.equal(hint('It closes at 4pm.', week('10:00 AM – 5:00 PM'), short), '', 'that is when it closes');
+  assert.equal(hint('The last bus leaves at 8pm.', summer, short), '', 'the doors were shut by then before, too');
+  // In the last hour before, and shut by now.
+  assert.match(hint('Arrive by 4pm.', week('9:00 AM – 4:30 PM'), short), /shut at or before that/);
+  assert.equal(hint('Arrive by 4pm.', short, short), '');
+  // The doors shut for lunch as well as for the night.
+  const lunch = week('9:00 AM – 12:00 PM, 2:00 – 6:00 PM');
+  assert.match(hint('Arrive by noon.', week('9:00 AM – 6:00 PM'), lunch), /says noon: the doors now shut at or before that/);
+  assert.equal(hint('Arrive by 10am.', week('9:00 AM – 6:00 PM'), lunch), '');
+  // Midnight is the end of an evening and not the start of a day.
+  assert.match(hint('Arrive by midnight.', week('6:00 PM – 2:00 AM'), week('6:00 PM – 12:00 AM')), /says midnight/);
+  // Two times are no stretch; "between" them they are.
+  assert.match(hint('The best times to arrive are 11am and 4pm.', summer, short), /says 4pm/);
+  assert.equal(hint('It is quietest between 3pm and 4pm.', summer, short), '');
+  // A place that closed at 6 and opens at 6 by now.
+  assert.match(hint('It closes at 6pm.', week('9:00 AM – 6:00 PM'), week('6:00 PM – 11:00 PM')), /was an opening or closing time of the old table/);
+  // And no replacement sends anybody to a door that is shut.
+  const item = { sentence: 'Arrive by 5pm.', paragraph: 'Arrive by 5pm.' };
+  assert.match(refuseHoursText('Arrive by 4pm.', item, { now: short, was: summer }) ?? '', /the doors are shut at 4pm/);
+  assert.match(refuseHoursText('Come between 2pm and 5pm.', { sentence: 'Come late.', paragraph: 'x' }, { now: short, was: summer }) ?? '', /the doors are shut at 5pm/);
+  assert.equal(refuseHoursText('Arrive by 2pm.', item, { now: short, was: summer }), null);
+  for (const s of ['Arrive well before 4pm.', 'Come between 2pm and 4pm.', 'On weekends, aim for 2pm\u20134pm.', 'Do not turn up at 4pm.', 'Arrive at 4pm and the stalls are packing up.', 'Picnics, paths and the 4pm gates.', 'The stalls pack up at 4pm.']) assert.equal(refuseHoursText(s, item, { now: short, was: summer }), null, s);
+  assert.equal(refuseHoursText('It is quietest from 2pm to 4pm.', { sentence: 'It is quietest from 2pm to 5pm.', paragraph: 'It is quietest from 2pm to 5pm.' }, { now: short, was: summer }), null, 'the end of a stretch');
+});
+
+test('a finding is held against the sentences that share it, and against no other', async () => {
+  const now = summer.map((l) => (l.startsWith('Monday') ? 'Monday: Closed' : l));
+  const flag = (g) => (/Monday visitors/.test([g.quickAnswer, g.body].join(' ')) ? ['prose suggests visiting on Monday, fact box says closed'] : []);
+  const g = { description: '', quickAnswer: '', faq: [], body: 'Monday visitors should book ahead. The bus leaves at 11am.' };
+  let sent;
+  const r = await repairHoursText(g, { problems: flag(g), now, was: summer, facts: '', problemsOf: flag, ask: async (items) => { sent = items.map((x) => x.sentence); return items.map((x, i) => ({ n: i + 1, text: '' })); } });
+  assert.deepEqual(sent, ['Monday visitors should book ahead.', 'The bus leaves at 11am.'], 'the sentence it is about travels, though it names no hours');
+  assert.equal(r.guide.body, 'The bus leaves at 11am.');
+  // Between two sentences: those that name the day, never the bus.
+  const both = (x) => (/Every day/.test(x.body) && /Mondays/.test(x.body) ? ['prose says closed Monday, fact box lists it as open'] : []);
+  const two = { ...g, body: 'Every day has its market. Mondays the stalls stay closed. The bus leaves at 11am.' };
+  const s = await repairHoursText(two, { problems: both(two), now: summer, was: now, facts: '', problemsOf: both, ask: async (items) => items.map((x, i) => ({ n: i + 1, text: '' })) });
+  assert.equal(s.guide.body, 'Every day has its market. The bus leaves at 11am.');
+});
+
+test('what the caller lets pass is no ground for a new sentence', async () => {
+  // The last bus at 8pm was flagged before the move as well.
+  const flags = (g) => (/8pm/.test(g.body) ? ['prose says 8pm, outside every day\'s hours'] : []);
+  const g = { description: '', quickAnswer: '', faq: [], body: 'It opens at 9am. The last bus leaves at 8pm.' };
+  const r = await repairHoursText(g, { problems: [], hints: ['h'], was: summer, now: week('10:00 AM – 4:00 PM'), facts: '10 4 8', problemsOf: () => [], flagsOf: flags, ask: async () => [{ n: 1, text: 'Come before the 8pm bus.' }] });
+  assert.equal(r.guide.body, 'The last bus leaves at 8pm.', 'refused twice, and the stale opening time goes');
+});
+
+test('days told apart are asked about twice, and named when they stay', async () => {
+  const was = DAYS.map((d, i) => `${d}: ${i < 3 ? '9:00 AM – 6:00 PM' : '10:00 AM – 4:00 PM'}`), now = week('10:00 AM – 4:00 PM');
+  const g = { description: '', quickAnswer: '', faq: [], body: 'On Thursday and Friday it opens at 10am. Go early.' };
+  const run = async (second) => {
+    let n = 0;
+    const r = await repairHoursText(g, { problems: [], hints: ['h'], was, now, facts: '10', problemsOf: () => [], ask: async (items, findings) => { n++; return n > 1 ? (assert.match(findings[0], /still tells days apart/), second) : []; } });
+    return { ...r, asked: n };
+  };
+  const left = await run([]);
+  assert.deepEqual([left.asked, left.guide.body, left.apart], [2, g.body, ['On Thursday and Friday it opens at 10am.']]);
+  const done = await run([{ n: 1, text: 'It opens at 10am every day.' }]);
+  assert.deepEqual([done.asked, done.guide.body, done.apart], [2, 'It opens at 10am every day. Go early.', []]);
+});
+
+test('read in one paragraph, changed in one paragraph', async () => {
+  const g = { description: '', quickAnswer: '', faq: [], body: 'It opens at 9am. Take the stairs.\n\nAt the station, turn left. Take the stairs.' };
+  const r = await repairHoursText(g, { problems: [], hints: ['h'], was: summer, now: week('10:00 AM – 6:00 PM'), facts: '10', problemsOf: () => [],
+    ask: async () => [{ n: 1, text: 'It opens at 10am.' }], read: async (items) => items.map((x, i) => ({ n: i + 1, text: x.sentence === 'Take the stairs.' ? 'Take the stairs at opening.' : x.sentence })) });
+  assert.equal(r.guide.body, 'It opens at 10am. Take the stairs.\n\nAt the station, turn left. Take the stairs.');
+});
+
+test('a sentence nothing was said against keeps its words', async () => {
+  const g = { description: '', quickAnswer: '', faq: [], body: 'The castle opens at 9am. Bus 73 runs until 11pm and starts at 11am.' };
+  const run = (second) => repairHoursText(g, {
+    problems: [], hints: ['h'], was: summer, now: week('10:00 AM – 6:00 PM'), facts: '10', problemsOf: () => [],
+    ask: async () => [{ n: 1, text: 'The castle opens at 10am.' }, { n: 2, text: second }],
+  });
+  for (const second of ['', 'Bus 73 runs until 11pm.']) {
+    const r = await run(second);
+    assert.equal(r.guide.body, 'The castle opens at 10am. Bus 73 runs until 11pm and starts at 11am.');
+    assert.deepEqual([r.rewrote, r.cut, r.notUsed], [1, 0, []]);
+  }
+});
+
+test('days still told apart after the first answers go back once', async () => {
+  const was = DAYS.map((d, i) => `${d}: ${i < 3 ? '9:00 AM – 6:00 PM' : '10:00 AM – 4:00 PM'}`), now = week('10:00 AM – 4:00 PM');
+  const g = { description: '', quickAnswer: '', faq: [], body: 'Go early. On Monday to Wednesday it opens at 9am. On Thursday and Friday it opens at 10am.' };
+  const asked = [];
+  const r = await repairHoursText(g, {
+    problems: [], hints: ['h'], was, now, facts: '10', problemsOf: () => [],
+    ask: async (items, findings) => { asked.push(findings); return asked.length === 1 ? [{ n: 1, text: 'It opens at 10am every day.' }] : [{ n: 2, text: '' }]; },
+  });
+  assert.equal(asked.length, 2);
+  assert.match(asked[1][0], /"On Thursday and Friday it opens at 10am\." still tells days apart/);
+  assert.equal(r.guide.body, 'Go early. It opens at 10am every day.');
+});
+
+test('"right at opening" needs a verb', () => {
+  const now = week('10:00 AM – 4:00 PM'), item = { sentence: 'On weekends, the quiet window is just 9am to 10am.', paragraph: 'On weekends, the quiet window is just 9am to 10am.' };
+  assert.match(refuseHoursText('On weekends, the quiet window is just right at opening.', item, { now, was: summer }) ?? '', /nobody says "just right at opening"/);
+  assert.equal(refuseHoursText('On weekends, come right at opening for a quiet hour.', item, { now, was: summer }), null);
+});
+
+test('what was put together piece by piece is read once as a whole', async () => {
+  const g = { description: '', quickAnswer: '', faq: [{ q: 'Is it big?', a: 'Yes.' }], body: 'The calm hours are 9am to 11am. You get them in full, because it opens at 9am.\n\nThe tower is tall.' };
+  const run = (answers, read) => repairHoursText(g, { problems: [], hints: ['h'], was: summer, now: week('10:00 AM – 6:00 PM'), facts: '10', problemsOf: () => [], ask: async () => answers, read });
+  const seen = [];
+  const r = await run([{ n: 1, text: '' }, { n: 2, text: 'You get them in full, because it opens at 10am.' }], async (items) => { seen.push(items.map((x) => x.sentence)); return [{ n: 1, text: 'Come at 10am, when it opens.' }]; });
+  assert.deepEqual(seen, [['You get them in full, because it opens at 10am.']], 'the paragraph that changed, and no other');
+  assert.equal(r.guide.body, 'Come at 10am, when it opens.\n\nThe tower is tall.');
+  assert.deepEqual([r.rewrote, r.cut], [2, 1]);
+  // The same rules hold for it: no time of the old table, no new number.
+  for (const text of ['It opens at 9am.', 'Come at 10am, all 40 of you.']) {
+    const kept = await run([{ n: 2, text: 'You get them in full, because it opens at 10am.' }], async (items) => [{ n: items.length, text }]);
+    assert.match(kept.guide.body, /because it opens at 10am\./);
+    assert.deepEqual(kept.notUsed, [], 'a reading refused is no failure of the repair');
+  }
+  // A neighbour that was never wrong may be joined up again, and says all it said.
+  const bus = { ...g, body: 'It opens at 9am. After that, bus 73 leaves from Main Street at 10am.' };
+  const joined = async (text) => (await repairHoursText(bus, { problems: [], hints: ['h'], was: summer, now: week('10:00 AM – 6:00 PM'), facts: '10', problemsOf: () => [], ask: async () => [{ n: 1, text: '' }], read: async () => [{ n: 1, text }] })).guide.body;
+  assert.equal(await joined('Bus 73 leaves from Main Street at 10am.'), 'Bus 73 leaves from Main Street at 10am.');
+  for (const text of ['', 'A bus leaves from Main Street at 10am.', 'Bus 73 leaves at 10am.']) assert.equal(await joined(text), 'After that, bus 73 leaves from Main Street at 10am.');
+  // Nothing changed, nothing to read; and no answer is a good answer.
+  await run([], async () => { throw new Error('no need to read'); });
+  const fine = await run([{ n: 2, text: 'You get them in full, because it opens at 10am.' }], async () => undefined);
+  assert.match(fine.guide.body, /because it opens at 10am\./);
+});
+
+test('the reading is shown the new hours and never the old ones', () => {
+  const before = { description: 'It closes at 6pm. What visitors say, hours, and tips.', quickAnswer: 'A palace.', faq: [{ q: 'When?', a: 'At 6pm.' }], body: 'It closes at 6pm. The moat is free.\n\nTrains run.' };
+  const items = changedItems(before, { ...before, description: 'It closes at 5pm. What visitors say, hours, and tips.', faq: [{ q: 'When?', a: 'At 5pm.' }], body: 'It closes at 5pm. The moat is free.\n\nTrains run.' });
+  assert.deepEqual(items.map((x) => x.sentence), ['It closes at 5pm.', 'The moat is free.', 'At 5pm.']);
+  const p = readingPrompt(items, { name: 'Old Palace', where: 'Seoul, South Korea', now: winter, crowds: 'quietest weekdays 9am-10am', style: 'STYLE LINE' });
+  for (const s of ['Old Palace, Seoul, South Korea', 'Monday: 9:00 AM – 5:00 PM', 'quietest weekdays 9am-10am', 'STYLE LINE', '3. SENTENCE: At 5pm.']) assert.ok(p.includes(s), s);
+  assert.doesNotMatch(p, /6pm|6:00/);
+  assert.match(readingPrompt(items, { name: 'Old Palace', office: true }), /is not known: say nothing about it/);
 });

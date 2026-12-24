@@ -132,6 +132,17 @@ function names(text) {
   return [...String(text).matchAll(/(?<![.!?:]["'”’)*_]*\s+["'“‘(*_]*)(?<=[\p{L}\p{N},;)’'"”%–—-]\s+["'“‘(*_]*)\p{Lu}[\p{L}\p{M}]+/gu)].map((m) => m[0]);
 }
 
+/**
+ * A number or a name the sentence has and its replacement has not, or null. Whole
+ * words: bus 7 is not kept by "platform 17". `guide`: the text around it, where a
+ * name that opens this sentence shows its capital in the middle of another.
+ */
+export function lostFact(sentence, text, guide = '') {
+  const first = /^["'“‘(*_]*(\p{Lu}[\p{L}\p{M}]+)/u.exec(sentence)?.[1], known = names(guide);
+  const has = new Set([...numbers(text), ...(String(text).toLowerCase().match(/[\p{L}\p{M}]+/gu) ?? [])]);
+  return [...numbers(sentence), ...names(sentence), ...(first && known.includes(first) ? [first] : [])].find((w) => !has.has(w.toLowerCase())) ?? null;
+}
+
 /** A phrase of the banned list that the sentence did not have before. */
 function newTell(text, sentence) {
   let rest = text;
@@ -173,7 +184,7 @@ export function refuseReplacement(item, text, { facts = '' } = {}) {
 }
 
 /** Where a sentence stands in a text, as a sentence of its own; the last place first. */
-function placesOf(text, sentence) {
+export function placesOf(text, sentence) {
   const out = [];
   let at = 0;
   for (const line of text.split('\n')) {

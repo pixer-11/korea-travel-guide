@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import matter from 'gray-matter';
-import { noteMoved, oldTables, readableWeek, recheckHours, sameHours } from './hours-recheck.mjs';
+import { hoursArrived, noteArrived, noteMoved, oldTables, readableWeek, recheckHours, sameHours } from './hours-recheck.mjs';
 import { busynessProblems } from '../audit-hours-claims.mjs';
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
@@ -135,4 +135,16 @@ test('the tables a text may still quote are all remembered, the first one first'
   assert.deepEqual(oldTables(moved['x.md'])[0], a);
   assert.deepEqual(oldTables(undefined), []);
   assert.deepEqual(oldTables({ was: [] }), []);
+});
+
+test('a guide that gets its first hours is on the list without a table', () => {
+  const moved = {};
+  noteArrived(moved, 'new.md', '2026-12-25');
+  assert.equal(hoursArrived(moved['new.md']), true);
+  assert.deepEqual(oldTables(moved['new.md']), []);
+  // One that already has an old table keeps it, and a guide not on the list is neither.
+  noteMoved(moved, 'old.md', week('9:00 AM – 5:00 PM'), '2026-08-01');
+  noteArrived(moved, 'old.md', '2026-12-25');
+  assert.equal(hoursArrived(moved['old.md']), false);
+  assert.equal(hoursArrived(undefined), false);
 });

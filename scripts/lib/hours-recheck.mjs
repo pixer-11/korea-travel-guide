@@ -50,6 +50,15 @@ export function noteMoved(moved, file, table, read) {
 /** Every table the text may still quote, the one it was written from first. */
 export const oldTables = (m) => (m?.was?.length ? [m.was, ...(m.also ?? [])] : []);
 
+/**
+ * The same list for a guide that had no hours until now. Its text was written
+ * without any, so there is no table to compare with, and whatever the audit finds
+ * beside the new one came with it (Chola Cafe: "arrive at 11:30am", and then the
+ * hours turned out to begin at ten past twelve).
+ */
+export function noteArrived(moved, file, read) { moved[file] ??= { was: [], read }; }
+export const hoursArrived = (m) => Boolean(m) && !oldTables(m).length;
+
 // js-yaml reads a date as a Date, and two readings of one day are two objects.
 const stamp = (d) => (d === undefined || d === null ? '' : new Date(d).getTime());
 
