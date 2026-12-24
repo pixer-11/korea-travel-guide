@@ -10,7 +10,6 @@ eventEndDate: '2026-12-27'
 eventRecurring: true
 eventVenue: Hong Kong Science Park
 eventFactsAsked: true
-gallery: []
 tags:
   - hong kong
   - event
@@ -35,6 +34,14 @@ eventOrganizer:
 eventOffers:
   url: https://tphm.sportsoho.com/en
 updatedDate: '2026-12-24'
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Hong_Kong_Science_Park_Central_Lake_201108.jpg
+  credit: 'Photo: Wing1990hk / Wikimedia Commons (CC BY 3.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Hong_Kong_Science_Park_Central_Lake_201108.jpg
+  focus:
+    x: 50
+    'y': 50
 ---
 
 ## A race on the edge of Tolo Harbour

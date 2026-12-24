@@ -1755,7 +1755,6 @@
   "canberra-cockington-green-gardens\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Cockington_green_-_St._Andrews_Church%2C_Kiev%2C_Ukraine.jpg/1920px-Cockington_green_-_St._Andrews_Church%2C_Kiev%2C_Ukraine.jpg": 1920,
   "cebu-yap-san-diego-ancestral-house\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Yap-San_Diego_Ancestral_House.jpg/3840px-Yap-San_Diego_Ancestral_House.jpg": 3840,
   "chiayi-chiayi-old-prison\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Old_Chiayi_Prison%2C_front_gate_%28Taiwan%29.jpg/1920px-Old_Chiayi_Prison%2C_front_gate_%28Taiwan%29.jpg": 1920,
-  "byron-bay-cape-byron-lighthouse\u0001https://upload.wikimedia.org/wikipedia/commons/2/2b/Cape_Byron_Lighthouse%2C_Byron_Bay.jpg": 2585,
   "darwin-darwin-military-museum\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Darwin_Military_Museum%2C_September_2025_03.jpg/1920px-Darwin_Military_Museum%2C_September_2025_03.jpg": 1920,
   "darwin-darwin-waterfront-precinct\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Darwin_Waterfront.jpg/1920px-Darwin_Waterfront.jpg": 1920,
   "cairns-cairns-aquarium\u0001https://upload.wikimedia.org/wikipedia/commons/6/69/Entrance_to_the_Cairns_Aquarium%2C_Florence_Street%2C_Cairns_CBD%2C_2018.jpg": 1920,
@@ -2641,7 +2640,6 @@
   "kaikoura-whale-watch-kaikoura\u0001https://upload.wikimedia.org/wikipedia/commons/d/db/Whale_watching_Kaikoura_NZ_%2812008134353%29.jpg": 2400,
   "lake-tekapo-the-church-of-the-good-shepherd\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Church_of_the_Good_Shepherd%2C_Lake_Tekapo%2C_New_Zealand.jpg/3840px-Church_of_the_Good_Shepherd%2C_Lake_Tekapo%2C_New_Zealand.jpg": 3840,
   "matamata-hobbiton-movie-set\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Waterhouse_Lake_Front.jpg/1920px-Waterhouse_Lake_Front.jpg": 1920,
-  "matamata-hobbitontm-movie-set-tours\u0001https://upload.wikimedia.org/wikipedia/commons/2/29/Garden_and_Hobbit_Holes_--Hobbiton_Movie_Set%2C_Matamata%2C_New_Zealand_2016_%2850797357806%29.jpg": 3696,
   "matamata-the-green-dragon-inn\u0001https://upload.wikimedia.org/wikipedia/commons/0/03/Leaving_the_Green_Dragon_Inn%2C_Hobbiton_Movie_Set%2C_Matamata%2C_New_Zealand_2016_%2850796601183%29.jpg": 3696,
   "paihia-paihia-wharf\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Paihia_Wharf%2C_2013_%2801%29.jpg/3840px-Paihia_Wharf%2C_2013_%2801%29.jpg": 3840,
   "paihia-waitangi-treaty-grounds\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Treaty_House_at_Waitangi_Treaty_Grounds.jpg/3840px-Treaty_House_at_Waitangi_Treaty_Grounds.jpg": 3840,
@@ -4503,7 +4501,10 @@
   "mangystau-barashka-dine-drink\u0001https://fastly.4sqi.net/img/general/original/451242466_UVZtU30XK7L-NcXADrvNPK7QV-82JEPYcPqBdKrFG_8.jpg": 1333,
   "shymkent-procoffee\u0001https://fastly.4sqi.net/img/general/original/135082019_OUHaoaS8I1AJTKGOQ1RsseaxsuG3031btck3YAjnbIA.jpg": 1440,
   "shymkent-kok-saray\u0001https://fastly.4sqi.net/img/general/original/13086716_JP5_ZHtbPQmY5qE4vq6ICfThcMYbHIx2NxcS4ZOneX0.jpg": 1440,
-  "pavlodar-historical-and-regional-studies-museum-of-pavlodar-province\u0001https://upload.wikimedia.org/wikipedia/commons/1/19/Harmonium_-_Grigory_Potanin_Historical_and_Regional_Studies_Museum_of_Pavlodar_Province_%282023-01_by_mtsucan_%40_Flickr_52639556352%29.jpg": 3525
+  "pavlodar-historical-and-regional-studies-museum-of-pavlodar-province\u0001https://upload.wikimedia.org/wikipedia/commons/1/19/Harmonium_-_Grigory_Potanin_Historical_and_Regional_Studies_Museum_of_Pavlodar_Province_%282023-01_by_mtsucan_%40_Flickr_52639556352%29.jpg": 3525,
+  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": 3840,
+  "olavarria-festival-de-doma-y-folclore-de-olavarria\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg/3840px-Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg": 3840,
+  "hong-kong-tai-po-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/f/f6/Hong_Kong_Science_Park_Central_Lake_201108.jpg": 2272
  },
  "queue": {
   "abu-dhabi-art-house-cafe": {
@@ -4711,8 +4712,8 @@
   },
   "hiroshima-nagataya": {
    "width": 1024,
-   "attempts": 13,
-   "nextTry": "2026-12-24",
+   "attempts": 14,
+   "nextTry": "2026-12-31",
    "flaggedAt": "2026-09-19",
    "lastResult": "no-wider"
   },
@@ -4746,8 +4747,8 @@
   },
   "kyoto-kurama-fire-festival": {
    "width": 1024,
-   "attempts": 11,
-   "nextTry": "2026-12-24",
+   "attempts": 12,
+   "nextTry": "2026-12-31",
    "flaggedAt": "2026-09-24",
    "lastResult": "no-wider"
   },
@@ -4759,8 +4760,8 @@
   },
   "beijing-beijing-marathon": {
    "width": 1024,
-   "attempts": 10,
-   "nextTry": "2026-12-24",
+   "attempts": 11,
+   "nextTry": "2026-12-31",
    "flaggedAt": "2026-10-01",
    "lastResult": "no-wider"
   },
@@ -5061,5 +5062,5 @@
    "flaggedAt": "2026-12-24"
   }
  },
- "updated": "2026-12-24T08:45:46.294Z"
+ "updated": "2026-12-24T19:38:40.660Z"
 }

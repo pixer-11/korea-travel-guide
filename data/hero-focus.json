@@ -10398,5 +10398,29 @@
    "x": 50,
    "y": 50
   }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Astana_Arena_%28inside_interior%29.JPG/3840px-Astana_Arena_%28inside_interior%29.JPG": {
+  "w": 3840,
+  "h": 2560,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/2018-10-19_Plaza_de_Mayo%2C_Buenos_Aires%2C_Argentina_%28Martin_Rulsch%29_02.jpg/3840px-2018-10-19_Plaza_de_Mayo%2C_Buenos_Aires%2C_Argentina_%28Martin_Rulsch%29_02.jpg": {
+  "w": 3840,
+  "h": 2324,
+  "focus": {
+   "x": 35,
+   "y": 40
+  }
+ },
+ "https://upload.wikimedia.org/wikipedia/commons/0/03/Lake_Wanaka_15.jpg": {
+  "w": 3240,
+  "h": 2160,
+  "focus": {
+   "x": 50,
+   "y": 50
+  }
  }
 }

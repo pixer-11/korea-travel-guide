@@ -14,6 +14,14 @@ eventOrganizer:
   name: Astana City Administration, Department of Culture of the city Astana
   url: https://madeniet-sport-astana.kz
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Astana_Arena_%28inside_interior%29.JPG/3840px-Astana_Arena_%28inside_interior%29.JPG'
+  credit: 'Photo: ChelseaFunNumberOne / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Astana_Arena_(inside_interior).JPG'
+  focus:
+    x: 50
+    y: 50
 tags:
   - astana
   - event

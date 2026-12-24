@@ -13,7 +13,6 @@ eventVenue: Predio Sociedad Rural de Olavarría
 eventOffers:
   url: https://festivalolavarria.com.ar/page/compra
 eventFactsAsked: true
-gallery: []
 tags:
   - olavarría
   - event
@@ -31,6 +30,14 @@ faq:
     a: 'Doma is gaucho bronc riding: riders try to stay on an unbroken horse until the horn sounds. The commentary is in Spanish, but the riding needs no translation, and neither does the folk music at night.'
 aiGenerated: true
 draft: false
+heroImage:
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg/3840px-Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg
+  credit: 'Photo: Maria Jose Malnis / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg
+  focus:
+    x: 50
+    'y': 50
 ---
 
 ## Three nights of hooves and guitars

@@ -13,6 +13,14 @@ eventVenue: Ciudad Cultural Konex
 eventOffers:
   url: https://venti.live/evento/levitation-festarg-2027
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/2018-10-19_Plaza_de_Mayo%2C_Buenos_Aires%2C_Argentina_%28Martin_Rulsch%29_02.jpg/3840px-2018-10-19_Plaza_de_Mayo%2C_Buenos_Aires%2C_Argentina_%28Martin_Rulsch%29_02.jpg'
+  credit: 'Photo: DerHexer / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:2018-10-19_Plaza_de_Mayo,_Buenos_Aires,_Argentina_(Martin_Rulsch)_02.jpg'
+  focus:
+    x: 35
+    y: 40
 tags:
   - buenos aires
   - event

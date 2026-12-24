@@ -5366,8 +5366,8 @@
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_06.jpg": {
   "slug": "belfast-the-dome",
   "verdict": "MATCH",
-  "reason": "patrol replace: Belfast cityscape view from elevated modern venue",
-  "at": "2026-12-22T19:36:19.662Z"
+  "reason": "patrol replace: Belfast cityscape from elevated indoor venue",
+  "at": "2026-12-24T19:36:49.416Z"
  },
  "belfast-the-dome\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg/3840px-The_Dome%2C_Victoria_Square%2C_Belfast_09.jpg": {
   "slug": "belfast-the-dome",
@@ -6877,6 +6877,30 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Performer photo, valid hero for her tour event",
   "at": "2026-12-06T21:02:58.016Z"
+ },
+ "buenos-aires-levitation-festival-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/3/30/Levitation_%2893635549%29.jpeg": {
+  "slug": "buenos-aires-levitation-festival-argentina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Abstract smoke image, unrelated to festival or venue",
+  "at": "2026-12-24T19:37:02.590Z"
+ },
+ "buenos-aires-levitation-festival-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/3/3e/Levitation_%289453217363%29.jpg": {
+  "slug": "buenos-aires-levitation-festival-argentina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Irish dance performance, unrelated to Levitation Festival event",
+  "at": "2026-12-24T19:36:58.467Z"
+ },
+ "buenos-aires-levitation-festival-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/a/ac/Levitation_%2813754166664%29.jpg": {
+  "slug": "buenos-aires-levitation-festival-argentina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Random tourist at fountain, unrelated to festival/venue",
+  "at": "2026-12-24T19:37:01.214Z"
+ },
+ "buenos-aires-levitation-festival-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/c/c0/Levitation_%28album%29.jpg": {
+  "slug": "buenos-aires-levitation-festival-argentina",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Album cover artwork, not event or venue photo",
+  "at": "2026-12-24T19:36:59.774Z"
  },
  "buenos-aires-levitation-festival-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Levitation_Room_at_Urban_Lounge_2026.jpg/3840px-Levitation_Room_at_Urban_Lounge_2026.jpg": {
   "slug": "buenos-aires-levitation-festival-argentina",
@@ -16856,6 +16880,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Roof under construction with scaffolding/netting, not visitor-ready",
   "at": "2026-12-06T21:25:02.956Z"
+ },
+ "hong-kong-tai-po-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/f/f6/Hong_Kong_Science_Park_Central_Lake_201108.jpg": {
+  "slug": "hong-kong-tai-po-half-marathon",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Hong Kong Science Park waterfront area depicted",
+  "at": "2026-12-24T19:37:14.608Z"
  },
  "hong-kong-tai-po-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Tai_Po_New_Town_1.jpg/3840px-Tai_Po_New_Town_1.jpg": {
   "slug": "hong-kong-tai-po-half-marathon",
@@ -27451,6 +27481,18 @@
   "reason": "event publish gate: Performers on stage, appropriate for tour event hero",
   "at": "2026-12-13T20:59:23.369Z"
  },
+ "melbourne-zareh\u0001https://fastly.4sqi.net/img/general/original/2707977_6kBCG1fnfVGWwV0GWV_fvUZFSsSCauvAWndaWenUFnM.jpg": {
+  "slug": "melbourne-zareh",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up plated dish, not the venue itself",
+  "at": "2026-12-24T19:37:18.625Z"
+ },
+ "melbourne-zareh\u0001https://fastly.4sqi.net/img/general/original/2707977_yTeSFbeIkUFyToswIPmm5Pg8m0LTTCdN8bRfgfOMo8A.jpg": {
+  "slug": "melbourne-zareh",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Close-up table food shot, not venue's place or room",
+  "at": "2026-12-24T19:37:17.350Z"
+ },
  "mendoza-camilo-mendoza-concert\u0001https://upload.wikimedia.org/wikipedia/commons/1/18/Camilo_Echeverry_in_2018_3.jpg": {
   "slug": "mendoza-camilo-mendoza-concert",
   "verdict": "MATCH",
@@ -31910,6 +31952,18 @@
   "verdict": "MISMATCH",
   "reason": "hand-reviewed: filename shares only \"doma\" with the event title (audit-event-hero-identity --reject)",
   "at": "2026-12-24T07:44:43.860Z"
+ },
+ "olavarria-festival-de-doma-y-folclore-de-olavarria\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg/3840px-Festival_de_la_Doma_y_el_Folklore_Jesus_Mar%C3%ADa.jpg": {
+  "slug": "olavarria-festival-de-doma-y-folclore-de-olavarria",
+  "verdict": "MATCH",
+  "reason": "patrol replace: Festival de Doma y Folclore event with horses, crowds, stage",
+  "at": "2026-12-24T19:37:29.383Z"
+ },
+ "olavarria-festival-de-doma-y-folclore-de-olavarria\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Molchat_Doma%2C_Progresja_Warsaw_17.11.2024_4.jpg/3840px-Molchat_Doma%2C_Progresja_Warsaw_17.11.2024_4.jpg": {
+  "slug": "olavarria-festival-de-doma-y-folclore-de-olavarria",
+  "verdict": "MISMATCH",
+  "reason": "patrol reject: Generic concert stage, unrelated to doma y folclore festival",
+  "at": "2026-12-24T19:37:26.470Z"
  },
  "ollantaytambo-chocomuseo-ollantaytambo\u0001https://upload.wikimedia.org/wikipedia/commons/4/47/Ollantaytambo_ChocoMuseo.jpg": {
   "slug": "ollantaytambo-chocomuseo-ollantaytambo",

@@ -19,6 +19,14 @@ eventPerformer:
   name: Seal and Bastille
   kind: group
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/0/03/Lake_Wanaka_15.jpg'
+  credit: 'Photo: Krzysztof Golik / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Lake_Wanaka_15.jpg'
+  focus:
+    x: 50
+    y: 50
 gallery: []
 tags:
   - wanaka
