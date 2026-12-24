@@ -1,6 +1,11 @@
 {
   "validate-content": {},
   "audit-translations": {
+    "broken-bold posts/ja/bhubaneswar-ekamra-haat.md": {
+      "since": "2026-12-24",
+      "last": "2026-12-24",
+      "seen": 1
+    },
     "broken-syllable posts/ko/tashkent-new-year-s-tree-lighting-and-independence-square-celebrations.md": {
       "since": "2026-12-24",
       "last": "2026-12-24",
