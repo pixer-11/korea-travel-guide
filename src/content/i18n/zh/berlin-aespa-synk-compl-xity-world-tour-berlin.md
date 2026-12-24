@@ -1,26 +1,26 @@
 ---
 lang: zh
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: '337e2097594a'
+srcHash: '0f2d73f1f3e6'
 title: 'aespa“Synk: Complæxity”世界巡演柏林站：日期、门票与场馆（柏林）'
 description: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区的Uber Arena，门票通过场馆官网的活动页面发售。'
 quickAnswer: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区（Friedrichshain）的Uber Arena，门票通过场馆官网的活动页面发售。场馆紧邻东边画廊（East Side Gallery），从城铁和U1线的华沙大街站（Warschauer Straße）步行过去不远。'
 faq:
   - q: aespa柏林演唱会的时间和地点是？
-    a: '“Synk: Complæxity”巡演柏林站的演出日期为2027年1月26日，地点是柏林弗里德里希斯海因区梅赛德斯广场（Mercedes-Platz）上的Uber Arena。'
+    a: '“Synk: Complæxity”巡演柏林站的演出日期为2027年1月26日，地点是柏林弗里德里希斯海因区优步广场（Uber Platz）上的Uber Arena。'
   - q: 离Uber Arena最近的车站是哪个？
-    a: 最近的是华沙大街站（Warschauer Straße），城铁S3、S5、S7、S9线和地铁U1、U3线都在此停靠，步行约十分钟即可到达。西边的柏林东站（Ostbahnhof）距离也差不多。
+    a: 最近的是华沙大街站（Warschauer Straße），城铁S3、S5、S7、S9线和地铁U1、U3线都在此停靠，从这里步行到场馆约需5分钟，从柏林东站（Ostbahnhof）步行则约需12分钟。
   - q: 门票和座位图在哪里查看？
     a: Uber Arena官网上有场馆的活动日历、座位图和各场演唱会的购票链接，现行票价也一并列出。
   - q: 演出开始前，场馆附近有什么可逛的？
-    a: 柏林墙遗址东边画廊就在场馆旁，沿施普雷河延伸。梅赛德斯广场上有餐厅、电影院和保龄球馆；往北走几步，就是弗里德里希斯海因区的酒吧街。
+    a: 柏林墙遗址东边画廊就在场馆旁，沿施普雷河延伸。优步广场上有餐厅、电影院和保龄球馆，走几步就能到弗里德里希斯海因区的酒吧街。
   - q: 1月下旬柏林天气如何？
     a: 通常很冷，气温常在零度上下。站票区的歌迷往往要在室外排队，一般会穿好几层保暖衣物，进场后再把外套寄存。
 ---
 
 ## 施普雷河畔的一夜
 
-aespa柏林站的演出日期为2027年1月26日，属于“Synk: Complæxity”世界巡演的一站。场馆Uber Arena是柏林最大的室内场馆，位于弗里德里希斯海因区（Friedrichshain）的梅赛德斯广场（Mercedes-Platz），离河边只有几分钟路程。
+aespa柏林站的演出日期为2027年1月26日，属于“Synk: Complæxity”世界巡演的一站。场馆Uber Arena是柏林最大的室内场馆，位于弗里德里希斯海因区（Friedrichshain）的优步广场（Uber Platz），离河边只有几分钟路程。
 
 aespa是SM娱乐旗下的女子组合，成员为柳智敏（Karina）、内永枝利（Giselle）、金冬天（Winter）和宁艺卓（Ningning），2020年凭《Black Mamba》出道。此前两轮巡演同样沿用“Synk”命名，分别是Synk: Hyper Line和Synk: Parallel Line。本轮巡演预计会从组合历来的作品中选曲，《Next Level》《Savage》《Supernova》和《Whiplash》等都有可能入选。
 
@@ -30,15 +30,15 @@ aespa是SM娱乐旗下的女子组合，成员为柳智敏（Karina）、内永�
 
 演唱会通常采用内场站区加三面阶梯看台的布局。比起内场后排，靠近舞台的侧面看台往往视野更清楚。场馆官网上有活动日历、座位图、购票链接和票价。
 
-## 如何前往梅赛德斯广场
+## 如何前往优步广场
 
 乘轨道交通最方便，大多数歌迷也都这么走。
 
-- **华沙大街站（Warschauer Straße）**：城铁S3、S5、S7、S9线以及地铁U1、U3线在此停靠。出站后穿过广场往南，步行约十分钟。
-- **柏林东站（Ostbahnhof）**：城铁和区域列车在此停靠，从梅赛德斯广场步行过去不远。
+- **华沙大街站（Warschauer Straße）**：城铁S3、S5、S7、S9线以及地铁U1、U3线在此停靠。出站后步行约5分钟即可到达场馆。
+- **柏林东站（Ostbahnhof）**：城铁和区域列车在此停靠，步行到优步广场约需12分钟。
 - **沿河步行**：东边画廊（East Side Gallery）是柏林墙现存最长的一段，沿施普雷河延伸，紧挨着场馆。
 
-梅赛德斯广场四周遍布餐厅，还有一家电影院和一家保龄球馆。开演前几个小时，这些地方大多挤满了歌迷，想在场馆门口坐下来吃顿饭，往往得排队等位。
+优步广场四周遍布餐厅，还有一家电影院和一家保龄球馆。开演前几个小时，这些地方大多挤满了歌迷，想在场馆门口坐下来吃顿饭，往往得排队等位。
 
 ## MY们的柏林场馆之夜
 

@@ -22,13 +22,13 @@ faq:
   - q: When and where is NCT 127 Taipei?
     a: The date is January 2, 2027, and the venue is Taipei Arena, at Nanjing East Road Section 4 and Dunhua North Road in Songshan District. It's part of NCT 127's ongoing world tour.
   - q: How do I get to Taipei Arena?
-    a: Take the MRT Green Line (Songshan–Xindian) to Taipei Arena Station (G16), which exits onto the arena plaza. Nanjing Fuxing (Green and Brown lines) is a short walk away and is quieter after the show.
+    a: Take the MRT Green Line (Songshan–Xindian) to Taipei Arena Station (G17), right beside the arena. Nanjing Fuxing (Green and Brown lines) is a short walk away and is quieter after the show.
   - q: Where are tickets and show-day details published?
     a: The promoter's official channels publish ticket links, seating maps and entry rules, and SM Entertainment's tour announcements list the Taipei stop. In Taiwan, tickets are often collected at convenience-store kiosks such as 7-Eleven's ibon machines. The official ticket page shows current prices.
   - q: Where do fans usually stay for a Taipei Arena concert?
-    a: Most stay along the Green or Brown MRT lines, around Nanjing Fuxing, Zhongshan or Taipei Main Station. Taipei Main Station has the Airport MRT link to Taoyuan.
+    a: Most stay near Nanjing Fuxing or Zhongshan on the Green Line, or around Taipei Main Station for the Airport MRT to Taoyuan.
   - q: What is there to do near Taipei Arena after the show?
-    a: Raohe Street Night Market is a few stops east at Songshan Station and stays open late. Breeze Nanjing mall is a short walk west, and the cafés of Fujin Street are about 15 minutes' walk north-east.
+    a: Raohe Street Night Market is a few stops east at Songshan Station and stays open late. Breeze Nanjing mall is a short walk away, and the cafés of Fujin Street are farther away in Minsheng Community.
 aiGenerated: true
 draft: false
 heroImage:
@@ -41,6 +41,7 @@ heroImage:
     'y': 20
     top: 10
     bottom: 30
+updatedDate: '2026-12-24'
 ---
 
 ## January 2, at Taipei Arena
@@ -59,12 +60,12 @@ There's an ice rink in the same complex. On concert days the plaza out front bec
 
 ## Riding the Green Line in
 
-The MRT does most of the work. Taipei Arena Station (G16) on the Songshan–Xindian Line, the green line, comes up right at the arena's doorstep, and the exits on the Nanjing East Road side open almost onto the plaza.
+The MRT does most of the work. Taipei Arena Station (G17) on the Songshan–Xindian Line, the green line, brings you right to the arena on Nanjing East Road.
 
-Other stations within walking distance:
+Other MRT stations to consider:
 
 - **Nanjing Fuxing** (Green and Brown lines): about one stop west, and handy if you're coming from the Wenhu Line.
-- **Zhongshan Junior High School** (Brown Line): a walk of about 10–15 minutes north-west.
+- **Zhongshan Junior High School** (Brown Line): a longer walk to the junction of Fuxing North Road and Minquan East Road.
 - **Taipei Songshan Airport** (Brown Line): a short taxi ride, and the airport serves flights from Seoul Gimpo and Tokyo Haneda.
 
 Once a show ends, Taipei Arena Station fills up all at once and staff usually meter the crowd into the gates. Many fans skip that by walking one stop to Nanjing Fuxing or Nanjing Sanmin. Taxis line up along Dunhua North Road, though they're slow to load in the first half hour.
@@ -97,8 +98,8 @@ The streets nearby are quietly useful. Nanjing East Road is a wide office corrid
 
 A few names within reach:
 
-- **Breeze Nanjing**, a mall with a food court, a short walk west along Nanjing East Road.
-- **Fujin Street** in Minsheng Community, a tree-lined lane of small cafés about 15 minutes' walk north-east.
+- **Breeze Nanjing**, a mall with a food court, a short walk along Nanjing East Road.
+- **Fujin Street** in Minsheng Community, a tree-lined street of small cafés a longer walk from the arena.
 - **Raohe Street Night Market**, a few stops east on the Green Line at Songshan Station, open late and famous for pepper buns.
 - **Songshan Ciyou Temple**, at the mouth of Raohe, with its gold-and-red roofline lit at night.
 
@@ -108,6 +109,6 @@ Raohe is where many fans end up after a show, eating standing up among the stall
 
 Taipei in early January is cool and often damp. Daytime temperatures usually sit in the mid-teens Celsius, with drizzle common. A light waterproof layer helps for the plaza queue, then comes off once you're inside the warm arena.
 
-Fans who fly in usually stay along the Green and Brown lines: Zhongshan, Nanjing Fuxing, or around Taipei Main Station for an easy airport connection. Because the date is so close to New Year's Eve, many visitors arrive in time for the Taipei 101 fireworks on December 31 and stay through the concert.
+Fans who fly in usually stay near Zhongshan or Nanjing Fuxing on the Green Line, or around Taipei Main Station for an easy airport connection. Because the date is so close to New Year's Eve, many visitors arrive in time for the Taipei 101 fireworks on December 31 and stay through the concert.
 
 Taoyuan International Airport connects to Taipei Main Station on the Airport MRT. Songshan Airport is right on the Brown Line, close to the arena, if you're flying from Seoul or Tokyo.

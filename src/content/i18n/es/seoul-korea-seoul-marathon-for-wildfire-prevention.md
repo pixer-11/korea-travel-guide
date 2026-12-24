@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-korea-seoul-marathon-for-wildfire-prevention
-srcHash: 'c723d93ae91c'
+srcHash: 'a79319cf9628'
 title: 'Maratón de Seúl para la Prevención de Incendios Forestales: fechas, inscripciones y sede (Seúl)'
 description: La edición de 2027 del Maratón de Seúl para la Prevención de Incendios Forestales tiene como fecha el domingo 28 de febrero de 2027. La sede es el campo deportivo de Gwangpyeonggyo, a orillas del arroyo Tancheon y cerca de la estación de Suseo, en Seúl.
 quickAnswer: 'La edición de 2027 del Maratón de Seúl para la Prevención de Incendios Forestales tiene como fecha el domingo 28 de febrero de 2027. La salida está en el campo deportivo de Gwangpyeonggyo, junto al arroyo Tancheon y cerca de la estación de Suseo, en Seúl. En esta 11.ª edición hay cuatro distancias: maratón, media maratón, 10K y 6K. Las inscripciones, que en una carrera equivalen a las «entradas», se tramitan a través del registro oficial del organizador. La conexión ferroviaria de la zona de salida es la estación de Suseo, servida por la Línea 3 y la línea Suin-Bundang.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Seúl a finales de febrero?
     a: Lo normal es que haga frío. A primera hora de la mañana las temperaturas suelen rondar los cero grados, y en la orilla despejada del arroyo el viento acentúa la sensación de frío. Los corredores locales acostumbran a abrigarse con prendas que pueden desechar o dejar en el guardarropa (물품보관소) antes de la salida.
   - q: ¿Dónde se puede comer después de la carrera?
-    a: La estación de Garak Market queda una parada al sur de Suseo en la Línea 3. Allí se encuentra el Mercado Agrícola y Pesquero de Garak, cuyos restaurantes sirven marisco y guisos calientes. Gangnam está unas pocas paradas al norte en la misma línea.
+    a: La estación de Garak Market queda a una parada de Suseo en la Línea 3 en dirección a Ogeum. Allí se encuentra el Mercado Agrícola y Pesquero de Garak, cuyos restaurantes sirven marisco y guisos calientes. Para ir a la estación de Gangnam, cambie en Yangjae a la línea Shinbundang.
 ---
 
 ## Domingo 28 de febrero de 2027, a orillas del Tancheon
@@ -47,8 +47,8 @@ La fecha también condiciona el tiempo. Las mañanas de finales de febrero en Se
 
 Suseo es una de las zonas de salida de Seúl más fáciles de alcanzar en tren. En ella confluyen dos líneas de metro:
 
-- **Línea 3 (naranja)**: sube hacia el norte cruzando Gangnam en dirección al centro de Seúl y Jongno
-- **Línea Suin-Bundang (amarilla)**: conecta al sur con Bundang y Seongnam, y al este con Seolleung y Wangsimni
+- **Línea 3 (naranja)**: atraviesa Gangnam en dirección al centro de Seúl y Jongno
+- **Línea Suin-Bundang (amarilla)**: va hacia Seolleung y Wangsimni en un sentido y hacia Seongnam y Bundang en el otro
 
 Suseo es además la terminal en Seúl de los trenes de alta velocidad SRT. Quienes llegan desde Busan, Daegu o Gwangju pueden bajarse del tren e ir andando hasta la salida.
 
@@ -80,7 +80,7 @@ El público no necesita nada. La ribera es un espacio abierto, y los aficionados
 
 ## Después de la meta, por los alrededores de Suseo
 
-La mayoría de quienes terminan van directos a por comida caliente. La estación de Garak Market (Garak Market) queda una parada al sur en la Línea 3. Allí se encuentra el Mercado Agrícola y Pesquero de Garak (Garak Agricultural and Fisheries Market), uno de los mayores mercados mayoristas de alimentación de Seúl, con restaurantes de marisco fresco y guisos calientes.
+La mayoría de quienes terminan van directos a por comida caliente. La estación de Garak Market queda a una parada de Suseo en la Línea 3 en dirección a Ogeum. Allí se encuentra el Mercado Agrícola y Pesquero de Garak (Garak Agricultural and Fisheries Market), uno de los mayores mercados mayoristas de alimentación de Seúl, con restaurantes de marisco fresco y guisos calientes.
 
 Quienes se alojan a lo largo de la Línea 3 pueden estar de vuelta en Gangnam en pocos minutos, y la misma línea llega al centro de Seúl sin transbordos. Quien regresa a casa en un tren SRT puede volver andando a Suseo con la medalla todavía al cuello.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taipei-grasshopper-three-in-love-concert-2027-taipei
-srcHash: 'e25c25dcb05a'
+srcHash: 'dd547b7ba985'
 title: 'Grasshopper Three in Love Concert 2027 (Taipéi): fechas, entradas y recinto'
 description: El Grasshopper Three in Love Concert 2027 de Taipéi consta de dos conciertos en el Taipei Arena, el 16 y el 17 de enero de 2027, con entradas a la venta en KKTIX.
-quickAnswer: El Grasshopper Three in Love Concert 2027 de Taipéi consta de dos conciertos en el Taipei Arena, el 16 y el 17 de enero de 2027, con entradas a la venta en KKTIX. La organización publica las entradas y el programa en su página del evento en KKTIX (kwan.kktix.cc). El pabellón se alza justo encima de la estación Taipei Arena, en la línea verde Songshan–Xindian del metro.
+quickAnswer: El Grasshopper Three in Love Concert 2027 de Taipéi consta de dos conciertos en el Taipei Arena, el 16 y el 17 de enero de 2027, con entradas a la venta en KKTIX. La organización publica las entradas y el programa en su página del evento en KKTIX (kwan.kktix.cc). El pabellón está junto a la salida 2 de la estación Taipei Arena, en la línea verde Songshan–Xindian del metro.
 faq:
   - q: ¿Cuándo y dónde es el concierto Grasshopper Three in Love en Taipéi?
     a: Las fechas son el 16 y el 17 de enero de 2027. Ambas noches tienen como escenario el Taipei Arena (台北小巨蛋), en Nanjing East Road Section 4, distrito de Songshan.
@@ -56,7 +56,7 @@ El público taiwanés es ruidoso pero disciplinado, y en casi todos los conciert
 - **Barras luminosas y móviles:** las baladas se viven con la sala iluminada por el público. Los fans suelen reservar la voz para los grandes estribillos en mandarín.
 - **Petición de bises:** cuando termina el repertorio principal, el pabellón sigue coreando hasta que el grupo vuelve al escenario. Marcharse con el primer «adiós» es el error típico del novato.
 - **Bolsos y cámaras:** las condiciones de los eventos de KKTIX suelen regular el uso de cámaras profesionales y las grabaciones, y el personal del recinto se encarga de hacerlas cumplir.
-- **La salida:** al final de la noche, la estación Taipei Arena se abarrota. Para esquivar las aglomeraciones, mucha gente camina diez minutos hacia el este, hasta la estación Nanjing Sanmin, o hacia el oeste, en dirección a Nanjing Fuxing.
+- **La salida:** al final de la noche, la estación Taipei Arena se abarrota. Para esquivar las aglomeraciones, mucha gente camina hacia el este hasta la estación Nanjing Sanmin o hacia el oeste hasta Nanjing Fuxing.
 
 En las tiendas y los supermercados de conveniencia de la zona, la mayoría de los vecinos paga con la EasyCard o con tarjeta de crédito. Dejar propina no forma parte de la cultura taiwanesa, ni en los restaurantes ni en los taxis.
 

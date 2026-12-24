@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-sevinch-ismoilova-gala-concert
-srcHash: '844c722d4151'
+srcHash: '714040a792fd'
 title: 'Concierto de gala de Sevinch Ismoilova: fechas, entradas y recinto (Taskent)'
 description: El concierto de gala de Sevinch Ismoilova en Taskent lleva por título «Melodías de la patria», y sus fechas son el 22 y el 23 de enero de 2027.
 quickAnswer: El concierto de gala de Sevinch Ismoilova en Taskent lleva por título «Melodías de la patria», y sus fechas son el 22 y el 23 de enero de 2027. Las dos funciones tienen lugar en el Palacio de la Amistad de los Pueblos (Xalqlar Do'stligi saroyi). Las entradas y el programa se publican en iticket.uz. La mayoría del público llega en metro o en un taxi de Yandex Go, y va bien abrigada para una fría noche de enero.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: Las entradas y el programa se publican en iticket.uz, la principal taquilla en línea de Taskent. El sitio cuenta con versión en inglés y con un plano de los asientos de la sala, donde también figuran los precios de cada sección.
   - q: ¿Cómo se llega al Palacio de la Amistad de los Pueblos?
-    a: La línea Chilonzor (línea 1) del metro de Taskent lleva hasta la estación Bunyodkor, a pocos pasos del Palacio. La otra opción habitual son los taxis de Yandex Go, aunque al terminar el espectáculo cuesta mucho conseguir un coche en la explanada.
+    a: La línea Chilonzor (línea 1) del metro de Taskent lleva hasta la estación Xalqlar Doʻstligi, a pocos pasos del Palacio. La otra opción habitual son los taxis de Yandex Go, aunque al terminar el espectáculo cuesta mucho conseguir un coche en la explanada.
   - q: ¿Se puede disfrutar del concierto sin hablar uzbeko?
     a: 'En las galas uzbekas de este tipo, tanto las canciones como las intervenciones desde el escenario son mayoritariamente en uzbeko. Sin embargo, un concierto de gala es ante todo un espectáculo visual: la puesta en escena, la iluminación y un público que corea las canciones permiten disfrutar de la velada a quien no conoce el idioma.'
   - q: ¿Qué tiempo hace en Taskent a finales de enero?
@@ -40,7 +40,7 @@ Los precios dependen de la sección y figuran en iticket.uz, no en esta guía. C
 
 ## Cómo llegar en enero
 
-El Palacio queda en la línea Chilonzor (línea 1) del metro de Taskent, y la estación más cercana es Bunyodkor, a un breve paseo a través de la explanada. Las propias estaciones merecen una visita: las de Taskent, recargadas y de época soviética, lucen lámparas de araña, piedra tallada y mosaicos, y el billete cuesta muy poco.
+El Palacio queda en la línea Chilonzor (línea 1) del metro de Taskent, y la estación más cercana es Xalqlar Doʻstligi, a un breve paseo a través de la explanada. Las propias estaciones merecen una visita: las de Taskent, recargadas y de época soviética, lucen lámparas de araña, piedra tallada y mosaicos, y el billete cuesta muy poco.
 
 La mayoría de los visitantes alojados cerca de la plaza Amir Temur o en la zona hotelera de Yunusabad se desplaza con Yandex Go, la aplicación con la que funcionan los taxis en Taskent. Al terminar el concierto, una multitud intenta pedir coche a la vez en los alrededores de la explanada. Por eso muchos asistentes se alejan a pie hasta una calle lateral, o bien recorren una parada en metro y solicitan el coche desde allí.
 

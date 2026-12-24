@@ -1,6 +1,6 @@
 ---
 title: 'Seville Marathon (Zurich Maratón de Sevilla): Dates, Tickets & Venue (Seville)'
-description: The Seville Marathon (Zurich Maratón de Sevilla) 2027 date is Sunday, February 21, 2027, with an 8:30am start and finish on Paseo de las Delicias in Seville.
+description: The Seville Marathon (Zurich Maratón de Sevilla) 2027 date is Sunday, February 21, 2027, with an 8:30am start on Avenida de María Luisa and the finish on Paseo de las Delicias.
 country: Spain
 region: Seville
 category: event
@@ -9,7 +9,7 @@ eventStartDate: '2027-02-21'
 eventEndDate: '2027-02-21'
 eventVerifiedOn: '2026-12-06'
 eventRecurring: true
-eventVenue: Paseo de las Delicias (start/finish)
+eventVenue: Avenida de María Luisa (start), Paseo de las Delicias (finish)
 eventOrganizer:
   name: Ayuntamiento de Sevilla (Seville town hall department of sports)
   url: https://www.zurichmaratonsevilla.es
@@ -29,12 +29,12 @@ heroImage:
 tags:
   - seville
   - event
-quickAnswer: The Seville Marathon (Zurich Maratón de Sevilla) 2027 date is Sunday, February 21, 2027, with an 8:30am start and finish on Paseo de las Delicias in Seville. All 20,000 bibs were gone by April 2026, so a waiting list is the only remaining way in. Entry, the waiting list and race information are on zurichmaratonsevilla.es.
+quickAnswer: The Seville Marathon (Zurich Maratón de Sevilla) 2027 date is Sunday, February 21, 2027, with an 8:30am start on Avenida de María Luisa and the finish on Paseo de las Delicias. All 20,000 bibs were gone by April 2026, so a waiting list is the only remaining way in. Entry, the waiting list and race information are on zurichmaratonsevilla.es.
 faq:
   - q: When is the 2027 Seville Marathon?
     a: The XLII Zurich Maratón de Sevilla is on Sunday, February 21, 2027. The start time is 8:30am.
   - q: Where do the start and finish of the Seville Marathon take place?
-    a: Both are on Paseo de las Delicias, the riverside avenue next to Parque de María Luisa, south of the historic centre. The nearest stations are Plaza de España and Puerta Jerez on Metro Line 1.
+    a: The race starts on Avenida de María Luisa and ends on Paseo de las Delicias at Glorieta de Buenos Aires. Nearby Line 1 stations include Prado de San Sebastián and Puerta Jerez.
   - q: Can I still get a bib for the 2027 race?
     a: All 20,000 bibs for 2027 had been claimed by April 2026. The only remaining way in is the waiting list on the official site, zurichmaratonsevilla.es.
   - q: Who organises the Seville Marathon?
@@ -42,13 +42,14 @@ faq:
   - q: Is the Seville Marathon a good race for a personal best?
     a: Yes. It is known as one of the flattest big-city marathons in Europe, and February mornings in Seville are usually cool and dry. That combination is why runners chasing fast times fill the field so early.
 aiGenerated: true
+updatedDate: '2026-12-24'
 ---
 
-## Paseo de las Delicias at 8:30am
+## Avenida de María Luisa at 8:30am
 
 Paseo de las Delicias is a long, tree-lined avenue running south of the city centre. The Guadalquivir is on one side and the gardens of Parque de María Luisa are on the other. On an ordinary Sunday it carries buses and cyclists along the river.
 
-For the XLII Zurich Maratón de Sevilla, this avenue is the start and the finish. Twenty thousand runners line up between the river and the park, and the start time is 8:30am on Sunday, February 21, 2027. In late February that start comes not long after sunrise, so the field sets off in a cool morning.
+For the XLII Zurich Maratón de Sevilla, 20,000 runners set off from Avenida de María Luisa at 8:30am on Sunday, February 21, 2027, and finish here on Paseo de las Delicias. In late February that start comes not long after sunrise, so the field sets off in a cool morning.
 
 ## The 2027 edition at a glance
 
@@ -56,7 +57,7 @@ These are the core facts for this year's race:
 
 - **Date:** Sunday, February 21, 2027
 - **Start time:** 8:30am
-- **Start and finish:** Paseo de las Delicias, Seville
+- **Start and finish:** Avenida de María Luisa to Paseo de las Delicias, Seville
 - **Edition:** the 42nd (XLII)
 - **Field size:** 20,000 bibs
 - **Organisers:** the Instituto Municipal de Deportes of the Ayuntamiento de Sevilla (the town hall's sports department), with Sport Life Ibérica
@@ -86,15 +87,15 @@ Close to the start, you are a short walk from these landmarks:
 - **Parque de María Luisa**, right next to the avenue
 - **Torre del Oro**, the 13th-century riverside watchtower further north along the Guadalquivir
 
-## Reaching the Delicias start line
+## Reaching the start on Avenida de María Luisa
 
 Most of the city's traffic shuts down along the course on race morning. Runners and spectators mostly walk in or use public transport.
 
-These are the nearest stops:
+Here are three ways to reach the start:
 
-- **Metro Line 1:** Plaza de España and Puerta Jerez stations both put you within a short walk of the avenue.
+- **Metro Line 1:** walk to the start from Prado de San Sebastián or Puerta Jerez.
 - **Tram (Metrocentro):** the line through Avenida de la Constitución and Puerta Jerez is handy if you are staying in the old centre around the cathedral.
-- **On foot:** from Santa Cruz or El Arenal it is roughly a 20–30 minute walk, through Puerta Jerez and down past the Hotel Alfonso XIII.
+- **On foot:** from Santa Cruz or El Arenal, walk via Puerta Jerez to Avenida de María Luisa.
 
 Runners staying in the historic centre usually walk to the start as a warm-up. Visitors who can't get a room nearby usually stay along Metro Line 1 or in Triana, across the river.
 
@@ -102,7 +103,7 @@ Runners staying in the historic centre usually walk to the start as a warm-up. V
 
 Spectators in Seville cheer loudly and in Spanish. The words you will hear most are "¡Ánimo!" (keep going) and "¡Vamos!" (come on). Shout either one with a runner's name printed on their bib and you will fit right in.
 
-Families tend to pick a spot along the avenue or by the parks and stay put. Watching near Paseo de las Delicias makes sense: it is where the race starts and ends. You can see the start, wander through Parque de María Luisa for a while, and come back for the finishers.
+Some families pick one spot along the course, while others move between the start and finish. Watch the start on Avenida de María Luisa, stroll through Parque de María Luisa and head to Paseo de las Delicias for the finish.
 
 Spanish cafés open before the race. The usual Andalusian breakfast is a **tostada con tomate y aceite** (toasted bread with grated tomato and olive oil) and a **café con leche**, ordered and paid for at the bar. Cards are accepted almost everywhere. Tipping is modest: leaving the coins from your change is normal, and nobody expects a percentage.
 

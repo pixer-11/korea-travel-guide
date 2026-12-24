@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-mexico-city-eprix-formula-e
-srcHash: '23f3a35f125c'
+srcHash: 'a400e54b0600'
 title: 墨西哥城E级方程式大奖赛：日程、门票与场地（墨西哥城）
 description: 墨西哥城E级方程式大奖赛是2026-27赛季E级方程式的第3站，比赛日期为2027年1月16日，地点为墨西哥城的罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez）。
 quickAnswer: 墨西哥城E级方程式大奖赛是2026-27赛季E级方程式的第3站，比赛日期为2027年1月16日，地点为墨西哥城的罗德里格斯兄弟赛道（Autódromo Hermanos Rodríguez）。E级方程式官网fiaformulae.com刊有赛季赛历和购票链接。大多数车迷搭乘地铁9号线前往赛道，在体育城站（Ciudad Deportiva）或自行车馆站（Velódromo）下车。
@@ -40,7 +40,7 @@ E级方程式的比赛周末安排得十分紧凑，练习赛、排位赛和正�
 - **网约车：** Uber和滴滴在全城均有运营，下车点大多集中在综合区外围的大道上。
 - **从入口步行：** 综合区占地很大，走到自己所在的看台可能要花上一段时间。
 
-9号线为东西走向。从罗马区（Roma）或孔德萨区（Condesa）出发的乘客，通常在奇尔潘辛戈站（Chilpancingo）或医疗中心站（Centro Médico）换乘，再一路向东。
+9号线为东西走向。从罗马区（Roma）或孔德萨区（Condesa）出发，可以在奇尔潘辛戈站（Chilpancingo）直接乘9号线，或在医疗中心站（Centro Médico）从3号线换乘9号线，往潘蒂特兰（Pantitlán）方向坐。
 
 ## 高海拔、烈日与一月的午后
 

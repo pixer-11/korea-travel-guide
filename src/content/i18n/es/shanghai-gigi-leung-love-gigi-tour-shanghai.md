@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: shanghai-gigi-leung-love-gigi-tour-shanghai
-srcHash: '77baf0660238'
+srcHash: 'dac097e9c56d'
 title: 'Gigi Leung LOVE GiGi Tour en Shanghái: fechas, entradas y recinto (Shanghái)'
 description: El LOVE GiGi Tour de Gigi Leung hace parada en Shanghái una sola noche, el 9 de enero de 2027. El escenario es el Mercedes-Benz Cultural Center, más conocido como Mercedes-Benz Arena, situado en el antiguo recinto de la Expo 2010 de Pudong.
-quickAnswer: El LOVE GiGi Tour de Gigi Leung tiene una única fecha en Shanghái, el 9 de enero de 2027. El concierto es en el Mercedes-Benz Cultural Center, que casi todo el mundo llama Mercedes-Benz Arena, en el antiguo recinto de la Expo 2010 de Pudong. Se trata de la escala shanghainesa de la gira con la que la cantante conmemora sus 30 años de carrera. La parada de metro más cercana es la estación Expo Avenue, en la línea 13. En China, las entradas para conciertos de este tamaño son nominativas.
+quickAnswer: El LOVE GiGi Tour de Gigi Leung tiene una única fecha en Shanghái, el 9 de enero de 2027. El concierto es en el Mercedes-Benz Cultural Center, que casi todo el mundo llama Mercedes-Benz Arena, en el antiguo recinto de la Expo 2010 de Pudong. Se trata de la escala shanghainesa de la gira con la que la cantante conmemora sus 30 años de carrera. La parada de metro más cercana es la estación China Art Museum, en la línea 8. En China, las entradas para conciertos de este tamaño son nominativas.
 faq:
   - q: ¿Cuándo y dónde es el LOVE GiGi Tour de Gigi Leung en Shanghái?
     a: La fecha de Shanghái es el 9 de enero de 2027. El recinto es el Mercedes-Benz Cultural Center, también llamado Mercedes-Benz Arena, que se encuentra en el 1200 de la avenida Shibo, en Pudong, dentro del antiguo recinto de la Expo 2010.
   - q: ¿Cuál es la estación de metro más cercana al Mercedes-Benz Arena?
-    a: La más próxima es Expo Avenue, en la línea 13. Las estaciones de Yaohua Road (líneas 7 y 8) y China Art Museum (línea 8) quedan a un paseo más largo, pero al terminar el concierto suelen estar menos concurridas.
+    a: La más próxima es China Art Museum, en la línea 8. Las estaciones de Yaohua Road (líneas 7 y 8) y Expo Avenue (línea 13) quedan a un paseo más largo.
   - q: ¿Pueden comprar entradas los visitantes extranjeros? ¿Qué documento necesitan?
     a: Sí. En la China continental, las entradas de los grandes conciertos son nominativas y cada una va vinculada a un documento de identidad. Los visitantes extranjeros acceden al recinto con su pasaporte. Lo habitual es que la venta se haga en plataformas nacionales como Damai, y muchos aficionados de fuera del país compran a través de algún conocido en China o de un agente autorizado.
   - q: ¿Cantará Gigi Leung en cantonés o en mandarín?
@@ -46,11 +46,11 @@ Los precios y las categorías de asiento los fijan la organización y su socio d
 
 La arena se encuentra en el 1200 de la avenida Shibo (世博大道), en Pudong, y la forma más sencilla de llegar es en metro.
 
-- **Línea 13, estación Expo Avenue**: es la parada más cercana, a un breve paseo por la avenida.
-- **Líneas 7 y 8, estación Yaohua Road**, y **línea 8, estación China Art Museum**: el paseo es más largo, aunque llano, y atraviesa el antiguo recinto de la Expo.
+- **Línea 8, estación China Art Museum**: es la parada más cercana, a un breve paseo desde la salida 4.
+- **Líneas 7 y 8, estación Yaohua Road**, y **línea 13, estación Expo Avenue**: el paseo es más largo y atraviesa el antiguo recinto de la Expo.
 - **Taxis y DiDi**: al acabar los conciertos se forman colas de coches a lo largo de la avenida Shibo. En cuanto se encienden las luces de la sala, los puntos de recogida se llenan de gente.
 
-Cuando la arena se vacía, los andenes más próximos se abarrotan de golpe. Muchos asistentes caminan diez o quince minutos hasta Yaohua Road o China Art Museum, donde suele haber menos aglomeraciones. Otros prefieren cenar por la zona y esperar a que pase la primera oleada.
+Cuando la arena se vacía, los andenes más próximos se abarrotan de golpe. Si la estación más cercana está abarrotada, puede caminar un poco más hasta Yaohua Road o Expo Avenue. También puede cenar por la zona y esperar a que pase la primera oleada.
 
 ## Cantar a coro en dos idiomas
 

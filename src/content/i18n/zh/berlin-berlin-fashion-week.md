@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-berlin-fashion-week
-srcHash: 'd84d22c4a7f4'
+srcHash: '271681bdfe02'
 title: 柏林时装周：日期、门票与场地（柏林）
 description: 2027秋冬季柏林时装周的日程为2027年1月29日至2月1日，时装秀和发布活动在十字山区的柏林车站展馆（Station Berlin）及城中多处场地举行。
 quickAnswer: 2027秋冬季柏林时装周的日程为2027年1月29日至2月1日，时装秀和发布活动在十字山区的柏林车站展馆（Station Berlin）及城中多处场地举行。时装周由德国时装委员会（Fashion Council Germany）主办，日程、场地以及购票或登记链接都公布在fashionweek.berlin上。大部分走秀只面向业内嘉宾，普通公众主要通过各类周边活动感受时装周的氛围。
@@ -29,7 +29,7 @@ faq:
 活动场地以柏林车站展馆（Station Berlin）为主，另有多处场地。柏林车站展馆位于十字山区（Kreuzberg）的Luckenwalder Straße，前身是一处铁路货运建筑群。狭长的砖砌大厅和开阔的内部空间，很适合搭建大型布景和设置坐席式T台。
 
 - **地铁：** 步行不远即可到达格莱斯德赖埃克站（Gleisdreieck，U1、U2线）。
-- **周边：** 三角铁路公园（Park am Gleisdreieck）就沿着展馆一侧延伸，往北走几分钟便是德国技术博物馆（Deutsches Technikmuseum）。
+- **周边：** 三角铁路公园（Park am Gleisdreieck）就沿着展馆一侧延伸，德国技术博物馆（Deutsches Technikmuseum）就在附近的特雷宾纳街（Trebbiner Straße）上。
 - **其他场地：** 其余场地散布在城中各处，每天去哪里取决于当天的日程。
 
 柏林车站展馆是固定的主场。主场以外的秀常常安排在画廊、旧工业建筑和夜店空间里，这正是柏林的特色。在各场地之间乘坐地铁（U-Bahn）和城铁（S-Bahn），路上花20–30分钟是常有的事，熟悉时装周的嘉宾一般会把这段时间算进当天的行程。

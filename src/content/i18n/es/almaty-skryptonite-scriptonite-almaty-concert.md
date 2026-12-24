@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: almaty-skryptonite-scriptonite-almaty-concert
-srcHash: '44fec127543f'
+srcHash: '41a1b4c2afab'
 title: 'Concierto de Skryptonite (Scriptonite) en Almaty: fechas, entradas y recinto (Almaty)'
 description: El concierto de Skryptonite (Scriptonite) en Almaty es el 21 de febrero de 2027, en el Almaty Arena del distrito de Alatau.
 quickAnswer: El concierto de Skryptonite (Scriptonite) en Almaty es el 21 de febrero de 2027, en el Almaty Arena del distrito de Alatau. Forma parte de los conciertos con los que el rapero regresa a los escenarios de Kazajistán tras una larga pausa. Las entradas y los detalles del evento se publican en kino.kz.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Skryptonite en Almaty?
-    a: La fecha es el domingo 21 de febrero de 2027. El recinto es el Almaty Arena, situado en el distrito de Alatau, cerca de la calle Momyshuly y la avenida Raiymbek.
+    a: La fecha es el domingo 21 de febrero de 2027. El Almaty Arena está en el número 7 del microdistrito de Nurkent, en el distrito de Alatau.
   - q: ¿Dónde se venden las entradas?
     a: Las entradas y los detalles del evento se publican en kino.kz, la plataforma kazaja de venta de entradas para cine y espectáculos. En esa página figuran las categorías de localidades y los precios vigentes.
   - q: ¿Cómo se llega al Almaty Arena?
@@ -46,11 +46,11 @@ Desde las filas superiores, la forma de cuenco del recinto favorece a un concier
 
 ## Cómo llegar al distrito de Alatau
 
-El pabellón queda lejos del centro verde y arbolado que rodea el parque Panfilov y la avenida Abay. Se encuentra en el distrito de Alatau, cerca del cruce de la calle Momyshuly con la avenida Raiymbek. Hasta allí no llega la línea de metro.
+El pabellón queda lejos del centro verde y arbolado que rodea el parque Panfilov y la avenida Abay. Está en el número 7 del microdistrito de Nurkent, en el distrito de Alatau. Hasta allí no llega la línea de metro.
 
 La mayoría del público acude en taxi, lo que en Almaty suele significar pedirlo mediante una aplicación. Yandex Go es la que casi todos los vecinos llevan en el móvil. Cuando miles de personas salen a la vez de un edificio, las tarifas se disparan.
 
-Algunos seguidores se alejan unas cuantas manzanas de la entrada principal antes de pedir el coche. Otros prefieren esperar con sus amigos en el vestíbulo hasta que pasa la primera avalancha. Por la avenida Raiymbek circulan autobuses urbanos, aunque muy poca gente los utiliza al terminar un concierto en el pabellón.
+Algunos seguidores se alejan unas cuantas manzanas de la entrada principal antes de pedir el coche. Otros prefieren esperar con sus amigos en el vestíbulo hasta que pasa la primera avalancha. Si va en autobús urbano, use la parada Teatro Alatau (Театр Алатау).
 
 ## El factor febrero
 

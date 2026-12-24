@@ -39,6 +39,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Five days of Fall/Winter 2027-28
@@ -69,6 +70,6 @@ Taxis are hard to find during fashion weeks because show traffic takes them. Man
 
 Milan in mid-January is cold and often grey, with temperatures that can drop near freezing in the mornings. Fog drifts in from the Po Valley on some days. Street-style crowds stand outside for long stretches, so the coats on show are practical as well as editorial.
 
-The men's week fits into a wider European circuit. Pitti Uomo in Florence usually comes just before it, and Paris men's shows follow straight after. Some buyers and press make all three in one trip, which is part of why Milan's hotels fill up and rates usually rise during the week. Visitors on a budget often stay outside the centre, near Milano Centrale or along the M2 (green) line in Porta Garibaldi and Isola.
+The men's week fits into a wider European circuit. Pitti Uomo in Florence usually comes just before it, and Paris men's shows follow straight after. Some buyers and press make all three in one trip, which is part of why Milan's hotels fill up and rates usually rise during the week. Visitors on a budget often stay outside the centre, near Milano Centrale or along the M5 (lilac) line in Porta Garibaldi and Isola.
 
 Away from the shows, the city's other sights stay open as usual. Galleria Vittorio Emanuele II links the Duomo to Piazza della Scala, and the Brera district has the Pinacoteca di Brera and the streets around Via Fiori Chiari. Evenings in the Navigli canal district are a common way to end a show day.

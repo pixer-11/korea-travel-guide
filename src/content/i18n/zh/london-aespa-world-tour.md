@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: london-aespa-world-tour
-srcHash: '2d56933efa08'
+srcHash: '0dfc2e952f9f'
 title: aespa世界巡演伦敦站：日期、门票与场馆全攻略
 description: 2027年1月16日（周六），aespa世界巡演将登陆伦敦格林尼治半岛的O2体育馆（The O2），门票通过场馆授权的票务渠道发售。
-quickAnswer: 2027年1月16日（周六），aespa世界巡演将登陆伦敦格林尼治半岛的O2体育馆（The O2），门票通过场馆授权的票务渠道发售。场馆就在银禧线（Jubilee line）北格林尼治站（North Greenwich）正上方，大多数歌迷来回都坐这条线。
+quickAnswer: 2027年1月16日（周六），aespa世界巡演将登陆伦敦格林尼治半岛的O2体育馆（The O2），门票通过场馆授权的票务渠道发售。从银禧线（Jubilee line）北格林尼治站（North Greenwich）出来，穿过广场就到场馆，大多数歌迷来回都坐这条线。
 faq:
   - q: aespa世界巡演伦敦站在什么时间、什么地点举行？
     a: 演出定于2027年1月16日（周六），地点是伦敦东南部格林尼治半岛上的O2体育馆。

@@ -40,6 +40,7 @@ faq:
     a: Most visitors arrive by high-speed rail into Hangzhou East Railway Station, around an hour from Shanghai Hongqiao, or fly into Hangzhou Xiaoshan International Airport. The city metro connects both to the centre.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Eighteen days, twelve teams, one ticket to Seoul
@@ -87,4 +88,4 @@ An eighteen-day event leaves plenty of free days, and Hangzhou rewards them. Wes
 
 West of the lake, Lingyin Temple and the carved Buddhas of Feilai Feng sit in a wooded valley. Further into the hills, the Longjing tea villages grow the green tea that carries the city's name worldwide. For evening food, Hefang Street and the area around Wushan Square are where visitors usually go for snacks and dishes like Dongpo pork and West Lake fish in vinegar sauce.
 
-The Grand Canal runs through Gongshu District itself, not far from the arena. The old canal-side streets around Gongchen Bridge make an easy walk before or after a day of matches.
+The Grand Canal runs through Gongshu District itself. Before or after the matches, take a taxi to Gongchen Bridge and explore the old canal-side streets on foot.

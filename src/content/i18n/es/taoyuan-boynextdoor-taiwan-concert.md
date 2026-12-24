@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taoyuan-boynextdoor-taiwan-concert
-srcHash: '0c643a3a70b4'
+srcHash: '6ace369a9d5a'
 title: 'Concierto de BOYNEXTDOOR en Taiwán: fechas, entradas y recinto (Taoyuan)'
 description: Las fechas del concierto de BOYNEXTDOOR en Taiwán son del 8 al 10 de enero de 2027, en el Linkou Arena. Se trata del Gimnasio Polivalente de la Universidad Nacional del Deporte de Taiwán (NTSU Arena), en el distrito de Guishan (Taoyuan).
-quickAnswer: Las fechas del concierto de BOYNEXTDOOR en Taiwán son del 8 al 10 de enero de 2027, y el escenario es el Linkou Arena. Este recinto es el Gimnasio Polivalente de la Universidad Nacional del Deporte de Taiwán (NTSU Arena) y está en el distrito de Guishan (Taoyuan). Para llegar en tren, la parada más cercana es la estación A7 Taoyuan Sports University, en la línea del metro del Aeropuerto de Taoyuan. En ella paran los trenes de cercanías de color morado, pero no los exprés. La venta de entradas, los planos de asientos y los precios corren a cargo del promotor de la gira y de su plataforma de venta.
+quickAnswer: Las fechas del concierto de BOYNEXTDOOR en Taiwán son del 8 al 10 de enero de 2027, y el escenario es el Linkou Arena. Este recinto es el Gimnasio Polivalente de la Universidad Nacional del Deporte de Taiwán (NTSU Arena) y está en el distrito de Guishan (Taoyuan). La parada más cercana es la estación A7 National Taiwan Sport University, en la línea del metro del Aeropuerto de Taoyuan, donde paran los trenes de cercanías de color azul. La venta de entradas, los planos de asientos y los precios corren a cargo del promotor de la gira y de su plataforma de venta.
 faq:
   - q: ¿Cuándo y dónde es el concierto de BOYNEXTDOOR en Taiwán?
     a: Los conciertos son el 8, el 9 y el 10 de enero de 2027 en el Linkou Arena, que es el Gimnasio Polivalente de la Universidad Nacional del Deporte de Taiwán (NTSU Arena). El recinto está en el distrito de Guishan (Taoyuan).
   - q: ¿Cuál es la estación de metro más cercana al NTSU Arena?
-    a: La más cercana es la estación A7 Taoyuan Sports University, en la línea del metro del Aeropuerto de Taoyuan. Allí solo paran los trenes de cercanías de color morado. Quien viaje en el exprés debe hacer transbordo en A8 Chang Gung Memorial Hospital.
+    a: La más cercana es la estación A7 National Taiwan Sport University, en la línea del metro del Aeropuerto de Taoyuan, donde paran los trenes de cercanías azules. Quien viaje en el exprés debe hacer transbordo en A8 Chang Gung Memorial Hospital.
   - q: ¿Cuánto se tarda desde la estación central de Taipéi?
-    a: En tren de cercanías, el trayecto entre A1 Taipei Main Station y A7 dura unos 40 minutos. A ese tiempo hay que sumarle el paseo desde la estación hasta el recinto, que obliga a cruzar el campus.
+    a: En tren de cercanías, el trayecto entre A1 Taipei Main Station y A7 dura unos 24 minutos. A ese tiempo hay que sumarle el paseo desde la estación hasta el recinto, que obliga a cruzar el campus.
   - q: ¿Quién se encarga de las entradas y los planos de asientos?
     a: Las entradas, los planos de asientos y los precios dependen del promotor de la gira y de su plataforma de venta. En Taiwán la reventa especulativa es un delito, así que los fans solo revenden entradas por los canales oficiales.
   - q: ¿Dónde suelen alojarse los fans?
@@ -34,11 +34,11 @@ En enero, la meseta es fresca y a menudo húmeda, y por la noche es habitual que
 
 ## Cómo llegar a Guishan en el metro del Aeropuerto
 
-El metro del Aeropuerto de Taoyuan cubre casi todo el trayecto. La parada más cercana es la **estación A7 Taoyuan Sports University**. Desde allí se llega al recinto a pie por las calles del campus, y basta con seguir a la multitud.
+El metro del Aeropuerto de Taoyuan cubre casi todo el trayecto. La parada más cercana es la **estación A7 National Taiwan Sport University**. Desde allí se llega al recinto a pie por las calles del campus, y basta con seguir a la multitud.
 
-- **Desde la estación central de Taipéi (A1):** tome el tren de cercanías morado, ya que los exprés no paran en A7.
+- **Desde la estación central de Taipéi (A1):** tome el tren de cercanías azul, ya que los exprés morados no paran en A7.
 - **Desde el Aeropuerto Internacional de Taoyuan (A12/A13):** la línea de cercanías llega directamente a A7 en una media hora.
-- **En el exprés:** el tren exprés azul para en A8 Chang Gung Memorial Hospital. Lo habitual es bajarse allí y recorrer una sola parada en un tren de cercanías.
+- **En el exprés:** el tren exprés morado para en A8 Chang Gung Memorial Hospital. Lo habitual es bajarse allí y recorrer una sola parada en un tren de cercanías.
 - **Pago:** en los tornos de esta línea se aceptan tanto la EasyCard como la iPASS, además de las tarjetas bancarias sin contacto.
 
 Al terminar los bises, el andén de A7 se llena por oleadas. Muchos fans prefieren ir caminando hasta A8, y otros se quedan a comer cerca de la estación mientras pasa la primera avalancha.
@@ -61,4 +61,4 @@ Si se asiste a varias noches, Linkou es la base más cómoda. Hay hoteles en tor
 
 Los fans que vienen para una sola noche suelen alojarse cerca de la estación central de Taipéi. Desde allí, un único trayecto en tren de cercanías lleva hasta el recinto, y hay mercados nocturnos y comida hasta tarde a pocos pasos.
 
-El centro de Taoyuan y los hoteles del aeropuerto, en torno a A12, son ideales para quien tenga un vuelo a primera hora tras el último concierto, el del 10 de enero. Sea cual sea la elección, el metro del Aeropuerto permite hacer todo el recorrido en una sola línea.
+Si tiene un vuelo temprano la mañana siguiente al último concierto, el del 10 de enero, puede alojarse cerca de la estación A14a Airport Hotel del metro del Aeropuerto.

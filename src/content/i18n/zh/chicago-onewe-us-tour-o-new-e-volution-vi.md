@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chicago-onewe-us-tour-o-new-e-volution-vi
-srcHash: 'a75a0bbacfdb'
+srcHash: '9f1bd316b113'
 title: ONEWE美国巡演（O! NEW E!volution VI）芝加哥站：日期、门票与场馆
 description: ONEWE美国巡演（O! NEW E!volution VI）芝加哥站的日期为2027年1月15日（星期五），场馆为斯蒂庞克剧院（Studebaker Theater）。剧院位于卢普区（the Loop）南密歇根大道的美术大楼（Fine Arts Building）内。
 quickAnswer: ONEWE美国巡演（O! NEW E!volution VI）芝加哥站的日期为2027年1月15日（星期五），场馆为卢普区（the Loop）南密歇根大道美术大楼（Fine Arts Building）内的斯蒂庞克剧院（Studebaker Theater）。本次巡演共15座城市，于1月6日在纽约开幕，2月4日在西雅图收官。芝加哥站排在1月上旬，比纽约首站晚九天，离收官还早。离场馆最近的L线车站有Adams/Wabash、Harold Washington Library和Jackson。
@@ -38,11 +38,11 @@ ONEWE的乐器都由成员亲自演奏，这一点决定了整场演出的气质
 
 剧院是一座带楼座的历史镜框式剧场，规模远比大型K-pop巡演常用的体育馆小。正因为场地紧凑，即便坐在楼座，也能感觉离乐队很近。
 
-剧院对面就是格兰特公园。往北走一个街区是芝加哥艺术博物馆，密歇根大道一侧台阶上蹲着一对青铜狮子。往南走几步，会堂剧院（Auditorium Theatre）就在国会大道（Congress Parkway）路口。
+剧院对面就是格兰特公园。往北走一个街区是芝加哥艺术博物馆，密歇根大道一侧台阶上蹲着一对青铜狮子。往南走几步，会堂剧院（Auditorium Theatre）就在密歇根大道和沃巴什大道之间的艾达·B·韦尔斯大道（Ida B. Wells Drive）上。
 
 ## 如何前往南密歇根大道
 
-卢普区的高架轨道就在剧院以西两个街区，乘坐L线最方便。常用车站如下：
+卢普区的高架轨道沿着剧院以西一个街区的沃巴什大道延伸，乘坐L线最方便。常用车站如下：
 
 - **Adams/Wabash**（棕线、绿线、橙线、粉线、紫线）：步行约五分钟。
 - **Harold Washington Library–State/Van Buren**（棕线、橙线、粉线、紫线）：靠近街区南端。

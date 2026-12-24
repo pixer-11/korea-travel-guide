@@ -40,6 +40,7 @@ faq:
     a: The Erawan Shrine is across the street. Gaysorn Village and Central Chidlom are on the skywalk, and Pratunam Market and Platinum Fashion Mall are a short walk north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three weeks of Pacific Valorant
@@ -55,7 +56,7 @@ The venue is inside a shopping mall. centralwOrld LIVE is the event hall within 
 Transport is simple:
 
 - **BTS Chit Lom** (Sukhumvit Line): the Ratchaprasong Skywalk runs from the station straight to the mall, entirely off the street.
-- **BTS Siam**: a longer covered walk east past Siam Paragon and Siam Discovery.
+- **BTS Siam**: a longer walk along the covered skywalk towards Ratchaprasong and centralwOrld.
 - **Taxi or Grab**: drivers know "centralwOrld"; evening traffic on Rama I and Ratchadamri is often slow, so the BTS is usually quicker.
 
 January falls in Bangkok's cool, dry season. Days are still warm, but the skywalk route keeps you out of the sun between the train and the doors.
@@ -80,6 +81,6 @@ Other short walks:
 
 - **Gaysorn Village** and **Central Chidlom**, upscale malls on the skywalk.
 - **Pratunam Market** and **Platinum Fashion Mall**, north across the canal, for cheap clothing.
-- **Siam Square** and **MBK Center**, two BTS stops west, for food courts and electronics.
+- **Siam Square** is one stop from Chit Lom on the Sukhumvit Line, and for **MBK Center** change at Siam to the Silom Line for National Stadium.
 
 Most visiting fans stay around Ratchaprasong, Siam or Sukhumvit, where the BTS links hotels to Chit Lom. Hotels near Pratunam are within walking distance of the mall.

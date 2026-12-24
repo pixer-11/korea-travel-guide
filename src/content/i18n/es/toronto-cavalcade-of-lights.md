@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-cavalcade-of-lights
-srcHash: 'b80a9424f374'
+srcHash: '652d2a3465cb'
 title: 'Cavalcade of Lights: fechas, entradas y sede (Toronto)'
 description: Las fechas de Cavalcade of Lights son del 28 de noviembre de 2026 al 7 de enero de 2027, en Nathan Phillips Square, la explanada situada frente al Ayuntamiento de Toronto, en la esquina de Queen y Bay, en pleno centro de la ciudad.
 quickAnswer: Las fechas de Cavalcade of Lights son del 28 de noviembre de 2026 al 7 de enero de 2027. Su escenario es Nathan Phillips Square, la explanada situada frente al Ayuntamiento de Toronto, en la esquina de Queen y Bay, en pleno centro de la ciudad. La noche inaugural trae el encendido oficial del árbol y fuegos artificiales. Hasta principios de enero hay patinaje y espectáculos en directo todas las noches en la plaza, y las paradas de metro más cercanas son Osgoode y Queen, ambas en la Línea 1.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es Cavalcade of Lights 2026?
     a: Las fechas de la temporada 2026-27 son del 28 de noviembre de 2026 al 7 de enero de 2027. La inauguración consiste en el encendido oficial del árbol y un espectáculo de fuegos artificiales. A partir de entonces, la plaza ofrece patinaje y espectáculos en directo todas las noches hasta principios de enero.
   - q: ¿Dónde tiene lugar Cavalcade of Lights y cómo se llega?
-    a: Su escenario es Nathan Phillips Square, frente al Ayuntamiento de Toronto, en 100 Queen Street West. Las estaciones de metro Osgoode y Queen, de la Línea 1, quedan cada una a una manzana, y el tranvía 501 Queen para junto a la plaza.
+    a: Su escenario es Nathan Phillips Square, frente al Ayuntamiento de Toronto, en 100 Queen Street West. Las estaciones de metro Osgoode y Queen, de la Línea 1, quedan cada una a una manzana, y el tranvía 501 Queen para en la estación Osgoode.
   - q: ¿Hacen falta entradas para Cavalcade of Lights?
     a: No. La plaza es un espacio público abierto y la asistencia al evento ha sido tradicionalmente gratuita. El alquiler de patines se paga aparte, y sus precios figuran en la propia pista. El Ayuntamiento de Toronto publica el programa en toronto.ca.
   - q: ¿Se puede patinar durante Cavalcade of Lights?
@@ -45,10 +45,10 @@ El evento corre a cargo del Ayuntamiento de Toronto, que publica en su web ofici
 
 ## Cómo llegar a Nathan Phillips Square
 
-La plaza se encuentra en 100 Queen Street West. La delimitan las calles Queen, Bay y Hagerman, además del borde oriental de University Avenue, cerca de Osgoode Hall. Llegar en transporte público resulta más sencillo que en coche, sobre todo la noche inaugural.
+La plaza se encuentra en 100 Queen Street West. La delimitan las calles Queen, Bay y Hagerman y los terrenos de Osgoode Hall. Llegar en transporte público resulta más sencillo que en coche, sobre todo la noche inaugural.
 
 - **Metro:** la estación Osgoode (Línea 1) está una manzana al oeste, en la esquina de Queen y University. La estación Queen (Línea 1) queda una manzana al este, en la esquina de Queen y Yonge, junto al Eaton Centre.
-- **Tranvía:** el 501 Queen recorre justo el límite sur de la plaza.
+- **Tranvía:** baje del 501 Queen en la estación Osgoode y siga a pie por Queen Street hacia el Ayuntamiento.
 - **Red subterránea:** la red PATH comunica el Ayuntamiento con el Sheraton Centre y las torres de alrededor, algo muy de agradecer en las noches más gélidas.
 - **Aparcamiento:** bajo la plaza hay un garaje subterráneo. Aun así, la noche inaugural la mayoría de los asistentes opta por el transporte público, porque el tráfico en torno a Queen y Bay avanza a paso de tortuga.
 

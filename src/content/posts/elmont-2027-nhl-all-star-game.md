@@ -26,20 +26,21 @@ gallery: []
 tags:
   - elmont
   - event
-quickAnswer: The 2027 NHL All-Star Game in Elmont, New York, is dated February 6, 2027, at UBS Arena, home of the New York Islanders, on the edge of Belmont Park. The National Hockey League publishes the schedule and ticket links on nhl.com. Most fans get there on the Long Island Rail Road, which stops at Elmont-UBS Arena station right beside the building.
+quickAnswer: The 2027 NHL All-Star Game in Elmont, New York, is dated February 6, 2027, at UBS Arena, home of the New York Islanders, on the edge of Belmont Park. The National Hockey League publishes the schedule and ticket links on nhl.com. Most fans take the Long Island Rail Road to Elmont-UBS Arena station, a 10–15 minute walk or a shuttle ride from the arena.
 faq:
   - q: When and where is the 2027 NHL All-Star Game?
     a: The date is February 6, 2027, and the venue is UBS Arena in Elmont, New York, home of the New York Islanders. It is the 69th edition of the game.
   - q: Where are tickets and the schedule published?
     a: The National Hockey League publishes the All-Star schedule, rosters and ticket links on nhl.com.
   - q: How do most fans get to UBS Arena?
-    a: Most fans take the Long Island Rail Road to Elmont-UBS Arena station, which sits a short walk from the arena. Riders from Manhattan and JFK usually change at Jamaica. Drivers park in the Belmont Park lots off Hempstead Turnpike and the Cross Island Parkway.
+    a: Most fans take the Long Island Rail Road to Elmont-UBS Arena station, then walk 10–15 minutes or take the shuttle to the arena. Direct trains run from Manhattan's Penn Station and Grand Central Madison, while riders from JFK change at Jamaica. Drivers park in the Belmont Park lots off Hempstead Turnpike and the Cross Island Parkway.
   - q: Has Long Island hosted the All-Star Game before?
     a: Yes. The Islanders hosted the 1983 game at Nassau Veterans Memorial Coliseum in Uniondale. Wayne Gretzky scored four goals in one period that night and was named MVP.
   - q: Where do visitors usually stay?
     a: Many stay in Manhattan or Queens and use the train to reach the arena. Others choose hotels around Garden City and central Nassau County, which is a short drive from Elmont.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A February night beside Belmont Park
@@ -69,7 +70,7 @@ The NHL usually surrounds the game with a skills competition and fan events acro
 
 ## Getting to Elmont on game night
 
-Most fans travel by train. The Long Island Rail Road stops at Elmont-UBS Arena station, a short walk from the arena doors. Trains connect through Jamaica, where riders from Manhattan, Brooklyn and the AirTrain from JFK usually change.
+Most fans travel by train. The Long Island Rail Road stops at Elmont-UBS Arena station, a 10–15 minute walk or a shuttle ride from the arena doors. Direct trains run from Penn Station and Grand Central Madison, while riders from Brooklyn and JFK can change at Jamaica.
 
 Driving is possible but slower. The Cross Island Parkway and Hempstead Turnpike both carry arena traffic. Parking is in the Belmont Park lots, and the arena lists its parking options on its own site. Visitors from out of town often stay in Manhattan or Queens and take the train, or stay near Garden City and the Long Island hubs.
 

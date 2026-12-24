@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-giant-rooks-istanbul
-srcHash: 'e898956a6a03'
+srcHash: 'b4bb9a0fdee6'
 title: 'Giant Rooks en Estambul: fechas, entradas y recinto (Estambul)'
 description: Giant Rooks en Estambul es el concierto que la banda alemana de indie rock ofrece el 22 de enero de 2027 en Zorlu PSM, el centro de artes escénicas del complejo Zorlu Center, en el distrito estambulí de Beşiktaş.
 quickAnswer: Giant Rooks en Estambul es el concierto que la banda alemana de indie rock ofrece el 22 de enero de 2027 en Zorlu PSM, el centro de artes escénicas del complejo Zorlu Center, en el distrito estambulí de Beşiktaş. Zorlu PSM vende las entradas de toda su programación en su propia web y en su taquilla. Para llegar, lo más rápido es tomar el metro M2 hasta Gayrettepe o el Metrobüs hasta Zincirlikuyu.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la estación de metro más cercana a Zorlu PSM?
     a: La estación de Gayrettepe, en la línea M2, queda a pocos minutos a pie y enlaza además con la M11, que viene del aeropuerto de Estambul. La parada de Metrobüs de Zincirlikuyu está junto a Zorlu Center.
   - q: ¿Qué tiempo hace en Estambul en enero, durante el concierto?
-    a: En enero hace frío y llueve con frecuencia; de vez en cuando también nieva. La mayoría del público lleva un buen abrigo para el trayecto a pie desde el metro y para la espera del transporte a la salida.
+    a: En enero hace frío y llueve con frecuencia; de vez en cuando también nieva. La mayoría del público lleva un buen abrigo para esperar el transporte a la salida.
   - q: ¿Dónde se puede comer o tomar algo cerca?
     a: Zorlu Center cuenta con sus propios restaurantes y cafeterías. Nişantaşı está dos paradas al sur por la línea M2, en Osmanbey, y Beşiktaş y Ortaköy quedan a un corto trayecto en taxi bajando hacia el Bósforo.
 ---
@@ -40,11 +40,11 @@ Antes de llegar a las salas hay que atravesar el centro comercial. Unas escalera
 
 Al estar construido sobre un nudo de transporte, Zorlu Center es uno de los recintos de la ciudad a los que resulta más fácil llegar sin coche.
 
-- **Metro M2:** la estación de Gayrettepe queda a pocos minutos a pie hacia el norte por la avenida Büyükdere. Además, enlaza con la línea M11, que viene del aeropuerto de Estambul.
+- **Metro M2:** desde la estación de Gayrettepe, tome el túnel peatonal hasta Zorlu Center. Además, en la estación de Gayrettepe puede hacer transbordo a la línea M11, que viene del aeropuerto de Estambul.
 - **Metrobüs:** la parada de Zincirlikuyu está junto al complejo, lo que resulta práctico para quien llega desde el lado asiático por el puente del Bósforo.
 - **Taxi:** los viernes por la tarde, el cruce de Zincirlikuyu es de los más atascados de la ciudad. Muchos asistentes llegan en metro y se marchan en taxi cuando el tráfico ya ha bajado.
 
-En enero, Estambul es fría y a menudo lluviosa, y alguna vez nieva. El trayecto desde Gayrettepe es corto pero está muy expuesto, así que casi todo el mundo acude bien abrigado.
+En enero, Estambul es fría y a menudo lluviosa, y alguna vez nieva. Desde Gayrettepe se llega por un túnel peatonal, pero conviene llevar un buen abrigo para la salida.
 
 ## Cómo funciona una noche de concierto en Zorlu PSM
 

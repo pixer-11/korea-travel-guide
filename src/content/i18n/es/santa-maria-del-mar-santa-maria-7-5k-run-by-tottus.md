@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: santa-maria-del-mar-santa-maria-7-5k-run-by-tottus
-srcHash: '4c44ac4625f6'
+srcHash: 'c96de967179c'
 title: 'Santa María 7.5K Run by Tottus: fechas, inscripción y sede (Santa María del Mar)'
 description: La Santa María 7.5K Run by Tottus es una carrera de calle con sede en el Balneario de Santa María del Mar, un pequeño distrito playero de la costa sur de Lima. La fecha de esta edición es el sábado 30 de enero de 2027.
 quickAnswer: La Santa María 7.5K Run by Tottus es una carrera de calle con sede en el Balneario de Santa María del Mar, un pequeño distrito playero de la costa sur de Lima. La fecha de esta edición es el sábado 30 de enero de 2027. Las distancias van desde un sprint infantil de 50 m hasta los 7,5 km, por lo que muchas familias se inscriben juntas. La organización y las inscripciones corren a cargo de Sports Perú Entertainment.
@@ -11,11 +11,11 @@ faq:
   - q: ¿Qué distancias hay y pueden participar los niños?
     a: Las distancias van desde un sprint de 50 m hasta la carrera principal de 7,5 km, de modo que niños y adultos pueden correr la misma mañana. Las categorías de edad de cada distancia las fija Sports Perú Entertainment, la empresa organizadora.
   - q: ¿Cómo se llega a Santa María del Mar desde el centro de Lima?
-    a: Hay que tomar la Panamericana Sur en dirección sur durante unos 50 km. La salida a Santa María del Mar se encuentra entre Punta Negra y San Bartolo. Sin tráfico, el trayecto en coche dura alrededor de una hora, aunque los fines de semana de verano la afluencia hacia las playas suele alargarlo. También cubren la ruta los autobuses que parten hacia el sur desde el Puente Atocongo y las aplicaciones de transporte.
+    a: Hay que tomar la Panamericana Sur en dirección sur durante unos 50 km. La salida a Santa María del Mar se encuentra después de pasar San Bartolo. Sin tráfico, el trayecto en coche dura alrededor de una hora, aunque los fines de semana de verano la afluencia hacia las playas suele alargarlo. También cubren la ruta los autobuses que parten hacia el sur desde el Puente Atocongo y las aplicaciones de transporte.
   - q: ¿Qué tiempo hace en una carrera de enero?
     a: En Lima, enero es pleno verano. En la costa suele hacer sol y bastante humedad, y en el malecón apenas hay sombra, así que los corredores acostumbran a llevar gorra y protector solar. Por efecto de la corriente de Humboldt, el mar se mantiene frío durante todo el año.
   - q: ¿Qué hay cerca para después de la carrera?
-    a: Justo al sur queda San Bartolo, con una playa extensa y abundantes restaurantes. Al norte están Punta Hermosa y Punta Negra, dos pueblos de surf. Más al sur se encuentra Pucusana, una caleta de pescadores desde donde salen paseos en bote para ver lobos marinos.
+    a: Justo al norte queda San Bartolo, con una playa extensa y abundantes restaurantes. Al norte están Punta Hermosa y Punta Negra, dos pueblos de surf. Más al sur se encuentra Pucusana, una caleta de pescadores desde donde salen paseos en bote para ver lobos marinos.
 ---
 
 ## Una carrera en la costa limeña en pleno verano
@@ -46,7 +46,7 @@ Es un entorno compacto. Con calles cortas y casas bajas, el océano nunca queda 
 
 ## Rumbo al sur por la Panamericana Sur
 
-Solo hace falta conocer una carretera: la Panamericana Sur. Sale de Lima en dirección sur y deja atrás Lurín, Punta Hermosa y Punta Negra. La salida a Santa María del Mar está cerca del kilómetro 50, entre Punta Negra y San Bartolo.
+Solo hace falta conocer una carretera: la Panamericana Sur. Sale de Lima en dirección sur y deja atrás Lurín, Punta Hermosa y Punta Negra. La salida a Santa María del Mar está cerca del kilómetro 50, después de pasar San Bartolo.
 
 Desde Miraflores o Barranco, el trayecto en coche suele rondar la hora con la vía despejada. Las mañanas de fin de semana en verano, en cambio, son otra historia: el tráfico hacia las playas va en aumento, y los corredores suelen contar con un margen adicional. Muchos comparten coche, porque en un balneario tan pequeño el aparcamiento se llena enseguida los días de carrera.
 
@@ -81,8 +81,8 @@ Esa mañana, la zona de salida la llenan sobre todo limeños que han bajado en c
 
 Casi nadie regresa directamente a Lima. La mayoría se queda el día en la costa, donde los balnearios están muy próximos entre sí.
 
-- **San Bartolo**, justo al sur, ofrece una playa extensa, un malecón y más sitios donde comer que Santa María.
-- **Punta Hermosa** y **Punta Negra**, inmediatamente al norte, son pueblos de surf. Peña Hermosa y Señoritas figuran entre las rompientes que atraen a los surfistas limeños.
+- **San Bartolo**, justo al norte, ofrece una playa extensa, un malecón y más sitios donde comer que Santa María.
+- **Punta Hermosa** y **Punta Negra**, más al norte, son pueblos de surf. Caballeros y Señoritas figuran entre las rompientes que atraen a los surfistas limeños.
 - **Pucusana**, más al sur, es una caleta de pescadores en plena actividad, desde donde pequeñas embarcaciones llevan a los visitantes a ver los lobos marinos.
 
 En esta costa, la comida obligada después de la carrera es el ceviche, que suele tomarse al mediodía, como es costumbre en el Perú. Los corredores que prefieren evitar el tráfico de la Panamericana suelen pasar la noche en San Bartolo o Punta Hermosa y volver en coche el domingo.

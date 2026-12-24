@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: buenos-aires-tan-bionica-en-buenos-aires
-srcHash: '3e8a4c44ff0c'
+srcHash: '7f46caa4dc99'
 title: 'Tan Biónica en Buenos Aires: fechas, entradas y sede (Buenos Aires)'
 description: Tan Biónica toca dos noches seguidas en el Movistar Arena de Villa Crespo, en Buenos Aires, el 11 y el 12 de febrero de 2027.
-quickAnswer: Tan Biónica toca dos noches seguidas en el Movistar Arena de Villa Crespo, en Buenos Aires, el 11 y el 12 de febrero de 2027. Las entradas y los detalles del evento figuran en la agenda del propio recinto. La mayoría del público llega en la línea B del subte, que tiene paradas en las estaciones Dorrego y Malabia, o bien en taxi o con alguna aplicación de transporte.
+quickAnswer: Tan Biónica toca dos noches seguidas en el Movistar Arena de Villa Crespo, en Buenos Aires, el 11 y el 12 de febrero de 2027. Las entradas y los detalles del evento figuran en la agenda del propio recinto. La mayoría del público llega en la línea B del subte hasta la estación Dorrego, o bien en taxi o con alguna aplicación de transporte.
 faq:
   - q: ¿Cuándo y dónde son los conciertos de Tan Biónica en Buenos Aires?
     a: Las fechas son el 11 y el 12 de febrero de 2027, es decir, un jueves y un viernes. Las dos noches son en el Movistar Arena, situado en la calle Humboldt del barrio porteño de Villa Crespo.
   - q: ¿Cómo se llega al Movistar Arena en transporte público?
-    a: La línea B del subte recorre la avenida Corrientes. Hay que bajarse en la estación Dorrego o en Malabia y caminar unas pocas cuadras hasta el recinto. Por Corrientes pasan también varias líneas de colectivo. Como el subte no funciona toda la noche, la mayoría del público vuelve en taxi o con una aplicación de transporte al terminar el concierto.
+    a: La línea B del subte recorre la avenida Corrientes. Bájese en la estación Dorrego y camine unas pocas cuadras hasta el recinto. Por Corrientes pasan también varias líneas de colectivo. Como el subte no funciona toda la noche, la mayoría del público vuelve en taxi o con una aplicación de transporte al terminar el concierto.
   - q: ¿Dónde se venden las entradas?
     a: En la web oficial del Movistar Arena aparece el evento junto con los enlaces de venta, las categorías de ubicación y los precios de cada sector. El público local suele comprar por el canal del propio recinto para no caer en las entradas falsas de los revendedores callejeros.
   - q: ¿Qué tiempo hace en Buenos Aires en febrero?
@@ -38,7 +38,7 @@ En la web oficial del Movistar Arena están la agenda de eventos, el plano de ub
 
 ## Cómo llegar a Villa Crespo
 
-La línea B del subte circula por debajo de la avenida Corrientes. La mayoría de los asistentes se baja en Dorrego o en Malabia; desde cualquiera de las dos, basta un breve paseo entre cuadras residenciales para llegar al recinto. La línea arranca en la estación Leandro N. Alem, cerca de Plaza de Mayo, lo que la convierte en la opción de transporte público más sencilla para quien se aloja en un hotel del centro.
+La línea B del subte circula por debajo de la avenida Corrientes. Dorrego es la estación más cercana al recinto y desde Malabia el paseo por las calles residenciales es más largo. La línea arranca en la estación Leandro N. Alem, cerca de Plaza de Mayo, lo que la convierte en la opción de transporte público más sencilla para quien se aloja en un hotel del centro.
 
 Por Corrientes pasan también muchos colectivos. Lo complicado es la vuelta. Como el subte no funciona toda la noche, la mayoría de la gente regresa en taxi o con una aplicación de transporte cuando el concierto termina tarde. Es normal que en Humboldt cueste conseguir coche, porque miles de personas salen a la vez; caminar unas cuadras hacia Corrientes suele facilitar las cosas.
 
@@ -61,7 +61,7 @@ Para quien llega en avión a ver los conciertos, Villa Crespo y el vecino Palerm
 
 Con los conciertos por la noche, el día queda libre para otros planes:
 
-- **Parque Centenario**: este parque verde y circular queda a un corto trayecto hacia el este y suele llenarse de corredores y familias.
+- **Parque Centenario**: este parque verde y circular queda a un corto trayecto hacia el sureste y suele llenarse de corredores y familias.
 - **Palermo Soho**: sus calles empedradas, repletas de tiendas y cafés, rodean la Plaza Serrano.
 - **Tiendas de fábrica de la avenida Corrientes**: los locales de ropa se concentran en torno a Aguirre y Gurruchaga, en Villa Crespo.
 - **Cementerio de la Chacarita**: es enorme y mucho más tranquilo que el de la Recoleta.

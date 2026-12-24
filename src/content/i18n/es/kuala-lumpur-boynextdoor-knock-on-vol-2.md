@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-boynextdoor-knock-on-vol-2
-srcHash: '31081da694ae'
+srcHash: 'cf02b5540297'
 title: 'BOYNEXTDOOR KNOCK ON Vol.2 en Kuala Lumpur: fechas, entradas y recinto'
 description: La cita de BOYNEXTDOOR KNOCK ON Vol.2 en Kuala Lumpur es el 26 de diciembre de 2026 en el Unifi Arena de Bukit Jalil. Este pabellón cubierto forma parte del Complejo Deportivo Nacional, al sur del centro de la ciudad.
 quickAnswer: La cita de BOYNEXTDOOR KNOCK ON Vol.2 en Kuala Lumpur es el 26 de diciembre de 2026 en el Unifi Arena de Bukit Jalil. Este pabellón cubierto se encuentra dentro del Complejo Deportivo Nacional, al sur del centro de la ciudad. Lo habitual es llegar en la línea Sri Petaling del LRT hasta la estación de Bukit Jalil y cruzar después a pie el recinto deportivo. Las categorías de entradas y la distribución de asientos dependen del promotor del espectáculo.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cuándo y dónde es el BOYNEXTDOOR KNOCK ON Vol.2 de Kuala Lumpur?
     a: Es el sábado 26 de diciembre de 2026, en el Unifi Arena del Complejo Deportivo Nacional de Bukit Jalil, al sur del centro de Kuala Lumpur. Muchos vecinos siguen llamando al recinto por su antiguo nombre, Axiata Arena.
   - q: ¿Cuál es la forma más sencilla de llegar al Unifi Arena?
-    a: Tome la línea Sri Petaling del LRT hasta la estación de Bukit Jalil y cruce a pie el complejo deportivo hasta el pabellón. Desde KL Sentral o Bukit Bintang, el transbordo a la línea Sri Petaling se hace en Hang Tuah o en Masjid Jamek. La alternativa habitual es Grab, aunque al terminar el concierto las carreteras se colapsan.
+    a: Tome la línea Sri Petaling del LRT hasta la estación de Bukit Jalil y cruce a pie el complejo deportivo hasta el pabellón. Desde KL Sentral o Bukit Bintang, tome el monorraíl hasta Hang Tuah y haga transbordo a la línea Sri Petaling. La alternativa habitual es Grab, aunque al terminar el concierto las carreteras se colapsan.
   - q: ¿Dónde suelen comer los fans cerca del recinto?
-    a: Junto al complejo deportivo está el centro comercial Pavilion Bukit Jalil, con un patio de comidas y numerosos restaurantes. Para cenar tarde, las cafeterías y los puestos mamak del cercano barrio de Sri Petaling quedan a un breve trayecto.
+    a: En Bukit Jalil City está el centro comercial Pavilion Bukit Jalil, con un patio de comidas y numerosos restaurantes. Para cenar tarde, las cafeterías y los puestos mamak del cercano barrio de Sri Petaling quedan a un breve trayecto.
   - q: ¿Qué tiempo hace en Kuala Lumpur a finales de diciembre?
     a: A finales de diciembre es temporada del monzón del nordeste. En Kuala Lumpur son frecuentes los aguaceros intensos por la tarde o al anochecer, aunque pasan pronto. Por eso los fans suelen llevar un paraguas plegable o un chubasquero para el trayecto al descubierto desde el LRT.
   - q: ¿Necesito el bastón luminoso oficial?
@@ -32,9 +32,9 @@ Muchos aficionados a los conciertos de Kuala Lumpur siguen conociendo el recinto
 
 ## Hacia el sur en la línea Sri Petaling
 
-La mayoría de los fans llega en tren. La línea Sri Petaling del LRT, que en casi todos los planos aparece en verde y amarillo, para en la **estación de Bukit Jalil**. Desde allí se cruza a pie el complejo deportivo hasta el pabellón. Estos son los recorridos habituales desde los principales intercambiadores del centro:
+La mayoría de los fans llega en tren. La línea Sri Petaling del LRT, la número 4 de color granate, para en la **estación de Bukit Jalil**. Desde allí se cruza a pie el complejo deportivo hasta el pabellón. Estos son los recorridos habituales desde los principales intercambiadores del centro:
 
-- **Desde KL Sentral:** tome la línea Kelana Jaya del LRT o el monorraíl hasta Hang Tuah o Masjid Jamek y haga transbordo allí a la línea Sri Petaling en dirección sur.
+- **Desde KL Sentral:** tome la línea Kelana Jaya del LRT hasta Masjid Jamek o el monorraíl hasta Hang Tuah y cambie a la línea Sri Petaling en dirección a Putra Heights.
 - **Desde Bukit Bintang:** el monorraíl llega hasta Hang Tuah, donde se hace transbordo a la línea Sri Petaling.
 - **En Grab:** en Kuala Lumpur, las aplicaciones de transporte son la alternativa por defecto. Para llegar funcionan sin problema, pero al acabar el concierto las carreteras que rodean el complejo deportivo se atascan enseguida.
 
@@ -72,6 +72,6 @@ Diciembre coincide además con el monzón del nordeste. En Kuala Lumpur eso suel
 
 ## Alrededor del pabellón, antes y después
 
-No hace falta volver al centro para comer. Junto al complejo deportivo se levanta **Pavilion Bukit Jalil**, un gran centro comercial inaugurado en 2021 que cuenta con un patio de comidas y una larga hilera de restaurantes. El público suele quedar allí antes del concierto.
+No hace falta volver al centro para comer. En Bukit Jalil City se encuentra **Pavilion Bukit Jalil**, un gran centro comercial inaugurado en 2021 que cuenta con un patio de comidas y una larga hilera de restaurantes. El público suele quedar allí antes del concierto.
 
 A un breve trayecto hacia el norte está **Sri Petaling**, un barrio residencial lleno de cafeterías chinas y de puestos mamak que cierran tarde. Un teh tarik con roti canai en cualquiera de ellos es la cena clásica malasia después de un concierto. Si le sobran días antes o después, Bukit Bintang, las Torres Gemelas Petronas y la plaza Merdeka están en la misma red ferroviaria que lleva a Bukit Jalil.

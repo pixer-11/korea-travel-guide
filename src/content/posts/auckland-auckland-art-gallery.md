@@ -68,6 +68,7 @@ faq:
     a: "Albert Park is right outside, and Auckland Central City Library is next door on Lorne Street. Queen Street is a block west, and the Sky Tower is about a 10-minute walk away."
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Stone Château, Timber Canopy
@@ -91,7 +92,7 @@ Major touring exhibitions change through the year. The official website lists wh
 
 ## Getting to Kitchener Street
 
-The gallery is at 1 Kitchener Street, on the corner with Wellesley Street East. It's an uphill block east of Queen Street. From Britomart Transport Centre, where the trains and most harbour ferries come in, the walk is about 10–15 minutes up through the CBD.
+The gallery is at 1 Kitchener Street, on the corner with Wellesley Street East. It's an uphill block east of Queen Street. Te Waihorotiu is the closest train station, less than 10 minutes away on foot, while Waitematā Station and the Downtown Ferry Terminal are about a 15-minute walk away.
 
 Buses along Queen Street and Wellesley Street stop within a few minutes' walk. Parking in the central city is expensive and scarce. Public transport or walking makes more sense, especially if you're combining the gallery with the waterfront.
 
@@ -121,4 +122,4 @@ If you're starting from the waterfront, go in the morning, around the 10am openi
 
 You come out straight into Albert Park, a Victorian park with fountains, formal flower beds and old trees on a rise above the CBD. It's the easy place to sit and talk over what you've just seen. The University of Auckland campus continues uphill beyond it.
 
-Next door on Lorne Street is Auckland Central City Library. Queen Street's shops are a block west. The Sky Tower is about a 10-minute walk southwest if you want to see the city from above afterwards.
+Next door on Lorne Street is Auckland Central City Library. Queen Street's shops are a block west. If you want to see the city from above afterwards, walk northwest to the Sky Tower at the corner of Victoria and Federal Streets.

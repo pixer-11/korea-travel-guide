@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-malaysia-muslim-festival
-srcHash: '20026524bec1'
+srcHash: '5a82537b09f3'
 title: 'Malaysia Muslim Festival: fechas, entradas y recinto (Kuala Lumpur)'
 description: Las fechas del Malaysia Muslim Festival son del 28 al 31 de enero de 2027, en el World Trade Centre Kuala Lumpur (WTC KL), el antiguo PWTC de Jalan Tun Ismail.
 quickAnswer: Las fechas del Malaysia Muslim Festival son del 28 al 31 de enero de 2027, en el World Trade Centre Kuala Lumpur (WTC KL), el antiguo PWTC de Jalan Tun Ismail. Este festival anual de cultura islámica reúne exposiciones, instalaciones interactivas y conferencias, y justo al lado del recinto se encuentra la estación de LRT de PWTC. Para recorrer las exposiciones basta con media jornada; si quiere asistir a alguna conferencia, conviene reservarle el día entero.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el Malaysia Muslim Festival 2027?
     a: Las fechas son del 28 al 31 de enero de 2027 (de jueves a domingo), en el World Trade Centre Kuala Lumpur, en Jalan Tun Ismail. El recinto sigue siendo conocido por muchos como PWTC, su antiguo nombre.
   - q: ¿Cuál es la forma más sencilla de llegar al WTC Kuala Lumpur?
-    a: En LRT, hasta la estación de PWTC, en las líneas Ampang y Sri Petaling. Está junto al complejo y una pasarela cubierta lleva hasta el recinto. La estación de Sultan Ismail, del monorraíl de KL, también queda a poca distancia a pie, y los conductores de Grab reconocen tanto «PWTC» como «WTC Kuala Lumpur».
+    a: En LRT, hasta la estación de PWTC, en las líneas Ampang y Sri Petaling. Está junto al complejo y una pasarela cubierta lleva hasta el recinto. Desde la estación de LRT de Sultan Ismail también puede llegar a pie, y los conductores de Grab reconocen tanto «PWTC» como «WTC Kuala Lumpur».
   - q: ¿Qué se puede hacer en el festival?
     a: Es un festival de cultura islámica con exposiciones, instalaciones interactivas y conferencias. Media jornada basta para ver las exposiciones, y un día completo permite asistir además a una o varias conferencias.
   - q: ¿Pueden asistir personas no musulmanas? ¿Cómo deben vestir?
@@ -48,7 +48,7 @@ El tren es la forma más sencilla de llegar. La **estación de LRT de PWTC**, en
 
 Otras alternativas:
 
-- La **estación de Sultan Ismail** (monorraíl de KL, además de las líneas Ampang y Sri Petaling) queda a poca distancia a pie, aunque hay que cruzar calles con mucho tráfico.
+- Desde la **estación de Sultan Ismail** (líneas Ampang y Sri Petaling del LRT) también puede llegar a pie, aunque tendrá que cruzar calles con mucho tráfico.
 - **Grab** es la aplicación de transporte con conductor más habitual en KL. Al escribir «PWTC» o «WTC Kuala Lumpur», normalmente marca la entrada correcta.
 - Quien vaya **en coche** tendrá que usar los aparcamientos del propio complejo. Los fines de semana con convenciones se llenan, y Jalan Tun Ismail se colapsa a la vez.
 
@@ -82,7 +82,7 @@ Casi todo es cuestión de sentido común, pero algunas costumbres facilitan la v
 
 El festival es un buen punto de partida para explorar esta zona de la ciudad. Algunos lugares que merece la pena conocer:
 
-- **Chow Kit**: el mercado de productos frescos y los puestos del Bazaar Baru Chow Kit quedan a un corto paseo o a una parada de monorraíl. Lo mejor es visitarlos por la mañana, cuando el género está recién llegado.
+- **Chow Kit**: puede llegar a pie al mercado de productos frescos y a los puestos del Bazaar Baru Chow Kit. Lo mejor es visitarlos por la mañana, cuando el género está recién llegado.
 - **Kampung Baru**: este pueblo malayo de casas de madera ha sobrevivido con las Torres Petronas como telón de fondo. Es famoso por el *nasi lemak* y por sus puestos de arroz malayo, y está a un breve trayecto en Grab hacia el este.
 - **Masjid Jamek**: una de las mezquitas más antiguas de KL, construida en 1909 en la confluencia de los ríos Klang y Gombak. Se encuentra unas pocas paradas de LRT al sur.
 - **Masjid Negara y Museo de Artes Islámicas de Malasia (Islamic Arts Museum Malaysia)**: la Mezquita Nacional y el museo están uno junto al otro, cerca de los Lake Gardens. Juntos forman el complemento natural, para otro día, de las exposiciones del festival.

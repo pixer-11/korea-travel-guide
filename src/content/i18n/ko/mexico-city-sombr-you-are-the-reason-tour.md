@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: '01311f252ab1'
+srcHash: '5da11ffd0f6a'
 title: '솜버 ''유 아 더 리즌'' 투어 멕시코시티 공연: 일정, 티켓, 공연장 안내'
 description: 솜버(Sombr)의 '유 아 더 리즌(You Are the Reason)' 투어 멕시코시티 공연 일정은 2027년 1월 29일, 장소는 콜로니아 나폴레스(Colonia Nápoles)의 펩시 센터 WTC(Pepsi Center WTC)입니다.
 quickAnswer: 솜버(Sombr)의 '유 아 더 리즌(You Are the Reason)' 투어 멕시코시티 공연 일정은 2027년 1월 29일, 장소는 콜로니아 나폴레스(Colonia Nápoles)의 펩시 센터 WTC(Pepsi Center WTC)입니다. 이곳은 인수르헨테스 수르 대로(Avenida Insurgentes Sur)에 자리한 세계무역센터 단지 안의 실내 아레나입니다. 메트로부스 1호선 폴리포룸(Poliforum) 정류장에서 조금만 걸으면 도착합니다.
@@ -42,7 +42,7 @@ faq:
 - **차량 호출 서비스**: 우버(Uber)와 디디(DiDi) 모두 시내 전역에서 널리 쓰입니다. 다만 공연 시간이 다가오면 인수르헨테스 대로변 하차 지점이 몹시 붐빕니다.
 - **도보**: 콘데사 남쪽이나 델 바예(Del Valle)에서는 나무 그늘이 드리운 평탄한 골목길을 따라 걸어올 수 있습니다.
 
-동네에는 거대한 투우장인 플라사 메히코(Plaza México)가 있고, 몇 블록 서쪽에는 에스타디오 시우다드 데 로스 데포르테스(Estadio Ciudad de los Deportes)가 있습니다. 인수르헨테스를 따라 더 남쪽으로 내려가면 오래된 나무가 빽빽한 저지대 공원 파르케 운디도(Parque Hundido)가 나옵니다.
+WTC 남쪽의 시우다드 데 로스 데포르테스 지구에는 거대한 투우장인 플라사 메히코(Plaza México)와 에스타디오 시우다드 데 로스 데포르테스(Estadio Ciudad de los Deportes)가 있습니다. 인수르헨테스를 따라 더 남쪽으로 내려가면 오래된 나무가 빽빽한 저지대 공원 파르케 운디도(Parque Hundido)가 나옵니다.
 
 ## 앙코르가 끝난 뒤 나폴레스를 빠져나가는 법
 

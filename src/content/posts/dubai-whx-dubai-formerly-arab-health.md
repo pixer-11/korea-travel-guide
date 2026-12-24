@@ -23,7 +23,7 @@ gallery: []
 tags:
   - dubai
   - event
-quickAnswer: WHX Dubai (formerly Arab Health) dates are January 25-28, 2027, Monday to Thursday, and the venue is split between Dubai Exhibition Centre at Expo City and Dubai World Trade Centre in Dubai. Registration, tickets and the schedule are on the organiser's site, worldhealthexpo.com. The two venues sit at either end of the Metro Red Line, so most attendees divide their days by venue.
+quickAnswer: WHX Dubai (formerly Arab Health) dates are January 25-28, 2027, Monday to Thursday, and the venue is split between Dubai Exhibition Centre at Expo City and Dubai World Trade Centre in Dubai. Registration, tickets and the schedule are on the organiser's site, worldhealthexpo.com. The two venues are far apart on the Metro Red Line, so most attendees divide their days by venue.
 faq:
   - q: When is WHX Dubai 2027?
     a: The dates are January 25-28, 2027, Monday to Thursday. The organiser lists daily hours and the conference programme at worldhealthexpo.com.
@@ -32,13 +32,14 @@ faq:
   - q: How do I get tickets for WHX Dubai?
     a: Entry is by badge registration on the organiser's site, worldhealthexpo.com. Visitor, conference delegate and exhibitor options are all there, and conference pricing is posted on the same site.
   - q: Which Metro stations serve the venues?
-    a: World Trade Centre station on the Red Line serves Dubai World Trade Centre. Expo 2020 station, at the end of the Red Line's Expo branch, serves Dubai Exhibition Centre. To get between them, change at Jabal Ali.
+    a: World Trade Centre station on the Red Line serves Dubai World Trade Centre. Expo 2020 station, at the end of the Red Line's Expo branch, serves Dubai Exhibition Centre. You can travel directly between the two stations on the Red Line.
   - q: Is WHX Dubai the same event as Arab Health?
     a: Yes. WHX Dubai is the healthcare trade event formerly called Arab Health, now under the World Health Expo name.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.worldhealthexpo.com/events/healthcare/dubai/choose-your-ticket-medica/
+updatedDate: '2026-12-24'
 ---
 
 ## A trade show spread across two venues
@@ -70,7 +71,7 @@ The Dubai Metro Red Line connects both venues. Most attendees use it rather than
 
 - **For Dubai World Trade Centre:** World Trade Centre station on the Red Line has a covered link toward the exhibition halls.
 - **For Expo City:** Expo 2020 station is the end of the Red Line's Expo branch and sits right at the site.
-- **Between the two:** on the Red Line, trains bound for Expo 2020 branch off at Jabal Ali station. Riders heading for UAE Exchange change there.
+- **Between the two:** from World Trade Centre, take a Red Line train marked Expo 2020 and stay on until the last stop.
 
 Door to door by Metro, the trip between venues takes most of an hour. That is why people who need both venues usually split their days by venue instead of switching back and forth. Taxis from the official RTA fleet queue outside both venues, and Careem and Uber also operate across the city.
 

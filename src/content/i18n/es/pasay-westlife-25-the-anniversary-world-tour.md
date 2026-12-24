@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pasay-westlife-25-the-anniversary-world-tour
-srcHash: 'f828019da2bf'
+srcHash: '468ce96a2c3c'
 title: 'Westlife - 25: The Anniversary World Tour: fechas, entradas y recinto (Pasay)'
 description: 'La gira Westlife - 25: The Anniversary World Tour llega al SM Mall of Asia Arena de Pasay con dos conciertos junto a la bahía de Manila, programados para el 20-21 de enero de 2027.'
 quickAnswer: 'La gira Westlife - 25: The Anniversary World Tour llega al SM Mall of Asia Arena de Pasay con dos conciertos junto a la bahía de Manila, programados para el 20-21 de enero de 2027. El recinto forma parte del complejo Mall of Asia, en Bay City, muy cerca del aeropuerto NAIA. La mayoría del público llega en Grab o en taxi. También se puede tomar la LRT-1 hasta la estación EDSA y completar el último tramo con un breve trayecto de enlace.'
@@ -28,7 +28,7 @@ Cabe esperar una noche repleta de éxitos y concebida como celebración del aniv
 
 ## El recinto a orillas de la bahía de Manila
 
-El SM Mall of Asia Arena es un gran pabellón cubierto situado en el extremo occidental del complejo Mall of Asia. Se levanta sobre terrenos ganados al mar en Bay City, donde Pasay se encuentra con el agua. En configuración de concierto admite hasta unas 20.000 personas, repartidas entre la pista y unas gradas escalonadas que rodean el fondo del escenario.
+El SM Mall of Asia Arena es un gran pabellón cubierto situado en el complejo Mall of Asia, en la esquina de J.W. Diokno Boulevard y Coral Way. Se levanta sobre terrenos ganados al mar en Bay City, donde Pasay se encuentra con el agua. En configuración de concierto admite hasta unas 20.000 personas, repartidas entre la pista y unas gradas escalonadas que rodean el fondo del escenario.
 
 Visto desde fuera, parece una carcasa curva de vidrio y metal. Las amplias explanadas que lo rodean absorben a la multitud a la entrada y a la salida. Tanto el SMX Convention Center como el propio SM Mall of Asia, uno de los mayores centros comerciales del país, quedan a pocos minutos a pie. Por eso, durante la espera nunca faltan comida, aseos ni aire acondicionado cerca.
 

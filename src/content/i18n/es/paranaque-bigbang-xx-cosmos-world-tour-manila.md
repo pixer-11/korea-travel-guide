@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paranaque-bigbang-xx-cosmos-world-tour-manila
-srcHash: '50ed19a4a43e'
+srcHash: 'aacb2bac503c'
 title: 'BIGBANG XX: COSMOS World Tour en Manila: fechas, entradas y recinto (Parañaque)'
 description: 'BIGBANG XX: COSMOS World Tour Manila es un concierto de una sola noche, el 20 de febrero de 2027, en el SMDC Festival Grounds de la ciudad de Parañaque.'
 quickAnswer: 'BIGBANG XX: COSMOS World Tour Manila es un concierto de una sola noche, el 20 de febrero de 2027, en el SMDC Festival Grounds de la ciudad de Parañaque. Las entradas se venden a través de ticketmaster.ph. La mayoría de los fans llega al recinto en Grab o en taxi por el distrito costero del bulevar Macapagal (Macapagal Boulevard), a poca distancia en coche del aeropuerto NAIA.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas oficiales?
     a: Las entradas se venden a través de Ticketmaster Philippines, en ticketmaster.ph. Los promotores del concierto son AEG Presents Asia, Ovation Productions y YG Entertainment.
   - q: ¿Cómo se llega al SMDC Festival Grounds?
-    a: La mayoría de los fans llega en Grab, en taxi o en coche particular por el bulevar Macapagal, la autopista NAIA (NAIA Expressway) o el bulevar Roxas (Roxas Boulevard). Ninguna línea ferroviaria tiene parada en el recinto, y desde las estaciones más cercanas de la Línea 1 del LRT, como Baclaran y EDSA, todavía hace falta un trayecto en vehículo.
+    a: La mayoría de los fans llega en Grab, en taxi o en coche particular por el bulevar Macapagal, la autopista NAIA (NAIA Expressway) o el bulevar Roxas (Roxas Boulevard). El tren no llega al recinto, así que tome la línea 1 del LRT hasta Redemptorist–Aseana y continúe en taxi o Grab.
   - q: ¿El recinto es cubierto?
     a: No. El SMDC Festival Grounds es una explanada para conciertos al aire libre. En Manila, febrero corresponde a la estación seca, así que las noches suelen ser cálidas y húmedas, y los fans tienden a vestirse pensando en el calor y en largas horas de pie.
   - q: ¿Dónde suelen alojarse los fans?
@@ -44,7 +44,7 @@ Ninguna línea ferroviaria tiene parada en el recinto, así que la mayoría del 
 - **Autopista NAIA (NAIA Expressway)**: une las terminales del aeropuerto con la zona.
 - **Bulevar Roxas (Roxas Boulevard) y la carretera costera (Coastal Road)**: el acceso para quienes vienen de Manila y Cavite.
 
-Las opciones ferroviarias más cercanas son estaciones de la Línea 1 del LRT, como Baclaran y EDSA, aunque desde ellas hay que seguir en vehículo, porque el recinto no queda a distancia a pie. En una semana cualquiera, el tráfico de la tarde-noche en las vías de acceso ya es intenso, y un gran concierto lo agrava.
+Tome la línea 1 del LRT hasta Redemptorist–Aseana y continúe en taxi o Grab hasta el recinto. En una semana cualquiera, el tráfico de la tarde-noche en las vías de acceso ya es intenso, y un gran concierto lo agrava.
 
 Los fans internacionales aterrizan en el Aeropuerto Internacional Ninoy Aquino. De todos los grandes recintos de Metro Manila, este es uno de los más próximos a las terminales.
 
@@ -62,4 +62,4 @@ En los recintos de conciertos de Manila, la revisión de bolsos por parte del pe
 
 Como el recinto forma parte del corredor de Entertainment City, hay alojamiento muy cerca. Los complejos hoteleros integrados Okada Manila, City of Dreams Manila y Solaire se suceden a lo largo de la misma franja costera; son opciones más caras, pero quedan muy a mano del recinto. Quienes viajan con un presupuesto más ajustado suelen alojarse en Pasay o en los alrededores del aeropuerto.
 
-Para comer antes del concierto, los grandes referentes son Ayala Malls Manila Bay y SM Mall of Asia, en Pasay. Ambos cuentan con patios de comidas y restaurantes de cadena acostumbrados a recibir multitudes. En los días despejados, además, muchos visitantes contemplan la puesta de sol sobre la bahía de Manila desde el paseo marítimo de SM Mall of Asia, un ritual muy anterior a cualquier concierto.
+Para comer antes del concierto, los grandes referentes son Ayala Malls Manila Bay en Parañaque y SM Mall of Asia en Pasay. Ambos cuentan con patios de comidas y restaurantes de cadena acostumbrados a recibir multitudes. En los días despejados, además, muchos visitantes contemplan la puesta de sol sobre la bahía de Manila desde el paseo marítimo de SM Mall of Asia, un ritual muy anterior a cualquier concierto.

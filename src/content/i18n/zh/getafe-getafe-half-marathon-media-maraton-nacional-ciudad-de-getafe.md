@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: '9bba064ed421'
+srcHash: '9ac1f5aed2cc'
 title: 赫塔费半程马拉松（Media Maratón Nacional Ciudad de Getafe）：比赛日期、报名与场地（赫塔费）
 description: 赫塔费半程马拉松（Media Maratón Nacional Ciudad de Getafe）是一场21.097公里的公路赛，举办地赫塔费紧邻马德里南侧。
 quickAnswer: 赫塔费半程马拉松（Media Maratón Nacional Ciudad de Getafe）是一场21.097公里的公路赛，举办地赫塔费紧邻马德里南侧。第27届的比赛日期为2027年1月31日（星期日），上午10:30在胡安·德波旁大道（Avenida Juan de Borbón）鸣枪，起点紧挨胡安·德拉谢尔瓦体育场（Estadio Juan de la Cierva）。从马德里出发的跑者大多搭乘近郊铁路C-4线或地铁12号线前往。
@@ -15,7 +15,7 @@ faq:
   - q: 1月下旬在赫塔费比赛，天气通常如何？
     a: 1月下旬，中部高原的清晨一般比较寒冷，到上午十点前后会温和一些，空气干燥。跑者通常会在起跑时套一件可以随手丢弃的旧上衣，再戴上手套。
   - q: 赛后在赫塔费附近可以看些什么？
-    a: 天使山（Cerro de los Ángeles）是赫塔费南部的一座小山丘，山顶矗立着耶稣圣心纪念碑，还能远眺马德里。市中心则有抹大拉的圣玛利亚主教座堂（Catedral de Santa María Magdalena）。
+    a: 天使山（Cerro de los Ángeles）是赫塔费市中心以东的一座小山丘，山顶矗立着耶稣圣心纪念碑，还能远眺马德里。市中心则有抹大拉的圣玛利亚主教座堂（Catedral de Santa María Magdalena）。
 ---
 
 ## 马德里南郊的冬季半马
@@ -53,7 +53,7 @@ faq:
 
 大多数跑者乘火车前来，周日早上这也是最省心的选择。主要线路如下：
 
-- **近郊铁路C-4线**：从马德里的阿托查站（Atocha）和太阳门站（Sol）出发，途经赫塔费，在赫塔费中心站（Getafe Centro）、赫塔费第三区站（Getafe Sector 3）、玛格丽塔大学站（Las Margaritas Universidad）和埃尔卡萨尔站（El Casar）停靠。
+- **近郊铁路C-4线**：从马德里的太阳门站（Sol）和阿托查站（Atocha）前往赫塔费，依次停靠玛格丽塔大学站（Las Margaritas Universidad）、赫塔费中心站（Getafe Centro）和赫塔费第三区站（Getafe Sector 3）。
 - **地铁12号线（MetroSur）**：在赫塔费城内环行一圈，沿途设有赫塔费中央站（Getafe Central）、胡安·德拉谢尔瓦站（Juan de la Cierva）、音乐学院站（Conservatorio）、阿隆索·德门多萨站（Alonso de Mendoza）、埃尔卡萨尔站（El Casar）和洛斯埃斯帕尔塔莱斯站（Los Espartales）等站点。
 - **换乘**：C-4线与12号线在赫塔费中央站交汇，从马德里市中心开来的列车可在此换乘。
 
@@ -82,6 +82,6 @@ faq:
 
 ## 赛后游赫塔费
 
-如果双腿还走得动，不妨往南走一小段，去天使山（Cerro de los Ángeles）看看。这座矮丘位于赫塔费境内，历来被称作伊比利亚半岛的地理中心。山顶有耶稣圣心纪念碑和一座隐修小教堂；冬日天气晴朗时，目光可以越过平原，望见马德里的天际线。
+如果双腿还走得动，不妨从赫塔费市中心往东，去天使山（Cerro de los Ángeles）看看。这座矮丘位于赫塔费境内，历来被称作伊比利亚半岛的地理中心。山顶有耶稣圣心纪念碑和一座隐修小教堂；冬日天气晴朗时，目光可以越过平原，望见马德里的天际线。
 
 离城区更近的是抹大拉的圣玛利亚主教座堂（Catedral de Santa María Magdalena），这是赫塔费的主教堂，也是当地教区的主教座所在。附近的步行街平坦好走，正适合放松一下酸胀的小腿。逛完之后搭乘C-4线，很快就能回到阿托查，赶得上在城里吃一顿西班牙式的迟午餐。

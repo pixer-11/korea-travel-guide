@@ -34,9 +34,10 @@ faq:
   - q: How cold is Astana in late January?
     a: Very cold. Astana is one of the coldest capitals in the world, and late-January temperatures regularly sit far below freezing, with wind on top. Visitors usually wear full winter gear and leave it at the arena cloakroom.
   - q: What else is there to see in Astana around the meet?
-    a: 'The Left Bank landmarks are the classic pairing: Bayterek Tower, the Khan Shatyr tent-shaped mall, the Nur Alem sphere from Expo 2017 and Hazrat Sultan Mosque. Several of them are indoors, which helps in January.'
+    a: The classic sights are Bayterek Tower, the tent-shaped Khan Shatyr mall and the Nur Alem sphere from Expo 2017 on the Left Bank, plus Hazrat Sultan Mosque on the Right Bank. Several of them are indoors, which helps in January.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Outside, the steppe wind runs flat across Astana in late January, and the city sits well below freezing for weeks at a time. Inside the Track & Field complex QAZAQSTAN, sprinters in vests are shaking out their legs beside a banked oval. That contrast is the reason to come to an indoor meet here.
@@ -91,7 +92,7 @@ A single-day meet leaves time for the city. Astana's showpiece architecture is o
 - **Bayterek Tower**: the white column topped with a golden sphere, with an observation level inside the ball.
 - **Khan Shatyr**: the vast tent-shaped shopping centre designed by Norman Foster, a warm place to walk on a frozen afternoon.
 - **Nur Alem**: the giant glass sphere built for Expo 2017, now a museum of future energy.
-- **Hazrat Sultan Mosque**: one of the largest mosques in Central Asia, white-domed and open to respectful visitors outside prayer times.
+- **Hazrat Sultan Mosque**: across the river on the Right Bank, this white-domed mosque welcomes respectful visitors outside prayer times.
 
 Daylight is short in late January. Visitors usually sightsee in the morning and early afternoon, then head indoors. The Left Bank's buildings are lit after dark, so it is still worth a taxi ride past them in the evening.
 

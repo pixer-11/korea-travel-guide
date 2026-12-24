@@ -44,6 +44,7 @@ faq:
     a: Luna Park is next door. Acland Street's cake shops are a short walk away, and Fitzroy Street has bars and restaurants. After dark, St Kilda Pier's breakwater is known for its little penguin colony.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## One Friday night on the Esplanade
@@ -91,6 +92,6 @@ A few things locals and regular concertgoers do:
 
 The streets around the theatre stay busy into the evening. Acland Street is a two-minute walk inland and known for its old European cake shops, with windows stacked with cheesecakes and kugelhopf. Fitzroy Street has the bars and late dinner spots.
 
-Late March is early autumn in Melbourne, and evenings on the foreshore are often still mild. St Kilda Pier is a short stroll south. At the breakwater at the end of it, a colony of little penguins comes ashore after dark, and volunteers ask visitors to keep their phone flashes off.
+Late March is early autumn in Melbourne, and evenings on the foreshore are often still mild. Walk northwest along the foreshore to St Kilda Pier. At the breakwater at the end of it, a colony of little penguins comes ashore after dark, and volunteers ask visitors to keep their phone flashes off.
 
 Visitors staying over usually choose St Kilda itself or the CBD. The tram connects the two easily for a Saturday morning return.

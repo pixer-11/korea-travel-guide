@@ -26,7 +26,7 @@ faq:
   - q: Where are tickets sold?
     a: Tickets are on the Live Nation event page at livenation.com, which also covers seating and venue information. Prices are posted there.
   - q: How do people get to Levi's Stadium without a car?
-    a: VTA light rail stops at Great America and Lick Mill stations, both a short walk away. ACE and Capitol Corridor trains stop at Santa Clara–Great America. Riders from San Francisco usually take Caltrain to Mountain View and change to light rail.
+    a: VTA light rail stops at Great America and Lick Mill stations, both a short walk away. Capitol Corridor trains stop at Santa Clara–Great America, and ACE runs special trains for select events. Riders from San Francisco usually take Caltrain to Mountain View and change to light rail.
   - q: What bags are allowed at Levi's Stadium?
     a: The stadium follows the NFL clear-bag policy. A small clear bag or a small clutch goes through security most smoothly.
   - q: Where do fans eat and stay nearby?
@@ -43,6 +43,7 @@ heroImage:
     'y': 18
     top: 10
     bottom: 25
+updatedDate: '2026-12-24'
 ---
 
 ## Eight members, one open-air bowl
@@ -62,7 +63,7 @@ Resale prices for big K-pop stadium dates swing a lot. The safest tickets are th
 The stadium is built around rail, and the trains are the easiest way in and out. The main options:
 
 - **VTA light rail:** Great America and Lick Mill stations are both a short walk from the gates.
-- **ACE and Capitol Corridor trains:** these regional lines stop at Santa Clara–Great America station, right beside the stadium.
+- **ACE and Capitol Corridor trains:** Capitol Corridor trains stop near the stadium at Santa Clara–Great America, with special ACE service for select events.
 - **Caltrain:** riders from San Francisco usually change at Mountain View for VTA light rail.
 - **Flying in:** San José Mineta International Airport (SJC) is the closest airport, a short drive south. SFO is roughly an hour's drive up the peninsula.
 
@@ -83,7 +84,7 @@ Official merchandise lines at stadium K-pop shows are long. Many fans buy theirs
 
 Pack a layer. Santa Clara days in late May are usually warm and dry. Once the sun drops, the open stadium can cool down quickly, especially in the upper tiers.
 
-Before the show, the area right around the stadium is mostly hotels, offices and California's Great America amusement park next door. For a proper meal, fans usually head a few stops along the light rail into Mountain View's Castro Street or downtown San Jose. Both have plenty of Korean, Vietnamese and Mexican restaurants.
+Before the show, the area right around the stadium is mostly hotels, offices and California's Great America amusement park next door. For a proper meal, take the Orange Line to Mountain View for Castro Street or the Green Line to downtown San Jose. Both have plenty of Korean, Vietnamese and Mexican restaurants.
 
 ## Where fans usually stay
 

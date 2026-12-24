@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Race day on the bay
@@ -58,7 +59,7 @@ You can enter one of four distances:
 The complex sits at the western end of EDSA, beside Manila Bay. Its landmarks give you easy meeting points: SM Mall of Asia, the MOA Arena, SMX Convention Center and the Seaside Boulevard promenade.
 
 - **EDSA Carousel bus**: the busway route runs to a Mall of Asia stop on its way to PITX.
-- **LRT-1**: EDSA and Baclaran stations are the closest. From either one it is a short jeepney or Grab ride west along EDSA extension.
+- **LRT-1**: At EDSA station, change to a jeepney or bus for the Mall of Asia.
 - **Grab and taxis**: these are the usual choice for pre-dawn starts, when public transport is thin. Road closures often push drop-offs to the edge of the complex.
 - **Driving**: the MOA car parks serve race traffic. Exits clog when every distance finishes at once.
 

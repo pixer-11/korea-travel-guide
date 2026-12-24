@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pasay-disney-on-ice-presents-let-s-dance
-srcHash: '371234a8ca7c'
+srcHash: '613271e12b79'
 title: 'Disney On Ice presenta Let''s Dance!: fechas, entradas y recinto (Pasay)'
 description: Del 18 de diciembre de 2026 al 3 de enero de 2027, el SM Mall of Asia Arena de Pasay acoge Disney On Ice presenta Let's Dance!, un espectáculo sobre hielo con escenas de La sirenita, Vaiana, El rey león, Frozen 2 y Wish.
 quickAnswer: Del 18 de diciembre de 2026 al 3 de enero de 2027, el SM Mall of Asia Arena de Pasay acoge Disney On Ice presenta Let's Dance!, un espectáculo en el que se patinan escenas de La sirenita, Vaiana, El rey león, Frozen 2 y Wish. El pabellón forma parte del complejo Mall of Asia, situado en Bay City, a orillas de la bahía de Manila. La mayoría de los días hay dos o tres funciones; el 21, el 24, el 28 y el 31 de diciembre no hay ninguna. Las entradas las vende Ticketmaster Filipinas.
@@ -42,7 +42,7 @@ Gracias a la pista, en el interior del recinto hace más fresco que en la húmed
 
 ## Cómo llegar a Bay City
 
-El pabellón se levanta sobre terrenos ganados al mar al oeste de la avenida EDSA, cerca de la orilla de la bahía de Manila. Como ninguna línea ferroviaria para delante de la puerta, la mayoría de los visitantes combina tren, autobús o coche:
+El pabellón se levanta sobre terrenos ganados al mar junto al final de la avenida EDSA, cerca de la orilla de la bahía de Manila. Como ninguna línea ferroviaria para delante de la puerta, la mayoría de los visitantes combina tren, autobús o coche:
 
 - **Autobús EDSA Carousel:** el tramo sur de este carril exclusivo da servicio a la zona del Mall of Asia. Es la opción de transporte público más directa desde Quezon City o Makati.
 - **Línea 1 del LRT:** hay que bajarse en las estaciones de EDSA o Baclaran y recorrer un corto trayecto hacia el oeste, hasta el complejo, en jeepney, autobús o vehículo con conductor reservado por aplicación.

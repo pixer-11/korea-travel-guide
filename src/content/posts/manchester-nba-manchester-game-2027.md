@@ -35,13 +35,14 @@ faq:
   - q: Where are tickets for the Manchester NBA game sold?
     a: The NBA publishes ticket links and event information at nbaevents.nba.com/manchester, which is the official ticket page for the game. Prices and tip-off time are listed there.
   - q: How do I get to Co-op Live by public transport?
-    a: Take the Metrolink tram on the Ashton-under-Lyne line from Piccadilly to the Etihad Campus stop. The arena is a short walk from there. Velopark, one stop further, is useful when the main platform is crowded after the game.
+    a: Take the Metrolink tram on the Ashton-under-Lyne line from Piccadilly to the Etihad Campus stop. The arena is a short walk from there. Use Etihad Campus for the return trip, as Velopark closes after events.
   - q: Is this a real NBA game or an exhibition?
     a: It is a regular-season game, the NBA's first ever in Manchester, so the result counts in both teams' league records.
   - q: Where do visitors usually stay and eat around the game?
     a: Hotels around Piccadilly, Deansgate and Salford Quays are the common bases. Ancoats and the Northern Quarter, between the arena and the city centre, are the usual places to eat and drink before and after.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 A full regular-season NBA game, with points that count in the standings, is being played in Manchester, a city whose sporting identity has always been football. The New Orleans Pelicans face the San Antonio Spurs at Co-op Live on Sunday 17 January 2027. It is the first time the league has brought a regular-season game to Manchester.
@@ -68,19 +69,19 @@ The campus was built around the 2002 Commonwealth Games. It is wide and flat, wi
 
 ## The tram along the Ashton line
 
-Most fans travel by Metrolink. The Etihad Campus stop is on the Ashton-under-Lyne line, the route that runs east from Piccadilly. Velopark, the next stop out, is an alternative when the main platform is crowded.
+Most fans travel by Metrolink. The Etihad Campus stop is on the Ashton-under-Lyne line, the route that runs east from Piccadilly. Velopark, the next stop out, closes after events to help manage the crowds.
 
 - **From Piccadilly station:** trams heading towards Ashton-under-Lyne reach Etihad Campus in a few minutes.
-- **On foot:** walking from the Northern Quarter or Ancoats takes roughly 30–40 minutes, mostly along Ashton Old Road or the Ashton Canal towpath.
+- **On foot:** follow the blue lampposts along the CityLink walking route from Piccadilly through Ancoats, New Islington and Holt Town to the arena.
 - **Taxis and rideshare:** drop-offs work on the way in. Pickups after the final buzzer are slow, because every car in east Manchester is heading for the same roads.
 
 Fans coming from outside the city usually arrive at Manchester Piccadilly, which has direct trains from London Euston, Birmingham, Leeds and Manchester Airport.
 
 ## A Sunday night in January
 
-The timing shapes the whole trip. Manchester in mid-January is cold and usually wet, and it is dark by late afternoon. The towpath walk is pleasant in daylight, but on a winter evening the lit main roads are the better route.
+The timing shapes the whole trip. Manchester in mid-January is cold and usually wet, and it is dark by late afternoon. On a winter evening, follow the blue lampposts along the CityLink walking route.
 
-Because it is a Sunday, plenty of visitors stay over and travel home on Monday morning. City-centre hotels around Piccadilly, Deansgate and Salford Quays are the usual bases. The Piccadilly area has the most direct tram link to the arena.
+Because it is a Sunday, plenty of visitors stay over and travel home on Monday morning. Hotels around Piccadilly, Deansgate and Salford Quays are the usual bases. The Piccadilly area has the most direct tram link to the arena.
 
 A coat is no small matter here. Queues at the security doors are outdoors, and the crowd stands on an open plaza before getting into the warmth.
 
@@ -91,7 +92,7 @@ Arena nights in Manchester follow a well-worn pattern. Locals know how to make i
 - **Doors and security:** fans typically arrive an hour or so before tip-off and go straight through bag search. Large bags are the usual cause of delay at UK arenas, so regulars travel light.
 - **Paying inside:** British arenas lean heavily on card and contactless payment, and phones are the default way to pay at bars and food counters.
 - **Tickets on the phone:** mobile tickets are standard for major arena events. Fans usually have theirs open before reaching the front of the queue, because signal drops when thousands of phones crowd one plaza.
-- **The exit surge:** once the game ends, the Etihad Campus tram platform fills almost instantly. Some fans walk ten minutes to Velopark or towards Ancoats instead of waiting. Others stay in their seats for the post-game moments and let the first wave go.
+- **The exit surge:** once the game ends, the Etihad Campus tram platform fills almost instantly. Some fans follow the CityLink walking route towards Ancoats instead of waiting. Others stay in their seats for the post-game moments and let the first wave go.
 
 NBA games abroad also have their own atmosphere. Crowds wear shirts of every team in the league, not just these two. Timeouts are filled with music, giveaways and big-screen segments in the American style, and first-time visitors are often surprised by how loud the arena gets.
 

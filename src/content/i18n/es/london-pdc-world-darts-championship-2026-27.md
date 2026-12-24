@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-pdc-world-darts-championship-2026-27
-srcHash: '17ba13e502e8'
+srcHash: '2b5a5d8ffcbe'
 title: 'Campeonato Mundial de Dardos de la PDC 2026/27: fechas, entradas y sede (Londres)'
 description: Las fechas del Campeonato Mundial de Dardos de la PDC 2026/27 son del 11 de diciembre de 2026 al 3 de enero de 2027, día de la final, en el Alexandra Palace del norte de Londres. En esta edición, el torneo estrena como escenario el Gran Salón (Great Hall) del palacio.
 quickAnswer: Las fechas del Campeonato Mundial de Dardos de la PDC 2026/27 son del 11 de diciembre de 2026 al 3 de enero de 2027, día de la final, en el Alexandra Palace del norte de Londres. En esta edición, el torneo se traslada al Gran Salón (Great Hall) del palacio. La PDC, entidad organizadora, publica en su web oficial el calendario de sesiones y los enlaces para comprar entradas. La mayoría de los aficionados llega al «Ally Pally» en tren hasta la estación de Alexandra Palace, o bien en la línea Piccadilly hasta Wood Green, desde donde sube en autobús por la colina.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto dura una sesión y cómo es el ambiente?
     a: Cada entrada da acceso a una sesión, en la que se juegan varios partidos seguidos. Casi todo el mundo la vive como una tarde o una noche completa de ocio. En la pista se comparten mesas con otros aficionados, y los disfraces, los carteles caseros y los coros de «Chase the Sun» forman parte de la experiencia.
   - q: ¿Qué se puede hacer en los alrededores?
-    a: Desde la terraza sur del Alexandra Palace se domina una amplia vista de Londres. Justo debajo se extienden Alexandra Park y su lago de barcas. Al oeste, a poca distancia a pie o en autobús, se encuentra Muswell Hill Broadway, con pubs y restaurantes donde muchos aficionados cenan o comen antes de cada sesión.
+    a: Desde la terraza sur del Alexandra Palace se domina una amplia vista de Londres. Alexandra Park rodea el palacio y su lago de barcas queda al noroeste del edificio. Al oeste, a poca distancia a pie o en autobús, se encuentra Muswell Hill Broadway, con pubs y restaurantes donde muchos aficionados cenan o comen antes de cada sesión.
 ---
 
 ## Una sala más grande en la misma colina
@@ -82,6 +82,6 @@ El público también cambia a medida que avanza el torneo. Las primeras sesiones
 
 Llegar antes de la apertura de puertas es una buena excusa para recorrer la colina. Delante del palacio, la terraza sur ofrece una de las vistas gratuitas más amplias de Londres, con las torres de la City y de Canary Wharf recortadas en el horizonte.
 
-Por la ladera se extiende Alexandra Park, que cuenta con un lago de barcas en su lado este. Al oeste, a poca distancia a pie o en autobús, el Broadway de Muswell Hill reúne pubs y restaurantes en hileras de edificios eduardianos, y muchos aficionados comen allí antes de cada sesión. Al pie de la colina, Wood Green ofrece más restaurantes de cadena y el metro.
+Por la ladera se extiende Alexandra Park, cuyo lago de barcas queda al noroeste del palacio. Al oeste, a poca distancia a pie o en autobús, el Broadway de Muswell Hill reúne pubs y restaurantes en hileras de edificios eduardianos, y muchos aficionados comen allí antes de cada sesión. Al pie de la colina, Wood Green ofrece más restaurantes de cadena y el metro.
 
 Quienes vienen de fuera de Londres suelen alojarse en el centro de la ciudad y subir en tren o en metro, un trayecto sencillo desde King's Cross y desde las estaciones de la línea Piccadilly.

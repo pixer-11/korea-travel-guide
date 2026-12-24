@@ -38,11 +38,12 @@ faq:
   - q: Do I need tickets?
     a: Lion dances in the streets and lantern displays in open public spaces are traditionally free to see. City of Sydney, the organiser, publishes which events are ticketed, with links, on its official festival site.
   - q: How do I get there by public transport?
-    a: Town Hall Station is a short walk from Chinatown and Central Station is about ten minutes south. The L1 light rail stops at Chinatown, Paddy's Markets and Exhibition Centre, close to Darling Harbour.
+    a: Town Hall Station is a short walk from Chinatown and Central Station is about ten minutes south. Take the L1 light rail to Paddy's Markets or Exhibition Centre, or the L2 or L3 to Chinatown.
   - q: What else is nearby?
     a: The Chinese Garden of Friendship sits at the southern end of Darling Harbour, and Market City above Paddy's Markets has food courts and restaurants. Tumbalong Park and the Cockle Bay promenade are within a few minutes' walk.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two Weeks in Red and Gold
@@ -105,7 +106,7 @@ Restaurants in Haymarket fill quickly on festival nights, especially for big rou
 The precinct is easy to reach without a car, and parking in Haymarket is scarce during the festival.
 
 - **Train:** Town Hall Station is a short walk north of Chinatown. Central Station sits to the south, about ten minutes on foot via George Street.
-- **Light rail:** the L1 Dulwich Hill Line stops at Chinatown, Paddy's Markets and Exhibition Centre, which together cover Haymarket and the Darling Harbour side.
+- **Light rail:** the L1 Dulwich Hill Line stops at Paddy's Markets and Exhibition Centre, while the L2 and L3 stop at Chinatown.
 - **Ferry:** services from Circular Quay reach Barangaroo, a waterfront walk north of Cockle Bay.
 
 Visitors generally plan an evening for the lanterns and a street walk. A full day covers the dragon boats as well. Hats, sunscreen and water matter at the waterfront by day, where shade is limited along the promenades.

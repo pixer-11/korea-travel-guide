@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-motn-festival-abu-dhabi
-srcHash: '0b3644a1bc6e'
+srcHash: '8f9b30158304'
 title: 'Festival MOTN de Abu Dabi: fechas, entradas y ubicación (Abu Dabi)'
 description: El Festival MOTN de Abu Dabi se celebra del 9 de diciembre de 2026 al 3 de enero de 2027 en la Corniche, el paseo marítimo de la ciudad, todos los días de 16:00 a medianoche.
 quickAnswer: El Festival MOTN de Abu Dabi se celebra del 9 de diciembre de 2026 al 3 de enero de 2027 en la Corniche, el paseo marítimo de la ciudad, todos los días de 16:00 a medianoche. El 31 de diciembre abre hasta la 1:00, con un concierto y fuegos artificiales. Es un festival familiar con atracciones, puestos de comida y espectáculos en directo, y en el recinto no se acepta efectivo. La mayoría de los visitantes pasa allí entre tres y cuatro horas.
@@ -48,7 +48,7 @@ El MOTN también pasa unos días por Al Ain y Al Dhafra, en 2026 del 28 de novie
 
 ## Cómo llegar sin metro
 
-Abu Dabi no cuenta con metro, de modo que la mayoría de los asistentes llega en taxi o mediante aplicaciones de transporte. Dentro de la ciudad funcionan los taxis oficiales de color crema y dorado, además de Uber y Careem. Desde casi todos los barrios céntricos, el trayecto es corto. También hay autobuses urbanos que recorren el eje de Corniche Road.
+Abu Dabi no cuenta con metro, de modo que la mayoría de los asistentes llega en taxi o mediante aplicaciones de transporte. Dentro de la ciudad funcionan los taxis oficiales de color plateado con un letrero amarillo en el techo, además de Uber y Careem. Desde casi todos los barrios céntricos, el trayecto es corto. También hay autobuses urbanos que recorren el eje de Corniche Road.
 
 Desde Dubái, el viaje por la E11 dura unos 90 minutos si no hay mucho tráfico. El Aeropuerto Internacional Zayed queda a unos 30 o 40 minutos de la Corniche en coche. El festival ofrece aparcamiento gratuito en el de las Nation Towers, frente a la Corniche, pero no se puede reservar plaza. En las noches de mayor afluencia se llena. Por eso muchos visitantes prefieren no conducir hasta el final: toman un taxi o dejan el coche más hacia el interior y terminan el trayecto a pie.
 

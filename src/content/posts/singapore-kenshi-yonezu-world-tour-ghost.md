@@ -37,11 +37,12 @@ faq:
   - q: What is the nearest MRT station to Singapore Indoor Stadium?
     a: The nearest is Stadium (CC6) on the Circle Line, a few minutes' covered walk away. Mountbatten (CC7) and Kallang (EW10, East-West Line) are also walkable, and after the show they are usually less crowded than Stadium.
   - q: Where can I eat before the concert?
-    a: Most attendees eat at Kallang Wave Mall, which is attached to the Singapore Sports Hub. It has a food court and chain restaurants, and it gets busy on show nights.
+    a: Most attendees eat at Kallang Wave Mall, which is in The Kallang. It has a food court and chain restaurants, and it gets busy on show nights.
   - q: What songs is Kenshi Yonezu known for?
     a: His best-known songs include "Lemon", "Kick Back" (the Chainsaw Man opening), "Spinning Globe" from The Boy and the Heron, and "Paprika". He began as the Vocaloid producer Hachi. Only the artist decides the GHOST setlist.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights in Kallang
@@ -75,20 +76,20 @@ Tickets for both nights and the event schedule are published on ticketmaster.sg,
 
 Unofficial resale offers on social media and marketplace sites are where fans in Singapore most often lose money on high-demand arena shows. Two nights at a mid-sized arena for an artist of this profile means demand is heavy. Fans who miss out usually stick to official channels rather than gambling on strangers.
 
-## Getting to the Sports Hub and home again
+## Getting to The Kallang and home again
 
-Singapore Indoor Stadium sits inside the Singapore Sports Hub complex, so all the signage points there. Three MRT stations are within reach:
+Singapore Indoor Stadium is part of The Kallang, next to the National Stadium. Three MRT stations are within reach:
 
-- **Stadium (CC6, Circle Line)**: the closest, a few minutes' covered walk to the arena
-- **Mountbatten (CC7, Circle Line)**: one stop further, a slightly longer walk
-- **Kallang (EW10, East-West Line)**: around 10 to 15 minutes on foot, handy for the CBD and Changi Airport side of the network
+- **Stadium (CC6, Circle Line)**: from the nearest station, take Exit A, walk straight into OCBC Square and turn left for the arena.
+- **Mountbatten (CC7, Circle Line)**: one stop from Stadium and about a 20-minute walk from Exit A.
+- **Kallang (EW10, East-West Line)**: follow the sheltered walkway to The Kallang, then continue to the Indoor Stadium.
 
-MRT gantries accept contactless bank cards and phone wallets, so visitors don't need a separate transit card. Taxis and ride-hail cars are allowed, but pick-up points around the Sports Hub jam up as soon as the arena empties.
+MRT gantries accept contactless bank cards and phone wallets, so visitors don't need a separate transit card. Taxis and ride-hail cars are allowed, but pick-up points around The Kallang jam up as soon as the arena empties.
 
 ## How a Kallang concert night usually runs
 
 Japanese arena tours draw long merchandise queues. At shows like this, fans typically line up at the merch booths hours before doors open, and popular items can run out. Plenty of people use the first night for merch and the second simply to watch the show.
 
-For dinner, attendees usually go to Kallang Wave Mall, which is attached to the Sports Hub. It has a food court, chain restaurants and a supermarket, and it fills up fast on show nights. Card and mobile payment are standard across the mall and the venue's concessions.
+For dinner, attendees usually go to Kallang Wave Mall, which is in The Kallang. It has a food court and chain restaurants, and it fills up fast on show nights. Some shops are shut during a renovation that runs until 2028. Card and mobile payment are standard across the mall and the venue's concessions.
 
 The walk out is the part locals plan around. After the encore, Stadium station gets the full crowd at once, and the queues reach well back along the walkway. Seasoned concertgoers often walk the extra minutes to Kallang or Mountbatten instead. Others wait out the rush with a drink at Kallang Wave Mall and ride home once the platforms clear.

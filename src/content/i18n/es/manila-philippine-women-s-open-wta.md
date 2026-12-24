@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manila-philippine-women-s-open-wta
-srcHash: '964a9c833efa'
+srcHash: 'e7160fc4215e'
 title: 'Philippine Women''s Open (WTA): fechas, entradas y sede (Manila)'
 description: El Philippine Women's Open (WTA) vuelve a Manila en enero de 2027 con su segunda edición.
 quickAnswer: El Philippine Women's Open (WTA) vuelve a Manila en enero de 2027 con su segunda edición. El torneo inaugural, en enero de 2026, se disputó en el Rizal Memorial Tennis Center, en el barrio de Malate, junto a la estación Vito Cruz de la LRT-1. Las fechas, los enlaces de venta de entradas y el orden de juego diario los publica la organización del torneo.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se disputó el primer Philippine Women's Open?
     a: La edición inaugural, en enero de 2026, se jugó en el Rizal Memorial Tennis Center. Este recinto forma parte del complejo deportivo Rizal Memorial Sports Complex, situado en la calle Pablo Ocampo (Pablo Ocampo Street), en Malate, Manila.
   - q: ¿Cómo se llega en tren al Rizal Memorial Tennis Center?
-    a: Hay que tomar la línea 1 de la LRT hasta la estación Vito Cruz, en la avenida Taft (Taft Avenue). Desde allí, el complejo deportivo queda a pocos minutos a pie en dirección este.
+    a: Hay que tomar la línea 1 de la LRT hasta la estación Vito Cruz, en la avenida Taft (Taft Avenue). Desde allí, camine hacia el oeste por la calle Pablo Ocampo hasta el complejo deportivo.
   - q: ¿Qué jugadoras participaron en la primera edición?
     a: Al torneo inaugural acudieron tenistas de Hong Kong, China, Taiwán y Tailandia.
   - q: ¿Qué tiempo hace en Manila durante un torneo en enero?
@@ -28,11 +28,11 @@ Aquel primer cuadro tuvo un marcado carácter regional, con tenistas procedentes
 
 Los partidos de 2026 se jugaron en el Rizal Memorial Tennis Center. Las pistas se encuentran dentro del Rizal Memorial Sports Complex, en la calle Pablo Ocampo (Pablo Ocampo Street) de Malate, el más antiguo de los grandes recintos deportivos de la ciudad.
 
-En el mismo complejo se levantan también el Rizal Memorial Coliseum, el antiguo estadio de béisbol y el Ninoy Aquino Stadium. Al otro lado de la avenida Taft está el campus de la De La Salle University. La bahía de Manila y el paseo marítimo de Roxas Boulevard quedan a un breve trayecto hacia el oeste.
+En el mismo complejo se levantan también el Rizal Memorial Coliseum, el antiguo estadio de béisbol y el Ninoy Aquino Stadium. El campus de la De La Salle University está justo al norte del complejo, en el mismo lado de la avenida Taft. La bahía de Manila y el paseo marítimo de Roxas Boulevard quedan a un breve trayecto hacia el oeste.
 
 Cómo llegar:
 
-- **Línea 1 de la LRT:** desde la estación Vito Cruz, en la avenida Taft, se tarda pocos minutos a pie hasta las puertas del complejo, en dirección este.
+- **Línea 1 de la LRT:** desde la estación Vito Cruz, en la avenida Taft, camine hacia el oeste por la calle Pablo Ocampo hasta las puertas del complejo.
 - **Grab o taxi:** es la opción más cómoda desde Makati o BGC, aunque en hora punta el tráfico de la avenida Taft avanza muy despacio.
 - **A pie desde Malate:** los hoteles de los alrededores de Remedios Circle y de la calle Adriatico están a un paseo o a un trayecto corto.
 

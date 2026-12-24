@@ -42,11 +42,12 @@ faq:
     a: Olympic Park has the World Peace Gate, the Baekje-era Mongchontoseong earthen fortress, the lone tree known as Nahol Namu, and the Museum Hanseong Baekje. The Bangi-dong food alley and Songridan-gil near Jamsil are close by for food.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three nights under a 1988 Olympic roof
 
-Epik High's 2027 concert is set in a round arena. KSPO DOME was built as the gymnastics hall for the 1988 Seoul Olympics. Its low, ribbed dome sits on the southern edge of Olympic Park in Songpa-gu, surrounded by lawns and old earthen ramparts.
+Epik High's 2027 concert is set in a round arena. KSPO DOME was built as the gymnastics hall for the 1988 Seoul Olympics. Its low, ribbed dome sits inside Olympic Park in Songpa-gu, near Olympic Park Station.
 
 The dates are January 22–24, 2027, and all three shows are at KSPO DOME. Tablo, Mithra Jin and DJ Tukutz have been making records together since 2003. For most of that time they were the hip-hop act Korean listeners turned to for songs about insomnia, grief and stubborn hope. A home-city arena run covering a full weekend fits a group with that kind of catalogue.
 
@@ -74,11 +75,11 @@ Getting there by subway is easy. **Olympic Park Station** is served by Line 5 an
 
 Other ways in:
 
-- **Mongchontoseong Station (Line 8)** sits by the park's northwest corner, near the World Peace Gate. The walk to the dome crosses the park.
+- **Mongchontoseong Station (Line 8)** is by the World Peace Gate at Exit 1. The walk to the dome crosses the park.
 - **Jamsil Station (Lines 2 and 8)** is one stop from Mongchontoseong. Many fans stay around Jamsil or Lotte World Tower and ride across.
 - **Taxis** can drop you at the park, but traffic jams outside the gates when a sold-out arena lets out.
 
-After the show, Olympic Park Station gets packed. Plenty of attendees walk ten minutes or so to Mongchontoseong and catch Line 8 there instead.
+After the show, Olympic Park Station gets packed. For Line 8, allow extra time to walk across the park to Mongchontoseong Station.
 
 ## Tickets and seating
 
@@ -101,8 +102,8 @@ Seoul in late January is properly cold. Night temperatures usually drop well bel
 
 ## Before and after: the park in deep winter
 
-Olympic Park is worth the early arrival you'd probably make anyway. The **World Peace Gate** at the northwest entrance is a vast concrete winged arch with painted ceilings underneath. It marks the 1988 Games.
+Olympic Park is worth the early arrival you'd probably make anyway. The **World Peace Gate** near Mongchontoseong Station is a vast concrete winged arch with painted ceilings underneath. It marks the 1988 Games.
 
 Further in, **Mongchontoseong** is an earthen fortress from the Baekje kingdom, with grassy ramparts and boardwalk paths. Nearby, a single tree stands alone on a bare slope. Known as **Nahol Namu**, the lone tree, it's one of the most photographed spots in the park. The **Museum Hanseong Baekje** covers the fortress's history and sits inside the park grounds.
 
-For dinner, the **Bangi-dong food alley** near Bangi Station (Line 5) is packed with barbecue and stew restaurants. A Saturday crowd fills it easily after the 6pm show. Toward Jamsil, **Songridan-gil** near Songpanaru Station has cafés and bars. Lotte World Mall at Jamsil keeps the food courts warm for the Sunday afternoon crowd heading back toward the city.
+For dinner, the **Bangi-dong food alley** near Jamsil Station is packed with barbecue and stew restaurants. A Saturday crowd fills it easily after the 6pm show. Toward Jamsil, **Songridan-gil** near Songpanaru Station has cafés and bars. Lotte World Mall at Jamsil keeps the food courts warm for the Sunday afternoon crowd heading back toward the city.

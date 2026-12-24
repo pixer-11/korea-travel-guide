@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: perth-bruno-mars-perth
-srcHash: '18b60d0af1ac'
+srcHash: '1f61097396ff'
 title: 'Bruno Mars en Perth: fechas, entradas y recinto (Perth)'
 description: Bruno Mars actúa dos noches en el Optus Stadium de Perth, el sábado 13 y el domingo 14 de febrero de 2027, dentro de The Romantic Tour. Abren los conciertos Tyla y Anderson .Paak, este último bajo el nombre de DJ Pee .Wee.
 quickAnswer: Bruno Mars ofrece en Perth dos conciertos en el Optus Stadium, el sábado 13 y el domingo 14 de febrero de 2027, como parte de The Romantic Tour. Tyla y Anderson .Paak, que actúa como DJ Pee .Wee, son los teloneros. La venta de entradas y la ficha oficial del evento están en ticketmaster.com.au. La mayoría del público llega en tren hasta la estación Perth Stadium o cruza a pie el puente Matagarup (Matagarup Bridge) desde East Perth.
@@ -41,7 +41,7 @@ Los horarios y el orden de las actuaciones figuran en la página del evento en T
 
 El estadio ocupa su propia península, y las vías de acceso son pocas y las mismas para todos. Junto al recinto se encuentra la estación Perth Stadium, por la que Transperth hace circular trenes adicionales las noches de evento, en su mayoría lanzaderas con la estación de Perth, en el centro.
 
-La otra buena alternativa es ir andando. Desde East Perth, el puente Matagarup cruza el río Swan y deja al visitante a las puertas del estadio. Se trata de una pasarela peatonal cuyos arcos blancos se iluminan al caer la noche; desde el lado de Claisebrook, el paseo dura unos diez minutos.
+La otra buena alternativa es ir andando. Desde East Perth, el puente Matagarup cruza el río Swan y deja al visitante a las puertas del estadio. Es un puente para peatones y ciclistas cuyos arcos blancos se iluminan al caer la noche.
 
 Los autobuses paran en dársenas reservadas cerca del recinto, mientras que los vehículos de transporte con conductor dejan a sus pasajeros en zonas fijas alejadas de los accesos. Como el aparcamiento junto al estadio es muy escaso, la mayoría de los asistentes prescinde del coche.
 
@@ -49,11 +49,11 @@ Los autobuses paran en dársenas reservadas cerca del recinto, mientras que los 
 
 Febrero es pleno verano en Perth. Las tardes suelen ser calurosas y secas, y a última hora la brisa marina que los habitantes de la ciudad llaman Fremantle Doctor acostumbra a refrescar el ambiente. Los conciertos en el estadio empiezan con luz natural y terminan bajo los focos, de modo que casi todo el mundo lleva sombrero y crema solar para las primeras actuaciones y algo de abrigo para la vuelta a casa.
 
-Al tratarse de un estadio descubierto, las gradas superiores reciben la brisa del anochecer. Desde los asientos del lado oeste, el sol poniente queda de frente durante las actuaciones de apertura.
+Al tratarse de un estadio descubierto, las gradas superiores reciben la brisa del anochecer. Desde los asientos del lado este, el sol poniente puede quedar de frente durante las actuaciones de apertura.
 
 ## Una noche de estadio al estilo de Perth
 
-En Perth es costumbre aprovechar la tarde antes de que abran las puertas. El Chevron Parkland, el parque que rodea el estadio, ofrece praderas de césped y senderos junto al río. En el otro extremo del puente Matagarup, Claisebrook Cove, en East Perth, cuenta con bares y restaurantes para cenar antes del concierto.
+En Perth es costumbre aprovechar la tarde antes de que abran las puertas. El Chevron Parkland, el parque que rodea el estadio, ofrece praderas de césped y senderos junto al río. En East Perth, a un paseo por la ribera desde el puente Matagarup, Claisebrook Cove cuenta con bares y restaurantes para cenar antes del concierto.
 
 En el propio recinto:
 
@@ -66,4 +66,4 @@ En el propio recinto:
 
 Con dos conciertos en el mismo fin de semana, el visitante dispone de un día libre antes o después. Desde el oeste, Kings Park domina la ciudad y el río, y el ferry que sale de Elizabeth Quay cruza hasta South Perth.
 
-En tren hacia el sur se llega a los mercados y al puerto de Fremantle. La excursión veraniega por excelencia es la isla de Rottnest, a la que se accede en ferry y cuyo principal atractivo son los quokkas.
+En tren hacia el suroeste se llega a los mercados y al puerto de Fremantle. La excursión veraniega por excelencia es la isla de Rottnest, a la que se accede en ferry y cuyo principal atractivo son los quokkas.

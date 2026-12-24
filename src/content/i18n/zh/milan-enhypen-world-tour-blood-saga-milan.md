@@ -1,28 +1,28 @@
 ---
 lang: zh
 slug: milan-enhypen-world-tour-blood-saga-milan
-srcHash: '16025eb674a4'
+srcHash: 'cdeb0f03600a'
 title: ENHYPEN世界巡演“BLOOD SAGA”米兰站：日期、门票与场馆（米兰）
-description: ENHYPEN世界巡演“BLOOD SAGA”米兰站只有一场，日期为2027年2月24日，场馆是位于米兰西南边缘阿萨戈（Assago）的Unipol Dome（Unipol Forum）。
-quickAnswer: ENHYPEN世界巡演“BLOOD SAGA”米兰站只有一场，日期为2027年2月24日，场馆是位于米兰西南边缘阿萨戈（Assago）的Unipol Dome（Unipol Forum）。从市区前往，最直接的方式是乘地铁M2号线（绿线）到Assago Milanofiori Forum站。票价和入场时间以巡演官方票务及场馆自有渠道发布的为准，转售信息不能作为依据。
+description: ENHYPEN世界巡演“BLOOD SAGA”米兰站只有一场，日期为2027年2月24日，场馆是米兰东南部圣朱利亚区（Santa Giulia）的Unipol Dome。
+quickAnswer: ENHYPEN世界巡演“BLOOD SAGA”米兰站只有一场，日期为2027年2月24日，场馆是米兰东南部圣朱利亚区（Santa Giulia）的Unipol Dome。从市区乘地铁M3号线（黄线）到Rogoredo FS站，再换乘演出接驳车。票价和入场时间以巡演官方票务及场馆自有渠道发布的为准，转售信息不能作为依据。
 faq:
   - q: ENHYPEN“BLOOD SAGA”米兰站演唱会是哪一天？
-    a: 米兰站日期为2027年2月24日，仅此一晚，场馆为Unipol Dome（Unipol Forum）。
+    a: 米兰站日期为2027年2月24日，仅此一晚，场馆为Unipol Dome。
   - q: Unipol Dome在哪里？怎么去？
-    a: 场馆位于米兰西南近郊的阿萨戈（Assago）。乘地铁M2号线（绿线）坐到终点站Assago Milanofiori Forum即可。M2号线在Famagosta站分岔，只有标明开往Assago的列车才能直达场馆。
+    a: 场馆位于米兰东南部的圣朱利亚区（Santa Giulia）。乘地铁M3号线（黄线）到Rogoredo FS站，再换乘演出接驳车。
   - q: 门票在哪里销售？
     a: 门票通过巡演官方票务和场馆渠道发售，票价也以这些渠道公布的为准，社交媒体上的转售帖不算数。
   - q: 演出现场是什么样的？
     a: 这是一场围绕ENHYPEN吸血鬼世界观打造的体育馆级K-pop演出，有整齐划一的编舞、全场应援口号和一片应援棒的海洋。场馆外，粉丝们还会互相赠送免费小卡和贴纸。
   - q: 观众一般住在哪里？
-    a: 大多数人住在米兰市中心，选在米兰中央车站（Milano Centrale）或其他M2号线站点附近，往返阿萨戈都能乘地铁直达。
+    a: 住在米兰中央车站或其他M3号线车站附近，乘地铁可直达Rogoredo FS站。
 ---
 
-## 阿萨戈的一夜
+## 圣朱利亚的一夜
 
-米兰只有一场。ENHYPEN“BLOOD SAGA”世界巡演米兰站的日期为2027年2月24日（星期三），场馆是以Unipol Forum之名对外宣传的Unipol Dome。
+米兰只有一场。ENHYPEN“BLOOD SAGA”世界巡演米兰站的日期为2027年2月24日（星期三），场馆是Unipol Dome。
 
-这座综合场馆并不在米兰市内，而是位于西南环路外侧一个独立的市镇——阿萨戈（Assago）。四周是写字楼、购物中心和大型停车场。从市中心坐几站地铁就能到，但从米兰大教堂步行是走不过去的。
+场馆位于米兰东南部的圣朱利亚区。从大教堂站（Duomo）乘M3号线到Rogoredo FS站，再换乘演出接驳车。
 
 票价、入场时间以及是否有暖场嘉宾，均以巡演官方票务和场馆渠道发布的信息为准。社交媒体上流传的转售截图不能当作依据。
 
@@ -34,20 +34,20 @@ faq:
 
 ## 如何前往Unipol Dome
 
-靠M2号线就够了。从米兰中央车站（Milano Centrale）或卡多尔纳站（Cadorna）上车，乘绿线向南，往Assago Milanofiori Forum方向坐。
+从米兰中央车站乘开往San Donato的地铁M3号线（黄线），在Rogoredo FS站下车。
 
-- **分岔**：M2号线在Famagosta站分成两支。只有标明开往Assago的列车会继续开到场馆站，坐上开往Abbiategrasso列车的乘客需在Famagosta站换车。
-- **车站**：Assago Milanofiori Forum是线路终点站，出站后跟着指示牌步行不远就到场馆。
-- **自驾**：场馆紧邻米兰西环路（Tangenziale Ovest），设有大型露天停车场。散场后各出口车流拥堵。
-- **住宿**：多数外地观众住在中央车站附近或M2号线沿线，返程一趟车就能到。
+- **从卡多尔纳站出发**：乘M1号线到Duomo站，换乘开往San Donato的M3号线。
+- **车站**：在Rogoredo FS站下车，换乘演出接驳车前往场馆。
+- **自驾**：场馆靠近A1高速公路的Milano Corvetto出口和米兰东环路（Tangenziale Est）。散场后各出口车流拥堵。
+- **住宿**：住在中央车站或其他M3号线车站附近，从Rogoredo FS站可乘地铁直达。
 
 ## 粉丝们的演出之夜
 
-演出在星期三，通勤族和粉丝会挤在同一趟列车上。大多数观众住在市区，而不是阿萨戈。
+演出在星期三，通勤族和粉丝会挤在同一趟列车上。想从Rogoredo FS站乘地铁直达住处，可以住在M3号线沿线。
 
-- **车费**：米兰ATM地铁闸机支持非接触式银行卡。阿萨戈不在中心区范围内，售票机上会显示覆盖阿萨戈的票价区。许多粉丝在市中心就买好往返票，免得散场后在阿萨戈的售票机前排队。
+- **车费**：米兰ATM地铁闸机支持非接触式银行卡。如果用车票，可以提前备好从Rogoredo FS站返程的票。
 - **排队**：持站票的粉丝通常在开门前几个小时就聚在入口外，持座票的观众则往往临近开门才到。
 - **周边**：官方周边摊位的长队通常出现在开演前，应援棒和巡演周边会按尺码陆续售罄。
 - **粉丝文化**：ENGENE们会在场馆外互赠小卡、贴纸和小印刷品等免费礼物。这是一种赠送文化：大家只送不卖。
-- **散场回程**：安可结束后，人潮会直奔Assago Milanofiori Forum站。在场馆多待十分钟，站台通常就没那么拥挤。M2号线有列车返回市区，但工作日深夜班次会变稀。
+- **散场回程**：安可结束后，前往米兰罗戈雷多站乘地铁或火车。M3号线途经Duomo站，返回米兰中央车站。
 - **语言**：工作人员以意大利语为主。认得“Uscita”（出口）和“biglietto”（车票）这两个词，大部分指示牌就都能看懂。

@@ -38,7 +38,7 @@ faq:
   - q: Where are tickets for the Madrid show sold?
     a: Movistar Arena's site, movistararena.es, carries the news page for this concert along with its ticket links and door times. Prices appear at the point of sale.
   - q: What is the nearest metro station to Movistar Arena?
-    a: Goya (Lines 2 and 4) is a few minutes' walk away, and O'Donnell (Line 6) is just to the south. After the show many fans walk to Príncipe de Vergara or Manuel Becerra to avoid the crowd at Goya.
+    a: Goya (Lines 2 and 4) is a few minutes' walk away, and O'Donnell (Line 6) is also nearby. After the show many fans walk to Príncipe de Vergara or Manuel Becerra to avoid the crowd at Goya.
   - q: Is it better to be on the floor (pista) or in the seats (grada)?
     a: Pista is standing room in front of the stage. Fans wanting to be close usually arrive well before doors. Grada is numbered tiered seating with a full view of the stage and an easier exit.
   - q: What else is happening in Madrid on December 30?
@@ -73,7 +73,7 @@ The front of the stage is a few streets from Calle de Goya's shops. It is also a
 
 ## Getting to Goya, and getting home
 
-The metro is how most concertgoers arrive. **Goya** station (Lines 2 and 4) comes out on Calle de Goya and Calle de Alcalá, a few minutes' walk from the arena. **O'Donnell** (Line 6) is the other close option, just south of the building, and it is handy if you are coming from the ring line.
+The metro is how most concertgoers arrive. **Goya** station (Lines 2 and 4) comes out on Calle de Goya and Calle de Alcalá, a few minutes' walk from the arena. **O'Donnell** (Line 6) is the other close option, handy if you are coming from the ring line.
 
 On a concert night the platforms at Goya fill quickly once the show ends. Many fans walk one stop to **Príncipe de Vergara** (Lines 2 and 9) or **Manuel Becerra** (Lines 2 and 6) to dodge the crush. Madrid's metro usually runs until around 1:30am, which covers most arena shows.
 
@@ -115,4 +115,4 @@ The streets around the arena are well-off residential Madrid: tall apartment blo
 
 To the south, **Parque del Retiro** is a short walk away. In winter it closes at 10pm, so see the boating lake and the free exhibitions in the Palacio de Velázquez before the show. The Crystal Palace is closed for restoration. The park's hours shift through the year, and the city council's site lists the current ones.
 
-North-east of the arena, **Las Ventas** bullring and the small **Parque de la Fuente del Berro** are both walkable. After the show, the bars on Calle de Alcalá and around Manuel Becerra stay open late, which suits a city where midnight counts as early.
+Both **Las Ventas** bullring to the north-east and the small **Parque de la Fuente del Berro** to the east are walkable from the arena. After the show, the bars on Calle de Alcalá and around Manuel Becerra stay open late, which suits a city where midnight counts as early.

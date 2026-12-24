@@ -29,7 +29,7 @@ faq:
   - q: Where are the official tickets sold?
     a: Tickets are sold through Ticketmaster Philippines at ticketmaster.ph. The show is presented by AEG Presents Asia, Ovation Productions and YG Entertainment.
   - q: How do people get to SMDC Festival Grounds?
-    a: Most fans arrive by Grab, taxi or private car via Macapagal Boulevard, the NAIA Expressway or Roxas Boulevard. No rail line stops at the grounds; the nearest LRT Line 1 stations, such as Baclaran and EDSA, still need a ride to the venue.
+    a: Most fans arrive by Grab, taxi or private car via Macapagal Boulevard, the NAIA Expressway or Roxas Boulevard. No train stops at the grounds, so take LRT Line 1 to Redemptorist–Aseana and continue by taxi or Grab.
   - q: Is the venue indoors?
     a: No. The SMDC Festival Grounds is an open-air concert field. February is in Manila's dry season, so evenings are usually warm and humid, and fans tend to dress for heat and long standing.
   - q: Where do fans usually stay?
@@ -46,6 +46,7 @@ heroImage:
     'y': 25
     top: 20
     bottom: 30
+updatedDate: '2026-12-24'
 ---
 
 ## Twenty years of the crown
@@ -74,9 +75,9 @@ No rail line stops at the grounds. Most concertgoers come by car, Grab or taxi. 
 - **NAIA Expressway**, which connects the airport terminals to the area
 - **Roxas Boulevard and the Coastal Road**, for traffic from Manila and Cavite
 
-The nearest rail options are LRT Line 1 stations such as Baclaran and EDSA. From there it is still a ride, not a walk. Evening traffic on the approach roads is heavy on any normal week, and a big concert adds to it.
+Take LRT Line 1 to Redemptorist–Aseana, then a taxi or Grab to the grounds. Evening traffic on the approach roads is heavy on any normal week, and a big concert adds to it.
 
-International fans flying in land at Ninoy Aquino International Airport. It is one of the closest major venues in Metro Manila to the terminals.
+International fans flying in land at Ninoy Aquino International Airport. SMDC Festival Grounds is one of the closest major venues in Metro Manila to the terminals.
 
 ## Lightsticks, merch lines and the ride home
 
@@ -92,4 +93,4 @@ Security bag checks are standard at Manila concert grounds. Fans usually carry s
 
 The venue sits in the Entertainment City corridor, so beds are close. The integrated resorts of Okada Manila, City of Dreams Manila and Solaire sit along the same bayside stretch. They are pricier options but within easy reach of the grounds. Visitors on a tighter budget often stay in Pasay or around the airport.
 
-For food before the show, Ayala Malls Manila Bay and SM Mall of Asia in Pasay are the big anchors. Both have food courts and chain restaurants that handle crowds well. SM Mall of Asia's seaside area is also where many visitors catch the Manila Bay sunset on a clear day, a ritual that predates any concert.
+For food before the show, Ayala Malls Manila Bay in Parañaque and SM Mall of Asia in Pasay are the big anchors. Both have food courts and chain restaurants that handle crowds well. SM Mall of Asia's seaside area is also where many visitors catch the Manila Bay sunset on a clear day, a ritual that predates any concert.

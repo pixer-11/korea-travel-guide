@@ -38,11 +38,12 @@ faq:
   - q: Where are tickets sold?
     a: ABS-CBN is the organiser and the official source for tickets and seat plans. Fans usually buy only through its official outlets rather than social-media resale.
   - q: How do people get to SM Mall of Asia Arena?
-    a: Common options are the EDSA Carousel bus, which ends at the Mall of Asia, LRT-1 to EDSA or MRT-3 to Taft Avenue and then a bus down EDSA, or Grab and taxis. The complex is also close to NAIA airport.
+    a: Common options are the EDSA Carousel bus towards PITX, getting off at the Mall of Asia, LRT-1 to EDSA or MRT-3 to Taft Avenue and then a bus down EDSA, or Grab and taxis. The complex is also close to NAIA airport.
   - q: Where do out-of-town fans usually stay?
     a: Many stay in the Bay City hotels around the Mall of Asia complex. From there they can walk to the arena and skip the post-concert ride queues.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three countries, one arena floor
@@ -59,7 +60,7 @@ The arena sits inside the Mall of Asia complex in Bay City, Pasay, on reclaimed 
 
 Ways in that concertgoers commonly use:
 
-- **EDSA Carousel bus:** the line ends at the Mall of Asia, a walk away from the arena.
+- **EDSA Carousel bus:** get off at the Mall of Asia on the way to PITX and walk to the arena.
 - **Rail:** LRT-1 to EDSA station or MRT-3 to Taft Avenue, then a bus or jeepney down EDSA toward MOA.
 - **Grab or taxi:** convenient going in, but post-show pickup zones around the complex get congested.
 - **Driving:** the complex has large parking buildings, and they fill on concert nights.

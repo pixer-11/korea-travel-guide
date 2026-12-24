@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: phoenix-nba-all-star-game-2027
-srcHash: '852def07abe3'
+srcHash: 'd2b49f66c699'
 title: 2027年NBA全明星赛：日程、门票与场馆（菲尼克斯）
 description: 2027年NBA全明星周末在菲尼克斯举行，日程为2027年2月19日至21日。第76届全明星正赛安排在2月21日（周日），地点为菲尼克斯市中心的Mortgage Matchup Center球馆。
 quickAnswer: 2027年NBA全明星周末在菲尼克斯举行，日程为2027年2月19日至21日。第76届全明星正赛安排在2月21日（周日），地点为菲尼克斯市中心的Mortgage Matchup Center球馆。门票、周末完整赛程和各项活动详情均由美国职业篮球联赛（NBA）在nba.com上公布。大多数游客选择住在市中心或Valley Metro轻轨沿线，轻轨站离球馆只有几分钟步行路程。
@@ -13,7 +13,7 @@ faq:
   - q: 门票和赛程在哪里公布？
     a: 周末赛程和官方授权的购票链接都由NBA在nba.com上公布。票价以官网为准，本文不作列出。
   - q: 从机场怎么去球馆？
-    a: 在菲尼克斯天港国际机场（Phoenix Sky Harbor）乘坐PHX Sky Train，可到44th Street/Washington站换乘Valley Metro轻轨。轻轨一路向西，在3rd Street/Washington站或3rd Street/Jefferson站下车，步行不远即到球馆。
+    a: 在菲尼克斯天港国际机场（Phoenix Sky Harbor）乘坐PHX Sky Train，可到44th Street/Washington站换乘Valley Metro轻轨。乘西行轻轨到3rd Street/Washington站下车，步行不远即到球馆，返程时在3rd Street/Jefferson站乘东行轻轨。
   - q: 菲尼克斯2月份天气怎么样？
     a: 白天通常温和晴朗，最高气温在华氏60多度到70度出头之间。入夜后气温很快降到华氏40多度，所以大多数球迷会带一件薄外套，散场后穿。
 ---

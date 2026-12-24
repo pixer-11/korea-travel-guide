@@ -28,12 +28,12 @@ gallery: []
 tags:
   - buenos aires
   - event
-quickAnswer: Tan Biónica en Buenos Aires is a two-night stand at Movistar Arena in Villa Crespo, Buenos Aires, on February 11 and 12, 2027. Tickets and event details sit on the venue's own calendar. Most fans reach the arena on subte Line B to Dorrego or Malabia station, or by taxi or ride-hailing app.
+quickAnswer: Tan Biónica en Buenos Aires is a two-night stand at Movistar Arena in Villa Crespo, Buenos Aires, on February 11 and 12, 2027. Tickets and event details sit on the venue's own calendar. Most fans reach the arena on subte Line B to Dorrego station, or by taxi or ride-hailing app.
 faq:
   - q: When and where are the Tan Biónica shows in Buenos Aires?
     a: The dates are February 11 and 12, 2027, a Thursday and Friday. Both nights are at Movistar Arena, on Humboldt street in Villa Crespo, Buenos Aires.
   - q: How do I get to Movistar Arena by public transport?
-    a: Take subte Line B along Avenida Corrientes to Dorrego or Malabia station, then walk a few blocks to the arena. Several bus lines also run along Corrientes. After the show, most people leave by taxi or ride-hailing app because the subte does not run all night.
+    a: Take subte Line B along Avenida Corrientes to Dorrego station, then walk a few blocks to the arena. Several bus lines also run along Corrientes. After the show, most people leave by taxi or ride-hailing app because the subte does not run all night.
   - q: Where are tickets sold?
     a: Movistar Arena's official website lists the event with ticket links, seating categories and prices per section. Local fans usually buy through the venue's own channel to avoid fake tickets from street resellers.
   - q: What is the weather like in Buenos Aires in February?
@@ -42,6 +42,7 @@ faq:
     a: Villa Crespo and neighbouring Palermo are the closest bases, with plenty of restaurants open late for a pre-show dinner. From the centre, Line B links downtown directly to the stations near the arena.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights, one city's band
@@ -64,7 +65,7 @@ Movistar Arena's official website carries its event calendar, seating map and ti
 
 ## Reaching Villa Crespo
 
-Subte Line B runs under Avenida Corrientes. Dorrego and Malabia are the two stations most attendees use, and each is a short walk through residential blocks to the arena. From the city centre, Line B starts at Leandro N. Alem near Plaza de Mayo, which makes it the simplest public transport route from downtown hotels.
+Subte Line B runs under Avenida Corrientes. Dorrego is the closest station, and the walk through the neighbourhood is longer from Malabia. From the city centre, Line B starts at Leandro N. Alem near Plaza de Mayo, which makes it the simplest public transport route from downtown hotels.
 
 Many buses also run along Corrientes. Coming home is the harder part. The subte does not run all night, so after a late finish most people take a taxi or a ride-hailing app. Expect slow pickups on Humboldt as thousands of people leave at once; walking a few blocks toward Corrientes usually helps.
 
@@ -87,7 +88,7 @@ If you're flying in for the shows, Villa Crespo and next-door Palermo are the na
 
 Daytime fits in easily around evening concerts:
 
-- **Parque Centenario**, a round green park a short ride east, busy with joggers and families
+- **Parque Centenario**, a round green park a short ride southeast, busy with joggers and families
 - **Palermo Soho's** cobbled streets of shops and cafés around Plaza Serrano
 - **Avenida Corrientes outlets**, the clothing stores clustered around Aguirre and Gurruchaga in Villa Crespo
 - **Chacarita Cemetery**, large and much quieter than Recoleta's

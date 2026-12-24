@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: buenos-aires-foo-fighters-take-cover-tour
-srcHash: '2f41b9d8cbbf'
+srcHash: 'a5a9645aa75b'
 title: 'Foo Fighters - Take Cover Tour: fechas, entradas y estadio (Buenos Aires)'
-description: 'El Take Cover Tour de Foo Fighters tiene una sola fecha en Buenos Aires: el 25 de febrero de 2027, en el Estadio Monumental de River Plate, en el barrio de Núñez.'
-quickAnswer: 'El Take Cover Tour de Foo Fighters tiene una sola fecha en Buenos Aires: el 25 de febrero de 2027, en el Estadio Monumental de River Plate, en el barrio de Núñez. Las entradas se venden en la plataforma autorizada por la productora. Para llegar al estadio, la mayoría del público toma el Tren Mitre hasta Belgrano C o Núñez, o bien la línea D del Subte, y recorre a pie el último tramo.'
+description: 'El Take Cover Tour de Foo Fighters tiene una sola fecha en Buenos Aires: el 25 de febrero de 2027, en el Estadio Monumental de River Plate, en el barrio de Belgrano.'
+quickAnswer: 'El Take Cover Tour de Foo Fighters tiene una sola fecha en Buenos Aires: el 25 de febrero de 2027, en el Estadio Monumental de River Plate, en el barrio de Belgrano. Las entradas se venden en la plataforma autorizada por la productora. Para llegar al estadio, la mayoría del público toma el Tren Mitre hasta Belgrano C o Núñez, o bien la línea D del Subte, y recorre a pie el último tramo.'
 faq:
   - q: ¿Cuándo y dónde es el concierto del Take Cover Tour de Foo Fighters en Buenos Aires?
-    a: La fecha es el 25 de febrero de 2027 y el escenario es el Estadio Monumental de River Plate, sobre la avenida Figueroa Alcorta, en Núñez.
+    a: La fecha es el 25 de febrero de 2027 y el escenario es el Estadio Monumental de River Plate, sobre la avenida Figueroa Alcorta, en Belgrano.
   - q: ¿Cuál es el mejor transporte público para ir al Estadio Monumental?
-    a: El Tren Mitre, con parada en las estaciones Belgrano C o Núñez, o la línea D del Subte, hasta Congreso de Tucumán o Juramento. Desde cualquiera de ellas hay que contar con unos 15–20 minutos de caminata.
+    a: Tome el Tren Mitre hasta Belgrano C o Núñez, o la línea D del Subte hasta Congreso de Tucumán. Si llega en Subte, reserve más tiempo para caminar.
   - q: ¿Dónde suelen alojarse los visitantes que van a un concierto en el Monumental?
     a: Lo habitual es elegir Belgrano, Palermo o Recoleta. Son barrios con abundante oferta hotelera y quedan a poca distancia del estadio en tren o en taxi.
   - q: ¿Qué cabe esperar en el acceso?
@@ -22,17 +22,17 @@ faq:
 
 En Buenos Aires, la fecha es el 25 de febrero de 2027. El concierto, que forma parte del Take Cover Tour de Foo Fighters, tiene como escenario el Estadio Monumental de River Plate, sede del Club Atlético River Plate.
 
-Inaugurado en 1938, el Monumental acogió la final del Mundial de 1978. Se trata de un empinado cuenco de hormigón situado sobre la avenida Figueroa Alcorta, en Núñez, muy cerca del Río de la Plata. Un estadio de fútbol de estas dimensiones encaja bien con una banda de rock de estadios como Foo Fighters, cuyo repertorio se remonta al álbum de debut que Dave Grohl publicó en 1995.
+Inaugurado en 1938, el Monumental acogió la final del Mundial de 1978. Se trata de un empinado cuenco de hormigón situado sobre la avenida Figueroa Alcorta, en Belgrano, muy cerca del Río de la Plata. Un estadio de fútbol de estas dimensiones encaja bien con una banda de rock de estadios como Foo Fighters, cuyo repertorio se remonta al álbum de debut que Dave Grohl publicó en 1995.
 
-## Cómo llegar a Núñez
+## Cómo llegar al estadio
 
-Ir en coche no es buena idea: en las noches de concierto, el cordón policial que rodea el estadio mantiene cortadas durante horas las calles cercanas. La mayoría del público opta por el tren o el subte:
+Ir en coche no es buena idea: en las noches de concierto, el cordón policial que rodea el estadio mantiene cortadas durante horas las calles cercanas. La mayoría del público opta por el transporte público:
 
-- **Tren Mitre (ramal Tigre):** estaciones Belgrano C o Núñez, ambas a unos 15–20 minutos a pie del estadio.
-- **Línea D del Subte:** estaciones Congreso de Tucumán, Juramento o José Hernández; desde allí se camina hacia el este por Monroe o por Juramento.
-- **Colectivos:** numerosas líneas circulan por la avenida del Libertador y la avenida Cabildo, y desde ambas se llega a los accesos tras un breve paseo.
+- **Tren Mitre (ramal Tigre):** baje en Belgrano C o Núñez y siga a pie hasta el estadio.
+- **Línea D del Subte:** baje en Congreso de Tucumán y cuente con una buena caminata hasta el estadio.
+- **Colectivos:** por las avenidas del Libertador y Cabildo pasan muchas líneas, pero desde Libertador se camina menos hasta los accesos.
 
-Los visitantes suelen alojarse en Belgrano, Palermo o Recoleta, tres barrios desde los que Núñez queda a poca distancia en tren o en taxi.
+Los visitantes suelen alojarse en Belgrano, Palermo o Recoleta, tres barrios desde los que el estadio queda a poca distancia en tren o en taxi.
 
 ## Entradas, sectores y calor
 

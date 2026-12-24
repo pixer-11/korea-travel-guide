@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-yonex-sunrise-india-open-bwf-badminton
-srcHash: 'e29cd9641d37'
+srcHash: '599372e444e1'
 title: 'Yonex Sunrise India Open (bádminton BWF): fechas, entradas y sede en Nueva Delhi'
 description: Las fechas del Yonex Sunrise India Open 2027, torneo de bádminton de categoría Super 750 del BWF World Tour con sede en Nueva Delhi, son del 2 al 7 de febrero de 2027.
 quickAnswer: Las fechas del Yonex Sunrise India Open 2027, torneo de bádminton de categoría Super 750 del BWF World Tour con sede en Nueva Delhi, son del 2 al 7 de febrero de 2027. Tras las quejas de los jugadores por la calidad del aire en el invierno de Delhi, esta edición abandona su habitual hueco de mediados de enero y pasa a principios de febrero. Las últimas ediciones se disputaron en el complejo deportivo Indira Gandhi (Indira Gandhi Stadium complex), cerca de ITO. La Asociación de Bádminton de la India (BAI) organiza el torneo y gestiona la venta de entradas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es el India Open 2027?
     a: Las fechas del Yonex Sunrise India Open 2027 son del martes 2 al domingo 7 de febrero de 2027, en Nueva Delhi, y las finales corresponden al domingo. Las quejas por la calidad del aire invernal de Delhi lo apartaron de su habitual hueco de mediados de enero; en 2028 vuelve a finales de enero.
   - q: ¿Dónde se juega el India Open?
-    a: Las últimas ediciones tuvieron como sede el complejo deportivo Indira Gandhi (Indira Gandhi Stadium complex), próximo a ITO, en el centro de Nueva Delhi. La parada de metro más cercana es Indraprastha, en la Línea Azul. Desde la estación de ITO, en la Línea Violeta, el trayecto en mototaxi (autorrickshaw) es corto.
+    a: Las últimas ediciones tuvieron como sede el complejo deportivo Indira Gandhi (Indira Gandhi Stadium complex), próximo a ITO, en el centro de Nueva Delhi. La estación de ITO, en la Línea Violeta, queda más cerca del pabellón principal que Indraprastha, en la Línea Azul.
   - q: ¿Dónde se publican las entradas y el calendario?
     a: La Asociación de Bádminton de la India, organizadora del torneo, publica las entradas y el calendario en su web oficial. El orden de juego de cada jornada figura también en las páginas del torneo de la BWF.
   - q: ¿Qué días conviene asistir?
@@ -38,9 +38,9 @@ A principios de febrero, Delhi suele amanecer y anochecer con fresco, mientras q
 
 ## El complejo deportivo Indira Gandhi por dentro
 
-Las últimas ediciones se disputaron en el complejo deportivo Indira Gandhi (Indira Gandhi Stadium complex), un gran recinto construido para los Juegos Asiáticos de 1982 y modernizado con motivo de los Juegos de la Mancomunidad de 2010. Se extiende junto al río Yamuna, justo al este del cruce de ITO y de Vikas Marg, y reúne varios pabellones cubiertos repartidos por el terreno.
+Las últimas ediciones se disputaron en el complejo deportivo Indira Gandhi (Indira Gandhi Stadium complex), un gran recinto construido para los Juegos Asiáticos de 1982 y modernizado con motivo de los Juegos de la Mancomunidad de 2010. Se extiende junto al río Yamuna, al este del cruce de ITO y al norte de Vikas Marg, y reúne varios pabellones cubiertos repartidos por el terreno.
 
-El metro de Delhi es la forma más cómoda de llegar. La parada más próxima es Indraprastha, en la Línea Azul, desde donde se puede ir a pie hasta el complejo. Desde la estación de ITO, en la Línea Violeta, hay un trayecto corto en mototaxi (autorrickshaw). Por la tarde y la noche, el tráfico en torno a ITO ralentiza los taxis y los vehículos de aplicaciones, de modo que muchos aficionados optan por el metro y recorren a pie el último tramo.
+El metro de Delhi es la forma más cómoda de llegar. Para llegar al pabellón principal, le queda más cerca la estación de ITO, en la Línea Violeta, que Indraprastha, en la Línea Azul. Por la tarde y la noche, el tráfico en torno a ITO ralentiza los taxis y los vehículos de aplicaciones, de modo que muchos aficionados optan por el metro y recorren a pie el último tramo.
 
 ## Del primer partido a las finales
 

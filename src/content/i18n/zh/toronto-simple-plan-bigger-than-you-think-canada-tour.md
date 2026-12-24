@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-simple-plan-bigger-than-you-think-canada-tour
-srcHash: '0976d58068fe'
+srcHash: '69cddd04a857'
 title: 简单计划（Simple Plan）“Bigger Than You Think”加拿大巡演多伦多站：日期、门票与场馆
 description: 简单计划“Bigger Than You Think”加拿大巡演多伦多站的日期为2027年2月5日，场馆为丰业银行体育馆（Scotiabank Arena），门票与日程均见 livenation.com。
 quickAnswer: 简单计划“Bigger Than You Think”加拿大巡演多伦多站的日期为2027年2月5日，场馆为丰业银行体育馆（Scotiabank Arena），门票与日程均见 livenation.com。暖场嘉宾是黄卡乐队（Yellowcard）和 Bowling For Soup，三支乐队同台，堪称一场完整的千禧年初流行朋克盛宴。从联合车站（Union Station）出发，沿室内通道步行片刻即到场馆，搭乘多伦多公交（TTC）、GO 通勤交通，或从皮尔逊机场乘联合皮尔逊快线（UP Express）都很方便。
@@ -68,7 +68,7 @@ faq:
 
 - **圣劳伦斯市场**位于前街东段，是白天的经典去处，招牌美食是豌豆粉培根三明治。
 - **冰球名人堂**位于前街与央街路口的布鲁克菲尔德广场内，既然已经来到枫叶队的主场，顺道一游再合适不过。
-- **加拿大国家电视塔和加拿大雷普利水族馆**比邻而立，往西走过罗杰斯中心，步行片刻即到。
+- **加拿大国家电视塔和加拿大雷普利水族馆**比邻而立，往西步行片刻，还没到罗杰斯中心就能看到。
 - **Real Sports Bar & Grill** 就在枫叶广场上，是赛前聚会的首选，有活动的晚上总是座无虚席。
 
 留宿的游客一般会住在联合车站附近，散场后步行就能回去。费尔蒙皇家约克酒店就在车站对面，隔着前街相望；往南几个街区的湖滨一带也有好几家酒店。

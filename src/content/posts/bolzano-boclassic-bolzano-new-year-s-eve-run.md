@@ -36,12 +36,13 @@ faq:
   - q: Which elite runners are in the field?
     a: The elite field includes Yeman Crippa and Micol Majori. Full entry lists appear on the official site.
   - q: How do I get to Piazza Walther from the train station?
-    a: Bolzano/Bozen station is on the Brenner line. From there, Piazza Walther is about a five-minute walk north along Viale Stazione.
+    a: Bolzano/Bozen station is on the Brenner line. From there, Piazza Walther is a short walk along Viale della Stazione.
 aiGenerated: true
 draft: false
 eventOrganizer:
   name: Läufer Club Bozen Raiffeisen
   url: https://www.boclassic.it
+updatedDate: '2026-12-24'
 ---
 ## The last race of the year, run past a cathedral
 
@@ -87,7 +88,7 @@ Once the racing ends, many people stay in the old town. Bars under the Portici a
 
 ## Reaching Bolzano on December 31
 
-Bolzano sits on the Brenner rail line between Verona and Innsbruck. Regional and long-distance trains stop at Bolzano/Bozen station. From the station, Piazza Walther is a short, flat walk north along Viale Stazione, roughly five minutes.
+Bolzano sits on the Brenner rail line between Verona and Innsbruck. Regional and long-distance trains stop at Bolzano/Bozen station. From the station, follow Viale della Stazione for a short, flat walk to Piazza Walther.
 
 The old town is largely pedestrianised, and the race closes more of it during the event. For anyone driving in from the valleys, the parking garages on the edge of the centre are the practical choice. Visitors staying over New Year's Eve usually book rooms in the old town or near the station so they can walk to everything.
 

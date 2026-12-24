@@ -31,7 +31,7 @@ faq:
   - q: What are the dates of the Delhi International Open Chess Tournament 2027?
     a: The 22nd edition has its dates set for January 21–28, 2027, with all three categories at Indira Gandhi Sports Complex, New Delhi.
   - q: Where exactly is the venue and how do I get there?
-    a: Indira Gandhi Sports Complex (IG Stadium) is at Inder Prastha Estate near ITO, beside Raj Ghat. Indraprastha station on the Delhi Metro Blue Line is the closest stop, roughly a 10–15 minute walk. ITO on the Violet Line is another option.
+    a: Indira Gandhi Sports Complex (IG Stadium) is at Inder Prastha Estate near ITO, beside Raj Ghat. Indraprastha station on the Delhi Metro Blue Line is about 1.6 km from the sports complex. ITO on the Violet Line is another option.
   - q: Do I need a ticket?
     a: It is a playing tournament, not a ticketed show. Players register with the organisers for Category A, B or C, and the fees, rating limits and deadlines are set out in the Delhi Chess Association's tournament regulations.
   - q: What is the prize fund?
@@ -40,6 +40,7 @@ faq:
     a: Raj Ghat is next to the complex. Purana Qila is a short ride south, and Delhi Gate, Daryaganj and Old Delhi lie just to the west.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Eight days, three sections, one hall
 
@@ -57,7 +58,7 @@ The combined prize fund puts it among the richest opens on the Indian calendar. 
 
 The venue is Indira Gandhi Sports Complex at Inder Prastha Estate, usually just called IG Stadium. It went up for the 1982 Asian Games and hosted events again at the 2010 Commonwealth Games. Its indoor arena is one of the largest in the country.
 
-- **Metro**: Indraprastha station on the Blue Line (Noida/Vaishali branch) is the closest, roughly a 10–15 minute walk.
+- **Metro**: Indraprastha station on the Blue Line (Noida/Vaishali branch) is about 1.6 km from the sports complex.
 - **Alternative**: ITO station on the Violet Line sits a little further west.
 - **Road**: the complex is on the Ring Road stretch beside Raj Ghat, and the ITO junction is notorious for jams at rush hour.
 

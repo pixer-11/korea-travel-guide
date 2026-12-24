@@ -28,12 +28,12 @@ gallery: []
 tags:
   - shanghai
   - event
-quickAnswer: Gigi Leung LOVE GiGi Tour Shanghai is a single night, January 9, 2027, at the Mercedes-Benz Cultural Center (widely known as Mercedes-Benz Arena) on the former Expo 2010 site in Pudong. It is the Shanghai stop of her 30th-anniversary tour. Expo Avenue Station on Metro Line 13 is the closest station, and in China tickets for an arena show like this are sold on a real-name basis.
+quickAnswer: Gigi Leung LOVE GiGi Tour Shanghai is a single night, January 9, 2027, at the Mercedes-Benz Cultural Center (widely known as Mercedes-Benz Arena) on the former Expo 2010 site in Pudong. It is the Shanghai stop of her 30th-anniversary tour. China Art Museum Station on Metro Line 8 is the closest station, and in China tickets for an arena show like this are sold on a real-name basis.
 faq:
   - q: When and where is Gigi Leung's LOVE GiGi Tour in Shanghai?
     a: The Shanghai date is January 9, 2027, and the venue is the Mercedes-Benz Cultural Center, also known as Mercedes-Benz Arena, at 1200 Shibo Avenue in Pudong on the former Expo 2010 site.
   - q: What is the nearest metro station to Mercedes-Benz Arena?
-    a: Expo Avenue Station on Line 13 is the closest. Yaohua Road (Lines 7 and 8) and China Art Museum (Line 8) are a longer walk, and they are often less crowded after a show.
+    a: China Art Museum Station on Line 8 is the closest. Yaohua Road (Lines 7 and 8) and Expo Avenue (Line 13) are a longer walk.
   - q: Can international visitors buy tickets, and what ID do they need?
     a: Yes. Large concerts in mainland China use real-name ticketing, so each ticket is tied to an ID, and overseas visitors use their passport at entry. Domestic platforms such as Damai are the usual sellers, and many overseas fans buy through a contact in China or an authorised agent.
   - q: Will Gigi Leung sing in Cantonese or Mandarin?
@@ -44,6 +44,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://detail.damai.cn/item.htm?id=1092970698942
+updatedDate: '2026-12-24'
 ---
 
 ## Thirty years, one night in Pudong
@@ -74,11 +75,11 @@ The organiser and its ticketing partner set prices and seating tiers.
 
 The metro is the simplest way to the arena, which stands at 1200 Shibo Avenue (世博大道) in Pudong.
 
-- **Line 13, Expo Avenue Station** is the nearest stop, a short walk along the avenue.
-- **Lines 7 and 8, Yaohua Road Station**, and **Line 8, China Art Museum Station**, are a longer but flat walk through the old Expo grounds.
+- **Line 8, China Art Museum Station** is the nearest stop, a short walk from Exit 4.
+- **Lines 7 and 8, Yaohua Road Station**, and **Line 13, Expo Avenue Station**, are a longer walk through the old Expo grounds.
 - **Taxis and DiDi** queue along Shibo Avenue after shows. Pick-up points get crowded the moment the house lights come up.
 
-When the arena empties, the nearest platforms fill all at once. Many concertgoers walk ten or fifteen minutes to Yaohua Road or China Art Museum, where the crush is usually lighter. Others eat nearby and wait for the first rush to pass.
+When the arena empties, the nearest platforms fill all at once. If the nearest station is crowded, you can walk farther to Yaohua Road or Expo Avenue. You can also eat nearby and wait for the first rush to pass.
 
 ## Singing along in two languages
 

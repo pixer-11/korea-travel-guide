@@ -8,7 +8,7 @@ pubDate: '2026-11-25'
 eventStartDate: '2026-12-31'
 eventEndDate: '2026-12-31'
 eventRecurring: true
-eventVenue: Stadium Roar
+eventVenue: Stadium Roar, The Kallang
 eventPerformer:
   name: Highlight
   kind: group
@@ -31,18 +31,18 @@ gallery:
 tags:
   - singapore
   - event
-quickAnswer: The Kallang Countdown 2027 Concert with Highlight takes place on 31 December 2026 at Stadium Roar in Kallang, Singapore, with the K-pop group headlining the New Year's Eve show. Mimifly, Yung Raja, Sobs and The Freshman complete the bill. Stadium MRT on the Circle Line is the closest station, and ticketing sits with the event's organiser.
+quickAnswer: The Kallang Countdown 2027 Concert with Highlight takes place on 31 December 2026 at Stadium Roar in Kallang, Singapore, with the K-pop group headlining the New Year's Eve show. Mimifly, Yung Raja, Sobs and The Freshman complete the bill. Stadium MRT on the Circle Line is the closest station, and tickets are sold through BookMyShow Singapore.
 faq:
   - q: When and where is the Kallang Countdown 2027 Concert with Highlight?
-    a: It takes place on 31 December 2026, New Year's Eve, at Stadium Roar in the Kallang sports precinct around Singapore's National Stadium.
+    a: It takes place on 31 December 2026, New Year's Eve, at Stadium Roar in The Kallang, the sports precinct around Singapore's National Stadium. Entry starts at 7.30pm.
   - q: Who is performing besides Highlight?
     a: Highlight headlines, with Mimifly, Yung Raja, Sobs and The Freshman also on the bill.
   - q: Which MRT station is closest to Stadium Roar?
-    a: Stadium MRT (CC6) on the Circle Line is the nearest station. Kallang MRT (EW10) on the East-West Line is a longer walk and is often less crowded after the show.
+    a: Stadium MRT (CC6) on the Circle Line is the nearest station. To avoid the crush after the show, walk about nine minutes to Tanjong Rhu (TE23) on the Thomson-East Coast Line or 13 minutes to Kallang (EW10) on the East-West Line.
   - q: Where are tickets sold?
-    a: The Kallang Countdown organiser handles ticketing and entry conditions.
+    a: BookMyShow Singapore sells them as mobile tickets, up to four per account. The Kallang says anyone with a resold ticket will be turned away.
   - q: What should I bring for an outdoor New Year's Eve concert in Singapore?
-    a: December is monsoon season, so attendees usually bring a poncho instead of an umbrella, plus a power bank and a contactless card or phone for the MRT. Highlight fans often carry the group's official lightstick.
+    a: 'Very little: the phone with your ticket, a card for the MRT and a power bank. Each ticket comes with water, a lightstick and a poncho, which you collect after the bag check. Umbrellas that don''t fold and outside food and drink are not allowed.'
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
@@ -51,13 +51,14 @@ eventOrganizer:
   url: https://www.thekallang.com.sg
 eventOffers:
   url: https://bookmyshow.sg/en/e/TKC2027C
+updatedDate: '2026-12-24'
 ---
 
 ## A K-pop New Year at the Kallang waterfront
 
 Midnight in Kallang gets a soundtrack this year. On 31 December 2026, the Kallang Countdown hands its New Year's Eve stage to Highlight, the South Korean group whose four members have been performing together since 2009. The concert is held at Stadium Roar, inside the sports precinct around the National Stadium dome.
 
-The show builds through the evening and ends with the turn into 2027. That makes it a different night from the crowds packed around Marina Bay. It is a ticketed concert crowd facing a stage rather than a promenade crowd facing the water.
+Entry starts at 7.30pm, the stage programme at around 8pm, and the show runs past midnight. You don't need a ticket to see the fireworks. The Kallang lists displays at about 9pm, 11pm, 11.17pm and midnight, and the areas around the concert are free. OCBC Square has games and craft booths, and Level 2 of the Water Sports Centre shows the concert on a screen.
 
 ## Who plays: Highlight and the local bill
 
@@ -67,22 +68,23 @@ The rest of the lineup leans Singaporean:
 
 - **Yung Raja**, the Singapore rapper known for blending English and Tamil verses
 - **Sobs**, the Singapore indie-pop band
-- **Mimifly**
-- **The Freshman**
+- **Mimifly**, the Malaysian singer who mixes pop with Nusantara sounds
+- **The Freshman**, a Singapore Mandopop act
+- **DJ Inquisitive**, **Estelle Fly** and the K-pop dance crew **Z-Axis**
 
 Read that list as a full evening rather than one act with warm-ups. Many attendees come for the homegrown names as much as for the headliner.
 
 ## Getting to Stadium Roar
 
-The MRT is the easy answer. Stadium MRT (CC6) on the Circle Line opens straight onto the Sports Hub grounds, and the walk to the stadium side takes only a few minutes. Kallang MRT (EW10) on the East-West Line is a longer walk via the Kallang riverside paths. It is the station people often use to avoid the Stadium platform crush.
+The MRT is the easy answer. Stadium MRT (CC6) on the Circle Line opens directly into The Kallang. You go in through a designated security point, so check the gate number on your ticket beforehand. If the platforms are packed after the show, walk about nine minutes to Tanjong Rhu (TE23) on the Thomson-East Coast Line, or 13 minutes along a sheltered walkway to Kallang (EW10) on the East-West Line.
 
 Taxis and ride-hailing cars are a hard sell on New Year's Eve. Roads around the precinct and the city centre fill up, and surge pricing on Grab is normal after midnight. Most concertgoers ride the train in and walk out to a quieter street before calling a car.
 
 ## Tickets, entry and what to expect inside
 
-The Kallang Countdown organiser handles ticketing and entry conditions. Your ticket and the organiser's terms set what is allowed through the gates.
+BookMyShow Singapore sells the tickets, up to four per account, and you show them on your phone at the gate. The Kallang warns that anyone with a resold ticket will be turned away. Everyone stands, and children under 12 or anyone shorter than 1.2 metres can't go in. There is no re-entry, so stay inside once you have found a spot you like.
 
-Expect bag checks at entry, as at most Sports Hub concerts. Large umbrellas, outside food and professional cameras are commonly restricted at Singapore stadium shows. Fans generally carry light: phone, card, power bank, and a lightstick if they own one.
+Be inside by 11.45pm at the latest. Bags are checked at the gate, and anything larger than 35 x 20 x 30 cm is refused. So are outside food and drink, umbrellas that don't fold, professional cameras, selfie sticks and fan boards bigger than A3. Water bottles must be empty. Each ticket comes with water, a lightstick and a poncho, which you collect after the bag check.
 
 December falls in Singapore's northeast monsoon season. Short, heavy downpours are common, and the air stays warm and humid after dark. An open-air crowd that size holds the heat.
 
@@ -93,12 +95,12 @@ A K-pop show has its own customs, and it helps to know them.
 - **Lightsticks:** Highlight has its own official lightstick, and a sea of them glowing at midnight is part of the spectacle. You don't need one, but holders often sync up during the headline set.
 - **Fan chants:** Lights shout members' names in set places during songs. Joining in is welcome, and staying quiet is fine too.
 - **Filming:** Phones go up for the countdown itself. Through the rest of the set, people near you will thank you for keeping your screen below head height.
-- **Rain gear:** People bring ponchos rather than umbrellas, because an open umbrella blocks the view for everyone behind it.
+- **Rain gear:** Put on the poncho that comes with your ticket. An open umbrella blocks the view for everyone behind it.
 
-Paying around the event is mostly cashless. Singapore's MRT gates take contactless bank cards and phones directly through SimplyGo, so you can skip the queue at the ticket machine. In previous years, train operators have run extended services on New Year's Eve. Fans who stay for the final song still usually face long, slow-moving queues back at Stadium station.
+Paying around the event is mostly cashless. The food stores inside the National Stadium take Visa, Mastercard, Amex, JCB and UnionPay cards, but not Alipay, WeChat Pay or QR codes. Singapore's MRT gates take contactless bank cards and phones directly through SimplyGo, so you can skip the queue at the ticket machine. In previous years, train operators have run extended services on New Year's Eve. Fans who stay for the final song still usually face long, slow-moving queues back at Stadium station.
 
 ## Before and after midnight in Kallang
 
-The precinct gives you places to fill time before the show. Kallang Wave Mall sits beside the stadium and has food courts and casual chains. Many attendees eat there rather than queueing at concession stands. The Kallang Basin waterfront makes for a flat, breezy walk.
+The precinct gives you places to fill time before the show. Kallang Wave Mall sits beside the stadium and has casual places to eat, though some shops are shut during a renovation that runs until 2028. Many attendees eat there rather than queueing at concession stands. The Kallang Basin waterfront makes for a flat, breezy walk.
 
 After the show, the rest of the city is still celebrating. Marina Bay is a few MRT stops away on the Circle Line. Geylang Serai and Old Airport Road are close by for supper, and some hawker stalls in the area stay busy past midnight on New Year's Eve.

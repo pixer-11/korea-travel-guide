@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nanterre-d-awards-txt-ateez-p1harmony-k-pop-concert
-srcHash: 'c96556171e5f'
+srcHash: '1fd4cab6d06d'
 title: 'D Awards (concierto de K-pop con TXT, ATEEZ y P1Harmony): fechas, entradas y recinto (Nanterre)'
 description: Las fechas de la edición de 2027 de los D Awards, con TXT, ATEEZ y P1Harmony, son el 15 y el 16 de enero de 2027 en el Plenitude Arena de Nanterre. El organizador publica en su web oficial las fechas y los enlaces de venta de entradas para 2027.
 quickAnswer: Las fechas de la edición de 2027 de los D Awards, con TXT, ATEEZ y P1Harmony, son el 15 y el 16 de enero de 2027 en el Plenitude Arena de Nanterre. El organizador publica en su web oficial las fechas y los enlaces de venta de entradas para 2027. El recinto se encuentra justo detrás de la Grande Arche de La Défense, a unos 10–15 minutos a pie de la estación de La Défense (línea 1 del metro y RER A).
@@ -78,7 +78,7 @@ La mayor parte del público come antes del concierto en **Westfield Les 4 Temps*
 
 Quienes vienen del extranjero suelen alojarse en la propia La Défense o en las vecinas Courbevoie y Puteaux, ambas a una distancia que se puede recorrer andando hasta el recinto. Alojarse en el centro, cerca de la línea 1 del metro, también es buena opción, ya que la línea vuelve directamente a París.
 
-Tras el bis, los andenes de La Défense se llenan enseguida. Muchos aficionados caminan un poco más hasta Nanterre-Préfecture o esperan 20 minutos en el centro comercial a que pase la primera avalancha. Quienes asisten a la segunda noche y tienen un vuelo temprano suelen prever el trayecto en RER A hasta Châtelet–Les Halles, donde arranca el RER B hacia el aeropuerto Charles de Gaulle.
+Tras el bis, los andenes de La Défense se llenan enseguida. Muchos aficionados caminan un poco más hasta Nanterre-Préfecture o esperan 20 minutos en el centro comercial a que pase la primera avalancha. Si asiste a la segunda noche y tiene un vuelo temprano, tome el RER A hasta Châtelet–Les Halles y allí cambie al RER B con destino a Aéroport Charles de Gaulle 2 TGV.
 
 ## Fechas y entradas
 

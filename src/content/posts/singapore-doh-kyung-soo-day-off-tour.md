@@ -29,17 +29,18 @@ tags:
 quickAnswer: The Doh Kyung Soo [DAY OFF] Tour Singapore date is January 9, 2027, and the venue is the Singapore Indoor Stadium in Kallang, beside the National Stadium. Stadium MRT (Circle Line) is the nearest station. Tickets come only through the promoter's authorised seller, never from fan resale posts.
 faq:
   - q: When and where is Doh Kyung Soo's [DAY OFF] concert in Singapore?
-    a: The Singapore date is January 9, 2027, and the venue is the Singapore Indoor Stadium at Singapore Sports Hub in Kallang.
+    a: The Singapore date is January 9, 2027, and the venue is the Singapore Indoor Stadium at The Kallang.
   - q: What is the nearest MRT station to the Singapore Indoor Stadium?
-    a: Stadium MRT (CC6) on the Circle Line, a short walk across the Sports Hub concourse. Kallang MRT (EW10) on the East-West Line is about 10–15 minutes on foot, and many fans use it after the show to avoid the queue at Stadium.
+    a: Stadium MRT (CC6) on the Circle Line, a short walk across the concourse at The Kallang. Kallang MRT (EW10) on the East-West Line is about 10–15 minutes on foot, and many fans use it after the show to avoid the queue at Stadium.
   - q: Where are tickets sold?
     a: Only through the authorised ticketing platform named in the promoter's official announcement, which also lists seat maps and prices. Resale through social media and marketplace listings is where fake tickets usually turn up.
   - q: What is the [DAY OFF] tour connected to?
     a: It is D.O.'s solo concert tour following his album 'Dopamine'. He is EXO's main vocalist, so the setlist focuses on his solo work.
   - q: Where can I eat near the venue?
-    a: Kallang Wave Mall is attached to the Sports Hub and has quick options. Leisure Park Kallang is across the road, and Old Airport Road Food Centre, a well-known hawker centre, is a short taxi ride away and best for a pre-show meal.
+    a: Kallang Wave Mall, next to the arena, has quick options. Leisure Park Kallang is across the road, and Old Airport Road Food Centre, a well-known hawker centre, is a short taxi ride away and best for a pre-show meal.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A solo night for EXO's main vocalist
@@ -52,7 +53,7 @@ What follows is a practical guide to the Singapore stop: where it sits, how peop
 
 ## Date, venue and the ticket question
 
-The Singapore date is January 9, 2027. The venue is the Singapore Indoor Stadium, the domed arena at Singapore Sports Hub in Kallang.
+The Singapore date is January 9, 2027. The venue is the Singapore Indoor Stadium, the domed arena at The Kallang, the precinct known until 2025 as the Singapore Sports Hub.
 
 Seat maps, price tiers and the authorised ticket seller all come from the concert promoter. The official announcement names the platform, and that is the only safe place to buy. Fake tickets for K-pop shows usually circulate through Telegram groups, X replies and Carousell listings. Buyers who pay strangers by bank transfer have little comeback when the QR code fails at the gate.
 
@@ -60,13 +61,13 @@ Ticket prices appear on the promoter's sales page, not here. Start times, door t
 
 ## Stadium MRT and the Kallang walk
 
-This section is about getting in and out. Stadium MRT station (CC6) on the Circle Line is the closest stop. You exit onto the Sports Hub's wide concourse, and the Indoor Stadium is the low, silver-roofed building facing the Kallang Basin, with the National Stadium's dome rising behind it.
+This section is about getting in and out. Stadium MRT station (CC6) on the Circle Line is the closest stop. You exit onto a wide concourse, and the Indoor Stadium is the low, silver-roofed building facing the Kallang Basin, with the National Stadium's dome rising behind it.
 
 Your other options:
 
-- **Kallang MRT (EW10)** on the East-West Line, roughly a 10–15 minute walk across the Kallang River.
+- **Kallang MRT (EW10)** on the East-West Line, with a sheltered walkway to The Kallang.
 - **Mountbatten MRT (CC7)**, one Circle Line stop further, a fair walk but often calmer after a show.
-- **Taxi or Grab**, with drop-off near the Sports Hub. Pickup after the encore is slow because every app in Kallang is pinging at once.
+- **Taxi or Grab**, with taxi stand I28 and Pick-up Bay B1 near the arena. Pickup after the encore is slow because every app in Kallang is pinging at once.
 
 Singapore's MRT gates take contactless bank cards and phone wallets directly, so visitors don't need to buy a separate ticket. January falls within the northeast monsoon, Singapore's wetter months. Fans usually carry a compact umbrella for the open stretches between station and doors.
 
@@ -82,7 +83,7 @@ Air-conditioning here runs cold. After the heat outside, plenty of fans bring a 
 
 **Light it up.** EXO's official lightstick is common across the bowl, and fans usually pair it to the venue system when the show supports it. Hand-made slogans with his name, and the penguin imagery the fandom attaches to him, fill the seats.
 
-**Freebie trading.** Before the show at Singapore K-pop concerts, the Sports Hub concourse fills with fans handing out free photocards, stickers and keychains. Most are made by fan accounts and announced on X beforehand. It's polite to take one item per table, say thank you and step aside for the next person.
+**Freebie trading.** Before the show at Singapore K-pop concerts, the concourse fills with fans handing out free photocards, stickers and keychains. Most are made by fan accounts and announced on X beforehand. It's polite to take one item per table, say thank you and step aside for the next person.
 
 **Merch lines.** Official merchandise booths usually open hours before showtime. The queue snakes along the concourse well before doors, and sizes and popular items tend to go first. Card and contactless payments are standard at the booths.
 
@@ -94,8 +95,8 @@ Air-conditioning here runs cold. After the heat outside, plenty of fans bring a 
 
 The exits are slow, so most people don't head straight for the train. Food is close by.
 
-- **Kallang Wave Mall** is attached to the Sports Hub. It has chain restaurants, fast food and a supermarket, all a few minutes from the arena doors.
-- **Old Airport Road Food Centre** is one of Singapore's best-known hawker centres, a short taxi ride or a long walk north. Many stalls close by late evening, so it suits a pre-show meal better than a midnight one.
+- **Kallang Wave Mall** is next to the arena, with chain restaurants and fast food a few minutes from the doors. Some shops are shut during a renovation that runs until 2028.
+- **Old Airport Road Food Centre** is one of Singapore's best-known hawker centres, a short taxi ride away or a five-minute walk from Dakota MRT. Many stalls close by late evening, so it suits a pre-show meal better than a midnight one.
 - **Leisure Park Kallang**, across the road, has more casual dining and a bowling alley.
 
 Hawker stalls mostly take cash or PayNow-style QR payments. Some now accept cards, but not all. Tipping isn't expected anywhere in Singapore; restaurants add a service charge to the bill instead.

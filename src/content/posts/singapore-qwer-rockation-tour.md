@@ -34,23 +34,24 @@ gallery:
 tags:
   - singapore
   - event
-quickAnswer: The QWER Rockation Tour in Singapore has two dates, January 8 and 9, 2027, and the venue for both is The Theatre at Mediacorp in one-north. Tickets and the schedule are published on ticketmaster.sg. Buona Vista MRT (East-West and Circle lines) and one-north MRT (Circle Line) are both a short walk from the theatre.
+quickAnswer: The QWER Rockation Tour in Singapore has two dates, January 8 and 9, 2027, and the venue for both is The Theatre at Mediacorp in one-north. Tickets and the schedule are published on ticketmaster.sg. Walk to the theatre from Exit A at one-north MRT on the Circle Line.
 faq:
   - q: When and where is the QWER Rockation Tour in Singapore?
     a: The Singapore dates are January 8 and 9, 2027. The venue for both nights is The Theatre at Mediacorp, 1 Stars Avenue, in the one-north district.
   - q: Where are tickets sold?
     a: Ticketmaster Singapore is the official seller. The event page on ticketmaster.sg publishes the seating map, ticket categories and current prices.
   - q: What is the nearest MRT station to The Theatre at Mediacorp?
-    a: Buona Vista (EW21/CC22) is the most convenient, with a walk through The Star Vista mall. one-north (CC23) on the Circle Line is also close.
+    a: Use Exit A at one-north (CC23) on the Circle Line and walk to 1 Stars Avenue.
   - q: Is it a standing or seated show?
     a: The Theatre at Mediacorp is a tiered, seated theatre with stalls and balcony levels facing a proscenium stage. There is no arena-style standing pit, so your ticket determines your spot for the night.
   - q: Where can I eat before the concert?
-    a: The Star Vista next door has a food court and restaurants. Holland Village, two stops away on the Circle Line, and Rochester Commons near Buona Vista have more options.
+    a: The Star Vista near Buona Vista MRT has a food court and restaurants. For more options, try Holland Village, two stops from one-north on the Circle Line, or Rochester Commons near Buona Vista.
 aiGenerated: true
 draft: false
 eventOrganizer:
   name: FriedRice Entertainment
   url: https://friedrice.live/
+updatedDate: '2026-12-24'
 ---
 
 QWER play loud for a band that started on YouTube. Four musicians cover drums, bass, guitar and vocals, and most of the audience knows the chorus before the first bar. The Singapore stop of the "Rockation: Rocket Launch!!" tour puts them in a seated, tiered theatre. Here, unlike an arena, the back row can still read the drummer's sticks.
@@ -79,14 +80,14 @@ The foyer is glass-fronted and fills quickly before doors. Merchandise stalls fo
 
 ## Getting to Stars Avenue
 
-The campus is in one-north, the business and media district west of the city centre. Two MRT stations serve it:
+The campus is in one-north, the business and media district west of the city centre. Here’s how to get there by MRT:
 
-- **Buona Vista** (EW21/CC22): interchange for the East-West and Circle lines, connected on foot through The Star Vista mall.
-- **one-north** (CC23): one stop further on the Circle Line, a short walk along the campus roads.
+- **Buona Vista** (EW21/CC22): change from the East-West Line to the Circle Line for one-north.
+- **one-north** (CC23): one stop further on the Circle Line, then walk from Exit A.
 
-From Orchard or the CBD, most attendees ride the East-West Line to Buona Vista and follow the crowd through The Star Vista. The walk is short and sheltered for much of the way, useful during January's rainy-season showers.
+From Orchard or the CBD, change to the Circle Line for one-north. From Exit A, walk to 1 Stars Avenue and bring an umbrella for January showers.
 
-After the encore, both stations get a surge of fans at once. People travelling to the far east or north of the island often take Grab or a taxi instead. The ride-hail pickups along Stars Avenue fill up fast too, so some fans walk to Buona Vista before ordering a car.
+After the encore, one-north MRT quickly fills with fans. People travelling to the far east or north of the island often take Grab or a taxi instead. The ride-hail pickups along Stars Avenue fill up fast too.
 
 ## Lightsticks, chants and the merch line
 
@@ -111,8 +112,8 @@ Resale outside official channels carries real risk in Singapore, where fake e-ti
 
 ## Before the doors and after the encore
 
-The Star Vista mall is the obvious pre-show base. It has a food court and a range of sit-down restaurants, and it puts you between the MRT and the theatre. On concert nights its eateries fill with fans wearing tour merch.
+The Star Vista mall is the obvious pre-show base. The mall near Buona Vista MRT has a food court and a range of sit-down restaurants. On concert nights its eateries fill with fans wearing tour merch.
 
-For more choice, Holland Village is two stops back on the Circle Line at CC21. Its strip of bars, cafés and hawker stalls is a common place for fans to eat before or meet after the show. Rochester Commons, a short walk from Buona Vista, has a cluster of restaurants in colonial-era black-and-white houses.
+For more choice, Holland Village (CC21) is two stops from one-north on the Circle Line. Its strip of bars, cafés and hawker stalls is a common place for fans to eat before or meet after the show. Rochester Commons, a short walk from Buona Vista, has a cluster of restaurants in colonial-era black-and-white houses.
 
-Fans arriving from overseas usually stay in the city centre rather than one-north, since the business hotels near the campus are fewer. The MRT links Orchard, City Hall and Raffles Place to Buona Vista without a change on the East-West Line.
+Fans arriving from overseas usually stay in the city centre rather than one-north, since the business hotels near the campus are fewer. The East-West Line runs straight to Buona Vista from City Hall and Raffles Place, but from Orchard you need to change trains.

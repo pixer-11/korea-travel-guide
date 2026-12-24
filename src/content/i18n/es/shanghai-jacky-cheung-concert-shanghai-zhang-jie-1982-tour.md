@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-jacky-cheung-concert-shanghai-zhang-jie-1982-tour
-srcHash: '0a1edc44ee47'
+srcHash: '7238eb54f73a'
 title: 'Concierto de Jacky Cheung en Shanghái: la gira 1982 de Zhang Jie, con fechas, entradas y recinto (Shanghái)'
 description: Bajo el anuncio «Concierto de Jacky Cheung en Shanghái» se encuentra en realidad la gira 1982 de Zhang Jie. Los conciertos de Año Nuevo Lunar «1982 Departing to Wei·LIVE» del cantante de mandopop Zhang Jie (张杰, también conocido como Jason Zhang) tienen lugar en el Mercedes-Benz Arena Shanghai del 14 al 16 y del 22 al 24 de enero de 2027.
 quickAnswer: Bajo el anuncio «Concierto de Jacky Cheung en Shanghái» se encuentra en realidad la gira 1982 de Zhang Jie. Los conciertos de Año Nuevo Lunar «1982 Departing to Wei·LIVE» del cantante de mandopop Zhang Jie (张杰, también conocido como Jason Zhang) tienen lugar en el Mercedes-Benz Arena Shanghai del 14 al 16 y del 22 al 24 de enero de 2027. El pabellón está junto al río, en Pudong, dentro del antiguo recinto de la Expo, y el público suele llegar en las líneas 8 o 13 del metro.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuándo y dónde son los conciertos de la gira 1982 de Zhang Jie en Shanghái?
     a: 'Son seis: el 14, el 15 y el 16 de enero de 2027, y después el 22, el 23 y el 24. Las seis noches tienen lugar en el Mercedes-Benz Arena Shanghai, situado en la avenida Shibo (Shibo Avenue), dentro del antiguo Parque de la Expo, en Pudong.'
   - q: ¿Cuál es la estación de metro más cercana al Mercedes-Benz Arena?
-    a: La más próxima es Expo Avenue, en la línea 13. También quedan a poca distancia a pie Museo de Arte de China (China Art Museum) y Yaohua Road, ambas de la línea 8. En Yaohua Road se puede hacer transbordo a la línea 7.
+    a: La más próxima es Museo de Arte de China (China Art Museum), en la línea 8. También puede ir a pie desde Expo Avenue, en la línea 13, o desde Yaohua Road, en la línea 8. En Yaohua Road se puede hacer transbordo a la línea 7.
   - q: ¿Pueden los extranjeros comprar entradas para conciertos en China?
     a: Sí. Las entradas para los grandes conciertos de la China continental suelen venderse de forma nominativa a través de aplicaciones como Damai o Maoyan. Los compradores extranjeros se registran con su número de pasaporte y presentan ese mismo pasaporte en el acceso.
   - q: ¿Qué hay cerca del pabellón para antes o después del concierto?
@@ -44,10 +44,10 @@ El edificio se alza en la avenida Shibo (世博大道), dentro del antiguo Parqu
 
 ## En metro hasta la Expo
 
-Casi todo el mundo llega en metro. Estas son las opciones más próximas:
+Casi todo el mundo llega en metro. Estas son las principales rutas:
 
-- **Línea 8, estación Museo de Arte de China (China Art Museum) o estación Yaohua Road**: desde allí basta un paseo sencillo hacia el oeste por el antiguo recinto de la Expo.
-- **Línea 13, estación Expo Avenue (世博大道站)**: es la parada más cercana a la fachada del pabellón, aunque se abarrota al terminar los conciertos.
+- **Línea 8, estación Museo de Arte de China (China Art Museum) o estación Yaohua Road**: tome la salida 4 de China Art Museum o la salida 1 de Yaohua Road y camine hacia el pabellón junto al río.
+- **Línea 13, estación Expo Avenue (世博大道站)**: tome la salida 4 para ir al pabellón, aunque el paseo es más largo que desde China Art Museum.
 - **Línea 7, estación Yaohua Road**: tiene correspondencia con la línea 8 y resulta práctica para quien viene de Jing'an y del Templo de Jing'an.
 
 Tras los bises, el público suele repartirse. Algunos caminan diez minutos hasta otra estación para no agolparse todos en la misma entrada. En la avenida Shibo se forman grandes atascos de taxis y vehículos de Didi, y los conductores de esta aplicación a menudo piden que se les espere unas manzanas más allá. Los últimos trenes de Shanghái salen antes de la medianoche, por lo que, cuando el concierto termina tarde, muchos acaban recurriendo a los servicios de transporte con conductor.

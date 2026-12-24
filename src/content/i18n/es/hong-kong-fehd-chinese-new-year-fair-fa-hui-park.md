@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-fehd-chinese-new-year-fair-fa-hui-park
-srcHash: '0546c6234644'
+srcHash: 'ce819aa919c7'
 title: 'Feria del Año Nuevo Chino del FEHD en el parque Fa Hui: fechas, entradas y recinto (Hong Kong)'
 description: La feria del Año Nuevo Chino que organiza el FEHD en el parque Fa Hui, en Sham Shui Po, abarca siete días, del 31 de enero al 6 de febrero de 2027. La entrada es gratuita y no requiere ninguna entrada.
 quickAnswer: La feria del Año Nuevo Chino que organiza el FEHD en el parque Fa Hui, en Sham Shui Po, abarca siete días, del 31 de enero al 6 de febrero de 2027, con acceso libre y sin entradas. La estación de metro (MTR) más cercana es Prince Edward, a un breve paseo que atraviesa el mercado de flores de Mong Kok. La última noche, la víspera del Año Nuevo Lunar, es la de mayor afluencia y la que más se alarga.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hace falta entrada para la feria del parque Fa Hui?
     a: No. El acceso es libre y gratuito, sin entradas ni reservas. La feria la organiza el Departamento de Higiene Alimentaria y Ambiental (FEHD), que publica su organización en su sitio web oficial.
   - q: ¿Cómo se llega al parque Fa Hui en MTR?
-    a: Hay que tomar la línea Tsuen Wan o la línea Kwun Tong hasta la estación de Prince Edward y, desde allí, caminar hacia el norte unos diez minutos por Prince Edward Road West, atravesando la zona de Flower Market Road hasta Boundary Street. También se puede llegar a pie desde Mong Kok East, en la línea East Rail.
+    a: Tome la línea Tsuen Wan o la línea Kwun Tong hasta la estación de Prince Edward, camine hacia el este por Prince Edward Road West en dirección al mercado de flores y gire hacia el norte para llegar a Boundary Street. También se puede llegar a pie desde Mong Kok East, en la línea East Rail.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: No existe ninguna previsión de afluencia publicada. Sin embargo, por cómo funcionan las fiestas, las horas diurnas de los primeros días laborables de la semana suelen ser las más tranquilas, antes de que la mayoría de la gente termine de trabajar por las vacaciones. Las noches, el fin de semana de clausura y, sobre todo, la víspera de Año Nuevo registran mucha más gente.
   - q: ¿Qué más hay cerca?
@@ -28,11 +28,11 @@ El 6 de febrero de 2027 es el primer día del Año de la Cabra. Por eso el tramo
 
 ## Cómo llegar al parque desde Prince Edward
 
-La forma más sencilla de llegar es la estación de Prince Edward del MTR, por la que pasan tanto la línea Tsuen Wan (roja) como la línea Kwun Tong (verde). Desde allí se camina hacia el norte por Prince Edward Road West y se cruza la zona de Flower Market Road, un trayecto de unos diez minutos.
+La forma más sencilla de llegar es la estación de Prince Edward del MTR, por la que pasan tanto la línea Tsuen Wan (roja) como la línea Kwun Tong (verde). Desde allí, camine hacia el este por Prince Edward Road West en dirección al mercado de flores y luego hacia el norte hasta Boundary Street y Fa Hui Park.
 
 Ese paseo ya forma parte de la visita. Las floristerías permanentes de Flower Market Road sacan su propio género de año nuevo, y al final del recorrido, justo antes de Boundary Street, aparece el jardín de aves de Yuen Po Street (Yuen Po Street Bird Garden). Muchos visitantes recorren los tres lugares en un mismo circuito.
 
-- **MTR:** Prince Edward (línea Tsuen Wan o Kwun Tong) y, desde allí, a pie hacia el norte
+- **MTR:** Prince Edward (línea Tsuen Wan o Kwun Tong) y, desde allí, a pie hacia el noreste hasta Fa Hui Park
 - **Alternativa:** a Mong Kok East (línea East Rail) también se puede ir caminando
 - **En coche:** durante la feria apenas hay aparcamiento en la calle en Mong Kok; lo habitual es ir en MTR
 

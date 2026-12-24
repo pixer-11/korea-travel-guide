@@ -42,11 +42,12 @@ faq:
   - q: How do fans get to Naver Arena at Inspire from Seoul?
     a: Most take the AREX Airport Railroad from Seoul Station to Incheon Airport Terminal 1 Station, then a short taxi or shuttle ride to the resort. Late-night trains back to Seoul are sparse, so many fans stay on Yeongjong Island.
   - q: Where do concertgoers usually stay?
-    a: The Inspire resort's own hotel towers are the closest and connect to the arena by indoor walkways. Hotels around Unseo Station, one AREX stop from the airport, are the main alternative, and some fans stay near Hongik University in Seoul.
+    a: The Inspire resort's own hotel towers are the closest and connect to the arena by indoor walkways. Hotels around Unseo Station, two stops from Terminal 1 or three from Terminal 2 on the AREX all-stop train, are the main alternative, and some fans stay near Hongik University in Seoul.
   - q: What should overseas fans bring?
     a: Fans bring photo ID matching the ticket name (a passport for overseas visitors), the official Lightiny lightstick, a T-money card for transport, and warm layers, because late January on Yeongjong is cold and windy.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Home shows on an airport island
@@ -75,7 +76,7 @@ The return trip is the part people plan around. A full K-pop concert, encores in
 
 Inspire's own hotel towers are the closest beds. They are linked to the arena by the resort's covered walkways, so you never step into the January wind. They are popular on concert weekends for exactly that reason.
 
-The next option is Unseo-dong, the hotel and restaurant district around Unseo Station, one AREX stop from the airport. It has convenience stores, chicken-and-beer places and mid-range business hotels. Fans on a tighter budget often stay near Hongik University in Seoul and treat the trip out as part of the day.
+The next option is Unseo-dong, the hotel and restaurant district around Unseo Station, two stops from Terminal 1 or three from Terminal 2 on the AREX all-stop train. It has convenience stores, chicken-and-beer places and mid-range business hotels. Fans on a tighter budget often stay near Hongik University in Seoul and treat the trip out as part of the day.
 
 ## Late January by the West Sea
 

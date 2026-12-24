@@ -35,13 +35,14 @@ faq:
   - q: Where are tickets sold?
     a: Tickets and the schedule are published on iticket.uz, Tashkent's main online box office. It has an English version and a seat map of the hall. Prices are listed there by section.
   - q: How do I get to the Peoples' Friendship Palace?
-    a: Take the Chilonzor line (Line 1) of the Tashkent Metro to Bunyodkor station, which is a short walk from the Palace. Yandex Go taxis are the other common option, but cars are hard to get on the plaza right after the show.
+    a: Take the Chilonzor line (Line 1) of the Tashkent Metro to Xalqlar Doʻstligi station, which is a short walk from the Palace. Yandex Go taxis are the other common option, but cars are hard to get on the plaza right after the show.
   - q: Will I understand the concert if I don't speak Uzbek?
     a: Songs and stage talk at Uzbek galas like this are mostly in Uzbek. Gala concerts are a visual event, with staging, lighting and the audience singing along, so non-speakers can still enjoy the night.
   - q: What is the weather like in Tashkent in late January?
     a: It is cold, often around freezing in the evening, with occasional snow. Attendees usually wear heavy coats and leave them at the hall's cloakroom.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two winter nights, one big hall
@@ -66,7 +67,7 @@ Prices vary by section and are listed on iticket.uz, not here. For a singer with
 
 ## Getting there in January
 
-The Palace is on the Chilonzor line (Line 1) of the Tashkent Metro. Its nearest station is Bunyodkor, a short walk across the plaza. The metro stations are themselves worth a look. Tashkent's ornate Soviet-era stations have chandeliers, carved stone and mosaics, and a metro trip costs very little.
+The Palace is on the Chilonzor line (Line 1) of the Tashkent Metro. Its nearest station is Xalqlar Doʻstligi, a short walk across the plaza. The metro stations are themselves worth a look. Tashkent's ornate Soviet-era stations have chandeliers, carved stone and mosaics, and a metro trip costs very little.
 
 Most visitors staying near Amir Temur Square or in the Yunusabad hotel district use Yandex Go, the ride-hailing app taxis run on in Tashkent. After the show, crowds of people all try to call cars at once around the plaza. Many concertgoers walk to a side street, or ride the metro one stop and order their car from there.
 

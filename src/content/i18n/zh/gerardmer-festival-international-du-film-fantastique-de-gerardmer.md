@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gerardmer-festival-international-du-film-fantastique-de-gerardmer
-srcHash: 'a054f58862f8'
+srcHash: 'd1f0d97deed6'
 title: 热拉尔梅国际奇幻电影节：日期、票务与场馆（热拉尔梅）
 description: 2027年热拉尔梅国际奇幻电影节为第34届，日程为1月26日（周二）至1月31日（周日），举办地是法国孚日山区的湖畔小镇热拉尔梅。
 quickAnswer: 2027年热拉尔梅国际奇幻电影节（Festival International du Film Fantastique de Gérardmer）为第34届，日程为1月26日（周二）至1月31日（周日），举办地是法国孚日（Vosges）山区的湖畔小镇热拉尔梅（Gérardmer）。开幕式和颁奖典礼都在Espace LAC举行，Cinéma du Casino、MCL和Paradiso三处影院也排满了放映场次。门票信息和放映排片表均公布在festival-gerardmer.com上。
@@ -48,11 +48,11 @@ faq:
 
 ## 交通与场次间隙的去处
 
-热拉尔梅没有火车站。离得最近的铁路站点是勒米尔蒙（Remiremont）和圣迪耶代孚日（Saint-Dié-des-Vosges），从那里有巴士开往镇上。埃皮纳勒（Épinal）车程约一小时，最近的大城市则是斯特拉斯堡（Strasbourg）和南锡（Nancy）。海外影迷大多自驾前来，翻越山口时，雪地胎或防滑链必不可少。
+热拉尔梅没有火车站。离得最近的铁路站点是勒米尔蒙（Remiremont）和圣迪耶代孚日（Saint-Dié-des-Vosges），从那里有巴士开往镇上。埃皮纳勒（Épinal）车程约一小时，它和科尔马（Colmar）都比斯特拉斯堡（Strasbourg）和南锡（Nancy）更靠近热拉尔梅。海外影迷大多自驾前来，翻越山口时，雪地胎或防滑链必不可少。
 
 场次之间的空档很好打发：
 
-- **环湖步道**：绕热拉尔梅湖一圈约6.5 km，地势平坦，雪天也能步行。
+- **环湖步道**：绕热拉尔梅湖一圈全长5.5公里，其中有一段路较窄，碎石较多。
 - **La Mauselaine**：就在小镇上方的滑雪场。
 - **隆日梅湖（Lac de Longemer）**：位于东边几公里处，更为清静。
 - **Saut des Cuves**：通往施吕赫特山口（Col de la Schlucht）路上的一道瀑布，一月里常常结冰。

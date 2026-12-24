@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-cursa-dels-nassos-10k
-srcHash: 2bb8d6940ce1
+srcHash: '8fd3140edbf4'
 title: 'Cursa dels Nassos 10K: fechas, inscripción y lugar (Barcelona)'
 description: 'La Cursa dels Nassos 10K es el 31 de diciembre de 2026 en Barcelona. Esta carrera urbana de Nochevieja recorre las calles de la ciudad y debe su nombre a una figura del folclore catalán: «el hombre de las narices».'
 quickAnswer: 'La Cursa dels Nassos 10K es el 31 de diciembre de 2026 en Barcelona. Esta carrera urbana de Nochevieja recorre las calles de la ciudad y debe su nombre a una figura del folclore catalán: «el hombre de las narices». La salida de los 10 kilómetros es a las 17:15. El 18 de diciembre, la organización solo tenía 500 de los 14.500 dorsales, y el 24 de diciembre la página de inscripción ya no estaba en la web oficial. Para muchos corredores es una fiesta de disfraces con línea de meta, y después se marchan a comer las uvas a medianoche.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Todavía es posible inscribirse en la edición de 2026?
     a: Probablemente no. El 18 de diciembre, la organización informó de que solo quedaban 500 de los 14.500 dorsales, y el 24 de diciembre la página de inscripción ya no estaba en la web oficial. Animar desde el recorrido sigue siendo libre.
   - q: ¿Dónde está la salida y cómo se llega?
-    a: En 2026, los 10 kilómetros salen de la calle Selva de Mar (Carrer Selva de Mar). Las últimas ediciones se han disputado en Sant Martí, en torno al Fòrum y Diagonal Mar, en el extremo oriental de la Avinguda Diagonal. Como se cierran las calles cercanas al recorrido, lo habitual es llegar en la L4 del metro hasta El Maresme | Fòrum o en el tranvía T4. El recorrido exacto de esta edición está en la web oficial de la prueba.
+    a: En 2026, los 10 kilómetros salen de la calle Selva de Mar (Carrer de la Selva de Mar), cerca del mar, en Sant Martí, donde también ha estado la meta en las últimas ediciones. Como se cierran las calles cercanas al recorrido, tome la L4 del metro o el tranvía T4 hasta Selva de Mar. El recorrido exacto de esta edición está en la web oficial de la prueba.
   - q: ¿Por qué se llama la Carrera de las Narices?
     a: Su nombre viene de l'home dels nassos, una figura del folclore catalán que tiene tantas narices como días le quedan al año. El 31 de diciembre solo le queda una, y por eso muchos corredores llevan narices postizas o van disfrazados de arriba abajo.
   - q: ¿Es un recorrido difícil?
@@ -40,7 +40,7 @@ Para lo que se estila en el norte de Europa, el diciembre barcelonés suele ser 
 
 ## Un recorrido junto al mar en Sant Martí
 
-Las últimas ediciones se han disputado en el distrito de Sant Martí, en el extremo oriental de la Avinguda Diagonal. Es la zona del Fòrum y de Diagonal Mar, con amplios bulevares, torres modernas y el Mediterráneo a pocas manzanas. El mapa del recorrido de esta edición figura en la web oficial de la carrera.
+Las últimas ediciones han tenido la salida y la meta en la calle Selva de Mar, en el distrito de Sant Martí, con amplios bulevares, torres modernas y el Mediterráneo a pocas manzanas. El mapa del recorrido de esta edición figura en la web oficial de la carrera.
 
 El terreno se presta a marcar un buen tiempo en 10 kilómetros. Esta parte de la ciudad es llana, mucho más que la cuadrícula que sube hacia Gràcia y el Tibidabo. Las avenidas tienen anchura suficiente para acoger a un pelotón numeroso sin atascos constantes.
 
@@ -48,10 +48,10 @@ El público suele concentrarse junto a la salida y la meta, así como en las rec
 
 ## Cómo llegar a la salida
 
-Lo normal es ir en transporte público, ya que el día de la carrera se cierran las calles cercanas al recorrido. Para la zona del Fòrum, las opciones habituales son estas:
+Lo normal es ir en transporte público, ya que el día de la carrera se cierran las calles cercanas al recorrido. Para llegar a la salida en la calle Selva de Mar, las opciones habituales son estas:
 
-- **Metro L4 (línea amarilla):** estación El Maresme | Fòrum; Selva de Mar queda una parada antes, más cerca de Poblenou.
-- **Tranvía T4:** recorre la Diagonal hacia el Fòrum desde Ciutadella y Glòries.
+- **Metro L4 (línea amarilla):** baje en Selva de Mar y tome la salida a la calle Selva de Mar.
+- **Tranvía T4:** sale de Verdaguer, pasa por Glòries y recorre la Diagonal hasta Selva de Mar, desde donde continúa hacia el Fòrum.
 - **A pie:** desde la Barceloneta y el Port Olímpic, el paseo marítimo ofrece un trayecto llano de alrededor de una hora que muchos corredores aprovechan para calentar.
 
 Los trenes de la L4 se llenan de corredores disfrazados que van en la misma dirección. Los barceloneses suelen llegar a la zona de salida con tiempo de sobra, porque el guardarropa y los cajones se abarrotan. Prescindir del coche de alquiler o del taxi ahorra muchos disgustos.

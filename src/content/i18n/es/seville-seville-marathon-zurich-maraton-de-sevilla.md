@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: seville-seville-marathon-zurich-maraton-de-sevilla
-srcHash: '646c8196885d'
+srcHash: 'c8bebfcf3841'
 title: 'Maratón de Sevilla (Zurich Maratón de Sevilla): fechas, inscripción y recorrido (Sevilla)'
-description: La edición de 2027 del Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida es a las 8:30am y tanto la salida como la meta están en el Paseo de las Delicias de Sevilla.
-quickAnswer: La edición de 2027 del Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida es a las 8:30am, y tanto la salida como la meta están en el Paseo de las Delicias de Sevilla. Los 20.000 dorsales se agotaron en abril de 2026, de modo que ya solo queda la lista de espera. En zurichmaratonsevilla.es están la inscripción, la lista de espera y la información de la carrera.
+description: La edición de 2027 del Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida es a las 8:30 en la avenida de María Luisa y la meta está en el paseo de las Delicias.
+quickAnswer: La edición de 2027 del Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027. La salida es a las 8:30 en la avenida de María Luisa y la meta está en el paseo de las Delicias. Los 20.000 dorsales se agotaron en abril de 2026, de modo que ya solo queda la lista de espera. En zurichmaratonsevilla.es están la inscripción, la lista de espera y la información de la carrera.
 faq:
   - q: ¿Cuándo es el Maratón de Sevilla de 2027?
     a: El XLII Zurich Maratón de Sevilla es el domingo 21 de febrero de 2027, con salida a las 8:30am.
   - q: ¿Dónde están la salida y la meta del Maratón de Sevilla?
-    a: Ambas están en el Paseo de las Delicias, la avenida que discurre junto al río y al Parque de María Luisa, al sur del casco histórico. Las estaciones más cercanas son Plaza de España y Puerta Jerez, de la Línea 1 del metro.
+    a: La salida está en la avenida de María Luisa y la meta en el paseo de las Delicias, a la altura de la glorieta de Buenos Aires. Entre las estaciones cercanas de la línea 1 están Prado de San Sebastián y Puerta Jerez.
   - q: ¿Todavía es posible conseguir dorsal para la edición de 2027?
     a: En abril de 2026 ya se habían adjudicado los 20.000 dorsales de 2027. La única vía que queda es la lista de espera de la web oficial, zurichmaratonsevilla.es.
   - q: ¿Quién organiza el Maratón de Sevilla?
@@ -18,11 +18,11 @@ faq:
     a: Sí. Tiene fama de ser uno de los maratones urbanos más llanos de Europa, y las mañanas de febrero en Sevilla suelen ser frescas y secas. Esa combinación explica que los corredores que buscan tiempos rápidos agoten las plazas tan pronto.
 ---
 
-## El Paseo de las Delicias a las 8:30am
+## La avenida de María Luisa a las 8:30
 
 Al sur del centro de Sevilla se extiende el Paseo de las Delicias, una larga avenida arbolada con el Guadalquivir a un lado y los jardines del Parque de María Luisa al otro. Cualquier otro domingo, por ella solo circulan autobuses y ciclistas a la orilla del río.
 
-En el XLII Zurich Maratón de Sevilla, esta avenida acoge tanto la salida como la meta. Veinte mil corredores se colocan entre el río y el parque, y la salida es a las 8:30am del domingo 21 de febrero de 2027. A finales de febrero, a esa hora hace poco que ha amanecido, así que el pelotón arranca con el fresco de la mañana.
+Los 20.000 corredores del XLII Zurich Maratón de Sevilla saldrán de la avenida de María Luisa a las 8:30 del domingo 21 de febrero de 2027 y cruzarán la meta en el paseo de las Delicias. A finales de febrero, a esa hora hace poco que ha amanecido, así que el pelotón arranca con el fresco de la mañana.
 
 ## La edición de 2027, en resumen
 
@@ -30,7 +30,7 @@ Estos son los datos esenciales de la carrera de este año:
 
 - **Fecha:** domingo 21 de febrero de 2027
 - **Hora de salida:** 8:30am
-- **Salida y meta:** Paseo de las Delicias, Sevilla
+- **Salida y meta:** de la avenida de María Luisa al paseo de las Delicias, Sevilla
 - **Edición:** la 42.ª (XLII)
 - **Participación:** 20.000 dorsales
 - **Organización:** Instituto Municipal de Deportes del Ayuntamiento de Sevilla, junto con Sport Life Ibérica
@@ -60,15 +60,15 @@ Desde la zona de salida se llega en un breve paseo a estos monumentos:
 - **Parque de María Luisa**, pegado a la avenida
 - **Torre del Oro**, la atalaya del siglo XIII que se alza junto al Guadalquivir, algo más al norte
 
-## Cómo llegar a la salida de Delicias
+## Cómo llegar a la salida en la avenida de María Luisa
 
 La mañana de la carrera se corta casi todo el tráfico a lo largo del recorrido. Corredores y público llegan sobre todo a pie o en transporte público.
 
-Estas son las paradas más cercanas:
+Puede llegar a la salida de tres maneras:
 
-- **Línea 1 del metro:** desde las estaciones de Plaza de España y Puerta Jerez se llega a la avenida en un corto paseo.
+- **Línea 1 del metro:** desde Prado de San Sebastián o Puerta Jerez puede ir a pie hasta la salida.
 - **Tranvía (Metrocentro):** la línea que recorre la Avenida de la Constitución y Puerta Jerez resulta práctica para quienes se alojan en el casco antiguo, en torno a la catedral.
-- **A pie:** desde Santa Cruz o El Arenal hay unos 20–30 minutos caminando; el camino pasa por Puerta Jerez y baja junto al Hotel Alfonso XIII.
+- **A pie:** desde Santa Cruz o El Arenal, pase por la Puerta Jerez y siga hasta la avenida de María Luisa.
 
 Los corredores alojados en el centro histórico suelen ir andando a la salida a modo de calentamiento. Quienes no encuentran habitación cerca suelen alojarse a lo largo de la Línea 1 del metro o en Triana, al otro lado del río.
 
@@ -76,7 +76,7 @@ Los corredores alojados en el centro histórico suelen ir andando a la salida a 
 
 El público sevillano anima con ganas y en español. Lo que más se oye es «¡Ánimo!» y «¡Vamos!». Basta con gritar cualquiera de los dos junto al nombre impreso en el dorsal de un corredor para sentirse uno más.
 
-Las familias suelen elegir un sitio en la avenida o junto a los parques y quedarse allí. Ver la carrera cerca del Paseo de las Delicias tiene lógica, porque allí empieza y termina: se puede presenciar la salida, dar una vuelta por el Parque de María Luisa y volver para recibir a los que llegan a meta.
+Algunas familias animan desde un solo punto del recorrido y otras se desplazan de la salida a la meta. Vea la salida en la avenida de María Luisa, dé un paseo por el parque de María Luisa y acérquese al paseo de las Delicias para ver la llegada.
 
 Las cafeterías abren antes de la carrera. El desayuno andaluz por excelencia es una **tostada con tomate y aceite** acompañada de un **café con leche**, que se pide y se paga en la barra. Se aceptan tarjetas casi en todas partes. La propina es discreta: lo normal es dejar las monedas del cambio, y nadie espera un porcentaje.
 

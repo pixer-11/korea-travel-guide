@@ -43,7 +43,7 @@ faq:
     a: 'January is dry season in Mexico City: cool mornings and bright, strong sun in the afternoon at around 2,240 metres altitude. Racegoers usually bring a hat, sunscreen and a light layer.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-01'
 ---
 
@@ -69,7 +69,7 @@ The circuit sits in Iztacalco, in the east of the city, a short ride from the ai
 - **Ride-hailing:** Uber and DiDi both operate across the city; drop-offs cluster around the complex's outer avenues.
 - **On foot from the gates:** the complex is large, and the walk to your grandstand can take a while.
 
-Line 9 runs east–west. From Roma or Condesa, riders usually change lines at Chilpancingo or Centro Médico, then ride east.
+Line 9 runs east–west. From Roma or Condesa, board Line 9 at Chilpancingo or change from Line 3 at Centro Médico, then ride towards Pantitlán.
 
 ## Altitude, sun and a January afternoon
 

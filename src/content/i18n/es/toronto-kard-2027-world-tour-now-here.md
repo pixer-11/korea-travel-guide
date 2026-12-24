@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-kard-2027-world-tour-now-here
-srcHash: '0e76d6207b37'
+srcHash: '2aba921db693'
 title: 'Gira mundial 2027 de KARD ''Now Here'' en Toronto: fechas, entradas y recinto'
 description: KARD actúa en Toronto el 14 de enero de 2027 dentro de su gira mundial 'Now Here'. El escenario es The Opera House, en el 735 de Queen Street East, en el este de la ciudad.
 quickAnswer: KARD actúa en Toronto el 14 de enero de 2027 dentro de su gira mundial 'Now Here'. El escenario es The Opera House, en el 735 de Queen Street East, en el este de la ciudad. La organización publica las entradas y el calendario de la gira en envolprod.com. Esa misma semana, el tramo canadiense pasa también por Calgary y Vancouver.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas para ver a KARD en Toronto?
     a: En envolprod.com, la página oficial de venta de la gira, se publican las entradas y el calendario completo.
   - q: ¿Cómo se llega a The Opera House en transporte público?
-    a: Hay que tomar la Línea 1 hasta la estación Queen (Queen Station) y, desde allí, el tranvía 501 Queen en dirección este. Su parada queda a pocos pasos del recinto, justo después del puente sobre el río Don.
+    a: Tome la Línea 1 hasta la estación King (King Station) y suba al tranvía 501 Queen en dirección este en Adelaide Street West, a la altura de Yonge Street. Su parada queda a pocos pasos del recinto, justo después del puente sobre el río Don.
   - q: ¿En The Opera House se está sentado o de pie?
     a: La platea es en su mayor parte de pie y con entrada general. Este antiguo teatro de vodevil de 1909 cuenta además con una galería que da al escenario.
   - q: ¿Actúa KARD en otras ciudades canadienses durante esta gira?
@@ -38,7 +38,7 @@ La platea es casi toda de pie, y desde la galería se ve el escenario justo deba
 
 ## Cómo llegar a Queen y Broadview
 
-El tranvía 501 Queen recorre Queen Street East y para a pocos pasos de la entrada. Quienes vienen del centro suelen tomar la Línea 1 hasta la estación Queen (Queen Station) y allí subir al 501 en dirección este. Antes de llegar al recinto, el tranvía cruza el puente sobre el río Don.
+El tranvía 501 Queen recorre Queen Street East y para a pocos pasos de la entrada. Desde el centro, tome la Línea 1 hasta la estación King (King Station) y suba al 501 en dirección este en Adelaide Street West, a la altura de Yonge Street. Antes de llegar al recinto, el tranvía cruza el puente sobre el río Don.
 
 Las manzanas de alrededor pertenecen a Riverside, barrio que se prolonga hasta Leslieville. A lo largo de la calle abundan los bares, los locales de desayunos y almuerzos y los restaurantes pequeños. Las noches de concierto, los seguidores suelen cenar en esta zona en lugar de hacerlo en el centro. En Queen East casi todo el aparcamiento es en la calle y de pago con parquímetro, por lo que resulta mucho más cómodo llegar en tranvía.
 

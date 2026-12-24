@@ -39,7 +39,7 @@ faq:
     a: Not easily. DART light rail doesn't serve Frisco, so most fans drive or use rideshare. DFW and Dallas Love Field are both a highway drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVenue: Ford Center at The Star
 eventVerifiedOn: '2026-12-01'
 ---
@@ -88,7 +88,7 @@ At the restaurants near The Star, tipping works the usual American way: around 1
 
 ## Getting to The Star in Frisco
 
-The Star is on the east side of the Dallas North Tollway at Warren Parkway, in Frisco's main north-south corridor. The Sam Rayburn Tollway (State Highway 121) runs just to the south. DART light rail doesn't reach Frisco, so nearly everyone drives or takes a rideshare.
+The Star is on the west side of the Dallas North Tollway, just north of Warren Parkway, in Frisco's main north-south corridor. The Sam Rayburn Tollway (State Highway 121) runs just to the south. DART light rail doesn't reach Frisco, so nearly everyone drives or takes a rideshare.
 
 The nearest airports are Dallas Fort Worth International (DFW) and Dallas Love Field. Both are a highway drive away, and the time depends heavily on the tollways at rush hour. Many visitors stay in Frisco itself, which keeps the evening sessions to a short trip back to the hotel. The Omni Frisco Hotel is on the campus at The Star.
 
@@ -99,7 +99,7 @@ The Star has restaurants and bars around its central plaza, all within walking d
 Other Frisco stops within a short drive:
 
 - **Toyota Stadium:** home of MLS club FC Dallas and the National Soccer Hall of Fame
-- **Stonebriar Centre:** the big regional mall at the Dallas North Tollway and SH 121
+- **Stonebriar Centre:** the big regional mall at Preston Road and SH 121
 - **National Videogame Museum:** an arcade-heavy museum near Frisco's city hall
 - **Frisco Square:** a walkable block of restaurants around the town centre
 

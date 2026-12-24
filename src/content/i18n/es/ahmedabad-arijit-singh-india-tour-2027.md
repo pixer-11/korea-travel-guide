@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ahmedabad-arijit-singh-india-tour-2027
-srcHash: 'e222dd20aab5'
+srcHash: '66df1fdd0d07'
 title: 'Gira de Arijit Singh por la India 2027: fecha, entradas y recinto (Ahmedabad)'
 description: La fecha de Ahmedabad de la gira de Arijit Singh por la India 2027 pasó al domingo 24 de enero de 2027, en el estadio Narendra Modi de Motera. Las entradas las vende thumpN.
 quickAnswer: La fecha de Ahmedabad de la gira de Arijit Singh por la India 2027 es el domingo 24 de enero de 2027, a partir de las 6 pm, en el estadio Narendra Modi (Narendra Modi Stadium) de Motera. Las entradas se venden a través de thumpN. En un principio se anunció para el 9 de enero, pero se trasladó porque coincidía con la cumbre Vibrant Gujarat. La mayoría del público llega al estadio en el metro de Ahmedabad y se baja en la estación Motera Stadium.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas para el concierto de Ahmedabad?
     a: Únicamente a través de thumpN. En la ficha del concierto en thumpN figuran las categorías de asiento, los precios y las normas de acceso. Las entradas compradas para el 9 de enero siguen siendo válidas para el 24 de enero.
   - q: ¿Cómo se llega al estadio Narendra Modi?
-    a: La línea Norte–Sur del metro de Ahmedabad termina en la estación Motera Stadium, junto al estadio. Si viene de la línea Este–Oeste, el transbordo se hace en Old High Court. También llegan a Motera los autorrickshaws, Uber, Ola y Rapido, aunque las zonas de recogida se saturan al terminar el concierto.
+    a: Tome la línea Norte–Sur del metro de Ahmedabad y bájese en la estación Motera Stadium, junto al estadio. Si viene de la línea Este–Oeste, el transbordo se hace en Old High Court. También llegan a Motera los autorrickshaws, Uber, Ola y Rapido, aunque las zonas de recogida se saturan al terminar el concierto.
   - q: ¿Se puede beber alcohol en el concierto?
     a: No. Guyarat es un estado con ley seca, por lo que en el estadio no se vende alcohol. Los visitantes de otros estados pueden obtener un permiso de consumo en los establecimientos autorizados de algunos hoteles.
   - q: ¿Qué más ocurre en Ahmedabad en torno al 24 de enero?
@@ -48,7 +48,7 @@ El estadio está en Motera, en el extremo norte de Ahmedabad, cerca de la orilla
 
 ## Cómo llegar a Motera
 
-La mayoría del público llega en metro. La estación Motera Stadium es la terminal norte de la línea Norte–Sur del metro de Ahmedabad, que recorre el oeste de la ciudad con paradas como Sabarmati y Old High Court. En Old High Court se hace transbordo a la línea Este–Oeste, en dirección a Thaltej y a los barrios del este.
+La mayoría del público llega en metro. La línea Norte–Sur del metro de Ahmedabad pasa por Old High Court y Sabarmati hasta llegar a Motera Stadium, y algunos trenes continúan hacia Gandhinagar. En Old High Court se hace transbordo a la línea Este–Oeste, en dirección a Thaltej y a los barrios del este.
 
 Otras opciones:
 

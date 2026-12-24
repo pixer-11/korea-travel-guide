@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gisborne-rhythm-and-vines
-srcHash: '20cbba885efe'
+srcHash: '0db328810688'
 title: 'Rhythm and Vines: fechas, entradas y recinto (Gisborne)'
 description: Las fechas de la edición de 2026 de Rhythm and Vines son del 28 al 31 de diciembre, en Waiohika Estate (Gisborne, Nueva Zelanda), con cierre en Nochevieja.
 quickAnswer: Las fechas de la edición de 2026 de Rhythm and Vines son del 28 al 31 de diciembre, y el broche final llega en Nochevieja. El escenario es Waiohika Estate, en Gisborne (Nueva Zelanda). En la web oficial del festival, la organización publica las entradas, las opciones de acampada y el cartel. La mayoría de los asistentes vuela al aeropuerto de Gisborne o llega en coche por la State Highway 2, y muchos acampan a poca distancia de los escenarios.
@@ -74,7 +74,7 @@ Los asistentes que repiten también suelen fijar el primer día un punto de encu
 
 Merece la pena quedarse en Gisborne uno o dos días antes o después.
 
-- **La playa de Wainui (Wainui Beach)**, una larga playa de surf justo al norte de la ciudad, es el lugar ideal para reponerse en el mar.
+- **La playa de Wainui (Wainui Beach)**, una larga playa de surf al este de la ciudad, es el lugar ideal para reponerse en el mar.
 - **La playa de Midway (Midway Beach)** queda más cerca del centro y sus aguas, más tranquilas, invitan al baño.
 - **Titirangi (Kaiti Hill)** ofrece un mirador sobre el puerto, Poverty Bay y la ciudad.
 - **El Museo Tairāwhiti (Tairāwhiti Museum)** repasa la historia maorí y colona de la región.

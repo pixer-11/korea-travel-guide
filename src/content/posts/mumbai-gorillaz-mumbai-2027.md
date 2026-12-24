@@ -48,6 +48,7 @@ draft: false
 eventVerifiedOn: '2026-12-13'
 eventOffers:
   url: https://www.district.in/events/gorillaz-the-mountain-tour-mumbai-2027-buy-tickets
+updatedDate: '2026-12-24'
 ---
 
 Four of the band's members exist only as drawings. Gorillaz is the project Damon Albarn and artist Jamie Hewlett started in 1998 around 2-D, Murdoc Niccals, Noodle and Russel Hobbs. On stage, a human band and a long list of guest voices play in front of giant screens where those cartoon characters move.
@@ -102,4 +103,4 @@ BKC has its own business hotels, including Trident BKC and Sofitel Mumbai BKC, w
 
 If you have a free day in Mumbai, Bandra fills it easily. Carter Road and Bandstand both run along the sea. The Bandra–Worli Sea Link spans the bay beside Bandstand, and Mount Mary Church stands on the hill above it.
 
-Hill Road and Linking Road are good for street shopping and a quick bite. The Jio World Drive mall next to the venue covers the hour before the show, with food courts and air conditioning.
+Hill Road and Linking Road are good for street shopping and a quick bite. Nearby Jio World Plaza is a good place to grab a bite in the hour before the show.

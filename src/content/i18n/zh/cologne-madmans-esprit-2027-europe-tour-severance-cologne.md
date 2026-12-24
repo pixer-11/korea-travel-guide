@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cologne-madmans-esprit-2027-europe-tour-severance-cologne
-srcHash: 'fd7998973447'
+srcHash: '1f0e73511bfc'
 title: Madmans Esprit 2027欧洲巡演Severance科隆站：日期、门票与场地（科隆）
 description: Madmans Esprit 2027欧洲巡演Severance科隆站的演出日期为2027年2月2日（星期二），地点是米尔海姆区的Club Volta。
 quickAnswer: Madmans Esprit 2027欧洲巡演Severance科隆站的演出日期为2027年2月2日（星期二），地点是米尔海姆区的Club Volta。SEVERANCE巡演共走12座城市，1月25日在赫尔辛基开场，2月14日在布加勒斯特收官。
@@ -9,7 +9,7 @@ faq:
   - q: Madmans Esprit科隆站在什么时间、什么地点？
     a: 日期为2027年2月2日（星期二），地点是科隆米尔海姆区Schanzenstraße上的Club Volta。这是SEVERANCE巡演12座城市中的一站。
   - q: 乘公共交通怎么去Club Volta？
-    a: 可乘S-Bahn城铁（S6或S11线）或区域火车到科隆米尔海姆站（Köln-Mülheim），再步行约10分钟。也可以乘4路有轨电车到Keupstraße站，离场馆更近。
+    a: 可乘S-Bahn城铁（S6或S11线）或区域火车到科隆米尔海姆站（Köln-Mülheim），再步行前往。想少走些路，可以乘4路有轨电车到Keupstraße站，下车后步行约5分钟即到场馆。
   - q: 门票在哪里出售？
     a: 购票链接和入场时间可在乐队的巡演公告以及Club Volta的活动页面上找到。
   - q: 演出日期和科隆狂欢节撞期吗？
@@ -32,7 +32,7 @@ Club Volta坐落在Schanzenstraße上，属于昔日的Carlswerk老工业区。�
 
 交通方式：
 
-- **科隆米尔海姆站（Köln-Mülheim）**：可乘S-Bahn城铁S6、S11线或区域火车抵达，出站后步行约10分钟。
+- **科隆米尔海姆站（Köln-Mülheim）**：乘S-Bahn城铁S6、S11线或区域火车抵达后，换乘150路公交车，在Schanzenstraße/Schauspielhaus站下车。
 - **4路有轨电车**：在Keupstraße站下车，步行不远即到。
 - **从市中心出发**：从科隆中央车站（Köln Hbf）乘S-Bahn跨过莱茵河到米尔海姆，只需几分钟。
 

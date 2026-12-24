@@ -32,7 +32,7 @@ faq:
   - q: Where are tickets and event details published?
     a: Madrid's official tourism site, esmadrid.com, lists both concerts on its Muse at Movistar Arena page and links to tickets. Prices and door times come from the ticket seller.
   - q: What is the nearest Metro station to the Movistar Arena?
-    a: Goya (Lines 2 and 4) is the closest, right at the arena's corner. O'Donnell (Line 6) and Príncipe de Vergara (Lines 2 and 9) are short walks away and are often less crowded after the show.
+    a: Goya (Lines 2 and 4) is a short walk from the arena along Avenida de Felipe II. O'Donnell (Line 6) and Príncipe de Vergara (Lines 2 and 9) are short walks away and are often less crowded after the show.
   - q: What is the difference between pista and grada tickets?
     a: Pista is the standing floor in front of the stage. Grada is the tiered, numbered seating around the arena bowl, which gives a raised view of the whole production.
   - q: What is there to do near the venue before the concert?
@@ -62,7 +62,7 @@ On Spanish arena tickets, two words matter. **Pista** is the standing floor in f
 
 ## Inside the Movistar Arena
 
-The arena stands where Avenida de Felipe II meets Calle de Goya, in the Salamanca district east of the Retiro. It is a big enclosed bowl, so the sound and lighting don't depend on the weather. That counts for a lot in January.
+The arena stands beside Plaza de Felipe II in the Salamanca district, east of the Retiro. It is a big enclosed bowl, so the sound and lighting don't depend on the weather. That counts for a lot in January.
 
 Many madrileños still call the building by its older name, the Palacio de los Deportes. The site has hosted sport and big concerts for decades, so the neighbourhood is used to crowds pouring out late at night.
 
@@ -80,8 +80,8 @@ The name fits Muse. Their songs have circled space, surveillance and transmissio
 
 The Metro is how most of the crowd arrives and leaves. These stations are within walking distance:
 
-- **Goya** (Lines 2 and 4): the closest, at the arena's corner of Calle de Goya
-- **O'Donnell** (Line 6): a few minutes' walk to the north-east, and handy for the circular line
+- **Goya** (Lines 2 and 4): a short walk along Avenida de Felipe II to the arena
+- **O'Donnell** (Line 6): a short walk south-east of the arena, and handy for the circular line
 - **Príncipe de Vergara** (Lines 2 and 9): a slightly longer walk west, often quieter after the show
 
 Line 2 runs straight to Sol and the centre, which makes it the obvious route for anyone staying near Puerta del Sol or Gran Vía. Madrid's Metro usually stops running around 1:30am. Night buses, taxis and ride-hailing apps cover later journeys.

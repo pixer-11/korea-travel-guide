@@ -27,7 +27,7 @@ faq:
   - q: What is the new 3x15 scoring system?
     a: Matches are best of three games, with each game played to 15 points. The 2027 Malaysia Open is the first event to use this system, which applies to the whole 2027–2028 BWF World Tour calendar.
   - q: What is there to do near the venue between sessions?
-    a: Pavilion Bukit Jalil mall next to the complex has food courts and restaurants. Bukit Jalil Recreational Park is close by, and Sri Petaling, one LRT stop away, is known for its Chinese and mamak eateries.
+    a: Pavilion Bukit Jalil mall has food courts and restaurants, and you can get there by shuttle from Awan Besar LRT station. Bukit Jalil Recreational Park is close by, and Sri Petaling, one LRT stop away, is known for its Chinese and mamak eateries.
 aiGenerated: true
 draft: false
 heroImage:
@@ -38,7 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 55
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-01'
 ---
 
@@ -89,7 +89,7 @@ Some other habits are worth knowing:
 
 ## Around the sports complex
 
-Bukit Jalil is mostly a sports district, but there is enough nearby to fill a gap between sessions. Pavilion Bukit Jalil, the newer large mall next to the complex, has food courts, restaurants and air-conditioning. It is where many spectators eat between matches.
+Bukit Jalil is mostly a sports district, but there is enough nearby to fill a gap between sessions. Pavilion Bukit Jalil, a large mall with a shuttle from Awan Besar LRT station, has food courts, restaurants and air-conditioning. It is where many spectators eat between matches.
 
 Bukit Jalil Recreational Park is close by, with shaded paths that are pleasant in the cooler early morning. For something more local, Sri Petaling is one LRT stop away. It has a dense spread of Chinese and mamak eateries that stay busy late, which suits a night session.
 

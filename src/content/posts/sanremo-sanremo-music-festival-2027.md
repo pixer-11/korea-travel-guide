@@ -37,11 +37,12 @@ faq:
   - q: How do people without tickets follow the festival?
     a: RAI broadcasts every evening live on Rai 1, and bars around town show it. During the day, fans gather on Via Matteotti for artist arrivals, and radio and TV studios set up around the centre.
   - q: What is the easiest way to reach Sanremo?
-    a: Most international visitors fly into Nice Côte d'Azur and then travel about an hour east by road or by train via Ventimiglia. Genoa is the alternative airport. Parking in the centre is very limited during festival week.
+    a: Most international visitors fly into Nice Côte d'Azur and then travel about an hour east by road or take the longer train journey via Ventimiglia. Genoa is the alternative airport. Parking in the centre is very limited during festival week.
   - q: Where do festival visitors usually stay?
-    a: Rooms near the Ariston fill quickly, so many visitors stay in nearby coastal towns such as Bordighera, Ospedaletti or Imperia and take the train in each day.
+    a: Rooms near the Ariston fill quickly, so many visitors stay in nearby coastal towns and come in each day by train from Bordighera or Imperia or by bus from Ospedaletti.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Five nights in a cinema on Via Matteotti
@@ -52,7 +53,7 @@ The dates for the 2027 edition are February 16-20, and the venue for all five ev
 
 ## Teatro Ariston and getting into town
 
-The festival began in 1951 in the Casinò di Sanremo and has been held at the Ariston since 1977. The theatre is a short walk from the Casinò along Corso Matteotti, so both landmarks fit into the same ten-minute stroll.
+The festival began in 1951 in the Casinò di Sanremo and has been held at the Ariston since 1977. The theatre is a short walk from the Casinò along Via Matteotti, so you can easily see both landmarks on the same stroll.
 
 Getting there:
 - **By train:** Sanremo station sits underground at the eastern edge of the centre. The walk to the Ariston takes about 15 minutes. The coastal line runs to Ventimiglia, Genoa and, with a change, Nice.
@@ -70,7 +71,7 @@ If you don't have a seat, the broadcast is how most of Italy follows the festiva
 Most of the festival happens outside the theatre. Fans line the barriers on Via Matteotti for artist arrivals. Radio stations and TV shows broadcast from temporary studios around the centre. Daytime press events and pop-up stages fill the gaps between evenings.
 
 What attendees usually do:
-- **Stay outside the centre.** Hotels near the Ariston fill quickly, so many visitors stay in Bordighera, Ospedaletti or Imperia and take the train in.
+- **Stay outside the centre.** Hotels near the Ariston fill quickly, so many visitors take the train in from Bordighera or Imperia or the bus from Ospedaletti.
 - **Eat before the show.** Restaurants near Via Matteotti are full at dinnertime, and the broadcast starts in the evening. Locals often order *sardenaira*, the Ligurian flatbread topped with tomato, anchovies and olives, from a bakery and eat it on the move.
 - **Learn the vocabulary.** The competing singers are *i Big*, the evening ranking is the *classifica*, and the cover-song night is the *serata delle cover*.
 - **Explore between evenings.** La Pigna, the medieval old town, climbs the hill behind the centre. The onion domes of the Russian Orthodox church are a few minutes from the Casinò.

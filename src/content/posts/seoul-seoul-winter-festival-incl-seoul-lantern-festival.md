@@ -43,6 +43,7 @@ faq:
     a: The bell at Bosingak is struck 33 times at midnight every New Year's Eve. It is the most crowded night of the season in central Seoul, and the streets around Jongno fill with people.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Six sites, one long winter
@@ -69,7 +70,7 @@ The path is narrow, so in practice the crowd moves as one slow stream heading ea
 
 ## Gwanghwamun to Seoul Plaza
 
-The two squares are an easy walk apart. Gwanghwamun Square runs up the middle of Sejong-daero, with the statues of King Sejong and Admiral Yi Sun-sin facing the traffic. Gwanghwamun Gate and Gyeongbokgung Palace close off the northern end, with Bugaksan Mountain rising behind them.
+The two squares are an easy walk apart. Gwanghwamun Square stretches along the west side of Sejong-daero, with statues of King Sejong and Admiral Yi Sun-sin. Gwanghwamun Gate and Gyeongbokgung Palace close off the northern end, with Bugaksan Mountain rising behind them.
 
 Head south past Cheonggye Plaza and in about ten minutes you reach Seoul Plaza. It is the oval lawn in front of City Hall, across the road from Deoksugung Palace's Daehanmun Gate. In past winters Seoul Plaza has been the home of the city's outdoor skating rink. The organiser's site lists where this edition's rink is set up and how sessions work.
 
@@ -99,7 +100,7 @@ The central sites are on foot from each other; Ttukseom needs the subway. These 
 - **Seoul Plaza:** City Hall Station, Lines 1 and 2
 - **Bosingak:** Jonggak Station, Line 1
 - **DDP:** Dongdaemun History & Culture Park Station, Lines 2, 4 and 5
-- **Ttukseom Hangang Park:** Ttukseom Resort Station, Line 7, which opens straight onto the park
+- **Ttukseom Hangang Park:** Jayang Station, Line 7, with Exits 2 and 3 leading straight into the park
 
 A popular evening loop starts at Gwanghwamun and follows the lanterns east along the stream, with Bosingak a short detour off the route. From there it continues on by subway or on foot toward DDP. Allow two to three hours for the central sites, plus a separate trip for the river.
 

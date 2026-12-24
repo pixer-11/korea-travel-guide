@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pak-kret-boynextdoor-knock-on-vol-2-bangkok
-srcHash: '919206d4463a'
+srcHash: 'b5edc9182be8'
 title: 'BOYNEXTDOOR Knock On Vol.2 Bangkok: fechas, entradas y recinto (Pak Kret)'
 description: La fecha de BOYNEXTDOOR Knock On Vol.2 Bangkok es el 30 de enero de 2027, en el IMPACT Arena de Muang Thong Thani (Pak Kret). Este gran complejo de exposiciones y conciertos se encuentra en Nonthaburi, justo al norte de Bangkok.
 quickAnswer: La fecha de BOYNEXTDOOR Knock On Vol.2 Bangkok es el 30 de enero de 2027, en el IMPACT Arena de Muang Thong Thani (Pak Kret). Este gran complejo de exposiciones y conciertos se encuentra en Nonthaburi, justo al norte de Bangkok. La mayoría de los seguidores llega desde la ciudad en la línea rosa del MRT o en taxi. Para esquivar los atascos de la salida, muchos se alojan en el hotel del propio complejo o cerca del aeropuerto de Don Mueang.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es BOYNEXTDOOR Knock On Vol.2 Bangkok?
     a: La fecha es el 30 de enero de 2027, en el IMPACT Arena de Muang Thong Thani. El recinto pertenece al distrito de Pak Kret, en la provincia de Nonthaburi, justo al norte de Bangkok.
   - q: ¿Cómo se llega al IMPACT Arena desde el centro de Bangkok?
-    a: La línea rosa del MRT recorre la avenida Chaeng Watthana y tiene parada en Muang Thong Thani. En Wat Phra Sri Mahathat enlaza con la línea Sukhumvit del BTS, y en Khae Rai, con la línea morada del MRT. También es posible ir directamente en taxi o en Grab, aunque el tráfico es muy denso cuando hay grandes eventos.
+    a: La línea rosa del MRT recorre la avenida Chaeng Watthana y tiene parada en Muang Thong Thani. En Wat Phra Sri Mahathat enlaza con la línea Sukhumvit del BTS, y en Nonthaburi Civic Center, con la línea morada del MRT. También es posible ir directamente en taxi o en Grab, aunque el tráfico es muy denso cuando hay grandes eventos.
   - q: ¿Cuál es el aeropuerto más cercano al recinto?
     a: El más cercano es el Aeropuerto Internacional de Don Mueang, a pocos minutos en coche de Muang Thong Thani. El de Suvarnabhumi queda mucho más lejos, en el extremo opuesto de Bangkok.
   - q: ¿Dónde suelen alojarse los seguidores?
@@ -34,7 +34,7 @@ Gracias al aire acondicionado, el interior se mantiene fresco, algo que sorprend
 
 Lo más laborioso de la noche es el trayecto. Muang Thong Thani queda junto a la avenida Chaeng Watthana, al norte del centro de Bangkok. Estas son las principales opciones:
 
-- **Línea rosa del MRT**: este monorraíl recorre la avenida Chaeng Watthana y tiene parada en Muang Thong Thani. Enlaza con la línea Sukhumvit del BTS en Wat Phra Sri Mahathat y con la línea morada del MRT en Khae Rai.
+- **Línea rosa del MRT**: este monorraíl recorre la avenida Chaeng Watthana y tiene parada en Muang Thong Thani. Enlaza con la línea Sukhumvit del BTS en Wat Phra Sri Mahathat y con la línea morada del MRT en Nonthaburi Civic Center.
 - **Taxi o Grab**: van directamente desde el centro de Bangkok, aunque las autopistas y la avenida Chaeng Watthana se colapsan cuando hay grandes eventos.
 - **Desde el aeropuerto de Don Mueang**: es el aeropuerto más cercano, a pocos minutos en coche hacia el este. Resulta muy práctico para quienes llegan en aerolíneas de bajo coste desde otros puntos de Asia.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-fenerbahce-beko-vs-real-madrid-euroleague
-srcHash: '2d27565714c3'
+srcHash: '7498d1e018d3'
 title: 'Fenerbahçe Beko - Real Madrid (Euroliga): fechas, entradas y pabellón en Estambul'
 description: El Fenerbahçe Beko - Real Madrid de la Euroliga es un partido de fase regular con fecha del 29 de enero de 2027. Se disputa en el Ülker Sports and Event Hall, situado en Ataşehir, en la orilla asiática de Estambul.
 quickAnswer: El Fenerbahçe Beko - Real Madrid de la Euroliga es un partido de fase regular con fecha del 29 de enero de 2027. Se disputa en el Ülker Sports and Event Hall, situado en Ataşehir, en la orilla asiática de Estambul. Euroleague Basketball publica el calendario y los enlaces de venta de entradas en euroleaguebasketball.net.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es el Fenerbahçe Beko - Real Madrid en Estambul?
     a: La fecha del partido, que forma parte de la fase regular de la Euroliga, es el 29 de enero de 2027. Euroleague Basketball publica la hora de inicio en euroleaguebasketball.net.
   - q: ¿Dónde está el Ülker Sports and Event Hall?
-    a: Se encuentra en Ataşehir, en la orilla asiática de Estambul, al este de Kadıköy. La mayoría de los aficionados toma el ferri hasta Kadıköy y después la línea M4 de metro hasta Kozyatağı; el último tramo se hace a pie o con un breve trayecto en taxi.
+    a: Se encuentra en Ataşehir, en la orilla asiática de Estambul, al este de Kadıköy. Tome el ferri hasta Kadıköy y después la línea M4 de metro hasta Kozyatağı, donde puede continuar en autobús o taxi hasta el pabellón.
   - q: ¿Dónde se venden las entradas?
     a: En la web de Euroleague Basketball, euroleaguebasketball.net, figuran el calendario y los enlaces de venta de entradas. Los precios vigentes de cada localidad aparecen en las páginas de venta enlazadas.
   - q: ¿Hace falta documentación para entrar?
@@ -34,10 +34,10 @@ Los precios varían según la categoría del asiento y el rival. Las tarifas vig
 
 El pabellón se encuentra en Ataşehir, un distrito de torres de oficinas y urbanizaciones residenciales de la orilla asiática, al este de Kadıköy. Se construyó pensando en el baloncesto. Sus gradas, muy empinadas en los cuatro lados, mantienen al público pegado a la pista.
 
-Desde la orilla europea, la mayoría de los aficionados opta por alguna de estas opciones:
+Desde la orilla europea, puede combinar el ferri y el metro o ir directamente en taxi:
 
 - **Ferri:** se cruza el Bósforo hasta Kadıköy en unos 20 minutos desde Eminönü o Karaköy.
-- **Metro:** desde Kadıköy, la línea M4 lleva hacia el este hasta Kozyatağı; desde allí se llega al pabellón a pie o con un breve trayecto en taxi.
+- **Metro:** desde Kadıköy, tome la línea M4 hasta Kozyatağı y continúe en autobús o taxi hasta el pabellón.
 - **Taxi:** un taxi directo desde la orilla europea tiene que cruzar el Bósforo, y el tráfico vespertino en los puentes puede alargar mucho el viaje.
 
 En Estambul, los partidos nocturnos coinciden con la hora punta. Por eso muchos aficionados combinan el ferri y el metro en lugar de quedarse atrapados en los atascos de los puentes.
@@ -50,6 +50,6 @@ Los partidos en casa del Fenerbahçe siguen un ritual propio que conviene conoce
 - **Documentación:** en Turquía, las entradas para eventos deportivos suelen ser nominativas y el personal puede pedir el pasaporte.
 - **Alcohol:** en los recintos deportivos turcos no se vende, así que los aficionados suelen comer y beber antes en Kadıköy o en Ataşehir.
 - **Colores visitantes:** la afición del Real Madrid ocupa normalmente un sector aparte. Los visitantes neutrales suelen dejar la camiseta blanca en el hotel.
-- **Salida:** todo el público se dirige a la vez hacia Kozyatağı y hacia las paradas de taxi. Mucha gente se aleja unas cuantas calles a pie antes de parar un taxi.
+- **Salida:** todo el público se dirige a la vez hacia las paradas de autobús y de taxi. Mucha gente se aleja unas cuantas calles a pie antes de parar un taxi.
 
 La velada suele empezar en Kadıköy. En las calles del mercado de pescado y en las tabernas tradicionales (meyhanes) de los alrededores de Moda se cena antes del partido, y el ambiente sigue animado después de la bocina final.

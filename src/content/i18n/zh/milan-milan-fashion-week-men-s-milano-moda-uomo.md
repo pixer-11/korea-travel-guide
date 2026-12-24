@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: milan-milan-fashion-week-men-s-milano-moda-uomo
-srcHash: '4a4adf5c74d1'
+srcHash: 'f9fae9b2e7fb'
 title: 米兰男装周（Milano Moda Uomo）：日期、门票与场地（米兰）
 description: 米兰男装周（Milano Moda Uomo）日程为2027年1月15日至19日，2027-28秋冬男装系列分散在米兰各时尚街区的多个场地发布。
 quickAnswer: 米兰男装周（Milano Moda Uomo）日程为2027年1月15日至19日，2027-28秋冬男装系列分散在米兰各时尚街区的多个场地发布。各场大秀只凭邀请函入场，不对公众售票。没有邀请函的游客，通常会在秀场门外或时尚四边形（Quadrilatero della Moda）一带看嘉宾到场，欣赏街拍造型。
@@ -46,6 +46,6 @@ faq:
 
 1月中旬的米兰天气寒冷，常常阴沉，早晨气温可能接近冰点。有些日子，波河平原的雾气还会飘进城里。街拍人群要在户外站上很久，所以他们身上的大衣既是时装大片里的单品，也是实打实的御寒装备。
 
-米兰男装周是欧洲男装季的一环。佛罗伦萨的Pitti Uomo男装展通常就在它之前举行，巴黎男装周则紧随其后。一些买手和媒体会一趟行程跑完三站，这也是时装周期间米兰酒店爆满、房价通常上涨的原因之一。预算有限的游客常住在市中心以外，比如米兰中央车站（Milano Centrale）附近，或者地铁M2（绿线）沿线的加里波第门（Porta Garibaldi）和伊索拉（Isola）一带。
+米兰男装周是欧洲男装季的一环。佛罗伦萨的Pitti Uomo男装展通常就在它之前举行，巴黎男装周则紧随其后。一些买手和媒体会一趟行程跑完三站，这也是时装周期间米兰酒店爆满、房价通常上涨的原因之一。预算有限的游客常住在市中心以外，比如米兰中央车站（Milano Centrale）附近，或者地铁M5（淡紫线）沿线的加里波第门（Porta Garibaldi）和伊索拉（Isola）一带。
 
 秀场之外，城里的其他景点照常开放。维托里奥·埃马努埃莱二世长廊（Galleria Vittorio Emanuele II）连接米兰大教堂与斯卡拉广场（Piazza della Scala）；布雷拉区（Brera）则有布雷拉美术馆（Pinacoteca di Brera），以及菲奥里基亚里街（Via Fiori Chiari）周边的街巷。看完一天的秀，很多人会去纳维利运河区（Navigli）度过夜晚。

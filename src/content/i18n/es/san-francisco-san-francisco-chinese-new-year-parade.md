@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-san-francisco-chinese-new-year-parade
-srcHash: 'cd1c0029b25c'
+srcHash: '5f3041dd44d0'
 title: 'Desfile del Año Nuevo Chino de San Francisco: fechas, entradas y lugar (San Francisco)'
 description: La edición de 2027 del Desfile del Año Nuevo Chino de San Francisco corresponde al 20 de febrero de 2027.
 quickAnswer: La edición de 2027 del Desfile del Año Nuevo Chino de San Francisco corresponde al 20 de febrero de 2027. Se trata de un desfile nocturno dedicado al Año del Carnero, cuyo recorrido atraviesa el centro (Downtown), pasa junto a Union Square y se adentra en Chinatown. Verlo desde la acera es gratuito; la única opción de pago es un asiento en las gradas, cuyas entradas se venden en la web oficial del organizador.
@@ -41,7 +41,7 @@ Quien se marcha antes de que pase el dragón se pierde lo mejor. En el último t
 Tradicionalmente, el desfile arranca cerca de Market Street, sube por la zona de Union Square y después gira hacia Kearny Street en dirección a Chinatown. Esa noche, los cortes de tráfico hacen que circular en coche por el centro sea muy lento, de modo que la mayoría de los asistentes llega en transporte público.
 
 - **BART y Muni Metro:** desde las estaciones de Montgomery Street y Powell Street, el tramo de Union Square queda a pocas manzanas.
-- **Línea T de Muni:** las estaciones de Union Square/Market Street y Chinatown–Rose Pak dan servicio al eje de Stockton Street, a una manzana de Kearny.
+- **Línea T de Muni:** las estaciones de Union Square/Market Street y Chinatown–Rose Pak dan servicio al eje de Stockton Street, a dos manzanas de Kearny.
 - **Tranvías de cable:** las líneas de Powell pasan muy cerca de Union Square, aunque la noche del desfile se llenan enseguida.
 
 En la web del desfile, el organizador publica el mapa oficial del recorrido junto con los enlaces de venta de entradas para las gradas.

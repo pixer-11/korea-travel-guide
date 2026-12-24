@@ -42,6 +42,7 @@ faq:
     a: He whistles like a canary, trading whistled phrases with the band in the middle of songs. He started out with the New York band Típica 73 and became one of the main voices of salsa romántica.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 A Dominican sonero who learned his trade in New York is celebrating fifty years on stage. He has chosen an open-air esplanade in central Lima, in midsummer, to do it. For a salsa city like Lima, few birthday parties carry more meaning.
@@ -105,7 +106,7 @@ Fans who want a good spot in the standing areas generally get to the park well b
 
 Big outdoor concerts in Lima usually start in the evening, which leaves the afternoon free in the area. The MALI, in the same park, holds one of Peru's widest collections: pre-Columbian textiles and ceramics, colonial painting and modern art.
 
-From the park, the Paseo Colón leads north toward Plaza San Martín. The historic centre, a UNESCO World Heritage Site, is a short taxi ride further on, with the Plaza de Armas, the cathedral and the Monastery of San Francisco and its catacombs.
+From the park, head towards Plaza San Martín via Jirón de la Unión. The historic centre, a UNESCO World Heritage Site, is a short taxi ride further on, with the Plaza de Armas, the cathedral and the Monastery of San Francisco and its catacombs.
 
 For dinner before the show, the old centre's chifas (Peruvian-Chinese restaurants) are a classic Lima choice. The best-known are in Barrio Chino, around Jirón Ucayali and Jirón Paruro.
 

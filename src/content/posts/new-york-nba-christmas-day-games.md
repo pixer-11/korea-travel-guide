@@ -39,6 +39,7 @@ heroImage:
     x: 55
     'y': 40
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## A Finals rematch to open the day
@@ -71,7 +72,7 @@ Few arenas anywhere are easier to reach by train. Every route ends within a bloc
 
 - **Subway 1, 2, 3:** 34 St–Penn Station on Seventh Avenue, right at the Garden's east side.
 - **Subway A, C, E:** 34 St–Penn Station on Eighth Avenue, on the west side.
-- **Subway B, D, F, M, N, Q, R, W:** 34 St–Herald Square, two avenues east.
+- **Subway D, F, N, Q, R:** 34 St–Herald Square on Sixth Avenue, a short walk from the Garden.
 - **PATH from New Jersey:** 33rd Street station at Sixth Avenue.
 - **LIRR, NJ Transit, Amtrak:** Penn Station underneath the arena, plus Moynihan Train Hall across Eighth Avenue.
 

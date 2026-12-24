@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bolzano-bolzano-christmas-market-mercatino-di-natale-di-bolzano
-srcHash: '31464dae706b'
+srcHash: 'c53309f56ca4'
 title: 博尔扎诺圣诞市集（Mercatino di Natale di Bolzano）：日期、门票与场地（博尔扎诺）
 description: 博尔扎诺圣诞市集（Mercatino di Natale di Bolzano）位于南蒂罗尔博尔扎诺老城的主广场瓦尔特广场（Piazza Walther），本届日程为2026年11月27日至2027年1月6日。
 quickAnswer: 博尔扎诺圣诞市集（Mercatino di Natale di Bolzano）设在南蒂罗尔博尔扎诺老城的主广场瓦尔特广场（Piazza Walther），本届日程为2026年11月27日至2027年1月6日。市集位于露天广场，无需门票。博尔扎诺火车站离摊位只有几步路，所以大多数游客都乘火车前往。
@@ -11,7 +11,7 @@ faq:
   - q: 逛博尔扎诺圣诞市集需要门票吗？
     a: 不需要。市集设在瓦尔特广场这一公共广场上，免费入场，只有在摊位上买吃的、喝的或其他东西才需要花钱。
   - q: 从博尔扎诺火车站怎么去市集？
-    a: 沿车站大道（Viale della Stazione）往北走到瓦尔特广场即可，全程平路，约五分钟。Bolzano/Bozen站位于维罗纳至因斯布鲁克之间的布伦纳铁路线上。
+    a: 沿车站大道（Viale della Stazione）走一小段就到瓦尔特广场，全程平路。Bolzano/Bozen站位于维罗纳至因斯布鲁克之间的布伦纳铁路线上。
   - q: 一般会在那里待多久？
     a: 大多数游客在摊位间逛一到两个小时。不少人还会顺道去拱廊街、南蒂罗尔考古博物馆看冰人奥茨，或者坐一趟雷农缆车，把行程排满一整天。
   - q: 杯子押金是怎么回事？
@@ -41,7 +41,7 @@ faq:
 
 ## 如何前往瓦尔特广场
 
-博尔扎诺位于连接维罗纳和因斯布鲁克的布伦纳铁路线上，区域列车和高速列车都停靠Bolzano/Bozen站。出站后沿车站大道（Viale della Stazione）往北步行约五分钟即到瓦尔特广场，一路都是平路。
+博尔扎诺位于连接维罗纳和因斯布鲁克的布伦纳铁路线上，区域列车和高速列车都停靠Bolzano/Bozen站。出站后沿车站大道（Viale della Stazione）走一小段就到瓦尔特广场，一路都是平路。
 
 老城大部分区域是步行区，开车来的人一般把车停在市中心周边的停车楼，再步行进城。12月的周末，意大利北部各地的旅游大巴纷纷涌来，交通更加拥堵，这也正是许多游客改乘火车的一大原因。
 

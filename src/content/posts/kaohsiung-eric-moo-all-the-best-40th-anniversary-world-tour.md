@@ -43,6 +43,7 @@ draft: false
 eventOrganizer:
   name: 卡司娛樂有限公司 (Casa Entertainment Co., Ltd.)
   url: https://casagroup.asia/
+updatedDate: '2026-12-24'
 ---
 
 ## Forty years of ballads, one harbour night
@@ -68,7 +69,7 @@ The waterfront promenade runs between the buildings and the water. Before shows 
 Rail is the easy way in, and most attendees use it.
 
 - **Circular Light Rail:** Zhen'ai Pier stop is the closest, practically at the hall's door.
-- **MRT Orange Line:** Yanchengpu Station (O2) is roughly a 15-minute walk west along the Love River.
+- **MRT Orange Line:** Hi-Music Hall is about a 15-minute walk from Exit 1 of Yanchengpu Station (O2).
 - **Taxi:** drivers know the venue as 高雄流行音樂中心; ride apps also work across the city.
 
 Visitors coming by High Speed Rail arrive at Zuoying and change to the Red Line MRT. Most then transfer to the Orange Line at Formosa Boulevard Station.
@@ -79,7 +80,7 @@ Payment here is almost entirely tap-based. One stored-value card, such as an iPA
 
 Taiwanese concert crowds are orderly. Doors and queues are staffed, and people line up without much pushing. Sing-alongs are welcome on the famous choruses. Phones usually come out for the encore rather than the whole set.
 
-Tipping isn't customary in taxis or at food stalls. After the show, light rail cars fill fast, so many fans walk along the river to Yanchengpu instead. Others wait out the rush with a drink at Pier-2.
+Tipping isn't customary in taxis or at food stalls. After the show, light rail cars fill fast, so many fans walk to Yanchengpu Station instead. Others wait out the rush with a drink at Pier-2.
 
 ## Before and after the show
 
@@ -90,4 +91,4 @@ The streets around the hall make a good half-day.
 - **Yancheng district:** old Kaohsiung streets with long-running seafood and snack shops near Yanchengpu Station.
 - **Liuhe Night Market:** a few stops away near Formosa Boulevard Station, a classic stop for a late bite.
 
-Out-of-town fans usually stay near Formosa Boulevard or Kaohsiung Main Station. Both have direct rail links back to the harbour.
+Out-of-town fans usually stay near Formosa Boulevard or Kaohsiung Main Station. From Kaohsiung Main Station, change at Formosa Boulevard for the Orange Line to Yanchengpu.

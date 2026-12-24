@@ -35,7 +35,7 @@ faq:
   - q: Where are tickets and the match schedule published?
     a: The International Handball Federation (IHF) publishes the schedule, throw-off times and ticket links on its official site, ihf.info.
   - q: How do I get to SAP Garden by public transport?
-    a: Take U-Bahn line U3 to Olympiazentrum and walk a short way into the Olympiapark. The U3 runs direct from Marienplatz, Odeonsplatz and Universität in the city centre.
+    a: Take the U3 to Olympiazentrum and allow time to walk across the Olympiapark, or take tram 20 or 21 to Olympiapark West for a shorter walk. The U3 runs direct from Marienplatz, Odeonsplatz and Universität in the city centre.
   - q: How long does a handball match last?
     a: A match is two 30-minute halves with a break between them. Timeouts stop the clock, so a match usually fills well over an hour and a half in the arena.
   - q: What is there to do near the arena?
@@ -55,9 +55,9 @@ Handball is relentless indoors: seven players a side, two 30-minute halves, and 
 
 ## Reaching SAP Garden in the Olympiapark
 
-SAP Garden is the newer arena in the Olympiapark. These are the 1972 Olympic grounds, north of the city centre. It stands near the Olympiahalle, below the Olympic Tower and within sight of the stadium's tented glass roof. On ordinary nights it is home to ice hockey club EHC Red Bull München and FC Bayern's basketball team.
+SAP Garden is the newer arena in the Olympiapark. These are the 1972 Olympic grounds, north of the city centre. It stands at Toni-Merkens-Weg 4, near the Olympiapark West tram stop. On ordinary nights it is home to ice hockey club EHC Red Bull München and FC Bayern's basketball team.
 
-- **U-Bahn:** line U3 to Olympiazentrum, then a short walk into the park.
+- **U-Bahn or tram:** take the U3 to Olympiazentrum and allow time to walk across the park, or take tram 20 or 21 to Olympiapark West for a shorter walk.
 - **From the centre:** the U3 runs direct from Marienplatz, Odeonsplatz and Universität, a ride of around a quarter of an hour.
 - **By car:** the park has parking, but on event nights most fans take the U-Bahn and skip the post-match traffic.
 
@@ -73,7 +73,7 @@ January in Munich is usually cold, often below freezing after dark. The walk fro
 
 The Olympiazentrum stop puts plenty within walking distance, and the U3 makes for an easy evening.
 
-- **BMW Welt and BMW Museum:** right by Olympiazentrum station, just across the road from the park. Many fans fill the hours before the match here.
+- **BMW Welt and BMW Museum:** both are near Olympiazentrum station, with BMW Welt at the edge of the park and the museum across Lerchenauer Straße. Many fans fill the hours before the match here.
 - **Olympiaberg:** you can climb the park's 60-metre hill at any time. It looks over the Olympiapark, the city and, on clear days, the Alps. The Olympic Tower has been closed for renovation since 1 June 2024, and the park's operator expects it to reopen from October 2027.
 - **Olympiasee:** the park's lake path joins the arena area to the stadium side.
 - **Beer halls in the Altstadt:** the Hofbräuhaus and the halls around Marienplatz are one direct U3 ride back south.

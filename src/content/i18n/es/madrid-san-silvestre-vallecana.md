@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-san-silvestre-vallecana
-srcHash: '24a59eae73f5'
+srcHash: 'a00b1dc77b0a'
 title: 'San Silvestre Vallecana: fechas, inscripciones y recorrido (Madrid)'
 description: El 31 de diciembre de 2026 se celebra en Madrid la San Silvestre Vallecana, la carrera de Nochevieja de 10 km que baja desde el entorno del Santiago Bernabéu hasta el barrio de Vallecas.
 quickAnswer: El 31 de diciembre de 2026 se celebra en Madrid la San Silvestre Vallecana, la carrera de Nochevieja de 10 km que baja desde el entorno del Santiago Bernabéu hasta el barrio de Vallecas. Para correrla hace falta una inscripción oficial gestionada por la organización. El público, en cambio, no necesita entrada y puede seguirla gratis a lo largo del recorrido.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo se celebra la San Silvestre Vallecana 2026?
     a: Se corre el 31 de diciembre de 2026, en plena Nochevieja. La jornada incluye una carrera popular multitudinaria y, por separado, una carrera internacional de élite.
   - q: ¿Dónde están la salida y la meta?
-    a: La salida se sitúa junto al Santiago Bernabéu, en el paseo de la Castellana, y la meta está en el Estadio de Vallecas, el campo del Rayo Vallecano. Las paradas de metro más cercanas son Santiago Bernabéu (Línea 10) y Portazgo (Línea 1).
+    a: Ambas carreras salen de la avenida de Concha Espina, junto al Santiago Bernabéu, y la Popular termina en la calle Candilejas y la Internacional dentro del Estadio de Vallecas. Como Santiago Bernabéu está cerrada por obras, utilice Concha Espina (Línea 9) para la salida y Portazgo (Línea 1) para la meta.
   - q: ¿El público necesita entrada?
     a: No. Cualquiera puede ver la carrera desde el recorrido sin pagar nada. Solo los corredores necesitan inscripción oficial, que la organización tramita a través de la web oficial de la prueba.
   - q: ¿Cuál es el mejor sitio para verla?
@@ -29,15 +29,15 @@ La jornada se divide en dos pruebas:
 
 Sus orígenes se remontan a 1964. El nombre procede de Vallecas, el barrio obrero donde termina cada edición.
 
-## De la Castellana a Vallecas
+## De la avenida de Concha Espina a Vallecas
 
-El trazado, de punto a punto, atraviesa el centro de Madrid. Se sale cerca del estadio Santiago Bernabéu, en el paseo de la Castellana, y desde allí se avanza hacia el sur dejando atrás la plaza de Colón y Cibeles. El recorrido continúa por el paseo del Prado hasta Atocha y después gira hacia el este, rumbo a Vallecas.
+El trazado, de punto a punto, atraviesa el centro de Madrid. Se sale de la avenida de Concha Espina, junto al estadio Santiago Bernabéu, y desde allí se avanza hacia el sur dejando atrás la plaza de Colón y Cibeles. El recorrido continúa por el paseo del Prado hasta Atocha y después gira hacia el este, rumbo a Vallecas.
 
-La meta está en el Estadio de Vallecas, el campo del Rayo Vallecano. El último tramo sube por la avenida de la Albufera, y esa cuesta lenta es la parte de la que más hablan los habituales. Como los primeros kilómetros son rápidos, casi todos guardan fuerzas para el final.
+La meta de la Popular está en la calle Candilejas y la de la Internacional dentro del Estadio de Vallecas, el campo del Rayo Vallecano. El último tramo sube por la avenida de la Albufera, y esa cuesta lenta es la parte de la que más hablan los habituales. Como los primeros kilómetros son rápidos, casi todos guardan fuerzas para el final.
 
 Paradas de metro en cada punto:
 
-- **Salida:** Santiago Bernabéu (Línea 10)
+- **Salida:** Concha Espina (Línea 9)
 - **Meta:** Portazgo (Línea 1), junto al estadio
 - **Para verla a mitad de recorrido:** Atocha (Línea 1), o bien Banco de España (Línea 2) para Cibeles
 

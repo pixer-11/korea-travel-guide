@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-exo-kase-silent-city-in-jakarta
-srcHash: 'df0b8366db16'
+srcHash: '39f6b5d22a1b'
 title: 'EXO-KASE ''SILENT CITY'' en Yakarta: fechas, entradas y recinto'
 description: Con EXO-KASE 'SILENT CITY', Kai y Sehun llegan por primera vez a Indonesia con su gira de fan concerts. La cita en Yakarta es el 30 de enero de 2027 en el Beach City International Stadium, situado en Ancol, al norte de la ciudad.
 quickAnswer: Con EXO-KASE 'SILENT CITY', Kai y Sehun llegan por primera vez a Indonesia con su gira de fan concerts. La cita en Yakarta (Jakarta) es el 30 de enero de 2027 en el Beach City International Stadium, situado en Ancol, al norte de la ciudad. Las entradas y los planos de asientos están en la página oficial de venta del promotor, donde también figuran los precios vigentes. La mayoría de los fans llega a Ancol en coche o moto de aplicación o en Transjakarta. Antes de alcanzar el recinto, todos cruzan la puerta de acceso a Ancol.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Dónde se publican los precios y los planos de asientos?
     a: En la página oficial de venta de entradas del promotor. Es frecuente que el nombre de la entrada deba coincidir con el documento de identidad de su titular. La reventa en redes sociales es el origen más habitual de las estafas.
   - q: ¿Qué más hay cerca del recinto?
-    a: Dentro del propio complejo de Ancol se encuentran el paseo de la playa de Pantai Ancol, el parque temático Dunia Fantasi y el acuario SeaWorld Ancol. Hacia el sur, a poca distancia en coche, está Kota Tua, el casco antiguo de Yakarta.
+    a: Dentro del propio complejo de Ancol se encuentran el paseo de la playa de Pantai Ancol, el parque temático Dunia Fantasi y el acuario SeaWorld Ancol. Al oeste de Ancol, a poca distancia en coche, está Kota Tua, el casco antiguo de Yakarta.
 ---
 
 ## Dos integrantes y un escenario junto a la bahía
@@ -60,4 +60,4 @@ En Ancol se paga sobre todo con QRIS, el código QR nacional que pueden leer GoP
 
 Si uno se lo permite, Ancol da para un día entero. El paseo de Pantai Ancol mira a la bahía, y en el mismo complejo se encuentran el veterano parque temático Dunia Fantasi (Dufan) y el acuario SeaWorld Ancol.
 
-Muchos fans que vienen de fuera se alojan en los hoteles de Ancol para ahorrarse el largo trayecto nocturno de vuelta a través de la ciudad. Otros prefieren instalarse en el centro de Yakarta y viven el viaje hacia el norte como parte de la velada. A poca distancia en coche hacia el sur está Kota Tua, el antiguo barrio de la época neerlandesa que rodea la plaza Fatahillah, una visita sencilla para la mañana siguiente.
+Muchos fans que vienen de fuera se alojan en los hoteles de Ancol para ahorrarse el largo trayecto nocturno de vuelta a través de la ciudad. Otros prefieren instalarse en el centro de Yakarta y viven el viaje hacia el norte como parte de la velada. Al oeste de Ancol está Kota Tua, el antiguo barrio de la época neerlandesa que rodea la plaza Fatahillah, una visita sencilla para la mañana siguiente.

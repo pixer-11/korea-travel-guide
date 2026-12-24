@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-the-cotai-strip
-srcHash: '4df467a96616'
+srcHash: '1f485642fa6f'
 title: 'Cotai Strip: guía de viaje (4.7★)'
 description: 'En Cotai (Macao), a lo largo de la Estrada do Istmo, se alinean los gigantescos complejos de hoteles y casinos que forman el Cotai Strip, cuyo mejor momento llega al anochecer, con las fachadas iluminadas. 4.7★ (289 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Cotai (Macao), a lo largo de la Estrada do Istmo, se alinean los gigantescos complejos de hoteles y casinos que forman el Cotai Strip. Conviene visitarlo al anochecer, cuando se iluminan las fachadas. Está abierto las 24 horas. Para recorrer a pie The Venetian, The Parisian, The Londoner y City of Dreams, reserve una velada de tres a cinco horas. Puede llegar en los autobuses lanzadera gratuitos de los complejos o en el metro ligero de la línea de Taipa (Taipa Line).
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es necesario apostar o tener 21 años para visitarlo?
     a: No. Los centros comerciales, los restaurantes, los vestíbulos y los espacios exteriores están abiertos a todo el mundo. La edad mínima de 21 años solo se exige en las salas de juego, así que lleve el pasaporte por si le piden la documentación.
   - q: ¿Qué hay cerca del Cotai Strip?
-    a: Justo al norte se encuentra la Vila de Taipa, con sus callejuelas en torno a la Rua do Cunha y las Casas-Museo de Taipa (Taipa Houses-Museum). Al sur, a un corto trayecto en taxi, están el pueblo de Coloane y la playa de Hac Sa. En el extremo occidental del Strip se halla el puente del Loto (Lotus Bridge), que cruza a Hengqin.
+    a: Justo al norte se encuentra la Vila de Taipa, con sus callejuelas en torno a la Rua do Cunha y las Casas-Museo de Taipa (Taipa Houses-Museum). Al sur, a un corto trayecto en taxi, están el pueblo de Coloane y la playa de Hac Sa. Para cruzar por el puerto de Hengqin, tome el metro ligero desde Lotus hasta Hengqin.
 ---
 
 Al caer el sol, súbase a la pasarela peatonal que cruza la Estrada do Istmo y gire despacio sobre sí mismo. A un lado brilla en dorado una torre Eiffel a media escala. A su espalda resplandece una réplica del Big Ben sobre The Londoner. Al otro lado de la calzada se alza el entramado de acero del Morpheus, con un gran hueco abierto en el centro. Hace una generación, nada de este suelo existía, y los edificios parecen saberlo.
@@ -32,11 +32,11 @@ La mayoría de los visitantes llega a Cotai sin gastar nada. Los grandes complej
 
 Otras opciones:
 
-- **Metro ligero de Macao, línea de Taipa (Taipa Line):** las estaciones de Cotai East y Cotai West son las más próximas a los complejos; la de Lotus queda cerca del puente del Loto (Lotus Bridge), que conduce a Hengqin.
+- **Metro ligero de Macao, línea de Taipa (Taipa Line):** para los complejos, baje en Cotai East o Cotai West, y para el puerto de Hengqin, cambie en Lotus a la línea de Hengqin y baje en Hengqin.
 - **Taxi:** es fácil conseguir uno en la parada de cualquier complejo, pero cuesta más pararlo en plena avenida.
 - **Desde el aeropuerto de Macao:** basta un trayecto corto en taxi o la línea de Taipa desde la estación Airport.
 
-## Los complejos, de norte a sur
+## Los complejos del Strip y sus alrededores
 
 Como es imposible verlo todo en una noche, conviene elegir tres o cuatro.
 
@@ -44,8 +44,8 @@ Como es imposible verlo todo en una noche, conviene elegir tres o cuatro.
 - **The Parisian Macao:** en lo alto de la réplica de la torre Eiffel que preside su entrada hay un mirador desde el que se obtiene la mejor vista de conjunto de la Estrada do Istmo.
 - **The Londoner Macao:** el antiguo Sands Cotai Central, reconstruido con una fachada inspirada en el Parlamento británico y un interior decorado con cabinas telefónicas rojas.
 - **City of Dreams:** alberga el Morpheus, el hotel de Zaha Hadid inaugurado en 2018, con su exoesqueleto a la vista y tres vacíos que atraviesan la torre.
-- **Galaxy Macau y Studio City:** algo más al oeste; merecen la pena si quiere abarcar todo el perfil urbano.
-- **Wynn Palace:** en el extremo norte, junto a la zona de Lotus. Es famoso por las fuentes danzantes de su lago y por el teleférico SkyCab, que se desliza sobre ellas.
+- **Galaxy Macau y Studio City:** Galaxy queda al oeste de The Venetian y Studio City está en el extremo sur del Strip.
+- **Wynn Palace:** está cerca de la estación Cotai East. Es famoso por las fuentes danzantes de su lago y por el teleférico SkyCab, que se desliza sobre ellas.
 
 ## La Estrada do Istmo de noche
 

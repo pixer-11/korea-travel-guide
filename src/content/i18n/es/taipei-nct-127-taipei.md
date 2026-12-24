@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-nct-127-taipei
-srcHash: '19c412c3a567'
+srcHash: '5b252c8475c7'
 title: 'NCT 127 en Taipéi: fecha, entradas y recinto (Taipéi)'
 description: NCT 127 actúa en el Taipei Arena, en el distrito de Songshan de Taipéi, el 2 de enero de 2027. El concierto forma parte de la gira mundial que el grupo tiene en curso.
 quickAnswer: NCT 127 actúa en el Taipei Arena, en el distrito de Songshan de Taipéi, el 2 de enero de 2027. Es una de las paradas de la gira mundial que el grupo tiene en curso. Junto al recinto se encuentra la estación Taipei Arena, de la línea verde del metro (MRT), por lo que la mayoría de los fans llega y se marcha en metro. Los enlaces de venta de entradas y las normas del día del concierto proceden de los canales oficiales del promotor.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Cuándo y dónde actúa NCT 127 en Taipéi?
     a: La fecha es el 2 de enero de 2027 y el recinto es el Taipei Arena, en el cruce de la sección 4 de la avenida Nanjing Este (Nanjing East Road Section 4) con la avenida Dunhua Norte (Dunhua North Road), en el distrito de Songshan. El concierto forma parte de la gira mundial que NCT 127 tiene en curso.
   - q: ¿Cómo se llega al Taipei Arena?
-    a: Tome la línea verde del MRT (Songshan–Xindian) hasta la estación Taipei Arena (G16), cuyas salidas desembocan en la explanada del recinto. La estación de Nanjing Fuxing, en las líneas verde y marrón, queda a poca distancia a pie y está menos concurrida al terminar el concierto.
+    a: Tome la línea verde del MRT (Songshan–Xindian) hasta la estación Taipei Arena (G17), junto al recinto. La estación de Nanjing Fuxing, en las líneas verde y marrón, queda a poca distancia a pie y está menos concurrida al terminar el concierto.
   - q: ¿Dónde se publican las entradas y la información del día del concierto?
     a: Los enlaces de venta, los planos de asientos y las normas de acceso se publican en los canales oficiales del promotor. Los anuncios de la gira de SM Entertainment también incluyen la fecha de Taipéi. En Taiwán es habitual recoger las entradas en los terminales de las tiendas de conveniencia, como las máquinas ibon de 7-Eleven. Los precios vigentes figuran en la página oficial de venta.
   - q: ¿Dónde suelen alojarse los fans que asisten a un concierto en el Taipei Arena?
-    a: La mayoría se aloja a lo largo de las líneas verde o marrón del MRT, por la zona de Nanjing Fuxing, Zhongshan o la Estación Central de Taipéi. Desde esta última sale el MRT del Aeropuerto, que la enlaza con Taoyuan.
+    a: La mayoría se aloja cerca de Nanjing Fuxing o Zhongshan, en la línea verde del MRT, o junto a la Estación Central de Taipéi, desde donde sale el MRT del Aeropuerto hacia Taoyuan.
   - q: ¿Qué se puede hacer cerca del Taipei Arena después del concierto?
-    a: El mercado nocturno de la calle Raohe cierra tarde y está a pocas paradas al este, junto a la estación de Songshan. Al oeste, a un corto paseo, se encuentra el centro comercial Breeze Nanjing. Las cafeterías de la calle Fujin quedan a unos 15 minutos a pie en dirección noreste.
+    a: El mercado nocturno de la calle Raohe cierra tarde y está a pocas paradas al este, junto a la estación de Songshan. A un corto paseo se encuentra el centro comercial Breeze Nanjing. Las cafeterías de la calle Fujin quedan más lejos, en la comunidad de Minsheng.
 ---
 
 ## 2 de enero, en el Taipei Arena
@@ -34,12 +34,12 @@ El complejo incluye además una pista de hielo. Los días de concierto, la expla
 
 ## Llegar en la línea verde
 
-El metro resuelve casi todo el trayecto. La estación Taipei Arena (G16) pertenece a la línea Songshan–Xindian, la verde, y sale justo a las puertas del recinto. Desde los accesos del lado de la avenida Nanjing Este se pisa prácticamente la explanada.
+El metro resuelve casi todo el trayecto. La estación Taipei Arena (G17), de la línea Songshan–Xindian, la verde, está justo delante del recinto, en la avenida Nanjing Este.
 
-Hay otras estaciones a las que se puede llegar a pie:
+También puede considerar estas estaciones del MRT:
 
 - **Nanjing Fuxing** (líneas verde y marrón): está aproximadamente una parada al oeste y le resultará práctica si viene de la línea Wenhu.
-- **Zhongshan Junior High School** (línea marrón): está a unos 10–15 minutos a pie en dirección noroeste.
+- **Zhongshan Junior High School** (línea marrón): queda algo más lejos, en el cruce de Fuxing Norte con Minquan Este.
 - **Aeropuerto de Taipei Songshan** (línea marrón): se llega con un breve trayecto en taxi. El aeropuerto tiene vuelos desde Seúl-Gimpo y Tokio-Haneda.
 
 En cuanto termina el concierto, la estación Taipei Arena se llena de golpe, y el personal suele regular el paso del público hacia los tornos. Para evitar las aglomeraciones, muchos fans caminan una parada hasta Nanjing Fuxing o Nanjing Sanmin. En la avenida Dunhua Norte se forma una fila de taxis, aunque durante la primera media hora la recogida de pasajeros es lenta.
@@ -72,8 +72,8 @@ Las calles cercanas resultan discretamente prácticas. La avenida Nanjing Este e
 
 Algunos lugares a mano:
 
-- **Breeze Nanjing**: centro comercial con zona de restauración, a un corto paseo hacia el oeste por la avenida Nanjing Este.
-- **Calle Fujin** (Fujin Street): se encuentra en la comunidad de Minsheng, a unos 15 minutos a pie en dirección noreste. Es una calle arbolada con pequeñas cafeterías.
+- **Breeze Nanjing**: centro comercial con zona de restauración, a un corto paseo por la avenida Nanjing Este.
+- **Calle Fujin** (Fujin Street): es una calle arbolada con pequeñas cafeterías en la comunidad de Minsheng, algo más alejada del recinto.
 - **Mercado nocturno de la calle Raohe** (Raohe Street Night Market): está unas paradas al este por la línea verde, junto a la estación de Songshan. Cierra tarde y es famoso por sus bollos de pimienta.
 - **Templo Songshan Ciyou**: está a la entrada de Raohe. Por la noche se ilumina el perfil dorado y rojo de sus tejados.
 
@@ -83,6 +83,6 @@ Una vez que se dispersa el público del recinto, muchos fans acaban la noche en 
 
 A principios de enero, Taipéi está fresca y a menudo húmeda. Durante el día, las temperaturas suelen moverse en torno a los 15 grados, y la llovizna es frecuente. Para la cola de la explanada conviene llevar una prenda impermeable ligera, que podrá quitarse al entrar en el recinto, donde hace calor.
 
-Los fans que llegan en avión suelen alojarse a lo largo de las líneas verde y marrón, ya sea en Zhongshan, en Nanjing Fuxing o cerca de la Estación Central de Taipéi, que tiene buena conexión con el aeropuerto. Como la fecha cae tan cerca de Nochevieja, muchos visitantes llegan a tiempo para los fuegos artificiales del Taipei 101 del 31 de diciembre y se quedan hasta el concierto.
+Los fans que llegan en avión suelen alojarse cerca de Zhongshan o Nanjing Fuxing, en la línea verde, o de la Estación Central de Taipéi, que tiene buena conexión con el aeropuerto. Como la fecha cae tan cerca de Nochevieja, muchos visitantes llegan a tiempo para los fuegos artificiales del Taipei 101 del 31 de diciembre y se quedan hasta el concierto.
 
 El MRT del Aeropuerto une el Aeropuerto Internacional de Taoyuan con la Estación Central de Taipéi. Si vuela desde Seúl o Tokio, el aeropuerto de Songshan está en la misma línea marrón, cerca del recinto.

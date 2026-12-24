@@ -27,7 +27,7 @@ faq:
   - q: Is this a historic show for the venue?
     a: Yes. He is the first Japanese solo artist to headline Taipei Dome.
   - q: What is there to do near Taipei Dome before or after the show?
-    a: Songshan Cultural and Creative Park is next door, and the park around Sun Yat-sen Memorial Hall is a short walk away (the hall itself is closed for renovation). Taipei 101 is one MRT stop east. For late food, Raohe Street Night Market is at Songshan Station on the Green Line.
+    a: Songshan Cultural and Creative Park is next door, and the park around Sun Yat-sen Memorial Hall is a short walk away (the hall itself is closed for renovation). Taipei 101 is about a 10-minute walk from Taipei City Hall Station, one stop east on the Blue Line. For late food, Raohe Street Night Market is at Songshan Station on the Green Line.
 aiGenerated: true
 draft: false
 heroImage:
@@ -82,6 +82,6 @@ The Dome sits inside a larger complex with a shopping mall. The streets toward Z
 - **Songshan Cultural and Creative Park:** a former tobacco factory next door, with design shops and cafés in its brick buildings.
 - **Sun Yat-sen Memorial Hall park:** a short walk south, with a clear view of Taipei 101. The hall itself has been closed for renovation since February 2024, but the park stays open.
 - **Raohe Street Night Market:** take the Green Line to Songshan Station. Known for its pepper buns at the gate, it stays busy well into the night.
-- **Taipei 101 and Xinyi's malls:** one MRT stop east, about 15 minutes on foot.
+- **Taipei 101 and Xinyi's malls:** take the Blue Line one stop to Taipei City Hall, then walk about 10 minutes from Exit 2 to Taipei 101.
 
 With two nights on the calendar, many travellers spend the day in between at Jiufen or Beitou hot springs. Both are easy trips from central Taipei.

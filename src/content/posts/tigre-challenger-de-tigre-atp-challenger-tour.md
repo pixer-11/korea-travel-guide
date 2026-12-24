@@ -24,21 +24,21 @@ gallery: []
 tags:
   - tigre
   - event
-quickAnswer: The Challenger de Tigre (ATP Challenger Tour) takes place on clay at Hacoaj Nautical Club in Tigre, Argentina, from January 11 to 17, 2027. It is a Challenger 50 event, the entry tier of the men's second-level pro circuit. Tigre is roughly an hour north of central Buenos Aires on the Mitre line train, so a match and an afternoon on the Paraná Delta fit easily into one day.
+quickAnswer: The Challenger de Tigre (ATP Challenger Tour) takes place on clay at Hacoaj Nautical Club in Tigre, Argentina, from January 11 to 17, 2027. It is a Challenger 50 event, the entry tier of the men's second-level pro circuit. The Mitre line’s Tigre branch is closed during the tournament, so take the Tren de la Costa to Delta station for a day of tennis and sightseeing.
 faq:
   - q: When is the Challenger de Tigre 2027?
     a: It runs from Monday, January 11 to Sunday, January 17, 2027. The singles final is on the Sunday. Draws, results and the daily order of play for Challenger events appear on atptour.com.
   - q: Where is the tournament played?
-    a: At Hacoaj Nautical Club in Tigre, a town on the edge of the Paraná Delta, about an hour north of central Buenos Aires by train.
+    a: At Hacoaj Nautical Club, Luis García 943, in Tigre on the edge of the Paraná Delta.
   - q: How do I get to Tigre by public transport?
-    a: Take the Mitre line's Tigre branch from Retiro station to Tigre station, which takes about an hour. The scenic alternative is the Tren de la Costa from Maipú in Olivos to Delta station. Both trains use the SUBE card.
+    a: Take the Mitre line from Retiro to Bartolomé Mitre, then cross the footbridge to Maipú in Olivos and take the Tren de la Costa to Delta station. Both trains use the SUBE card.
   - q: What level of tennis is it?
     a: It is a Challenger 50 clay-court event, the entry tier of the ATP Challenger Tour. The field usually includes up-and-coming players, players returning from injury and experienced pros building ranking points.
   - q: What else can I do in Tigre during the tournament?
     a: Popular options are the Puerto de Frutos market, the Museo de Arte Tigre in the old Tigre Club building, the Paseo Victorica riverside promenade, and launches into the delta islands from the Estación Fluvial.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVenue: Hacoaj Nautical Club
 eventVerifiedOn: '2026-12-01'
 ---
@@ -71,9 +71,9 @@ January is the height of the Argentine summer. Midday sun on open clay courts is
 
 ## Getting to Tigre from Buenos Aires
 
-The simplest route is the train. The Mitre line's Tigre branch runs from Retiro station in central Buenos Aires to Tigre station, and the trip takes about an hour. The terminus sits a short walk from the river and the Estación Fluvial boat terminal.
+The Mitre line's Tigre branch is closed for track work from January 4 to February 9, 2027, so take the train from Retiro to Bartolomé Mitre instead. At Bartolomé Mitre, cross the footbridge to Maipú station for the Tren de la Costa.
 
-The Tren de la Costa is a slower and more scenic option. It runs along the riverside from Maipú station in Olivos to Delta station, next to the Parque de la Costa amusement park. Most locals combine it with the Mitre line.
+The Tren de la Costa is the scenic final leg of the journey. It runs along the riverside from Maipú station in Olivos to Delta station, next to the Parque de la Costa amusement park. Most locals combine it with the Mitre line.
 
 Taxis and ride-hailing apps work too. Weekend traffic on the Panamericana highway can be slow in summer, when half the city heads for the delta.
 

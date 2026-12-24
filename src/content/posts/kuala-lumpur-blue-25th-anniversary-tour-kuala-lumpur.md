@@ -42,6 +42,7 @@ draft: false
 eventOrganizer:
   name: Live Nation Malaysia
   url: https://www.livenation.my/event/blue-25th-anniversary-tour-kuala-lumpur-tickets-edp1630573
+updatedDate: '2026-12-24'
 ---
 
 ## A Sunday night date in January
@@ -76,7 +77,7 @@ The hall sits inside Bukit Bintang City Centre, a mixed development on the site 
 Rail is the simplest way in. Hang Tuah station serves both the LRT (Ampang and Sri Petaling lines) and the KL Monorail, and a covered walkway leads from the station towards the BBCC complex.
 
 - **From KL Sentral:** the Monorail runs directly to Hang Tuah.
-- **From the Bukit Bintang hotel strip:** it is one Monorail stop, or a walk of around 15 minutes down Jalan Hang Tuah.
+- **From the Bukit Bintang hotel strip:** take the Monorail towards KL Sentral for two stops, past Imbi to Hang Tuah.
 - **From Chinatown (Petaling Street):** the area is close enough to walk, or you can ride one LRT stop from Plaza Rakyat.
 - **By car:** BBCC has basement parking, though post-show exits from a shared mall car park move slowly.
 

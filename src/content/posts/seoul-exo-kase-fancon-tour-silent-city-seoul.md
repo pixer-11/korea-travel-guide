@@ -34,7 +34,7 @@ faq:
   - q: When are the EXO-KaSe SILENT CITY Seoul shows?
     a: The dates are January 8, 9 and 10, 2027. January 8 is an extra date added after the original January 9 and 10 shows sold out.
   - q: Where is the venue and how do I get there?
-    a: All three shows are at Korea University Hwajeong Tiger Dome (Hwajeong Gymnasium), on the Anam campus in Seongbuk-gu. Korea University Station on Seoul Metro Line 6 is the closest stop, and Anam Station, also on Line 6, is by the main gate.
+    a: All three shows are at Korea University Hwajeong Tiger Dome (Hwajeong Gymnasium), on the Anam campus in Seongbuk-gu. For the gym, take Seoul Metro Line 6 to Anam Station and walk about 12 minutes from Exit 1.
   - q: Who runs ticketing and entry rules?
     a: SM Entertainment is the organiser. Its official fan notices carry the ticket links, show times, entry rules and filming policy.
   - q: Do I need ID to get in?
@@ -43,6 +43,7 @@ faq:
     a: Anam-dong is a student area. The streets between Anam Station and Korea University's main gate are full of fried chicken, Korean barbecue and cafés that stay open late after the shows.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three nights at the Tiger Dome
@@ -55,8 +56,8 @@ January 8 is an extra date. It was added to the original January 9 and 10 pair a
 
 The arena sits on Korea University's Anam campus in Seongbuk-gu, northeast of central Seoul. Its official name is Hwajeong Gymnasium. Seoul Metro Line 6 serves the campus at two stops:
 
-- **Korea University Station (Line 6):** the closer stop to the gym, on the campus's northern side.
-- **Anam Station (Line 6):** by the main gate, with a longer walk uphill through campus.
+- **Korea University Station (Line 6):** Exit 1 serves the humanities and social sciences campus.
+- **Anam Station (Line 6):** walk uphill from Exit 1 to the gym in about 12 minutes.
 
 From Myeongdong or Hongdae, the trip is usually 30–45 minutes, with a transfer to Line 6. Taxis pile up at the campus gates after the show, so most fans walk back to the subway. On weekend nights, the last trains leave long before the late-night bars in Anam-dong close.
 
@@ -78,6 +79,6 @@ Paying is easy. Card and Korean mobile payment work at almost every shop and res
 
 Seoul in January is properly cold. Lows usually sit well below freezing, and the wind is sharp on the walk across campus. In the queue, fans tend to wear long padded coats and carry hand warmers. Convenience stores near both stations sell hand warmers and hot cans of drinks.
 
-Anam-dong is a student neighbourhood. The streets between Anam Station and the main gate are lined with cheap fried chicken joints, Korean barbecue and cafés, and they stay open late after the shows end. Many fans eat here before the show rather than heading back into the city first. Korea University's main hall is a granite Gothic-style building inside the main gate, and it's worth a look on the walk in.
+Anam-dong is a student neighbourhood. The streets between Anam Station and the main gate are lined with cheap fried chicken joints, Korean barbecue and cafés, and they stay open late after the shows end. Many fans eat here before the show rather than heading back into the city first. If you're near the main gate, look inside for Korea University's Gothic-style granite main hall.
 
-Most visitors stay in Jongno, Dongdaemun or Seongsu. All three are a short Line 6 or Line 2 ride from the arena.
+Most visitors stay in Jongno, Dongdaemun or Seongsu. For the last leg, take Line 6 to Anam Station.

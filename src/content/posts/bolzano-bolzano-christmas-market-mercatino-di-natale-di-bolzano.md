@@ -36,7 +36,7 @@ faq:
   - q: Do I need tickets for the Bolzano Christmas Market?
     a: No. The market fills the public square of Piazza Walther, and entry is free. You only pay for food, drinks and anything you buy at the stalls.
   - q: How do I get to the market from Bolzano train station?
-    a: Walk north along Viale della Stazione to Piazza Walther. It takes about five minutes on flat ground. Bolzano/Bozen station is on the Brenner line between Verona and Innsbruck.
+    a: Follow Viale della Stazione to Piazza Walther for a short walk on flat ground. Bolzano/Bozen station is on the Brenner line between Verona and Innsbruck.
   - q: How long do people usually spend there?
     a: Most visitors spend one to two hours at the stalls. Many make a full day of it by adding the Via dei Portici arcades, Ötzi at the South Tyrol Museum of Archaeology, or the Renon cable car.
   - q: What's the mug deposit system?
@@ -47,6 +47,7 @@ eventOrganizer:
   name: Azienda di Soggiorno e Turismo di Bolzano (Verkehrsamt der Stadt Bozen) / Tourist Board Bolzano-Bozen
   url: https://www.bolzano-bozen.it
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Wooden huts under a Gothic spire
@@ -72,7 +73,7 @@ Live music on the square adds to the mood, and the lights are at their best once
 
 ## Getting to Piazza Walther
 
-Bolzano sits on the Brenner railway line, which links Verona with Innsbruck. Regional and high-speed trains stop at Bolzano/Bozen station. From the station, the walk north along Viale della Stazione to Piazza Walther takes around five minutes and is flat the whole way.
+Bolzano sits on the Brenner railway line, which links Verona with Innsbruck. Regional and high-speed trains stop at Bolzano/Bozen station. From the station, it's a short, flat walk along Viale della Stazione to Piazza Walther.
 
 The old town is mostly pedestrianised, so drivers usually park in the garages around the centre and walk in. On December weekends, coach groups from across northern Italy add to the traffic. That's a big part of why so many visitors arrive by rail instead.
 

@@ -38,18 +38,19 @@ faq:
   - q: Where are tickets sold?
     a: Live Nation Philippines, the organiser, publishes the dates and ticket links on its official site. Fans who buy resale usually stick to official channels, because duplicated tickets are a known problem.
   - q: How do I get to SM Mall of Asia Arena?
-    a: The nearest major rail stops are LRT-1 EDSA and MRT-3 Taft Avenue. From there, jeepneys and buses marked MOA run to the complex. Grab and taxis drop off at the mall driveways, and NAIA airport is a short ride away.
+    a: At LRT-1 EDSA or MRT-3 Taft Avenue, take a bus or jeepney marked MOA to the mall. Grab and taxis drop off at the mall driveways, and NAIA airport is a short ride away.
   - q: Where do fans usually stay?
     a: Hotels inside the Mall of Asia complex and along Macapagal Boulevard, including Conrad Manila next to the mall, are within walking distance of the arena. That spares guests the post-show traffic.
   - q: What is there to do near the arena before the show?
     a: The Mall of Asia has food courts, bayside restaurants and the Seaside Boulevard promenade facing Manila Bay. Many fans also spend the hours before doors trading fan-made freebies outside the arena.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights on Manila Bay
 
-The Manila dates are January 29 and 30, 2027. Both nights are at the SM Mall of Asia Arena, the domed indoor venue on the bayfront edge of the Mall of Asia complex in Pasay's Bay City reclamation area.
+The Manila dates are January 29 and 30, 2027. Both nights are at the SM Mall of Asia Arena, the domed indoor venue on Coral Way in the Mall of Asia complex in Pasay's Bay City reclamation area.
 
 KATSEYE is the global girl group formed through the HYBE and Geffen Records partnership. Manila is a homecoming stop of sorts, because Sophia is Filipina, and local fans treat her as one of their own. The WILDWORLD Tour is the group's touring banner for this run.
 
@@ -61,9 +62,9 @@ Resale on social media is common for big Manila shows. Fans who buy secondhand u
 
 ## Getting to Bay City
 
-The arena stands at the end of the mall complex closest to the water, and most taxi and Grab drop-offs use the mall's own driveways. Points worth knowing:
+The arena stands at the corner of Coral Way and Marina Way, and most taxi and Grab drop-offs use the mall's own driveways. Points worth knowing:
 
-- **Rail:** LRT-1 EDSA station and MRT-3 Taft Avenue are the nearest major stops. From there, jeepneys and buses marked "MOA" cover the last stretch.
+- **Rail:** LRT-1 EDSA station and MRT-3 Taft Avenue are convenient transfer points for the mall. From there, jeepneys and buses marked "MOA" cover the last stretch.
 - **Air:** NAIA is a short ride away, so fans flying in from Cebu, Davao or abroad often land the same day.
 - **Car:** The mall's multi-level car parks serve the arena. Exiting after a full house is slow.
 - **Staying over:** Hotels in the Mall of Asia complex and along Macapagal Boulevard, including Conrad Manila beside the mall, put you within walking distance.

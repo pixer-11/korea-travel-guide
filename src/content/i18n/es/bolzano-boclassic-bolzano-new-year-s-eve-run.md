@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bolzano-boclassic-bolzano-new-year-s-eve-run
-srcHash: '9b11ebebe5f3'
+srcHash: '2cbce9e6d620'
 title: 'BOclassic (carrera de Nochevieja de Bolzano): fechas, entradas y lugar (Bolzano)'
 description: La BOclassic, la carrera de Nochevieja de Bolzano, llega a su 52.ª edición con la Corsa di San Silvestro fechada el 31 de diciembre de 2026. La salida y la meta están en la Piazza Walther, en pleno centro histórico.
 quickAnswer: La BOclassic, la carrera de Nochevieja de Bolzano, llega a su 52.ª edición con la Corsa di San Silvestro fechada el 31 de diciembre de 2026. La salida y la meta están en la Piazza Walther, en pleno centro histórico. Entre los atletas de élite inscritos figuran Yeman Crippa y Micol Majori. En boclassic.it, la organización publica el horario y la información de inscripción para las carreras abiertas.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué corredores de élite participan?
     a: Entre los atletas de élite figuran Yeman Crippa y Micol Majori. Las listas completas de inscritos aparecen en la web oficial.
   - q: ¿Cómo se llega a la Piazza Walther desde la estación de tren?
-    a: La estación de Bolzano/Bozen está en la línea del Brennero. Desde allí hasta la Piazza Walther hay unos cinco minutos a pie hacia el norte por el Viale Stazione.
+    a: La estación de Bolzano/Bozen está en la línea del Brennero. Desde allí hasta la Piazza Walther hay un corto paseo por el Viale della Stazione.
 ---
 
 ## La última carrera del año, a los pies de una catedral
@@ -62,7 +62,7 @@ Al terminar las carreras, mucha gente se queda en el casco antiguo. Los bares de
 
 ## Cómo llegar a Bolzano el 31 de diciembre
 
-Bolzano se encuentra en la línea ferroviaria del Brennero, entre Verona e Innsbruck. En la estación de Bolzano/Bozen paran trenes regionales y de largo recorrido. Desde allí hasta la Piazza Walther hay un paseo corto y llano de unos cinco minutos hacia el norte por el Viale Stazione.
+Bolzano se encuentra en la línea ferroviaria del Brennero, entre Verona e Innsbruck. En la estación de Bolzano/Bozen paran trenes regionales y de largo recorrido. Desde allí hasta la Piazza Walther hay un paseo corto y llano por el Viale della Stazione.
 
 El casco antiguo es en gran parte peatonal, y durante la prueba se cierra al tráfico una zona aún mayor. Para quienes llegan en coche desde los valles, lo más práctico son los aparcamientos situados en el límite del centro. Los visitantes que pasan allí la Nochevieja suelen reservar habitación en el casco antiguo o cerca de la estación para poder ir a todas partes a pie.
 

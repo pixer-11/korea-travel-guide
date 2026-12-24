@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-seoul-winter-festival-incl-seoul-lantern-festival
-srcHash: 'ed2891928a99'
+srcHash: '1e1fe4c6fddc'
 title: 'Festival de Invierno de Seúl (con el Festival de Linternas de Seúl): fechas, entradas y sedes (Seúl)'
 description: Las fechas del Festival de Invierno de Seúl, que incluye el Festival de Linternas de Seúl, son del 11 de diciembre de 2026 al 31 de enero de 2027. Son 52 días de programa repartidos entre la plaza de Gwanghwamun, el arroyo Cheonggyecheon, la plaza de Seúl, el DDP, Bosingak y el parque Ttukseom Hangang.
 quickAnswer: Las fechas del Festival de Invierno de Seúl, que incluye el Festival de Linternas de Seúl, son del 11 de diciembre de 2026 al 31 de enero de 2027. Son 52 días de programa repartidos entre la plaza de Gwanghwamun, el arroyo Cheonggyecheon, la plaza de Seúl, el DDP, Bosingak y el parque Ttukseom Hangang. El Gobierno Metropolitano de Seúl publica en english.seoul.go.kr el calendario, la información sobre las sedes y, si los hay, los enlaces de venta de entradas o de reserva. Las linternas del Cheonggyecheon lucen más cuando ya ha anochecido, y las sedes del centro están tan próximas entre sí que se pueden recorrer a pie en una sola tarde.
@@ -42,7 +42,7 @@ Como el camino es estrecho, en la práctica el público avanza hacia el este com
 
 ## De Gwanghwamun a la plaza de Seúl
 
-Entre ambas plazas hay un agradable paseo. La plaza de Gwanghwamun ocupa el centro de la avenida Sejong-daero, y en ella las estatuas del rey Sejong y del almirante Yi Sun-sin miran hacia el tráfico. En su extremo norte la cierran la puerta de Gwanghwamun y el palacio de Gyeongbokgung, con el monte Bugaksan elevándose detrás.
+Entre ambas plazas hay un agradable paseo. La plaza de Gwanghwamun se extiende por el lado oeste de la avenida Sejong-daero y alberga las estatuas del rey Sejong y del almirante Yi Sun-sin. En su extremo norte la cierran la puerta de Gwanghwamun y el palacio de Gyeongbokgung, con el monte Bugaksan elevándose detrás.
 
 Si se camina hacia el sur dejando atrás la plaza Cheonggye, en unos diez minutos se llega a la plaza de Seúl, el césped ovalado que se extiende ante el Ayuntamiento, frente a la puerta Daehanmun del palacio de Deoksugung. En inviernos anteriores, la plaza de Seúl ha acogido la pista de patinaje al aire libre de la ciudad. En la web del organizador figuran la ubicación de la pista en esta edición y el funcionamiento de las sesiones.
 
@@ -72,7 +72,7 @@ Las sedes del centro se recorren a pie de una a otra; para llegar a Ttukseom hac
 - **Plaza de Seúl:** estación del Ayuntamiento (City Hall), líneas 1 y 2
 - **Bosingak:** estación de Jonggak, línea 1
 - **DDP:** estación Dongdaemun History & Culture Park, líneas 2, 4 y 5
-- **Parque Ttukseom Hangang:** estación Ttukseom Resort, línea 7, que desemboca directamente en el parque
+- **Parque Ttukseom Hangang:** estación de Jayang, línea 7, con las salidas 2 y 3 directamente al parque
 
 Un circuito vespertino muy popular arranca en Gwanghwamun y sigue las linternas hacia el este a lo largo del arroyo, con Bosingak a un breve desvío de la ruta. Desde allí se continúa en metro o a pie hacia el DDP. Para las sedes del centro conviene contar con dos o tres horas, además de un desplazamiento aparte para el río.
 

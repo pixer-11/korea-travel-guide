@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-apocalyptica-mexico-city
-srcHash: '97cedd68a491'
+srcHash: '439e32636f6e'
 title: 'Apocalyptica en Ciudad de México: fechas, boletos y recinto (Ciudad de México)'
 description: Apocalyptica ofrece en Ciudad de México un concierto el sábado 16 de enero de 2027 por la noche, en el Auditorio Nacional, sobre Paseo de la Reforma y junto al Bosque de Chapultepec.
 quickAnswer: Apocalyptica ofrece en Ciudad de México un concierto el sábado 16 de enero de 2027 por la noche, en el Auditorio Nacional, sobre Paseo de la Reforma y junto al Bosque de Chapultepec. La estación de Metro más cercana es Auditorio, de la Línea 7, a pocos pasos de la sala. El calendario de eventos aparece en el sitio oficial del recinto, auditorio.com.mx.
@@ -26,7 +26,7 @@ Tres décadas después, el grupo es una banda de metal en toda regla, con bater�
 
 ## La fecha y la sala
 
-En Ciudad de México, la fecha es el sábado 16 de enero de 2027 y el recinto es el Auditorio Nacional. El edificio se encuentra en Paseo de la Reforma 50, en la alcaldía Miguel Hidalgo. Mira hacia la primera sección del Bosque de Chapultepec, y a sus espaldas se levanta la colonia Polanco.
+En Ciudad de México, la fecha es el sábado 16 de enero de 2027 y el recinto es el Auditorio Nacional. El edificio se encuentra en Paseo de la Reforma 50, en la alcaldía Miguel Hidalgo. Está junto al Campo Marte, en el límite del Bosque de Chapultepec.
 
 El Auditorio Nacional es la principal sala techada de la ciudad para los grandes conciertos. Caben en él unas 10,000 personas, repartidas entre una platea muy inclinada y varios niveles superiores escalonados. Esa inclinación es precisamente su virtud: incluso desde los asientos más altos se ve el escenario desde arriba, sin un mar de cabezas por delante. Le sienta bien a una banda cuyo dramatismo consiste en ver cuatro brazos moviendo el arco al unísono.
 

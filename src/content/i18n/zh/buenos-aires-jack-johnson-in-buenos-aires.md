@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: buenos-aires-jack-johnson-in-buenos-aires
-srcHash: 'a4946646a9e3'
+srcHash: 'b2806285a609'
 title: 杰克·约翰逊布宜诺斯艾利斯演唱会：日期、门票与场馆（布宜诺斯艾利斯）
 description: 杰克·约翰逊布宜诺斯艾利斯演唱会的日期为2027年2月5日，场馆是位于比亚克雷斯波区（Villa Crespo）的Movistar Arena。这是他2027年南美巡演中的一站。
 quickAnswer: 杰克·约翰逊2027年南美巡演途经布宜诺斯艾利斯，演出日期为2027年2月5日，场馆是比亚克雷斯波区（Villa Crespo）的Movistar Arena。场馆位于洪堡街（Calle Humboldt），从地铁B线的多雷戈站（Dorrego）或马拉维亚站（Malabia）步行即可到达。门票销售和当晚的演出信息均以场馆及巡演官方渠道发布的为准。
@@ -64,6 +64,6 @@ Movistar Arena是一座有屋顶的室内场馆，这一点在2月尤其重要�
 
 场馆所在的比亚克雷斯波，是全城数一数二的美食街区。这里长期是布宜诺斯艾利斯犹太社区和纺织业的中心，至今在科尔多瓦大道（Avenida Córdoba）附近的阿吉雷街（Aguirre）、古鲁查加街（Gurruchaga）等街道上，仍开着一排排服装折扣店。
 
-如今，从科连特斯大道到巴勒莫苏荷区（Palermo Soho）之间的街区里，遍布着街坊烤肉馆、咖啡馆和酒吧。往东北方向步行或打车一小段，就是塞拉诺广场（Plaza Serrano）和巴勒莫苏荷区棋盘般的街巷。往西到B线终点，则是查卡里塔（Chacarita）和那里的大型公墓。
+如今，从科连特斯大道到巴勒莫苏荷区（Palermo Soho）之间的街区里，遍布着街坊烤肉馆、咖啡馆和酒吧。往东北方向步行或打车一小段，就是塞拉诺广场（Plaza Serrano）和巴勒莫苏荷区棋盘般的街巷。往西走，查卡里塔（Chacarita）的大型公墓就在地铁B线的Federico Lacroze站旁。
 
 打算多待几天的人一般会住在巴勒莫。从那里去场馆车程很短，城里的公园和玫瑰园（Rosedal）也近在咫尺，正好在夜晚的原声音乐会之前，悠闲地消磨一个下午。

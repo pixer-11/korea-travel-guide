@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: sydney-ph-1-live-in-sydney
-srcHash: '6d0df85226c8'
+srcHash: 'e0b62adea340'
 title: pH-1悉尼演唱会：日期、门票与场地（悉尼）
 description: pH-1悉尼演唱会仅此一场，日期为2027年1月15日，地点在悉尼摩尔公园（Moore Park）的Liberty Hall。
-quickAnswer: pH-1悉尼演唱会仅此一场，日期为2027年1月15日，地点在悉尼摩尔公园（Moore Park）的Liberty Hall。场馆位于福克斯制片厂旁的娱乐区（Entertainment Quarter）内，从摩尔公园轻轨站步行过去很近。票务、入场时间和年龄限制等信息都写在演出的售票页面上。
+quickAnswer: pH-1悉尼演唱会仅此一场，日期为2027年1月15日，地点在悉尼摩尔公园（Moore Park）的Liberty Hall。场馆位于澳大利亚迪士尼制片厂旁的娱乐区（Entertainment Quarter）内，从摩尔公园轻轨站步行过去很近。票务、入场时间和年龄限制等信息都写在演出的售票页面上。
 faq:
   - q: pH-1悉尼演唱会的时间和地点是什么？
     a: 日期为2027年1月15日，地点是悉尼摩尔公园娱乐区（Entertainment Quarter）内的Liberty Hall。
@@ -59,7 +59,7 @@ Liberty Hall是一座中等规模的现场音乐场馆，并不是体育馆。�
 
 ## 演出前后
 
-娱乐区是个小型园区，餐厅和酒吧不少，Bent Street沿街也有，因此就在园区里吃饭最省事。澳大利亚福克斯制片厂（Fox Studios Australia）就在隔壁，马路对面则是悉尼板球场。
+娱乐区是个小型园区，餐厅和酒吧不少，Bent Street沿街也有，因此就在园区里吃饭最省事。澳大利亚迪士尼制片厂（Disney Studios Australia）就在隔壁，马路对面则是悉尼板球场。
 
 想要更多选择，顺路去萨里山再合适不过。那里街头遍布泰国菜、日本料理和韩国餐厅，还有咖啡馆和酒馆，很多步行不远就到，或者坐一站轻轨即可。另一侧的帕丁顿（Paddington）也很近，牛津街（Oxford Street）上酒吧林立。
 

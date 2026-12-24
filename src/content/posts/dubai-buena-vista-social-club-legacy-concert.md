@@ -42,6 +42,7 @@ faq:
     a: Dubai Mall, Souk Al Bahar's lakeside restaurants, Burj Park and the Burj Khalifa are all within walking distance. The Dubai Fountain show runs on Burj Lake in the evenings.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Cuban son inside a glass dhow
@@ -66,9 +67,9 @@ The original singers and players were mostly veterans of pre-revolution Havana:
 
 Several of those founders have since died. The "Legacy" name reflects that: the project carries the repertoire forward rather than reuniting the 1996 sessions. The best-known songs from the album include "Chan Chan", "El Cuarto de Tula", "Candela" and "Dos Gardenias".
 
-## The building at the end of the boulevard
+## The building on the boulevard
 
-Dubai Opera sits in the Opera District of Downtown Dubai, at the southern end of Sheikh Mohammed bin Rashid Boulevard. Dubai Mall and the Burj Khalifa are a short walk away, on the other side of Burj Lake.
+Dubai Opera sits on Sheikh Mohammed bin Rashid Boulevard in the Opera District of Downtown Dubai, a short walk from Dubai Mall and the Burj Khalifa.
 
 The architecture refers to the dhow throughout. The glass front works as the bow. Inside, the auditorium is lined in warm timber, with tiers of seating rising in curves above the stalls. The hall is built to change shape: it can be set up as a seated theatre or opened into a flat floor. The seating plan for this concert is shown with the tickets on dubaiopera.com.
 
@@ -111,7 +112,7 @@ You can make an evening of Downtown around the concert:
 
 - **Dubai Mall:** a short walk away. It has the Dubai Aquarium and plenty of food courts for a quick dinner before the show.
 - **Souk Al Bahar:** an Arabian-style souk across the lake, with restaurant terraces facing the fountain.
-- **Burj Khalifa:** the At the Top observation decks are in the base area of the mall. Their hours change through the year and are listed on the official site.
+- **Burj Khalifa:** enter on Dubai Mall's lower ground floor and take the lift up to the At the Top observation decks in the tower. Their hours change through the year and are listed on the official site.
 - **Burj Park:** the open lawn beside the lake, where people sit to watch the tower's light shows.
 
-If you stay nearby, Downtown hotels let you walk back after the encore. Business Bay, just across Al Khail Road, is the usual cheaper alternative and only a short taxi ride away.
+If you stay nearby, Downtown hotels let you walk back after the encore. Business Bay, next to Downtown Dubai, is another popular place to stay and only a short taxi ride away.

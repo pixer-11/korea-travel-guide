@@ -32,9 +32,9 @@ faq:
   - q: When and where is BOYNEXTDOOR KNOCK ON Vol.2 in Kuala Lumpur?
     a: It is on Saturday, December 26, 2026, at Unifi Arena in the National Sports Complex in Bukit Jalil, south of central Kuala Lumpur. Many locals still call the venue by its earlier name, Axiata Arena.
   - q: What is the easiest way to get to Unifi Arena?
-    a: Take the LRT Sri Petaling Line to Bukit Jalil station, then walk across the sports complex to the arena. From KL Sentral or Bukit Bintang you change to the Sri Petaling Line at Hang Tuah or Masjid Jamek. Grab is the usual backup, but the roads jam after the show.
+    a: Take the LRT Sri Petaling Line to Bukit Jalil station, then walk across the sports complex to the arena. From KL Sentral or Bukit Bintang, take the monorail to Hang Tuah and change to the Sri Petaling Line. Grab is the usual backup, but the roads jam after the show.
   - q: Where do fans usually eat near the venue?
-    a: Pavilion Bukit Jalil, the mall beside the sports complex, has a food court and plenty of restaurants. For a late supper, the coffee shops and mamak stalls in nearby Sri Petaling are a short ride away.
+    a: Pavilion Bukit Jalil, a mall in Bukit Jalil City, has a food court and plenty of restaurants. For a late supper, the coffee shops and mamak stalls in nearby Sri Petaling are a short ride away.
   - q: What is the weather like in Kuala Lumpur in late December?
     a: Late December falls in the northeast monsoon. Kuala Lumpur often gets heavy afternoon or evening downpours that pass quickly, so fans usually carry a compact umbrella or poncho for the open walk from the LRT.
   - q: Do I need the official lightstick?
@@ -47,6 +47,7 @@ eventOrganizer:
   url: https://ime.co
 eventOffers:
   url: https://www.fantopia.io/
+updatedDate: '2026-12-24'
 ---
 
 ## A knock on the door, two days after Christmas
@@ -63,9 +64,9 @@ Many Kuala Lumpur concertgoers still know the venue by its earlier name, Axiata 
 
 ## Riding the Sri Petaling Line south
 
-Most fans arrive by train. The LRT Sri Petaling Line (the green-and-yellow line on most maps) stops at **Bukit Jalil station**, and from there you walk across the sports complex to the arena. From the central interchanges this is how it usually goes:
+Most fans arrive by train. The LRT Sri Petaling Line (Line 4, shown in maroon) stops at **Bukit Jalil station**, and from there you walk across the sports complex to the arena. From the central interchanges this is how it usually goes:
 
-- **From KL Sentral:** take the LRT Kelana Jaya Line or the monorail to Hang Tuah or Masjid Jamek, then change to the Sri Petaling Line heading south.
+- **From KL Sentral:** take the LRT Kelana Jaya Line to Masjid Jamek or the monorail to Hang Tuah, then change to the Sri Petaling Line towards Putra Heights.
 - **From Bukit Bintang:** the monorail runs to Hang Tuah, where you change to the Sri Petaling Line.
 - **By Grab:** e-hailing is the default backup in Kuala Lumpur. Drop-offs work fine, but after the show the roads around the sports complex jam up fast.
 
@@ -103,6 +104,6 @@ December also falls in the northeast monsoon. In Kuala Lumpur that usually means
 
 ## Around the arena before and after
 
-You don't need to go back into the city to eat. **Pavilion Bukit Jalil**, the large mall that opened in 2021 beside the sports complex, has a food court and a long run of restaurants. Concertgoers commonly use it as a meeting point before the show.
+You don't need to go back into the city to eat. **Pavilion Bukit Jalil**, the large mall that opened in 2021 in Bukit Jalil City, has a food court and a long run of restaurants. Concertgoers commonly use it as a meeting point before the show.
 
 A short ride north, **Sri Petaling** is a residential neighbourhood with many Chinese coffee shops and late-opening mamak stalls. Teh tarik and roti canai there make a classic Malaysian post-concert supper. If you have spare days around the show, Bukit Bintang, the Petronas Twin Towers and Merdeka Square are all on the same rail network that brought you to Bukit Jalil.

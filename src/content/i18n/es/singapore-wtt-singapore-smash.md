@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: singapore-wtt-singapore-smash
-srcHash: '0ce9bedc4f9f'
+srcHash: '8d8ac2d331be'
 title: 'WTT Singapore Smash: fechas, entradas y sede (Singapur)'
-description: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena del Singapore Sports Hub, en el barrio de Kallang (Singapur).
-quickAnswer: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena del Singapore Sports Hub, en el barrio singapurense de Kallang. Pertenece a la categoría Grand Smash, la más alta del circuito World Table Tennis, por lo que reúne durante once días a los mejores jugadores del mundo. La parada más cercana es la estación Stadium, en la línea circular del MRT (Circle Line). Las entradas están a la venta general en AXS desde el 20 de noviembre de 2026.
+description: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena de The Kallang, en el barrio de Kallang (Singapur).
+quickAnswer: Las fechas del WTT Singapore Smash son del 18 al 28 de febrero de 2027, en el OCBC Arena de The Kallang, en el barrio singapurense de Kallang. Pertenece a la categoría Grand Smash, la más alta del circuito World Table Tennis, por lo que reúne durante once días a los mejores jugadores del mundo. La parada más cercana es la estación Stadium, en la línea circular del MRT (Circle Line). Las entradas están a la venta general en AXS desde el 20 de noviembre de 2026.
 faq:
   - q: ¿Cuándo y dónde es el WTT Singapore Smash 2027?
-    a: Las fechas son del 18 al 28 de febrero de 2027, en el OCBC Arena, el pabellón cubierto del Singapore Sports Hub, en Kallang.
+    a: Las fechas son del 18 al 28 de febrero de 2027, en el OCBC Arena, un pabellón cubierto de The Kallang, en Kallang.
   - q: ¿Cuál es la estación de MRT más cercana al OCBC Arena?
-    a: 'La estación Stadium (CC6), en la línea circular (Circle Line), cuya salida da directamente al recinto del Sports Hub. También se puede llegar desde la estación Kallang (EW10), en la línea este-oeste (East-West Line), aunque desde allí el paseo es más largo: entre 10 y 15 minutos, aproximadamente.'
+    a: La más cercana es Stadium (CC6), en la línea circular, a unos 4 minutos a pie por la salida B, frente a unos 19 desde la salida A de Kallang (EW10), en la línea este-oeste.
   - q: ¿Dónde se consultan el calendario y las entradas?
     a: Las entradas se venden en AXS, sesión por sesión, y la venta general se abrió el 20 de noviembre de 2026. Cada pedido admite hasta 6. Las sesiones numeradas de AXS empiezan el sábado 20 de febrero a las 12:00 y a las 18:00. World Table Tennis publica el calendario de partidos en su web oficial.
   - q: ¿Conviene ir en los primeros días o en el último fin de semana?
     a: En las primeras jornadas suele haber varias mesas en juego a la vez, de modo que en una sola sesión se ven más partidos. Durante el último fin de semana, el 27 y el 28 de febrero, el cuadro se reduce a los partidos por el título, que se disputan en una única mesa.
   - q: ¿Dónde se puede comer cerca del recinto?
-    a: El centro comercial Kallang Wave Mall, comunicado con el Sports Hub, cuenta con una zona de restauración y varios restaurantes. Para probar la comida de los puestos tradicionales, el Old Airport Road Food Centre queda a dos paradas por la línea circular, en la estación Dakota (CC8).
+    a: El centro comercial Kallang Wave Mall, en The Kallang, cuenta con una zona de restauración y varios restaurantes. Para probar la comida de los puestos tradicionales, el Old Airport Road Food Centre queda a dos paradas por la línea circular, en la estación Dakota (CC8).
 ---
 
 ## Once días de tenis de mesa bajo un mismo techo
 
 Si los grandes torneos de tenis tienen sus Grand Slams, el tenis de mesa tiene su equivalente, y es este.
 
-El WTT Singapore Smash pertenece a la categoría Grand Smash, la más alta del calendario de World Table Tennis. Durante once días, desde el jueves 18 hasta el domingo 28 de febrero de 2027, los mejores jugadores del mundo llenan el OCBC Arena del Singapore Sports Hub. Toda la competición transcurre en un pabellón cubierto y climatizado, mientras en el exterior Kallang soporta el calor de febrero.
+El WTT Singapore Smash pertenece a la categoría Grand Smash, la más alta del calendario de World Table Tennis. Durante once días, desde el jueves 18 hasta el domingo 28 de febrero de 2027, los mejores jugadores del mundo llenan el OCBC Arena de The Kallang. Toda la competición transcurre en un pabellón cubierto y climatizado, mientras en el exterior Kallang soporta el calor de febrero.
 
 Los torneos Grand Smash abarcan todas las modalidades:
 
@@ -34,18 +34,18 @@ Esa amplitud explica que el torneo dure tanto. El cuadro arranca con muchos part
 
 ## El OCBC Arena y el recinto de Kallang
 
-La sede se asoma al agua. El OCBC Arena es el pabellón cubierto del Singapore Sports Hub, el complejo deportivo levantado alrededor de la cúpula del Estadio Nacional, a orillas de la bahía de Kallang (Kallang Basin).
+El OCBC Arena es un pabellón cubierto de The Kallang, el complejo deportivo construido alrededor del Estadio Nacional, junto a la bahía de Kallang.
 
-En torno al pabellón se encuentran la enorme cubierta del estadio, el centro acuático OCBC Aquatic Centre y el centro comercial Kallang Wave Mall, todos ellos unidos por pasarelas techadas. A poca distancia a pie, junto al agua, se alza el Singapore Indoor Stadium. Un pabellón así le sienta muy bien al tenis de mesa: las gradas, muy empinadas, rodean la pista por los cuatro costados, de modo que incluso desde las filas más altas se domina la mesa azul.
+En torno al pabellón se encuentran la enorme cubierta del estadio, el centro acuático OCBC Aquatic Centre y el centro comercial Kallang Wave Mall, todos ellos unidos por pasarelas techadas. A poca distancia a pie se alza el Singapore Indoor Stadium. Un pabellón así le sienta muy bien al tenis de mesa: las gradas, muy empinadas, rodean la pista por los cuatro costados, de modo que incluso desde las filas más altas se domina la mesa azul.
 
-## Cómo llegar al Sports Hub
+## Cómo llegar a The Kallang
 
-El metro (MRT) resuelve casi todo. La salida de la estación Stadium (CC6), en la línea circular (Circle Line), da directamente al recinto del Sports Hub, y el camino hasta el pabellón está cubierto casi en su totalidad.
+El metro (MRT) resuelve casi todo. Desde la salida B de la estación Stadium (CC6), en la línea circular, se llega al OCBC Arena en unos 4 minutos a pie.
 
-Para quien venga del centro o del aeropuerto de Changi, otra opción es la estación Kallang (EW10), en la línea este-oeste (East-West Line). Desde allí hay que caminar algo más hasta el Sports Hub: entre 10 y 15 minutos, aproximadamente.
+Para quien venga del centro o del aeropuerto de Changi, otra opción es la estación Kallang (EW10), en la línea este-oeste (East-West Line). Desde la salida A se tarda unos 19 minutos a pie hasta el OCBC Arena.
 
 - **Cómo pagar el metro:** los tornos del MRT de Singapur admiten tarjetas bancarias sin contacto y monederos móviles, así que el visitante rara vez necesita una tarjeta de transporte aparte.
-- **En taxi o vehículo con conductor por aplicación:** los conductores conocen como puntos de bajada el «Sports Hub» y el «Kallang Wave Mall».
+- **En taxi o vehículo con conductor por aplicación:** use la parada I29 para taxis o el punto de recogida de Stadium Boulevard para coches de aplicación.
 - **Desde Marina Bay:** Stadium está a un breve trayecto por la línea circular; por eso muchos visitantes se alojan en las zonas de Bugis, City Hall o Marina Bay.
 
 ## Primeras rondas o último fin de semana
@@ -69,7 +69,7 @@ En Singapur se paga con tarjeta o con el móvil casi en cualquier sitio, incluid
 
 ## Dónde comer en Kallang entre sesiones
 
-La opción más rápida está al lado. El Kallang Wave Mall, comunicado con el Sports Hub, cuenta con una zona de restauración y restaurantes informales, y allí acude la mayoría de los espectadores entre sesiones.
+La opción más rápida está al lado. El Kallang Wave Mall, en The Kallang, cuenta con una zona de restauración y restaurantes informales, y allí acude la mayoría de los espectadores entre sesiones.
 
 Para una comida en toda regla en un mercado de puestos tradicionales, el Old Airport Road Food Centre queda dos paradas al este por la línea circular, en la estación Dakota (CC8). Es uno de los centros de comida popular más conocidos de Singapur: una larga nave abierta por los lados, con hileras de puestos que sirven platos como estos:
 
@@ -84,6 +84,6 @@ La costumbre local consiste en reservar sitio dejando sobre la mesa un paquete d
 
 Once días dan margen para conocer el resto de la ciudad. Kallang está a pocos minutos de Marina Bay en metro, de modo que los jardines de Gardens by the Bay y el paseo marítimo de la bahía quedan muy a mano por la tarde.
 
-La propia bahía de Kallang cuenta con un sendero junto al agua que une el Sports Hub con el centro. Con el fresco del anochecer, resulta un paseo agradable después del último partido de la sesión.
+La propia bahía de Kallang cuenta con un sendero junto al agua que une The Kallang con el centro. Con el fresco del anochecer, resulta un paseo agradable después del último partido de la sesión.
 
 World Table Tennis organiza el Smash y publica el calendario de partidos en su web oficial. Las entradas se venden en AXS, hasta 6 por pedido.

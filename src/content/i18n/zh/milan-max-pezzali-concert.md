@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: milan-max-pezzali-concert
-srcHash: '75716ccd833c'
+srcHash: '049bf808c717'
 title: 马克斯·佩扎利米兰演唱会：日期、门票与场馆
 description: 马克斯·佩扎利（Max Pezzali）米兰演唱会从2026年12月22日至2027年1月9日共11场，地点是米兰城东南边缘圣朱利亚（Santa Giulia）区的Unipol Dome。
 quickAnswer: 马克斯·佩扎利（Max Pezzali）米兰演唱会从2026年12月22日至2027年1月9日共11场，地点是米兰城东南边缘圣朱利亚（Santa Giulia）区的Unipol Dome。前往场馆最省事的方式，是乘地铁M3黄线或火车到罗戈雷多（Rogoredo），再步行进入圣朱利亚。入场时间和购票链接由主办方在官网公布。
@@ -42,7 +42,7 @@ Unipol Dome是圣朱利亚（Santa Giulia）一座较新的室内体育馆。圣
 
 ## 怎样去圣朱利亚
 
-整趟行程的主干是地铁M3黄线。从米兰中央车站（Milano Centrale）和大教堂站（Duomo）上车，无需换乘，就能直达位于东南端的终点站罗戈雷多。
+整趟行程的主干是地铁M3黄线。从米兰中央车站（Milano Centrale）和大教堂站（Duomo）上车，无需换乘，就能直达终点站圣多纳托（San Donato）的前一站罗戈雷多。
 
 罗戈雷多同时也是一座干线火车站。Trenitalia和Italo的高铁列车在此停靠，S1、S2、S13等市郊S线也经过这里。从帕维亚、洛迪（Lodi）或铁路网更远处赶来的歌迷，往往根本不进米兰市中心，直接在这一站下车。
 
@@ -70,7 +70,7 @@ Unipol Dome是圣朱利亚（Santa Giulia）一座较新的室内体育馆。圣
 
 ## 演出前后
 
-圣朱利亚以住宅和写字楼为主，所以夜晚的行程多半从M3线更北边的站点开始。从罗戈雷多往北两站是Lodi T.I.B.B.站，出站不远就是位于Largo Isarco的普拉达基金会（Fondazione Prada）。下午可以在这里看看展厅，再去由韦斯·安德森设计的咖啡馆Bar Luce坐坐，然后沿线南下。
+圣朱利亚以住宅和写字楼为主，所以夜晚的行程多半从M3线更北边的站点开始。从罗戈雷多往Comasina方向坐四站到Lodi T.I.B.B.站，出站不远就是位于Largo Isarco的普拉达基金会（Fondazione Prada）。下午可以在这里看看展厅，再去由韦斯·安德森设计的咖啡馆Bar Luce坐坐，然后沿线南下。
 
 同在M3线上的罗马门（Porta Romana）和Corvetto，有不少寻常街坊风格的小餐馆和酒吧，人们常在那里吃完饭再去看演出。如果白天想找个清静去处，城南不远的田野间有基亚拉瓦莱修道院（Chiaravalle Abbey）。这座12世纪的西多会修道院有一座砖砌钟楼，当地人称之为Ciribiciaccola。
 

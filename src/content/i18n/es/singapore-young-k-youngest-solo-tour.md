@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-young-k-youngest-solo-tour
-srcHash: '34f9f3118843'
+srcHash: 'd686d5578686'
 title: 'Young K y su gira en solitario YOUNGEST: fecha, entradas y recinto en Singapur'
 description: El 23 de enero de 2027 es la fecha de Singapur de YOUNGEST, la primera gira internacional en solitario del bajista de DAY6, con The Star Theatre, en Buona Vista, como escenario.
 quickAnswer: YOUNGEST es la primera gira internacional en solitario de Young K, bajista de DAY6, y su fecha en Singapur es el 23 de enero de 2027, en The Star Theatre, en el barrio de Buona Vista. Las entradas y el horario se publican en ticketmaster.sg. La estación de tren más cercana es Buona Vista MRT, en la línea Este-Oeste (East-West Line) y en la línea Circular (Circle Line).
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas de Young K YOUNGEST en Singapur?
     a: Las entradas se venden a través de Ticketmaster Singapur, en ticketmaster.sg. Allí figuran también los planos de asientos, las categorías de entrada y las condiciones de acceso.
   - q: ¿Cuál es la estación de MRT más cercana a The Star Theatre?
-    a: Buona Vista MRT, en la línea Este-Oeste (EW21) y en la línea Circular (CC22). Desde la salida C, una pasarela cubierta lleva hasta The Star Vista en unos cinco o siete minutos. La estación one-north MRT (CC23) también queda cerca.
+    a: Buona Vista MRT, en la línea Este-Oeste (EW21) y en la línea Circular (CC22). Desde la salida C, una pasarela cubierta lleva hasta The Star Vista en unos cinco o siete minutos. Desde one-north MRT (CC23), tome la línea Circular una parada hasta Buona Vista.
   - q: ¿Qué capacidad tiene The Star Theatre y cómo son sus asientos?
     a: Cuenta con unas 5.000 butacas dispuestas en herradura escalonada, con una platea y dos anfiteatros. Los anfiteatros superiores tienen mucha pendiente, pero siguen estando bastante cerca del escenario.
   - q: ¿Dónde se puede comer cerca del concierto?
@@ -50,7 +50,7 @@ El teatro ocupa las plantas superiores del edificio, mientras que el centro come
 Para la mayoría, el tren es la forma más sencilla de llegar. The Star se encuentra en Buona Vista, dentro del distrito empresarial de one-north, en el oeste de Singapur.
 
 - **Buona Vista MRT** (línea Este-Oeste, EW21; línea Circular, CC22) es la estación principal. La salida C conduce a la pasarela cubierta que lleva a The Star Vista, a unos cinco o siete minutos a pie.
-- **one-north MRT** (línea Circular, CC23) es una alternativa igual de cercana para quien viaje por la línea Circular.
+- **one-north MRT** (línea Circular, CC23) queda más lejos, así que tome la línea Circular una parada hasta Buona Vista para caminar menos.
 - **Desde el centro:** el trayecto de Raffles Place a Buona Vista por la línea Este-Oeste dura unos 20 minutos, sin transbordos.
 
 Quien llegue en coche dispone de un aparcamiento subterráneo en The Star Vista. Las recogidas y los desembarques se hacen en las paradas de taxi del edificio, que se colapsan enseguida cuando termina un concierto con las entradas agotadas.
@@ -82,4 +82,4 @@ En un concierto en solitario, la última canción suele provocar que todo el pú
 
 La mayoría vuelve a pie hasta Buona Vista MRT. La otra opción habitual son los vehículos con conductor que se piden por Grab, si bien los precios y los tiempos de espera aumentan cuando se vacía un teatro lleno. Hay quien prefiere dejar pasar la avalancha con una última copa en Holland Village antes de volver a casa.
 
-Los seguidores que llegan del extranjero en avión para la ocasión suelen alojarse a lo largo de la línea Este-Oeste o en los alrededores de Orchard, dos zonas con tren directo a Buona Vista. El aeropuerto, en Changi, está en esa misma línea Este-Oeste, lo que facilita tomar un vuelo temprano al día siguiente.
+Los seguidores que llegan del extranjero en avión para la ocasión suelen alojarse a lo largo de la línea Este-Oeste o en los alrededores de Orchard, desde donde hay que hacer transbordo para llegar a Buona Vista. El aeropuerto, en Changi, está en esa misma línea Este-Oeste, lo que facilita tomar un vuelo temprano al día siguiente.

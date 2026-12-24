@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: tigre-challenger-de-tigre-atp-challenger-tour
-srcHash: '70087f33103a'
+srcHash: '459c8fbcb591'
 title: 'Challenger de Tigre (ATP Challenger Tour): fechas, entradas y sede (Tigre)'
 description: Las fechas del Challenger de Tigre (ATP Challenger Tour) son del 11 al 17 de enero de 2027. Se juega sobre tierra batida en el Club Náutico Hacoaj (Hacoaj Nautical Club), en Tigre, Argentina.
-quickAnswer: Las fechas de la edición de 2027 del Challenger de Tigre (ATP Challenger Tour) son del 11 al 17 de enero. El torneo se juega sobre tierra batida en el Club Náutico Hacoaj (Hacoaj Nautical Club), en Tigre, Argentina. Pertenece a la categoría Challenger 50, el escalón de entrada al segundo nivel del circuito profesional masculino. En el tren de la línea Mitre, Tigre queda a una hora aproximada al norte del centro de Buenos Aires. Por eso, en un mismo día se puede ver un partido y pasar la tarde en el delta del Paraná.
+quickAnswer: Las fechas de la edición de 2027 del Challenger de Tigre (ATP Challenger Tour) son del 11 al 17 de enero. El torneo se juega sobre tierra batida en el Club Náutico Hacoaj (Hacoaj Nautical Club), en Tigre, Argentina. Pertenece a la categoría Challenger 50, el escalón de entrada al segundo nivel del circuito profesional masculino. Durante el torneo, el ramal Tigre de la línea Mitre estará interrumpido, así que tome el Tren de la Costa hasta la estación Delta para combinar el tenis con una tarde en el delta del Paraná.
 faq:
   - q: ¿Cuándo es el Challenger de Tigre 2027?
     a: Las fechas son del lunes 11 al domingo 17 de enero de 2027, y la final de individuales corresponde al domingo. En atptour.com se publican los cuadros, los resultados y el orden de juego diario de los torneos Challenger.
   - q: ¿Dónde se juega el torneo?
-    a: En el Club Náutico Hacoaj, en Tigre. Esta localidad, situada a orillas del delta del Paraná, queda a una hora aproximada en tren al norte del centro de Buenos Aires.
+    a: En el Club Náutico Hacoaj, en Tigre. El club está en Luis García 943, en esta localidad a orillas del delta del Paraná.
   - q: ¿Cómo se llega a Tigre en transporte público?
-    a: El ramal Tigre de la línea Mitre une la estación Retiro con la estación Tigre en una hora aproximadamente. Como alternativa más pintoresca, el Tren de la Costa va desde la estación Maipú, en Olivos, hasta la estación Delta. En ambos trenes se paga con la tarjeta SUBE.
+    a: Tome la línea Mitre desde Retiro hasta Bartolomé Mitre, cruce el puente peatonal hasta la estación Maipú, en Olivos, y siga en el Tren de la Costa hasta la estación Delta. En ambos trenes se paga con la tarjeta SUBE.
   - q: ¿Qué nivel de tenis tiene el torneo?
     a: Es un torneo Challenger 50 sobre tierra batida, la categoría de entrada del ATP Challenger Tour. Entre los participantes suele haber jóvenes promesas, jugadores que vuelven de una lesión y profesionales experimentados que buscan sumar puntos para el ranking.
   - q: ¿Qué más se puede hacer en Tigre durante el torneo?
@@ -46,9 +46,9 @@ Enero es pleno verano en Argentina. A mediodía, el sol cae con fuerza sobre las
 
 ## Cómo llegar a Tigre desde Buenos Aires
 
-Lo más sencillo es ir en tren. El ramal Tigre de la línea Mitre une la estación Retiro, en el centro de Buenos Aires, con la estación Tigre en una hora aproximadamente. Desde la terminal se llega en un breve paseo al río y a la Estación Fluvial, de donde salen las embarcaciones.
+Del 4 de enero al 9 de febrero de 2027, el ramal Tigre de la línea Mitre estará interrumpido por obras, así que tome el tren de Retiro a Bartolomé Mitre. Desde Bartolomé Mitre, cruce el puente peatonal hasta la estación Maipú del Tren de la Costa.
 
-Más lento pero más pintoresco es el Tren de la Costa, que bordea el río desde la estación Maipú, en Olivos, hasta la estación Delta, junto al parque de atracciones Parque de la Costa. La mayoría de los porteños lo combinan con la línea Mitre.
+El Tren de la Costa bordea el río desde la estación Maipú, en Olivos, hasta la estación Delta, junto al parque de atracciones Parque de la Costa. La mayoría de los porteños lo combinan con la línea Mitre.
 
 También es posible ir en taxi o con aplicaciones de transporte. Eso sí, en verano los fines de semana el tráfico de la autopista Panamericana puede ser lento, porque media ciudad sale hacia el delta.
 

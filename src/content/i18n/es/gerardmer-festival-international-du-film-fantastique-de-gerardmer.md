@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gerardmer-festival-international-du-film-fantastique-de-gerardmer
-srcHash: 'a054f58862f8'
+srcHash: 'd1f0d97deed6'
 title: 'Festival International du Film Fantastique de Gérardmer: fechas, entradas y sedes (Gérardmer)'
 description: Las fechas de la 34.ª edición del Festival International du Film Fantastique de Gérardmer, la de 2027, son del martes 26 al domingo 31 de enero, en Gérardmer, una localidad a orillas de un lago en los Vosgos franceses.
 quickAnswer: Las fechas de la 34.ª edición del Festival International du Film Fantastique de Gérardmer, la de 2027, son del martes 26 al domingo 31 de enero, en Gérardmer, una localidad a orillas de un lago en los Vosgos franceses. Las ceremonias de apertura y de entrega de premios tienen como escenario el Espace LAC. Las proyecciones ocupan además el Cinéma du Casino, la MCL y el Paradiso. El organizador publica las entradas y la programación en festival-gerardmer.com.
@@ -48,11 +48,11 @@ Durante la semana del festival escasean las habitaciones en el propio Gérardmer
 
 ## Cómo llegar y qué hacer entre sesiones
 
-Gérardmer no tiene estación de tren. Las más cercanas son las de Remiremont y Saint-Dié-des-Vosges, desde donde suben autobuses hasta la localidad. Épinal queda a cerca de una hora por carretera, y las grandes ciudades más próximas son Estrasburgo y Nancy. La mayoría de los asistentes que vienen del extranjero llegan en coche; en los puertos de montaña, los neumáticos de invierno o las cadenas son importantes.
+Gérardmer no tiene estación de tren. Las más cercanas son las de Remiremont y Saint-Dié-des-Vosges, desde donde suben autobuses hasta la localidad. Épinal queda a cerca de una hora por carretera y, al igual que Colmar, está más cerca de Gérardmer que Estrasburgo o Nancy. La mayoría de los asistentes que vienen del extranjero llegan en coche; en los puertos de montaña, los neumáticos de invierno o las cadenas son importantes.
 
 Los huecos de la programación se llenan con facilidad:
 
-- **Sendero del lago**: un circuito llano de unos 6,5 km alrededor del lago de Gérardmer que puede recorrerse a pie incluso con nieve.
+- **Sendero del lago**: un circuito de 5,5 km alrededor del lago de Gérardmer con un tramo estrecho y pedregoso.
 - **La Mauselaine**: la estación de esquí situada justo encima del pueblo.
 - **Lago de Longemer** (Lac de Longemer): un lago más tranquilo, a pocos kilómetros al este.
 - **Saut des Cuves**: una cascada en la carretera hacia el Col de la Schlucht que en enero suele estar helada.

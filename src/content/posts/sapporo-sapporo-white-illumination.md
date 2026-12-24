@@ -40,7 +40,7 @@ faq:
   - q: How long does it take to see all the sites?
     a: Walking a loop of Odori Park, Ekimae-dori and Minami 1-jo usually takes about an hour. Visitors who also stop at the Munich Christmas Market in Odori Park tend to stay longer.
   - q: What else is nearby?
-    a: Sapporo TV Tower stands at the east end of Odori Park. The Tanuki Koji shopping arcade meets Minami 1-jo, and Susukino is a short walk south through the Pole Town underground mall.
+    a: Sapporo TV Tower stands at the east end of Odori Park. The Tanuki Koji shopping arcade runs between Minami 2-jo and Minami 3-jo, and Susukino is a short walk south through the Pole Town underground mall.
 aiGenerated: true
 draft: false
 eventOrganizer:
@@ -72,7 +72,7 @@ Its lights finish on December 25. After that the park is cleared for the Sapporo
 
 The subway and underground walkways do most of the work. Odori Station, on the Namboku, Tozai and Toho lines, opens directly under the park. Sapporo Station has JR lines plus the Namboku and Toho subway lines.
 
-Chi-Ka-Ho, the heated pedestrian walkway under Ekimae-dori, links the two stations underground in about 15 minutes. Aurora Town runs east beneath Odori toward the TV Tower. Pole Town continues south toward Susukino. Minami 1-jo meets the Tanuki Koji covered shopping arcade, which makes a sheltered detour. JR rapid trains reach Sapporo Station from New Chitose Airport in roughly 40 minutes.
+Chi-Ka-Ho, the heated pedestrian walkway under Ekimae-dori, links the two stations underground in about 15 minutes. Aurora Town runs east beneath Odori toward the TV Tower. Pole Town continues south toward Susukino. Between Minami 2-jo and Minami 3-jo, the covered Tanuki Koji shopping arcade makes a sheltered detour. JR rapid trains reach Sapporo Station from New Chitose Airport in roughly 40 minutes.
 
 ## Walking Sapporo's lights in deep winter
 

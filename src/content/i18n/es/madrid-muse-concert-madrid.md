@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-muse-concert-madrid
-srcHash: '77be93741b36'
+srcHash: '0d79a7ea139a'
 title: 'Concierto de Muse en Madrid: fechas, entradas y recinto'
 description: Las fechas del concierto de Muse en Madrid son el 19 y el 20 de enero de 2027, en el Movistar Arena del distrito de Salamanca. Son dos noches de la gira ampliada The Wow! Signal Europa Tour.
 quickAnswer: Las fechas del concierto de Muse en Madrid son el 19 y el 20 de enero de 2027. El escenario es el Movistar Arena, en el distrito de Salamanca, y las dos noches forman parte de la gira ampliada The Wow! Signal Europa Tour. En esmadrid.com figuran las fechas, la información del recinto y los enlaces para comprar entradas. La mayoría del público llega en metro hasta Goya (líneas 2 y 4) o hasta O'Donnell (línea 6). Desde cualquiera de las dos estaciones, el pabellón queda a un breve paseo.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se publican las entradas y la información del concierto?
     a: La web oficial de turismo de Madrid, esmadrid.com, recoge los dos conciertos en su página dedicada a Muse en el Movistar Arena, con enlaces a la venta de entradas. Los precios y el horario de apertura de puertas corresponden a la empresa vendedora.
   - q: ¿Cuál es la estación de metro más cercana al Movistar Arena?
-    a: La más próxima es Goya (líneas 2 y 4), justo en la esquina del pabellón. También quedan a poca distancia a pie O'Donnell (línea 6) y Príncipe de Vergara (líneas 2 y 9), que suelen estar menos concurridas al terminar el concierto.
+    a: Desde Goya (líneas 2 y 4) hay un corto paseo hasta el pabellón por la avenida de Felipe II. También quedan a poca distancia a pie O'Donnell (línea 6) y Príncipe de Vergara (líneas 2 y 9), que suelen estar menos concurridas al terminar el concierto.
   - q: ¿Qué diferencia hay entre una entrada de pista y una de grada?
     a: La pista es la zona de público de pie situada delante del escenario. La grada está formada por los asientos numerados y escalonados que rodean el recinto, desde donde se contempla todo el espectáculo con vista elevada.
   - q: ¿Qué se puede hacer cerca del recinto antes del concierto?
@@ -37,7 +37,7 @@ En las entradas de los grandes recintos españoles hay dos palabras clave. La **
 
 ## El Movistar Arena por dentro
 
-El pabellón se levanta en el cruce de la avenida de Felipe II con la calle de Goya, en el distrito de Salamanca, al este del Retiro. Al tratarse de un gran recinto cubierto, ni el sonido ni la iluminación dependen del tiempo, algo que en enero se agradece mucho.
+El pabellón se levanta junto a la plaza de Felipe II, en el distrito de Salamanca, al este del Retiro. Al tratarse de un gran recinto cubierto, ni el sonido ni la iluminación dependen del tiempo, algo que en enero se agradece mucho.
 
 Muchos madrileños siguen llamando al edificio por su antiguo nombre, Palacio de los Deportes. Durante décadas ha acogido competiciones deportivas y grandes conciertos, de modo que el barrio está acostumbrado a ver salir multitudes a altas horas de la noche.
 
@@ -55,8 +55,8 @@ El nombre le sienta bien a Muse. Desde hace años, sus canciones giran en torno 
 
 La mayor parte del público llega y se marcha en metro. Estas son las estaciones a las que se puede ir caminando:
 
-- **Goya** (líneas 2 y 4): la más cercana, en la esquina del pabellón que da a la calle de Goya
-- **O'Donnell** (línea 6): a pocos minutos a pie hacia el noreste, práctica para tomar la línea circular
+- **Goya** (líneas 2 y 4): a un corto paseo del pabellón por la avenida de Felipe II
+- **O'Donnell** (línea 6): a un corto paseo al sureste del pabellón, práctica para tomar la línea circular
 - **Príncipe de Vergara** (líneas 2 y 9): algo más alejada, hacia el oeste, y a menudo más tranquila al acabar el concierto
 
 La línea 2 lleva directamente a Sol y al centro, por lo que es la opción más lógica para quien se aloja cerca de la Puerta del Sol o de la Gran Vía. El metro de Madrid suele cerrar hacia la 1:30 de la madrugada. Para los trayectos más tardíos quedan los autobuses nocturnos, los taxis y las aplicaciones de VTC.

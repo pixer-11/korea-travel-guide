@@ -45,6 +45,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: OCESA
   url: https://www.ocesa.com.mx/todos-los-eventos/sombr-boletos-ae1552721
+updatedDate: '2026-12-24'
 ---
 
 ## One night on Insurgentes Sur
@@ -71,7 +72,7 @@ Other options people use:
 - **Rideshare**: Uber and DiDi are both widely used across the city. Drop-offs on Insurgentes itself get tangled near show time.
 - **Walking**: from southern Condesa or Del Valle, it's a flat walk along leafy side streets.
 
-The neighbourhood also holds Plaza México, the huge bullring, and Estadio Ciudad de los Deportes, a few blocks west. Parque Hundido, a sunken park full of old trees, sits further south along Insurgentes.
+South of the WTC, in Colonia Ciudad de los Deportes, are Plaza México, the huge bullring, and Estadio Ciudad de los Deportes. Parque Hundido, a sunken park full of old trees, sits further south along Insurgentes.
 
 ## Leaving Nápoles after the encore
 

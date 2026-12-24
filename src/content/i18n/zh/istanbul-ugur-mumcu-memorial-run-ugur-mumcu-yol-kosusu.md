@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu
-srcHash: '0929b10229d8'
+srcHash: '79e8e0a37718'
 title: 乌乌尔·蒙朱纪念路跑（Uğur Mumcu Yol Koşusu）：日期、报名与场地（伊斯坦布尔）
 description: 第16届乌乌尔·蒙朱纪念路跑（Uğur Mumcu Yol Koşusu）在伊斯坦布尔卡尔塔尔区举行，比赛日期为2027年1月24日。起终点均设在亚洲一侧马尔马拉海岸边的卡尔塔尔海滨广场（Kartal Sahil Meydanı）。
 quickAnswer: 第16届乌乌尔·蒙朱纪念路跑（Uğur Mumcu Yol Koşusu）在伊斯坦布尔卡尔塔尔区举行，比赛日期为2027年1月24日。起点和终点都在亚洲一侧马尔马拉海岸边的卡尔塔尔海滨广场（Kartal Sahil Meydanı）。赛事由卡尔塔尔市政府与Team Kronos共同主办，报名、计时和成绩发布统一由PassTiming负责，网址为passtiming.org。
@@ -38,7 +38,7 @@ faq:
 
 大多数参赛者乘火车而不是开车过来。马尔马拉伊线（Marmaray）这条郊区铁路设有卡尔塔尔站，离海边很近。从这里可以直达Ayrılık Çeşmesi和于斯屈达尔（Üsküdar），还能穿过博斯普鲁斯海峡海底隧道，抵达欧洲一侧的锡尔凯吉（Sirkeci）和耶尼卡帕（Yenikapı）。
 
-地铁M4号线（卡德柯伊—Tavşantepe）同样设有卡尔塔尔站，不过车站在内陆的D-100公路旁，要去海边得多走一段路，或者换乘公交坐几站。两条线路都能使用伊斯坦布尔卡（Istanbulkart）。这是伊斯坦布尔的可充值交通卡，车站内的自助机就有售。
+地铁M4号线（卡德柯伊—萨比哈·格克琴机场）同样设有卡尔塔尔站，不过车站在内陆的D-100公路旁，要去海边得多走一段路，或者换乘公交坐几站。两条线路都能使用伊斯坦布尔卡（Istanbulkart）。这是伊斯坦布尔的可充值交通卡，车站内的自助机就有售。
 
 住在卡德柯伊（Kadıköy）的游客通常乘M4号线或马尔马拉伊线到卡尔塔尔；从苏丹艾哈迈德（Sultanahmet）或塔克西姆（Taksim）出发的人，一般先去锡尔凯吉或耶尼卡帕换乘马尔马拉伊线。
 

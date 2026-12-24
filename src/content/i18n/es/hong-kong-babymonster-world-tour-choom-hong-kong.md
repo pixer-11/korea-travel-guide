@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-babymonster-world-tour-choom-hong-kong
-srcHash: 'f96f5c24f46f'
+srcHash: 'cb164c4b47ea'
 title: 'BABYMONSTER World Tour: CHOOM (Hong Kong): fechas, entradas y recinto (Hong Kong)'
 description: 'Del 8 al 10 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.'
 quickAnswer: 'Del 8 al 10 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar, lo más cómodo es el Airport Express del MTR hasta la estación AsiaWorld-Expo, que deja al público a las puertas del recinto. La mayoría de los fans se aloja en Tung Chung o en los hoteles del aeropuerto, así el regreso de madrugada es corto.'
@@ -9,13 +9,13 @@ faq:
   - q: ¿Cuándo y dónde es el concierto CHOOM de BABYMONSTER en Hong Kong?
     a: Son tres conciertos, el viernes 8 de enero de 2027 a las 20:00, y el sábado 9 y el domingo 10 a las 18:00. Se celebran en el AsiaWorld-Arena, el pabellón más grande del AsiaWorld-Expo, situado en Chek Lap Kok, junto al Aeropuerto Internacional de Hong Kong.
   - q: ¿Cómo se llega al AsiaWorld-Arena?
-    a: Con el Airport Express del MTR hasta la estación AsiaWorld-Expo, que está justo al lado de los pabellones y tiene servicio de trenes los días de evento. La opción más económica es la línea Tung Chung hasta la estación de Tung Chung y, desde allí, un breve trayecto en autobús o en taxi hasta la isla del aeropuerto.
+    a: Tome el Airport Express del MTR hasta la estación AsiaWorld-Expo, justo al lado de los pabellones. La opción más económica es la línea Tung Chung hasta la estación de Tung Chung y, desde allí, un breve trayecto en autobús o en taxi hasta la isla del aeropuerto.
   - q: ¿Dónde se venden las entradas?
     a: En Cityline, el vendedor que indica AsiaWorld-Expo para estos conciertos. La venta se abrió el 25 de septiembre de 2026. La venta y la transferencia de entradas fuera de esa plataforma son la causa más habitual de estafas en los conciertos en grandes recintos de Hong Kong.
   - q: ¿Dónde conviene alojarse para el concierto?
     a: Muchos fans se hospedan en el Hong Kong SkyCity Marriott, junto al AsiaWorld-Expo, en otros hoteles del aeropuerto o en Tung Chung. Así el regreso es corto cuando, al terminar el concierto, se forman colas para el Airport Express.
   - q: ¿Qué se puede hacer cerca antes del concierto?
-    a: Tung Chung está al lado. Desde allí se puede subir en el teleférico Ngong Ping 360 hasta el Buda Tian Tan, comer y hacer compras en Citygate Outlets o tomar un autobús hasta Tai O, el pueblo de casas sobre pilotes.
+    a: Puede llegar a Tung Chung en autobús. Desde allí se puede subir en el teleférico Ngong Ping 360 hasta el Buda Tian Tan, comer y hacer compras en Citygate Outlets o tomar un autobús hasta Tai O, el pueblo de casas sobre pilotes.
 ---
 
 ## Tres noches junto a la pista de aterrizaje
@@ -36,11 +36,11 @@ El pabellón se concibió para ferias comerciales, no para la ópera. El sonido 
 
 ## En el Airport Express hasta la última parada
 
-La gran curiosidad de este recinto es que al concierto se va en el tren del aeropuerto. El Airport Express del MTR sale de la estación de Hong Kong, en Central, y pasa por Kowloon, Tsing Yi y Airport. Los días de evento, los trenes siguen una parada más, hasta la estación AsiaWorld-Expo.
+La gran curiosidad de este recinto es que al concierto se va en el tren del aeropuerto. El Airport Express del MTR sale de la estación de Hong Kong, en Central, y pasa por Kowloon, Tsing Yi y Airport. Siga una parada más hasta la estación AsiaWorld-Expo.
 
 Esa última estación está pegada a los pabellones: basta con salir del andén para estar ya en el complejo. Desde Central, el trayecto dura una media hora. Los asientos miran en el sentido de la marcha y hay portaequipajes, de modo que el viaje recuerda más a un tren interurbano corto que a un metro.
 
-La alternativa más económica es tomar la línea Tung Chung hasta la estación del mismo nombre y cruzar después a la isla del aeropuerto en autobús o en taxi. Desde Tung Chung, el taxi llega enseguida. Los taxis de Lantau son los azules, aunque los verdes, que son los urbanos, también hacen el recorrido hasta el aeropuerto.
+La alternativa más económica es tomar la línea Tung Chung hasta la estación del mismo nombre y cruzar después a la isla del aeropuerto en autobús o en taxi. Desde Tung Chung, el taxi llega enseguida. Los taxis de Lantau son azules y los taxis urbanos rojos también llegan al aeropuerto.
 
 ## Dónde se venden las entradas
 
@@ -55,13 +55,13 @@ Algunas costumbres locales hacen la noche más llevadera.
 - **Pague con la tarjeta Octopus.** Sirve para el MTR, los autobuses, las tiendas de conveniencia y la mayoría de los puestos de comida. En los torniquetes del MTR también se aceptan tarjetas bancarias sin contacto, y en los quioscos es habitual pagar con Alipay HK y WeChat Pay.
 - **Si tiene el lightstick oficial, llévelo.** Los fans de BABYMONSTER, conocidos como MONSTIEZ, usan el lightstick oficial del grupo. En muchos conciertos de K-pop estos dispositivos se sincronizan con la iluminación del escenario, algo que solo funciona con el modelo auténtico.
 - **Cuente con recibir regalos a la entrada.** Junto a los accesos, los fans suelen repartir photocards, pegatinas y pequeños obsequios hechos a mano. Lo normal es aceptarlos con amabilidad, y mucha gente lleva algunos detalles propios para intercambiar.
-- **Colóquese a la derecha en las escaleras mecánicas.** En Hong Kong, el lado izquierdo se deja libre para quien camina, y cuando el público sale en masa del recinto, esta norma se respeta a rajatabla.
+- **No camine por las escaleras mecánicas.** Quédese a cualquiera de los dos lados y sujétese al pasamanos.
 
 El idioma local es el cantonés, pero toda la señalización del MTR y de los pabellones del recinto ferial está también en inglés. El personal de los accesos suele pasar al inglés sin ningún problema.
 
 ## Aprovechar el día en Lantau
 
-Como el concierto queda lejos de las zonas hoteleras de la ciudad, muchos visitantes pasan la jornada en el oeste. Tung Chung, a una parada de MTR de la isla del aeropuerto, es el lugar con más opciones en los alrededores.
+Como el concierto queda lejos de las zonas hoteleras de la ciudad, muchos visitantes pasan la jornada en el oeste. Tung Chung ofrece mucho que hacer y desde la estación puede tomar el autobús S1 hasta AsiaWorld-Expo.
 
 - **Ngong Ping 360**, el teleférico que sube desde Tung Chung hasta el Buda Tian Tan y el monasterio Po Lin. La excursión ocupa medio día.
 - **Citygate Outlets**, el centro comercial situado justo encima de la estación de Tung Chung, ideal para comer, ir de compras o sentarse a resguardo del frío.

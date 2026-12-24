@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-fuerza-regida-mexico-city-residency
-srcHash: 'fc9765e0195e'
+srcHash: 'a505a4ec8e60'
 title: 'Residencia de Fuerza Regida en Ciudad de México: fechas, boletos y recinto'
 description: Las fechas de la residencia de Fuerza Regida en Ciudad de México son el 28, 29, 30 y 31 de enero y el 1, 3, 4, 5, 6 y 7 de febrero de 2027. Todas las funciones son en el Palacio de los Deportes, en Iztacalco.
 quickAnswer: Las fechas de la residencia de Fuerza Regida en Ciudad de México son el 28, 29, 30 y 31 de enero y el 1, 3, 4, 5, 6 y 7 de febrero de 2027. Todas las funciones son en el Palacio de los Deportes, en Iztacalco. Son diez noches dentro de la gira This Is Our Dream Tour, y el único día de descanso es el 2 de febrero. Para llegar a la arena de la cúpula de cobre, la mayoría de los asistentes utiliza la Línea 9 del Metro, con las estaciones Velódromo y Ciudad Deportiva.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Cuáles son las fechas de la residencia de Fuerza Regida en Ciudad de México?
     a: 'Son diez fechas: el 28, 29, 30 y 31 de enero y el 1, 3, 4, 5, 6 y 7 de febrero de 2027. La única noche libre es la del 2 de febrero. Todas las funciones son en el Palacio de los Deportes.'
   - q: ¿Cómo se llega al Palacio de los Deportes?
-    a: Con la Línea 9 del Metro, hasta la estación Velódromo o la estación Ciudad Deportiva. Ambas quedan junto a la arena, que se encuentra dentro del complejo deportivo Magdalena Mixhuca, en Iztacalco. Desde la estación Puebla, también de la Línea 9, la caminata es algo más larga, aunque al terminar el concierto suele haber menos gente.
+    a: Con la Línea 9 del Metro, hasta la estación Velódromo o la estación Ciudad Deportiva. Velódromo queda más cerca de la arena, que se encuentra dentro del complejo deportivo Magdalena Mixhuca, en Iztacalco. Desde la estación Puebla, también de la Línea 9, la caminata es bastante más larga que desde Velódromo.
   - q: ¿Dónde se venden los boletos?
     a: Los boletos para los conciertos del Palacio de los Deportes suelen venderse a través de Ticketmaster México, cuya página del evento muestra los mapas de las secciones y los precios oficiales. En los grandes conciertos de Ciudad de México, la reventa fuera del canal oficial es un riesgo frecuente.
   - q: ¿Qué ropa conviene llevar al concierto?
     a: Ciudad de México está a gran altitud y las noches de finales de enero y principios de febrero son frías. Aunque se la quiten dentro de la arena, la mayoría de los asistentes lleva una sudadera o una chamarra ligera para el trayecto de ida y vuelta al Metro.
   - q: ¿Qué hay cerca del recinto para aprovechar el día?
-    a: El Autódromo Hermanos Rodríguez forma parte del mismo complejo deportivo. Unas pocas estaciones al norte por la Línea 9 se encuentra el Mercado de Jamaica, famoso por sus flores y su comida. Al Centro Histórico, con el Zócalo y el Templo Mayor, se llega transbordando a la Línea 2 en Chabacano.
+    a: El Autódromo Hermanos Rodríguez forma parte del mismo complejo deportivo. Para llegar al Mercado de Jamaica, famoso por sus flores y su comida, tome la Línea 9 desde Velódromo rumbo a Tacubaya y baje en Jamaica, dos estaciones después. Al Centro Histórico, con el Zócalo y el Templo Mayor, se llega transbordando a la Línea 2 en Chabacano.
 ---
 
 ## Diez noches bajo un techo de cobre
@@ -51,11 +51,11 @@ Con diez noches, la oferta de boletos es amplia. Quienes buscan lugares concreto
 
 ## Cómo llegar al Domo y cómo salir
 
-La mayoría del público llega en Metro. El Palacio queda entre dos estaciones de la Línea 9:
+La mayoría del público llega en Metro. Estas son las diferencias entre las tres estaciones de la Línea 9:
 
 - **Velódromo** es la parada más cercana al acceso principal de la arena
-- **Ciudad Deportiva** resulta práctica para el lado sur del complejo
-- **Puebla**, también de la Línea 9, queda un poco más lejos y suele estar menos llena al terminar el concierto
+- **Ciudad Deportiva** resulta práctica para llegar al autódromo por el lado norte del complejo
+- **Puebla**, también de la Línea 9, queda bastante más lejos a pie desde la arena que Velódromo
 
 Al encenderse las luces, decenas de miles de personas salen al mismo tiempo. Los puntos de recogida de las aplicaciones de transporte en torno a Avenida Río Churubusco y Viaducto se saturan, y las tarifas dinámicas son frecuentes. Muchos capitalinos caminan hasta la siguiente estación de la línea antes de subir, o esperan unos veinte minutos a que se vacíen los andenes.
 
@@ -67,4 +67,4 @@ Los cánticos colectivos forman parte de la noche. Secciones enteras del públic
 
 Muchos visitantes se hospedan en la Roma Norte, la Condesa o el Centro Histórico, y la noche del concierto se desplazan hacia el oriente en Metro o en taxi. Desde el Centro, la Línea 9 conecta en Chabacano con la Línea 2, que va hacia el Zócalo. Así resulta sencillo combinar un paseo diurno por el Templo Mayor y el Palacio Nacional con una noche en el Domo.
 
-Quienes asisten a más de una función suelen pasar los días intermedios en el Mercado de Jamaica, el gran mercado de flores y comida de la capital. Se encuentra unas pocas estaciones al norte de la arena, en la estación Jamaica de la Línea 9. Y quien esté en la ciudad durante la pausa del 2 de febrero encontrará tamales y atole por la Candelaria en mercados y puestos callejeros de toda la ciudad.
+Quienes asisten a más de una función suelen pasar los días intermedios en el Mercado de Jamaica, el gran mercado de flores y comida de la capital. Desde Velódromo, tome la Línea 9 en dirección a Tacubaya y baje dos estaciones después, en Jamaica. Y quien esté en la ciudad durante la pausa del 2 de febrero encontrará tamales y atole por la Candelaria en mercados y puestos callejeros de toda la ciudad.

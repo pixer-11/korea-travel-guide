@@ -38,13 +38,14 @@ faq:
   - q: How does the competition format work?
     a: After qualification, 50 jumpers compete in 25 head-to-head pairs. The 25 winners and the five best losers go through to a final round of 30. The overall Golden Eagle winner is the jumper with the highest points total across all four hills.
   - q: What else is there to do in Garmisch-Partenkirchen during the event?
-    a: The Partnach Gorge path starts near the ski stadium. The painted houses of Ludwigstraße are in Partenkirchen. The Zugspitze, Germany's highest peak, can be reached by the Eibsee cable car or the rack railway.
+    a: The Partnach Gorge path starts near the ski stadium. The painted houses of Ludwigstraße are in Partenkirchen. To reach the Zugspitze, Germany's highest peak, take the Eibsee cable car or ride the rack railway and change to the Gletscherbahn cable car.
 aiGenerated: true
+updatedDate: '2026-12-24'
 ---
 
 ## A landing hill that ends in a stadium
 
-At the Große Olympiaschanze, the jump comes down into an arena. The hill drops off the slopes of the Gudiberg on the southern edge of Garmisch. Its outrun flattens into the horseshoe of terraces that was the ski stadium of the 1936 Winter Olympics. Behind it the Wetterstein range rises toward the Zugspitze, Germany's highest peak.
+At the Große Olympiaschanze, the jump comes down into an arena. The hill drops off the slopes of the Gudiberg just south of Partenkirchen. Its outrun flattens into the horseshoe of terraces that was the ski stadium of the 1936 Winter Olympics. Behind it the Wetterstein range rises toward the Zugspitze, Germany's highest peak.
 
 The hill is an HS 142, so the best jumpers land well beyond 130 metres. From the terraces you see each skier as a dark shape coming off the take-off table. They grow larger through the air until they land almost level with the crowd. On New Year's Day the stands carry flags from Poland, Norway, Slovenia, Austria and Germany.
 
@@ -67,8 +68,8 @@ Each hill produces its own winner. The tournament title goes to whoever has the 
 
 Both towns are on the rail network, and train is how most visitors arrive.
 
-- **Garmisch-Partenkirchen:** regional trains from München Hauptbahnhof take around an hour and a half. The ski stadium is roughly a 25-minute walk south from Garmisch-Partenkirchen station. Shuttle buses usually run on competition days.
-- **Oberstdorf:** the town is at the end of a branch line, usually reached with a change at Immenstadt. The Schattenbergschanze stands on the southern edge of town, within walking distance of the station.
+- **Garmisch-Partenkirchen:** regional trains from München Hauptbahnhof take around an hour and a half. The ski stadium is roughly a 25-minute walk from Garmisch-Partenkirchen station. Shuttle buses usually run on competition days.
+- **Oberstdorf:** the town is at the end of a branch line, with direct regional trains from Munich and Ulm via Immenstadt. The Schattenbergschanze stands on the eastern edge of town at Am Faltenbach 27, within walking distance of the station.
 
 Roads into both valleys are narrow, and parking is limited on event days. Many visitors stay in Munich or in villages along the line, such as Farchant, Oberau or Mittenwald, and travel in by train.
 
@@ -87,4 +88,4 @@ New Year's Eve fills Garmisch-Partenkirchen with fans and holidaymakers, and fir
 
 The town was formed in 1935 by merging two market towns ahead of the Olympics, and you can still feel the difference between the halves. In Partenkirchen, Ludwigstraße is lined with houses whose facades carry Lüftlmalerei, the painted scenes typical of Upper Bavaria. Garmisch, across the Partnach stream, has the pedestrian centre and most of the shops.
 
-The path to the Partnach Gorge (Partnachklamm) starts near the ski stadium. In winter, icicles hang from the gorge walls along the walkway. For the summit, the Eibsee cable car and the Zugspitze rack railway both climb to the top of Germany. In clear weather on New Year's Day, it is the same ridge you watch behind the jumpers.
+The path to the Partnach Gorge (Partnachklamm) starts near the ski stadium. In winter, icicles hang from the gorge walls along the walkway. For the summit, take the Eibsee cable car directly or ride the Zugspitze rack railway to the plateau and change to the Gletscherbahn cable car. In clear weather on New Year's Day, it is the same ridge you watch behind the jumpers.

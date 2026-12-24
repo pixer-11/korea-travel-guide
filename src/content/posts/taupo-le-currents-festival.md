@@ -39,6 +39,7 @@ eventVerifiedOn: '2026-12-06'
 eventOrganizer:
   name: Trademark Live
   url: https://www.trademarklive.co.nz/
+updatedDate: '2026-12-24'
 ---
 
 ## Two days where the lake becomes a river
@@ -51,7 +52,7 @@ The setting gives the festival its name. Riverside Park sits on the Waikato Rive
 
 The park is part of central Taupō, so most attendees staying in town walk in. Taupō sits on State Highway 1 in the middle of the North Island. Typical drive times:
 
-- **Auckland:** about three and a half hours south
+- **Auckland:** about three and a half hours by car
 - **Rotorua:** roughly an hour north on SH5
 - **Wellington:** around five hours
 

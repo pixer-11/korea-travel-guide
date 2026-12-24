@@ -16,7 +16,7 @@ eventFactsAsked: true
 tags:
   - london
   - event
-quickAnswer: The aespa World Tour plays London at The O2 arena on the Greenwich Peninsula on Saturday 16 January 2027, with tickets sold through the arena's authorised ticketing channels. The venue sits directly above North Greenwich station on the Jubilee line, which is how most fans arrive and leave.
+quickAnswer: The aespa World Tour plays London at The O2 arena on the Greenwich Peninsula on Saturday 16 January 2027, with tickets sold through the arena's authorised ticketing channels. The venue is a short walk across the plaza from North Greenwich station on the Jubilee line, which is how most fans arrive and leave.
 faq:
   - q: When and where does the aespa World Tour play in London?
     a: aespa performs at The O2 arena on the Greenwich Peninsula, south-east London, on Saturday 16 January 2027.
@@ -44,6 +44,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.co.uk
+updatedDate: '2026-12-24'
 ---
 
 ## One Saturday under the white canopy

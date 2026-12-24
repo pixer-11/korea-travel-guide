@@ -45,7 +45,7 @@ eventVerifiedOn: '2026-12-22'
 eventOrganizer:
   name: Vivo Concerti
   url: https://www.vivoconcerti.com
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-24'
 eventOffers:
   url: https://www.ticketone.it/en/artist/max-pezzali/
 ---
@@ -74,7 +74,7 @@ The songs above are a selection from his repertoire and do not indicate the runn
 
 ## Getting to Santa Giulia
 
-The M3 yellow line is the spine of the trip. It runs straight from Milano Centrale and Duomo to Rogoredo, its south-eastern end, with no change of line.
+The M3 yellow line is the spine of the trip. It runs straight from Milano Centrale and Duomo to Rogoredo FS, one stop before the terminus at San Donato.
 
 Rogoredo is also a mainline railway station. High-speed Trenitalia and Italo trains stop there, as do the suburban S lines, including the S1, S2 and S13. Fans coming from Pavia, Lodi or further along the rail network often skip central Milan altogether and get off here.
 
@@ -102,7 +102,7 @@ Italy has its own concert habits. A few of them save real trouble at the entranc
 
 ## Before and after the show
 
-Santa Giulia is mostly residential and office space, so the evening tends to start further up the M3. Two stops north of Rogoredo, Lodi T.I.B.B. puts you near Fondazione Prada in Largo Isarco. Its galleries and Bar Luce, the café designed by Wes Anderson, make an afternoon stop before heading back down the line.
+Santa Giulia is mostly residential and office space, so the evening tends to start further up the M3. Four stops from Rogoredo towards Comasina, Lodi T.I.B.B. puts you near Fondazione Prada in Largo Isarco. Its galleries and Bar Luce, the café designed by Wes Anderson, make an afternoon stop before heading back down the line.
 
 Porta Romana and Corvetto, both on the M3, have ordinary neighbourhood trattorias and bars where people eat before a show. For something calmer earlier in the day, Chiaravalle Abbey stands in farmland just south of the city. It is a twelfth-century Cistercian monastery with a brick bell tower that locals call the Ciribiciaccola.
 

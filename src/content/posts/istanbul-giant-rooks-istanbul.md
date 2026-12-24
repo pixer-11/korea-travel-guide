@@ -40,12 +40,13 @@ faq:
   - q: What is the nearest metro to Zorlu PSM?
     a: Gayrettepe on the M2 line is a short walk away and also connects to the M11 from Istanbul Airport. The Zincirlikuyu Metrobüs stop is right beside Zorlu Center.
   - q: What is the weather like for a January concert in Istanbul?
-    a: January is cold and often rainy, with occasional snow. Most concertgoers wear a warm coat for the walk from the metro and the wait for transport afterwards.
+    a: January is cold and often rainy, with occasional snow. Most concertgoers wear a warm coat for the wait for transport after the show.
   - q: Where can I go for food or drinks nearby?
     a: Zorlu Center has its own restaurants and cafés. Nişantaşı is two M2 stops south at Osmanbey, and Beşiktaş and Ortaköy are a short taxi ride down toward the Bosphorus.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-09'
+updatedDate: '2026-12-24'
 ---
 
 ## A Friday night in Zincirlikuyu
@@ -70,11 +71,11 @@ Reaching the halls means walking through the mall first. Escalators take you dow
 
 Zorlu Center sits on a transport hub, which makes it one of the easier venues in the city to reach without a car.
 
-- **M2 metro:** Gayrettepe station is a short walk north along Büyükdere Avenue. It also connects to the M11 line from Istanbul Airport.
+- **M2 metro:** From Gayrettepe station, take the pedestrian tunnel to Zorlu Center. At Gayrettepe station, you can also change to the M11 line from Istanbul Airport.
 - **Metrobüs:** Zincirlikuyu stop is right beside the complex, handy if you are coming from the Asian side over the Bosphorus Bridge.
 - **Taxi:** the junction around Zincirlikuyu is among the city's most congested on a Friday evening. Concertgoers often take the metro in and a taxi out once traffic thins.
 
-January in Istanbul is cold and often wet, with the odd snowfall. The walk from Gayrettepe is short but exposed, so most people come in a proper coat.
+January in Istanbul is cold and often wet, with the odd snowfall. The walk from Gayrettepe is through a pedestrian tunnel, but a warm coat comes in handy after the show.
 
 ## How concert night works at Zorlu PSM
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: moroleon-maraton-internacional-moroleon
-srcHash: '49c527d0f98c'
+srcHash: 'baf957283bfc'
 title: 'Maratón Internacional Moroleón: fechas, inscripción y sede (Moroleón)'
 description: La fecha del Maratón Internacional Moroleón es el 10 de enero de 2027. La sede es Moroleón, una localidad textil del sur de Guanajuato, en México.
 quickAnswer: La fecha del Maratón Internacional Moroleón es el 10 de enero de 2027, y la sede es Moroleón, una localidad textil del sur de Guanajuato, en México. Las distancias van desde los 5K hasta el maratón completo de 42K, por lo que la prueba conviene tanto a quienes debutan en el asfalto como a los maratonistas. El comité organizador publica la información sobre la inscripción, la cuota y los detalles del recorrido.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace el día de la carrera?
     a: Enero es temporada seca. Las mañanas suelen ser frías, a menudo con temperaturas cercanas a cero al amanecer, y hacia el mediodía el sol ya pega con fuerza. Además, Moroleón está a gran altitud, y quienes llegan desde el nivel del mar suelen notarlo en las distancias largas.
   - q: ¿Qué más se puede hacer en los alrededores?
-    a: Moroleón y la vecina Uriangato son muy conocidas para comprar ropa y prendas de punto. Muy cerca se encuentran el convento agustino del siglo XVI de Yuriria y su laguna, mientras que el lago de Cuitzeo y la ciudad colonial de Morelia quedan de camino al aeropuerto de Morelia.
+    a: Moroleón y la vecina Uriangato son muy conocidas para comprar ropa y prendas de punto. Muy cerca se encuentran el convento agustino del siglo XVI de Yuriria y su laguna, y vale la pena reservar tiempo aparte para visitar el lago de Cuitzeo y la ciudad colonial de Morelia.
 ---
 
 ## Mañana de carrera en la tierra del suéter
@@ -78,7 +78,7 @@ Enero es buena época para comprar ropa de punto, ya que con las mañanas frías
 
 A poca distancia en coche hay dos excursiones que merecen la pena.
 
-- **Yuriria**, inmediatamente al este, es famosa por su convento agustino del siglo XVI, un templo de piedra con claustro y aire de fortaleza. En la localidad se encuentra también la Laguna de Yuriria, un gran lago que cuenta en sus inmediaciones con una laguna de cráter de la época colonial.
+- **Yuriria**, al noreste de Moroleón, es famosa por su convento agustino del siglo XVI, un templo de piedra con claustro y aire de fortaleza. En la localidad se encuentra también la Laguna de Yuriria, un gran lago que cuenta en sus inmediaciones con una laguna de cráter de la época colonial.
 - **El lago de Cuitzeo**, ya en territorio de Michoacán, es uno de los lagos más grandes de México. La carretera a Morelia lo cruza por una larga calzada.
 
 Quienes vuelan vía Morelia suelen sumar una noche en la propia ciudad, cuyo centro colonial de cantera rosa es Patrimonio de la Humanidad de la UNESCO. Es una parada tranquila para recuperarse antes de volver a casa.

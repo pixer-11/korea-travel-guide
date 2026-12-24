@@ -28,7 +28,7 @@ faq:
   - q: When is the San Silvestre Vallecana 2026?
     a: It runs on December 31, 2026, New Year's Eve. There's a mass popular race and a separate international elite race.
   - q: Where does the race start and finish?
-    a: It starts near the Santiago Bernabéu on Paseo de la Castellana and finishes at Estadio de Vallecas, the Rayo Vallecano ground. The nearest Metro stops are Santiago Bernabéu (Line 10) and Portazgo (Line 1).
+    a: Both races start on Avenida de Concha Espina near the Santiago Bernabéu, with the popular race finishing on Calle Candilejas and the international race inside Estadio de Vallecas. Use Concha Espina (Line 9) for the start and Portazgo (Line 1) for the finish, as Santiago Bernabéu is closed for works.
   - q: Do spectators need tickets?
     a: No. Watching from the route is free and open to anyone. Only runners need an official entry, and the organiser handles those through the race's official website.
   - q: Where is the best place to watch?
@@ -43,6 +43,7 @@ eventOrganizer:
   url: https://www.sansilvestrevallecana.com/
 eventOffers:
   url: https://www.sansilvestrevallecana.com
+updatedDate: '2026-12-24'
 ---
 
 ## Ten kilometres to close the year
@@ -56,15 +57,15 @@ There are two parts to the day:
 
 The race dates back to 1964. The name comes from Vallecas, the working-class district where every edition finishes.
 
-## From the Castellana to Vallecas
+## From Avenida de Concha Espina to Vallecas
 
-It's a point-to-point course through central Madrid. The start is near the Santiago Bernabéu stadium on Paseo de la Castellana. From there runners head south past Plaza de Colón and Cibeles, continue down Paseo del Prado to Atocha, and then turn east towards Vallecas.
+It's a point-to-point course through central Madrid. The start is on Avenida de Concha Espina near the Santiago Bernabéu stadium. From there runners head south past Plaza de Colón and Cibeles, continue down Paseo del Prado to Atocha, and then turn east towards Vallecas.
 
-The finish is at the Rayo Vallecano football ground, Estadio de Vallecas. The last stretch climbs Avenida de la Albufera, and that slow uphill is the part regular runners talk about most. The course is fast early on, so most runners hold something back for the end.
+The popular race finishes on Calle Candilejas and the international race finishes inside Rayo Vallecano's Estadio de Vallecas. The last stretch climbs Avenida de la Albufera, and that slow uphill is the part regular runners talk about most. The course is fast early on, so most runners hold something back for the end.
 
-Metro stops at each end:
+Metro stops along the route:
 
-- **Start:** Santiago Bernabéu (Line 10)
+- **Start:** Concha Espina (Line 9)
 - **Finish:** Portazgo (Line 1), beside the stadium
 - **Mid-route watching:** Atocha (Line 1) or Banco de España (Line 2) for Cibeles
 

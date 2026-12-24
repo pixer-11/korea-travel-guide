@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-2027-world-men-s-handball-championship-opening-match
-srcHash: '3fb43b6b2c1f'
+srcHash: 'dc2d63cadc5f'
 title: 'Campeonato Mundial de Balonmano Masculino 2027 (partido inaugural): fechas, entradas y sede en Múnich'
 description: En Múnich, el partido inaugural del Campeonato Mundial de Balonmano Masculino 2027 enfrenta a la anfitriona, Alemania, con Túnez el 13 de enero de 2027 en el SAP Garden del Parque Olímpico (Olympiapark).
 quickAnswer: En Múnich, el partido inaugural del Campeonato Mundial de Balonmano Masculino 2027 enfrenta a la anfitriona, Alemania, con Túnez el 13 de enero de 2027 en el SAP Garden del Parque Olímpico (Olympiapark). Las fechas del campeonato completo son del 13 al 31 de enero de 2027. En ihf.info, la Federación Internacional de Balonmano publica el calendario y los horarios de los partidos, además de los enlaces para comprar entradas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se publican las entradas y el calendario de partidos?
     a: La Federación Internacional de Balonmano (IHF) publica en su web oficial, ihf.info, el calendario, los horarios de saque inicial y los enlaces para comprar entradas.
   - q: ¿Cómo se llega al SAP Garden en transporte público?
-    a: Hay que tomar la línea U3 del metro (U-Bahn) hasta Olympiazentrum y, desde allí, caminar un breve trecho hasta el interior del Parque Olímpico. Desde el centro de la ciudad, la U3 llega sin transbordos desde Marienplatz, Odeonsplatz y Universität.
+    a: Tome la línea U3 del metro (U-Bahn) hasta Olympiazentrum y reserve tiempo para cruzar el Parque Olímpico a pie, o tome el tranvía 20 o 21 hasta Olympiapark West para caminar menos. Desde el centro de la ciudad, la U3 llega sin transbordos desde Marienplatz, Odeonsplatz y Universität.
   - q: ¿Cuánto dura un partido de balonmano?
     a: Un partido consta de dos tiempos de 30 minutos con un descanso entre ambos. Como el reloj se detiene durante los tiempos muertos, lo habitual es pasar en el pabellón bastante más de una hora y media.
   - q: ¿Qué se puede hacer cerca del pabellón?
@@ -28,9 +28,9 @@ Bajo techo, el balonmano no da tregua. Cada equipo cuenta con siete jugadores en
 
 ## Cómo llegar al SAP Garden, en el Parque Olímpico
 
-El SAP Garden es el pabellón más reciente del Parque Olímpico (Olympiapark), el recinto de los Juegos Olímpicos de 1972, al norte del centro de la ciudad. Se alza cerca del Olympiahalle, a los pies de la Torre Olímpica (Olympiaturm), y desde allí se divisa la cubierta de vidrio en forma de carpa del estadio. Fuera de las grandes citas, acoge los partidos del club de hockey sobre hielo EHC Red Bull München y del equipo de baloncesto del FC Bayern.
+El SAP Garden es el pabellón más reciente del Parque Olímpico (Olympiapark), el recinto de los Juegos Olímpicos de 1972, al norte del centro de la ciudad. Se encuentra en Toni-Merkens-Weg 4, cerca de la parada de tranvía Olympiapark West. Fuera de las grandes citas, acoge los partidos del club de hockey sobre hielo EHC Red Bull München y del equipo de baloncesto del FC Bayern.
 
-- **Metro (U-Bahn):** línea U3 hasta Olympiazentrum; desde allí, un breve paseo lleva al interior del parque.
+- **Metro (U-Bahn) o tranvía:** tome la U3 hasta Olympiazentrum y reserve tiempo para cruzar el parque a pie, o tome el tranvía 20 o 21 hasta Olympiapark West para caminar menos.
 - **Desde el centro:** la U3 llega sin transbordos desde Marienplatz, Odeonsplatz y Universität, en un trayecto de unos quince minutos.
 - **En coche:** el parque dispone de aparcamiento, aunque las noches de partido la mayoría de los aficionados prefiere el metro para evitar los atascos de la salida.
 
@@ -46,7 +46,7 @@ En enero, Múnich suele ser una ciudad fría, y al caer la noche las temperatura
 
 Desde la parada de Olympiazentrum hay mucho que ver a pie, y gracias a la U3 la velada resulta cómoda.
 
-- **BMW Welt y Museo BMW:** se encuentran junto a la estación de Olympiazentrum, al otro lado de la calle que los separa del parque. Muchos aficionados pasan aquí las horas previas al partido.
+- **BMW Welt y Museo BMW:** ambos están junto a la estación de Olympiazentrum, el BMW Welt en el límite del parque y el museo al otro lado de la Lerchenauer Straße. Muchos aficionados pasan aquí las horas previas al partido.
 - **Olympiaberg:** a esta colina del parque, de 60 metros, se puede subir a cualquier hora. Desde arriba se contemplan el Parque Olímpico, la ciudad y, en los días despejados, los Alpes. La Torre Olímpica está cerrada por renovación desde el 1 de junio de 2024, y la gestora del parque prevé que reabra a partir de octubre de 2027.
 - **Olympiasee:** el paseo que bordea el lago del parque une la zona del pabellón con la del estadio.
 - **Cervecerías del casco antiguo (Altstadt):** el Hofbräuhaus y las cervecerías que rodean Marienplatz quedan a un solo trayecto en la U3, de vuelta hacia el sur.

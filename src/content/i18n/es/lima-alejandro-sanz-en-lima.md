@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-alejandro-sanz-en-lima
-srcHash: '8a218adf17cf'
+srcHash: '14913a955a5a'
 title: 'Alejandro Sanz en Lima: fechas, entradas y recinto (Lima)'
 description: El sábado 13 de febrero de 2027, el cantante español Alejandro Sanz cierra en el Estadio San Marcos su paso por Perú con la gira «¿Y Ahora Qué +?».
 quickAnswer: Alejandro Sanz en Lima es el concierto del cantante español en el Estadio San Marcos, con fecha del sábado 13 de febrero de 2027. Con él se despide de Perú la gira «¿Y Ahora Qué +?». Las entradas y las zonas del recinto están publicadas en teleticket.com.pe. Como el estadio se encuentra en la Ciudad Universitaria de Lima, la mayoría del público llega en taxi o mediante aplicaciones de transporte, y los sábados el tráfico de la ciudad suele ser muy denso.
@@ -76,7 +76,7 @@ En estos conciertos también se aprende algo de jerga limeña: «chévere» sign
 
 ## Antes de las puertas y después del bis
 
-La Avenida Venezuela no es precisamente una calle de restaurantes, así que la mayoría come antes de ir, en su propio barrio o más cerca del estadio. Para algo con carácter, el desvío más cómodo es Pueblo Libre, a un corto trayecto en dirección noroeste.
+La Avenida Venezuela no es precisamente una calle de restaurantes, así que la mayoría come antes de ir, en su propio barrio o más cerca del estadio. Para algo con carácter, el desvío más cómodo es Pueblo Libre, a un corto trayecto en dirección sureste.
 
 Allí, junto a la Plaza de Pueblo Libre, la Antigua Taberna Queirolo es un bar con muchos años de historia. Es conocido por el pisco que sirve de su propia bodega y por la sencilla comida de bar limeña, como los sánguches de butifarra. Quien pase la tarde por la zona encontrará también en la plaza el Museo Nacional de Arqueología, Antropología e Historia del Perú.
 

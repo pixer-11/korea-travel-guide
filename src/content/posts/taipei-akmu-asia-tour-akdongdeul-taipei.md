@@ -26,20 +26,21 @@ gallery: []
 tags:
   - taipei
   - event
-quickAnswer: AKMU Asia Tour (Akdongdeul) Taipei dates are January 16 and 17, 2027, and the venue for both tickets is Taipei Music Center Performance Hall in Taipei's Nangang district. January 16 is the opening show of AKMU ASIA TOUR 2027 [AKDONGDEUL], and January 17 was added later as a second night. The hall is a walk from Kunyang or Houshanpi stations on the MRT Bannan (Blue) Line.
+quickAnswer: AKMU Asia Tour (Akdongdeul) Taipei dates are January 16 and 17, 2027, and the venue for both tickets is Taipei Music Center Performance Hall in Taipei's Nangang district. January 16 is the opening show of AKMU ASIA TOUR 2027 [AKDONGDEUL], and January 17 was added later as a second night. The hall is a short walk from Kunyang or Nangang stations on the MRT Bannan (Blue) Line.
 faq:
   - q: What are the AKMU Akdongdeul Taipei dates and venue?
     a: The Taipei dates are January 16 and 17, 2027, and both shows are at Taipei Music Center Performance Hall in Nangang. January 16 is the opening stop of AKMU ASIA TOUR 2027 [AKDONGDEUL]; January 17 was added later as a second show.
   - q: How do I get to Taipei Music Center by MRT?
-    a: Take the Bannan (Blue) Line to Kunyang Station or Houshanpi Station; the hall is a short walk from either. The Blue Line runs directly from Taipei Main Station in roughly 20 minutes with no transfer.
+    a: Take the Bannan (Blue) Line to Kunyang Station for an eight-minute walk to the hall or Nangang Station for an eleven-minute walk. The Blue Line runs directly from Taipei Main Station in roughly 20 minutes with no transfer.
   - q: How long does the concert night take?
-    a: Plan on most of the evening. Fans usually arrive an hour or more before doors for merchandise, and leaving the area takes extra time because thousands of people head to Kunyang and Houshanpi stations at once.
+    a: Plan on most of the evening. Fans usually arrive an hour or more before doors for merchandise, and leaving the area takes extra time because thousands of people head to Kunyang and Nangang stations at once.
   - q: Where can I eat near the venue?
     a: The streets right around the hall are quiet, so most fans go to Raohe Street Night Market by Songshan Station, a short taxi ride west, or to the malls around Nangang Station, one MRT stop east of Kunyang.
   - q: What is the weather like in Taipei in January?
     a: Cool and damp, usually in the low-to-mid teens Celsius with frequent drizzle. The queue on the plaza is outdoors, so a light waterproof layer and a small umbrella are the practical choice.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Taipei hears it first. The Akdongdeul tour opens in Nangang, so the crowd at Taipei Music Center sees the staging, the arrangements and the running order before any other city on the route.
@@ -66,11 +67,11 @@ The building's angular, pale exterior stands out on the wide boulevard, and the 
 
 Most fans come by MRT. Two stations on the Bannan (Blue) Line sit within walking distance of the hall:
 
-- **Kunyang Station**: the most commonly used stop, a short walk along Civic Boulevard.
-- **Houshanpi Station**: one stop west, a similar walk from the other direction.
+- **Kunyang Station**: take Exit 4 and walk east for about eight minutes.
+- **Nangang Station**: one stop east of Kunyang, about eleven minutes on foot west along Civic Boulevard.
 - **From Taipei Main Station**: the Blue Line runs straight through, roughly 20 minutes with no change.
 
-After the show the crowd splits between both stations, and Houshanpi often moves faster than Kunyang. Taxis and ride-hailing cars wait along Civic Boulevard, though the pickup area gets congested in the first half hour after the encore.
+After the show, you can walk to either Kunyang or Nangang Station. Taxis and ride-hailing cars wait along Civic Boulevard, though the pickup area gets congested in the first half hour after the encore.
 
 ## Doors, merch and the walk to the gate
 

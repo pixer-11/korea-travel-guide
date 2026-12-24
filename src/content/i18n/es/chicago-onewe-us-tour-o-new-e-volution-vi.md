@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-onewe-us-tour-o-new-e-volution-vi
-srcHash: 'a75a0bbacfdb'
+srcHash: '9f1bd316b113'
 title: 'Gira de ONEWE por Estados Unidos (O! NEW E!volution VI): fechas, entradas y recinto (Chicago)'
 description: La fecha de Chicago de la gira de ONEWE por Estados Unidos (O! NEW E!volution VI) es el viernes 15 de enero de 2027. El recinto es el Studebaker Theater, situado dentro del Fine Arts Building, en South Michigan Avenue, en pleno Loop.
 quickAnswer: 'La fecha de Chicago de la gira de ONEWE por Estados Unidos (O! NEW E!volution VI) es el viernes 15 de enero de 2027. El recinto es el Studebaker Theater, situado dentro del Fine Arts Building, en South Michigan Avenue, en pleno Loop. En el recorrido de 15 ciudades, Chicago es la parada de principios de enero: llega nueve días después del estreno del 6 de enero en Nueva York y bastante antes del cierre del 4 de febrero en Seattle. Las estaciones del L más cercanas son Adams/Wabash, Harold Washington Library y Jackson.'
@@ -38,11 +38,11 @@ En 1898 el edificio se convirtió en refugio de artistas, músicos y editores. H
 
 El teatro es una sala histórica a la italiana, con embocadura y anfiteatro, mucho más pequeña que los pabellones donde actúan las giras de K-pop de mayor envergadura. Gracias a sus dimensiones tan reducidas, incluso desde las butacas del anfiteatro se tiene la sensación de estar cerca de la banda.
 
-Enfrente se extiende Grant Park. Una manzana al norte está el Art Institute of Chicago, con sus dos leones de bronce en la escalinata que da a Michigan Avenue. Unos portales más al sur, en la esquina con Congress Parkway, se alza el Auditorium Theatre.
+Enfrente se extiende Grant Park. Una manzana al norte está el Art Institute of Chicago, con sus dos leones de bronce en la escalinata que da a Michigan Avenue. Unos portales más al sur, el Auditorium Theatre se encuentra en Ida B. Wells Drive, entre Michigan Avenue y Wabash Avenue.
 
 ## Cómo llegar a South Michigan Avenue
 
-Las vías elevadas del Loop pasan dos manzanas al oeste del teatro, así que el L es la forma más sencilla de llegar. Estas son las estaciones más prácticas:
+Las vías elevadas del Loop pasan por Wabash Avenue, una manzana al oeste del teatro, así que el L es la forma más sencilla de llegar. Estas son las estaciones más prácticas:
 
 - **Adams/Wabash** (líneas Marrón, Verde, Naranja, Rosa y Morada): a unos cinco minutos a pie.
 - **Harold Washington Library–State/Van Buren** (Marrón, Naranja, Rosa y Morada): muy cerca del extremo sur de la manzana.

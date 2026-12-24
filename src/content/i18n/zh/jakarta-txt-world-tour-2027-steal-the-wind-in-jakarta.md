@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta
-srcHash: '7a00c6c59d2c'
+srcHash: 'd227ce4add79'
 title: TXT 2027世界巡演“STEAL THE WIND”雅加达站：日期、门票与场馆（雅加达）
 description: TXT 2027世界巡演“STEAL THE WIND”雅加达站仅一场，日期为2027年3月20日（星期六），场馆是位于北雅加达安佐尔（Ancol）的Beach City International Stadium（BCIS）。
 quickAnswer: TXT 2027世界巡演“STEAL THE WIND”雅加达站仅一场，日期为2027年3月20日（星期六），场馆是位于北雅加达安佐尔（Ancol）的Beach City International Stadium（BCIS）。本场主办方为iME Indonesia，该场次的购票链接和座位图均在其官方渠道发布。大多数歌迷前往安佐尔时会选择Grab或Gojek，也有人搭乘TransJakarta 5号走廊线，在终点站安佐尔下车。
@@ -66,7 +66,7 @@ BCIS并非露天足球场，而是一座有顶棚的室内场馆。这一点在3
 
 不少游客会把演唱会安排进一段较长的行程里。单是安佐尔本身，就足够玩上一整天。
 
-- **Dunia Fantasi（Dufan）**：度假区内的主题乐园，从BCIS步行不远即到。
+- **Dunia Fantasi（Dufan）**：度假区内的主题乐园，可以搭乘安佐尔的Wara-Wiri接驳巴士前往。
 - **SeaWorld Ancol与Ocean Dream Samudra**：同在一个综合区内的水族馆和海洋表演场馆。
 - **安佐尔海滩与Pasar Seni**：一条滨海步道，外加设有手作工坊和小型画廊的艺术市集。
 - **雅加达老城（Kota Tua）**：即昔日的巴达维亚，位于西南方向，开车不远即到，以法塔希拉广场和雅加达历史博物馆为中心。

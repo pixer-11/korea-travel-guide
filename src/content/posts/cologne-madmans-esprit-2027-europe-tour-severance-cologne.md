@@ -31,7 +31,7 @@ faq:
   - q: When and where is the Madmans Esprit Cologne show?
     a: Tuesday, February 2, 2027, at Club Volta on Schanzenstraße in Cologne-Mülheim. It is part of the 12-city SEVERANCE tour.
   - q: How do I get to Club Volta by public transport?
-    a: Take the S-Bahn (S6 or S11) or a regional train to Köln-Mülheim and walk about 10 minutes. You can also take tram line 4 to Keupstraße, which is closer still.
+    a: Take the S-Bahn (S6 or S11) or a regional train to Köln-Mülheim and continue on foot. For a shorter walk, take tram line 4 to Keupstraße, about five minutes from the venue.
   - q: Where are tickets sold?
     a: The ticket links and door times are on the band's tour announcements and on the Club Volta event listing.
   - q: Does the date clash with Cologne Carnival?
@@ -45,6 +45,7 @@ eventOffers:
 eventOrganizer:
   name: concert team
   url: https://www.concertteam.de/events/madmans-esprit-2027-02-02
+updatedDate: '2026-12-24'
 ---
 
 ## Severance reaches the Rhine
@@ -61,7 +62,7 @@ Club Volta sits on Schanzenstraße, in the old Carlswerk industrial quarter. The
 
 Ways in:
 
-- **Köln-Mülheim station:** S-Bahn lines S6 and S11 plus regional trains, then roughly a 10-minute walk.
+- **Köln-Mülheim station:** take the S6, S11 or a regional train, then bus 150 to Schanzenstraße/Schauspielhaus.
 - **Tram line 4:** get off at Keupstraße, a short walk from the venue.
 - **From the city centre:** the S-Bahn from Köln Hbf to Mülheim takes a few minutes and crosses the Rhine.
 

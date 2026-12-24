@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: '9bba064ed421'
+srcHash: '9ac1f5aed2cc'
 title: 'Media Maratón Nacional Ciudad de Getafe: fechas, inscripción y sede (Getafe)'
 description: La Media Maratón Nacional Ciudad de Getafe es una carrera en ruta de 21.097 km que recorre Getafe, la ciudad situada justo al sur de Madrid.
 quickAnswer: La Media Maratón Nacional Ciudad de Getafe es una carrera en ruta de 21.097 km por las calles de Getafe, la ciudad situada justo al sur de Madrid. La fecha de la 27.ª edición es el domingo 31 de enero de 2027, con salida a las 10:30 en la avenida Juan de Borbón, junto al Estadio Juan de la Cierva. Desde Madrid, la mayoría de los corredores llega en la línea C-4 de Cercanías o en la Línea 12 de Metro.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo suele hacer en Getafe a finales de enero?
     a: En la meseta central, las mañanas de finales de enero suelen empezar frías y se templan a media mañana, con un aire seco. Es costumbre tomar la salida con una prenda vieja para desechar y guantes.
   - q: ¿Qué se puede visitar cerca de Getafe después de la carrera?
-    a: En el sur de Getafe se alza el Cerro de los Ángeles, una colina coronada por el Monumento al Sagrado Corazón de Jesús y con vistas hacia Madrid. En el centro de la ciudad se encuentra la Catedral de Santa María Magdalena.
+    a: Al este del centro de Getafe se alza el Cerro de los Ángeles, una colina coronada por el Monumento al Sagrado Corazón de Jesús y con vistas hacia Madrid. En el centro de la ciudad se encuentra la Catedral de Santa María Magdalena.
 ---
 
 ## Una media maratón invernal en el límite sur de Madrid
@@ -53,7 +53,7 @@ No es casualidad. En Getafe se abrió en 1911 uno de los primeros aeródromos mi
 
 La mayoría de los corredores llega en tren, la opción más cómoda un domingo por la mañana. Estas son las principales vías de acceso:
 
-- **Cercanías C-4:** une las estaciones madrileñas de Atocha y Sol con Getafe, donde para en Getafe Centro, Getafe Sector 3, Las Margaritas Universidad y El Casar.
+- **Cercanías C-4:** une las estaciones madrileñas de Sol y Atocha con Getafe, donde para en Las Margaritas Universidad, Getafe Centro y Getafe Sector 3.
 - **Línea 12 de Metro (MetroSur):** recorre Getafe en circuito, con paradas como Getafe Central, Juan de la Cierva, Conservatorio, Alonso de Mendoza, El Casar y Los Espartales.
 - **Intercambiador:** en Getafe Central confluyen la C-4 y la Línea 12, de modo que allí enlazan los trenes procedentes del centro de Madrid.
 
@@ -82,6 +82,6 @@ Tras cruzar la meta, los corredores locales llenan los bares más cercanos para 
 
 ## Qué ver en Getafe después de la meta
 
-Si las piernas aún responden, merece la pena acercarse hacia el sur hasta el Cerro de los Ángeles. Esta colina de poca altura, situada en Getafe, se considera tradicionalmente el centro geográfico de la península ibérica. En su cima se levantan el Monumento al Sagrado Corazón de Jesús y una ermita, y en los días despejados de invierno la vista alcanza, al otro lado de la llanura, el perfil de Madrid.
+Si las piernas aún responden, merece la pena acercarse al Cerro de los Ángeles, al este del centro de Getafe. Esta colina de poca altura, situada en Getafe, se considera tradicionalmente el centro geográfico de la península ibérica. En su cima se levantan el Monumento al Sagrado Corazón de Jesús y una ermita, y en los días despejados de invierno la vista alcanza, al otro lado de la llanura, el perfil de Madrid.
 
 Más cerca del centro se encuentra la Catedral de Santa María Magdalena, templo principal de Getafe y sede de su diócesis. Las calles peatonales de los alrededores invitan a un paseo cómodo y llano, ideal para soltar los gemelos cansados. Después, la C-4 le deja en Atocha con tiempo de sobra para una comida tardía, a la española, en la capital.

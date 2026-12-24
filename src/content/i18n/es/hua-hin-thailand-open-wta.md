@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hua-hin-thailand-open-wta
-srcHash: 'b2523f9d86d2'
+srcHash: 'bf7adee55cd8'
 title: 'Thailand Open (WTA): fechas, entradas y sede (Hua Hin)'
 description: Las fechas del Thailand Open (WTA) de Hua Hin son del 8 al 14 de febrero de 2027. Se trata de un torneo WTA 125 del calendario del circuito femenino.
 quickAnswer: Las fechas del Thailand Open (WTA) de Hua Hin son del 8 al 14 de febrero de 2027. Se trata de un torneo WTA 125 del calendario del circuito femenino. La WTA incluye el evento en wtatennis.com, donde se encuentran el orden de juego, los resultados y los enlaces de venta de entradas de toda la semana.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se juega?
     a: La sede de esta edición figura en la página del torneo en wtatennis.com. Los anteriores torneos de la WTA en Hua Hin se disputaron en el True Arena Hua Hin, un complejo de pistas duras situado tierra adentro, lejos de la playa.
   - q: ¿Cómo se llega a Hua Hin desde Bangkok?
-    a: Hua Hin está a unos 200 km al sur de Bangkok, a unas tres horas por carretera. Las furgonetas y los autobuses son la opción más frecuente. El tren es más lento y llega a la histórica estación de madera de la ciudad.
+    a: Hua Hin está a unos 200 km al sur de Bangkok, a unas tres horas por carretera. Las furgonetas y los autobuses son la opción más frecuente. El tren es más lento y llega a la estación elevada de Hua Hin, junto a la histórica estación de madera.
   - q: ¿Qué tiempo hace en febrero?
     a: 'En febrero es temporada seca en la costa del golfo: el tiempo es soleado y caluroso, y rara vez llueve. Para las sesiones diurnas, el público suele llevar sombrero, protector solar y agua.'
 ---
@@ -40,7 +40,7 @@ En este tramo del golfo de Tailandia, febrero corresponde a la estación seca. L
 Hua Hin se encuentra a unos 200 km al sur de Bangkok, a unas tres horas por carretera. La mayoría de los visitantes viaja desde la capital en alguno de estos medios:
 
 - **Furgoneta o autobús**: es la alternativa más frecuente, con varias salidas a lo largo del día
-- **Tren**: más lento, pero con bonitos paisajes; llega a la estación de Hua Hin, un edificio de madera rojo y crema que conserva su antiguo pabellón de espera real
+- **Tren**: más lento, pero con bonitos paisajes, llega a la estación elevada de Hua Hin, junto al antiguo edificio de madera rojo y crema y al pabellón de espera real
 - **Coche privado o taxi**: para los grupos, es la manera más cómoda de ir de puerta a puerta
 
 Casi todos los aficionados se alojan cerca de la playa, entre el centro y Khao Takiab, y desde allí van hasta las pistas en Grab o en un taxi local. Entre sesión y sesión, el mercado nocturno de Hua Hin (Hua Hin Night Market), en la calle Dechanuchit (Dechanuchit Road), ofrece marisco a la parrilla hasta bien entrada la noche.

@@ -33,11 +33,11 @@ faq:
   - q: How cold is it during the festival?
     a: Late January is one of the coldest times of year in the Gobi. Nights drop far below freezing and the open race ground is windy. Spectators wear down parkas, thermal layers, insulated boots and face coverings.
   - q: What else can I see near Dalanzadgad?
-    a: Gobi Gurvan Saikhan National Park starts close to town. It includes the Yolyn Am ice gorge, the Bayanzag Flaming Cliffs and, further west, the Khongoryn Els sand dunes.
+    a: Gobi Gurvan Saikhan National Park starts close to town. The park includes the Yolyn Am ice gorge and, further west, the Khongoryn Els sand dunes, while the Bayanzag Flaming Cliffs lie near Bulgan.
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-01'
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-23'
 ---
 

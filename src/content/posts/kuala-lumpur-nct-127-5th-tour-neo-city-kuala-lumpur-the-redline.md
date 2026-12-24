@@ -46,6 +46,7 @@ eventOrganizer:
   url: https://starplanet.com.my/show/nct127kl2027/
 eventOffers:
   url: https://my.bookmyshow.com
+updatedDate: '2026-12-24'
 ---
 
 ## The night NEO CITY reaches Bukit Jalil
@@ -94,4 +95,4 @@ The exit is the real test. When the lights come up, thousands of people head for
 
 Visitors usually split between two bases. Bukit Jalil has hotels and serviced apartments within walking distance of the arena, which takes the late-night transport scramble out of the evening. Bukit Bintang has more food, nightlife and choice, with a reasonable rail ride back after the show.
 
-Pavilion Bukit Jalil, the large mall on the edge of the sports-complex area, is where many fans eat before the show and shelter from the afternoon heat. For a proper KL meal, Jalan Alor in Bukit Bintang serves grilled satay, char kway teow and chicken wings late into the night. Many visitors spend the day before or after at the Petronas Twin Towers and KLCC Park, or take a morning trip to Batu Caves.
+Pavilion Bukit Jalil, a large mall farther west in Bukit Jalil, is where many fans eat before the show and shelter from the afternoon heat. For a proper KL meal, Jalan Alor in Bukit Bintang serves grilled satay, char kway teow and chicken wings late into the night. Many visitors spend the day before or after at the Petronas Twin Towers and KLCC Park, or take a morning trip to Batu Caves.

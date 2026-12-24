@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: san-francisco-san-francisco-chinese-new-year-parade
-srcHash: 'cd1c0029b25c'
+srcHash: '5f3041dd44d0'
 title: 旧金山春节大游行：日期、门票与场地（旧金山）
 description: 旧金山春节大游行的举办日期为2027年2月20日。
 quickAnswer: 旧金山春节大游行的举办日期为2027年2月20日。这是一场迎接羊年的夜间游行，队伍从市中心出发，途经联合广场（Union Square），最后进入唐人街。在路边观看无需付费；如想坐看台，需购买门票，门票由主办方官网发售。
@@ -41,7 +41,7 @@ faq:
 按照惯例，游行从市场街（Market Street）附近出发，向北穿过联合广场一带，再转入鸡尼街（Kearny Street），朝唐人街方向行进。游行当晚市中心多处封路，开车行进缓慢，因此大多数观众都选择公共交通。
 
 - **湾区捷运（BART）和Muni地铁**：从蒙哥马利街站（Montgomery Street）或鲍威尔街站（Powell Street）出站，步行几个街区即可到达联合广场路段。
-- **Muni T线**：联合广场/市场街站（Union Square/Market Street）和唐人街–白兰站（Chinatown–Rose Pak）位于市德顿街（Stockton Street）沿线，与鸡尼街只隔一个街区。
+- **Muni T线**：联合广场/市场街站（Union Square/Market Street）和唐人街–白兰站（Chinatown–Rose Pak）位于市德顿街（Stockton Street）沿线，与鸡尼街相隔两个街区。
 - **缆车**：鲍威尔线途经联合广场附近，但游行当晚很快就会坐满。
 
 官方路线图和看台购票链接均由主办方发布在游行官网上。

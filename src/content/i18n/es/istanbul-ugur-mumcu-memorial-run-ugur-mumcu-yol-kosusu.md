@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-ugur-mumcu-memorial-run-ugur-mumcu-yol-kosusu
-srcHash: '0929b10229d8'
+srcHash: '79e8e0a37718'
 title: 'Carrera en Memoria de Uğur Mumcu (Uğur Mumcu Yol Koşusu): fechas, inscripción y sede (Estambul)'
 description: La 16.ª Carrera en Memoria de Uğur Mumcu (Uğur Mumcu Yol Koşusu), en el distrito estambulí de Kartal, tiene fecha el 24 de enero de 2027. La salida y la meta están en Kartal Sahil Meydanı, a orillas del Mármara, en la parte asiática.
 quickAnswer: La 16.ª Carrera en Memoria de Uğur Mumcu (Uğur Mumcu Yol Koşusu), en el distrito estambulí de Kartal, tiene fecha el 24 de enero de 2027. La salida y la meta están en Kartal Sahil Meydanı, a orillas del Mármara, en la parte asiática de la ciudad. La organizan el Ayuntamiento de Kartal y Team Kronos, mientras que la inscripción, el cronometraje y los resultados corren a cargo de PassTiming en passtiming.org.
@@ -38,7 +38,7 @@ Al ser una explanada llana, abierta y pegada al mar, la plaza condiciona mucho c
 
 La mayoría de los participantes prefiere el tren al coche. La línea de cercanías Marmaray tiene una estación en Kartal muy cerca de la costa y comunica el distrito sin transbordos con Ayrılık Çeşmesi y Üsküdar, así como, por debajo del Bósforo, con Sirkeci y Yenikapı, ya en la parte europea.
 
-El metro M4 (Kadıköy–Tavşantepe) también para en Kartal, aunque su estación queda en el interior, junto a la autovía D-100. Desde allí hasta la costa hay un paseo más largo o un breve trayecto en autobús. En ambas líneas se paga con la Istanbulkart, la tarjeta recargable de transporte de la ciudad, que se vende en las máquinas de las estaciones.
+El metro M4 (Kadıköy–Aeropuerto Sabiha Gökçen) también para en Kartal, aunque su estación queda en el interior, junto a la autovía D-100. Desde allí hasta la costa hay un paseo más largo o un breve trayecto en autobús. En ambas líneas se paga con la Istanbulkart, la tarjeta recargable de transporte de la ciudad, que se vende en las máquinas de las estaciones.
 
 Quienes se alojan en Kadıköy suelen llegar a Kartal en el M4 o en el Marmaray. Desde Sultanahmet o Taksim, lo habitual es tomar el Marmaray en Sirkeci o en Yenikapı.
 

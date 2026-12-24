@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-la-oreja-de-van-gogh-concert-madrid
-srcHash: '271380878043'
+srcHash: '479bfa459374'
 title: 'Concierto de La Oreja de Van Gogh en Madrid: fechas, entradas y recinto'
 description: El concierto de La Oreja de Van Gogh en Madrid es el 30 de diciembre de 2026 en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el distrito de Salamanca. Será la sexta vez que el grupo actúa en este recinto.
 quickAnswer: El concierto de La Oreja de Van Gogh en Madrid es el 30 de diciembre de 2026 en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el distrito de Salamanca. Es la sexta actuación del grupo en este recinto y forma parte del «Tantas cosas que contar Tour 2026». Las entradas y la información del evento se publican en movistararena.es. Justo al lado del pabellón está la estación de metro de Goya (líneas 2 y 4).
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas para el concierto de Madrid?
     a: En la web del Movistar Arena, movistararena.es, hay una página de noticias dedicada a este concierto, con los enlaces de venta y el horario de apertura de puertas. Los precios figuran en el punto de venta.
   - q: ¿Cuál es la estación de metro más cercana al Movistar Arena?
-    a: La de Goya (líneas 2 y 4), a pocos minutos a pie. Justo al sur queda también O'Donnell (línea 6). Al terminar el concierto, muchos asistentes caminan hasta Príncipe de Vergara o Manuel Becerra para no encontrarse con las aglomeraciones de Goya.
+    a: La de Goya (líneas 2 y 4), a pocos minutos a pie. También queda cerca O'Donnell (línea 6). Al terminar el concierto, muchos asistentes caminan hasta Príncipe de Vergara o Manuel Becerra para no encontrarse con las aglomeraciones de Goya.
   - q: ¿Qué es mejor, la pista o la grada?
     a: La pista es la zona de público de pie situada frente al escenario, y quienes quieren ver al grupo de cerca suelen llegar mucho antes de la apertura de puertas. La grada ofrece asientos numerados en distintas alturas, desde donde se ve el escenario completo y resulta más fácil salir.
   - q: ¿Qué otros planes hay en Madrid el 30 de diciembre?
@@ -37,7 +37,7 @@ La entrada principal queda a pocas calles de los comercios de la calle de Goya, 
 
 ## Cómo llegar a Goya y cómo volver
 
-La mayoría del público llega en metro. La estación de **Goya** (líneas 2 y 4) tiene salidas a la calle de Goya y a la calle de Alcalá, a pocos minutos a pie del pabellón. La otra opción cercana es **O'Donnell** (línea 6), justo al sur del edificio, muy práctica para quien llega desde la línea circular.
+La mayoría del público llega en metro. La estación de **Goya** (líneas 2 y 4) tiene salidas a la calle de Goya y a la calle de Alcalá, a pocos minutos a pie del pabellón. La otra opción cercana es **O'Donnell** (línea 6), muy práctica para quien llega desde la línea circular.
 
 Las noches de concierto, los andenes de Goya se llenan en cuanto termina la actuación. Para evitar las aglomeraciones, muchos asistentes caminan una parada hasta **Príncipe de Vergara** (líneas 2 y 9) o **Manuel Becerra** (líneas 2 y 6). El metro de Madrid suele funcionar hasta la 1:30 de la madrugada aproximadamente, lo que cubre la mayoría de los conciertos del pabellón.
 
@@ -79,4 +79,4 @@ El entorno del pabellón es un barrio residencial acomodado de Madrid, con altos
 
 Al sur, a poca distancia a pie, está el **parque del Retiro**. En invierno cierra a las 22:00, así que es mejor ver el estanque y las exposiciones gratuitas del Palacio de Velázquez antes del concierto. El Palacio de Cristal está cerrado por restauración. El horario del parque varía a lo largo del año, y la web del Ayuntamiento publica el vigente.
 
-Al nordeste del pabellón se puede llegar caminando a la plaza de toros de **Las Ventas** y al pequeño **parque de la Fuente del Berro**. Después del concierto, los bares de la calle de Alcalá y de la zona de Manuel Becerra cierran tarde, como corresponde a una ciudad en la que la medianoche se considera temprano.
+Desde el pabellón se puede llegar caminando a la plaza de toros de **Las Ventas**, al nordeste, y al pequeño **parque de la Fuente del Berro**, al este. Después del concierto, los bares de la calle de Alcalá y de la zona de Manuel Becerra cierran tarde, como corresponde a una ciudad en la que la medianoche se considera temprano.

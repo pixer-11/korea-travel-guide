@@ -34,11 +34,12 @@ faq:
   - q: What is the weather like for a late-February race in Seoul?
     a: Usually cold. Early mornings are often around freezing, and the open stream bank makes the wind feel worse. Local runners typically wear warm layers they can throw away or leave at the bag drop (물품보관소) before the start.
   - q: Where can I eat after the race?
-    a: Garak Market station is one stop south of Suseo on Line 3. The Garak Agricultural and Fisheries Market there has restaurants serving seafood and hot stews. Gangnam is a few stops north on the same line.
+    a: Garak Market station is one stop from Suseo on Line 3 toward Ogeum. The Garak Agricultural and Fisheries Market there has restaurants serving seafood and hot stews. For Gangnam Station, change at Yangjae to the Shinbundang Line.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://nobulrun.com/?csno=BQ1899&link=csno
+updatedDate: '2026-12-24'
 ---
 
 ## Sunday, February 28, 2027, by the Tancheon
@@ -70,8 +71,8 @@ The timing also shapes the weather. Seoul's late-February mornings are usually c
 
 Suseo is one of the easier start areas in Seoul to reach by rail. Two subway lines meet here:
 
-- **Line 3 (orange)**: runs north through Gangnam toward central Seoul and Jongno
-- **Suin–Bundang Line (yellow)**: links south to Bundang and Seongnam, and east toward Seolleung and Wangsimni
+- **Line 3 (orange)**: runs through Gangnam toward central Seoul and Jongno
+- **Suin–Bundang Line (yellow)**: runs toward Seolleung and Wangsimni in one direction and Seongnam and Bundang in the other
 
 Suseo is also the Seoul terminal for SRT high-speed trains. Runners coming in from Busan, Daegu or Gwangju can step off a train and walk to the start area.
 
@@ -103,7 +104,7 @@ Spectators don't need anything. The riverbank is open ground, and supporters lin
 
 ## After the finish around Suseo
 
-Most finishers head straight for warm food. Garak Market station is one stop south on Line 3. The Garak Agricultural and Fisheries Market there is one of Seoul's largest wholesale food markets, with restaurants serving fresh seafood and hot stews.
+Most finishers head straight for warm food. Garak Market station is one stop from Suseo on Line 3 toward Ogeum. The Garak Agricultural and Fisheries Market there is one of Seoul's largest wholesale food markets, with restaurants serving fresh seafood and hot stews.
 
 Runners staying on the Line 3 corridor can be back in Gangnam within minutes. Line 3 continues to central Seoul without a change. Anyone catching an SRT train home can walk straight back to Suseo still wearing a medal.
 

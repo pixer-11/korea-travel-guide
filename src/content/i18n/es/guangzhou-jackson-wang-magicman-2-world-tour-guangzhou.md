@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-jackson-wang-magicman-2-world-tour-guangzhou
-srcHash: '04e8b5531452'
+srcHash: '76d607da5b36'
 title: 'Jackson Wang MAGICMAN 2 World Tour - Guangzhou: fechas, entradas y recinto (Guangzhou)'
 description: La etapa de Guangzhou del Jackson Wang MAGICMAN 2 World Tour consta de dos fechas, el 26 y el 27 de diciembre de 2026, ambas en el Pabellón 1 del Gimnasio de Guangzhou, en el distrito de Baiyun.
 quickAnswer: La etapa de Guangzhou del Jackson Wang MAGICMAN 2 World Tour consta de dos fechas, el 26 y el 27 de diciembre de 2026, ambas en el Pabellón 1 del Gimnasio de Guangzhou (Guangzhou Gymnasium Hall 1), en el distrito de Baiyun. El recinto se alza en la avenida Baiyun Sur, al pie del monte Baiyun, y lo habitual es llegar en la línea 2 del metro. En la China continental, las entradas para conciertos suelen venderse con registro nominativo, de modo que los aficionados extranjeros acceden con su pasaporte.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas y el recinto del concierto MAGICMAN 2 de Jackson Wang en Guangzhou?
     a: Hay dos funciones, el 26 y el 27 de diciembre de 2026. Ambas tienen lugar en el Pabellón 1 del Gimnasio de Guangzhou, situado en la avenida Baiyun Sur, en el distrito de Baiyun.
   - q: ¿Cómo se llega en metro al Gimnasio de Guangzhou?
-    a: Hay que tomar la línea 2 del metro de Guangzhou hasta la estación Baiyun Park y, desde allí, caminar unos quince minutos hasta el gimnasio. Como la línea 2 también para en la estación de ferrocarril de Guangzhou y en Gongyuanqian, desde la mayor parte del centro se llega sin necesidad de hacer transbordo.
+    a: Tome la línea 12 del metro de Guangzhou hasta Guangzhou Gymnasium o vaya a pie desde la estación Baiyun Park de la línea 2. Como la línea 2 también para en la estación de ferrocarril de Guangzhou y en Gongyuanqian, desde la mayor parte del centro se llega sin necesidad de hacer transbordo.
   - q: ¿Pueden asistir los extranjeros con una entrada nominativa?
     a: Sí. En la China continental los conciertos suelen funcionar con entradas nominativas, y los aficionados internacionales se registran con su pasaporte. En la puerta se muestra ese mismo pasaporte y el personal comprueba que coincide con la entrada.
   - q: ¿Dónde se venden las entradas?
@@ -34,7 +34,7 @@ Desde que emprendió su carrera en solitario ha trabajado sobre todo a través d
 
 El gimnasio se encuentra en la avenida Baiyun Sur (Baiyun Avenue South), en el distrito de Baiyun, al norte del antiguo centro urbano. Las noches de concierto, la amplia explanada situada frente a los pabellones se llena horas antes de que empiece la música. Los aficionados intercambian objetos hechos a mano, posan con pancartas y se fotografían con los tejados curvos de fondo.
 
-- **Metro:** La línea 2 discurre bajo la avenida Baiyun, y la parada más cercana al gimnasio es la estación Baiyun Park. Desde allí hay unos quince minutos a pie.
+- **Metro:** Tome la línea 12 hasta Guangzhou Gymnasium o vaya a pie desde la estación Baiyun Park de la línea 2.
 - **Desde el centro:** Como la línea 2 también para en la estación de ferrocarril de Guangzhou y en Gongyuanqian, se puede subir directamente desde Yuexiu sin hacer transbordo.
 - **Taxi y vehículos con conductor:** DiDi funciona en toda la ciudad. Al terminar el concierto, sin embargo, los carriles de recogida de la avenida Baiyun se colapsan, y muchos aficionados recorren a pie unas cuantas manzanas antes de pedir un coche.
 

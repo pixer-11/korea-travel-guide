@@ -28,20 +28,21 @@ gallery: []
 tags:
   - tashkent
   - event
-quickAnswer: The Rayhonshow dates in Tashkent are January 18, 19 and 20, 2027, and the venue for all three nights is the Peoples' Friendship Palace. Tickets for "Rayhon Show 2027" are sold through iticket.uz. The closest metro stop is Bunyodkor on the Chilonzor Line, a short walk from the hall.
+quickAnswer: The Rayhonshow dates in Tashkent are January 18, 19 and 20, 2027, and the venue for all three nights is the Peoples' Friendship Palace. Tickets for "Rayhon Show 2027" are sold through iticket.uz. The closest metro stop is Xalqlar Do'stligi on the Chilonzor Line, a short walk from the hall.
 faq:
   - q: What are the dates of Rayhonshow 2027 in Tashkent?
     a: The dates are January 18, 19 and 20, 2027. All three nights are at the Peoples' Friendship Palace.
   - q: Where are Rayhonshow tickets sold?
     a: Tickets are sold on iticket.uz, Uzbekistan's main online box office. The site has an English version, and each night's listing shows the seat map and prices.
   - q: How do I get to the Peoples' Friendship Palace by metro?
-    a: Take the Chilonzor Line (red line) to Bunyodkor station, which is a few minutes' walk from the hall on Bunyodkor Avenue. Yandex Go taxis are the usual alternative.
+    a: Take the Chilonzor Line (red line) to Xalqlar Do'stligi station, a short walk from the hall on Bunyodkor Avenue. Yandex Go taxis are the usual alternative.
   - q: What should I wear in January?
     a: Tashkent evenings in January are often around freezing, so most people wear a warm coat and leave it at the cloakroom. Concertgoers usually dress smartly rather than casually.
   - q: What is near the venue?
-    a: Alisher Navoi National Park and the Oliy Majlis parliament building are right beside the palace. From Bunyodkor station, the Chilonzor Line runs to Amir Temur Square in the city centre.
+    a: Alisher Navoi National Park and the Oliy Majlis parliament building are right beside the palace. From Xalqlar Do'stligi station, the Chilonzor Line runs straight to Amir Temur Xiyoboni at Amir Temur Square in the city centre.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three January nights, one singer
@@ -63,7 +64,7 @@ Ticket sales go through one platform. Tickets and the event listing are on **iti
 
 The palace is a Soviet modernist concert hall that opened in 1981. Locally it is called *Xalqlar Do'stligi saroyi*. It sits on Bunyodkor Avenue, a broad boulevard west of the centre, with a wide plaza out front.
 
-- **Metro:** Bunyodkor station on the Chilonzor Line (the red line) is the nearest stop, a few minutes' walk away. Tashkent metro stations are known for their decorated halls, and this line runs straight to Amir Temur Square in the centre.
+- **Metro:** Xalqlar Do'stligi station on the Chilonzor Line (the red line) is the nearest stop, a short walk away. Tashkent metro stations are known for their decorated halls, and this line runs straight to Amir Temur Square in the centre.
 - **Taxi:** Yandex Go is the standard ride app in Tashkent. Drivers know the building by its Uzbek or Russian name (*Dvorets Druzhby Narodov*).
 - **Next door:** Alisher Navoi National Park lies beside the palace and holds the Oliy Majlis parliament building. Milliy Bog metro station sits on its far side.
 

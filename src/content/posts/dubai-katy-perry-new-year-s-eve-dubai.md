@@ -51,6 +51,7 @@ eventOrganizer:
   url: https://www.atlantis.com/dubai/atlantis-the-palm/whats-on/celebrations/new-years
 eventOffers:
   url: https://dubai.platinumlist.net/event-tickets/108316/new-years-eve-under-the-stars-gala-dinner-featuring-katy-perry-in-dubai
+updatedDate: '2026-12-24'
 ---
 
 ## A pink arch at the end of the Palm
@@ -61,9 +62,9 @@ The resort faces open water toward the Arabian Gulf. That is why the Palm is one
 
 ## Getting onto Palm Jumeirah on 31 December
 
-There is one road onto the Palm and every guest uses it. On New Year's Eve the trunk and the tunnel under the crescent fill up hours before midnight. Most attendees use one of these:
+Allow extra time if you come by road on New Year's Eve, or take the Palm Monorail to Atlantis Aquaventure. Most attendees use one of these:
 
-- **Palm Monorail:** runs from Gateway station to Atlantis Aquaventure station at the resort. It needs its own ticket because the Nol card does not cover it.
+- **Palm Monorail:** runs from Gateway station to Atlantis Aquaventure station at the resort. You can pay for the ride with a nol card.
 - **Metro and tram:** take the Red Line to DMCC or Sobha Realty, change to the Dubai Tram and get off at Palm Jumeirah, which links to Gateway.
 - **Taxi or ride-hail:** RTA taxis, Careem and Uber all run to the resort's forecourt. Getting back after midnight is the slow part.
 
@@ -84,6 +85,6 @@ The UAE has its own rules, and they matter more on a big night. Alcohol is serve
 - **Paying:** cards and Apple Pay work almost everywhere at the resort. Tips of around 10% are common, though restaurants often add a service charge already.
 - **Dress:** evening wear is normal inside the resort. In the metro, malls and taxis, people usually cover their shoulders and knees.
 - **Photos:** filming the stage is common. Filming other guests up close without asking breaks UAE privacy law.
-- **Leaving:** at midnight everyone heads for the trunk road at the same moment. Guests going to the monorail usually walk straight there after the fireworks, before the forecourt taxi queue forms.
+- **Leaving:** the last regular monorail leaves Atlantis at 10 PM, so arrange a ride back after the midnight fireworks.
 
 Attendees usually carry their passport or Emirates ID, since licensed venues check age at the door.

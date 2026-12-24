@@ -46,6 +46,7 @@ faq:
     a: Late January in Berlin is usually cold and grey, with temperatures close to freezing and short daylight hours. Guests usually wear a heavy coat between venues.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Four days in late January
@@ -59,7 +60,7 @@ Fashion Council Germany organises the week. It brings international buyers, pres
 The programme uses Station Berlin and other venues. Station Berlin is a former railway goods complex on Luckenwalder Straße in Kreuzberg. Its long brick halls and open interiors suit large sets and seated catwalks.
 
 - **U-Bahn:** Gleisdreieck station (U1, U2) is a short walk away.
-- **Next door:** Park am Gleisdreieck runs along the site, and the Deutsches Technikmuseum is a few minutes north.
+- **Next door:** Park am Gleisdreieck runs along the site, and the Deutsches Technikmuseum is nearby on Trebbiner Straße.
 - **Other venues:** the rest are spread around the city, so the schedule decides where you spend each day.
 
 Station Berlin is the fixed point. Off-site shows often go to galleries, former industrial buildings and club spaces, which is typical of Berlin. Travel time between them on the U-Bahn and S-Bahn can easily take 20–30 minutes, and regular guests usually build that into their day.

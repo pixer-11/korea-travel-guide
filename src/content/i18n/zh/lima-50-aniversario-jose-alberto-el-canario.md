@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lima-50-aniversario-jose-alberto-el-canario
-srcHash: '555148f2d050'
+srcHash: '0c027862adae'
 title: 何塞·阿尔贝托“金丝雀”从艺50周年演唱会：日期、门票与场地（利马）
 description: 何塞·阿尔贝托“金丝雀”从艺50周年萨尔萨演唱会在利马只演一晚，演出时间为2027年1月16日（星期六），地点为利马老城区（Cercado de Lima）的博览会公园广场（Explanada del Parque de la Exposición）。
 quickAnswer: 何塞·阿尔贝托“金丝雀”从艺50周年萨尔萨演唱会在利马只演一晚，演出时间为2027年1月16日（星期六），地点为利马老城区（Cercado de Lima）的博览会公园广场（Explanada del Parque de la Exposición）。门票和演出日程均在Teleticket（compra.teleticket.com.pe）上公布。大多数观众会用打车软件叫车前往，也有不少人乘坐利马快速公交（Metropolitano），在紧邻公园的国家体育场站（Estadio Nacional）下车。
@@ -79,7 +79,7 @@ faq:
 
 利马的大型户外演唱会通常在傍晚开场，下午正好可以在周边逛逛。同在公园内的利马艺术博物馆（MALI）是秘鲁藏品门类最广的博物馆之一，涵盖前哥伦布时期的纺织品和陶器、殖民时期绘画以及现代艺术。
 
-从公园沿哥伦布大道（Paseo Colón）往北，可以走到圣马丁广场（Plaza San Martín）。再坐一小段出租车，便是被列入联合国教科文组织世界遗产的历史中心，那里有武器广场（Plaza de Armas）、大教堂，以及带有地下墓穴的圣弗朗西斯科修道院。
+从公园出发，可以经联合街（Jirón de la Unión）前往圣马丁广场（Plaza San Martín）。再坐一小段出租车，便是被列入联合国教科文组织世界遗产的历史中心，那里有武器广场（Plaza de Armas）、大教堂，以及带有地下墓穴的圣弗朗西斯科修道院。
 
 演出前的晚饭，不妨去老城区的“chifa”，也就是秘鲁中餐馆，这是利马人的经典之选。最有名的几家集中在唐人街（Barrio Chino）的乌卡亚利街（Jirón Ucayali）和帕鲁罗街（Jirón Paruro）一带。
 

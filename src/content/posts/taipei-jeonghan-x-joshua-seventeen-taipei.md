@@ -28,12 +28,12 @@ gallery: []
 tags:
   - taipei
   - event
-quickAnswer: 'JEONGHAN X JOSHUA (SEVENTEEN) Taipei dates are January 8, 9 and 10, 2027, at Taipei Arena, and tickets were in heavy demand: the January 8 show was added after the January 9–10 tickets sold out immediately. The tour name is ''JOURNEY INTO [DREAMING] - TAIPEI'', and the arena sits directly above Taipei Arena MRT Station on the green Songshan–Xindian Line.'
+quickAnswer: 'JEONGHAN X JOSHUA (SEVENTEEN) Taipei dates are January 8, 9 and 10, 2027, at Taipei Arena, and tickets were in heavy demand: the January 8 show was added after the January 9–10 tickets sold out immediately. The tour name is ''JOURNEY INTO [DREAMING] - TAIPEI'', and the arena is beside Exit 2 of Taipei Arena MRT Station on the green Songshan–Xindian Line.'
 faq:
   - q: What are the JEONGHAN X JOSHUA Taipei dates?
     a: The dates are January 8, 9 and 10, 2027, all at Taipei Arena. January 8 was added after the January 9–10 tickets sold out immediately.
   - q: How do I get to Taipei Arena by MRT?
-    a: Take the green Songshan–Xindian Line to Taipei Arena Station (G16). Exit 2 comes up beside the arena. Nanjing Fuxing Station, on the Brown and Green lines, is about a 10-minute walk away.
+    a: Take the green Songshan–Xindian Line to Taipei Arena Station (G17). Exit 2 comes up beside the arena. Nanjing Fuxing Station, on the Brown and Green lines, is about a 10-minute walk away.
   - q: What should I bring to the concert?
     a: Most fans bring the official SEVENTEEN lightstick, an EasyCard for the MRT, and a printed or digital ticket. The organiser sets the bag and camera rules for the show.
   - q: Where do fans usually stay for Taipei Arena shows?
@@ -45,6 +45,7 @@ draft: false
 eventOrganizer:
   name: iMe
   url: https://ime.co/blog/tour/jeonghan-x-joshua-journey-into-dreaming-taipei/
+updatedDate: '2026-12-24'
 ---
 
 ## Three nights on Nanjing East Road
@@ -60,7 +61,7 @@ Taipei Arena is a big boxy hall at No. 2, Section 4, Nanjing East Road, in Songs
 It has been Taipei's main room for touring K-pop since the mid-2000s. The plaza out front is where the pre-show scene happens. Fans there trade photocards and hand out free fan-made gifts, and the official merchandise queue usually forms there too.
 
 Getting there is simple:
-- **MRT:** Taipei Arena Station (G16, green Songshan–Xindian Line). Exit 2 comes up beside the arena.
+- **MRT:** Taipei Arena Station (G17, green Songshan–Xindian Line). Exit 2 comes up beside the arena.
 - **Alternative station:** Nanjing Fuxing (Brown and Green lines) is about a 10-minute walk west along Nanjing East Road.
 - **From the airport:** Songshan Airport is a short taxi or MRT ride north. Fans flying in from Seoul, Tokyo or Shanghai often land there.
 

@@ -36,10 +36,11 @@ faq:
   - q: How long is a session and what is it like?
     a: Tickets cover one session, and each session has several matches back to back. Most people treat it as a full afternoon or evening out. On the floor you sit at shared tables, and fancy dress, home-made signs and sing-alongs to "Chase the Sun" are all part of the experience.
   - q: What is there to do nearby?
-    a: The south terrace of Alexandra Palace has a wide view over London. Alexandra Park and its boating lake are just below. Muswell Hill Broadway, a short walk or bus ride west, has pubs and restaurants where many fans eat before a session.
+    a: The south terrace of Alexandra Palace has a wide view over London. Alexandra Park surrounds the palace, with the boating lake to the northwest. Muswell Hill Broadway, a short walk or bus ride west, has pubs and restaurants where many fans eat before a session.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## A bigger room on the same hill
@@ -106,6 +107,6 @@ The crowd changes as the tournament goes on. Early sessions feel like a big part
 
 Arriving before the doors open is a good excuse to look around the hill. The south terrace in front of the palace has one of the widest free views over London. The towers of the City and Canary Wharf line the horizon.
 
-Alexandra Park spreads down the slope below, with a boating lake on the east side. Muswell Hill's Broadway, a short walk or bus ride west, has pubs and restaurants in Edwardian parades. Many fans eat there before a session. Wood Green, at the bottom of the hill, has more chain restaurants and the Tube.
+Alexandra Park spreads down the slope below, with the boating lake northwest of the palace. Muswell Hill's Broadway, a short walk or bus ride west, has pubs and restaurants in Edwardian parades. Many fans eat there before a session. Wood Green, at the bottom of the hill, has more chain restaurants and the Tube.
 
 Visitors from outside London usually stay in central London and travel up by train or Tube. That trip is easy from King's Cross and the Piccadilly line corridor.

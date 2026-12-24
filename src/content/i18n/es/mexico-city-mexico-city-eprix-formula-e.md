@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-mexico-city-eprix-formula-e
-srcHash: '23f3a35f125c'
+srcHash: 'a400e54b0600'
 title: 'ePrix de la Ciudad de México (Fórmula E): fechas, entradas y sede'
 description: El Autódromo Hermanos Rodríguez de la Ciudad de México acoge el 16 de enero de 2027 el ePrix de la Fórmula E, tercera fecha de la temporada 2026-27.
 quickAnswer: El ePrix de la Ciudad de México de Fórmula E corresponde al 16 de enero de 2027. La sede es el Autódromo Hermanos Rodríguez y la carrera es la tercera fecha de la temporada 2026-27. El calendario de la temporada y los enlaces para comprar entradas figuran en fiaformulae.com, el sitio oficial de la Fórmula E. La mayoría de los aficionados llega al circuito en la Línea 9 del Metro, bajándose en la estación Ciudad Deportiva o en la estación Velódromo.
@@ -40,7 +40,7 @@ El circuito se ubica en Iztacalco, en el oriente de la ciudad, a poca distancia 
 - **Aplicaciones de transporte:** tanto Uber como DiDi dan servicio en toda la ciudad; los puntos de descenso se concentran en las avenidas que rodean el complejo.
 - **A pie desde los accesos:** el complejo es muy extenso y llegar caminando hasta la tribuna puede llevar un buen rato.
 
-La Línea 9 recorre la ciudad de oriente a poniente. Quienes salen de la Roma o la Condesa suelen transbordar en Chilpancingo o en Centro Médico y continuar después hacia el oriente.
+La Línea 9 recorre la ciudad de oriente a poniente. Si sale de la Roma o la Condesa, tome la Línea 9 en Chilpancingo o transborde de la Línea 3 a la 9 en Centro Médico y siga en dirección a Pantitlán.
 
 ## Altitud, sol y una tarde de enero
 

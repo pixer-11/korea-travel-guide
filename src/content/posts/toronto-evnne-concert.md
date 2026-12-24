@@ -43,7 +43,7 @@ faq:
     a: It's a looser format than a full tour show. K-pop groups usually mix their songs with talk segments, games and moments built around the crowd.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVenue: The Opera House
 eventVerifiedOn: '2026-12-01'
 ---
@@ -62,7 +62,7 @@ It holds under a thousand people, so even the back wall is close to the stage. A
 
 ## Getting to 735 Queen Street East
 
-The venue sits between Leslieville and Riverside, just east of the Don River. Most people come by TTC:
+The venue sits in Riverside, just east of the Don River. Most people come by TTC:
 
 - **501 Queen streetcar:** runs along Queen Street and stops a short walk from the entrance.
 - **Line 2 (Bloor–Danforth) to Broadview Station:** then the 504 King streetcar south on Broadview to Queen Street, and a short walk east.

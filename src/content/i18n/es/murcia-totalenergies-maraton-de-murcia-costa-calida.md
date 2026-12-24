@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: murcia-totalenergies-maraton-de-murcia-costa-calida
-srcHash: '64f4c573c113'
+srcHash: '2b5f9266c4cd'
 title: 'TotalEnergies Maratón de Murcia Costa Cálida: fechas, inscripciones y lugar de salida (Murcia)'
 description: La 14.ª edición del TotalEnergies Maratón de Murcia Costa Cálida es el domingo 7 de febrero de 2027, en el centro de Murcia. Tanto el maratón como la media maratón salen del paseo del Teniente Flomesta, junto al río Segura.
 quickAnswer: La 14.ª edición del TotalEnergies Maratón de Murcia Costa Cálida es el domingo 7 de febrero de 2027, en el centro de Murcia. El maratón y la media maratón comparten salida en el paseo del Teniente Flomesta, a orillas del Segura. En esta prueba, la inscripción hace las veces de entrada, y es la organización quien la gestiona a través de la web oficial de la carrera. El público no necesita ninguna entrada para animar desde las aceras.
@@ -42,7 +42,7 @@ Al estar la salida en el casco antiguo, la mayoría de los corredores llega a pi
 Para quienes vienen de más lejos, estas son las opciones:
 
 - **En tren:** la estación de Murcia del Carmen se encuentra en el barrio del Carmen, al sur del río. Desde allí se camina hacia el norte por el barrio, se cruza el Puente Viejo y la salida aparece en la otra orilla.
-- **En avión:** el más cercano es el Aeropuerto Internacional de la Región de Murcia, en Corvera. La otra alternativa habitual es el aeropuerto de Alicante-Elche, conectado con Murcia por autobús y tren.
+- **En avión:** el más cercano es el Aeropuerto Internacional de la Región de Murcia, en Corvera. La otra alternativa habitual es el aeropuerto de Alicante-Elche, desde donde sale un autobús directo a Murcia.
 - **En coche:** como las calles del centro se cortan durante la carrera, los conductores suelen dejar el vehículo en un aparcamiento fuera del recorrido y hacer a pie el último tramo.
 
 ## Ver la carrera sin dorsal

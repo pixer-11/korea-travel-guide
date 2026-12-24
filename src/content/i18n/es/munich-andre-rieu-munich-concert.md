@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-andre-rieu-munich-concert
-srcHash: '27cb9c8cb1b4'
+srcHash: '4c1e6953e142'
 title: 'Concierto de André Rieu en Múnich: fecha, entradas y recinto'
 description: El concierto de André Rieu en Múnich tiene fecha el viernes 15 de enero de 2027 en el Olympiahalle München, situado en el Olympiapark, al norte del centro de la ciudad.
 quickAnswer: El concierto de André Rieu en Múnich tiene fecha el viernes 15 de enero de 2027 en el Olympiahalle München, situado en el Olympiapark, al norte del centro de la ciudad. En press.andrerieu.com, el organizador publica las fechas de la gira y los enlaces de venta de entradas. Desde la estación de metro (U-Bahn) Olympiazentrum, en la línea U3, hasta el pabellón hay un breve paseo.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto dura un concierto de André Rieu?
     a: Sus conciertos suelen superar con holgura las dos horas, con un descanso y una larga tanda de bises. El orden exacto del programa de Múnich no se da a conocer de antemano.
   - q: ¿Qué más hay cerca del Olympiahalle?
-    a: Al otro lado de la Lerchenauer Straße están BMW Welt y el Museo BMW, y desde la colina Olympiaberg, dentro del parque, se contempla la ciudad. La torre Olympiaturm, junto al pabellón, está cerrada por renovación. A pocas paradas al sur por la U3 se encuentran los restaurantes de Schwabing.
+    a: BMW Welt está en el lado del parque de la Lerchenauer Straße y el Museo BMW queda enfrente, y desde la colina Olympiaberg se contempla la ciudad. La torre Olympiaturm, junto al pabellón, está cerrada por renovación. A pocas paradas al sur por la U3 se encuentran los restaurantes de Schwabing.
 ---
 
 ## Una noche de valses en un pabellón olímpico
@@ -48,7 +48,7 @@ En una noche de enero, el paseo hasta la entrada ya es parte de la experiencia. 
 
 Lo más sencillo es ir en metro (U-Bahn). La línea U3 une directamente Marienplatz y Odeonsplatz, en el centro, con la estación **Olympiazentrum**. Desde allí, unos caminos señalizados cruzan una pasarela peatonal y se adentran en el parque; hasta el pabellón hay unos diez minutos a pie.
 
-En las noches de concierto, los andenes de la U3 se llenan enseguida en cuanto termina el último bis. Para esquivar las aglomeraciones de Olympiazentrum, muchos asistentes caminan unos minutos más hasta **Petuelring**, otra estación de la U3.
+En las noches de concierto, los andenes de la U3 se llenan enseguida en cuanto termina el último bis. Para esquivar las aglomeraciones de Olympiazentrum, puede caminar hasta **Petuelring**, otra estación de la U3, aunque el trayecto a pie es más largo.
 
 También se puede ir en coche, ya que el Olympiapark dispone de aparcamientos propios. Sin embargo, la salida suele ser lenta cuando se vacía un pabellón lleno, y por eso la mayoría de los muniqueses prefiere el transporte público. Algunas entradas para eventos en Múnich sirven a la vez como billete en la red de transporte MVV; si es así, lo indica la propia entrada.
 
@@ -79,7 +79,7 @@ El parque merece algo más que el paseo hasta las puertas. Desde el **Olympiaber
 
 El **Olympiaturm**, la torre de televisión contigua al pabellón, está cerrado por renovación desde el 1 de junio de 2024. La gestora del parque prevé que reabra a partir de octubre de 2027.
 
-Al otro lado de la Lerchenauer Straße se encuentran **BMW Welt**, la sala de exposición de la marca, de vidrio y acero, y el **Museo BMW**, con su forma de cuenco, junto a la torre de cuatro cilindros que alberga la sede de la empresa. Ambos son una parada natural por la tarde, antes del concierto.
+En la Lerchenauer Straße, del lado del parque, se encuentra **BMW Welt**, la sala de exposición de vidrio y acero de la marca, y enfrente está el **Museo BMW**, con su forma de cuenco, junto a la torre de cuatro cilindros que alberga la sede de la empresa. Ambos son una parada natural por la tarde, antes del concierto.
 
 Para cenar, muchos asistentes vuelven en la U3 a **Schwabing** o a Maxvorstadt, donde las calles que rodean Münchner Freiheit y Universität están llenas de cervecerías tradicionales y pequeños restaurantes. Otros se quedan en el parque, ya que en los puestos del propio pabellón se puede tomar algo rápido, como un pretzel y una cerveza.
 

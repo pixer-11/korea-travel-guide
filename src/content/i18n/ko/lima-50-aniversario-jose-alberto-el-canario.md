@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: lima-50-aniversario-jose-alberto-el-canario
-srcHash: '555148f2d050'
+srcHash: '0c027862adae'
 title: '호세 알베르토 ''엘 카나리오'' 50주년 공연: 일정, 티켓, 장소 (리마)'
 description: 호세 알베르토 '엘 카나리오' 50주년 공연(50 Aniversario José Alberto 'El Canario')은 리마에서 하룻밤 펼치는 살사 콘서트입니다. 일정은 2027년 1월 16일 토요일이며, 장소는 세르카도 데 리마(Cercado de Lima)의 박람회 공원 광장(Explanada del Parque de la Exposición)입니다.
 quickAnswer: 호세 알베르토 '엘 카나리오' 50주년 공연(50 Aniversario José Alberto 'El Canario')은 리마에서 하룻밤 펼치는 살사 콘서트입니다. 일정은 2027년 1월 16일 토요일이며, 장소는 세르카도 데 리마(Cercado de Lima)의 박람회 공원 광장(Explanada del Parque de la Exposición)입니다. 티켓과 공연 일정은 텔레티켓(Teleticket, compra.teleticket.com.pe)에 게시되어 있습니다. 관객 대부분은 앱 택시를 타거나 메트로폴리타노(Metropolitano) 버스를 이용해 공원까지 갑니다. 버스를 타면 공원 바로 옆의 에스타디오 나시오날(Estadio Nacional) 역에서 내리면 됩니다.
@@ -79,7 +79,7 @@ faq:
 
 리마의 대형 야외 콘서트는 보통 저녁에 시작하므로 오후에는 주변을 둘러볼 여유가 있습니다. 같은 공원 안의 말리는 페루에서 손꼽힐 만큼 폭넓은 소장품을 갖추고 있습니다. 콜럼버스 이전 시대의 직물과 도자기부터 식민지 시대 회화와 현대 미술까지 두루 볼 수 있습니다.
 
-공원에서 파세오 콜론(Paseo Colón)을 따라 북쪽으로 가면 산마르틴 광장(Plaza San Martín)이 나옵니다. 거기서 택시로 조금만 더 가면 유네스코 세계유산인 역사 지구입니다. 이곳에서는 아르마스 광장(Plaza de Armas)과 대성당, 지하 묘지 카타콤으로 유명한 산프란시스코 수도원(Monastery of San Francisco)을 둘러볼 수 있습니다.
+공원에서 산마르틴 광장(Plaza San Martín)으로 가려면 히론 데 라 우니온(Jirón de la Unión)을 따라가세요. 거기서 택시로 조금만 더 가면 유네스코 세계유산인 역사 지구입니다. 이곳에서는 아르마스 광장(Plaza de Armas)과 대성당, 지하 묘지 카타콤으로 유명한 산프란시스코 수도원(Monastery of San Francisco)을 둘러볼 수 있습니다.
 
 공연 전 저녁 식사로는 구시가지의 치파(chifa, 페루식 중화요리 식당)가 리마다운 정통 선택입니다. 가장 이름난 곳들은 우카얄리 거리(Jirón Ucayali)와 파루로 거리(Jirón Paruro) 일대의 바리오 치노(Barrio Chino, 차이나타운)에 모여 있습니다.
 

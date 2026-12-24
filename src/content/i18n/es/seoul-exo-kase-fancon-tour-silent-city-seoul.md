@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-exo-kase-fancon-tour-silent-city-seoul
-srcHash: '07431fc27207'
+srcHash: '5618253c68b6'
 title: 'EXO-KaSe Fancon Tour: SILENT CITY (Seúl): fechas, entradas y recinto (Seúl)'
 description: 'Las fechas del EXO-KaSe Fancon Tour: SILENT CITY en Seúl son el 8, el 9 y el 10 de enero de 2027. El recinto es el Korea University Hwajeong Tiger Dome, en el barrio seulense de Anam-dong.'
 quickAnswer: 'Las fechas del EXO-KaSe Fancon Tour: SILENT CITY en Seúl son el 8, el 9 y el 10 de enero de 2027, y el recinto es el Korea University Hwajeong Tiger Dome, en el barrio de Anam-dong. Con estas tres noches arranca la gira. La organización corre a cargo de SM Entertainment, cuyos avisos oficiales recogen toda la información sobre la venta de entradas.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo son los conciertos de EXO-KaSe SILENT CITY en Seúl?
     a: Las fechas son el 8, el 9 y el 10 de enero de 2027. La del 8 de enero es una fecha adicional, que se sumó cuando se agotaron las entradas de las dos funciones previstas en un principio, las del 9 y el 10.
   - q: ¿Dónde está el recinto y cómo se llega?
-    a: Las tres funciones tienen lugar en el Korea University Hwajeong Tiger Dome (Hwajeong Gymnasium), dentro del campus de Anam de la Universidad de Corea, en el distrito de Seongbuk-gu. La parada más cercana es la estación de Korea University, en la línea 6 del metro de Seúl. Junto a la puerta principal queda la estación de Anam, de la misma línea.
+    a: Las tres funciones tienen lugar en el Korea University Hwajeong Tiger Dome (Hwajeong Gymnasium), dentro del campus de Anam de la Universidad de Corea, en el distrito de Seongbuk-gu. Tome la línea 6 del metro de Seúl hasta Anam y camine unos 12 minutos desde la salida 1 hasta el pabellón.
   - q: ¿Quién gestiona la venta de entradas y las normas de acceso?
     a: La organizadora es SM Entertainment. En sus avisos oficiales para los fans figuran los enlaces de venta, los horarios, las normas de acceso y la política sobre grabaciones.
   - q: ¿Hace falta documento de identidad para entrar?
@@ -28,8 +28,8 @@ La del 8 de enero es una fecha adicional: se sumó al par inicial del 9 y el 10 
 
 El pabellón se encuentra en el campus de Anam de la Universidad de Corea, en el distrito de Seongbuk-gu, al noreste del centro de Seúl. Su nombre oficial es Hwajeong Gymnasium. La línea 6 del metro de Seúl tiene dos paradas junto al campus:
 
-- **Estación de Korea University (línea 6):** es la más próxima al pabellón y queda en el lado norte del campus.
-- **Estación de Anam (línea 6):** está junto a la puerta principal, aunque desde ella hay que recorrer un trecho más largo cuesta arriba a través del campus.
+- **Estación de Korea University (línea 6):** la salida 1 da acceso al campus de Humanidades y Ciencias Sociales.
+- **Estación de Anam (línea 6):** desde la salida 1, suba a pie unos 12 minutos hasta el pabellón.
 
 Desde Myeongdong o Hongdae, el trayecto suele durar entre 30 y 45 minutos, con transbordo a la línea 6. Al acabar el concierto se forman colas de taxis en las puertas del campus, por lo que la mayoría de los fans vuelve a pie hasta el metro. Las noches de fin de semana, los últimos trenes salen mucho antes de que cierren los bares nocturnos de Anam-dong.
 
@@ -53,4 +53,4 @@ En enero, Seúl es realmente frío. Las mínimas suelen quedar muy por debajo de
 
 Anam-dong es un barrio de estudiantes. Entre la estación de Anam y la puerta principal se suceden locales baratos de pollo frito, barbacoas coreanas y cafeterías que siguen abiertos hasta tarde cuando terminan los conciertos. Muchos fans cenan aquí antes de la función en lugar de regresar primero al centro. Nada más cruzar la puerta principal se alza el edificio principal de la Universidad de Corea, de granito y estilo gótico, que merece una mirada de camino al pabellón.
 
-La mayoría de los visitantes se aloja en Jongno, Dongdaemun o Seongsu, tres zonas a pocas paradas del recinto por las líneas 6 o 2.
+La mayoría de los visitantes se aloja en Jongno, Dongdaemun o Seongsu. Para el último tramo, tome la línea 6 hasta Anam.

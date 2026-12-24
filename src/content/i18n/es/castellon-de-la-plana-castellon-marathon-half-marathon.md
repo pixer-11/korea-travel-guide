@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: castellon-de-la-plana-castellon-marathon-half-marathon
-srcHash: 'd89052a6da5b'
+srcHash: 'd18152d7dab0'
 title: 'Maratón y Medio Maratón de Castellón: fechas, inscripciones y recorrido (Castellón de la Plana)'
 description: En Castellón de la Plana, el Maratón y el Medio Maratón se disputan en dos jornadas distintas. El Medio Maratón es el domingo 31 de enero de 2027, y la Marató bp Castelló, junto con el 10K FACSA, el domingo 14 de febrero de 2027.
-quickAnswer: En Castellón de la Plana, el Maratón y el Medio Maratón se disputan en dos jornadas distintas. El Medio Maratón es el domingo 31 de enero de 2027, y la Marató bp Castelló, junto con el 10K FACSA, el domingo 14 de febrero de 2027. Según el recorrido publicado, la salida está en la Avenida Vila-real y la meta, en el Parque Ribalta. El público no necesita entrada, mientras que los corredores deben inscribirse a través de la organización.
+quickAnswer: En Castellón de la Plana, el Maratón y el Medio Maratón se disputan en dos jornadas distintas. El Medio Maratón es el domingo 31 de enero de 2027, y la Marató bp Castelló, junto con el 10K FACSA, el domingo 14 de febrero de 2027. El Medio Maratón sale del Parque Ribalta y el Maratón, de la Avenida Vila-real, con meta en el parque en ambos casos. El público no necesita entrada, mientras que los corredores deben inscribirse a través de la organización.
 faq:
   - q: ¿Qué días son el Medio Maratón y el Maratón de Castellón en 2027?
     a: El Medio Maratón de Castellón es el domingo 31 de enero de 2027. La Marató bp Castelló y el 10K FACSA son el domingo 14 de febrero de 2027.
   - q: ¿Dónde están la salida y la meta?
-    a: Según el recorrido publicado, la salida está en la Avenida Vila-real. La meta se sitúa en el Parque Ribalta, el parque urbano próximo al centro de Castellón de la Plana.
+    a: La salida del Medio Maratón está en el Parque Ribalta y la del Maratón, en la Avenida Vila-real. La meta se sitúa en el Parque Ribalta, el parque urbano próximo al centro de Castellón de la Plana.
   - q: ¿El público necesita entrada?
     a: No. Seguir la carrera a lo largo del recorrido o en la meta es gratuito. Solo se inscriben los corredores, a través de la página oficial de inscripción de cada prueba, donde también figuran las cuotas.
   - q: ¿Quién organiza el medio maratón?
@@ -24,9 +24,9 @@ La temporada de carreras en ruta de Castellón se reparte entre dos fines de sem
 
 Cada prueba lleva el nombre de su patrocinador: bp en el caso del maratón y FACSA, la empresa de aguas de la región, en el del 10K. En la ciudad es habitual oír los nombres en valenciano: *Mitja Marató* para el medio y *Marató* para el completo. Ambas versiones aparecen tanto en la señalización como en las bolsas del corredor.
 
-## De la Avenida Vila-real al Parque Ribalta
+## Las salidas y la meta en el Parque Ribalta
 
-Según el recorrido publicado, la salida está en la Avenida Vila-real, la amplia vía que sale de la ciudad hacia el oeste en dirección a la vecina Vila-real. La meta se encuentra en el Parque Ribalta, el parque urbano decimonónico de Castellón. Tras tantos kilómetros de asfalto, sus paseos sombreados, sus estatuas y su templete de música ofrecen a quienes terminan un espacio verde y recogido donde recuperarse.
+El Medio Maratón sale del Parque Ribalta y el Maratón, de la Avenida Vila-real. La meta se encuentra en el Parque Ribalta, el parque urbano decimonónico de Castellón. Tras tantos kilómetros de asfalto, sus paseos sombreados, sus estatuas y su templete de música ofrecen a quienes terminan un espacio verde y recogido donde recuperarse.
 
 La llanura litoral de esta zona es prácticamente plana, por lo que muchos corredores eligen Castellón para intentar batir su marca personal. Además, en pleno invierno este tramo de la costa mediterránea suele ser más templado que frío, algo que favorece las distancias largas.
 
@@ -43,7 +43,7 @@ Lo más común es pasar una o dos noches en el centro para poder ir andando a la
 
 ## Costumbres del día de carrera en Castellón
 
-Animar no cuesta nada. El público se agolpa en la Avenida Vila-real para ver la salida y se reúne junto a la verja del parque para recibir a los corredores en meta. En castellano se grita *¡Ánimo!*, y en valenciano, *Vinga!* o *Som-hi!*; los corredores agradecen oírlo en la lengua local.
+Animar no cuesta nada. El público se reúne en el Parque Ribalta para la salida del Medio Maratón, en la Avenida Vila-real para la del Maratón y junto a la verja del parque para recibir a los corredores en meta. En castellano se grita *¡Ánimo!*, y en valenciano, *Vinga!* o *Som-hi!*; los corredores agradecen oírlo en la lengua local.
 
 Así suele funcionar el fin de semana:
 - **Participación:** los corredores se inscriben como participantes; no compran entrada. La Unió Atlètica de Castelló organiza el medio maratón, y las cuotas y los tiempos de corte figuran en la página oficial de inscripción de cada prueba.

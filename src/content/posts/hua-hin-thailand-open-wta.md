@@ -36,11 +36,12 @@ faq:
   - q: Where is it played?
     a: The tournament page on wtatennis.com carries the venue for this edition. Earlier WTA events in Hua Hin were played at True Arena Hua Hin, a hard-court complex inland from the beach.
   - q: How do people get to Hua Hin from Bangkok?
-    a: Hua Hin is about 200 km south of Bangkok, roughly three hours by road. Minivans and buses are the most frequent option. Trains are slower and arrive at the town's historic wooden station.
+    a: Hua Hin is about 200 km south of Bangkok, roughly three hours by road. Minivans and buses are the most frequent option. Trains are slower and arrive at the elevated Hua Hin station beside the historic wooden station.
   - q: What is the weather like in February?
     a: 'February is dry season on the Gulf coast: sunny, hot and rarely rainy. Spectators usually bring hats, sunscreen and water for day sessions.'
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Seven days of tennis by the Gulf
@@ -65,7 +66,7 @@ February is dry season on this stretch of the Gulf of Thailand. Days are sunny a
 Hua Hin sits about 200 km south of Bangkok, roughly three hours by road. Most visitors come down from the capital by:
 
 - **Minivan or bus**, the most frequent option, with several departures through the day
-- **Train**, slower but scenic, arriving at Hua Hin's red-and-cream wooden railway station with its old royal waiting pavilion
+- **Train**, slower but scenic, arriving at Hua Hin's elevated station beside the old red-and-cream wooden station and royal waiting pavilion
 - **Private car or taxi**, the easiest door-to-door choice for groups
 
 Most fans stay near the beach between the town centre and Khao Takiab, then take a Grab or local taxi out to the courts. Between sessions, the Hua Hin Night Market on Dechanuchit Road serves grilled seafood until late. Cicada Market, an arts and food market open on weekend evenings, sits on the road towards Khao Takiab. The royal summer palace, Klai Kangwon, gives the town its long association with the Thai royal family.

@@ -36,13 +36,14 @@ faq:
   - q: Do I need a ticket for the Crida?
     a: No. The Crida is an open-air public ceremony watched from Plaza de los Fueros, the Puente de Serranos and the Turia riverbed. Standing room is first come, first served.
   - q: How do I get to the Torres de Serranos?
-    a: The nearest Metrovalencia stop is Pont de Fusta on tram Line 4, a short walk east along the river. From Plaza de la Virgen it is about ten minutes on foot through El Carmen. Streets around the gate are typically closed to cars on the night.
+    a: From Pont de Fusta on Metrovalencia tram Line 4, cross the Turia Gardens to reach the towers. From Plaza de la Virgen it is about ten minutes on foot through El Carmen. Streets around the gate are typically closed to cars on the night.
   - q: Where is the best place to watch?
     a: Plaza de los Fueros, directly below the towers, is closest to the speech. The Puente de Serranos gives a straight-on view of the towers and fireworks. The Turia riverbed offers more space, though the speech is harder to hear from there.
   - q: What happens after the Crida?
     a: Fallas traditionally continues with daily 2pm mascletàs in Plaza del Ayuntamiento from March 1 to 19, then La Plantà on March 15–16 and the flower Ofrenda on March 17–18. The Nit del Foc fireworks fall on March 18 and La Cremà closes the festival on March 19.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A medieval gate turned into a balcony
@@ -59,7 +60,7 @@ The Crida is a public, open-air ceremony, so there is no ticket for watching fro
 
 ## Reaching the Torres de Serranos
 
-The towers stand at the northern edge of El Carmen, facing the Puente de Serranos across the Turia gardens. The nearest Metrovalencia stop is Pont de Fusta on tram Line 4, a short walk east along the riverbank.
+The towers stand at the northern edge of El Carmen, facing the Puente de Serranos across the Turia gardens. From Pont de Fusta on Metrovalencia tram Line 4, cross the Turia Gardens to reach the towers.
 
 From Plaza de la Virgen and the cathedral, it is a walk of roughly ten minutes through El Carmen's narrow lanes. Streets around the gate are typically closed to cars on the night. Most spectators come on foot or by public transport, and taxis usually drop passengers a few blocks away.
 

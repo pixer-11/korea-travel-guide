@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: auckland-8th-continent-marathon-half-marathon-auckland
-srcHash: c6baec499a2e
+srcHash: '2cf00f0e3848'
 title: 'Maratón y Media Maratón 8th Continent de Auckland: fechas, inscripciones y sede (Auckland)'
 description: La fecha del Maratón y Media Maratón 8th Continent de Auckland es el 17 de enero de 2027. Su sede es el Auckland Domain, el parque más antiguo de la ciudad, situado entre Grafton y Parnell, justo al este del centro.
-quickAnswer: La fecha del Maratón y Media Maratón 8th Continent de Auckland es el 17 de enero de 2027. Su sede es el Auckland Domain, el parque más antiguo de la ciudad, situado entre Grafton y Parnell, justo al este del centro. En los extremos del parque se encuentran las estaciones de tren de Grafton y Parnell, por lo que la mayoría de corredores y aficionados prefieren llegar en tren antes que buscar aparcamiento. Las inscripciones y la información de la prueba figuran en la web oficial del organizador.
+quickAnswer: La fecha del Maratón y Media Maratón 8th Continent de Auckland es el 17 de enero de 2027. Su sede es el Auckland Domain, el parque más antiguo de la ciudad, situado entre Grafton y Parnell, justo al este del centro. Las estaciones de tren más cercanas al parque son Grafton y Parnell, por lo que los corredores y sus acompañantes pueden llegar en tren sin tener que buscar aparcamiento. Las inscripciones y la información de la prueba figuran en la web oficial del organizador.
 faq:
   - q: ¿Cuál es la fecha del Maratón y Media Maratón 8th Continent de Auckland?
     a: La fecha es el domingo 17 de enero de 2027.
   - q: ¿Dónde se corre la prueba?
     a: Su base es el Auckland Domain, el gran parque situado sobre el cono volcánico de Pukekawa, entre Grafton y Parnell, justo al este del centro de Auckland.
   - q: ¿Cómo se llega al Auckland Domain el día de la carrera?
-    a: En tren hasta la estación de Grafton o la de Parnell, ambas en el borde del parque. También se puede ir a pie desde el centro en unos 20–30 minutos. Las plazas de aparcamiento dentro del Domain son escasas.
+    a: Tome el tren hasta Grafton o Parnell, las dos estaciones más cercanas al parque. También se puede ir a pie desde el centro en unos 20–30 minutos. Las plazas de aparcamiento dentro del Domain son escasas.
   - q: ¿Dónde se hace la inscripción o se consulta la información de la carrera?
     a: El Y Marathon Club, que organiza la prueba, gestiona en su web, ymarathon.club, las inscripciones del maratón y del medio maratón. La inscripción tardía se cierra a medianoche del viernes 15 de enero de 2027.
   - q: ¿Qué tiempo suele hacer en Auckland a mediados de enero?
@@ -26,7 +26,7 @@ El terreno del Domain no es llano. Sus praderas ocupan la antigua hondonada del 
 
 ## Cómo llegar al Auckland Domain
 
-El tren es la forma más cómoda de llegar. La estación de Grafton queda en el lado suroeste del Domain, y la de Parnell, en su borde oriental. Desde cualquiera de las dos se entra en el parque tras unos pocos minutos a pie.
+El tren es la forma más cómoda de llegar. Hasta el Domain hay unos 11 minutos a pie desde la estación de Grafton y unos 12 desde la de Parnell.
 
 - **Desde el centro:** a pie se tarda unos 20–30 minutos en subir desde Britomart o Queen Street, pasando por Grafton Gully o por Parnell.
 - **En coche:** dentro del Domain hay aparcamientos, pero las plazas son escasas, y los cortes de tráfico que suelen acompañar a una carrera reducen aún más el acceso.

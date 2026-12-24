@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-max-pezzali-concert
-srcHash: '75716ccd833c'
+srcHash: '049bf808c717'
 title: 'Concierto de Max Pezzali en Milán: fecha, entradas y recinto'
 description: El concierto de Max Pezzali en Milán se repite once noches, del 22 de diciembre de 2026 al 9 de enero de 2027, en el Unipol Dome, situado en el barrio de Santa Giulia, en el extremo sureste de la ciudad.
 quickAnswer: El concierto de Max Pezzali en Milán se repite once noches, del 22 de diciembre de 2026 al 9 de enero de 2027, en el Unipol Dome, situado en el barrio de Santa Giulia, en el extremo sureste de la ciudad. Lo más sencillo para llegar es tomar la línea amarilla de metro M3 o un tren hasta Rogoredo y recorrer después a pie el tramo que lleva a Santa Giulia. El organizador publica en su web oficial el horario de apertura de puertas y los enlaces de venta de entradas.
@@ -42,7 +42,7 @@ La lista anterior recoge una selección de su cancionero y no indica el orden de
 
 ## Cómo llegar a Santa Giulia
 
-El eje del trayecto es la línea amarilla M3. Sin necesidad de transbordo, une directamente Milano Centrale y Duomo con Rogoredo, su cabecera sureste.
+El eje del trayecto es la línea amarilla M3. Sin necesidad de transbordo, une Milano Centrale y Duomo con Rogoredo FS, una parada antes de la terminal de San Donato.
 
 Rogoredo es además una estación de ferrocarril de largo recorrido. En ella paran los trenes de alta velocidad de Trenitalia e Italo y también las líneas suburbanas S, entre ellas la S1, la S2 y la S13. Muchos aficionados que llegan desde Pavía, Lodi o puntos más lejanos de la red ferroviaria se bajan aquí directamente y evitan así el centro de Milán.
 
@@ -70,7 +70,7 @@ En Italia los conciertos tienen sus propias costumbres. Conocer algunas ahorra b
 
 ## Antes y después del concierto
 
-Santa Giulia es sobre todo una zona de viviendas y oficinas, por lo que la velada suele empezar más arriba en la M3. Dos paradas al norte de Rogoredo, la estación de Lodi T.I.B.B. deja muy cerca de la Fondazione Prada, en Largo Isarco. Sus salas de exposición y el Bar Luce, la cafetería diseñada por Wes Anderson, son una buena parada de tarde antes de volver a bajar por la línea.
+Santa Giulia es sobre todo una zona de viviendas y oficinas, por lo que la velada suele empezar más arriba en la M3. A cuatro paradas de Rogoredo en dirección a Comasina, la estación de Lodi T.I.B.B. le deja muy cerca de la Fondazione Prada, en Largo Isarco. Sus salas de exposición y el Bar Luce, la cafetería diseñada por Wes Anderson, son una buena parada de tarde antes de volver a bajar por la línea.
 
 En Porta Romana y Corvetto, ambas en la M3, hay trattorias y bares de barrio sin pretensiones donde la gente cena antes de un concierto. Para algo más tranquilo a primera hora, la Abadía de Chiaravalle se alza entre campos de cultivo justo al sur de la ciudad. Es un monasterio cisterciense del siglo XII cuyo campanario de ladrillo los milaneses llaman la Ciribiciaccola.
 

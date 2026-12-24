@@ -1,21 +1,21 @@
 ---
 lang: zh
 slug: milan-justb-k-pop-rave-europe-tour-milan
-srcHash: '87cb16afcafc'
+srcHash: 'ecf133107fa6'
 title: JUSTB K-POP RAVE欧洲巡演米兰站：日期、门票与场馆（米兰）
-description: JUSTB K-POP RAVE欧洲巡演米兰站只有一场，日期为2027年3月7日，场馆Magazzini Generali是一处演出场地，位于米兰罗马门（Porta Romana）一带的Via Pietrasanta。
-quickAnswer: JUSTB K-POP RAVE欧洲巡演米兰站只有一场，日期为2027年3月7日，场馆是Magazzini Generali。这处演出场地位于米兰罗马门（Porta Romana）一带的Via Pietrasanta。主办方在modone2025.com发布门票和完整巡演日程。离场馆最近的地铁站是黄色M3线的Lodi T.I.B.B.站，步行不远即到。
+description: JUSTB K-POP RAVE欧洲巡演米兰站只有一场，日期为2027年3月7日，场馆Magazzini Generali是一处演出场地，位于米兰里帕蒙蒂（Ripamonti）一带的Via Pietrasanta。
+quickAnswer: JUSTB K-POP RAVE欧洲巡演米兰站只有一场，日期为2027年3月7日，场馆是Magazzini Generali。这处演出场地位于米兰里帕蒙蒂（Ripamonti）一带的Via Pietrasanta。主办方在modone2025.com发布门票和完整巡演日程。乘黄色地铁M3线到Lodi T.I.B.B.站，出站后请留足步行到场馆的时间。
 faq:
   - q: JUSTB K-POP RAVE米兰站的演出时间和地点是什么？
-    a: 米兰站日期为2027年3月7日（星期日），场馆为Magazzini Generali，地址是Via Pietrasanta 16，位于市中心以南的罗马门（Porta Romana）一带。
+    a: 米兰站日期为2027年3月7日（星期日），场馆为Magazzini Generali，地址是Via Pietrasanta 16，位于市中心以南的里帕蒙蒂（Ripamonti）一带。
   - q: 米兰站的门票在哪里出售？
     a: 主办方在modone2025.com的JUSTB巡演页面（modone2025.com/tour?category=JUSTB）发布门票和完整的欧洲巡演日程，票价和票档也都公布在该页面上。
   - q: 乘公共交通怎么去Magazzini Generali？
-    a: 乘黄色地铁M3线到Lodi T.I.B.B.站，出站后向西步行约十分钟即到Via Pietrasanta。同在M3线上的罗马门（Porta Romana）站也可以，只是步行距离稍长。M3线从米兰中央车站（Milano Centrale）直达，闸机可以直接刷非接触式银行卡。
+    a: 乘黄色地铁M3线到Lodi T.I.B.B.站或罗马门（Porta Romana）站，再步行到Via Pietrasanta 16号。M3线从米兰中央车站（Milano Centrale）直达，闸机可以直接刷非接触式银行卡。
   - q: 演出是坐席还是站席？
     a: Magazzini Generali由仓库改建而成，舞台前只有一整片站立区，因此演出不设座位、不分区。想站到前排的粉丝通常会在开门前几个小时就开始排队。
   - q: 场馆附近有什么吃的或可逛的地方？
-    a: 步行范围内的Corso Lodi和Piazzale Lodi一带有不少披萨店、家常餐馆和开胃酒吧。普拉达基金会（Fondazione Prada）的艺术园区就在Lodi T.I.B.B.站旁边，往北坐几站M3就是米兰大教堂。
+    a: 步行范围内的Corso Lodi和Piazzale Lodi一带有不少披萨店、家常餐馆和开胃酒吧。普拉达基金会（Fondazione Prada）的艺术园区位于Largo Isarco 2号，从Lodi T.I.B.B.站坐几站M3就到米兰大教堂。
 ---
 
 ## 一座仓库，一夜演出
@@ -43,15 +43,15 @@ faq:
 
 场内就是一整个站立空间：一端是舞台，中间是平地，另有一处吧台。这里没有体育馆那样的阶梯看台，也没有对号座位，正适合一场以"rave"为名的演出。全场观众离舞台都不过几米，前几排站的，则是开门那一刻就进场的人。
 
-地址是Via Pietrasanta 16。这条街夹在Via Ripamonti和Corso Lodi之间，沿街多是住宅和小型工业建筑，环境安静。
+地址是Via Pietrasanta 16号，从Via Ripamonti拐进这条安静的小街，沿街多是住宅和小型厂房。
 
 ## 如何前往Via Pietrasanta
 
-坐地铁最省事。乘黄色M3线到**Lodi T.I.B.B.**站，出站后沿平坦的街道向西步行约十分钟，就到Via Pietrasanta。同线往北一站的**罗马门**（Porta Romana）站也可以，从那里出发正好经过Corso Lodi一带的酒吧和餐馆。
+坐地铁最省事。乘黄色M3线到**Lodi T.I.B.B.**站，出站后请留足步行到Via Pietrasanta 16号的时间。同线往北一站的**罗马门**（Porta Romana）站也可以，从那里出发正好经过Corso Lodi一带的酒吧和餐馆。
 
 Via Ripamonti上的有轨电车在离场馆一两个街区的地方停靠，住在市中心以南的话，坐这条线很方便。从米兰中央车站（Milano Centrale）出发，M3线无需换乘即可直达Lodi T.I.B.B.站。住在米兰大教堂附近的游客，大多也是坐M3往南。
 
-米兰地铁闸机支持非接触式银行卡或手机直接刷卡进站，不必另买纸质票。进站刷一次，部分线路出站时还要再刷一次。散场时人潮一起涌向车站，这样就省去了在售票机前排队的工夫。
+米兰地铁闸机支持非接触式银行卡或手机直接刷卡进站，不必另买纸质票。进出站都要使用同一张卡或同一台设备刷卡。散场时人潮一起涌向车站，这样就省去了在售票机前排队的工夫。
 
 ## 周日晚上的时间安排
 
@@ -78,6 +78,6 @@ Via Ripamonti上的有轨电车在离场馆一两个街区的地方停靠，住�
 
 吃饭不必穿城而过。Corso Lodi和Piazzale Lodi周边的街道上有披萨店、家常餐馆和酒吧，周末总是很热闹。靠近罗马门的Corso di Porta Romana向北通往市中心，这条古罗马大道如今两旁开满了咖啡馆和面包房。
 
-普拉达基金会（Fondazione Prada）就在Lodi T.I.B.B.站附近，由一座旧酿酒厂建筑群改建而成，园区里有一栋贴满金箔的塔楼。演出当天早些到米兰的话，这处紧挨场馆的艺术空间顺路就能逛。基金会的开放时间时有调整，最新时间以基金会官网公布为准。
+普拉达基金会（Fondazione Prada）的园区由一座旧酿酒厂改建而成，里面有一栋贴满金箔的建筑。演出当天如果早点到米兰，可以去Largo Isarco 2号的普拉达基金会逛逛。基金会的开放时间时有调整，最新时间以基金会官网公布为准。
 
-往北步行二十分钟，或坐几站M3，就到了米兰大教堂和埃马努埃莱二世长廊（Galleria Vittorio Emanuele II）。如果在奔赴巡演下一站之前多住一晚，在这里足够消磨一个上午。
+从Lodi T.I.B.B.站乘M3线到Duomo站，就到了米兰大教堂和埃马努埃莱二世长廊（Galleria Vittorio Emanuele II）。如果在奔赴巡演下一站之前多住一晚，在这里足够消磨一个上午。

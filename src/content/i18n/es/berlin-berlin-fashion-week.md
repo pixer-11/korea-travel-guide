@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-berlin-fashion-week
-srcHash: 'd84d22c4a7f4'
+srcHash: '271681bdfe02'
 title: 'Berlin Fashion Week: fechas, entradas y sedes (Berlín)'
 description: Las fechas de la edición Otoño/Invierno 2027 de la Berlin Fashion Week son del 29 de enero al 1 de febrero de 2027. Los desfiles y las presentaciones ocupan Station Berlin, en Kreuzberg, y otras sedes repartidas por la ciudad.
 quickAnswer: Las fechas de la edición Otoño/Invierno 2027 de la Berlin Fashion Week son del 29 de enero al 1 de febrero de 2027. Los desfiles y las presentaciones ocupan Station Berlin, en Kreuzberg, y otras sedes repartidas por la ciudad. La organización corre a cargo del Fashion Council Germany, que publica en fashionweek.berlin el calendario, las sedes y los enlaces de entradas o de inscripción. Como la mayoría de los desfiles están reservados a profesionales del sector, el público general vive la semana sobre todo a través de los eventos paralelos.
@@ -29,7 +29,7 @@ El Fashion Council Germany es el organizador de la semana. Gracias a él llegan 
 El programa se reparte entre Station Berlin y otras sedes. Station Berlin es un antiguo complejo ferroviario de mercancías situado en Luckenwalder Straße, en Kreuzberg. Sus largas naves de ladrillo y sus amplios espacios interiores se prestan a grandes escenografías y a pasarelas con público sentado.
 
 - **U-Bahn:** la estación de Gleisdreieck (U1, U2) queda a poca distancia a pie.
-- **Alrededores:** el Park am Gleisdreieck bordea el recinto, y a pocos minutos hacia el norte se encuentra el Deutsches Technikmuseum.
+- **Alrededores:** el Park am Gleisdreieck bordea el recinto, y muy cerca, en la calle Trebbiner Straße, se encuentra el Deutsches Technikmuseum.
 - **Otras sedes:** las demás están dispersas por la ciudad, así que cada jornada transcurre donde marque el calendario.
 
 Station Berlin es el punto fijo. Los desfiles externos suelen trasladarse a galerías, antiguos edificios industriales y clubes, algo muy propio de Berlín. Desplazarse de uno a otro en U-Bahn y S-Bahn puede llevar fácilmente entre 20 y 30 minutos, y los asistentes habituales suelen contar con ese tiempo al organizar su día.

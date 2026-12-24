@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-fallas-2027-crida-opening-ceremony
-srcHash: '06e535fe658d'
+srcHash: '22435fa2d880'
 title: 'Crida de las Fallas 2027, la ceremonia de apertura: fechas, entradas y lugar (Valencia)'
 description: La Crida de las Fallas 2027 en Valencia es el domingo 28 de febrero de 2027 y su escenario son las Torres de Serranos, la puerta medieval que se alza en el límite del barrio antiguo del Carmen.
 quickAnswer: La Crida de las Fallas 2027 en Valencia es el domingo 28 de febrero de 2027 y su escenario son las Torres de Serranos, la puerta medieval que se alza en el límite del barrio antiguo del Carmen. Al tratarse de una ceremonia al aire libre que el público sigue de pie desde la plaza, el puente y el antiguo cauce del Turia, no hay entradas. La organiza la Junta Central Fallera, y el calendario festivo se prolonga hasta el 19 de marzo de 2027.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hace falta entrada para asistir a la Crida?
     a: No. La Crida es una ceremonia pública al aire libre que se sigue desde la Plaza de los Fueros, el Puente de Serranos y el antiguo cauce del Turia. Los sitios para verla de pie se ocupan por orden de llegada.
   - q: ¿Cómo se llega a las Torres de Serranos?
-    a: La parada de Metrovalencia más cercana es Pont de Fusta, en la línea 4 del tranvía; desde allí basta un breve paseo hacia el este siguiendo el río. Desde la Plaza de la Virgen se tarda unos diez minutos a pie atravesando el Carmen. Esa noche, las calles que rodean la puerta suelen cerrarse al tráfico.
+    a: Desde Pont de Fusta, en la línea 4 del tranvía de Metrovalencia, cruce el Jardín del Turia para llegar a las torres. Desde la Plaza de la Virgen se tarda unos diez minutos a pie atravesando el Carmen. Esa noche, las calles que rodean la puerta suelen cerrarse al tráfico.
   - q: ¿Cuál es el mejor sitio para verla?
     a: Justo a los pies de las torres, la Plaza de los Fueros es el lugar más próximo al pregón. Desde el Puente de Serranos se contemplan de frente las torres y los fuegos artificiales. El cauce del Turia ofrece más espacio, aunque desde allí el discurso se oye peor.
   - q: ¿Qué viene después de la Crida?
@@ -32,7 +32,7 @@ Como se trata de una ceremonia pública al aire libre, no se necesita entrada pa
 
 ## Cómo llegar a las Torres de Serranos
 
-Las torres se levantan en el extremo norte del Carmen, frente al Puente de Serranos, al otro lado de los jardines del Turia. La parada de Metrovalencia más cercana es Pont de Fusta, en la línea 4 del tranvía; desde ella hay un corto paseo hacia el este por la orilla del río.
+Las torres se levantan en el extremo norte del Carmen, frente al Puente de Serranos, al otro lado de los jardines del Turia. Desde Pont de Fusta, en la línea 4 del tranvía de Metrovalencia, cruce el Jardín del Turia para llegar a las torres.
 
 Desde la Plaza de la Virgen y la catedral se llega en unos diez minutos a pie por las estrechas callejuelas del Carmen. Esa noche, las calles que rodean la puerta suelen cerrarse al tráfico. La mayoría del público acude andando o en transporte público, y los taxis suelen dejar a los pasajeros a unas manzanas de distancia.
 

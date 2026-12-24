@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-nba-christmas-day-games
-srcHash: '997504d90536'
+srcHash: 'ea3a7c77efcb'
 title: 'Partidos de Navidad de la NBA: fechas, entradas y sede (Nueva York)'
 description: Los partidos de Navidad de la NBA se disputan el viernes 25 de diciembre de 2026. En Nueva York, el encuentro se celebra en el Madison Square Garden, en pleno Midtown de Manhattan y justo encima de Penn Station.
 quickAnswer: Los partidos de Navidad de la NBA se disputan el viernes 25 de diciembre de 2026. En Nueva York, el encuentro se celebra en el Madison Square Garden, en pleno Midtown de Manhattan y justo encima de Penn Station. Los San Antonio Spurs se miden a los New York Knicks en la revancha de las Finales de la NBA de 2026, y con ese duelo arranca una jornada de cinco partidos. El resto de la programación se reparte entre Boston, Los Ángeles, Mineápolis y San Francisco.
@@ -48,7 +48,7 @@ Hay pocos pabellones en el mundo tan bien comunicados por tren. Todas las opcion
 
 - **Metro 1, 2, 3:** estación 34 St–Penn Station, en la Séptima Avenida, junto al lado este del Garden.
 - **Metro A, C, E:** estación 34 St–Penn Station, en la Octava Avenida, por el lado oeste.
-- **Metro B, D, F, M, N, Q, R, W:** estación 34 St–Herald Square, dos avenidas al este.
+- **Metro D, F, N, Q, R:** estación 34 St–Herald Square, en la Sexta Avenida, a un corto paseo del Garden.
 - **PATH desde Nueva Jersey:** estación de la calle 33, en la Sexta Avenida.
 - **LIRR, NJ Transit, Amtrak:** Penn Station, bajo el pabellón, además del Moynihan Train Hall, al otro lado de la Octava Avenida.
 

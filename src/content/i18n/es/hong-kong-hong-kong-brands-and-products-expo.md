@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-brands-and-products-expo
-srcHash: 'bde7b1e511ad'
+srcHash: '3d463c1c0c17'
 title: 'Feria de Marcas y Productos de Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: Las fechas de la Feria de Marcas y Productos de Hong Kong (Hong Kong Brands and Products Expo) son del 12 de diciembre de 2026 al 4 de enero de 2027, y su recinto es el parque Victoria (Victoria Park), en Causeway Bay.
 quickAnswer: 'Las fechas de la Feria de Marcas y Productos de Hong Kong (Hong Kong Brands and Products Expo) son del 12 de diciembre de 2026 al 4 de enero de 2027, y su recinto es el parque Victoria (Victoria Park), en Causeway Bay. Se trata de una de las mayores ferias comerciales al aire libre de la ciudad: el parque entero se llena de puestos de marcas locales, alimentos envasados y artículos para el hogar. Las estaciones de metro (MTR) más próximas son Tin Hau y Causeway Bay, ambas en la línea Island (Island Line).'
@@ -44,7 +44,7 @@ Las degustaciones gratuitas son una parte esencial de la experiencia, y muchos p
 
 ## Cómo llegar al parque Victoria
 
-La línea Island del MTR da servicio al parque por dos lados. Desde la salida A2 de la estación de Tin Hau, el extremo oriental del parque queda a un corto paseo. La salida E de la estación de Causeway Bay desemboca en Great George Street; desde allí, el parque está a pocos minutos hacia el norte, al otro lado de Gloucester Road.
+La línea Island del MTR da servicio al parque por dos lados. Desde la salida A2 de la estación de Tin Hau, el extremo oriental del parque queda a un corto paseo. Desde la salida E de la estación de Causeway Bay, camine hacia el este por Great George Street hasta la entrada del parque.
 
 Los taxis dejan a los pasajeros en Causeway Road y Hing Fat Street. Los tranvías que recorren Causeway Road paran muy cerca y resultan cómodos para quien llega desde Central o North Point. Durante la feria es difícil aparcar en Causeway Bay, por lo que la mayoría de los visitantes recurre al transporte público.
 

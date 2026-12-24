@@ -43,7 +43,7 @@ draft: false
 eventOrganizer:
   name: Dooroodooroo Artist Company
   url: https://drdr.ac/
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-24'
 eventOffers:
   url: https://ticket.melon.com/csoon/detail.htm?csoonId=13227
 ---
@@ -75,7 +75,7 @@ Three subway lines run along the park's edges:
 - **Mongchontoseong Station (Line 8):** on the west side, by the World Peace Gate
 - **Hanseong Baekje Station (Line 9):** on the southwest corner
 
-Walking from the Line 8 or Line 9 side means crossing a fair stretch of open parkland. In January that is a cold walk, so most people ride Line 5 to the station nearest the hall. When the show ends, a large crowd heads for the trains all at once. Taxis are scarce on the park roads straight after a concert.
+Walking from Mongchontoseong or Hanseong Baekje means crossing a fair stretch of open parkland. In January that is a cold walk, so take Line 5 or 9 to Olympic Park Station for a shorter walk. When the show ends, a large crowd heads for the trains all at once. Taxis are scarce on the park roads straight after a concert.
 
 ## The park in mid-January
 
@@ -100,6 +100,6 @@ Once the show starts, the room sings along in Korean, often loudly, without any 
 
 ## Eating and sleeping near the park
 
-Songpa-gu gives you plenty of options before and after the show. The Bangi-dong food alley is a short ride from the park, near Bangi Station on Line 5. It is a grid of barbecue restaurants and pojangmacha-style bars that stay busy late on weekend nights.
+Songpa-gu gives you plenty of options before and after the show. The Bangi-dong food alley is a short ride from the park, near Jamsil Station on Lines 2 and 8. It is a grid of barbecue restaurants and pojangmacha-style bars that stay busy late on weekend nights.
 
 Visitors flying in for more than one night usually stay in Jamsil. It is close to Lotte World Tower and Seokchon Lake, and the subway connects it directly to Olympic Park. Hongdae and Mapo are a long ride across the city. They make sense for fans who want to spend the days between shows in the neighbourhoods where Seoul's indie scene began.

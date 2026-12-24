@@ -43,6 +43,7 @@ eventVerifiedOn: '2026-12-06'
 eventOrganizer:
   name: Live Nation Korea Co., Ltd.
   url: https://www.livenation.kr
+updatedDate: '2026-12-24'
 ---
 
 ## Three nights by the airport
@@ -78,7 +79,7 @@ Most people come from Seoul on AREX, the Airport Railroad, which runs from Seoul
 A few practical points:
 
 - Taxis queue at the airport terminals around the clock.
-- Unseo Station, one stop before the airport on AREX, sits among the island's hotel district.
+- Unseo Station, two stops before Terminal 1 and three before Terminal 2 on the AREX all-stop train, sits in the island's hotel district.
 - Driving from Seoul crosses one of the long sea bridges to Yeongjong, and the bridges carry tolls.
 
 Late finishes are the real issue. AREX does not run all night, and the ride back into central Seoul takes about an hour. Many fans therefore stay on the island instead: in the INSPIRE hotels, around Unseo, or at Paradise City, the other big resort near the airport.

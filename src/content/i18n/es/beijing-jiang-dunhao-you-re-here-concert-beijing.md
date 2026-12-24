@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-jiang-dunhao-you-re-here-concert-beijing
-srcHash: 'dda4e646d1e3'
+srcHash: 'e0f2d01f7f2b'
 title: 'Concierto «You''re Here» de Jiang Dunhao en Pekín: fecha, entradas y recinto'
 description: El concierto «You're Here» de Jiang Dunhao en Pekín es el sábado 9 de enero de 2027 a las 19:00. El recinto es el Bloomage Biotech BIOHYALUX ECM Center (华熙生物·润百颜ECM中心).
 quickAnswer: El concierto «You're Here» de Jiang Dunhao en Pekín es el sábado 9 de enero de 2027 a las 19:00, en el Bloomage Biotech BIOHYALUX ECM Center (华熙生物·润百颜ECM中心). Las entradas se venden en Damai con sistema nominativo. Por eso los seguidores extranjeros suelen comprarlas con el mismo pasaporte que llevarán encima esa noche.
@@ -45,7 +45,7 @@ El metro es la forma más sencilla de llegar. La estación de Wukesong, en la l�
 - **Desde los aeropuertos:** tanto el de la Capital como el de Daxing quedan lejos, y la mayoría de los visitantes pasa antes por el hotel.
 - **En taxi o en DiDi:** además del nombre del recinto, escriba 五棵松 (Wǔkēsōng), el nombre de la zona que reconocen todos los conductores.
 
-Los seguidores de otras ciudades suelen alojarse a lo largo de la línea 1. Las estaciones de Gongzhufen y Museo Militar están a pocas paradas al este, y desde sus hoteles se puede volver a pie o con un breve trayecto en metro.
+Los seguidores de otras ciudades suelen alojarse a lo largo de la línea 1. Si se aloja cerca de las estaciones de Gongzhufen o Museo Militar, al terminar el concierto tome la línea 1 desde Wukesong unas pocas paradas hacia el este.
 
 ## Damai, documentos de identidad y control de acceso
 

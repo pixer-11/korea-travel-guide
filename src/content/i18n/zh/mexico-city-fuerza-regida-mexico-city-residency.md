@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-fuerza-regida-mexico-city-residency
-srcHash: 'fc9765e0195e'
+srcHash: 'a505a4ec8e60'
 title: Fuerza Regida墨西哥城驻场演出：日期、门票与场馆（墨西哥城）
 description: Fuerza Regida墨西哥城驻场演出的日程为2027年1月28日、29日、30日、31日及2月1日、3日、4日、5日、6日、7日，全部在伊斯塔卡尔科区的体育宫（Palacio de los Deportes）举行。
 quickAnswer: Fuerza Regida墨西哥城驻场演出的日程为2027年1月28日、29日、30日、31日及2月1日、3日、4日、5日、6日、7日，全部在伊斯塔卡尔科区的体育宫（Palacio de los Deportes）举行。这十个夜晚都属于“这是我们的梦想”巡演（This Is Our Dream Tour），其间只有2月2日停演一天。这座铜顶场馆交通便利，大多数歌迷都乘地铁9号线前往，在Velódromo站或Ciudad Deportiva站下车。
@@ -9,13 +9,13 @@ faq:
   - q: Fuerza Regida墨西哥城驻场演出是哪几天？
     a: 十场演出的日期为2027年1月28日、29日、30日、31日，以及2月1日、3日、4日、5日、6日、7日。只有2月2日这一晚停演。所有场次都在体育宫（Palacio de los Deportes）举行。
   - q: 怎么去体育宫？
-    a: 乘地铁9号线到Velódromo站或Ciudad Deportiva站，两站都紧挨着场馆。体育宫位于伊斯塔卡尔科区的马格达莱纳·米斯乌卡（Magdalena Mixhuca）体育中心内。同在9号线上的Puebla站步行稍远一些，但散场后通常没那么拥挤。
+    a: 乘地铁9号线到Velódromo站或Ciudad Deportiva站，其中Velódromo站离场馆更近。体育宫位于伊斯塔卡尔科区的马格达莱纳·米斯乌卡（Magdalena Mixhuca）体育中心内。从同在9号线上的Puebla站步行到场馆，比从Velódromo站出发远得多。
   - q: 门票在哪里卖？
     a: 体育宫的演唱会一般通过Ticketmaster México售票，其活动页面上列有座位分区图和票面价格。在墨西哥城的大型演出中，通过非官方渠道转售的门票是常见的风险。
   - q: 看演出该穿什么？
     a: 墨西哥城海拔高，1月下旬到2月上旬的夜晚相当冷。大多数歌迷都会带一件连帽衫或薄外套，进了场馆可以脱下，往返地铁站的路上再穿上。
   - q: 场馆附近有什么值得一逛？
-    a: 罗德里格斯兄弟赛车场（Autódromo Hermanos Rodríguez）与体育宫同在一个体育中心内。沿9号线往北坐几站，就是以鲜花和美食闻名的哈迈卡市场（Mercado de Jamaica）。若想去宪法广场（Zócalo）和大神庙（Templo Mayor）所在的历史中心区，可在Chabacano站换乘2号线。
+    a: 罗德里格斯兄弟赛车场（Autódromo Hermanos Rodríguez）与体育宫同在一个体育中心内。去以鲜花和美食闻名的哈迈卡市场（Mercado de Jamaica），可从Velódromo站乘9号线往Tacubaya方向坐两站，在Jamaica站下车。若想去宪法广场（Zócalo）和大神庙（Templo Mayor）所在的历史中心区，可在Chabacano站换乘2号线。
 ---
 
 ## 铜顶之下的十个夜晚
@@ -51,11 +51,11 @@ Fuerza Regida来自美国加利福尼亚州圣贝纳迪诺，主唱赫苏斯·�
 
 ## 进出铜穹顶
 
-大多数歌迷都乘地铁前来。体育宫夹在9号线的两座车站之间：
+大多数歌迷都乘地铁前来。9号线的这三座车站各有不同：
 
 - **Velódromo**站离场馆主入口通道最近
-- **Ciudad Deportiva**站方便前往体育中心南侧
-- **Puebla**站同在9号线，多走几步就到，散场后通常没那么挤
+- **Ciudad Deportiva**站方便从体育中心北侧前往赛车场
+- **Puebla**站同在9号线，从场馆步行过去比到Velódromo站远得多
 
 灯光一亮，数万人同时离场。Avenida Río Churubusco和Viaducto一带的网约车上车点堵得水泄不通，加价也是常事。许多本地人会沿着线路步行一站再上车，或者等上二十分钟，让站台上的人流散去。
 
@@ -67,4 +67,4 @@ Fuerza Regida来自美国加利福尼亚州圣贝纳迪诺，主唱赫苏斯·�
 
 很多游客住在北罗马区（Roma Norte）、康德萨区（Condesa）或历史中心区（Centro Histórico），演出当晚再坐地铁或打车往东去。从历史中心区出发，9号线在Chabacano站与开往宪法广场（Zócalo）方向的2号线相接。白天在大神庙（Templo Mayor）和国家宫（Palacio Nacional）一带走走，晚上再去铜穹顶看演出，安排起来毫不费力。
 
-连看几场的歌迷，常把演出间隙的白天留给哈迈卡市场（Mercado de Jamaica）。这是墨西哥城的大型鲜花与美食市场，从场馆沿9号线往北坐几站，在Jamaica站下车即到。2月2日停演那天，正值圣烛节，城里各处市场和街边摊都能吃到墨西哥粽和玉米热饮（atole）。
+连看几场的歌迷，常把演出间隙的白天留给哈迈卡市场（Mercado de Jamaica）。这是墨西哥城的大型鲜花与美食市场，从Velódromo站乘9号线往Tacubaya方向坐两站，在Jamaica站下车即可。2月2日停演那天，正值圣烛节，城里各处市场和街边摊都能吃到墨西哥粽和玉米热饮（atole）。

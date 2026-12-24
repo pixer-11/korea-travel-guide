@@ -1,6 +1,6 @@
 ---
 title: 'BABYMONSTER CHOOM World Tour: Dates, Tickets & Venue (Mexico City)'
-description: The BABYMONSTER CHOOM World Tour Mexico City date is Thursday, March 11, 2027, and the venue is Palacio de los Deportes, the copper-domed arena beside Ciudad Deportiva Metro station (Line 9).
+description: The BABYMONSTER CHOOM World Tour Mexico City date is Thursday, March 11, 2027, and the venue is Palacio de los Deportes, the copper-domed arena a short walk from Velódromo Metro station (Line 9).
 country: Mexico
 region: Mexico City
 category: event
@@ -31,20 +31,21 @@ gallery: []
 tags:
   - mexico city
   - event
-quickAnswer: The BABYMONSTER CHOOM World Tour Mexico City date is Thursday, March 11, 2027, and the venue is Palacio de los Deportes, the copper-domed arena beside Ciudad Deportiva Metro station (Line 9). Tickets and seating maps are published on ticketmaster.com.mx, and YG Entertainment is the organiser.
+quickAnswer: The BABYMONSTER CHOOM World Tour Mexico City date is Thursday, March 11, 2027, and the venue is Palacio de los Deportes, the copper-domed arena a short walk from Velódromo Metro station (Line 9). Tickets and seating maps are published on ticketmaster.com.mx, and YG Entertainment is the organiser.
 faq:
   - q: When and where is BABYMONSTER's CHOOM World Tour show in Mexico City?
     a: The Mexico City date is Thursday, March 11, 2027, and the venue is Palacio de los Deportes, inside the Ciudad Deportiva Magdalena Mixhuca in the Iztacalco borough.
   - q: Where are tickets sold?
     a: Ticketmaster Mexico (ticketmaster.com.mx) is the official ticket page. It publishes the ticket categories, seating map, prices and door times for the show.
   - q: What's the best way to get to Palacio de los Deportes?
-    a: Take Metro Line 9 (the brown line) to Ciudad Deportiva station, right beside the arena. Velódromo station is also a short walk away. Line 9 connects with Line 2 at Chabacano and with Line 1 at Pantitlán.
+    a: Take Metro Line 9 (the brown line) to Velódromo station, a short walk from the arena. Line 9 connects with Line 2 at Chabacano and with Line 1 at Pantitlán.
   - q: How do people usually get home after the concert?
     a: Many fans walk toward Metro Velódromo or the Viaducto before calling a ride-hailing car, because prices surge as the arena empties. The Metro stops running around midnight, so late finishers usually arrange their ride home in advance.
   - q: What happens outside the venue before the show?
     a: Fans hand out free homemade photocards, stickers and fan-project kits along the approaches to the arena. Official merchandise, including lightsticks, is sold at separate stands that draw their own lines.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A copper dome full of lightsticks
@@ -98,7 +99,7 @@ Official merchandise stands work separately and draw their own long lines. Many 
 
 March 11, 2027, falls on a Thursday, so the commute to the arena crosses evening rush hour.
 
-The Metro is the most direct option. **Ciudad Deportiva station on Line 9 (the brown line)** sits right beside the complex. **Velódromo**, the station before it on the same line, is a short walk away as well. Line 9 links with Line 2 at Chabacano and with Line 1 at Pantitlán, which makes it easy to reach from the Centro Histórico, Roma or Condesa.
+The Metro is the most direct option. Take **Line 9 (the brown line)** to **Velódromo**, a short walk from the arena. Line 9 links with Line 2 at Chabacano and with Line 1 at Pantitlán, which makes it easy to reach from the Centro Histórico, Roma or Condesa.
 
 Traffic on the Viaducto and around the Magdalena Mixhuca gets heavy on show nights. Most concertgoers coming by car or ride-hailing app get dropped a few blocks away and walk the rest.
 

@@ -31,15 +31,16 @@ faq:
   - q: What are the dates of F1 Live Milan 2027?
     a: The programme covers February 18-20, 2027. The main event, F1 The Show, is listed for February 18 at the Unipol Dome.
   - q: Where is the Unipol Dome and how do you get there?
-    a: It is in Santa Giulia, on Milan's south-eastern edge, within walking distance of Milano Rogoredo station. Rogoredo is on metro line M3, which runs directly from Milano Centrale and Duomo, and it is also served by regional and high-speed trains.
+    a: It is in Santa Giulia, on Milan's south-eastern edge, about a 25-minute walk from Milano Rogoredo station. Rogoredo is on metro line M3, which runs directly from Milano Centrale and Duomo, and it is also served by regional and high-speed trains.
   - q: Who appears at F1 The Show?
     a: All 11 teams and 22 drivers of the 2027 grid are billed for the February 18 show.
   - q: Where are tickets sold?
     a: Formula 1 organises the event and publishes the ticket links, categories and prices on its official site, formula1.com.
   - q: Where do visitors usually stay?
-    a: Many stay near Milano Centrale or elsewhere along metro line M3, which gives a direct ride to Rogoredo and the arena without a change.
+    a: Many stay near Milano Centrale or elsewhere along metro line M3, which runs directly to Rogoredo, where you can catch the event shuttle to the arena.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## One arena, the whole grid
@@ -50,7 +51,7 @@ The idea has a precedent. In February 2025, F1 75 Live at The O2 in London put e
 
 ## Getting to the Unipol Dome
 
-Unipol Dome is an indoor arena in Santa Giulia, a redevelopment district on Milan's south-eastern edge. It is a modern venue, nowhere near the old centre. The nearest major hub is Milano Rogoredo, and the arena is within walking distance of it.
+Unipol Dome is an indoor arena in Santa Giulia, a redevelopment district on Milan's south-eastern edge. It is a modern venue, nowhere near the old centre. From the nearest major hub, Milano Rogoredo, take the event shuttle or walk about 25 minutes to the arena. Tram 27 also serves the venue.
 
 Rogoredo works on two levels:
 
@@ -58,7 +59,7 @@ Rogoredo works on two levels:
 - **Rail:** regional and high-speed trains stop at Rogoredo, so fans from Turin, Bologna or Rome can skip the change in the city centre.
 - **Airports:** Linate is the closest to the south-east side of the city. Malpensa trains run to Centrale, and M3 connects from there.
 
-Visitors usually stay near Centrale or along the M3 line. That gives a single direct ride to the venue and back.
+Visitors usually stay near Centrale or along the M3 line. That gives a direct metro ride to Rogoredo and back, with a shuttle or a walk between the station and the arena.
 
 ## Tickets and the programme
 
@@ -76,6 +77,6 @@ Getting around:
 - **After the show:** thousands of people leave together and head for Rogoredo, so many attendees hang back for a while to let the first surge pass.
 - **Taxis:** official white Milan taxis queue at ranks. Ride-hailing in the city is mostly licensed drivers, not cheap peer-to-peer rides.
 
-Milan's evening rhythm matters on show night. Aperitivo runs from early evening, and dinner starts late by northern European standards. Fans coming from the centre often have a spritz near Porta Venezia or Navigli first, then ride M3 south.
+Milan's evening rhythm matters on show night. Aperitivo runs from early evening, and dinner starts late by northern European standards. If you stop for a spritz near Porta Venezia or the Navigli, change to the M3 at Duomo or Centrale respectively for Rogoredo.
 
 A few Italian words help at the gate and the bar: *biglietto* (ticket), *ingresso* (entrance), *uscita* (exit). Arena staff in Milan generally speak English, but signage leads with Italian.

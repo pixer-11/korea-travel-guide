@@ -30,7 +30,7 @@ faq:
   - q: When are Swan Lake and The Nutcracker in Tashkent?
     a: Swan Lake is on 26 December 2026 and The Nutcracker is on 27 December 2026. Both are danced by the Moscow State Academic Theatre "Russian Ballet" at the Peoples' Friendship Palace. Start times are printed on each ticket.
   - q: How do I get to the Peoples' Friendship Palace?
-    a: Take the Chilonzor (red) metro line to the station beside Friendship Square, one stop from Paxtakor. Maps label it Xalqlar Do'stligi or Bunyodkor. Yandex Go taxis also work well, though the square gets crowded after the show.
+    a: Take the Chilonzor (red) metro line to the station beside Friendship Square, one stop from Paxtakor. Get off at Xalqlar Do'stligi and take the exit onto Friendship Square. Yandex Go taxis also work well, though the square gets crowded after the show.
   - q: Which performance is better for children?
     a: 'The Nutcracker is shorter and full of quick, colourful scenes: the Christmas party, the battle with the Mouse King, the snowflakes and the Sugar Plum Fairy. That makes it the usual family choice. Swan Lake is longer and more dramatic.'
   - q: What should I wear, and what do I do with my coat?
@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights, two Tchaikovsky scores
@@ -60,7 +61,7 @@ The palace usually hosts pop concerts and state events, so the sound for a balle
 
 ## Getting to Friendship Square
 
-The metro is the easiest way. The palace sits on the **Chilonzor line** (the red line), one stop from Paxtakor. The station beside the square has been renamed more than once, so maps may show it as Xalqlar Do'stligi or Bunyodkor.
+The metro is the easiest way. The palace sits on the **Chilonzor line** (the red line), one stop from Paxtakor. Get off at Xalqlar Do'stligi and take the exit onto the square in front of the palace.
 
 Tashkent's metro stations are an attraction in their own right, with chandeliers, marble and themed mosaics. The ride doubles as a sightseeing stop.
 

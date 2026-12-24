@@ -46,6 +46,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Two Nights on the Bay
@@ -58,7 +59,7 @@ Expect a hits-heavy, anniversary-shaped evening. Those songs ("My Love", "Uptown
 
 ## The Arena at the Edge of Manila Bay
 
-SM Mall of Asia Arena is a large indoor bowl at the western end of the Mall of Asia complex. It sits on reclaimed land in Bay City, where Pasay meets the water. For concerts it holds up to roughly 20,000 people across a floor area and tiered seating that wraps the stage end.
+SM Mall of Asia Arena is a large indoor bowl in the Mall of Asia complex, at the corner of J.W. Diokno Boulevard and Coral Way. It sits on reclaimed land in Bay City, where Pasay meets the water. For concerts it holds up to roughly 20,000 people across a floor area and tiered seating that wraps the stage end.
 
 From outside it looks like a curved, glass-and-metal shell. Wide plazas around it handle the crowds coming in and out. The SMX Convention Center and SM Mall of Asia itself, one of the largest malls in the country, are both a short walk away. Food, toilets and air-conditioning are therefore never far from the queue.
 

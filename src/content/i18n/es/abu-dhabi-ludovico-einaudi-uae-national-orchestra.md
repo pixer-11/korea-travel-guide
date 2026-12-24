@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-ludovico-einaudi-uae-national-orchestra
-srcHash: 'fe9ca57b0e58'
+srcHash: '614c72f18e30'
 title: 'Ludovico Einaudi y la Orquesta Nacional de los EAU: fechas, entradas y recinto (Abu Dabi)'
 description: El piano del compositor italiano Ludovico Einaudi se une a una orquesta completa, la Orquesta Nacional de los Emiratos Árabes Unidos, en el Etihad Arena de la isla de Yas, en Abu Dabi, el domingo 24 de enero de 2027.
 quickAnswer: El piano del compositor italiano Ludovico Einaudi se une a una orquesta completa, la Orquesta Nacional de los Emiratos Árabes Unidos (UAE National Orchestra), en el Etihad Arena de la isla de Yas (Yas Island), en Abu Dabi, el domingo 24 de enero de 2027. El recinto se levanta frente al mar, en el paseo de Yas Bay. Queda a pocos minutos en coche del aeropuerto internacional de Abu Dabi y a una media hora del centro de la ciudad. El recinto publica los precios de las entradas y los horarios del concierto en sus canales oficiales.
@@ -39,7 +39,7 @@ Las piezas citadas son las que su público suele esperar, no un programa anuncia
 
 ## El Etihad Arena, en Yas Bay
 
-El recinto ocupa el frente marítimo de Yas Bay, en la parte occidental de la isla. Al ser el mayor espacio cubierto de Abu Dabi, nada tiene que ver con una sala de cámara. Su fachada curva y reluciente mira al agua, y a su lado se extiende un paseo de restaurantes y cafeterías a lo largo de la bahía.
+El recinto ocupa el frente marítimo de Yas Bay, en el extremo sur de la isla. Al ser el mayor espacio cubierto de Abu Dabi, nada tiene que ver con una sala de cámara. Su fachada curva y reluciente mira al agua, y a su lado se extiende un paseo de restaurantes y cafeterías a lo largo de la bahía.
 
 En los espectáculos orquestales, el interior suele disponerse con todo el público sentado. Delante del escenario hay una zona de pista, y alrededor se elevan las gradas. Desde la pista se está cerca del piano. Desde las gradas, en cambio, se abarca mejor la orquesta entera desplegada sobre el escenario.
 

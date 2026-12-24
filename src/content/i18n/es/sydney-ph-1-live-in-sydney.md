@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: sydney-ph-1-live-in-sydney
-srcHash: '6d0df85226c8'
+srcHash: 'e0b62adea340'
 title: 'pH-1 Live in Sydney: fecha, entradas y recinto (Sídney)'
 description: pH-1 Live in Sydney es un concierto único en el Liberty Hall de Moore Park, en Sídney, con fecha del 15 de enero de 2027.
-quickAnswer: pH-1 Live in Sydney es un concierto único en el Liberty Hall de Moore Park, en Sídney, con fecha del 15 de enero de 2027. El recinto forma parte del Entertainment Quarter, junto a Fox Studios, y queda a pocos minutos a pie de la parada de tren ligero de Moore Park. Los datos sobre entradas, apertura de puertas y edad mínima figuran en la página de venta del concierto.
+quickAnswer: pH-1 Live in Sydney es un concierto único en el Liberty Hall de Moore Park, en Sídney, con fecha del 15 de enero de 2027. El recinto forma parte del Entertainment Quarter, junto a Disney Studios Australia, y queda a pocos minutos a pie de la parada de tren ligero de Moore Park. Los datos sobre entradas, apertura de puertas y edad mínima figuran en la página de venta del concierto.
 faq:
   - q: ¿Cuándo y dónde es pH-1 Live in Sydney?
     a: La fecha es el 15 de enero de 2027 y el recinto es el Liberty Hall, en el Entertainment Quarter de Moore Park, en Sídney.
@@ -59,7 +59,7 @@ Enero es pleno verano en Sídney. Las noches suelen ser cálidas y la mayoría d
 
 ## Antes y después del concierto
 
-El Entertainment Quarter es un pequeño recinto con restaurantes y bares, algunos de ellos en Bent Street, así que comer allí mismo es la opción más cómoda. Justo al lado se encuentra Fox Studios Australia, y el Sydney Cricket Ground está al otro lado de la calle.
+El Entertainment Quarter es un pequeño recinto con restaurantes y bares, algunos de ellos en Bent Street, así que comer allí mismo es la opción más cómoda. Justo al lado se encuentra Disney Studios Australia, y el Sydney Cricket Ground está al otro lado de la calle.
 
 Para tener más donde elegir, el desvío lógico es Surry Hills. Sus calles están repletas de restaurantes tailandeses, japoneses y coreanos, además de cafeterías y pubs, y muchos quedan a un corto paseo o a una sola parada de tren ligero. Al otro lado, muy cerca, está Paddington, con los bares de Oxford Street.
 

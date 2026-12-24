@@ -51,6 +51,7 @@ eventOffers:
 eventOrganizer:
   name: Live Nation Middle East
   url: https://www.livenation.me/event/ludovico-einaudi-live-in-abu-dhabi-abu-dhabi-tickets-edp1706184
+updatedDate: '2026-12-24'
 ---
 
 ## A piano, an orchestra and an arena by the water
@@ -74,7 +75,7 @@ The pieces above are the ones his audiences usually hope to hear, not a programm
 
 ## Etihad Arena on Yas Bay
 
-The arena sits on the Yas Bay waterfront on the island's western side. It's Abu Dhabi's largest indoor venue, so this is no chamber hall. The building's curved, shimmering facade faces the water, and a promenade of restaurants and cafés lines the bay beside it.
+The arena sits on the Yas Bay waterfront at the southern end of the island. It's Abu Dhabi's largest indoor venue, so this is no chamber hall. The building's curved, shimmering facade faces the water, and a promenade of restaurants and cafés lines the bay beside it.
 
 Inside, an orchestral show usually means a seated layout. There's a floor section in front of the stage and tiered seating rising around it. Seats on the floor put you close to the piano. The raised tiers give you a clearer view of the whole orchestra spread across the stage.
 

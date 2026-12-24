@@ -26,7 +26,7 @@ faq:
   - q: Where can I find tickets and the seating plan?
     a: The organiser publishes ticket links, seating plans and entry conditions on the tour's official channels. Prices are listed there too.
   - q: Where can I eat near the venue?
-    a: Kallang Wave Mall is right next to the stadium and has plenty of casual options. For hawker food, Old Airport Road Food Centre is one Circle Line stop away at Dakota.
+    a: Kallang Wave Mall is right next to the stadium and has plenty of casual options. For hawker food, Old Airport Road Food Centre is near Dakota, two Circle Line stops from Stadium.
   - q: Which songs will Westlife sing?
     a: The setlist isn't public. As an anniversary tour, it's widely expected to cover the band's career, including ballads like "Flying Without Wings" and "My Love".
 aiGenerated: true
@@ -41,6 +41,7 @@ heroImage:
     'y': 43
     top: 40
     bottom: 46
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights of key changes in Kallang
@@ -63,7 +64,7 @@ The organiser publishes ticket links and seating plans on the tour's official ch
 
 ## Inside the Singapore Indoor Stadium
 
-The stadium is easy to spot from the Kallang Basin. It's a broad, pagoda-like roof by the Japanese architect Kenzo Tange, and it has been the city's main indoor concert arena since 1989. Today it sits within the Singapore Sports Hub, beside the domed National Stadium.
+The stadium is easy to spot from the Kallang Basin. It's a broad, pagoda-like roof by the Japanese architect Kenzo Tange, and it has been the city's main indoor concert arena since 1989. Today it is part of The Kallang, formerly the Singapore Sports Hub, beside the domed National Stadium.
 
 Inside, a single bowl of tiered seating wraps around the arena floor. Even the upper rows feel connected to the stage. For concerts the floor usually holds standing or seated sections facing an end stage. The arena seats around 12,000, so it feels intimate next to the stadium shows Westlife play in Ireland and the UK.
 
@@ -73,7 +74,7 @@ The hall is fully air-conditioned and can feel cool after the tropical heat outs
 
 The address is 2 Stadium Walk, and the MRT is the simplest way in.
 
-- **Stadium MRT (Circle Line, CC6)** is the closest station, a short walk from the arena through the Sports Hub.
+- **Stadium MRT (Circle Line, CC6)** is the closest station. Take Exit A, go straight on to OCBC Square and turn left for the arena.
 - **Kallang MRT (East-West Line, EW10)** is a longer walk of about 15 minutes. It suits anyone coming from the airport, Tanjong Pagar or Bugis on the green line.
 - **Taxis and Grab** drop off along Stadium Road. That stretch gets heavily congested as doors approach.
 
@@ -81,9 +82,9 @@ Public transport takes contactless bank cards and EZ-Link cards at the gates. Mo
 
 ## Eating before the show
 
-Kallang Wave Mall sits right beside the stadium and is where most concertgoers eat. It has a supermarket, casual chain restaurants and quick-service counters. The waterfront promenade outside is a pleasant place to wait while the stadium lights come on.
+Kallang Wave Mall sits right beside the stadium and is where most concertgoers eat. It has casual chain restaurants and quick-service counters. Some shops are shut during a renovation that runs until 2028. The waterfront promenade outside is a pleasant place to wait while the stadium lights come on.
 
-For a proper hawker meal, Old Airport Road Food Centre is one stop away at Dakota MRT on the Circle Line. Fans with time to spare often go there first for char kway teow or satay. Leisure Park Kallang, a short walk away, adds a few more restaurants.
+For a proper hawker meal, take the Circle Line two stops from Stadium to Dakota for Old Airport Road Food Centre. Fans with time to spare often go there first for char kway teow or satay. Leisure Park Kallang, a short walk away, adds a few more restaurants.
 
 ## Getting home after the last ballad
 

@@ -48,6 +48,7 @@ faq:
     a: St. Lawrence Market (peameal bacon sandwiches), the Hockey Hall of Fame at Front and Yonge, and the CN Tower and Ripley's Aquarium of Canada are all within about a ten-minute walk. Real Sports Bar & Grill is right on Maple Leaf Square.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three bands, one decade of pop-punk
@@ -100,7 +101,7 @@ There's plenty to do within a ten-minute walk of the arena, which helps if you'r
 
 - **St. Lawrence Market**, east along Front Street, is the classic daytime stop. Its signature dish is the peameal bacon sandwich.
 - **The Hockey Hall of Fame**, at Front and Yonge in Brookfield Place, makes sense if you're already thinking about the Leafs' building.
-- **The CN Tower and Ripley's Aquarium of Canada** stand side by side, a short walk west past the Rogers Centre.
+- **The CN Tower and Ripley's Aquarium of Canada** stand side by side, a short walk west just before Rogers Centre.
 - **Real Sports Bar & Grill**, on Maple Leaf Square, is the default pre-game room and fills up on event nights.
 
 Visitors who stay over usually book near Union Station so they can walk back after the show. The Fairmont Royal York is directly across Front Street from the station. There are also several harbourfront hotels a few blocks south.

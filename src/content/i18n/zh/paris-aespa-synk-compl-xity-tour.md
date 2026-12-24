@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paris-aespa-synk-compl-xity-tour
-srcHash: '1084e0f88606'
+srcHash: '1d94f75e055f'
 title: 'aespa SYNK: COMPLÆXITY巡演巴黎站：日期、门票与场馆'
 description: 'aespa SYNK: COMPLÆXITY巡演巴黎站的日程为2027年2月2日（星期二），场馆是巴黎第十二区贝尔西街区的雅高体育馆（Accor Arena）。'
 quickAnswer: 'aespa SYNK: COMPLÆXITY巡演巴黎站的日程为2027年2月2日（星期二），场馆是巴黎第十二区贝尔西（Bercy）街区的雅高体育馆（Accor Arena）。场馆紧挨地铁6号线和14号线的贝尔西站。演出日历和门票销售都在体育馆官网上。'
@@ -41,9 +41,9 @@ faq:
 
 其他便捷的到达方式：
 
-- **里昂火车站**（Gare de Lyon，RER A线和D线、地铁1号线和14号线）：沿大道向东步行约10–15分钟
+- **里昂火车站**（Gare de Lyon，RER A线和D线、地铁1号线和14号线）：从场馆向西北步行约10分钟
 - **圣埃米利永庭院站**（Cour Saint-Émilion，14号线）：再往前一站，紧邻贝尔西村
-- **车站堤岸站**（Quai de la Gare，6号线）：位于塞纳河对岸，经西蒙娜·德·波伏娃人行桥（Passerelle Simone-de-Beauvoir）过河即到
+- **车站堤岸站**（Quai de la Gare，6号线）：位于塞纳河对岸，过贝尔西桥（Pont de Bercy）即到
 
 演唱会当晚，场馆周边的停车位很快就会停满，所以大多数歌迷都选择公共交通。
 

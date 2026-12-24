@@ -30,20 +30,20 @@ faq:
   - q: When and where is BABYMONSTER's CHOOM concert in Hong Kong?
     a: There are three shows at AsiaWorld-Arena, on Friday, January 8, 2027 at 20:00 and on Saturday, January 9 and Sunday, January 10 at 18:00. The arena is the largest hall at AsiaWorld-Expo on Chek Lap Kok, next to Hong Kong International Airport.
   - q: How do I get to AsiaWorld-Arena?
-    a: Take the MTR Airport Express to AsiaWorld-Expo station, the stop right beside the halls, which trains serve on event days. The cheaper option is the Tung Chung Line to Tung Chung, then a short bus or taxi ride to the airport island.
+    a: Take the MTR Airport Express to AsiaWorld-Expo station, right beside the halls. The cheaper option is the Tung Chung Line to Tung Chung, then a short bus or taxi ride to the airport island.
   - q: Where are tickets sold?
     a: On Cityline, the seller AsiaWorld-Expo names for these shows. Sales opened on September 25, 2026. Ticket sales and transfers outside that platform are the most common source of scams at Hong Kong arena shows.
   - q: Where should I stay for the concert?
     a: Many fans stay at Hong Kong SkyCity Marriott beside AsiaWorld-Expo, the other airport hotels, or in Tung Chung. That keeps the trip home short when the Airport Express queues build after the show.
   - q: What is there to do nearby before the show?
-    a: Tung Chung is next door. From there you can ride Ngong Ping 360 up to the Tian Tan Buddha, shop and eat at Citygate Outlets, or take a bus to the stilt-house village of Tai O.
+    a: Tung Chung is a bus ride away. From there you can ride Ngong Ping 360 up to the Tian Tan Buddha, shop and eat at Citygate Outlets, or take a bus to the stilt-house village of Tai O.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-22'
 eventOrganizer:
   name: Live Nation (HK) Limited
   url: https://www.livenation.hk/
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-24'
 eventOffers:
   url: https://shows.cityline.com/en/2027/babymonsterworldtour.html
 ---
@@ -66,11 +66,11 @@ The hall was built for trade fairs, not opera. Sound is loud and physical rather
 
 ## The Airport Express to the End of the Line
 
-This is the quirk of the venue: you take an airport train to a concert. The MTR Airport Express runs from Hong Kong Station in Central through Kowloon, Tsing Yi and Airport stations. On event days, trains continue one stop further to AsiaWorld-Expo station.
+This is the quirk of the venue: you take an airport train to a concert. The MTR Airport Express runs from Hong Kong Station in Central through Kowloon, Tsing Yi and Airport stations. Stay on for one more stop to AsiaWorld-Expo station.
 
 That last stop sits directly beside the halls. You leave the platform and you're already at the complex. The ride from Central takes roughly half an hour, and seats face forward with luggage racks, so it feels more like a short intercity train than a metro.
 
-The cheaper route is the Tung Chung Line to Tung Chung station, then a bus or taxi across to the airport island. Taxis from Tung Chung are quick. Lantau taxis are the blue ones, and the green urban taxis also run out to the airport.
+The cheaper route is the Tung Chung Line to Tung Chung station, then a bus or taxi across to the airport island. Taxis from Tung Chung are quick. Lantau taxis are blue, and red urban taxis also serve the airport.
 
 ## Where the Tickets Live
 
@@ -85,13 +85,13 @@ A few local habits make the night smoother.
 - **Pay with an Octopus card.** It covers the MTR, buses, convenience stores and most food stalls. Contactless bank cards also work at MTR gates, and Alipay HK and WeChat Pay are common at kiosks.
 - **Bring the official lightstick if you have one.** BABYMONSTER fans, called MONSTIEZ, use the group's official lightstick. At many K-pop shows these sync to the stage lighting, which only works with the genuine article.
 - **Expect freebies outside.** Fans often hand out photocards, stickers and small fan-made gifts near the entrances. Accepting politely is normal, and many people bring a few items of their own to swap.
-- **Stand right on escalators.** Hong Kong keeps the left side clear for walkers, and with a crowd leaving an arena, this rule is strictly kept.
+- **Stand still on escalators.** Hold the handrail on either side.
 
 Cantonese is the local language, but English signage covers the whole MTR and the expo halls. Staff at the arena gates usually switch to English without fuss.
 
 ## Making a Day of Lantau
 
-The concert is far from the city's hotel districts, so many visitors spend the day out west. Tung Chung is one MTR stop from the airport island and has the most to do nearby.
+The concert is far from the city's hotel districts, so many visitors spend the day out west. Tung Chung has plenty to do nearby, and bus S1 runs from the station to AsiaWorld-Expo.
 
 - **Ngong Ping 360**, the cable car from Tung Chung up to the Tian Tan Buddha and Po Lin Monastery. Allow half a day for it.
 - **Citygate Outlets**, the mall right above Tung Chung station, for lunch, shopping and a warm place to sit.

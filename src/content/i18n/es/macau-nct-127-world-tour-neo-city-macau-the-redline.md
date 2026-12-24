@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-nct-127-world-tour-neo-city-macau-the-redline
-srcHash: '90953d22ab12'
+srcHash: '912869843943'
 title: 'NCT 127 World Tour ''NEO CITY: MACAU - THE REDLINE'': fechas, entradas y recinto (Macao)'
 description: 'La quinta gira mundial del grupo de K-pop NCT 127, ''NEO CITY: MACAU - THE REDLINE'', tiene parada en Macao el 16 de enero de 2027, y la venta de entradas empieza el 4 de diciembre.'
 quickAnswer: 'La quinta gira mundial del grupo de K-pop NCT 127, ''NEO CITY: MACAU - THE REDLINE'', tiene parada en Macao el 16 de enero de 2027, y la venta de entradas empieza el 4 de diciembre. La mayoría de los fans que viajan hasta allí llegan desde Hong Kong en el autobús del puente o en ferri, o bien por tierra desde Zhuhai. Lo habitual es alojarse en Cotai o en Taipa, las zonas que concentran los grandes conciertos en pabellón de la ciudad.'
@@ -9,7 +9,7 @@ faq:
   - q: '¿Cuándo es el concierto NEO CITY: THE REDLINE de NCT 127 en Macao?'
     a: La fecha de Macao dentro de la quinta gira mundial de NCT 127 es el sábado 16 de enero de 2027. La venta de entradas empieza el 4 de diciembre.
   - q: ¿Dónde suelen hacerse los grandes conciertos de K-pop en Macao?
-    a: Casi todos los conciertos multitudinarios de K-pop en Macao se hacen en los pabellones cubiertos de los complejos turísticos de Cotai, como el Galaxy Arena, dentro de Galaxy Macau, o el Cotai Arena, dentro de The Venetian Macao. El recinto concreto de este concierto figura en la ficha oficial de venta de entradas.
+    a: Casi todos los conciertos multitudinarios de K-pop en Macao se hacen en los pabellones cubiertos de los complejos turísticos de Cotai, como el Galaxy Arena de Galaxy Macau o The Venetian Arena de The Venetian Macao, donde actuará NCT 127.
   - q: ¿Cómo llegan los fans a Macao desde Hong Kong?
     a: 'Lo más habitual es cruzar el puente Hong Kong-Zhuhai-Macao en autobús lanzadera o tomar un ferri: TurboJet sale desde Sheung Wan, y Cotai Water Jet llega a la Terminal de Ferris de Taipa (Taipa Ferry Terminal), muy cerca de Cotai. Desde las terminales de ferri y los puestos fronterizos, los complejos turísticos ofrecen autobuses lanzadera gratuitos hasta Cotai.'
   - q: ¿Qué moneda necesito en el concierto y en el resto de Macao?
@@ -38,7 +38,7 @@ En Macao, las ventas de K-pop suelen funcionar igual que en el resto de Asia. Es
 
 El nombre del recinto figura en la ficha de venta de entradas. En la práctica, sin embargo, los grandes conciertos de K-pop en Macao se hacen casi siempre en alguno de los pabellones de Cotai, la franja de terreno ganado al mar entre Taipa y Coloane, flanqueada por complejos turísticos integrados.
 
-El Galaxy Arena se encuentra dentro de Galaxy Macau, y el Cotai Arena, dentro de The Venetian Macao. Ambos son pabellones cubiertos integrados en complejos con casino. Para llegar a las puertas, los fans no recorren ninguna calle, sino vestíbulos de hotel, galerías comerciales y zonas de restauración. El veterano Macao Forum, situado en la península junto al Puerto Exterior, acoge eventos de menor escala.
+El Galaxy Arena se encuentra dentro de Galaxy Macau, y The Venetian Arena, dentro de The Venetian Macao. Ambos son pabellones cubiertos integrados en complejos con casino. Para llegar a las puertas, los fans no recorren ninguna calle, sino vestíbulos de hotel, galerías comerciales y zonas de restauración. El veterano Macao Forum, situado en la península junto al Puerto Exterior, acoge eventos de menor escala.
 
 Una noche de concierto en Cotai, al público habitual de fin de semana de los complejos se suma toda la afluencia del espectáculo. Mucho antes de la apertura de puertas, los pasillos cercanos al pabellón ya están llenos de varitas luminosas y pancartas de fans. A la hora de los bises, encontrar un taxi resulta difícil.
 

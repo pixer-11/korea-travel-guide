@@ -40,13 +40,14 @@ faq:
   - q: What is the weather like in Buenos Aires in January?
     a: It's midsummer, so expect hot, humid days and warm nights. The arena itself is indoors, so the heat mostly matters for the walk in and out.
   - q: What is there to do near the arena before the show?
-    a: Palermo Soho's bars and restaurants around Plaza Serrano are a short walk north, and the Villa Crespo outlet shops are on Avenida Aguirre. Parque Centenario and the Argentine Museum of Natural Sciences are to the south.
+    a: Allow time to walk to Palermo Soho's bars and restaurants around Plaza Serrano, and look for Villa Crespo's outlet shops on Calle Aguirre. Parque Centenario and the Argentine Museum of Natural Sciences are to the south.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: DF Entertainment
   url: https://dfentertainment.com/
+updatedDate: '2026-12-24'
 ---
 ## A trio from Toronto, a roof in Villa Crespo
 
@@ -94,6 +95,6 @@ After the encore, the crowd splits three ways. Some walk back toward Dorrego on 
 
 ## Making a night of the neighbourhood
 
-Villa Crespo is one of the city's easier neighbourhoods to spend an afternoon in. Its main draw is the stretch of **outlet clothing shops on Avenida Aguirre and the surrounding streets**. Leafy **Palermo Soho**, packed with bars and restaurants around Plaza Serrano, is a short walk north.
+Villa Crespo is one of the city's easier neighbourhoods to spend an afternoon in. Its main draw is the stretch of **outlet clothing shops on Calle Aguirre and the surrounding streets**. Allow time to walk to leafy **Palermo Soho**, where bars and restaurants cluster around Plaza Serrano.
 
-To the south is **Parque Centenario**, a circular park with a lake and the Argentine Museum of Natural Sciences on its edge. It's a shaded place to spend a hot afternoon before doors open. Visitors flying in for the show often stay in Palermo, which puts the arena within walking distance or one subte stop away.
+To the south is **Parque Centenario**, a circular park with a lake and the Argentine Museum of Natural Sciences on its edge. It's a shaded place to spend a hot afternoon before doors open. Visitors flying in for the show often stay in Palermo, where the journey to the arena depends on which part of the neighbourhood they choose.

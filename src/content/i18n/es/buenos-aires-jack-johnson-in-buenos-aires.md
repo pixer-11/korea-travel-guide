@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-jack-johnson-in-buenos-aires
-srcHash: 'a4946646a9e3'
+srcHash: 'b2806285a609'
 title: 'Jack Johnson en Buenos Aires: fechas, entradas y recinto (Buenos Aires)'
 description: El concierto de Jack Johnson en Buenos Aires es el 5 de febrero de 2027 en el Movistar Arena, en el barrio de Villa Crespo. Es una de las paradas de su gira sudamericana de 2027.
 quickAnswer: El concierto de Jack Johnson en Buenos Aires es el 5 de febrero de 2027 en el Movistar Arena, en el barrio de Villa Crespo, como parte de su gira sudamericana de 2027. El estadio está en la calle Humboldt, a una caminata de las estaciones Dorrego y Malabia de la línea B del subte. La venta de entradas y los pormenores de la noche dependen del propio recinto y de los canales oficiales de la gira.
@@ -64,6 +64,6 @@ En el recinto, el público suele llevar solo lo que cabe en la mano. Los estadio
 
 El estadio queda en uno de los mejores barrios de la ciudad para comer. Villa Crespo fue durante mucho tiempo el corazón de la comunidad judía de Buenos Aires y de su comercio textil. Todavía hoy, calles como Aguirre y Gurruchaga, cerca de la avenida Córdoba, están repletas de tiendas de ropa de outlet.
 
-Hoy, entre Corrientes y Palermo Soho abundan las parrillas de barrio, los cafés y los bares. Hacia el noreste, a pie o en un breve trayecto en taxi, se llega a Plaza Serrano y a la cuadrícula de Palermo Soho. Al oeste, al final de la línea B, está Chacarita con su enorme cementerio.
+Hoy, entre Corrientes y Palermo Soho abundan las parrillas de barrio, los cafés y los bares. Hacia el noreste, a pie o en un breve trayecto en taxi, se llega a Plaza Serrano y a la cuadrícula de Palermo Soho. Al oeste, el enorme cementerio de la Chacarita está junto a la estación Federico Lacroze de la línea B.
 
 Quienes se quedan unos días suelen alojarse en Palermo. Desde allí el estadio queda a un trayecto corto, y los parques de la ciudad y el Rosedal están a mano para una tarde tranquila antes de una velada de canciones acústicas.

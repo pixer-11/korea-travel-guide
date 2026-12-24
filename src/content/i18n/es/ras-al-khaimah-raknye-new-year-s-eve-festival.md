@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: ras-al-khaimah-raknye-new-year-s-eve-festival
-srcHash: '068f6cdcf7a3'
+srcHash: '6929b3202ec4'
 title: 'Festival de Nochevieja RAKNYE: fechas, entradas y recinto (Ras al Jaima)'
 description: El festival de Nochevieja RAKNYE de Ras al Jaima es gratuito. Su fecha es el 31 de diciembre de 2026 y su recinto, el Jais Festival Ground.
-quickAnswer: El festival de Nochevieja RAKNYE de Ras al Jaima (Ras Al Khaimah) es gratuito. Su fecha es el 31 de diciembre de 2026 y su recinto, el Jais Festival Ground. Las puertas abren a las 4 p. m., y a medianoche comienza el RAK NYE Sky Show, un espectáculo de fuegos artificiales y drones. Los visitantes suelen dedicarle toda la tarde y la noche. Ras al Jaima queda a aproximadamente una hora en coche al norte de Dubái.
+quickAnswer: El festival de Nochevieja RAKNYE de Ras al Jaima (Ras Al Khaimah) es gratuito. Su fecha es el 31 de diciembre de 2026 y su recinto, el Jais Festival Ground. Las puertas abren a las 4 p. m., y a medianoche comienza el RAK NYE Sky Show, un espectáculo de fuegos artificiales y drones. Los visitantes suelen dedicarle toda la tarde y la noche. El autobús al festival sale del aparcamiento de la salida 122.
 faq:
   - q: ¿Cuándo y dónde es RAKNYE 2026?
     a: La fecha es el 31 de diciembre de 2026 y el recinto es el Jais Festival Ground, en Ras al Jaima. El festival abre a las 4 p. m. y el RAK NYE Sky Show empieza a medianoche.
   - q: ¿Hace falta entrada para RAKNYE?
-    a: No hay que comprar ninguna entrada, porque RAKNYE es un festival de Nochevieja gratuito. La comida y la bebida del recinto se pagan aparte, y cada puesto muestra sus precios.
+    a: No necesita entrada, pero todos los asistentes, incluidos los niños, deben registrarse previamente. La comida y la bebida del recinto se pagan aparte, y cada puesto muestra sus precios.
   - q: ¿Qué es el RAK NYE Sky Show?
     a: Es el gran final de medianoche, en el que se combinan fuegos artificiales y un espectáculo de drones. Los drones iluminados vuelan en formación para dibujar figuras e imágenes mientras la pirotecnia estalla a su alrededor.
   - q: ¿Cómo se llega a Ras al Jaima desde Dubái en Nochevieja?
-    a: La mayoría va en coche o en taxi hacia el norte por la carretera de los Emiratos (Emirates Road, E311). Con tráfico normal se tarda aproximadamente una hora, pero esa noche el trayecto es mucho más largo. Como el 1 de enero es festivo en los Emiratos Árabes Unidos, muchos visitantes pasan la noche en Ras al Jaima.
+    a: Vaya en coche o en taxi por la E311 hasta el aparcamiento de la salida 122 y tome allí el autobús al festival. En Nochevieja, reserve tiempo de sobra para los atascos. Como el 1 de enero es festivo en los Emiratos Árabes Unidos, muchos visitantes pasan la noche en Ras al Jaima.
   - q: ¿Qué ropa conviene llevar a RAKNYE?
     a: En los actos públicos de los Emiratos Árabes Unidos lo adecuado es una vestimenta discreta, con hombros y rodillas cubiertos. Las noches de diciembre refrescan al oscurecer, así que los asistentes habituales llevan una chaqueta ligera para las horas previas a la medianoche.
 ---
@@ -46,11 +46,11 @@ El recinto debe su nombre al Jebel Jais, la montaña más alta de los Emiratos �
 
 Asistir a RAKNYE no cuesta nada, de modo que no hay que reservar presupuesto para la entrada. Ese carácter abierto también atrae a multitudes enormes. Desde hace años, los fuegos artificiales de Año Nuevo de Ras al Jaima reúnen a visitantes de todos los Emiratos, y en ediciones anteriores el espectáculo ha perseguido varios récords Guinness.
 
-Al ser gratuito, lo que limita la experiencia no son las entradas, sino el espacio y el tráfico. Quienes buscan una buena vista para la medianoche suelen instalarse en algún momento de la noche, en lugar de llegar a las 11:30 p. m. La comida y la bebida del recinto se pagan aparte, y cada puesto muestra sus precios.
+Todos los asistentes necesitan su código QR de registro para acceder al aparcamiento, subir al autobús y entrar en el festival. Quienes buscan una buena vista para la medianoche suelen instalarse en algún momento de la noche, en lugar de llegar a las 11:30 p. m. La comida y la bebida del recinto se pagan aparte, y cada puesto muestra sus precios.
 
 ## Cómo llegar a Ras al Jaima la última noche del año
 
-Ras al Jaima no tiene metro, así que la mayoría de la gente llega en coche o en taxi. Desde Dubái, el trayecto hacia el norte discurre por la carretera de los Emiratos (Emirates Road, E311) y dura aproximadamente una hora con tráfico normal. En Nochevieja, sin embargo, el tráfico no tiene nada de normal.
+Ras al Jaima no tiene metro, así que la mayoría de la gente llega en coche o en taxi. Desde Dubái, tome la salida 119 de la E311 y siga por Al Shuhada Road hacia el aparcamiento de la salida 122, donde sale el autobús al festival. En Nochevieja, conviene salir con tiempo por los atascos.
 
 Estas son las opciones más habituales:
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: auckland-auckland-museum
-srcHash: 'e82b753637f0'
+srcHash: '0c36e9273550'
 title: 'Museo de Auckland (Auckland Museum): guía de viaje (4.7★)'
-description: En lo alto de la colina del Auckland Domain, en Parnell, se alza el Museo de Auckland, a unos 15 minutos a pie de las estaciones de tren de Grafton y Parnell. Con una valoración de 4.7★ (14,969 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En lo alto de la colina del Auckland Domain, en Parnell, se alza el Museo de Auckland, a unos 15 minutos a pie de las estaciones de tren de Grafton y Parnell. Para recorrer con calma las salas maoríes y del Pacífico, la exposición sobre volcanes y las salas conmemorativas de la guerra, conviene reservar entre 2–3 horas. Actualmente abre de 10am–5pm entre semana, amplía su horario hasta las 8:30pm los martes y los fines de semana abre ya a las 9am. Como los horarios varían a lo largo del año, consulte la web oficial antes de ir.
+description: En lo alto de la colina del Auckland Domain, en Parnell, se alza el Museo de Auckland, a unos 10 minutos a pie de la estación de Parnell y a unos 15 de la de Grafton. Con una valoración de 4.7★ (14,969 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
+quickAnswer: En lo alto de la colina del Auckland Domain, en Parnell, se alza el Museo de Auckland, a unos 10 minutos a pie de la estación de Parnell y a unos 15 de la de Grafton. Para recorrer con calma las salas maoríes y del Pacífico, la exposición sobre volcanes y las salas conmemorativas de la guerra, conviene reservar entre 2–3 horas. Actualmente abre de 10am–5pm entre semana, amplía su horario hasta las 8:30pm los martes y los fines de semana abre ya a las 9am. Como los horarios varían a lo largo del año, consulte la web oficial antes de ir.
 faq:
   - q: ¿Cómo se llega al Museo de Auckland en transporte público?
-    a: Tome el tren hasta la estación de Grafton o la de Parnell. Desde cualquiera de las dos hay unos 15 minutos a pie, atravesando el Auckland Domain, hasta el museo, situado en lo alto de la colina de Parnell.
+    a: Tome el tren hasta la estación de Grafton o la de Parnell. El paseo por el Auckland Domain hasta el museo, en lo alto de la colina de Parnell, dura unos 10 minutos desde la estación de Parnell y unos 15 desde la de Grafton.
   - q: ¿Cuánto tiempo conviene dedicar al Museo de Auckland?
     a: Calcule entre 2–3 horas para ver las salas maoríes y del Pacífico, la planta de historia natural y las salas conmemorativas de la guerra. Si reserva el espectáculo cultural, necesitará algo más.
   - q: ¿Abre el Museo de Auckland por la tarde-noche?
@@ -46,6 +46,6 @@ El museo atrae a muchísimo público, así que planificar un poco merece la pena
 
 ## Cómo subir a la colina
 
-El museo está en Parnell, dentro del Auckland Domain, el parque más antiguo de la ciudad. Desde las estaciones de tren de Grafton y Parnell hay unos 15 minutos a pie, cuesta arriba a través del parque. Desde Parnell Road el trayecto es más corto y pasa junto a varias cafeterías. El recinto del museo cuenta con aparcamiento, aunque en los días de mucha afluencia se llena.
+El museo está en Parnell, dentro del Auckland Domain, el parque más antiguo de la ciudad. La subida a pie por el parque lleva unos 10 minutos desde la estación de Parnell y unos 15 desde la de Grafton. Desde Parnell Road el trayecto es más corto y pasa junto a varias cafeterías. El recinto del museo cuenta con aparcamiento, aunque en los días de mucha afluencia se llena.
 
 Al salir, merece la pena quedarse en el Domain. Los invernaderos del Wintergarden quedan a pocos minutos a pie, y colina abajo esperan las tiendas y los restaurantes de Parnell. El Día de Anzac (25 de abril), miles de personas se reúnen ante el Cenotafio para la ceremonia del amanecer; ese día habrá grandes aglomeraciones y el horario será distinto.

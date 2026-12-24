@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-rush-movistar-arena-buenos-aires
-srcHash: 'ebbf02950dd3'
+srcHash: 'ec9bfdebb5ca'
 title: 'Rush en el Movistar Arena de Buenos Aires: fechas, entradas y recinto'
 description: El concierto de la banda canadiense de rock Rush en Buenos Aires es el 15 de enero de 2027, en el Movistar Arena, un recinto cubierto de la calle Humboldt, en Villa Crespo.
 quickAnswer: El concierto de la banda canadiense de rock Rush en Buenos Aires es el 15 de enero de 2027, en el Movistar Arena, un recinto cubierto de la calle Humboldt, en Villa Crespo. Las fechas de sus espectáculos y los enlaces de venta de entradas figuran en el sitio oficial del estadio. La mayoría del público llega en la línea B del subte hasta la estación Dorrego y desde allí camina unas pocas cuadras.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Buenos Aires en enero?
     a: Enero es pleno verano, con días calurosos y húmedos y noches templadas. Como el estadio es cubierto, el calor se nota sobre todo en el trayecto de ida y de vuelta.
   - q: ¿Qué se puede hacer cerca del estadio antes del concierto?
-    a: Hacia el norte, a poca distancia a pie, están los bares y restaurantes de Palermo Soho que rodean la plaza Serrano. Los locales de ropa con precios de fábrica de Villa Crespo se concentran en la avenida Aguirre. Hacia el sur se encuentran el Parque Centenario y el Museo Argentino de Ciencias Naturales.
+    a: Si va a pie a los bares y restaurantes de Palermo Soho que rodean la plaza Serrano, salga con tiempo. Los locales de ropa con precios de fábrica de Villa Crespo se concentran en la calle Aguirre. Hacia el sur se encuentran el Parque Centenario y el Museo Argentino de Ciencias Naturales.
 ---
 
 ## Un trío de Toronto bajo techo en Villa Crespo
@@ -64,6 +64,6 @@ Tras los bises, la multitud se dispersa en tres direcciones. Unos vuelven a pie 
 
 ## El barrio como parte del plan
 
-Villa Crespo es uno de los barrios de la ciudad donde resulta más fácil pasar una tarde. Su principal atractivo es la sucesión de **locales de ropa con precios de fábrica en la avenida Aguirre y las calles de alrededor**. A poca distancia a pie hacia el norte está el arbolado **Palermo Soho**, repleto de bares y restaurantes en torno a la plaza Serrano.
+Villa Crespo es uno de los barrios de la ciudad donde resulta más fácil pasar una tarde. Su principal atractivo es la sucesión de **locales de ropa con precios de fábrica en la calle Aguirre y las calles de alrededor**. Si va a pie al arbolado **Palermo Soho**, reserve tiempo para llegar a la plaza Serrano, rodeada de bares y restaurantes.
 
-Hacia el sur se extiende el **Parque Centenario**, un parque circular con un lago y, en uno de sus bordes, el Museo Argentino de Ciencias Naturales. Su sombra lo convierte en un buen refugio para una tarde calurosa antes de la apertura de puertas. Muchos de los que viajan para el concierto se alojan en Palermo, desde donde el estadio queda a un paseo o a una sola parada de subte.
+Hacia el sur se extiende el **Parque Centenario**, un parque circular con un lago y, en uno de sus bordes, el Museo Argentino de Ciencias Naturales. Su sombra lo convierte en un buen refugio para una tarde calurosa antes de la apertura de puertas. Muchos de los que viajan para el concierto se alojan en Palermo, y el trayecto hasta el estadio depende de la zona del barrio que elijan.

@@ -29,12 +29,12 @@ gallery:
 tags:
   - glasgow
   - event
-quickAnswer: Celtic Connections, Glasgow's folk, roots and world music festival, has its 2027 dates set as 14–31 January, spread across venues around the city with the Glasgow Royal Concert Hall on Buchanan Street as its hub. The festival publishes its full programme and ticket links on its official site. Buchanan Street subway station is right outside the hub.
+quickAnswer: Celtic Connections, Glasgow's folk, roots and world music festival, has its 2027 dates set as 14–31 January, spread across venues around the city with the Glasgow Royal Concert Hall on Buchanan Street as its hub. The festival publishes its full programme and ticket links on its official site. The hub is a short walk up Buchanan Street from the subway station.
 faq:
   - q: What are the dates of Celtic Connections 2027?
     a: The 2027 dates are 14–31 January, eighteen days across venues around Glasgow. The organiser publishes the full programme on the official Celtic Connections site.
   - q: Where is the main venue?
-    a: The hub is the Glasgow Royal Concert Hall at the top of Buchanan Street, where it meets Sauchiehall Street. Buchanan Street subway station is right outside, Queen Street rail station is about five minutes' walk, and Buchanan Bus Station is directly behind the hall.
+    a: The hub is the Glasgow Royal Concert Hall at the top of Buchanan Street, where it meets Sauchiehall Street. Buchanan Street subway station is a short walk downhill, Queen Street rail station is about five minutes' walk, and Buchanan Bus Station is directly behind the hall.
   - q: Do I need a separate ticket for each show?
     a: Yes. Each concert is ticketed individually, and there is no single festival pass. Ticket links for each show are on the official festival site.
   - q: How long do people usually stay?
@@ -46,6 +46,7 @@ draft: false
 eventOrganizer:
   name: Glasgow Life
   url: https://www.glasgowlife.org.uk
+updatedDate: '2026-12-24'
 ---
 
 ## Eighteen nights of folk in a Glasgow winter
@@ -68,7 +69,7 @@ The hub sits at the top of Buchanan Street, where it meets Sauchiehall Street. T
 
 Getting there is straightforward:
 
-- **Subway:** Buchanan Street station, on Glasgow's single circular line, opens almost at the hall's door.
+- **Subway:** get off at Buchanan Street on Glasgow's single circular line and walk up the street to the hall.
 - **Rail:** Glasgow Queen Street is about five minutes' walk downhill. Glasgow Central is a longer walk south.
 - **Coach:** Buchanan Bus Station is directly behind the hall, useful if you are coming in from Edinburgh or elsewhere in Scotland.
 

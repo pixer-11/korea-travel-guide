@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-leon-lai-robbaba-concert-2027
-srcHash: '91d28f20940b'
+srcHash: '66a938ed2daf'
 title: 'Concierto ROBBABA de Leon Lai 2027: fechas, entradas y recinto (Macao)'
 description: El sábado 23 y el domingo 24 de enero de 2027, el concierto ROBBABA de Leon Lai sube al escenario del Galaxy Arena, en el complejo Galaxy Macau de Cotai (Macao).
 quickAnswer: El sábado 23 y el domingo 24 de enero de 2027, el concierto ROBBABA de Leon Lai sube al escenario del Galaxy Arena, en el complejo Galaxy Macau de Cotai (Macao). La organización corre a cargo de Galaxy Macau, que publica las entradas, los detalles del espectáculo y la distribución de los asientos en su página de venta de galaxymacau.com. Se trata de una producción escénica de temática pirata planteada como una «búsqueda musical del tesoro». En el calendario del cantopop de ese enero, ninguna otra cita se parece tanto a una escapada de fin de semana.
@@ -39,7 +39,7 @@ Cotai es un terreno ganado al mar entre Taipa y Coloane. Sus hoteles son tan eno
 Estas son las vías que utiliza la mayoría de los visitantes:
 
 - **Desde Hong Kong:** en ferri hasta la terminal del Puerto Exterior (Outer Harbour) de Macao o la de Taipa, o en autobús transfronterizo por el puente Hong Kong-Zhuhai-Macao.
-- **Desde China continental:** a pie por el paso fronterizo de Portas do Cerco (Border Gate, Gongbei), o por el puesto de Flor de Loto (Lotus), que desemboca directamente en Cotai.
+- **Desde China continental:** cruce a pie por Portas do Cerco (Border Gate, Gongbei) o utilice el paso fronterizo de Hengqin para llegar a Cotai.
 - **Dentro de Macao:** en los autobuses lanzadera gratuitos que los grandes complejos ponen a disposición desde los puertos y los pasos fronterizos, o en la línea Taipa del metro ligero, que recorre el Cotai Strip.
 
 Al terminar el espectáculo, el taxi es el punto débil. Cuando coinciden la salida de dos recintos y un fin de semana de mucho movimiento en los casinos, la parada se llena enseguida. Muchos asistentes eligen alojarse a poca distancia a pie y así se ahorran el problema.

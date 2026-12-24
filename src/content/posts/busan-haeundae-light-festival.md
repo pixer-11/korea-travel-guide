@@ -58,7 +58,7 @@ This edition has a 30-metre light tunnel, six trees up to six metres tall and a 
 
 The festival begins at the subway. Haeundae Station on **Busan Metro Line 2** opens directly onto the top of Gunam-ro. From there it is a straight, gently sloping walk of several hundred metres to the beach.
 
-From central Busan, the ride on Line 2 from Seomyeon takes around half an hour. Trains arriving from Gimhae Airport connect at Sasang or Seomyeon. Nearby parking is limited and the roads clog up on weekend evenings, so most visitors come by metro. A T-money card covers every subway leg.
+From central Busan, the ride on Line 2 from Seomyeon takes around half an hour. From Gimhae Airport, take the Busan–Gimhae Light Rail to Sasang and change to Metro Line 2 for Haeundae. Nearby parking is limited and the roads clog up on weekend evenings, so most visitors come by metro. A T-money card covers every subway leg.
 
 ## Walking the lights the Haeundae way
 

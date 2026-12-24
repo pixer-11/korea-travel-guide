@@ -34,7 +34,7 @@ faq:
   - q: 'When is NCT 127''s NEO CITY: THE REDLINE concert in Macau?'
     a: The Macau stop of NCT 127's 5th world tour takes place on Saturday, January 16, 2027. Ticket sales open on December 4.
   - q: Where do big K-pop concerts in Macau usually take place?
-    a: Most large K-pop shows in Macau play the indoor arenas inside the Cotai resorts, such as Galaxy Arena at Galaxy Macau and Cotai Arena at The Venetian Macao. The ticket listing names the hall for this show.
+    a: Most large K-pop shows in Macau play indoor arenas at Cotai resorts, such as Galaxy Arena at Galaxy Macau and The Venetian Arena at The Venetian Macao, where NCT 127 will perform.
   - q: How do fans get to Macau from Hong Kong?
     a: 'The usual routes are the shuttle bus across the Hong Kong–Zhuhai–Macao Bridge, or a ferry: TurboJet from Sheung Wan, or Cotai Water Jet to Taipa Ferry Terminal near Cotai. Free resort shuttle buses then run from the ferry terminals and border ports to the Cotai resorts.'
   - q: What currency do I need at the concert and around Macau?
@@ -44,6 +44,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## One night in January
@@ -66,7 +67,7 @@ K-pop sales in Macau tend to work the way they do elsewhere in Asia. The main po
 
 The ticket listing names the venue. In practice, though, large K-pop concerts in Macau almost always play one of the Cotai arenas. That is the reclaimed strip between Taipa and Coloane, lined with integrated resorts.
 
-Galaxy Arena sits inside Galaxy Macau, and Cotai Arena is inside The Venetian Macao. Both are indoor halls built into casino resorts. Fans walk to the doors past hotel lobbies, shopping arcades and food courts rather than along a street. The older Macao Forum, on the peninsula near the Outer Harbour, hosts smaller-scale events.
+Galaxy Arena sits inside Galaxy Macau, and The Venetian Arena is inside The Venetian Macao. Both are indoor halls built into casino resorts. Fans walk to the doors past hotel lobbies, shopping arcades and food courts rather than along a street. The older Macao Forum, on the peninsula near the Outer Harbour, hosts smaller-scale events.
 
 On a Cotai show night, a concert crowd lands on top of the normal weekend crowd of resort guests. Corridors near the arena fill with lightsticks and fan banners well before the doors open. Taxis are hard to find around the encore.
 

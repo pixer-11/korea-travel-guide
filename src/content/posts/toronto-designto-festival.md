@@ -37,6 +37,7 @@ faq:
     a: Late January in Toronto is usually below freezing and often windy and snowy. Attendees dress in layers, because a lot of the work is seen from the street.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Ten days, no single front door
@@ -63,7 +64,7 @@ Window installations and drop-in exhibitions usually need nothing but your feet.
 
 Most of the work sits along Toronto's commercial streets, and the TTC links them all:
 
-- **501 Queen streetcar:** runs the full length of Queen Street, through Queen West, past Trinity Bellwoods Park and east to Leslieville.
+- **501 Queen streetcar:** serves Queen West and Trinity Bellwoods Park, with detours downtown and along Gerrard Street East between Broadview and Coxwell.
 - **505 Dundas streetcar:** covers Dundas West and Chinatown.
 - **Line 1 (Yonge–University):** Osgoode and Queen stations put you on Queen Street downtown.
 - **Line 2 (Bloor–Danforth):** for venues north around Bloor Street.

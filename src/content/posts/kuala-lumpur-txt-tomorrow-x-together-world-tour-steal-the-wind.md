@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Five members, one Saturday in March
@@ -66,7 +67,7 @@ The ticketing platform lists every seat category with its price.
 
 Most stadium and arena-scale K-pop concerts in KL have used the Bukit Jalil National Sports Complex, south of the city centre. The complex holds both the National Stadium and a large indoor arena. It sits beside Bukit Jalil LRT station on the Sri Petaling Line.
 
-The organiser's listing names the venue for this show; nothing here assumes it. If the night does land at Bukit Jalil, the complex is roughly 30 minutes by LRT from KL Sentral or the Bukit Bintang area. Pavilion Bukit Jalil, a large mall across the road, is where fans usually eat and shelter before doors.
+The organiser's listing names the venue for this show; nothing here assumes it. If the night does land at Bukit Jalil, the complex is roughly 30 minutes by LRT from KL Sentral or the Bukit Bintang area. For a meal or shelter before doors, take the shuttle from Awan Besar LRT station to Pavilion Bukit Jalil.
 
 ## Afternoon storms and the Hari Raya calendar
 

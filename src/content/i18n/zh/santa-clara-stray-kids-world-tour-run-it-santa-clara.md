@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: santa-clara-stray-kids-world-tour-run-it-santa-clara
-srcHash: '9b65cacbc54f'
+srcHash: '930a1f12bcb7'
 title: Stray Kids世界巡演[RUN IT]圣克拉拉站：日期、门票与场馆信息（圣克拉拉）
 description: Stray Kids世界巡演[RUN IT]圣克拉拉站是一场体育场演出，场地为加利福尼亚州圣克拉拉的李维斯体育场（Levi's Stadium），日期为2027年5月22日。
 quickAnswer: Stray Kids世界巡演[RUN IT]圣克拉拉站是一场体育场演出，场地为加利福尼亚州圣克拉拉的李维斯体育场（Levi's Stadium），日期为2027年5月22日。门票和活动详情见Live Nation官网livenation.com的活动页面。体育场旁边就有Great America站，多数歌迷搭乘VTA轻轨或区域列车前往。
@@ -11,7 +11,7 @@ faq:
   - q: 门票在哪里出售？
     a: 门票见livenation.com上的Live Nation活动页面，座位和场馆信息也都在该页面上，票价同样在那里公布。
   - q: 不开车怎么去李维斯体育场？
-    a: VTA轻轨在Great America站和Lick Mill站停靠，两站步行到体育场都不远。ACE列车和国会走廊线（Capitol Corridor）列车停靠Santa Clara–Great America站。从旧金山出发的观众一般先乘加州火车（Caltrain）到山景城，再换乘轻轨。
+    a: VTA轻轨在Great America站和Lick Mill站停靠，两站步行到体育场都不远。国会走廊线（Capitol Corridor）列车停靠Santa Clara–Great America站，只有部分活动会安排ACE专列停靠。从旧金山出发的观众一般先乘加州火车（Caltrain）到山景城，再换乘轻轨。
   - q: 李维斯体育场对包有什么规定？
     a: 体育场执行NFL透明包政策。带一只小号透明包或小手拿包，安检时最为顺畅。
   - q: 附近哪里吃饭、住宿？
@@ -35,7 +35,7 @@ faq:
 体育场依铁路而建，乘火车进出最为方便。主要方式如下：
 
 - **VTA轻轨**：Great America站和Lick Mill站离入口都只有几步路。
-- **ACE列车和国会走廊线（Capitol Corridor）列车**：这两条区域线路停靠紧挨体育场的Santa Clara–Great America站。
+- **ACE列车和国会走廊线（Capitol Corridor）列车**：国会走廊线列车停靠体育场附近的Santa Clara–Great America站，只有部分活动会安排ACE专列停靠。
 - **加州火车（Caltrain）**：从旧金山出发的观众一般在山景城换乘VTA轻轨。
 - **乘飞机**：最近的机场是圣何塞米内塔国际机场（SJC），在体育场以南，车程不长；旧金山国际机场（SFO）则位于半岛北边，开车约一小时。
 
@@ -56,7 +56,7 @@ K-pop体育场演出的官方周边队伍总是很长。许多歌迷会提前一
 
 记得多带一件外套。5月下旬的圣克拉拉白天通常温暖干燥，但太阳一落山，露天体育场里就会很快凉下来，高层看台尤其如此。
 
-演出前，体育场周边基本只有酒店、写字楼，隔壁还有加州大美洲游乐园（California's Great America）。想好好吃一顿的话，歌迷一般会坐几站轻轨，去山景城的卡斯特罗街（Castro Street）或圣何塞市中心，那里韩国菜、越南菜和墨西哥菜餐馆都很多。
+演出前，体育场周边基本只有酒店、写字楼，隔壁还有加州大美洲游乐园（California's Great America）。想好好吃一顿的话，可以坐轻轨橙线去山景城的卡斯特罗街（Castro Street），或坐绿线去圣何塞市中心，两地都有不少韩国菜、越南菜和墨西哥菜餐馆。
 
 ## 歌迷常住哪里
 

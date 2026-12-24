@@ -25,27 +25,28 @@ gallery: []
 tags:
   - singapore
   - event
-quickAnswer: BoyNextDoor 'Knock On Vol.2' Tour plays Singapore on Saturday, January 23, 2027, at the Singapore Indoor Stadium in Kallang. The arena sits inside the Singapore Sports Hub, a short covered walk from Stadium MRT on the Circle Line, so most fans arrive and leave by train.
+quickAnswer: BoyNextDoor 'Knock On Vol.2' Tour plays Singapore on Saturday, January 23, 2027, at the Singapore Indoor Stadium in Kallang. The arena sits inside The Kallang, formerly Singapore Sports Hub, a short covered walk from Stadium MRT on the Circle Line, so most fans arrive and leave by train.
 faq:
   - q: When and where does BoyNextDoor perform in Singapore?
     a: BoyNextDoor play the Singapore Indoor Stadium in Kallang on Saturday, January 23, 2027, as part of the 'Knock On Vol.2' tour.
   - q: What is the nearest MRT station to the Singapore Indoor Stadium?
-    a: Stadium MRT (CC6) on the Circle Line is the closest, a short and mostly sheltered walk away. Kallang MRT (EW10) on the East-West Line is around 10–15 minutes on foot and often less crowded after the show.
+    a: Stadium MRT (CC6) on the Circle Line is the closest, a short and mostly sheltered walk away. Kallang MRT (EW10) on the East-West Line is a longer walk across Nicoll Highway and often less crowded after the show.
   - q: Where do I find tickets and show times?
     a: Ticketing, seat maps, show times and entry rules are handled by the tour's official promoter and ticketing partner. BoyNextDoor's official channels link to them.
   - q: What is the weather like in Singapore in January?
     a: 'It''s the northeast monsoon season: warm, humid, with frequent heavy showers. Fans usually carry a compact umbrella for outdoor merch queues. The arena itself is air-conditioned.'
   - q: Where can I eat near the venue?
-    a: Kallang Wave Mall, next to the stadium, has a food court, a supermarket and casual restaurants. Old Airport Road Food Centre, a short taxi ride east, is one of Singapore's best-known hawker centres.
+    a: Kallang Wave Mall, next to the stadium, has a food court and casual restaurants. Old Airport Road Food Centre, a short taxi ride east, is one of Singapore's best-known hawker centres.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: iMe
   url: https://ime.co/blog/tour/boynextdoor-tour-knock-on-vol-2-in-singapore/
+updatedDate: '2026-12-24'
 ---
 
-Kallang on a concert Saturday runs on two colours: the green-and-grey of the Sports Hub concrete and the glow of a few thousand lightsticks waiting to be switched on. BoyNextDoor bring their 'Knock On Vol.2' tour to the **Singapore Indoor Stadium on January 23, 2027**. That's one night under the arena's pagoda-style roof, beside the Kallang Basin.
+Kallang on a concert Saturday runs on two colours: the green-and-grey concrete of the stadium complex and the glow of a few thousand lightsticks waiting to be switched on. BoyNextDoor bring their 'Knock On Vol.2' tour to the **Singapore Indoor Stadium on January 23, 2027**. That's one night under the arena's pagoda-style roof, beside the Kallang Basin.
 
 ## One Saturday in Kallang
 
@@ -67,9 +68,9 @@ The bowl is steep, so upper-tier sightlines run fairly direct to the stage. Floo
 
 ## The Stadium MRT walk
 
-Getting here is the easy part. **Stadium MRT (CC6)** on the Circle Line opens almost directly onto the Sports Hub concourse. From there it's a short, mostly sheltered walk past the National Stadium's dome to the Indoor Stadium entrances.
+Getting here is the easy part. **Stadium MRT (CC6)** on the Circle Line opens almost directly onto the concourse at The Kallang. From there it's a short, mostly sheltered walk past the National Stadium's dome to the Indoor Stadium entrances.
 
-The alternative is **Kallang MRT (EW10)** on the East-West Line. It's a longer walk of around 10–15 minutes over the Kallang River, useful when the Circle Line platform backs up after the show.
+The alternative is **Kallang MRT (EW10)** on the East-West Line. Follow the sheltered walkway across Nicoll Highway to The Kallang, a longer route that comes in handy when the Circle Line platform fills up after the show.
 
 After the encore, Stadium station fills fast. Many fans walk to Kallang station or linger at the mall instead of joining the first surge down the escalators. Taxis and ride-hail pickups bunch up along Stadium Boulevard, and waits there stretch out for the same reason.
 
@@ -81,7 +82,7 @@ BoyNextDoor's fandom is called ONEDOOR, and on show night you'll see the officia
 
 - **Freebies:** fans often trade or hand out small photocards and stickers on the concourse before doors open. It's informal, friendly, and usually happens near the entrances.
 - **Queues:** merchandise lines at K-pop shows here typically form hours before doors. Attendees who just want the lightstick usually join early in the day.
-- **Payment:** Singapore runs heavily cashless. Cards and mobile wallets work almost everywhere around the Sports Hub.
+- **Payment:** Singapore runs heavily cashless. Cards and mobile wallets work almost everywhere around The Kallang.
 - **Cameras:** professional cameras with detachable lenses are commonly barred at K-pop concerts. Phone filming rules vary by promoter and are printed on the ticket terms.
 
 Singapore crowds are orderly. Pushing toward the barrier on the floor is frowned on, and staff hold queues firmly by section.
@@ -92,11 +93,11 @@ January falls in Singapore's northeast monsoon season. Afternoon and evening sho
 
 Most of the route from Stadium MRT is under cover, but the merch queues and photocard trading spots are not always sheltered. Fans typically carry a compact umbrella and something to keep printed banners dry. Inside, the arena is air-conditioned and can feel cool after an hour of waiting outdoors, so a light layer is useful.
 
-## Eating around the Sports Hub
+## Eating around The Kallang
 
-**Kallang Wave Mall** sits beside the Indoor Stadium. It has a supermarket, a food court and plenty of casual chain restaurants, and on concert nights it serves as the waiting room for half the audience. Seats go fast in the hours before doors.
+**Kallang Wave Mall** sits beside the Indoor Stadium. It has a food court and casual chain restaurants, and on concert nights it serves as the waiting room for half the audience. Some shops are shut during a renovation that runs until 2028. Seats go fast in the hours before doors.
 
-For a proper Singapore meal, **Old Airport Road Food Centre** is one of the city's best-known hawker centres, a short taxi ride east. Its stalls cover char kway teow, satay and rojak. Closer to the bay, the **Singapore Sports Hub** waterfront path along the Kallang Basin is where people sit and eat takeaway while the stadium lights come on.
+For a proper Singapore meal, **Old Airport Road Food Centre** is one of the city's best-known hawker centres, a short taxi ride east. Its stalls cover char kway teow, satay and rojak. Closer to the bay, the waterfront path at **The Kallang** along the Kallang Basin is where people sit and eat takeaway while the stadium lights come on.
 
 ## Staying nearby and getting home
 

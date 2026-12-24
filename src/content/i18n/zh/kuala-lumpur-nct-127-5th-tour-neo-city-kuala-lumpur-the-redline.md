@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline
-srcHash: 'f7b1c92b7338'
+srcHash: 'e66d7d3df4f2'
 title: NCT 127第五次巡演NEO CITY吉隆坡站（The Redline）：日期、门票与场馆指南（吉隆坡）
 description: NCT 127第五次巡演NEO CITY吉隆坡站（The Redline）的演出日期为2027年1月9日，场地是吉隆坡武吉加里尔（Bukit Jalil）国家体育中心内的Unifi体育馆，很多人仍沿用旧称Axiata体育馆（Axiata Arena）。
 quickAnswer: NCT 127第五次巡演NEO CITY吉隆坡站（The Redline）的演出日期为2027年1月9日，场地是吉隆坡武吉加里尔（Bukit Jalil）国家体育中心内的Unifi体育馆（Unifi Arena），很多人仍习惯称它为Axiata体育馆（Axiata Arena）。离场馆最近的轨道交通站是LRT大城堡线（Sri Petaling Line）的武吉加里尔站，步行到场馆只需几分钟。票档和票价均以本场演出的官方票务平台为准。
@@ -64,4 +64,4 @@ NCT 127的演出自有一套节奏，常跑演唱会的本地歌迷早已驾轻�
 
 来看演出的游客住宿大多二选一。武吉加里尔有不少酒店和服务式公寓，步行就能到场馆，深夜不用为交通发愁。武吉免登的美食、夜生活和住宿选择都更丰富，散场后坐车回去也不算太远。
 
-位于体育中心片区边上的大型商场武吉加里尔柏威年（Pavilion Bukit Jalil），是许多歌迷演出前吃饭、躲避午后酷暑的去处。想好好吃一顿地道的吉隆坡美食，可以去武吉免登的亚罗街（Jalan Alor），沙爹、炒粿条和烤鸡翅一直卖到深夜。不少游客会在演出前后一天去国油双峰塔和吉隆坡城中城公园（KLCC Park）逛逛，或者上午去一趟黑风洞（Batu Caves）。
+位于体育中心以西几公里处的大型商场武吉加里尔柏威年（Pavilion Bukit Jalil），是许多歌迷演出前吃饭、躲避午后酷暑的去处。想好好吃一顿地道的吉隆坡美食，可以去武吉免登的亚罗街（Jalan Alor），沙爹、炒粿条和烤鸡翅一直卖到深夜。不少游客会在演出前后一天去国油双峰塔和吉隆坡城中城公园（KLCC Park）逛逛，或者上午去一趟黑风洞（Batu Caves）。

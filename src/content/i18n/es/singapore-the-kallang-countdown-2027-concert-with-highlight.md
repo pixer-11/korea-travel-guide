@@ -1,28 +1,28 @@
 ---
 lang: es
 slug: singapore-the-kallang-countdown-2027-concert-with-highlight
-srcHash: 'ebc6dee2be7a'
+srcHash: 'f75d916173d7'
 title: 'Concierto Kallang Countdown 2027 con Highlight: fechas, entradas y recinto (Singapur)'
 description: El concierto Kallang Countdown 2027 con Highlight es el 31 de diciembre de 2026 en Stadium Roar, en Kallang (Singapur). El grupo de K-pop encabeza el cartel de esta Nochevieja.
-quickAnswer: El concierto Kallang Countdown 2027 con Highlight es el 31 de diciembre de 2026 en Stadium Roar, en Kallang (Singapur). El grupo de K-pop encabeza el cartel de esta Nochevieja, que completan Mimifly, Yung Raja, Sobs y The Freshman. La estación más cercana es Stadium, de la línea Circle (Circle Line) del MRT. La venta de entradas corresponde al organizador del evento.
+quickAnswer: El concierto Kallang Countdown 2027 con Highlight es el 31 de diciembre de 2026 en Stadium Roar, en Kallang (Singapur). El grupo de K-pop encabeza el cartel de esta Nochevieja, que completan Mimifly, Yung Raja, Sobs y The Freshman. La estación más cercana es Stadium, de la línea Circle (Circle Line) del MRT. Las entradas se venden en BookMyShow Singapore.
 faq:
   - q: ¿Cuándo y dónde es el concierto Kallang Countdown 2027 con Highlight?
-    a: Es el 31 de diciembre de 2026, Nochevieja, en Stadium Roar, dentro del complejo deportivo de Kallang que rodea el Estadio Nacional (National Stadium) de Singapur.
+    a: Es el 31 de diciembre de 2026, Nochevieja, en Stadium Roar, dentro de The Kallang, el complejo deportivo que rodea el Estadio Nacional (National Stadium) de Singapur. La entrada empieza a las 19:30.
   - q: ¿Quién actúa además de Highlight?
     a: Highlight encabeza el cartel, en el que también figuran Mimifly, Yung Raja, Sobs y The Freshman.
   - q: ¿Cuál es la estación de MRT más cercana a Stadium Roar?
-    a: La más próxima es Stadium (CC6), de la línea Circle (Circle Line). Desde Kallang (EW10), en la línea Este-Oeste (East-West Line), el paseo es más largo, pero al terminar el concierto suele haber menos gente.
+    a: La más próxima es Stadium (CC6), de la línea Circle (Circle Line). Para evitar las aglomeraciones de la salida, camine unos nueve minutos hasta Tanjong Rhu (TE23), de la línea Thomson-East Coast, o trece hasta Kallang (EW10), de la línea Este-Oeste (East-West Line).
   - q: ¿Dónde se venden las entradas?
-    a: El organizador del Kallang Countdown gestiona la venta de entradas y las condiciones de acceso.
+    a: En BookMyShow Singapore, como entradas para el móvil y con un máximo de cuatro por cuenta. The Kallang advierte de que no se admiten entradas revendidas.
   - q: ¿Qué conviene llevar a un concierto de Nochevieja al aire libre en Singapur?
-    a: Diciembre es temporada de monzón, de modo que el público suele llevar un chubasquero en lugar de paraguas. También es habitual llevar una batería externa y una tarjeta sin contacto o el móvil para pagar el MRT. Los seguidores de Highlight acostumbran a llevar el lightstick oficial del grupo.
+    a: 'Lo justo: el móvil con la entrada, una tarjeta para el MRT y una batería externa. La entrada incluye agua, un lightstick y un poncho, que se recogen después del control de bolsos. No se permiten paraguas que no se plieguen ni comida o bebida del exterior.'
 ---
 
 ## Un Año Nuevo con K-pop junto al agua en Kallang
 
 Este año, la medianoche en Kallang tiene banda sonora. El 31 de diciembre de 2026, el Kallang Countdown cede su escenario de Nochevieja a Highlight, el grupo surcoreano cuyos cuatro integrantes actúan juntos desde 2009. El escenario del concierto es Stadium Roar, dentro del complejo deportivo que rodea la cúpula del Estadio Nacional (National Stadium).
 
-El espectáculo va ganando intensidad a lo largo de la velada y culmina con la llegada de 2027. Es, por tanto, una noche muy distinta de la que viven las multitudes agolpadas en Marina Bay: aquí el público tiene entrada y mira hacia un escenario, no se pasea por la orilla con la vista puesta en el agua.
+La entrada empieza a las 19:30, el escenario arranca hacia las 20:00 y el espectáculo sigue pasada la medianoche. Para ver los fuegos artificiales no hace falta entrada. The Kallang los anuncia hacia las 21:00, las 23:00, las 23:17 y la medianoche, y las zonas que rodean el concierto son gratuitas. En OCBC Square hay juegos y talleres de manualidades, y en el nivel 2 del Water Sports Centre se proyecta el concierto en una pantalla.
 
 ## Quién actúa: Highlight y los artistas locales
 
@@ -32,22 +32,23 @@ El resto del cartel tiene un marcado acento singapurense:
 
 - **Yung Raja**, rapero de Singapur conocido por combinar versos en inglés y en tamil
 - **Sobs**, banda de indie pop de Singapur
-- **Mimifly**
-- **The Freshman**
+- **Mimifly**, cantante malasia que mezcla el pop con sonidos de Nusantara
+- **The Freshman**, grupo singapurense de mandopop
+- **DJ Inquisitive**, **Estelle Fly** y el grupo de baile K-pop **Z-Axis**
 
 Más que un cabeza de cartel con teloneros, la lista anuncia una noche completa. Muchos asistentes acuden tanto por los artistas locales como por la estrella principal.
 
 ## Cómo llegar a Stadium Roar
 
-Lo más sencillo es el MRT. La estación Stadium (CC6), en la línea Circle (Circle Line), desemboca directamente en el recinto del Sports Hub, y desde allí se llega al estadio en pocos minutos a pie. Desde Kallang (EW10), en la línea Este-Oeste (East-West Line), el trayecto es más largo y discurre por los caminos que bordean el río Kallang. Mucha gente la elige para evitar las aglomeraciones del andén de Stadium.
+Lo más sencillo es el MRT. La estación Stadium (CC6), en la línea Circle (Circle Line), da directamente a The Kallang. Se entra por un control de seguridad asignado, así que compruebe antes el número de puerta de su entrada. Si a la salida los andenes están llenos, camine unos nueve minutos hasta Tanjong Rhu (TE23), en la línea Thomson-East Coast, o unos trece por un paso cubierto hasta Kallang (EW10), en la línea Este-Oeste (East-West Line).
 
 En Nochevieja, el taxi y los vehículos con conductor son poco recomendables. Las calles del complejo y del centro se colapsan, y después de medianoche las tarifas dinámicas de Grab son lo habitual. La mayoría del público llega en tren y, a la salida, camina hasta alguna calle más tranquila antes de pedir un coche.
 
 ## Entradas, acceso y qué esperar dentro
 
-El organizador del Kallang Countdown gestiona la venta de entradas y las condiciones de acceso. Lo que puede pasar por los controles depende de la entrada y de las condiciones del organizador.
+BookMyShow Singapore vende las entradas, con un máximo de cuatro por cuenta, y se muestran en el móvil al entrar. The Kallang advierte de que no dejará pasar a nadie con una entrada revendida. El concierto es de pie y no pueden entrar menores de 12 años ni personas de menos de 1,20 metros. No se permite volver a entrar, así que quédese dentro una vez que haya encontrado sitio.
 
-Como en la mayoría de los conciertos del Sports Hub, en la entrada se revisan los bolsos. En los estadios de Singapur suelen estar restringidos los paraguas grandes, la comida del exterior y las cámaras profesionales. Por lo general, los asistentes van ligeros: móvil, tarjeta, batería externa y, quien lo tenga, un lightstick.
+Entre como muy tarde a las 23:45. En la puerta se revisan los bolsos y no se admiten los que superen 35 x 20 x 30 cm. Tampoco se permiten comida ni bebida del exterior, paraguas que no se plieguen, cámaras profesionales, palos para selfis ni carteles de más de un A3. Las botellas de agua deben ir vacías. La entrada incluye agua, un lightstick y un poncho, que se recogen después del control.
 
 Diciembre coincide con el monzón del noreste en Singapur. Los chaparrones breves e intensos son frecuentes, y al caer la noche el ambiente sigue siendo cálido y húmedo. Además, una multitud de ese tamaño al aire libre retiene el calor.
 
@@ -58,12 +59,12 @@ Un concierto de K-pop tiene sus propias costumbres, y conviene conocerlas.
 - **Lightsticks:** Highlight tiene su propio lightstick oficial, y el mar de luces que se forma a medianoche forma parte del espectáculo. No es imprescindible llevar uno, pero sus dueños suelen sincronizarlos durante la actuación principal.
 - **Cánticos de los fans:** los Light corean los nombres de los integrantes en momentos concretos de cada canción. Sumarse es bienvenido, aunque quedarse en silencio también está bien.
 - **Grabar:** los móviles se alzan durante la propia cuenta atrás. El resto del concierto, quienes estén cerca agradecerán que la pantalla no supere la altura de la cabeza.
-- **Ropa de lluvia:** se llevan chubasqueros y no paraguas, porque un paraguas abierto tapa la vista a todos los que están detrás.
+- **Ropa de lluvia:** póngase el poncho que viene con la entrada, porque un paraguas abierto tapa la vista a quienes están detrás.
 
-En los alrededores del evento casi todo se paga sin efectivo. Los tornos del MRT de Singapur aceptan directamente tarjetas bancarias sin contacto y móviles a través de SimplyGo, así que no hace falta hacer cola en las máquinas expendedoras. En años anteriores, los operadores ferroviarios han ampliado el horario en Nochevieja. Aun así, quienes se quedan hasta la última canción suelen encontrarse con colas largas y lentas para volver a la estación Stadium.
+En los alrededores del evento casi todo se paga sin efectivo. Los puestos de comida del Estadio Nacional aceptan tarjetas Visa, Mastercard, Amex, JCB y UnionPay, pero no Alipay, WeChat Pay ni códigos QR. Los tornos del MRT de Singapur aceptan directamente tarjetas bancarias sin contacto y móviles a través de SimplyGo, así que no hace falta hacer cola en las máquinas expendedoras. En años anteriores, los operadores ferroviarios han ampliado el horario en Nochevieja. Aun así, quienes se quedan hasta la última canción suelen encontrarse con colas largas y lentas para volver a la estación Stadium.
 
 ## Antes y después de medianoche en Kallang
 
-El complejo ofrece opciones para hacer tiempo antes del concierto. Junto al estadio se encuentra Kallang Wave Mall, con patios de comidas y cadenas informales, donde muchos asistentes prefieren comer antes que hacer cola en los puestos del recinto. La ribera de Kallang Basin, llana y fresca por la brisa, invita a pasear.
+El complejo ofrece opciones para hacer tiempo antes del concierto. Junto al estadio se encuentra Kallang Wave Mall, donde muchos asistentes prefieren comer antes que hacer cola en los puestos del recinto, aunque algunos locales están cerrados por obras hasta 2028. La ribera de Kallang Basin, llana y fresca por la brisa, invita a pasear.
 
 Al terminar el concierto, el resto de la ciudad sigue de fiesta. Marina Bay queda a pocas paradas en la línea Circle. Para cenar algo tarde, Geylang Serai y Old Airport Road están cerca, y en Nochevieja algunos puestos de comida callejera de la zona siguen llenos pasada la medianoche.

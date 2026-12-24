@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong
-srcHash: 'd685ac6e6d5b'
+srcHash: '5b9b1d88dfdd'
 title: 'BOYNEXTDOOR - KNOCK ON Vol.2 World Tour en Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: La gira BOYNEXTDOOR - KNOCK ON Vol.2 World Tour llega a Hong Kong los días 16 y 17 de enero de 2027, con dos conciertos en el AsiaWorld-Arena (Hall 1) del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong.
 quickAnswer: Las fechas de BOYNEXTDOOR - KNOCK ON Vol.2 World Tour en Hong Kong son el 16 y el 17 de enero de 2027, en el AsiaWorld-Arena (Hall 1) del AsiaWorld-Expo, recinto situado junto al Aeropuerto Internacional de Hong Kong. Las entradas y el programa del evento figuran en asiaworld-expo.com. Para llegar, lo más cómodo es el Airport Express del MTR, cuya última parada es la estación AsiaWorld-Expo, a un paso de los pabellones.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega al AsiaWorld-Expo en transporte público?
     a: Desde las estaciones de Hong Kong, Kowloon o Tsing Yi, el Airport Express del MTR lleva hasta su última parada, la estación AsiaWorld-Expo, contigua a los pabellones. Otra opción es tomar la línea Tung Chung del MTR hasta Tung Chung y continuar en autobús o taxi.
   - q: ¿Dónde suelen alojarse los fans?
-    a: El Hong Kong SkyCity Marriott está junto al AsiaWorld-Expo, y el Regal Airport Hotel comunica directamente con la terminal. En Tung Chung hay más hoteles en torno a Citygate, a una parada de MTR del Ngong Ping 360.
+    a: El Hong Kong SkyCity Marriott está junto al AsiaWorld-Expo, y el Regal Airport Hotel comunica directamente con la terminal. En Tung Chung hay más hoteles en torno a Citygate, a un corto paseo de la terminal del teleférico Ngong Ping 360.
   - q: ¿Qué más hay en los alrededores?
     a: El teleférico Ngong Ping 360 y el Buda de Tian Tan, el pueblo pesquero de Tai O y el centro comercial Citygate Outlets, en Tung Chung.
 ---
@@ -45,7 +45,7 @@ Dentro del recinto, las filas para comprar productos oficiales se forman mucho a
 
 En enero, Hong Kong vive su temporada fresca y seca: los días suelen ser templados y las noches, junto al agua, algo más frías. Es un buen tiempo para recorrer al aire libre los rincones de Lantau antes del concierto de la noche.
 
-- **Ngong Ping 360:** el teleférico sale de la estación Tung Chung del MTR y asciende hasta el Buda de Tian Tan y el monasterio de Po Lin.
+- **Ngong Ping 360:** el teleférico sale de una terminal a pocos minutos a pie de la estación Tung Chung del MTR y asciende hasta el Buda de Tian Tan y el monasterio de Po Lin.
 - **Tai O:** a este pueblo pesquero de casas sobre pilotes, en la costa occidental de Lantau, se llega en autobús desde Tung Chung.
 - **Citygate Outlets:** este centro comercial, situado sobre la estación de Tung Chung, cuenta con zonas de restauración para cenar temprano.
 

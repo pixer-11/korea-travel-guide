@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: nanterre-d-awards-txt-ateez-p1harmony-k-pop-concert
-srcHash: 'c96556171e5f'
+srcHash: '1fd4cab6d06d'
 title: D Awards（TXT、ATEEZ、P1Harmony K-pop演唱会）：日期、门票与场馆（楠泰尔）
 description: D Awards（TXT、ATEEZ、P1Harmony K-pop演唱会）日程为2027年1月15日至16日，地点为楠泰尔的Plenitude体育馆（Plenitude Arena）。主办方在官网公布日期及2027年购票链接。
 quickAnswer: D Awards（TXT、ATEEZ、P1Harmony K-pop演唱会）日程为2027年1月15日至16日，地点为楠泰尔的Plenitude体育馆（Plenitude Arena）。主办方在官网公布日期及2027年购票链接。体育馆就在拉德芳斯（La Défense）新凯旋门（Grande Arche）后方，从拉德芳斯站（地铁1号线、RER A线）步行约10–15分钟即到。
@@ -78,7 +78,7 @@ RER A线往西的下一站是**楠泰尔省政府站（Nanterre-Préfecture）**
 
 从国外来的观众通常住在拉德芳斯本地，或相邻的库尔布瓦（Courbevoie）和皮托（Puteaux），从这两处都能步行到场馆。住在市中心地铁1号线沿线也行，这条线直通巴黎市区。
 
-安可结束后，拉德芳斯站台很快就会挤满人。不少粉丝宁愿多走一段路去楠泰尔省政府站，或者在商场里等上20分钟，避开第一波人潮。看第二晚演出、次日一早要赶飞机的粉丝，通常会安排乘RER A线前往夏特莱-大堂，再从那里换乘开往戴高乐机场的RER B线。
+安可结束后，拉德芳斯站台很快就会挤满人。不少粉丝宁愿多走一段路去楠泰尔省政府站，或者在商场里等上20分钟，避开第一波人潮。看第二晚演出、次日一早要赶飞机的粉丝，可以乘RER A线到夏特莱-大堂，再换乘开往戴高乐机场2号航站楼（Aéroport Charles de Gaulle 2 TGV）的RER B线。
 
 ## 日期与门票
 

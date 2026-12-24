@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: melbourne-xlov-tour-melbourne
-srcHash: 'ede3f78c9815'
+srcHash: '4eb1c2e5a75f'
 title: XLOV墨尔本巡演：日期、门票与场馆（墨尔本）
 description: XLOV墨尔本站是这支K-pop团体“2027 XLOV Tour L:(O)v or (X) In AUSTRALIA”巡演中的一站，仅演一晚，演出日期为2027年3月26日（星期五），地点为墨尔本圣基尔达的帕莱斯剧院（Palais Theatre）。
 quickAnswer: K-pop团体XLOV的“2027 XLOV Tour L:(O)v or (X) In AUSTRALIA”巡演在墨尔本只有一晚，演出日期为2027年3月26日（星期五），地点为圣基尔达（St Kilda）的帕莱斯剧院（Palais Theatre）。门票和座位图均在澳大利亚Ticketmaster（ticketmaster.com.au）发布。从市中心出发，大多数歌迷会搭电车前往圣基尔达。
@@ -63,6 +63,6 @@ faq:
 
 剧院周边的街道一直热闹到夜里。往内陆方向步行两分钟就是阿克兰街，这里以老派的欧式蛋糕店闻名，橱窗里堆满了芝士蛋糕和咕咕霍夫。菲茨罗伊街（Fitzroy Street）则是酒吧和深夜晚餐的去处。
 
-3月下旬的墨尔本正值初秋，海滨的夜晚通常依旧温和。往南散步不远就是圣基尔达码头（St Kilda Pier），码头尽头的防波堤上栖息着一群小蓝企鹅，天黑后便会上岸，志愿者会提醒游客关掉手机闪光灯。
+3月下旬的墨尔本正值初秋，海滨的夜晚通常依旧温和。沿海滨步道往西北走就能到圣基尔达码头（St Kilda Pier），码头尽头的防波堤上栖息着一群小蓝企鹅，天黑后便会上岸，志愿者会提醒游客关掉手机闪光灯。
 
 留宿的游客一般会住在圣基尔达本地或市中心，两地之间有电车方便往来，周六上午返回也很轻松。

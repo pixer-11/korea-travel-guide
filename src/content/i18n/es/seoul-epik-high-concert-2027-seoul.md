@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-epik-high-concert-2027-seoul
-srcHash: 'c336073a4463'
+srcHash: 'f316c427cb24'
 title: 'Concierto de Epik High 2027 (Seúl): fechas, entradas y recinto (Seúl)'
 description: Las fechas del concierto de Epik High 2027 en Seúl son del 22 al 24 de enero de 2027, y el recinto es el KSPO DOME, situado en el Parque Olímpico (Olympic Park) del distrito de Songpa-gu.
 quickAnswer: Las fechas del concierto de Epik High 2027 en Seúl son del 22 al 24 de enero de 2027, y el recinto es el KSPO DOME, en el Parque Olímpico (Olympic Park) de Songpa-gu. Los horarios de inicio son las 8 de la noche del viernes 22, las 6 de la tarde del sábado 23 y las 4 de la tarde del domingo 24. Desde la estación del Parque Olímpico (Olympic Park Station), con servicio de las líneas 5 y 9, se llega al pabellón en un breve paseo.
@@ -20,7 +20,7 @@ faq:
 
 ## Tres noches bajo una cubierta olímpica de 1988
 
-El concierto de Epik High de 2027 tiene como escenario un pabellón circular. El KSPO DOME se construyó para acoger las pruebas de gimnasia de los Juegos Olímpicos de Seúl de 1988. Su cúpula baja y nervada se alza en el extremo sur del Parque Olímpico (Olympic Park) de Songpa-gu, rodeada de praderas y de antiguas murallas de tierra.
+El concierto de Epik High de 2027 tiene como escenario un pabellón circular. El KSPO DOME se construyó para acoger las pruebas de gimnasia de los Juegos Olímpicos de Seúl de 1988. Su cúpula baja y nervada se alza en el Parque Olímpico (Olympic Park) de Songpa-gu, cerca de la estación del mismo nombre.
 
 Las fechas son del 22 al 24 de enero de 2027, y los tres conciertos tienen lugar en el KSPO DOME. Tablo, Mithra Jin y DJ Tukutz graban discos juntos desde 2003. Durante la mayor parte de ese tiempo han sido el grupo de hip-hop al que recurría el público coreano en busca de canciones sobre el insomnio, el duelo y la esperanza obstinada. Con un repertorio así, encaja bien que ocupen un pabellón de su propia ciudad durante todo un fin de semana.
 
@@ -48,11 +48,11 @@ En metro, el trayecto es sencillo. A la **estación del Parque Olímpico (Olympi
 
 Hay otras formas de llegar:
 
-- **Estación de Mongchontoseong (línea 8):** se encuentra en la esquina noroeste del parque, cerca de la Puerta de la Paz Mundial (World Peace Gate). Para llegar a la cúpula hay que atravesar el parque a pie.
+- **Estación de Mongchontoseong (línea 8):** la salida 1 queda junto a la Puerta de la Paz Mundial (World Peace Gate). Para llegar a la cúpula hay que atravesar el parque a pie.
 - **Estación de Jamsil (líneas 2 y 8):** está a una parada de Mongchontoseong. Muchos aficionados se alojan en los alrededores de Jamsil o de la Lotte World Tower y hacen ese breve trayecto.
 - **Taxi:** puede dejarle en el parque, aunque el tráfico se colapsa frente a los accesos cuando se vacía un pabellón con las entradas agotadas.
 
-Al terminar el concierto, la estación del Parque Olímpico se llena por completo. Muchos asistentes prefieren caminar unos diez minutos hasta Mongchontoseong y subir allí a la línea 8.
+Al terminar el concierto, la estación del Parque Olímpico se llena por completo. Si prefiere la línea 8, reserve tiempo para cruzar el parque a pie hasta la estación de Mongchontoseong.
 
 ## Entradas y asientos
 
@@ -75,8 +75,8 @@ A finales de enero, en Seúl hace auténtico frío. Por la noche, las temperatur
 
 ## Antes y después: el parque en pleno invierno
 
-El Parque Olímpico justifica la llegada temprana que, de todos modos, probablemente ya tenía prevista. En la entrada noroeste, la **Puerta de la Paz Mundial** es un enorme arco alado de hormigón con techos pintados en su parte inferior, levantado en recuerdo de los Juegos de 1988.
+El Parque Olímpico justifica la llegada temprana que, de todos modos, probablemente ya tenía prevista. Junto a la estación de Mongchontoseong, la **Puerta de la Paz Mundial** es un enorme arco alado de hormigón con techos pintados en su parte inferior, levantado en recuerdo de los Juegos de 1988.
 
 Más adentro se encuentra **Mongchontoseong**, una fortaleza de tierra del reino de Baekje con murallas cubiertas de hierba y pasarelas de madera. Muy cerca, un árbol se yergue en solitario sobre una ladera desnuda. Conocido como **Nahol Namu**, es decir, el árbol solitario, es uno de los rincones más fotografiados del parque. El **Museo Hanseong Baekje**, situado dentro del propio recinto del parque, repasa la historia de la fortaleza.
 
-Para cenar, el **callejón gastronómico de Bangi-dong**, junto a la estación de Bangi (línea 5), está repleto de restaurantes de barbacoa y de guisos, y el público del sábado lo llena sin problemas al salir del concierto de las 6 de la tarde. En dirección a Jamsil, **Songridan-gil**, cerca de la estación de Songpanaru, reúne cafeterías y bares. En Jamsil, los patios de comidas del Lotte World Mall ofrecen un refugio cálido al público del domingo por la tarde que regresa hacia el centro.
+Para cenar, el **callejón gastronómico de Bangi-dong**, cerca de la estación de Jamsil, está repleto de restaurantes de barbacoa y de guisos, y el público del sábado lo llena sin problemas al salir del concierto de las 6 de la tarde. En dirección a Jamsil, **Songridan-gil**, cerca de la estación de Songpanaru, reúne cafeterías y bares. En Jamsil, los patios de comidas del Lotte World Mall ofrecen un refugio cálido al público del domingo por la tarde que regresa hacia el centro.

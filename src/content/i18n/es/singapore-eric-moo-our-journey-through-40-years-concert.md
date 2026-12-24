@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-eric-moo-our-journey-through-40-years-concert
-srcHash: '1a1508f8d6a8'
+srcHash: '9fc3e39e0633'
 title: 'Concierto Our Journey Through 40 Years de Eric Moo en Singapur: fecha, entradas y recinto'
 description: El concierto Our Journey Through 40 Years de Eric Moo en Singapur es el domingo 3 de enero de 2027, a las 8 p. m. El recinto es el Resorts World Ballroom, dentro del Resorts World Convention Centre de Sentosa.
 quickAnswer: El concierto Our Journey Through 40 Years de Eric Moo en Singapur es el domingo 3 de enero de 2027, a las 8 p. m. El recinto es el Resorts World Ballroom, dentro del Resorts World Convention Centre de Sentosa. Para llegar, lo más directo es ir en MRT hasta HarbourFront, entrar en VivoCity y tomar allí el Sentosa Express hasta Resorts World Station. El promotor del concierto facilita los precios de las entradas y el plano de asientos.
@@ -83,4 +83,4 @@ Resorts World Sentosa ofrece numerosas opciones para cenar temprano. Los pasillo
 
 Universal Studios Singapore y el Singapore Oceanarium (antes S.E.A. Aquarium) quedan a poca distancia a pie del centro de convenciones. Quienes dedican el día entero a Sentosa suelen combinar uno de ellos con el concierto. Sus horarios cambian a lo largo del año y se publican en la web de Resorts World Sentosa.
 
-Los visitantes de fuera de Singapur se alojan a menudo en alguno de los hoteles del propio resort. Dormir en la isla evita por completo el trayecto de vuelta a tierra firme a última hora del domingo. Las otras bases habituales son HarbourFront y el centro de la ciudad, a un corto trayecto en MRT desde VivoCity.
+Los visitantes de fuera de Singapur se alojan a menudo en alguno de los hoteles del propio resort. Dormir en la isla evita por completo el trayecto de vuelta a tierra firme a última hora del domingo. Las otras zonas habituales son HarbourFront, cuya estación de MRT conecta directamente con VivoCity, y el centro de la ciudad, a un corto trayecto en MRT.

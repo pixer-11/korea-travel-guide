@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-korea-grand-sale
-srcHash: 'd324091ae959'
+srcHash: '944a0dfefa53'
 title: 'Korea Grand Sale: fechas, entradas y sede (Seúl)'
 description: Las fechas de la Korea Grand Sale 2027 son del 23 de diciembre de 2026 al 13 de febrero de 2027. Su sede central es Myeong-dong Noon Square, en Seúl, y en todo el país participan tiendas y comercios en línea.
 quickAnswer: Las fechas de la Korea Grand Sale 2027 son del 23 de diciembre de 2026 al 13 de febrero de 2027. Su sede central es Myeong-dong Noon Square, en Seúl, y en todo el país participan tiendas y comercios en línea. No hay entradas que comprar, porque se trata de una promoción turística y comercial que la Organización de Turismo de Corea (Korea Tourism Organization) dirige a los visitantes extranjeros. Para participar basta con comprar, comer y hacer reservas en los negocios adheridos.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hace falta entrada para la Korea Grand Sale?
     a: No. No es un evento con entrada, sino una promoción turística y comercial. Se participa aprovechando las ofertas de las tiendas, restaurantes, hoteles, aerolíneas y comercios en línea adheridos, que la Organización de Turismo de Corea publica en su plataforma Visit Korea.
   - q: ¿Dónde está Myeong-dong Noon Square y cómo se llega?
-    a: Noon Square se encuentra en el extremo norte de la principal calle comercial de Myeong-dong. La estación de Euljiro 1-ga, de la Línea 2, queda a pocos minutos a pie. También puede bajarse en la estación de Myeong-dong, de la Línea 4, salir por la salida 6 y caminar hacia el norte entre las callejuelas comerciales.
+    a: Noon Square se encuentra en el número 14 de Myeongdong-gil, cerca de la entrada oeste de Myeong-dong. La estación de Euljiro 1-ga, de la Línea 2, queda a pocos minutos a pie. También puede bajarse en la estación de Myeong-dong, de la Línea 4, salir por la salida 6 y caminar hacia el norte entre las callejuelas comerciales.
   - q: ¿Qué conviene llevar para aprovechar las ofertas de la Korea Grand Sale?
     a: El pasaporte. Muchas ofertas están reservadas a los visitantes extranjeros, y además es imprescindible para comprar libre de impuestos en las tiendas con el cartel «Tax Free» o «Tax Refund». En Myeong-dong se acepta tarjeta prácticamente en todas partes.
   - q: ¿Qué más hay cerca de Noon Square?
@@ -26,12 +26,12 @@ Las fechas de la edición de 2027 son del 23 de diciembre de 2026 al 13 de febre
 
 ## Myeong-dong Noon Square, el centro neurálgico
 
-La sede central es Myeong-dong Noon Square, un edificio comercial de varias plantas situado a la entrada norte de la gran calle peatonal de Myeong-dong. Como su fachada da al lado de Euljiro del barrio, resulta el punto de encuentro natural de las rebajas.
+La sede central es Myeong-dong Noon Square, un edificio comercial de varias plantas situado en el número 14 de Myeongdong-gil, cerca de la entrada oeste de Myeong-dong. Por su cercanía a Namdaemun-ro, resulta un punto de encuentro cómodo durante las rebajas.
 
 Llegar es sencillo:
-- Desde la **estación de Euljiro 1-ga (Línea 2)** se llega a pie en pocos minutos al extremo norte de Myeong-dong.
+- Desde la **estación de Euljiro 1-ga (Línea 2)** se llega a pie en pocos minutos a Noon Square.
 - La salida 6 de la **estación de Myeong-dong (Línea 4)** desemboca en el extremo sur de la calle comercial principal. Desde allí se camina hacia el norte entre las callejuelas.
-- Frente al extremo de Euljiro, al otro lado de la calle, se alza el **establecimiento principal de los grandes almacenes Lotte (Lotte Department Store)**. Muchos visitantes recorren ambos.
+- El **establecimiento principal de los grandes almacenes Lotte (Lotte Department Store)** queda a poca distancia a pie de Noon Square y muchos visitantes aprovechan para visitar ambos.
 
 Más allá de Noon Square, las rebajas se extienden por todo el país, con comercios físicos en otras ciudades y participación en línea. La Organización de Turismo de Corea publica en su plataforma Visit Korea la lista de negocios adheridos y las ofertas vigentes.
 
@@ -63,6 +63,6 @@ A poca distancia a pie:
 
 ## Cómo aprovechar las fechas
 
-Siete semanas de rebajas dan para mucho, y la mayoría de los visitantes las encajan en un viaje normal en lugar de organizar el viaje en torno a ellas. A finales de diciembre, las luces navideñas adornan Myeong-dong y las fachadas de los grandes almacenes situados frente a Noon Square. Enero es el tramo más frío, y lo normal son mañanas bajo cero.
+Siete semanas de rebajas dan para mucho, y la mayoría de los visitantes las encajan en un viaje normal en lugar de organizar el viaje en torno a ellas. A finales de diciembre, las luces navideñas adornan Myeong-dong y las fachadas de los grandes almacenes cercanos. Enero es el tramo más frío, y lo normal son mañanas bajo cero.
 
 Prepare la maleta para un frío de verdad: aquí la ropa térmica y los guantes importan más que cualquier cupón. La mayoría de los visitantes se aloja en el propio Myeong-dong o en las zonas de Euljiro y Jongno. Así se puede volver andando al hotel con las compras del día, sin tener que cargarlas por toda la red de metro.

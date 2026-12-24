@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: munich-die-fantastischen-vier-munich-shows
-srcHash: '088d9c4f85b1'
+srcHash: '24f40e1c2877'
 title: 神奇四人组慕尼黑演唱会：日期、门票与场馆（慕尼黑）
 description: 神奇四人组（Die Fantastischen Vier）告别巡演“末班车”（Der letzte Bus）慕尼黑站共两场，日程为2027年1月17日和18日，地点为奥林匹克公园内的慕尼黑奥林匹克体育馆（Olympiahalle München），两场门票均已售罄。
 quickAnswer: 神奇四人组（Die Fantastischen Vier）告别巡演“末班车”（Der letzte Bus）慕尼黑站共两场，日程为2027年1月17日和18日，地点为慕尼黑奥林匹克公园（Olympiapark）内的慕尼黑奥林匹克体育馆（Olympiahalle München），两场门票均已售罄。手握门票的乐迷大多乘地铁U3线到奥林匹克中心站（Olympiazentrum），再穿过公园步行约十分钟即可抵达场馆。
@@ -15,7 +15,7 @@ faq:
   - q: 不懂德语，也能享受这场演出吗？
     a: 完全可以。说唱和曲间的聊天虽然都用德语，但现场的感染力来自全场观众齐声高唱《Die da!?!》《Sie ist weg》《MfG》等热门歌曲。不必句句听懂，也能感受到那股热度。
   - q: 场馆周边还有什么可看？
-    a: 奥林匹克体育馆位于奥林匹克公园之中，紧邻奥林匹克塔（Olympiaturm）、奥林匹克山（Olympiaberg）和奥林匹克体育场（Olympiastadion）。宝马世界（BMW Welt）和宝马博物馆就在Lerchenauer Straße对面。
+    a: 奥林匹克体育馆位于奥林匹克公园之中，紧邻奥林匹克塔（Olympiaturm）、奥林匹克山（Olympiaberg）和奥林匹克体育场（Olympiastadion）。宝马世界（BMW Welt）就在公园边上，穿过Lerchenauer Straße便是宝马博物馆。
 ---
 
 ## 两个夜晚，一趟末班车
@@ -43,7 +43,7 @@ faq:
 
 馆内是一座大型室内场馆：舞台前方为站席内场，四周是层层升高的看台座位。这样的格局很适合说唱演出——内场会变成一整片跳动的人潮，高层看台则能毫无遮挡地俯瞰灯光。
 
-场馆位于城市北部的奥林匹克公园内，距玛利亚广场（Marienplatz）约4 km，附近矗立着奥林匹克电视塔（Olympiaturm）。Lerchenauer Straße对面便是宝马世界（BMW Welt）和宝马博物馆。
+场馆位于城市北部的奥林匹克公园内，距玛利亚广场（Marienplatz）约4 km，附近矗立着奥林匹克电视塔（Olympiaturm）。宝马世界（BMW Welt）位于公园边缘，Lerchenauer Straße对面便是宝马博物馆。
 
 ## 乘U3线前往奥林匹克中心站
 
@@ -71,7 +71,7 @@ faq:
 
 - **奥林匹克塔（Olympiaturm）**：塔和观景台自2024年6月1日起关闭翻修，公园运营方预计2027年10月起重新开放。
 - **奥林匹克山（Olympiaberg）**：由战时瓦砾堆成的绿草山丘。冬季登顶路程不长，但路面常常湿滑，山顶可将屋顶和市区尽收眼底，天气晴朗时还能远眺阿尔卑斯山。
-- **宝马世界（BMW Welt）**：位于Lerchenauer Straße对面的玻璃钢结构展厅，开放时间内可免费入内参观。
+- **宝马世界（BMW Welt）**：位于奥林匹克公园边缘的玻璃钢结构展厅，开放时间内可免费入内参观。
 
 散场后，人潮大多乘U3线分散回施瓦宾（Schwabing）和市中心。往南几站的Münchner Freiheit，是许多乐迷回家路上下车喝杯啤酒、吃点夜宵的去处。
 

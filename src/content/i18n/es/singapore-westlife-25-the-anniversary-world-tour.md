@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-westlife-25-the-anniversary-world-tour
-srcHash: '1bcfcf6140c7'
+srcHash: '844af1e7073d'
 title: 'Westlife 25: The Anniversary World Tour en Singapur: fechas, entradas y recinto'
 description: 'Westlife 25: The Anniversary World Tour pasa por Singapur el 16 y el 17 de enero de 2027, con dos conciertos en el Singapore Indoor Stadium de Kallang.'
 quickAnswer: 'Westlife 25: The Anniversary World Tour pasa por Singapur el 16 y el 17 de enero de 2027, con dos conciertos en el Singapore Indoor Stadium de Kallang. Los enlaces de venta de entradas y los planos de asientos están en los canales oficiales de la gira, donde los publica el organizador. La estación más cercana a los accesos es Stadium, en la línea Circle (Circle Line) del MRT.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se pueden consultar las entradas y el plano de asientos?
     a: En los canales oficiales de la gira, el organizador publica los enlaces de venta, los planos de asientos y las condiciones de acceso. Allí figuran también los precios.
   - q: ¿Dónde se puede comer cerca del recinto?
-    a: Justo al lado del estadio se encuentra el centro comercial Kallang Wave Mall, con muchas opciones informales. Si prefiere la comida de los puestos tradicionales, el Old Airport Road Food Centre queda a una sola parada en la línea Circle, en la estación Dakota.
+    a: Justo al lado del estadio se encuentra el centro comercial Kallang Wave Mall, con muchas opciones informales. Si prefiere la comida de los puestos tradicionales, el Old Airport Road Food Centre queda cerca de Dakota, a dos paradas de Stadium en la línea Circle.
   - q: ¿Qué canciones interpretará Westlife?
     a: El repertorio no se ha hecho público. Al tratarse de una gira de aniversario, se espera que repase toda la trayectoria del grupo, con baladas como «Flying Without Wings» y «My Love».
 ---
@@ -38,7 +38,7 @@ En los canales oficiales de la gira, el organizador publica los enlaces de venta
 
 ## El Singapore Indoor Stadium por dentro
 
-Desde la bahía de Kallang (Kallang Basin), el estadio se reconoce enseguida por su amplia cubierta, que recuerda a una pagoda. Lo diseñó el arquitecto japonés Kenzo Tange y, desde 1989, es el principal recinto cubierto de conciertos de la ciudad. Hoy forma parte del complejo Singapore Sports Hub, junto a la cúpula del Estadio Nacional.
+Desde la bahía de Kallang (Kallang Basin), el estadio se reconoce enseguida por su amplia cubierta, que recuerda a una pagoda. Lo diseñó el arquitecto japonés Kenzo Tange y, desde 1989, es el principal recinto cubierto de conciertos de la ciudad. Hoy forma parte de The Kallang, el antiguo Singapore Sports Hub, junto a la cúpula del Estadio Nacional.
 
 En el interior, unas gradas escalonadas forman un único anillo en torno a la pista. Incluso desde las filas más altas se siente cercanía con el escenario. En los conciertos, la pista suele acoger zonas de público de pie o sentado frente a un escenario situado en uno de los fondos. Con un aforo de unas 12.000 personas, el ambiente resulta íntimo si se compara con los estadios que Westlife llena en Irlanda y el Reino Unido.
 
@@ -48,7 +48,7 @@ El pabellón está totalmente climatizado y, tras el calor tropical del exterior
 
 El recinto se encuentra en 2 Stadium Walk y la forma más sencilla de llegar es en MRT.
 
-- **Stadium MRT (línea Circle, CC6)** es la estación más cercana; desde ella se llega al recinto en un paseo corto a través del Sports Hub.
+- **Stadium MRT (línea Circle, CC6)** es la estación más cercana. Tome la salida A, siga recto hasta OCBC Square y gire a la izquierda.
 - **Kallang MRT (línea Este-Oeste, EW10)** obliga a caminar más, unos 15 minutos. Conviene a quien llega por la línea verde desde el aeropuerto, Tanjong Pagar o Bugis.
 - **Los taxis y los coches de Grab** dejan a los pasajeros a lo largo de Stadium Road, un tramo que se congestiona mucho a medida que se acerca la hora de apertura de puertas.
 
@@ -56,9 +56,9 @@ En los tornos del transporte público se aceptan tarjetas bancarias sin contacto
 
 ## Dónde comer antes del concierto
 
-Pegado al estadio está el Kallang Wave Mall, donde come la mayor parte del público. Tiene un supermercado, restaurantes informales de cadena y mostradores de comida rápida. Fuera, el paseo junto al agua es un lugar agradable para esperar mientras se encienden las luces del estadio.
+Pegado al estadio está el Kallang Wave Mall, donde come la mayor parte del público. Tiene restaurantes informales de cadena y mostradores de comida rápida. Está en obras hasta 2028, así que algunos locales están cerrados. Fuera, el paseo junto al agua es un lugar agradable para esperar mientras se encienden las luces del estadio.
 
-Para comer como es debido en un centro de puestos tradicionales, el Old Airport Road Food Centre queda a una parada, en la estación Dakota de la línea Circle. Los seguidores que van con tiempo suelen pasar antes por allí a tomar un char kway teow o unos satay. A pocos minutos a pie, el Leisure Park Kallang suma algunos restaurantes más.
+Para comer como es debido en un centro de puestos tradicionales, tome la línea Circle dos paradas hasta Dakota, cerca del Old Airport Road Food Centre. Los seguidores que van con tiempo suelen pasar antes por allí a tomar un char kway teow o unos satay. A pocos minutos a pie, el Leisure Park Kallang suma algunos restaurantes más.
 
 ## La vuelta a casa tras la última balada
 

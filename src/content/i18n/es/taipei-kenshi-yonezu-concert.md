@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-kenshi-yonezu-concert
-srcHash: 'cc26ea90d5ab'
+srcHash: 'd7ac6cc50488'
 title: 'Concierto de Kenshi Yonezu en Taipéi: fechas, entradas y recinto'
 description: Kenshi Yonezu actúa dos noches en Taipéi, el 26 y el 27 de diciembre de 2026, en el Taipei Dome, situado en el distrito de Xinyi.
 quickAnswer: Kenshi Yonezu tiene dos noches programadas en Taipéi, el 26 y el 27 de diciembre de 2026, en el Taipei Dome del distrito de Xinyi. Ambos conciertos forman parte de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST, y con ellos se convierte en el primer solista japonés que encabeza un cartel en este recinto. La parada más cercana es la estación Memorial de Sun Yat-sen (Sun Yat-sen Memorial Hall Station), en la línea azul del metro.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Tienen estos conciertos un carácter histórico para el recinto?
     a: Sí. Kenshi Yonezu es el primer solista japonés que encabeza un cartel en el Taipei Dome.
   - q: ¿Qué se puede hacer cerca del Taipei Dome antes o después del concierto?
-    a: Justo al lado se encuentra el Parque Cultural y Creativo de Songshan, y el parque que rodea el Memorial de Sun Yat-sen queda a un breve paseo (el edificio está cerrado por reforma). El Taipei 101 está a una parada de metro hacia el este. Para cenar tarde, el mercado nocturno de la calle Raohe se halla junto a la estación de Songshan, en la línea verde.
+    a: Justo al lado se encuentra el Parque Cultural y Creativo de Songshan, y el parque que rodea el Memorial de Sun Yat-sen queda a un breve paseo (el edificio está cerrado por reforma). El Taipei 101 queda a unos 10 minutos a pie de la estación de Taipei City Hall, una parada hacia el este en la línea azul. Para cenar tarde, el mercado nocturno de la calle Raohe se halla junto a la estación de Songshan, en la línea verde.
 ---
 
 ## Dos noches y un hito para el Dome
@@ -53,6 +53,6 @@ El Dome forma parte de un complejo más amplio que incluye un centro comercial. 
 - **Parque Cultural y Creativo de Songshan:** antigua fábrica de tabaco situada justo al lado, cuyos edificios de ladrillo albergan tiendas de diseño y cafeterías.
 - **Parque del Memorial de Sun Yat-sen:** a un breve paseo hacia el sur, con una vista despejada del Taipei 101. El edificio está cerrado por reforma desde febrero de 2024, pero el parque sigue abierto.
 - **Mercado nocturno de la calle Raohe:** se llega en la línea verde hasta la estación de Songshan. Famoso por los bollos de pimienta que se venden junto a la entrada, mantiene el bullicio hasta bien entrada la noche.
-- **Taipei 101 y los centros comerciales de Xinyi:** a una parada de metro hacia el este, o a unos 15 minutos a pie.
+- **Taipei 101 y los centros comerciales de Xinyi:** tome la línea azul una parada hasta Taipei City Hall y camine unos 10 minutos desde la salida 2 hasta el Taipei 101.
 
 Como hay dos noches en el calendario, muchos viajeros aprovechan el día intermedio para visitar Jiufen o las aguas termales de Beitou, dos excursiones sencillas desde el centro de Taipéi.

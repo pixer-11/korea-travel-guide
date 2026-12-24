@@ -41,7 +41,7 @@ faq:
     a: Most crowds head straight for Hung Hom Station, and the walkways move slowly for the first 20 minutes or so. Many fans walk to Tsim Sha Tsui East or Whampoa instead, or take a taxi from the Hung Hom Station rank.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Focus Entertainment Limited
@@ -80,7 +80,7 @@ The Coliseum is built right up against **Hung Hom Station**, on the MTR East Rai
 Other routes in:
 
 - **Cross-harbour buses** stop at the Hung Hom tunnel toll plaza, a short walk away
-- **Star Ferry** boats reach Hung Hom ferry pier from Central and Wan Chai on some routes
+- **Fortune Ferry** runs from Central to Hung Hom (South) Ferry Pier
 - **On foot** from Tsim Sha Tsui East along the harbourfront promenade takes about 20 minutes
 
 Late December in Hong Kong is usually cool and dry. A light jacket is enough for the walk.

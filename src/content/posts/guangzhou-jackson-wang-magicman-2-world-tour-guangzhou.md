@@ -35,7 +35,7 @@ faq:
   - q: What are the dates and venue for Jackson Wang's MAGICMAN 2 show in Guangzhou?
     a: There are two shows, on December 26 and 27, 2026. Both are at Guangzhou Gymnasium Hall 1 on Baiyun Avenue South in Baiyun District.
   - q: How do I get to Guangzhou Gymnasium by metro?
-    a: Take Guangzhou Metro Line 2 to Baiyun Park station, then walk roughly a quarter of an hour to the gymnasium. Line 2 also stops at Guangzhou Railway Station and Gongyuanqian, so most of the central city reaches it without changing trains.
+    a: Take Guangzhou Metro Line 12 to Guangzhou Gymnasium station or walk from Baiyun Park station on Line 2. Line 2 also stops at Guangzhou Railway Station and Gongyuanqian, so most of the central city reaches it without changing trains.
   - q: Can foreigners attend with a real-name ticket?
     a: Yes. Mainland concerts normally use real-name ticketing, and international fans register with their passport. The same passport is shown at the gate, and staff match it to the ticket.
   - q: Where are tickets sold?
@@ -44,6 +44,7 @@ faq:
     a: Baiyun Mountain rises directly behind the gymnasium, with forest trails, a cable car and views from Moxing Ling. Most visitors give it half a day. Dim sum in Yuexiu or Tianhe and an evening Pearl River cruise are other easy additions.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights under the white roofs
@@ -62,7 +63,7 @@ Since going solo he has worked largely through his own label, Team Wang. He move
 
 The gymnasium is on Baiyun Avenue South, north of the old city centre in Baiyun District. On a concert evening the wide plaza in front of the halls fills up hours ahead of the music. Fans trade handmade fan items, pose with banners and take photographs against the curved roofs.
 
-- **Metro:** Line 2 runs beneath Baiyun Avenue, and Baiyun Park station is the stop closest to the gymnasium. The walk from the station takes roughly a quarter of an hour.
+- **Metro:** Take Line 12 to Guangzhou Gymnasium station or walk from Baiyun Park station on Line 2.
 - **From the centre:** Line 2 also serves Guangzhou Railway Station and Gongyuanqian, so you can ride straight up from Yuexiu without a transfer.
 - **Taxi and ride-hailing:** DiDi works throughout the city. After the show, though, the drop-off lanes on Baiyun Avenue jam badly, and many fans walk a few blocks before trying to get a car.
 

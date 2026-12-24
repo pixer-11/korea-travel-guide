@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: gisborne-rhythm-and-vines
-srcHash: '20cbba885efe'
+srcHash: '0db328810688'
 title: Rhythm and Vines音乐节：日期、门票与场地（吉斯伯恩）
 description: Rhythm and Vines音乐节在新西兰吉斯伯恩的怀奥希卡酒庄（Waiohika Estate）举办，日程为2026年12月28日至31日，以跨年夜收尾。
 quickAnswer: Rhythm and Vines音乐节在新西兰吉斯伯恩的怀奥希卡酒庄（Waiohika Estate）举办，日程为2026年12月28日至31日，最后一天正是跨年夜。门票、露营方案和演出阵容均由主办方在音乐节官网公布。多数乐迷乘飞机抵达吉斯伯恩机场，或沿2号国道（State Highway 2）自驾前往，不少人就在舞台附近露营。
@@ -74,7 +74,7 @@ faq:
 
 音乐节前后在吉斯伯恩多留一两天，很值得。
 
-- **怀努伊海滩**（Wainui Beach）就在市区北边，是一片绵长的冲浪海滩，想下海恢复元气，这里是不二之选。
+- **怀努伊海滩**（Wainui Beach）位于市区东边，是一片绵长的冲浪海滩，想下海恢复元气，这里是不二之选。
 - **米德韦海滩**（Midway Beach）离市区更近，水势平缓，适合游泳。
 - **蒂蒂朗伊山**（Titirangi，又称凯蒂山 Kaiti Hill）上有观景台，可以俯瞰港口、波弗蒂湾（Poverty Bay）和整座城市。
 - **泰拉怀蒂博物馆**（Tairāwhiti Museum）讲述了本地区毛利人和早期移民的历史。

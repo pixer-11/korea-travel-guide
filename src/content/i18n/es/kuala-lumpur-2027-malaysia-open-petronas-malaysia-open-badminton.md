@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton
-srcHash: 'bada07037daa'
+srcHash: '07a215eb5db6'
 title: 'Open de Malasia de bádminton 2027 (Petronas Malaysia Open): fechas, entradas y sede (Kuala Lumpur)'
 description: Las fechas del Open de Malasia de bádminton 2027 (Petronas Malaysia Open) son del 21 al 31 de enero de 2027. La sede es el Unifi Arena, el pabellón de Bukit Jalil, en Kuala Lumpur, conocido durante años como Axiata Arena.
 quickAnswer: Las fechas del Open de Malasia de bádminton 2027 (Petronas Malaysia Open) son del 21 al 31 de enero de 2027. Su sede es el Unifi Arena, el pabellón de Bukit Jalil, en Kuala Lumpur, que durante años se llamó Axiata Arena. Este torneo BWF Super 1000 dura once días y abre el World Tour de 2027. Además, es la primera competición que adopta el nuevo sistema de puntuación 3x15. Las entradas salieron a la venta el 24 de noviembre de 2026 en ticket2u.com.my.
@@ -15,7 +15,7 @@ faq:
   - q: ¿En qué consiste el nuevo sistema de puntuación 3x15?
     a: Los partidos se juegan al mejor de tres juegos, y cada juego termina a los 15 puntos. El Open de Malasia 2027 es la primera competición que emplea este sistema, vigente durante todo el calendario del BWF World Tour 2027–2028.
   - q: ¿Qué se puede hacer cerca de la sede entre sesiones?
-    a: Junto al complejo está el centro comercial Pavilion Bukit Jalil, con patios de comidas y restaurantes. Muy cerca queda también el Parque Recreativo de Bukit Jalil (Bukit Jalil Recreational Park). A una sola parada de LRT, Sri Petaling es famoso por sus restaurantes chinos y mamak.
+    a: Desde la estación de LRT Awan Besar puede tomar un autobús lanzadera al centro comercial Pavilion Bukit Jalil, con patios de comidas y restaurantes. Muy cerca queda también el Parque Recreativo de Bukit Jalil (Bukit Jalil Recreational Park). A una sola parada de LRT, Sri Petaling es famoso por sus restaurantes chinos y mamak.
 ---
 
 ## Once días de enero
@@ -65,7 +65,7 @@ Conviene conocer algunas otras costumbres:
 
 ## Alrededor del complejo deportivo
 
-Bukit Jalil es sobre todo un barrio deportivo, pero en sus alrededores hay suficiente para llenar el tiempo entre sesiones. Pavilion Bukit Jalil, el gran centro comercial más reciente, está junto al complejo y cuenta con patios de comidas, restaurantes y aire acondicionado. Es donde muchos espectadores comen entre partido y partido.
+Bukit Jalil es sobre todo un barrio deportivo, pero en sus alrededores hay suficiente para llenar el tiempo entre sesiones. Pavilion Bukit Jalil, un gran centro comercial al que puede llegar en autobús lanzadera desde la estación de LRT Awan Besar, cuenta con patios de comidas, restaurantes y aire acondicionado. Es donde muchos espectadores comen entre partido y partido.
 
 Muy cerca queda el Parque Recreativo de Bukit Jalil (Bukit Jalil Recreational Park), cuyos senderos a la sombra resultan agradables a primera hora de la mañana, cuando refresca. Para un ambiente más local, Sri Petaling está a una sola parada de LRT. Allí se concentran numerosos restaurantes chinos y mamak que siguen llenos hasta tarde, algo muy práctico después de una sesión nocturna.
 

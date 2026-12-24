@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-nct-127-5th-tour-neo-city-kuala-lumpur-the-redline
-srcHash: 'f7b1c92b7338'
+srcHash: 'e66d7d3df4f2'
 title: 'NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline): fechas, entradas y recinto (Kuala Lumpur)'
 description: 'La fecha de NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) es el 9 de enero de 2027. El escenario es el Unifi Arena, que muchos siguen llamando Axiata Arena, dentro del Complejo Deportivo Nacional (National Sports Complex) de Bukit Jalil, en Kuala Lumpur.'
 quickAnswer: 'La fecha de NCT 127 5th Tour: NEO CITY - Kuala Lumpur (The Redline) es el 9 de enero de 2027. El escenario es el Unifi Arena, todavía conocido por muchos como Axiata Arena, situado dentro del Complejo Deportivo Nacional (National Sports Complex) de Bukit Jalil, en Kuala Lumpur. La parada de tren más próxima es la estación Bukit Jalil, de la línea LRT Sri Petaling, a poca distancia a pie del pabellón. Las categorías y los precios de las entradas figuran en la plataforma oficial de venta del espectáculo.'
@@ -64,4 +64,4 @@ La verdadera prueba llega a la salida. Al encenderse las luces, miles de persona
 
 Los visitantes suelen repartirse entre dos zonas. En Bukit Jalil hay hoteles y apartamentos con servicios a poca distancia a pie del pabellón, lo que evita el agobio de buscar transporte a altas horas. Bukit Bintang ofrece más restaurantes, más vida nocturna y más opciones en general, y tras el concierto se vuelve en tren sin demasiada complicación.
 
-Muchos fans comen antes del concierto y se refugian del calor de la tarde en Pavilion Bukit Jalil, el gran centro comercial situado en el límite del complejo deportivo. Para una auténtica comida de Kuala Lumpur, en Jalan Alor, en pleno Bukit Bintang, sirven satay a la parrilla, char kway teow y alitas de pollo hasta bien entrada la noche. Muchos visitantes dedican el día anterior o el siguiente a las Torres Petronas y al parque KLCC, o hacen una excursión matinal a las Cuevas de Batu (Batu Caves).
+Muchos fans comen antes del concierto y se refugian del calor de la tarde en Pavilion Bukit Jalil, un gran centro comercial situado más al oeste, en Bukit Jalil. Para una auténtica comida de Kuala Lumpur, en Jalan Alor, en pleno Bukit Bintang, sirven satay a la parrilla, char kway teow y alitas de pollo hasta bien entrada la noche. Muchos visitantes dedican el día anterior o el siguiente a las Torres Petronas y al parque KLCC, o hacen una excursión matinal a las Cuevas de Batu (Batu Caves).

@@ -39,6 +39,7 @@ heroImage:
 eventOrganizer:
   name: Warner Music Hong Kong Limited
   url: https://www.warnermusichk.com
+updatedDate: '2026-12-24'
 ---
 
 ## Not Aaron Kwok: this is Gareth.T's run
@@ -69,7 +70,7 @@ Ticket prices, seating plans and sale rules sit on the official sale pages. In-t
 
 ## Getting to Hung Hom and home again
 
-The Coliseum is built over Hung Hom Station, where the East Rail Line and Tuen Ma Line meet. A covered walkway leads from the station concourse to the arena podium, and signs point the way to Hong Kong Coliseum. Coming from Hong Kong Island, the East Rail Line from Admiralty takes one stop under the harbour.
+The Coliseum is built over Hung Hom Station, where the East Rail Line and Tuen Ma Line meet. A covered walkway leads from the station concourse to the arena podium, and signs point the way to Hong Kong Coliseum. Coming from Hong Kong Island, Hung Hom is two stops from Admiralty on the East Rail Line, with Exhibition Centre in between.
 
 Other ways in:
 - **Cross-harbour buses** stop at the Cross-Harbour Tunnel toll plaza beside the station.

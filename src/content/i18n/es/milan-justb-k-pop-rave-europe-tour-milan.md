@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: milan-justb-k-pop-rave-europe-tour-milan
-srcHash: '87cb16afcafc'
+srcHash: 'ecf133107fa6'
 title: 'JUSTB K-POP RAVE Europe Tour en Milán: fecha, entradas y recinto (Milán)'
-description: El JUSTB K-POP RAVE Europe Tour tiene una sola fecha en Milán, el 7 de marzo de 2027, en Magazzini Generali, sala de conciertos de la Via Pietrasanta, en la zona milanesa de Porta Romana.
-quickAnswer: 'El JUSTB K-POP RAVE Europe Tour tiene una sola fecha en Milán: el 7 de marzo de 2027, en Magazzini Generali, sala de conciertos situada en la Via Pietrasanta, en la zona de Porta Romana. El organizador publica las entradas y el calendario completo de la gira en modone2025.com. La parada de metro más cercana es Lodi T.I.B.B., en la línea amarilla M3, a poca distancia a pie del recinto.'
+description: El JUSTB K-POP RAVE Europe Tour tiene una sola fecha en Milán, el 7 de marzo de 2027, en Magazzini Generali, sala de conciertos de la Via Pietrasanta, en la zona milanesa de Ripamonti.
+quickAnswer: 'El JUSTB K-POP RAVE Europe Tour tiene una sola fecha en Milán: el 7 de marzo de 2027, en Magazzini Generali, sala de conciertos situada en la Via Pietrasanta, en la zona de Ripamonti. El organizador publica las entradas y el calendario completo de la gira en modone2025.com. Tome la línea amarilla M3 hasta Lodi T.I.B.B. y reserve tiempo para caminar hasta la sala.'
 faq:
   - q: ¿Cuándo y dónde actúa JUSTB con el K-POP RAVE en Milán?
-    a: La fecha de Milán es el domingo 7 de marzo de 2027. El recinto es Magazzini Generali, en la Via Pietrasanta 16, dentro de la zona de Porta Romana, al sur del centro de la ciudad.
+    a: La fecha de Milán es el domingo 7 de marzo de 2027. El recinto es Magazzini Generali, en la Via Pietrasanta 16, dentro de la zona de Ripamonti, al sur del centro de la ciudad.
   - q: ¿Dónde se venden las entradas para la fecha de Milán?
     a: El organizador publica las entradas y el calendario europeo completo en modone2025.com, concretamente en la página de la gira de JUSTB (modone2025.com/tour?category=JUSTB). Allí figuran también los precios y las categorías de entrada.
   - q: ¿Cómo se llega a Magazzini Generali en transporte público?
-    a: Con la línea amarilla M3 del metro hasta Lodi T.I.B.B.; desde allí, la Via Pietrasanta queda a unos diez minutos a pie en dirección oeste. Desde Porta Romana, también en la M3, el paseo es algo más largo. La M3 sale directamente de Milano Centrale y sus torniquetes admiten el pago con tarjeta sin contacto.
+    a: Tome la línea amarilla M3 hasta Lodi T.I.B.B. o Porta Romana y reserve tiempo para caminar hasta Via Pietrasanta 16. La M3 sale directamente de Milano Centrale y sus torniquetes admiten el pago con tarjeta sin contacto.
   - q: ¿El concierto es con asientos o de pie?
     a: Magazzini Generali es un antiguo almacén reconvertido con una única pista de pie frente al escenario, de modo que la entrada es general. Quienes quieren ver el concierto desde primera fila suelen hacer cola durante horas antes de la apertura de puertas.
   - q: ¿Qué hay cerca del recinto para comer o hacer turismo?
-    a: En Corso Lodi y en Piazzale Lodi, a poca distancia a pie, hay pizzerías, trattorías y bares de aperitivo. El complejo artístico de la Fondazione Prada se encuentra junto a la estación de Lodi T.I.B.B., y el Duomo queda a unas pocas paradas de la M3 en dirección norte.
+    a: En Corso Lodi y en Piazzale Lodi, a poca distancia a pie, hay pizzerías, trattorías y bares de aperitivo. El complejo artístico de la Fondazione Prada está en Largo Isarco 2 y el Duomo queda a pocas paradas de Lodi T.I.B.B. en la M3.
 ---
 
 ## Una noche, un almacén
@@ -43,15 +43,15 @@ El nombre significa «almacenes generales», y eso es exactamente el edificio: u
 
 Por dentro es una sola sala de pie, con el escenario a un lado, una pista llana y una barra. No tiene gradas ni asientos numerados como un pabellón, algo que encaja con un espectáculo anunciado como «rave». Todo el público queda a pocos metros del escenario, y las primeras filas las ocupan quienes entraron nada más abrirse las puertas.
 
-La dirección es Via Pietrasanta 16, una calle tranquila, residencial y con algo de industria ligera, situada entre la Via Ripamonti y el Corso Lodi.
+La dirección es Via Pietrasanta 16, una calle tranquila de viviendas y pequeños talleres junto a Via Ripamonti.
 
 ## Cómo llegar a la Via Pietrasanta
 
-El metro es la opción más sencilla. Con la línea amarilla M3 se llega a **Lodi T.I.B.B.**, desde donde se camina unos diez minutos hacia el oeste, por calles llanas, hasta la Via Pietrasanta. También sirve **Porta Romana**, una parada más al norte en la misma línea, que deja cerca de los bares y restaurantes del Corso Lodi.
+El metro es la opción más sencilla. Tome la línea amarilla M3 hasta **Lodi T.I.B.B.** y deje tiempo suficiente para caminar hasta Via Pietrasanta 16. También sirve **Porta Romana**, una parada más al norte en la misma línea, que deja cerca de los bares y restaurantes del Corso Lodi.
 
 Los tranvías de la Via Ripamonti paran a una o dos manzanas del recinto, una ruta práctica para quien se aloje al sur del centro. Desde Milano Centrale, la M3 va directa a Lodi T.I.B.B. sin transbordos, y la mayoría de los visitantes alojados cerca del Duomo también bajan en la M3.
 
-Los torniquetes del metro de Milán aceptan tarjeta bancaria sin contacto o pago con el móvil, así que no hace falta billete de papel. Se valida al entrar y, en algunas líneas, también al salir. Así se evitan las colas en las máquinas cuando todo el público sale a la vez.
+Los torniquetes del metro de Milán aceptan tarjeta bancaria sin contacto o pago con el móvil, así que no hace falta billete de papel. Al entrar y al salir, acerque la misma tarjeta o el mismo dispositivo al lector. Así se evitan las colas en las máquinas cuando todo el público sale a la vez.
 
 ## Un concierto en domingo por la noche
 
@@ -78,6 +78,6 @@ El personal de seguridad suele hablar primero en italiano. Con «Dov'è il guard
 
 No hace falta cruzar la ciudad para comer. En el Corso Lodi y en las calles que rodean Piazzale Lodi hay pizzerías, trattorías y bares muy animados los fines de semana. Más cerca de Porta Romana, el Corso di Porta Romana sube hacia el centro: la antigua calzada romana se ha convertido en una calle de cafeterías y panaderías.
 
-Junto a la estación de Lodi T.I.B.B. se encuentra la Fondazione Prada, instalada en un antiguo complejo de destilería con un edificio en forma de torre recubierto de pan de oro. Para quien llegue a Milán con tiempo el día del concierto, es una visita artística cómoda, justo al lado del recinto. Su horario de apertura varía, y la propia fundación publica el vigente en su web.
+Si llega a Milán con tiempo el día del concierto, puede visitar la Fondazione Prada en Largo Isarco 2, una antigua destilería con un edificio revestido de pan de oro. Su horario de apertura varía, y la propia fundación publica el vigente en su web.
 
-A veinte minutos a pie, o a unas pocas paradas de la M3 hacia el norte, están el Duomo y la Galleria Vittorio Emanuele II, suficientes para llenar una mañana si se pasa una noche más en la ciudad antes de seguir hacia la siguiente parada de la gira.
+Desde Lodi T.I.B.B., tome la M3 hasta Duomo para visitar la catedral y la Galleria Vittorio Emanuele II, una buena forma de pasar la mañana si se queda una noche más en Milán.

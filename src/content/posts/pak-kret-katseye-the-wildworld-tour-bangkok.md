@@ -33,7 +33,7 @@ faq:
   - q: When and where is KATSEYE The Wildworld Tour Bangkok?
     a: The date is February 12, 2027, and the venue is Impact Arena in Muang Thong Thani, Pak Kret district, Nonthaburi, just north of Bangkok.
   - q: How do people get to Impact Arena by public transport?
-    a: The MRT Pink Line has a Muang Thong Thani station serving the Impact complex. It connects with the BTS Sukhumvit Line at Wat Phra Sri Mahathat, the SRT Red Line at Lak Si and the MRT Purple Line at Nonthaburi Civic Center. Many visitors use Grab or Bolt instead.
+    a: Take the MRT Pink Line to Muang Thong Thani (PK10) and change to the branch line for IMPACT Muang Thong Thani (MT01). It connects with the BTS Sukhumvit Line at Wat Phra Sri Mahathat, the SRT Red Line at Lak Si and the MRT Purple Line at Nonthaburi Civic Center. Many visitors use Grab or Bolt instead.
   - q: Where are tickets sold?
     a: Tickets are sold through the tour's authorised Thai ticketing partner, which also shows the seat map, zones and show-time details. Resale outside that channel carries the usual risk, and tickets are often registered to the buyer's name.
   - q: Is it hard to leave Impact Arena after the concert?
@@ -45,6 +45,7 @@ draft: false
 eventOrganizer:
   name: Live Nation Tero
   url: https://www.livenationtero.co.th/en/event/katseye-the-wildworld-tour-bangkok-tickets-edp1708903
+updatedDate: '2026-12-24'
 ---
 
 ## One night in Muang Thong Thani
@@ -63,7 +64,7 @@ The tour is called The Wildworld Tour. The setlist and show times belong to the 
 
 ## The Pink Line and the road north
 
-Muang Thong Thani sits beyond the reach of the old BTS and MRT network, so how you get there shapes your night. The main rail option is the MRT Pink Line, an elevated monorail along Chaeng Watthana Road. Its Muang Thong Thani station serves the Impact complex.
+Muang Thong Thani sits beyond the reach of the old BTS and MRT network, so how you get there shapes your night. The main rail option is the MRT Pink Line, an elevated monorail along Chaeng Watthana Road. At Muang Thong Thani (PK10), change to the branch line for IMPACT Muang Thong Thani (MT01).
 
 The Pink Line connects to the rest of the network at:
 

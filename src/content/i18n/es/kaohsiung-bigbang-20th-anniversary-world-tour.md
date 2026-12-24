@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaohsiung-bigbang-20th-anniversary-world-tour
-srcHash: '64b51dedb3fb'
+srcHash: 'e7d35c3b3db7'
 title: 'Gira mundial del 20.º aniversario de BIGBANG: fechas, entradas y recinto (Kaohsiung)'
 description: 'La gira mundial del 20.º aniversario de BIGBANG (<XX : COSMOS>) llega al Estadio Nacional de Kaohsiung (Kaohsiung National Stadium), en el distrito de Zuoying, el 27 y el 28 de febrero de 2027.'
 quickAnswer: 'La gira mundial del 20.º aniversario de BIGBANG (<XX : COSMOS>) tiene programadas dos fechas en el Estadio Nacional de Kaohsiung (Kaohsiung National Stadium), en el distrito de Zuoying: el 27 y el 28 de febrero de 2027. Con estos dos conciertos se cierra la gira. YG Entertainment recoge la información de entradas de 2027 para ambas noches en su página de la gira mundial de BIGBANG, en ygfamily.com. Desde la estación World Games del MRT, en la Línea Roja, hasta el estadio hay un paseo corto.'
@@ -52,7 +52,7 @@ Lo relativo a bolsos y objetos permitidos depende de las normas que fija la orga
 
 En tren se llega con facilidad. La estación World Games (世運站, R17), de la Línea Roja del MRT de Kaohsiung, está a un corto paseo del recinto. Las noches de concierto, el trayecto desde el andén hasta los accesos se convierte en un largo y lento río de seguidores.
 
-Desde Taipéi, el tren de alta velocidad (High Speed Rail) llega hasta la estación de Zuoying, que comparte intercambiador con la parada Xinzuoying de la Línea Roja del MRT. Desde allí quedan unas pocas paradas hacia el norte hasta World Games. El Aeropuerto Internacional de Kaohsiung se encuentra en el extremo sur de esa misma Línea Roja, así que quien llega en avión puede ir directo sin hacer transbordo.
+Desde Taipéi, tome el tren de alta velocidad hasta Zuoying, donde coinciden la estación de metro Zuoying (R16) y la de tren convencional Xinzuoying. Tome la Línea Roja hacia el norte y baje en la siguiente parada, World Games (R17). Desde el Aeropuerto Internacional de Kaohsiung (R4), tome la Línea Roja directamente hasta World Games.
 
 - **MRT:** estación World Games (R17), Línea Roja
 - **Tren de alta velocidad:** hasta Zuoying y, desde allí, Línea Roja en dirección norte
@@ -78,6 +78,6 @@ Antes del concierto, los seguidores suelen aprenderse los cánticos coreanos de 
 
 El estadio se levanta en el distrito de Zuoying, el antiguo barrio militar y de templos del norte de la ciudad. A poca distancia hacia el sur se encuentra el Estanque del Loto (Lotus Pond), donde las Pagodas del Dragón y el Tigre se alzan al final de un puente en zigzag. Según la costumbre local, entrar por la boca del dragón y salir por la del tigre trae buena suerte.
 
-Muchos de los seguidores que viajan se alojan cerca de la estación de alta velocidad de Zuoying o en torno a Sanduo y Central Park, en la Línea Roja. Desde esas zonas, el estadio queda a pocas paradas y los mercados nocturnos de la ciudad, muy a mano. Para cenar tarde después del concierto, el lugar habitual es el mercado nocturno de Ruifeng, cerca de la estación Kaohsiung Arena.
+Muchos de los seguidores que viajan se alojan cerca de la estación de alta velocidad de Zuoying o en torno a Sanduo y Central Park, en la Línea Roja. Desde las tres zonas puede ir sin transbordos a World Games y llegar fácilmente a los mercados nocturnos. Para cenar tarde después del concierto, el lugar habitual es el mercado nocturno de Ruifeng, cerca de la estación Kaohsiung Arena.
 
 Al tratarse de dos noches seguidas, son muchos los que aprovechan el día intermedio para visitar el Pier-2 Art Center o tomar el ferri a la isla de Cijin. Ambos están en el frente marítimo occidental de la ciudad, bien lejos de las multitudes del estadio.

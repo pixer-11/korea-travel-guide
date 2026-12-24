@@ -42,9 +42,10 @@ faq:
   - q: Are there other dates besides Kobe?
     a: Yes. Two more shows follow in Tokyo on January 30, 2027. Kobe is the only Kansai date.
   - q: Where do fans usually stay?
-    a: Usually in Sannomiya or around Kobe Station, both a short subway ride from the hall. Some Kansai fans base themselves in Osaka, about 20–30 minutes away by train.
+    a: Usually in Sannomiya, two subway stops from Okurayama, or near JR Kobe Station, about a ten-minute walk from the hall. Some Kansai fans base themselves in Osaka, about 20–30 minutes away by train.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A birthday on a Kobe stage
@@ -81,7 +82,7 @@ Coin lockers at Kobe Station and Sannomiya fill up on concert days. Visitors usu
 
 ## Making a night of it in Kobe
 
-Most out-of-town fans stay in Sannomiya or around Kobe Station. Both have dense hotel stock and easy subway links to the hall. Osaka-Umeda is about 20–30 minutes away by JR or Hankyu, so many Kansai fans travel in and out on the day.
+Most out-of-town fans stay in Sannomiya or around Kobe Station. Both have plenty of hotels, with a short subway ride from Sannomiya or a ten-minute walk from JR Kobe Station to the hall. Osaka-Umeda is about 20–30 minutes away by JR or Hankyu, so many Kansai fans travel in and out on the day.
 
 Nearby before or after a show:
 

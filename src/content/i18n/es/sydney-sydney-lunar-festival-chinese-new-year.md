@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-sydney-lunar-festival-chinese-new-year
-srcHash: '54e3f1c8b148'
+srcHash: 'd36b2892f010'
 title: 'Festival Lunar de Sídney (Año Nuevo chino): fechas, entradas y sede (Sídney)'
 description: Las fechas del Festival Lunar de Sídney (Año Nuevo chino) son del 6 al 20 de febrero de 2027. Sus escenarios son el barrio chino, Haymarket y Darling Harbour, en el centro de Sídney, con regatas de barcos dragón, faroles iluminados y danzas del león.
 quickAnswer: Las fechas del Festival Lunar de Sídney (Sydney Lunar Festival), dedicado al Año Nuevo chino, son del 6 al 20 de febrero de 2027. Sus escenarios son el barrio chino (Chinatown), Haymarket y Darling Harbour, en pleno centro de Sídney, y el programa reúne regatas de barcos dragón, exhibiciones de faroles y danzas del león. El Ayuntamiento de Sídney (City of Sydney) es el organizador y publica en su web oficial el programa y, cuando las hay, las páginas de venta de entradas. Por tradición, cualquier transeúnte puede contemplar las danzas del león en la calle y los faroles instalados en espacios públicos, de modo que la mayoría de los visitantes cenan en Dixon Street y luego pasan la velada en Darling Harbour.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hacen falta entradas?
     a: Por tradición, las danzas del león por las calles y los faroles expuestos en espacios públicos abiertos pueden verse gratis. El Ayuntamiento de Sídney, organizador del festival, indica en su web oficial qué actividades requieren entrada y enlaza a la venta correspondiente.
   - q: ¿Cómo se llega en transporte público?
-    a: La estación Town Hall queda a poca distancia a pie del barrio chino, y la estación Central, unos diez minutos más al sur. El tren ligero L1 tiene paradas en Chinatown, Paddy's Markets y Exhibition Centre, muy cerca de Darling Harbour.
+    a: La estación Town Hall queda a poca distancia a pie del barrio chino, y la estación Central, unos diez minutos más al sur. Tome la línea L1 del tren ligero para llegar a Paddy's Markets o Exhibition Centre, y la L2 o la L3 para llegar a Chinatown.
   - q: ¿Qué más hay en los alrededores?
     a: En el extremo sur de Darling Harbour se encuentra el Jardín Chino de la Amistad (Chinese Garden of Friendship). Sobre Paddy's Markets, el centro Market City alberga zonas de restauración y restaurantes. El parque Tumbalong y el paseo de Cockle Bay quedan a pocos minutos a pie.
 ---
@@ -78,7 +78,7 @@ En las noches del festival, los restaurantes de Haymarket se llenan enseguida, s
 A la zona se llega con facilidad sin coche, y durante el festival escasea el aparcamiento en Haymarket.
 
 - **Tren:** la estación Town Hall queda a poca distancia a pie, al norte del barrio chino. Al sur se encuentra la estación Central, a unos diez minutos andando por George Street.
-- **Tren ligero:** la línea L1 Dulwich Hill tiene paradas en Chinatown, Paddy's Markets y Exhibition Centre, que en conjunto cubren Haymarket y el lado de Darling Harbour.
+- **Tren ligero:** la línea L1 Dulwich Hill tiene paradas en Paddy's Markets y Exhibition Centre, mientras que la L2 y la L3 paran en Chinatown.
 - **Ferri:** los barcos que salen de Circular Quay llegan a Barangaroo, desde donde se camina por la orilla hacia el sur hasta Cockle Bay.
 
 Por lo general, los visitantes dedican una tarde a los faroles y a pasear por las calles. Con un día completo da tiempo también a ver los barcos dragón. De día, en el frente marítimo, conviene llevar sombrero, protector solar y agua, porque a lo largo de los paseos hay poca sombra.

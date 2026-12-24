@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-le-currents-festival
-srcHash: '3af637546963'
+srcHash: '2bfc4c8de2cc'
 title: 'Le Currents Festival: fechas, entradas y recinto (Taupō)'
 description: Las fechas de Le Currents Festival 2026 son el 27 y el 28 de diciembre, en Riverside Park, en la localidad neozelandesa de Taupō.
 quickAnswer: Las fechas de Le Currents Festival 2026 son el 27 y el 28 de diciembre, en Riverside Park, en la localidad neozelandesa de Taupō. Durante dos días de verano, este festival de música ocupa la orilla del río Waikato, a pocos minutos a pie del centro. En su web oficial, la organización publica el cartel, los horarios de las actuaciones y los enlaces para comprar entradas.
@@ -28,7 +28,7 @@ El nombre del festival se lo debe a su emplazamiento. Riverside Park está a ori
 
 Como el parque forma parte del centro de Taupō, la mayoría de los asistentes que se alojan en la localidad llegan andando. Taupō se encuentra en plena isla Norte, junto a la State Highway 1. Estos son los tiempos habituales por carretera:
 
-- **Auckland:** unas tres horas y media hacia el sur
+- **Auckland:** unas tres horas y media en coche
 - **Rotorua:** aproximadamente una hora hacia el norte por la SH5
 - **Wellington:** alrededor de cinco horas
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phoenix-nba-all-star-game-2027
-srcHash: '852def07abe3'
+srcHash: 'd2b49f66c699'
 title: 'Juego de las Estrellas de la NBA 2027 en Phoenix: fechas, entradas y sede'
 description: El Fin de Semana de las Estrellas de la NBA 2027 en Phoenix abarca del 19 al 21 de febrero de 2027. El 76.º Juego de las Estrellas es el domingo 21 de febrero, en el Mortgage Matchup Center del centro de Phoenix.
 quickAnswer: El Fin de Semana de las Estrellas de la NBA 2027 en Phoenix abarca del 19 al 21 de febrero de 2027. El 76.º Juego de las Estrellas es el domingo 21 de febrero, en el Mortgage Matchup Center del centro de Phoenix. La National Basketball Association publica en nba.com las entradas, el programa completo del fin de semana y los detalles de cada evento. La mayoría de los visitantes se aloja en el centro o cerca del tren ligero de Valley Metro, que tiene paradas a pocos minutos a pie del pabellón.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se publican las entradas y el programa?
     a: La National Basketball Association publica en nba.com el programa del fin de semana y los enlaces a sus vendedores autorizados de entradas. Los precios figuran allí, no en esta página.
   - q: ¿Cómo se llega al pabellón desde el aeropuerto?
-    a: Desde el aeropuerto Phoenix Sky Harbor, el PHX Sky Train enlaza con Valley Metro Rail en la estación 44th Street/Washington. Los trenes en dirección oeste llevan hasta las paradas 3rd Street/Washington y 3rd Street/Jefferson, a poca distancia a pie del pabellón.
+    a: Desde el aeropuerto Phoenix Sky Harbor, el PHX Sky Train enlaza con Valley Metro Rail en la estación 44th Street/Washington. Tome el tren hacia el oeste hasta 3rd Street/Washington, a poca distancia a pie del pabellón, y para volver hacia el este suba en 3rd Street/Jefferson.
   - q: ¿Qué tiempo hace en Phoenix en febrero?
     a: Los días suelen ser templados y soleados, con máximas que van de la franja alta de los 60 a la baja de los 70 grados Fahrenheit. Por la noche refresca enseguida y el termómetro baja a los 40 y pico grados, así que la mayoría de los aficionados lleva una chaqueta ligera para la salida del partido.
 ---

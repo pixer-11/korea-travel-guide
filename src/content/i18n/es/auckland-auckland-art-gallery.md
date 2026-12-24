@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-auckland-art-gallery
-srcHash: 'c33b34a57032'
+srcHash: '3821ea14ec3f'
 title: 'Auckland Art Gallery: guía de viaje (4.6★)'
 description: En la calle Kitchener del centro de Auckland, junto a Albert Park, se encuentra la Auckland Art Gallery (Toi o Tāmaki). Con una valoración de 4.6★ (6,776 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Auckland Art Gallery (Toi o Tāmaki) se alza en Kitchener Street, en el centro de Auckland, en el límite de Albert Park. Alberga la mayor colección pública de arte de Nueva Zelanda, con una destacada muestra de retratos maoríes, y actualmente abre de 10am–5pm. Para no coincidir con la afluencia del fin de semana, que se concentra entre las 12pm y las 4pm, conviene llegar de 10am–11am cualquier día o de 4pm–5pm entre semana.
@@ -39,7 +39,7 @@ A lo largo del año van cambiando las grandes exposiciones itinerantes. En la we
 
 ## Cómo llegar a Kitchener Street
 
-La galería se encuentra en 1 Kitchener Street, en la esquina con Wellesley Street East, una manzana cuesta arriba al este de Queen Street. Desde el Britomart Transport Centre, adonde llegan los trenes y la mayoría de los ferris del puerto, se tarda unos 10–15 minutos a pie subiendo por el centro.
+La galería se encuentra en 1 Kitchener Street, en la esquina con Wellesley Street East, una manzana cuesta arriba al este de Queen Street. La estación de tren más cercana es Te Waihorotiu, a menos de 10 minutos a pie, mientras que la estación de Waitematā y la terminal de ferris Downtown quedan a unos 15 minutos a pie.
 
 Los autobuses que recorren Queen Street y Wellesley Street paran a pocos minutos andando. En el centro, aparcar resulta caro y difícil, así que es más sensato ir en transporte público o a pie, sobre todo si se piensa combinar la galería con el paseo marítimo.
 
@@ -69,4 +69,4 @@ Si parte del paseo marítimo, vaya por la mañana, en torno a la apertura de las
 
 Al salir se entra directamente en Albert Park, un parque victoriano con fuentes, parterres geométricos y árboles centenarios, situado en una loma sobre el centro. Es el lugar ideal para sentarse a comentar lo que se acaba de ver. Más allá, cuesta arriba, se extiende el campus de la Universidad de Auckland.
 
-Al lado, en Lorne Street, se encuentra la Auckland Central City Library, y las tiendas de Queen Street quedan una manzana al oeste. Si después apetece contemplar la ciudad desde las alturas, la Sky Tower está a unos 10 minutos a pie en dirección suroeste.
+Al lado, en Lorne Street, se encuentra la Auckland Central City Library, y las tiendas de Queen Street quedan una manzana al oeste. Si después desea contemplar la ciudad desde las alturas, camine hacia el noroeste hasta la Sky Tower, en la esquina de Victoria Street y Federal Street.

@@ -38,13 +38,14 @@ faq:
   - q: Where are tickets sold?
     a: Tickets and the schedule are published on world.nol.com, the international site of the NOL ticketing platform. VLAST is the organiser.
   - q: Which subway station is closest to Gocheok Sky Dome?
-    a: Guil Station on Line 1 is closest. From there you walk across the Anyangcheon stream to the dome. Gaebong Station, also on Line 1, is a longer walk and is often less crowded after the show.
+    a: Guil Station on Line 1 is closest. From Exit 2, walk straight ahead for about three minutes to the dome. Gaebong Station, also on Line 1, is a longer walk and is often less crowded after the show.
   - q: How does a virtual group like PLAVE perform live?
     a: The five members perform as avatars driven by real-time motion capture. They appear on large LED screens with live vocals, choreography and talk between songs.
   - q: Where do visitors usually stay for concerts at Gocheok?
     a: Yeongdeungpo and Sindorim are popular choices. Both are a few subway stops away and have lots of hotels and late-night food.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three nights to close the tour
@@ -63,12 +64,12 @@ A dome suits this kind of show. Gocheok's roof shuts out the January weather and
 
 The dome is in Gocheok-dong, in Guro-gu, on Seoul's southwest side. It was Korea's first domed baseball stadium, and the Kiwoom Heroes play their home games there.
 
-- **Subway:** Guil Station, Line 1. From there you cross the Anyangcheon stream on foot to the dome.
+- **Subway:** Guil Station, Line 1. Take Exit 2 and walk straight ahead for about 150 metres to the dome.
 - **Alternative:** Gaebong Station, also on Line 1, is a longer walk.
 - **Car:** parking around the stadium is limited on concert nights, so most attendees come by subway.
 - **Payment:** a T-money card covers the subway and buses.
 
-Line 1 shares tracks with Korail trains, so after the show the platforms at Guil fill up quickly. Many fans walk on to Gaebong instead, or wait out the first surge at convenience stores near the stadium. Visitors from abroad usually stay in Yeongdeungpo or Sindorim. Both are a few Line 1 or Line 2 stops away and have plenty of hotels and late-night food.
+Line 1 shares tracks with Korail trains, so after the show the platforms at Guil fill up quickly. Many fans walk on to Gaebong instead, or wait out the first surge at convenience stores near the stadium. Visitors from abroad usually stay in Yeongdeungpo or Sindorim. Both are a few Line 1 stops away and have plenty of hotels and late-night food.
 
 ## How show nights at the dome work
 
@@ -79,4 +80,4 @@ Big Korean concerts tend to follow a set routine. Most of it happens outside, be
 - **Recording:** filming and photography rules are set by the organiser. Staff at Korean concerts do enforce them, so phones stay down during the songs.
 - **Fan events:** cup-sleeve events and fan-run photo zones in Seoul cafés often pop up around big tour dates. Their locations spread through fan social accounts.
 
-The dome is heated, but the walk from Guil runs along the open stream and January nights in Seoul are well below freezing. Attendees usually bring one layer they can stuff under the seat. Three consecutive nights also means some fans attend more than once. Resale outside the official platform carries the risk of tickets that fail the name check.
+The dome is heated, but even the short walk from Guil can feel cold on Seoul’s January nights, when temperatures fall well below freezing. Attendees usually bring one layer they can stuff under the seat. Three consecutive nights also means some fans attend more than once. Resale outside the official platform carries the risk of tickets that fail the name check.

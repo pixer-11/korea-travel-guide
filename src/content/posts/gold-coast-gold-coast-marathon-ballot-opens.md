@@ -28,7 +28,7 @@ faq:
   - q: Does it cost anything to enter the ballot?
     a: No, entering the ballot is free. Entry fees for each race distance are on goldcoastmarathon.com.au.
   - q: Where do the races start and finish?
-    a: At Broadwater Parklands in Southport, on the northern Gold Coast. The G:link light rail stops right beside the park, at the Broadwater Parklands stop.
+    a: At Broadwater Parklands in Southport, on the northern Gold Coast. Take the G:link tram to Southport, Southport South or Broadwater Parklands and walk to the race precinct.
   - q: Which airport is closest for runners flying in?
     a: Gold Coast Airport at Coolangatta is the closest, at the southern end of the city. Brisbane Airport is about an hour and a half north, and train and G:link connections run via Helensvale.
   - q: Where do runners usually stay?
@@ -43,6 +43,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
+updatedDate: '2026-12-24'
 ---
 
 Southport's waterfront is a long lawn beside a calm tidal lagoon. Ferries and jet skis cross the Broadwater, and the towers of Surfers Paradise stand a few kilometres to the south. For one weekend each July, that lawn becomes the start and finish of the ASICS Gold Coast Marathon. Getting a place starts with a free ballot months earlier.
@@ -86,7 +87,7 @@ The exact distances, start times and age rules for 2027 are on goldcoastmarathon
 
 ## Getting to Southport on race morning
 
-The G:link light rail is the most useful transport. It runs along the Gold Coast Highway between Helensvale, Southport, Surfers Paradise and Broadbeach, and Broadwater Parklands has its own stop right beside the venue.
+The G:link light rail is the most useful transport. It connects Helensvale, Southport, Surfers Paradise and Broadbeach, and you can walk to the race precinct from Southport, Southport South or Broadwater Parklands station.
 
 Visitors from further away usually arrive one of three ways:
 
@@ -117,7 +118,7 @@ The marathon is a big draw, so beachfront accommodation along the course fills q
 
 ## After the finish line
 
-The Broadwater is a good place to recover. The Southport Spit is just north of the venue, with The Seaway's rock walls and the ocean beach at Main Beach. Tedder Avenue in Main Beach has cafés for a long brunch after the race.
+The Broadwater is a good place to recover. The Spit is across the Broadwater from the venue, reached via Seaworld Drive from Main Beach. Tedder Avenue in Main Beach has cafés for a long brunch after the race.
 
 Further down the course you'll find other places to recover:
 

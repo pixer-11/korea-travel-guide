@@ -110,4 +110,4 @@ Resorts World Sentosa has plenty around it for an early dinner. Restaurants line
 
 Universal Studios Singapore and the Singapore Oceanarium (formerly S.E.A. Aquarium) are a short walk from the convention centre. Fans who make a day of it on Sentosa often combine one of them with the show. Their hours change through the year and are published on the Resorts World Sentosa site.
 
-Visitors from outside Singapore often stay at one of the resort's own hotels. Staying on the island avoids the late Sunday trip back to the mainland entirely. HarbourFront and the city centre are the other usual bases, a short MRT ride from VivoCity.
+Visitors from outside Singapore often stay at one of the resort's own hotels. Staying on the island avoids the late Sunday trip back to the mainland entirely. Other popular bases are HarbourFront, where the MRT station connects directly to VivoCity, and the city centre, a short MRT ride away.

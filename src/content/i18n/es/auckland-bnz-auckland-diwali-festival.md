@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-bnz-auckland-diwali-festival
-srcHash: '3e4cec930845'
+srcHash: 'f79e32e4fed5'
 title: 'BNZ Auckland Diwali Festival: fechas, entradas y recinto (Auckland)'
 description: Las fechas anunciadas del BNZ Auckland Diwali Festival eran del 31 de octubre al 1 de noviembre de 2026. El recinto abarcaba la plaza Aotea (Aotea Square) y Queen Street, en Auckland, y la entrada era gratuita.
 quickAnswer: Las fechas anunciadas del BNZ Auckland Diwali Festival eran del 31 de octubre al 1 de noviembre de 2026. El festival ocupaba la plaza Aotea (Aotea Square) y Queen Street, en pleno centro de Auckland. Como era gratuito, no hacían falta entradas. El programa anunciaba para ese fin de semana en el centro urbano puestos de comida india, actuaciones en el escenario y fuegos artificiales.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se ubicaba exactamente?
     a: El recinto del festival abarcaba la plaza Aotea y Queen Street, en el centro de Auckland. Estaba junto al Ayuntamiento de Auckland (Auckland Town Hall) y el Aotea Centre. El waharoa tallado (portal maorí) del lado de Queen Street es un punto de encuentro muy conocido.
   - q: ¿Cuál era la forma más sencilla de llegar?
-    a: Desde la estación Waitematā (Britomart) y la terminal de ferris del centro (Downtown Ferry Terminal) hay unos 15 minutos a pie hasta la plaza Aotea, subiendo por Queen Street. Varias líneas de autobús tienen parada en Queen Street y en Wellesley Street. En la zona hay pocas plazas de aparcamiento, y durante los grandes eventos es habitual que se corten calles al tráfico.
+    a: La estación de Te Waihorotiu está junto a la plaza Aotea, y desde la terminal de ferris del centro (Downtown Ferry Terminal) puede subir a pie por Queen Street. Varias líneas de autobús tienen parada en Queen Street y en Wellesley Street. En la zona hay pocas plazas de aparcamiento, y durante los grandes eventos es habitual que se corten calles al tráfico.
   - q: ¿Cuánto tiempo suele quedarse la gente?
     a: En festivales de este tipo, la visita suele durar entre dos y cuatro horas. Ese tiempo da para comer, ver algunas actuaciones y quedarse a los fuegos artificiales. El sábado coincidía con Halloween, mientras que el domingo no tenía esa coincidencia.
 ---
@@ -83,7 +83,7 @@ A finales de octubre es primavera en Auckland, y el tiempo puede cambiar en una 
 
 Lo habitual es llegar en transporte público, porque durante los grandes eventos las calles del centro que rodean la plaza se llenan de gente.
 
-- **Tren:** La estación de tren de Britomart (Britomart Train Station) se encuentra al pie de Queen Street. Desde allí hay unos 15 minutos a pie, cuesta arriba, hasta la plaza Aotea.
+- **Tren:** Bájese en la estación de Te Waihorotiu y tome la salida de Wellesley Street West para llegar a la plaza Aotea.
 - **Autobús:** Muchas líneas recorren Queen Street, Wellesley Street y Symonds Street, todas a pocos minutos a pie.
 - **Ferri:** La terminal de ferris del centro (Downtown Ferry Terminal) está junto a Britomart, así que quienes vienen de Devonport, Waiheke o la costa norte (North Shore) llegan directamente por mar.
 - **Coche:** El aparcamiento Civic se encuentra bajo el recinto de la plaza Aotea. Durante los grandes eventos se llena enseguida, y es habitual que se corten al tráfico las calles en torno a Queen Street cuando hay concentraciones multitudinarias.

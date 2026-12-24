@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: auckland-sky-tower
-srcHash: '34f6854323ae'
+srcHash: '59e37b30dd65'
 title: 'Sky Tower: guía de viaje de Auckland (4.6★)'
 description: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Con 4.6★ (22,203 reseñas), aquí encontrará qué dicen los visitantes, el horario y consejos prácticos.'
 quickAnswer: 'En Victoria Street West, en pleno centro de Auckland, se alza la Sky Tower: una aguja de 328 metros con miradores de suelo acristalado, un restaurante giratorio y, a 192 metros, el SkyWalk y el SkyJump. Actualmente abre a las 9:30am y cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. Conviene comprar las entradas por internet, elegir un día despejado y reservar entre 1–2 horas solo para los miradores.'
 faq:
   - q: ¿Cómo se llega a la Sky Tower desde el paseo marítimo o la estación de tren?
-    a: Desde la estación de Waitematā (Britomart) hay un paseo de unos 10–15 minutos cuesta arriba, por Queen Street o por Albert Street, hasta la esquina de Victoria Street West con Federal Street, en el centro de Auckland. Además, muchos autobuses urbanos paran a una o dos manzanas.
+    a: Si llega en tren, tome la salida de Victoria Street West de la estación de Te Waihorotiu. Desde el paseo marítimo, suba por Queen Street o Albert Street hasta la esquina de Victoria Street West con Federal Street. Además, muchos autobuses urbanos paran a una o dos manzanas.
   - q: ¿Cuál es el horario de la Sky Tower?
     a: Por ahora abre todos los días a las 9:30am. Cierra a las 8pm de lunes a jueves y a las 8:30pm de viernes a domingo. Como el horario puede variar a lo largo del año, consulte en la web oficial el calendario vigente y la hora de último acceso.
   - q: ¿Cuánto tiempo conviene dedicar a la Sky Tower?
@@ -75,4 +75,4 @@ De noche, la propia torre merece una mirada desde fuera. El fuste y la cápsula 
 
 Al estar en pleno centro, la torre se combina fácilmente con otras visitas. A sus pies, **Federal Street** forma un breve tramo peatonal lleno de restaurantes. Unos diez minutos a pie hacia el este quedan la **Auckland Art Gallery Toi o Tāmaki** y los árboles centenarios del **parque Albert (Albert Park)**.
 
-Cuesta abajo se llega a **Viaduct Harbour** y **Wynyard Quarter**, con sus bares frente al agua y el puerto deportivo que acaba de contemplar desde lo alto. El principal nudo de trenes y transbordadores, la **estación de Waitematā (Britomart)**, se encuentra a unos 10–15 minutos a pie, al final de Queen Street. Si la vista le ha dado ideas, desde allí salen transbordadores hacia Devonport y hacia Rangitoto.
+Cuesta abajo se llega a **Viaduct Harbour** y **Wynyard Quarter**, con sus bares frente al agua y el puerto deportivo que acaba de contemplar desde lo alto. Al pie de Queen Street, la **estación de Waitematā (Britomart)** queda cerca de la terminal de ferris del centro. Si la vista le ha dado ideas, desde la terminal salen transbordadores hacia Devonport y hacia Rangitoto.

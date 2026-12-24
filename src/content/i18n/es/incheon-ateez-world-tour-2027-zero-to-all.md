@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-ateez-world-tour-2027-zero-to-all
-srcHash: '3503ff33f54d'
+srcHash: '34dc9f15a436'
 title: 'ATEEZ World Tour 2027: ZERO TO ALL en Incheon: fechas, entradas y recinto'
 description: 'Las fechas de Incheon de la gira ATEEZ World Tour 2027: ZERO TO ALL son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Naver Arena at Inspire, antiguo Inspire Arena, en la isla de Yeongjong, junto al Aeropuerto Internacional de Incheon.'
 quickAnswer: 'Las fechas de Incheon de la gira ATEEZ World Tour 2027: ZERO TO ALL son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Naver Arena at Inspire, antiguo Inspire Arena, situado en la isla de Yeongjong, junto al Aeropuerto Internacional de Incheon. El calendario y los enlaces de venta de entradas aparecen en los canales oficiales de KQ Entertainment, que es tanto la agencia del grupo como la organizadora de la gira. La mayoría de los fans llega en el tren AREX hasta el aeropuerto y recorre el último tramo en taxi o en autobús lanzadera.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo llegan los fans al Naver Arena at Inspire desde Seúl?
     a: Lo habitual es tomar el tren AREX Airport Railroad desde la estación de Seúl (Seoul Station) hasta la estación Incheon Airport Terminal 1 y, desde allí, hacer el breve trayecto hasta el complejo en taxi o en autobús lanzadera. Como a última hora de la noche apenas hay trenes de regreso a Seúl, muchos fans se alojan en la propia isla de Yeongjong.
   - q: ¿Dónde suelen alojarse los asistentes?
-    a: Lo más cercano son las torres hoteleras del propio complejo Inspire, comunicadas con el recinto mediante pasarelas interiores. La principal alternativa son los hoteles de los alrededores de la estación de Unseo, a una parada del aeropuerto en la línea AREX. Algunos fans prefieren alojarse en Seúl, cerca de la Universidad Hongik.
+    a: Lo más cercano son las torres hoteleras del propio complejo Inspire, comunicadas con el recinto mediante pasarelas interiores. La principal alternativa son los hoteles de los alrededores de la estación de Unseo, a dos paradas de la terminal 1 o tres de la terminal 2 en el tren AREX que para en todas las estaciones. Algunos fans prefieren alojarse en Seúl, cerca de la Universidad Hongik.
   - q: ¿Qué conviene llevar a los fans que vienen del extranjero?
     a: Los fans llevan un documento de identidad con fotografía cuyo nombre coincida con el de la entrada (el pasaporte, en el caso de los visitantes extranjeros), el lightstick oficial Lightiny, una tarjeta T-money para el transporte y ropa de abrigo por capas, ya que a finales de enero en Yeongjong hace frío y sopla mucho viento.
 ---
@@ -44,7 +44,7 @@ Lo que de verdad condiciona los planes es la vuelta. Un concierto completo de K-
 
 Las camas más cercanas están en las torres hoteleras del propio Inspire. Unas pasarelas cubiertas del complejo las comunican con el recinto, de modo que no hace falta exponerse en ningún momento al viento de enero. Precisamente por eso se llenan los fines de semana de concierto.
 
-La siguiente opción es Unseo-dong, la zona de hoteles y restaurantes que rodea la estación de Unseo, a una parada del aeropuerto en la línea AREX. Hay tiendas de conveniencia, locales de pollo frito y cerveza y hoteles de negocios de gama media. Quienes cuentan con un presupuesto más ajustado suelen alojarse en Seúl, cerca de la Universidad Hongik, y asumen el viaje de ida como parte de la jornada.
+La siguiente opción es Unseo-dong, la zona de hoteles y restaurantes que rodea la estación de Unseo, a dos paradas de la terminal 1 o tres de la terminal 2 en el tren AREX que para en todas las estaciones. Hay tiendas de conveniencia, locales de pollo frito y cerveza y hoteles de negocios de gama media. Quienes cuentan con un presupuesto más ajustado suelen alojarse en Seúl, cerca de la Universidad Hongik, y asumen el viaje de ida como parte de la jornada.
 
 ## Finales de enero junto al mar del Oeste
 

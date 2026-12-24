@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-pasifika-festival
-srcHash: '58da8ab8c5a1'
+srcHash: 'c9ecbdf15251'
 title: 'Pasifika Festival: fechas, entradas y sede (Auckland)'
 description: El Pasifika Festival, presentado como el mayor festival polinesio del mundo, ocupa el Western Springs Park de Auckland los días 13 y 14 de marzo de 2027.
 quickAnswer: Presentado como el mayor festival polinesio del mundo, el Pasifika Festival ocupa el Western Springs Park de Auckland los días 13 y 14 de marzo de 2027. Son dos jornadas de música, danza, arte y gastronomía de las islas del Pacífico repartidas por los terrenos del parque, junto al lago. En su web oficial, la organización publica el programa, el plano del recinto y la información sobre entradas, si la hubiera.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el Pasifika Festival 2027?
     a: Las fechas de esta edición son el 13 y el 14 de marzo de 2027. La sede es el Western Springs Park, en Great North Road (Auckland), junto al Zoológico de Auckland (Auckland Zoo) y el MOTAT.
   - q: ¿Cómo se llega al Western Springs Park para el festival?
-    a: Varias líneas de autobús que recorren Great North Road paran cerca del parque. La estación de tren más próxima es la de Kingsland, en la línea Western (Western Line), aunque desde allí hay que caminar más. Como en los alrededores cuesta encontrar aparcamiento, la mayoría del público llega en autobús o en vehículos con conductor.
+    a: Varias líneas de autobús que recorren Great North Road paran cerca del parque. Si toma la línea East West hasta la estación de Morningside, tendrá que caminar algo más para llegar al parque. Como en los alrededores cuesta encontrar aparcamiento, la mayoría del público llega en autobús o en vehículos con conductor.
   - q: ¿Qué se come en el Pasifika Festival?
     a: Cada aldea insular cuenta con sus propios puestos. Entre los platos habituales figuran el ika mata (pescado crudo en crema de coco), el sapasui (chop suey samoano), el palusami, las carnes asadas en umu, el keke pua'a, los panikeke, el otai y los cocos frescos.
   - q: ¿Cuánto tiempo conviene dedicar al festival?
@@ -46,7 +46,7 @@ Entre comida y comida, los escenarios acogen siva, tau'olunga, meke y percusión
 
 El Western Springs Park se encuentra junto a Great North Road, entre los barrios de Grey Lynn y Point Chevalier. Sus vecinos inmediatos son el Zoológico de Auckland (Auckland Zoo) y el MOTAT (Museo del Transporte y la Tecnología), de modo que cualquier conductor reconoce la zona sin dificultad.
 
-Los autobuses que circulan por Great North Road tienen paradas a poca distancia a pie de las entradas del parque. La estación de tren más cercana es la de Kingsland, en la línea Western (Western Line), aunque desde ella el paseo es más largo. Durante el festival escasea el aparcamiento en las inmediaciones, por lo que la mayoría de los asistentes recurre al transporte público o a vehículos con conductor que los dejan en la avenida principal.
+Los autobuses que circulan por Great North Road tienen paradas a poca distancia a pie de las entradas del parque. Si va en tren, baje en Morningside, en la línea East West, y reserve tiempo para una caminata bastante larga hasta el parque. Durante el festival escasea el aparcamiento en las inmediaciones, por lo que la mayoría de los asistentes recurre al transporte público o a vehículos con conductor que los dejan en la avenida principal.
 
 Conviene reservar al menos una tarde completa. Para muchas familias es una excursión de día entero: van de aldea en aldea y, al caer la tarde, se acomodan en la hierba para las actuaciones nocturnas.
 

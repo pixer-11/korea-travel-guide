@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-txt-tomorrow-x-together-world-tour-steal-the-wind
-srcHash: 'a4556ae458df'
+srcHash: '32d9ba098b0d'
 title: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站：日期、门票与场馆
 description: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站的演出日期为2027年3月13日（星期六）。2027年的日期、场馆和门票信息以巡演主办方的官方公告为准。
 quickAnswer: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站的演出日期为2027年3月13日（星期六）。2027年的日期、场馆和门票信息以巡演主办方的官方公告为准。这是该团第五次世界巡演，吉隆坡是其中一站，同一轮巡演还包括高雄和雅加达。
@@ -40,7 +40,7 @@ faq:
 
 在吉隆坡，体育场级和大型室内馆级的K-pop演唱会，大多在市中心以南的武吉加里尔国家体育馆（Bukit Jalil National Sports Complex）举办。这片体育馆区既有国家体育场，也有一座大型室内馆，紧邻大城堡线（Sri Petaling Line）上的武吉加里尔（Bukit Jalil）轻快铁站。
 
-本场演出的场馆以主办方公告为准，本文不作任何预设。假如演出确实安排在武吉加里尔，从吉隆坡中环（KL Sentral）或武吉免登（Bukit Bintang）一带搭乘轻快铁过去，约需30分钟。马路对面的柏威年武吉加里尔购物中心（Pavilion Bukit Jalil）规模很大，歌迷入场前通常在那里吃饭、避雨。
+本场演出的场馆以主办方公告为准，本文不作任何预设。假如演出确实安排在武吉加里尔，从吉隆坡中环（KL Sentral）或武吉免登（Bukit Bintang）一带搭乘轻快铁过去，约需30分钟。入场前想去柏威年武吉加里尔购物中心（Pavilion Bukit Jalil）吃饭、避雨，可以从阿旺勿刹轻快铁站（Awan Besar）搭乘接驳巴士。
 
 ## 午后雷雨与开斋节假期
 

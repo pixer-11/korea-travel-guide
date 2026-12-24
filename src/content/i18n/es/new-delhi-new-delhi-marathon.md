@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-new-delhi-marathon
-srcHash: 'e00f6962edc9'
+srcHash: '2046282ace6e'
 title: 'Maratón de Nueva Delhi: fechas, entradas y sede (Nueva Delhi)'
 description: El Maratón de Nueva Delhi 2027 es el domingo 28 de febrero de 2027, con base en el Estadio Jawaharlal Nehru de Nueva Delhi y distancias de maratón, media maratón, 10 km y 5 km.
 quickAnswer: El Maratón de Nueva Delhi 2027 es el domingo 28 de febrero de 2027, con base en el Estadio Jawaharlal Nehru (Jawaharlal Nehru Stadium) de Nueva Delhi. Es la 12.ª edición, con maratón, media maratón, 10 km y 5 km. En una carrera, la inscripción hace las veces de entrada, y se tramita en la plataforma MySamay, enlazada desde newdelhimarathon.com. La estación JLN Stadium de la línea Violeta está pegada al recinto.
@@ -28,7 +28,7 @@ No se trata de una simple carrera popular por la ciudad. La organizadora, NEB Sp
 
 El metro para justo en el estadio. La estación JLN Stadium pertenece a la línea Violeta (Violet Line), que enlaza con la línea Amarilla (Yellow Line) en Central Secretariat y continúa hacia el norte hasta Kashmere Gate.
 
-- **Desde Connaught Place o la zona del aeropuerto:** la línea Amarilla llega hasta Central Secretariat, donde se toma la línea Violeta en dirección sur.
+- **Desde Connaught Place o la zona del aeropuerto:** tome la línea Amarilla hasta Central Secretariat para cambiar a la Violeta. Si viene del aeropuerto, cambie del Airport Express a la Amarilla en New Delhi.
 - **Desde el sur de Delhi:** la línea Violeta pasa por Jangpura y Lajpat Nagar y llega directamente al estadio.
 - **En coche:** tanto Uber como Ola dan servicio en la zona. Como en las grandes carreras de Delhi suelen cortarse las calles alrededor del recinto, lo habitual es bajarse a unas cuantas manzanas.
 
@@ -45,6 +45,6 @@ La mayoría usa el estadio como campamento base. Estas son sus costumbres más h
 - **Alojarse cerca:** Lodhi Colony, Jangpura, Nizamuddin y los hoteles de los alrededores de Khan Market quedan a una o dos paradas de la línea Violeta, o a un breve trayecto en mototaxi.
 - **Pagar con el móvil:** en Delhi casi todo se paga mediante UPI, desde la recarga del metro hasta los puestos de té. Quienes no tienen cuenta en un banco indio suelen llevar una tarjeta del metro de Delhi y algunos billetes pequeños para los mototaxis.
 - **Decir el nombre completo del estadio:** los conductores de mototaxi lo conocen como «JLN Stadium» o «Nehru Stadium». Pragati Vihar, la zona residencial contigua, sirve como punto de referencia.
-- **Recuperarse en las inmediaciones:** justo al norte, al otro lado de Lodhi Road, están los Jardines de Lodhi (Lodhi Garden), cuyos senderos llanos entre tumbas de la época mogol se prestan a un paseo de vuelta a la calma. La Tumba de Humayun queda a poca distancia hacia el este, y en Khan Market hay cafeterías donde desayunar sentado.
+- **Recuperarse en las inmediaciones:** siga por Lodhi Road hacia el oeste hasta los Jardines de Lodhi (Lodhi Garden) para dar un paseo suave entre tumbas históricas. La Tumba de Humayun queda a poca distancia hacia el este, y en Khan Market hay cafeterías donde desayunar sentado.
 
 Hay cuatro distancias: maratón, media maratón, 10 km y 5 km. Para el maratón y la media la edad mínima es de 18 años. El maratón tiene un límite de seis horas, y la primera vuelta debe completarse en menos de tres. El límite de la media maratón es de tres horas y media.

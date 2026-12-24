@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kas-kas-ultra-marathon-kas-ultra-maratonu
-srcHash: '796e726906f0'
+srcHash: 'e432dfb6b49f'
 title: 'Ultramaratón de Kaş (Kaş Ultra Maratonu): fechas, inscripciones y sede (Kaş)'
 description: El Ultramaratón de Kaş (Kaş Ultra Maratonu) está fechado el 30 de enero de 2027. Su sede es Kaş Cumhuriyet Meydanı, la plaza del puerto de Kaş, en Antalya.
 quickAnswer: La fecha del Ultramaratón de Kaş (Kaş Ultra Maratonu) es el 30 de enero de 2027, y su sede es Kaş Cumhuriyet Meydanı, la plaza del puerto de Kaş, en Antalya. Las distancias son de 5K, 15K, 30K y 45K, a las que se suma una carrera infantil. PassTiming, la empresa encargada del cronometraje, publica en passtiming.org la información sobre inscripciones y sobre la prueba.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué distancias ofrece la carrera?
     a: Los adultos pueden elegir entre cuatro distancias (5K, 15K, 30K y 45K), y existe además una carrera infantil. El cronometraje corre a cargo de PassTiming. En passtiming.org figuran los detalles de cada distancia y la información sobre inscripciones.
   - q: ¿Cómo se llega a Kaş para la carrera?
-    a: La mayoría de los visitantes vuela al aeropuerto de Dalaman, a unas dos horas y media por carretera hacia el oeste, o al de Antalya, a unas tres horas y media hacia el este por la carretera costera D400. Los autobuses interurbanos paran en la estación de autobuses de Kaş (otogar), desde donde se baja a pie hasta la plaza del puerto.
+    a: La mayoría de los visitantes vuela al aeropuerto de Dalaman, a unas dos horas y media por carretera hacia el oeste, o al de Antalya, a unas tres horas y media hacia el este por la carretera costera D400. Los autobuses interurbanos llegan a la estación de Kaş, en Ağullu, donde puede tomar un minibús hasta el centro.
   - q: ¿Dónde suelen alojarse los corredores?
     a: Lo habitual es alojarse en el casco antiguo, en torno a Uzun Çarşı, a pocos minutos a pie de Cumhuriyet Meydanı, o en la península de Çukurbağ, justo al oeste del centro. En enero cierran algunos establecimientos de temporada, de modo que la oferta es menor que en verano.
   - q: ¿Qué se puede visitar en Kaş en torno al día de la carrera?
@@ -38,7 +38,7 @@ Cualquier sendero que salga de Kaş comparte ciertos rasgos: piedras sueltas, ca
 
 ## Cómo llegar a Kaş en invierno
 
-Kaş no tiene aeropuerto. La mayoría de los visitantes vuela al de Dalaman, a unas dos horas y media en coche hacia el oeste, o al de Antalya, a unas tres horas y media hacia el este por la carretera costera D400. Los autobuses interurbanos paran en la estación de autobuses de Kaş (otogar), en la parte alta de la ciudad; desde allí se baja a pie hasta el puerto.
+Kaş no tiene aeropuerto. La mayoría de los visitantes vuela al de Dalaman, a unas dos horas y media en coche hacia el oeste, o al de Antalya, a unas tres horas y media hacia el este por la carretera costera D400. Los autobuses interurbanos paran en la estación de Kaş, en Ağullu, desde donde puede tomar un minibús hasta el centro y seguir a pie hasta el puerto.
 
 En esta costa, enero es temporada baja. Kaş está habitada todo el año, pero algunas pensiones, clubes de playa y excursiones en barco de temporada cierran hasta la primavera. En invierno, los visitantes suelen alojarse en el casco antiguo, en torno a Uzun Çarşı, o en la península de Çukurbağ, al oeste del centro.
 

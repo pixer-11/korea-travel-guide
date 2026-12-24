@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-nct-wish-2nd-concert-tour-into-the-wish-face-our-wish-seoul
-srcHash: '90322cfa8088'
+srcHash: 'f86fa83c9fe8'
 title: 'NCT WISH 2nd Concert Tour: Into the WISH – Face Our WISH (Seúl): fechas, entradas y recinto (Seúl)'
 description: 'El NCT WISH 2nd Concert Tour: Into the WISH – Face Our WISH (Seúl) suma tres noches en el Gocheok Sky Dome de Seúl: el 14, el 15 y el 16 de enero de 2027.'
 quickAnswer: 'El NCT WISH 2nd Concert Tour: Into the WISH – Face Our WISH (Seúl) suma tres noches en el Gocheok Sky Dome de Seúl: el 14, el 15 y el 16 de enero de 2027. La función del 14 de enero es una fecha añadida, que se abrió cuando la preventa agotó las dos noches previstas en un principio. SM Entertainment, la organizadora, publica el calendario y los avisos sobre entradas en sus canales oficiales. El estadio cubierto queda a un corto paseo de la estación de Guil (Guil Station), en la línea 1 del metro de Seúl.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde está el recinto?
     a: Las tres noches tienen lugar en el Gocheok Sky Dome, situado en el distrito de Guro-gu, al suroeste de Seúl. Se trata de un estadio de béisbol cubierto donde juegan como locales los Kiwoom Heroes.
   - q: ¿Cuál es la estación de metro más cercana al Gocheok Sky Dome?
-    a: La estación de Guil, en la línea 1 del metro de Seúl. Desde la salida 2 se llega al estadio en unos 10 minutos a pie, tras cruzar el arroyo Anyangcheon. Quien venga por la línea 2 debe hacer transbordo en Sindorim.
+    a: La estación de Guil, en la línea 1 del metro de Seúl. Desde la salida 2 se llega al estadio en unos tres minutos a pie siguiendo todo recto. Quien venga por la línea 2 debe hacer transbordo en Sindorim.
   - q: ¿Quién organiza la gira y dónde se publican los avisos sobre entradas?
     a: La organiza SM Entertainment, la agencia de NCT WISH, que publica el calendario y los avisos sobre entradas en sus canales oficiales.
   - q: ¿Hace falta un documento de identidad para recoger las entradas de un concierto en Corea?
@@ -36,10 +36,10 @@ Desde las gradas superiores, el escenario se ve muy en picado y a gran distancia
 
 ## Cómo llegar a la estación de Guil y volver
 
-Lo más sencillo es tomar la línea 1 del metro de Seúl hasta la **estación de Guil**. Desde la salida 2 se llega al estadio en unos 10 minutos a pie, tras cruzar el arroyo Anyangcheon. Desde el centro de Seúl no hace falta transbordar, ya que la línea 1 pasa directamente por la estación de Seúl y por Yongsan.
+Lo más sencillo es tomar la línea 1 del metro de Seúl hasta la **estación de Guil**. Desde la salida 2, siga todo recto durante unos tres minutos hasta el estadio. Desde el centro de Seúl no hace falta transbordar, ya que la línea 1 pasa directamente por la estación de Seúl y por Yongsan.
 
 - **Estación más cercana:** Guil (línea 1), salida 2
-- **Desde Gangnam o Hongdae:** línea 2 hasta Sindorim y, allí, transbordo a la línea 1 en dirección sur
+- **Desde Gangnam o Hongdae:** tome la línea 2 hasta Sindorim y allí cambie a un tren de la línea 1 que pare en todas las estaciones en dirección a Incheon
 - **En coche:** las noches de concierto apenas hay aparcamiento cerca del estadio, y la mayoría del público va en metro
 
 Al terminar el bis, el estadio entero se dirige a la vez hacia un único andén. Como Guil se abarrota, muchos fans caminan hasta Gaebong o Sindorim, o bien esperan por la zona a que pase la aglomeración.

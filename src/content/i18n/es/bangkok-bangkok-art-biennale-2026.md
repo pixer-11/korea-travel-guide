@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-bangkok-art-biennale-2026
-srcHash: '77e3262b7e84'
+srcHash: 'ba7ec5ab987e'
 title: 'Bienal de Arte de Bangkok 2026: fechas, entradas y sedes (Bangkok)'
 description: Las fechas de la Bienal de Arte de Bangkok 2026 son del 29 de octubre de 2026 al 28 de febrero de 2027, y sus sedes no se concentran en un único recinto, sino que se reparten por toda la ciudad.
 quickAnswer: Las fechas de la Bienal de Arte de Bangkok (Bangkok Art Biennale) 2026 son del 29 de octubre de 2026 al 28 de febrero de 2027. En lugar de ocupar un solo recinto, sus sedes se reparten por toda la ciudad. La lista de sedes, los días de apertura y los posibles enlaces de venta de entradas los publica la organización en la web oficial de la Bienal. En ediciones anteriores, la entrada a la mayoría de las sedes era gratuita, mientras que en los templos se pagaba en taquilla la tarifa habitual.
@@ -39,7 +39,7 @@ En ediciones pasadas, la mayor parte de los desplazamientos entre sedes podían 
 - **Centro de Arte y Cultura de Bangkok:** estación National Stadium del BTS (línea Silom), comunicada con el centro por una pasarela elevada. La estación de Siam queda a un corto paseo.
 - **Wat Pho:** estación Sanam Chai del MRT (línea Azul), a pocos minutos a pie.
 - **Wat Arun:** el breve transbordador que cruza el río desde el muelle de Tha Tien, junto a Wat Pho.
-- **Sedes junto al río:** el Chao Phraya Express Boat. El muelle de Sathien enlaza con la estación Saphan Taksin del BTS.
+- **Sedes junto al río:** el Chao Phraya Express Boat. El muelle de Sathorn enlaza con la estación Saphan Taksin del BTS.
 
 El tráfico entre el casco antiguo y los distritos comerciales puede ser lento. Por eso, lo habitual entre los visitantes es moverse en barco o en tren y recurrir a Grab solo para el último tramo.
 
@@ -64,4 +64,4 @@ En las galerías el ambiente es más sosegado. A veces hay que dejar las bolsas 
 
 Cerca de cada grupo de sedes hay lugares que merecen una hora de visita. Desde Wat Pho, el Gran Palacio queda a un corto paseo hacia el norte. En las callejuelas que rodean el muelle de Tha Tien flota el olor del marisco seco que se vende en sus viejos comercios.
 
-Frente al Centro de Arte y Cultura de Bangkok, el MBK Center y los centros comerciales de Siam quedan a pocos minutos por la pasarela elevada. La casa de Jim Thompson, la vivienda de teca de aquel comerciante de seda estadounidense, está a una parada de National Stadium. Al anochecer, desde la orilla junto a Tha Tien se contempla Wat Arun justo enfrente, mientras se van encendiendo las luces a lo largo de su torre.
+Frente al Centro de Arte y Cultura de Bangkok, el MBK Center y los centros comerciales de Siam quedan a pocos minutos por la pasarela elevada. La casa de Jim Thompson, la vivienda de teca de aquel comerciante de seda estadounidense, está a un corto paseo de la salida 1 de la estación National Stadium. Al anochecer, desde la orilla junto a Tha Tien se contempla Wat Arun justo enfrente, mientras se van encendiendo las luces a lo largo de su torre.

@@ -26,7 +26,7 @@ tags:
 quickAnswer: Savitsky's Diaries Multimedia Art Exhibition is on the second floor of Tashkent City Mall in Tashkent's new Tashkent City district, with a closing date of January 24, 2027. It is a multimedia show built around the diaries of Igor Savitsky, the collector behind the Nukus museum of banned Soviet avant-garde art. Plan for about an hour, and pair it with a walk in Tashkent City Park next door.
 faq:
   - q: Where exactly is the Savitsky's Diaries exhibition?
-    a: It is on the second floor of Tashkent City Mall, in the Tashkent City business district near Amir Timur Square. The closest metro stations are Paxtakor and Xalqlar Do'stligi on the Chilonzor line.
+    a: It is on the second floor of Tashkent City Mall, at 7 Botir Zokirov Street in the Tashkent City business district. Take the metro to Paxtakor or its connecting station, Alisher Navoiy.
   - q: What are the exhibition dates?
     a: The closing date is January 24, 2027.
   - q: How long does a visit take?
@@ -37,6 +37,7 @@ faq:
     a: The paintings are at the Savitsky Museum in Nukus, western Uzbekistan. You can get there from Tashkent by a short domestic flight or an overnight train.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## The man behind the diaries
@@ -51,7 +52,7 @@ This exhibition starts from his diaries instead of the canvases. It uses multime
 
 The closing date is January 24, 2027. The venue is the second floor of Tashkent City Mall, the large glass mall inside the Tashkent City business district.
 
-Tashkent City sits west of Amir Timur Square, close to the Alisher Navoi Theatre and the Hilton tower. The closest metro stops are Paxtakor and Xalqlar Do'stligi, both on the Chilonzor line. From either one it is a short walk across the district to the mall.
+Tashkent City is home to Tashkent City Park and the Hilton hotel. The nearby metro stops are Paxtakor on the Chilonzor line and Alisher Navoiy on the Oʻzbekiston line. From either one it is a short walk across the district to the mall.
 
 Questions about entry go to the exhibition desk on the second floor.
 

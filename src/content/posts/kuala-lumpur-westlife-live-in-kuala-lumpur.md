@@ -43,6 +43,7 @@ eventVerifiedOn: '2026-12-06'
 eventOrganizer:
   name: Live Nation Malaysia
   url: https://www.livenation.my
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights in Bukit Jalil
@@ -76,7 +77,7 @@ The air conditioning works hard enough that a light layer is a sensible thing to
 
 The train is the easiest route. Bukit Jalil LRT station, on the Sri Petaling Line, sits beside the sports complex. A covered walkway and a short stroll get you to the arena.
 
-From the city centre, the Sri Petaling Line runs through stations such as Hang Tuah, which connects to the Monorail, and Chan Sow Lin, where it meets the MRT Kajang Line. Most riders pay at the gates with a Touch 'n Go card or a contactless bank card.
+From the city centre, the Sri Petaling Line runs through stations such as Hang Tuah, which connects to the Monorail, and Chan Sow Lin, where it meets the MRT Putrajaya Line. Most riders pay at the gates with a Touch 'n Go card or a contactless bank card.
 
 Grab, the region's ride-hailing app, works fine for getting there. On the way home it struggles, because a full arena all wants a car from the same few drop-off points at once. Fans who drive find parking around the sports complex, but leaving the car parks after a sold-out event is slow.
 

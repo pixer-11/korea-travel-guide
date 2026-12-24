@@ -70,7 +70,7 @@ The rink keeps the bowl cooler than the humid evening outside. A light layer for
 
 ## Getting to Bay City
 
-The arena stands on reclaimed land west of EDSA, close to the Manila Bay shoreline. No rail line stops at the door, so most visitors combine train, bus or car:
+The arena stands on reclaimed land near the end of EDSA, close to the Manila Bay shoreline. No rail line stops at the door, so most visitors combine train, bus or car:
 
 - **EDSA Carousel bus:** the busway's southern stretch serves the Mall of Asia area. It is the most direct public option from Quezon City or Makati.
 - **LRT Line 1:** EDSA or Baclaran stations, then a short jeepney, bus or ride-hail trip west to the complex.

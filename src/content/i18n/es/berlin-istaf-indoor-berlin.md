@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-istaf-indoor-berlin
-srcHash: '30757b7ec5dc'
+srcHash: 'da30e8225504'
 title: 'ISTAF Indoor Berlín: fechas, entradas y recinto (Berlín)'
 description: El ISTAF Indoor Berlín es una reunión anual de atletismo en pista cubierta que se celebra en el Uber Arena, en el barrio berlinés de Friedrichshain. La edición de 2027 tiene fecha del 5 de febrero de 2027.
 quickAnswer: El ISTAF Indoor Berlín es una reunión anual de atletismo en pista cubierta que se celebra en el Uber Arena, en el barrio berlinés de Friedrichshain. La edición de 2027 tendrá lugar el 5 de febrero de 2027. El organizador publica en su web oficial tanto las fechas como los enlaces para comprar entradas. Desde la estación de Warschauer Straße (S-Bahn y U1) se llega al pabellón con un breve paseo.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo se celebra el ISTAF Indoor Berlín 2027?
     a: La edición de 2027 tiene fecha del 5 de febrero de 2027. El organizador publica en su web oficial las fechas y los detalles del programa.
   - q: ¿Dónde está el Uber Arena y cómo se llega?
-    a: Se encuentra en Friedrichshain, en la orilla este del Spree. Antes se llamaba O2 World y, más tarde, Mercedes-Benz Arena. Las estaciones más cercanas son Warschauer Straße (S-Bahn, U1 y tranvía M10) y Ostbahnhof, ambas a unos diez minutos a pie.
+    a: Se encuentra en Friedrichshain, en la orilla este del Spree. Antes se llamaba O2 World y, más tarde, Mercedes-Benz Arena. El recinto queda a unos cinco minutos a pie de Warschauer Straße (S-Bahn, U1, U3 y tranvía M10) y a unos doce minutos de Ostbahnhof.
   - q: ¿Dónde se venden las entradas?
     a: El organizador publica los enlaces de venta en la web oficial del ISTAF Indoor. Los planos de asientos se muestran en el sistema de venta del pabellón.
   - q: ¿Qué localidades son mejores para ver atletismo en pista cubierta?
@@ -43,17 +43,17 @@ El recinto se encuentra en Friedrichshain, en la orilla este del Spree. Se inaug
 
 Lo habitual es llegar en transporte público:
 
-- **Warschauer Straße**: líneas de S-Bahn y U1. Desde aquí hay unos diez minutos a pie, pasando junto a los viejos puentes ferroviarios.
-- **Ostbahnhof**: trenes regionales y de S-Bahn. Por el otro lado, el paseo dura más o menos lo mismo.
+- **Warschauer Straße**: líneas de S-Bahn y de metro U1 y U3. Desde aquí hay unos cinco minutos a pie hasta el recinto.
+- **Ostbahnhof**: trenes regionales y de S-Bahn, a unos doce minutos a pie del recinto.
 - **Tranvía M10**: tiene su final de línea en Warschauer Straße.
 
-Frente a la entrada se abre una plaza peatonal con restaurantes, un cine y la Uber Eats Music Hall. Al otro lado de la Mühlenstraße, la East Side Gallery se extiende a lo largo del río: es el tramo más largo que se conserva del Muro de Berlín, pintado de punta a punta.
+Frente a la entrada se abre Uber Platz, una plaza peatonal con restaurantes, un cine y la Uber Eats Music Hall. Al otro lado de la Mühlenstraße, la East Side Gallery se extiende a lo largo del río: es el tramo más largo que se conserva del Muro de Berlín, pintado de punta a punta.
 
 ## La noche de la reunión, por dentro
 
 Los aficionados suelen llegar con bastante antelación a la primera prueba. Así da tiempo a pasar el control de seguridad, dejar el abrigo en el guardarropa y comprar una salchicha o un pretzel en los puestos del vestíbulo. Como el vestíbulo rodea por completo las gradas, se puede ir de un sector a otro sin salir al exterior.
 
-En febrero Berlín es frío y suele estar gris, y el camino desde la estación, junto al río, queda a la intemperie. La mayoría acude con un abrigo grueso y lo deja en el guardarropa. Con el aforo lleno y las carreras a toda velocidad, el ambiente se caldea enseguida.
+En febrero Berlín es frío y suele estar gris, así que abríguese para el paseo desde la estación. La mayoría acude con un abrigo grueso y lo deja en el guardarropa. Con el aforo lleno y las carreras a toda velocidad, el ambiente se caldea enseguida.
 
 Si tiene localidad en lo alto y quiere seguir los concursos, conviene llevar prismáticos. Muchas veces coinciden con las carreras y se disputan en el extremo opuesto de la zona interior.
 

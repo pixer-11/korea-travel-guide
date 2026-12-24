@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: madrid-la-oreja-de-van-gogh-concert-madrid
-srcHash: '271380878043'
+srcHash: '479bfa459374'
 title: 梵高的耳朵乐队（La Oreja de Van Gogh）马德里演唱会：日期、门票与场馆
 description: 梵高的耳朵乐队（La Oreja de Van Gogh）马德里演唱会的日期为2026年12月30日，地点是Movistar Arena。这座室内体育馆位于马德里萨拉曼卡区的费利佩二世大道（Avenida Felipe II）。这是乐队第六次在该场馆开唱。
 quickAnswer: 梵高的耳朵乐队（La Oreja de Van Gogh）马德里演唱会的日期为2026年12月30日，地点是萨拉曼卡区费利佩二世大道（Avenida Felipe II）上的室内体育馆Movistar Arena。这也是乐队第六次登上这座场馆的舞台。本场属于“Tantas cosas que contar Tour 2026”巡演的一站，门票和演出信息均发布在movistararena.es上。地铁戈雅站（Goya，2号线、4号线）就在场馆旁边。
@@ -11,7 +11,7 @@ faq:
   - q: 马德里场的门票在哪里出售？
     a: Movistar Arena官网movistararena.es设有本场演唱会的新闻页面，购票链接和入场时间都在上面。票价在售票环节公布。
   - q: 离Movistar Arena最近的地铁站是哪个？
-    a: 戈雅站（Goya，2号线、4号线）步行几分钟即到，场馆南边不远处还有奥唐奈站（O'Donnell，6号线）。散场后，不少歌迷会步行到Príncipe de Vergara站或Manuel Becerra站乘车，避开戈雅站的人潮。
+    a: 从戈雅站（Goya，2号线、4号线）步行几分钟即到，奥唐奈站（O'Donnell，6号线）也在附近。散场后，不少歌迷会步行到Príncipe de Vergara站或Manuel Becerra站乘车，避开戈雅站的人潮。
   - q: 内场（pista）和看台（grada）哪个更好？
     a: 内场是舞台前方的站席区，想离舞台近一些的歌迷通常在开门前很久就到场排队。看台是阶梯式的对号座位，能看到舞台全貌，散场时离开也更方便。
   - q: 12月30日马德里还有什么活动？
@@ -37,7 +37,7 @@ faq:
 
 ## 前往戈雅站，以及散场回家
 
-大多数观众都乘地铁前来。**戈雅站**（Goya，2号线、4号线）的出口位于戈雅街和阿尔卡拉大街（Calle de Alcalá），步行到场馆只需几分钟。另一个就近选择是场馆南侧不远处的**奥唐奈站**（O'Donnell，6号线），从环线过来的话尤其方便。
+大多数观众都乘地铁前来。**戈雅站**（Goya，2号线、4号线）的出口位于戈雅街和阿尔卡拉大街（Calle de Alcalá），步行到场馆只需几分钟。另一个就近选择是**奥唐奈站**（O'Donnell，6号线），从环线过来的话尤其方便。
 
 演出当晚，一散场戈雅站的站台就会迅速挤满人。不少歌迷会多走一站，到**Príncipe de Vergara**站（2号线、9号线）或**Manuel Becerra**站（2号线、6号线）上车，以躲开拥挤的人流。马德里地铁一般运营到凌晨1:30左右，大部分场馆演出散场后都还赶得上。
 
@@ -79,4 +79,4 @@ Movistar Arena官网movistararena.es设有本场演出的新闻页面和购票�
 
 往南走不远就是**丽池公园**（Parque del Retiro）。冬季公园晚上10点关门，划船湖和贝拉斯克斯宫（Palacio de Velázquez）的免费展览最好在演出前去看。水晶宫正在闭馆修复。公园开放时间随季节调整，最新时间可在市政府官网查询。
 
-场馆东北方向的**文塔斯斗牛场**（Las Ventas）和小巧的**Parque de la Fuente del Berro**公园都在步行范围内。演出结束后，阿尔卡拉大街和Manuel Becerra一带的酒吧会营业到很晚——在这座城市，午夜还算早的。
+场馆东北方向的**文塔斯斗牛场**（Las Ventas）和东边小巧的**Parque de la Fuente del Berro**公园都在步行范围内。演出结束后，阿尔卡拉大街和Manuel Becerra一带的酒吧会营业到很晚——在这座城市，午夜还算早的。

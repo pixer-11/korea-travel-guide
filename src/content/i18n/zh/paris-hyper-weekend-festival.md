@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: paris-hyper-weekend-festival
-srcHash: 'e77c8c18b397'
+srcHash: '860228be7ad3'
 title: 巴黎超级周末音乐节：日期、门票与场馆
 description: 巴黎超级周末音乐节（Hyper Weekend Festival）是法国广播电台主办的当代音乐周末。第六届日程为2027年1月22日至24日，地点在第16区的法国广播音乐之家。
-quickAnswer: 巴黎超级周末音乐节（Hyper Weekend Festival）是法国广播电台（Radio France）主办的当代音乐周末。第六届日程为2027年1月22日至24日，地点在第16区的法国广播音乐之家（Maison de la Radio et de la Musique）。音乐会分布在大楼内的各个音乐厅和演播室，节目单和购票链接都发布在法国广播电台官网上。离场馆最近的车站是RER C线的Avenue du Président Kennedy站，其次是地铁6号线的帕西站（Passy）。
+quickAnswer: 巴黎超级周末音乐节（Hyper Weekend Festival）是法国广播电台（Radio France）主办的当代音乐周末。第六届日程为2027年1月22日至24日，地点在第16区的法国广播音乐之家（Maison de la Radio et de la Musique）。音乐会分布在大楼内的各个音乐厅和演播室，节目单和购票链接都发布在法国广播电台官网上。离场馆最近的是RER C线的Avenue du Président Kennedy站，地铁9号线的拉内拉赫站（Ranelagh）也不远。
 faq:
   - q: 2027年超级周末音乐节在什么时间、什么地点举办？
     a: 第六届日程为2027年1月22日至24日。三天的活动都在法国广播电台旗下的法国广播音乐之家举行，地址为巴黎第16区116 avenue du Président Kennedy。
   - q: 怎样前往法国广播音乐之家？
-    a: 最近的车站是RER C线的Avenue du Président Kennedy站。从地铁6号线帕西站（Passy）出来，顺着下坡走一小段即到；地铁9号线的拉内拉赫站（Ranelagh）也不远。若从左岸过来，可在6号线比尔-哈凯姆站（Bir-Hakeim）下车，走过比尔-哈凯姆桥（Pont de Bir-Hakeim）就到了。
+    a: 最近的车站是RER C线的Avenue du Président Kennedy站。地铁9号线的拉内拉赫站（Ranelagh）也不远，从6号线帕西站（Passy）过来要多走一段。若从左岸过来，可在6号线比尔-哈凯姆站（Bir-Hakeim）下车，走过比尔-哈凯姆桥（Pont de Bir-Hakeim）就到了。
   - q: 节目单和门票在哪里？
     a: 音乐节由法国广播电台主办，每场音乐会的节目介绍和购票链接都发布在其官网上。法国广播音乐之家内设有售票处，负责法国广播电台各场音乐会的票务。票价以各场音乐会的购票页面为准。
   - q: 这个周末应该安排多少时间？
@@ -43,11 +43,11 @@ faq:
 大楼就在河岸边，以塞纳河为参照最好找。主要交通方式如下：
 
 - **RER C线 Avenue du Président Kennedy站**：离场馆最近，沿河步行片刻即到。
-- **地铁6号线帕西站（Passy）**：位于大楼后方的坡上，顺着下坡走几分钟就到。
+- **地铁6号线帕西站（Passy）**：从这里步行到场馆比从RER C线的Avenue du Président Kennedy站出发要远些。
 - **地铁9号线拉内拉赫站（Ranelagh）**：要穿过第16区一片安静的住宅街区。
 - **地铁6号线比尔-哈凯姆站（Bir-Hakeim）**：位于河对岸，需步行走过比尔-哈凯姆桥（Pont de Bir-Hakeim）。这段线路是高架的，大多数人坐到这里就是为了看风景。
 
-从左岸过来的话，走格勒内勒桥（Pont de Grenelle）也几乎能直达大楼。1月下旬的巴黎通常寒冷，而且常常阴湿。从帕西站过来虽然路程不远，河上吹来的风却毫无遮挡。
+从左岸过来的话，走格勒内勒桥（Pont de Grenelle）也几乎能直达大楼。1月下旬的巴黎通常寒冷，而且常常阴湿。从帕西站走过来，河上吹来的风毫无遮挡。
 
 ## 在圆楼里穿行
 

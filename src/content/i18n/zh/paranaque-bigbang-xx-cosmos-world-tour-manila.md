@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: paranaque-bigbang-xx-cosmos-world-tour-manila
-srcHash: '50ed19a4a43e'
+srcHash: 'aacb2bac503c'
 title: 'BIGBANG XX: COSMOS世界巡演马尼拉站：日期、门票与场地（帕拉尼亚克）'
 description: 'BIGBANG XX: COSMOS世界巡演马尼拉站只演一晚，演出日期为2027年2月20日，场地为帕拉尼亚克市的SMDC Festival Grounds。'
 quickAnswer: 'BIGBANG XX: COSMOS世界巡演马尼拉站只演一晚，演出日期为2027年2月20日，场地为帕拉尼亚克市（Parañaque City）的SMDC Festival Grounds。门票通过ticketmaster.ph发售。场地位于马卡帕加尔大道（Macapagal Boulevard）一带的海湾片区，离尼诺伊·阿基诺国际机场（NAIA）车程不远，多数歌迷打Grab或乘出租车前往。'
@@ -11,7 +11,7 @@ faq:
   - q: 官方门票在哪里发售？
     a: 门票由菲律宾Ticketmaster发售，网址为ticketmaster.ph。本场演出由AEG Presents Asia、Ovation Productions和YG娱乐联合主办。
   - q: 怎样前往SMDC Festival Grounds？
-    a: 多数歌迷打Grab、乘出租车或自驾，经马卡帕加尔大道、NAIA高速公路或罗哈斯大道（Roxas Boulevard）抵达。场地附近没有轨道交通站点；离得最近的是轻轨1号线的巴克拉兰站（Baclaran）、EDSA站等，下车后仍需换乘车辆才能到场。
+    a: 多数歌迷打Grab、乘出租车或自驾，经马卡帕加尔大道、NAIA高速公路或罗哈斯大道（Roxas Boulevard）抵达。轻轨不直达场地，可乘1号线到Redemptorist–Aseana站，再打车或叫Grab。
   - q: 场地是室内的吗？
     a: 不是。SMDC Festival Grounds是一处露天演出场地。2月正值马尼拉旱季，夜晚通常温暖潮湿，歌迷一般会按炎热天气和长时间站立来准备穿着。
   - q: 歌迷通常住在哪里？
@@ -44,9 +44,9 @@ faq:
 - **NAIA高速公路**：连接机场各航站楼与该片区
 - **罗哈斯大道和沿海公路（Coastal Road）**：从马尼拉市区和甲米地（Cavite）方向过来的车辆走这两条路
 
-离得最近的轨道交通是轻轨1号线的巴克拉兰站、EDSA站等，出站后仍需换乘车辆，步行过去并不现实。平日傍晚，通往场地的几条道路本就拥堵，遇上大型演唱会更是雪上加霜。
+乘轻轨1号线到Redemptorist–Aseana站，再打车或叫Grab前往场地。平日傍晚，通往场地的几条道路本就拥堵，遇上大型演唱会更是雪上加霜。
 
-乘飞机前来的海外歌迷会降落在尼诺伊·阿基诺国际机场。在大马尼拉的各大演出场地中，这里算是离航站楼最近的之一。
+乘飞机前来的海外歌迷会降落在尼诺伊·阿基诺国际机场。在大马尼拉的各大演出场地中，SMDC Festival Grounds是离航站楼最近的场地之一。
 
 ## 应援棒、周边长队与散场回程
 
@@ -62,4 +62,4 @@ faq:
 
 场地位于娱乐城沿线，住处近在咫尺。马尼拉冈田、马尼拉新濠天地和Solaire等综合度假村都分布在同一片海湾区域，价格偏高，但去场地十分方便。预算较紧的游客常住在帕赛或机场周边。
 
-演出前想吃饭，帕赛的Ayala Malls Manila Bay和SM Mall of Asia是两大去处。两家商场都有美食广场和连锁餐厅，应付人潮游刃有余。天气晴好时，许多游客还会到SM Mall of Asia的海滨区看马尼拉湾日落。这个习惯早在有演唱会之前就已存在。
+演出前想吃饭，帕拉尼亚克市的Ayala Malls Manila Bay和帕赛的SM Mall of Asia是两大去处。两家商场都有美食广场和连锁餐厅，应付人潮游刃有余。天气晴好时，许多游客还会到SM Mall of Asia的海滨区看马尼拉湾日落。这个习惯早在有演唱会之前就已存在。

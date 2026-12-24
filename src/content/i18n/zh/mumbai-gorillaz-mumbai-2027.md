@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mumbai-gorillaz-mumbai-2027
-srcHash: '9255d488962b'
+srcHash: '3d23e259aca8'
 title: 街头霸王（Gorillaz）孟买站2027：日期、门票与场地（孟买）
 description: 街头霸王（Gorillaz）孟买站2027仅演一场，演出日期为2027年1月27日，地点为孟买班德拉-库尔拉综合区（Bandra Kurla Complex，BKC）的Jio World Garden。
 quickAnswer: 街头霸王（Gorillaz）孟买站2027仅演一场，演出日期为2027年1月27日，地点为孟买班德拉-库尔拉综合区（BKC）的Jio World Garden。这是乐队首次印度巡演中的一站，巡演城市还有班加罗尔和古瓦哈提。门票与票价公布在该场演出的官方票务页面上，乐队自己的巡演信息则发布在gorillaz.com。
@@ -70,4 +70,4 @@ BKC区内也有商务酒店，如Trident BKC和Sofitel Mumbai BKC，离场馆入
 
 如果在孟买有一天空闲，在班德拉就能轻松打发。Carter Road和Bandstand都是沿海的步道，班德拉-沃利海上大桥（Bandra–Worli Sea Link）就横跨在Bandstand旁的海湾上，山上圣母堂（Mount Mary Church）则矗立在其上方的山丘上。
 
-Hill Road和Linking Road适合逛街淘货、随便吃点东西。场馆旁边的Jio World Drive商场设有美食广场，还有空调，开演前的一个小时在这里就能轻松度过。
+Hill Road和Linking Road适合逛街淘货、随便吃点东西。开演前的一个小时，可以去场馆附近的Jio World Plaza商场吃点东西。

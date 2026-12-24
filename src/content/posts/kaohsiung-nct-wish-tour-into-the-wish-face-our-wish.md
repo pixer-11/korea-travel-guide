@@ -37,11 +37,12 @@ faq:
   - q: How do I get there from the high-speed rail?
     a: From THSR Zuoying Station, take the MRT Red Line at Zuoying (R16) two stops south to Kaohsiung Arena (R14).
   - q: Where do fans eat near the arena?
-    a: Most use the basement food court at Hanshin Arena, the department store attached to the venue, or walk to Ruifeng Night Market a short distance south-east.
+    a: Most use the basement food court at Hanshin Arena, the department store attached to the venue, or walk to Ruifeng Night Market a short distance south-west.
   - q: Where do concertgoers usually stay?
     a: Usually near Zuoying, which is handy for THSR, or around Central Park and Formosa Boulevard for more dining. All three areas are on the same MRT Red Line as the arena.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## One night at the dome
@@ -76,6 +77,6 @@ Tipping isn't a custom here, at the arena or at the food stalls around it.
 
 The neighbourhood is ready for a crowd this size. Hanshin Arena, the department store attached to the arena's side, has a basement food court and plenty of indoor seating. That makes it the easy meeting point for groups.
 
-A short walk south-east is Ruifeng Night Market (瑞豐夜市), one of Kaohsiung's best-known night markets. It's a grid of narrow aisles packed with stalls selling things like grilled squid, papaya milk and stinky tofu. It opens on certain nights of the week only, and its stall listings show which.
+A short walk south-west is Ruifeng Night Market (瑞豐夜市), one of Kaohsiung's best-known night markets. It's a grid of narrow aisles packed with stalls selling things like grilled squid, papaya milk and stinky tofu. It opens on certain nights of the week only, and its stall listings show which.
 
 Fans with a spare day usually head to Lotus Pond in Zuoying for the Dragon and Tiger Pagodas. Others take the Red Line south to Formosa Boulevard Station to see the Dome of Light glass ceiling. Both are easy MRT trips from the arena, so the concert can anchor a weekend in Kaohsiung.

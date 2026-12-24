@@ -40,7 +40,7 @@ heroImage:
     'y': 21
     top: 17
     bottom: 25
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 ## Two nights that close the tour
 
@@ -76,7 +76,7 @@ Bags and what you can bring in follow the organiser's rules for the show, and th
 
 The stadium is easy to reach by rail. World Games Station (世運站, R17) on the Kaohsiung MRT Red Line sits a short walk from the stadium grounds. On concert nights, the walk from the platform to the gates is one long, slow river of fans.
 
-Coming from Taipei, the High Speed Rail runs to Zuoying Station, which shares a hub with Xinzuoying on the MRT Red Line. From there it is a few stops north to World Games. Kaohsiung International Airport is on the same Red Line at the southern end, so fans flying in can ride straight through without changing lines.
+From Taipei, take the High Speed Rail to Zuoying, where MRT Zuoying (R16) and TRA Xinzuoying share the same hub. Take the Red Line north one stop to World Games (R17). From Kaohsiung International Airport (R4), take the Red Line straight to World Games.
 
 - **MRT:** World Games Station (R17), Red Line
 - **High Speed Rail:** Zuoying, then Red Line north
@@ -102,6 +102,6 @@ Fans usually learn the Korean fan chants for the older hits before the show. The
 
 The stadium sits in Zuoying District, the old military and temple quarter in the north of the city. A short ride south brings you to Lotus Pond, where the Dragon and Tiger Pagodas stand at the end of a zigzag bridge. Enter through the dragon's mouth and exit through the tiger's for good luck, as local custom has it.
 
-Many travelling fans stay near Zuoying HSR or around Sanduo and Central Park on the Red Line. Those areas keep them a few stops from the stadium and close to the city's night markets. Ruifeng Night Market, near Kaohsiung Arena Station, is the usual stop for a late meal after a show.
+Many travelling fans stay near Zuoying HSR or around Sanduo and Central Park on the Red Line. All three have direct trains to World Games and easy access to night markets. Ruifeng Night Market, near Kaohsiung Arena Station, is the usual stop for a late meal after a show.
 
 With two nights back to back, plenty of fans spend the day between them at Pier-2 Art Center or on the ferry to Cijin Island. Both are on the city's western waterfront, well away from the stadium crowds.

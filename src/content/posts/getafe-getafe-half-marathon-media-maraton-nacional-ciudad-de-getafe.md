@@ -34,9 +34,10 @@ faq:
   - q: What is the weather usually like for a late-January race in Getafe?
     a: Late-January mornings on the central plateau are typically cold at first and milder by mid-morning, with dry air. Runners commonly start in a throwaway top and gloves.
   - q: What is there to see near Getafe after the race?
-    a: The Cerro de los Ángeles is a hilltop on the south side of Getafe with the Monument to the Sacred Heart and views towards Madrid. In the town centre you'll find the Catedral de Santa María Magdalena.
+    a: The Cerro de los Ángeles is a hill east of central Getafe with the Monument to the Sacred Heart and views towards Madrid. In the town centre you'll find the Catedral de Santa María Magdalena.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A winter half on Madrid's southern edge
@@ -74,7 +75,7 @@ That's no accident. Getafe had one of Spain's first military airfields, opened i
 
 Most runners come by train, and on Sunday mornings that's the easy option. The main routes are:
 
-- **Cercanías C-4:** runs from Madrid's Atocha and Sol stations through Getafe, stopping at Getafe Centro, Getafe Sector 3, Las Margaritas Universidad and El Casar.
+- **Cercanías C-4:** runs from Madrid's Sol and Atocha stations through Las Margaritas Universidad, Getafe Centro and Getafe Sector 3.
 - **Metro Line 12 (MetroSur):** loops through Getafe with stops including Getafe Central, Juan de la Cierva, Conservatorio, Alonso de Mendoza, El Casar and Los Espartales.
 - **Interchange:** Getafe Central is where the C-4 and Line 12 meet, so trains from central Madrid connect there.
 
@@ -103,6 +104,6 @@ After the finish, local runners crowd into the nearest bars for a *caña* (a sma
 
 ## Around Getafe after the finish
 
-If your legs still work, take the short trip south to the Cerro de los Ángeles. It's a low hill in Getafe, traditionally called the geographic centre of the Iberian Peninsula. On top stand the Monument to the Sacred Heart and a hermitage, and on a clear winter day you can see across the plain to Madrid's skyline.
+If your legs still work, head east from central Getafe to the Cerro de los Ángeles. It's a low hill in Getafe, traditionally called the geographic centre of the Iberian Peninsula. On top stand the Monument to the Sacred Heart and a hermitage, and on a clear winter day you can see across the plain to Madrid's skyline.
 
 Closer to town is the Catedral de Santa María Magdalena, Getafe's main church and the seat of its diocese. The pedestrian streets nearby make an easy, flat walk for loosening tired calves. After that, the C-4 has you back at Atocha soon enough for a late Spanish lunch in the city.

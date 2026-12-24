@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-82major-macau-concert
-srcHash: 'e8ce1ebc6c80'
+srcHash: 'f48c1183b72e'
 title: 'Concierto de 82Major en Macao: fechas, entradas y recinto'
 description: 'El concierto de 82Major en Macao, «82CLUB: out of control in MACAU», tiene fecha el 16 de enero de 2027 en el Studio City Event Center de Cotai.'
 quickAnswer: 'El concierto de 82Major en Macao, «82CLUB: out of control in MACAU», tiene fecha el 16 de enero de 2027 en el Studio City Event Center de Cotai. Great M Entertainment, la organizadora, publica en sus canales oficiales los enlaces de venta de entradas y los detalles del espectáculo. Para llegar a Studio City, la mayoría de los seguidores utiliza los autobuses lanzadera gratuitos que los complejos turísticos ponen a disposición en las terminales marítimas y los pasos fronterizos de Macao.'
@@ -39,7 +39,7 @@ Desde la carretera, el complejo es inconfundible. Sus dos torres están unidas p
 
 La mayoría de los seguidores internacionales llega a través de Hong Kong. Los ferris rápidos atraviesan el estuario del río de las Perlas hasta la Terminal Marítima de Taipa (Taipa Ferry Terminal) y la Terminal Marítima del Puerto Exterior (Outer Harbour Ferry Terminal). También hay autobuses que cruzan el puente Hong Kong-Zhuhai-Macao hasta el puesto fronterizo de Macao. En todos estos puntos, los grandes complejos de Cotai ofrecen autobuses lanzadera gratuitos, y Studio City cuenta con sus propios autocares identificados con su marca.
 
-Studio City ocupa el extremo sur del Strip, junto al puente de la Flor de Loto (Lotus Bridge), que comunica con Hengqin. Por eso resulta muy accesible para quienes vienen de Zhuhai y de Guangdong. Desde las terminales marítimas, el trayecto en taxi es corto, aunque suelen formarse colas cuando atracan los ferris. Muchos aficionados prefieren ir directamente a las paradas de los autobuses lanzadera.
+Desde el puerto de Hengqin, tome la línea de Hengqin en la estación Hengqin y baje en Lotus, junto a Studio City, en el extremo sur del Strip. Por eso resulta muy accesible para quienes vienen de Zhuhai y de Guangdong. Desde las terminales marítimas, el trayecto en taxi es corto, aunque suelen formarse colas cuando atracan los ferris. Muchos aficionados prefieren ir directamente a las paradas de los autobuses lanzadera.
 
 ## Dónde se alojan y comen los asistentes
 

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: hong-kong-t-coliseum-live-2027-aaron-kwok-various-cantopop-acts
-srcHash: '5761158308cd'
+srcHash: '07c9eebd53be'
 title: 'T-Coliseum Live 2027(곽부성·칸토팝 가수들): 일정, 티켓, 공연장 안내(홍콩)'
 description: T-Coliseum Live 2027(곽부성·칸토팝 가수들)의 정확한 이름은 Gareth.T Coliseum Live 2027입니다. 홍함(Hung Hom)의 홍콩 콜리시엄에서 선보이는 개러스 T의 첫 단독 콘서트 시리즈입니다.
 quickAnswer: T-Coliseum Live 2027(곽부성·칸토팝 가수들)로 알려진 공연의 정확한 이름은 Gareth.T Coliseum Live 2027입니다. 홍함(Hung Hom)의 홍콩 콜리시엄에서 선보이는 개러스 T의 첫 단독 콘서트 시리즈이며, 곽부성 공연이 아닙니다. 일정은 2027년 1월 20일, 21일, 22일, 23일 나흘이고, 공연장은 MTR 홍함역 바로 위에 자리합니다.
@@ -46,7 +46,7 @@ faq:
 
 ## 홍함 가는 길과 돌아오는 길
 
-콜리시엄은 동철선(East Rail Line)과 툰마선(Tuen Ma Line)이 만나는 홍함역 위에 세워져 있습니다. 역 중앙홀에서 공연장 포디엄까지 지붕 덮인 통로가 이어지고, 홍콩 콜리시엄 방향을 알리는 표지판도 곳곳에 있습니다. 홍콩섬에서 출발한다면 애드미럴티(Admiralty)에서 동철선을 타고 바다 밑으로 한 정거장만 가면 됩니다.
+콜리시엄은 동철선(East Rail Line)과 툰마선(Tuen Ma Line)이 만나는 홍함역 위에 세워져 있습니다. 역 중앙홀에서 공연장 포디엄까지 지붕 덮인 통로가 이어지고, 홍콩 콜리시엄 방향을 알리는 표지판도 곳곳에 있습니다. 홍콩섬에서 출발한다면 애드미럴티(Admiralty)에서 동철선을 타고 전시장역(Exhibition Centre)을 지나 두 정거장째인 홍함역에서 내리세요.
 
 다른 교통편은 다음과 같습니다.
 - **해저터널 버스**는 역 옆 해저터널(Cross-Harbour Tunnel) 요금소에 정차합니다.

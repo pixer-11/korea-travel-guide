@@ -1,6 +1,6 @@
 ---
 title: "Auckland Museum: Travel Guide (4.7★)"
-description: Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 15-minute walk from Grafton or Parnell train stations. 4.7★ (14,969 reviews). What visitors say, hours, and tips.
+description: Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 10-minute walk from Parnell Station or 15 minutes from Grafton Station. 4.7★ (14,969 reviews). What visitors say, hours, and tips.
 country: "New Zealand"
 region: "Auckland"
 category: "attraction"
@@ -41,20 +41,21 @@ place:
 tags:
   - "auckland"
   - "Auckland War Memorial Museum"
-quickAnswer: "Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 15-minute walk from Grafton or Parnell train stations. Give it 2–3 hours for the Māori and Pacific galleries, the volcano displays and the war memorial halls. At the moment it opens 10am–5pm on weekdays, stays open until 8:30pm on Tuesdays and opens at 9am on weekends. Hours change through the year, so check the official site before you go."
+quickAnswer: Auckland Museum sits on the hilltop of the Auckland Domain in Parnell, about a 10-minute walk from Parnell Station or 15 minutes from Grafton Station. Give it 2–3 hours for the Māori and Pacific galleries, the volcano displays and the war memorial halls. At the moment it opens 10am–5pm on weekdays, stays open until 8:30pm on Tuesdays and opens at 9am on weekends. Hours change through the year, so check the official site before you go.
 faq:
-  - q: "How do I get to Auckland Museum by public transport?"
-    a: "Take a train to Grafton or Parnell station. Each is about a 15-minute walk through the Auckland Domain to the museum's hilltop site in Parnell."
-  - q: "How long should I spend at Auckland Museum?"
-    a: "Plan on 2–3 hours to cover the Māori and Pacific galleries, the natural history floor and the war memorial halls. Allow more if you book the cultural performance."
-  - q: "Is Auckland Museum open in the evening?"
-    a: "At the moment it stays open until 8:30pm on Tuesdays and closes at 5pm on other days. Hours change through the year, so check the official site."
-  - q: "Is Auckland Museum free?"
-    a: "Entry is free for New Zealand residents, and international visitors pay admission. The current price is listed on the museum's official website."
-  - q: "What is near Auckland Museum?"
-    a: "The Wintergarden glasshouses are a short walk away in the Auckland Domain. Parnell's cafés and shops are just downhill."
+  - q: How do I get to Auckland Museum by public transport?
+    a: Take a train to Grafton or Parnell station. The walk through the Auckland Domain to the museum takes about 10 minutes from Parnell Station or 15 minutes from Grafton Station.
+  - q: How long should I spend at Auckland Museum?
+    a: Plan on 2–3 hours to cover the Māori and Pacific galleries, the natural history floor and the war memorial halls. Allow more if you book the cultural performance.
+  - q: Is Auckland Museum open in the evening?
+    a: At the moment it stays open until 8:30pm on Tuesdays and closes at 5pm on other days. Hours change through the year, so check the official site.
+  - q: Is Auckland Museum free?
+    a: Entry is free for New Zealand residents, and international visitors pay admission. The current price is listed on the museum's official website.
+  - q: What is near Auckland Museum?
+    a: The Wintergarden glasshouses are a short walk away in the Auckland Domain. Parnell's cafés and shops are just downhill.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A temple on a volcano
@@ -85,6 +86,6 @@ The museum is very popular, so a little planning pays off. These are the things 
 
 ## Getting up the hill
 
-The museum is in Parnell, inside the Auckland Domain, Auckland's oldest park. Grafton and Parnell train stations are both about a 15-minute walk away, uphill through the park. The walk from Parnell Road is shorter and passes cafés along the way. There is parking on the museum grounds, but on busy days it fills up.
+The museum is in Parnell, inside the Auckland Domain, Auckland's oldest park. The uphill walk through the park takes about 10 minutes from Parnell Station or 15 minutes from Grafton Station. The walk from Parnell Road is shorter and passes cafés along the way. There is parking on the museum grounds, but on busy days it fills up.
 
 Stay in the Domain afterwards. The Wintergarden glasshouses are a few minutes' walk away, and Parnell's shops and restaurants are just downhill. On Anzac Day (25 April), thousands gather at the Cenotaph for the dawn service. Expect large crowds and a changed schedule that day.

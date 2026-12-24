@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaohsiung-eric-moo-all-the-best-40th-anniversary-world-tour
-srcHash: 'f7c486e3379e'
+srcHash: '69036de3ae13'
 title: 'Gira mundial ALL THE BEST por el 40.º aniversario de Eric Moo: fecha, entradas y recinto (Kaohsiung)'
 description: La fecha de Kaohsiung de la gira mundial ALL THE BEST por el 40.º aniversario de Eric Moo es el 9 de enero de 2027. El recinto es el Hi-Music Hall del Kaohsiung Music Center, en el frente portuario donde el río del Amor (Love River) desemboca en el puerto de Kaohsiung.
 quickAnswer: La fecha de Kaohsiung de la gira mundial ALL THE BEST por el 40.º aniversario de Eric Moo es el 9 de enero de 2027. El recinto es el Hi-Music Hall del Kaohsiung Music Center, situado en el frente portuario donde el río del Amor (Love River) se une al puerto de Kaohsiung. Según el cartel, se trata del primer concierto en solitario de Eric Moo en Kaohsiung desde su debut. Para llegar a la sala, el público suele tomar el tren ligero Circular (Circular Light Rail) o la línea Naranja del metro (MRT Orange Line).
@@ -41,7 +41,7 @@ Entre los edificios y el agua discurre el paseo marítimo. Antes de cada concier
 La opción más cómoda es el transporte ferroviario, y es la que utiliza la mayoría del público.
 
 - **Tren ligero Circular (Circular Light Rail):** la parada más cercana es Zhen'ai Pier, prácticamente a la puerta de la sala.
-- **Línea Naranja del metro (MRT Orange Line):** desde la estación de Yanchengpu (O2) hay unos 15 minutos a pie hacia el oeste, siguiendo el río del Amor.
+- **Línea Naranja del metro (MRT Orange Line):** desde la salida 1 de la estación de Yanchengpu (O2) hay unos 15 minutos a pie hasta la sala.
 - **Taxi:** los conductores conocen el recinto como 高雄流行音樂中心; las aplicaciones de transporte también funcionan en toda la ciudad.
 
 Quienes llegan en tren de alta velocidad bajan en Zuoying y toman allí la línea Roja del metro. Lo habitual es cambiar después a la línea Naranja en la estación de Formosa Boulevard.
@@ -52,7 +52,7 @@ Aquí casi todo se paga acercando una tarjeta. Con una sola tarjeta recargable, 
 
 El público de los conciertos en Taiwán es ordenado. Hay personal atendiendo las puertas y las filas, y la gente hace cola sin apenas empujones. Corear los estribillos más célebres es bienvenido. Los móviles suelen reservarse para los bises, en lugar de mantenerse en alto durante todo el concierto.
 
-No es costumbre dejar propina ni en los taxis ni en los puestos de comida. Como los vagones del tren ligero se llenan enseguida al terminar el concierto, muchos seguidores prefieren ir caminando junto al río hasta Yanchengpu. Otros dejan pasar la aglomeración tomando algo en el Pier-2.
+No es costumbre dejar propina ni en los taxis ni en los puestos de comida. Como los vagones del tren ligero se llenan enseguida al terminar el concierto, muchos seguidores prefieren ir a pie hasta la estación de Yanchengpu. Otros dejan pasar la aglomeración tomando algo en el Pier-2.
 
 ## Antes y después del concierto
 
@@ -63,4 +63,4 @@ Los alrededores de la sala dan para media jornada.
 - **Distrito de Yancheng:** calles del viejo Kaohsiung, cerca de la estación de Yanchengpu, con marisquerías y tiendas de tentempiés de larga tradición.
 - **Mercado nocturno de Liuhe:** a pocas paradas, junto a la estación de Formosa Boulevard, es una parada clásica para cenar algo tarde.
 
-Los seguidores que vienen de fuera suelen alojarse cerca de Formosa Boulevard o de la estación central de Kaohsiung (Kaohsiung Main Station). Desde ambas hay conexión ferroviaria directa con el puerto.
+Los seguidores que vienen de fuera suelen alojarse cerca de Formosa Boulevard o de la estación central de Kaohsiung (Kaohsiung Main Station). Desde la estación central de Kaohsiung, haga transbordo en Formosa Boulevard a la línea Naranja para llegar a Yanchengpu.

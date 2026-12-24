@@ -46,6 +46,7 @@ faq:
     a: Polanco's restaurants are directly across Reforma. The Museo Nacional de Antropología, the Museo Tamayo and the first section of Chapultepec Park are a short walk east along the avenue.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A Monterrey Rebel on Reforma
@@ -90,7 +91,7 @@ Driving is the slowest option. The venue has an underground car park, but leavin
 
 The Auditorio sits on a strip with plenty to fill an afternoon. Directly across Reforma, Polanco's grid of restaurants and cafés runs back toward Avenida Presidente Masaryk. That's where many concertgoers eat before the show, from taquerías to sit-down dining rooms.
 
-On the park side, a short walk east along Reforma brings you to the **Museo Nacional de Antropología**. Its Aztec Sun Stone alone justifies a couple of hours. The **Museo Tamayo** and the paths of the first section of **Bosque de Chapultepec** are close too.
+Walk east along Reforma and cross the avenue to reach the **Museo Nacional de Antropología**. Its Aztec Sun Stone alone justifies a couple of hours. The **Museo Tamayo** and the paths of the first section of **Bosque de Chapultepec** are close too.
 
 Right beside the main hall is the **Lunario del Auditorio**, the smaller club-style venue run by the same complex. Worth knowing if you're picking a landmark to meet friends at.
 

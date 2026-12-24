@@ -46,6 +46,7 @@ draft: false
 eventOrganizer:
   name: Immediate Live
   url: https://www.immediatelive.com
+updatedDate: '2026-12-24'
 ---
 
 ## Upper Street in late January
@@ -84,7 +85,7 @@ The hall was converted into the Business Design Centre in the 1980s. Today it ho
 
 The address is 52 Upper Street, London N1. It's one of the simplest big venues in London to reach.
 
-- **Angel (Northern line, Bank branch):** the nearest Tube. Turn left up Islington High Street onto Upper Street and the centre's long frontage is on your right within a few minutes.
+- **Angel (Northern line, Bank branch):** the nearest Tube. Follow Islington High Street onto Upper Street, then cross the road and turn left into Berners Road for the centre.
 - **Highbury & Islington (Victoria line, London Overground):** about a 15-minute walk south down Upper Street, past rows of restaurants.
 - **Buses:** many routes run along Upper Street, including services from King's Cross and the City.
 
@@ -116,4 +117,4 @@ A few minutes' walk from the doors:
 - **Estorick Collection of Modern Italian Art:** on Canonbury Square, a short walk north-east. It's a natural second stop for anyone still in a modern-art mood.
 - **Sadler's Wells:** the dance theatre on Rosebery Avenue, a short walk south-west of Angel.
 
-January in London is short on daylight and often wet. That makes a covered hall and a street full of restaurants an easy combination. Many visitors make a day of it: fair in the afternoon, dinner on Upper Street, then the Northern line home from Angel.
+January in London is short on daylight and often wet. That makes a covered hall and a street full of restaurants an easy combination. Many visitors spend the afternoon at the fair and dine on Upper Street, but on 23 and 24 January you'll need another station for the journey home as Angel is exit-only.

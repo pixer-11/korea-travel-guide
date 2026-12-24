@@ -25,7 +25,7 @@ faq:
   - q: Where exactly is it held?
     a: The festival was set in Aotea Square and along Queen Street in Auckland's city centre, beside Auckland Town Hall and the Aotea Centre. The carved waharoa (gateway) on the Queen Street side is a well-known meeting point.
   - q: What's the easiest way to get there?
-    a: Waitematā Station (Britomart) and the Downtown Ferry Terminal are about a 15-minute walk up Queen Street from Aotea Square. Several bus routes stop on Queen and Wellesley Streets. Parking in the area is limited, and road closures are common during large events.
+    a: Te Waihorotiu Station is beside Aotea Square, and you can walk up Queen Street from the Downtown Ferry Terminal. Several bus routes stop on Queen and Wellesley Streets. Parking in the area is limited, and road closures are common during large events.
   - q: How long do people usually stay?
     a: Visits to festivals like this typically last two to four hours, which covers food, a few performances and the fireworks. The Saturday date fell on Halloween, while Sunday had no such overlap.
 aiGenerated: true
@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 30
+updatedDate: '2026-12-24'
 ---
 ## A festival of lights on the city's main street
 
@@ -104,7 +105,7 @@ Late October is spring in Auckland, and the weather can turn in an afternoon. Lo
 
 Public transport is the usual way in, because the CBD streets around the square get very busy during large events.
 
-- **Train:** Britomart Train Station sits at the bottom of Queen Street. From there it is roughly a 15-minute uphill walk to Aotea Square.
+- **Train:** Get off at Te Waihorotiu Station and take the Wellesley Street West exit for Aotea Square.
 - **Bus:** Many routes run along Queen Street, Wellesley Street and Symonds Street, all within a few minutes' walk.
 - **Ferry:** Downtown Ferry Terminal is beside Britomart, so visitors from Devonport, Waiheke or the North Shore come straight in by water.
 - **Car:** The Civic car park lies beneath the Aotea Square precinct. It fills quickly during big events, and road closures around Queen Street are common for large gatherings.

@@ -48,6 +48,7 @@ faq:
     a: Pueblo Libre, a short ride away, has the Antigua Taberna Queirolo, known for pisco and butifarra sandwiches. The Plaza San Miguel mall on Avenida La Marina has a food court and chain restaurants closer to the venue.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## One Saturday, one stadium
@@ -108,7 +109,7 @@ People also learn a little Lima slang at these shows. "Chévere" means great, an
 
 ## Before the gates and after the encore
 
-Avenida Venezuela itself is not a dining street. Most fans eat before heading over, in their own neighbourhood or closer in. Pueblo Libre, a short ride north-west, is the easiest detour for something with character.
+Avenida Venezuela itself is not a dining street. Most fans eat before heading over, in their own neighbourhood or closer in. Pueblo Libre, a short ride south-east, is the easiest detour for something with character.
 
 There, the Antigua Taberna Queirolo is a long-running bar beside the Plaza de Pueblo Libre. It is known for pisco poured from its own bodega and for plain Lima bar food such as butifarra sandwiches. The plaza also has the Museo Nacional de Arqueología, Antropología e Historia del Perú, for anyone spending the afternoon nearby.
 

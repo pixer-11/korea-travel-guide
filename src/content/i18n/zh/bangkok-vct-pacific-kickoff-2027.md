@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-vct-pacific-kickoff-2027
-srcHash: '6a0a74215c75'
+srcHash: '93e686442b3b'
 title: 2027年VCT太平洋赛区开幕赛（VCT Pacific Kickoff 2027）：日程、门票与场馆（曼谷）
 description: VCT太平洋赛区开幕赛（VCT Pacific Kickoff 2027）是《无畏契约》冠军巡回赛太平洋赛区的揭幕赛事，日程为2027年1月11日至31日，场馆为曼谷拉差帕颂（Ratchaprasong）商圈的centralwOrld LIVE。
 quickAnswer: VCT太平洋赛区开幕赛（VCT Pacific Kickoff 2027）是《无畏契约》冠军巡回赛太平洋赛区的揭幕赛事，日程为2027年1月11日至31日，场馆为曼谷拉差帕颂（Ratchaprasong）商圈的centralwOrld LIVE。赛程和购票链接由拳头游戏（Riot Games）在valorantesports.com上发布。场馆位于中央世界购物中心（centralwOrld）内，从BTS奇隆站（Chit Lom）经空中步道步行片刻即到。
@@ -31,7 +31,7 @@ faq:
 交通十分便利：
 
 - **BTS奇隆站（Chit Lom）**（素坤逸线）：拉差帕颂空中步道（Ratchaprasong Skywalk）从车站直通商场，全程不必走到街面上。
-- **BTS暹罗站（Siam）**：沿带顶棚的通道向东，途经暹罗百丽宫（Siam Paragon）和暹罗探索中心（Siam Discovery），路程稍远。
+- **BTS暹罗站（Siam）**：沿带顶棚的空中步道往拉差巴颂路口和中央世界购物中心（centralwOrld）方向走，路程稍远。
 - **出租车或Grab**：说“centralwOrld”司机都知道；不过傍晚时分拉玛一世路（Rama I）和拉差当梅路（Ratchadamri）常常堵车，所以乘BTS通常更快。
 
 1月正值曼谷凉爽干燥的旱季。白天依然温暖，但走空中步道从车站到场馆门口都晒不到太阳。
@@ -56,6 +56,6 @@ faq:
 
 - **盖颂购物中心（Gaysorn Village）**和**尚泰奇隆店（Central Chidlom）**：两家高端商场，都在空中步道沿线。
 - **水门市场（Pratunam Market）**和**水门白金时尚商场（Platinum Fashion Mall）**：往北过运河即到，平价服装很多。
-- **暹罗广场（Siam Square）**和**MBK中心（MBK Center）**：往西坐两站BTS，可以逛美食广场、买电子产品。
+- 去**暹罗广场（Siam Square）**，从奇隆站乘素坤逸线坐一站到暹罗站，去**MBK中心（MBK Center）**则在暹罗站换乘是隆线到国家体育场站。
 
 外地观众大多住在拉差帕颂、暹罗或素坤逸（Sukhumvit）一带，从酒店乘BTS就能到奇隆站。住在水门附近的话，步行即可到达商场。

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-sapporo-white-illumination
-srcHash: '06c0549970cc'
+srcHash: 'dcef88c51a0b'
 title: 'Sapporo White Illumination: fechas, entradas y recinto (Sapporo)'
 description: Las fechas de la Sapporo White Illumination en el centro de Sapporo son del 20 de noviembre de 2026 al 14 de marzo de 2027; el parque Odori permanece iluminado del 20 de noviembre al 25 de diciembre de 2026.
 quickAnswer: Las fechas de esta edición de la Sapporo White Illumination, repartida por el centro de Sapporo, son del 20 de noviembre de 2026 al 14 de marzo de 2027. En el parque Odori, las luces están encendidas del 20 de noviembre al 25 de diciembre de 2026. La avenida Ekimae-dori sigue iluminada hasta el 11 de febrero y la calle Minami 1-jo, hasta el 14 de marzo. Los tres espacios son calles y zonas verdes públicas que se recorren a pie, sin entrada de pago. Justo debajo del espacio principal se encuentra la estación de Odori.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto se tarda en ver todos los espacios?
     a: Un recorrido circular por el parque Odori, Ekimae-dori y Minami 1-jo suele llevar alrededor de una hora. Quienes además se detienen en el Mercado Navideño de Múnich del parque Odori tienden a quedarse más tiempo.
   - q: ¿Qué más hay en los alrededores?
-    a: En el extremo oriental del parque Odori se alza la Torre de Televisión de Sapporo. La galería comercial de Tanuki Koji desemboca en Minami 1-jo, y Susukino queda a un corto paseo hacia el sur a través del centro comercial subterráneo Pole Town.
+    a: En el extremo oriental del parque Odori se alza la Torre de Televisión de Sapporo. La galería comercial de Tanuki Koji se extiende entre Minami 2-jo y Minami 3-jo, y Susukino queda a un corto paseo hacia el sur a través del centro comercial subterráneo Pole Town.
 ---
 
 ## Tres espacios en una misma cuadrícula
@@ -40,7 +40,7 @@ Sus luces se apagan el 25 de diciembre. A partir de entonces se despeja el parqu
 
 El metro y los pasajes subterráneos resuelven casi todos los trayectos. La estación de Odori, de las líneas Namboku, Tozai y Toho, desemboca justo bajo el parque. A la estación de Sapporo llegan las líneas de JR y las líneas de metro Namboku y Toho.
 
-Bajo Ekimae-dori discurre Chi-Ka-Ho, un pasaje peatonal con calefacción que une ambas estaciones bajo tierra en unos 15 minutos. Aurora Town avanza hacia el este por debajo de Odori en dirección a la Torre de Televisión, y Pole Town continúa hacia el sur, hacia Susukino. Minami 1-jo desemboca en la galería comercial cubierta de Tanuki Koji, que ofrece un desvío a resguardo. Desde el aeropuerto de New Chitose, los trenes rápidos de JR llegan a la estación de Sapporo en unos 40 minutos.
+Bajo Ekimae-dori discurre Chi-Ka-Ho, un pasaje peatonal con calefacción que une ambas estaciones bajo tierra en unos 15 minutos. Aurora Town avanza hacia el este por debajo de Odori en dirección a la Torre de Televisión, y Pole Town continúa hacia el sur, hacia Susukino. Entre Minami 2-jo y Minami 3-jo, la galería comercial cubierta de Tanuki Koji ofrece un desvío a resguardo. Desde el aeropuerto de New Chitose, los trenes rápidos de JR llegan a la estación de Sapporo en unos 40 minutos.
 
 ## Recorrer las luces de Sapporo en pleno invierno
 

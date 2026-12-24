@@ -1,6 +1,6 @@
 ---
 title: 'Golden Disc Awards (GDA): Dates, Tickets & Venue (Hanoi)'
-description: The 41st Golden Disc Awards (GDA) takes place in Hanoi on January 9-10, 2027, on an outdoor stage at the Vietnam Exposition Center in Dong Anh district, north of the Red River.
+description: The 41st Golden Disc Awards (GDA) takes place in Hanoi on January 9-10, 2027, on an outdoor stage at the Vietnam Exposition Center in Dong Anh, north of the Red River.
 country: Vietnam
 region: Hanoi
 category: event
@@ -28,14 +28,14 @@ gallery:
 tags:
   - hanoi
   - event
-quickAnswer: The 41st Golden Disc Awards (GDA) takes place in Hanoi on January 9-10, 2027, on an outdoor stage at the Vietnam Exposition Center in Dong Anh district, north of the Red River. The announced lineup includes CORTIS, ZEROBASEONE and ALLDAY PROJECT on January 9, and IVE, HWASA and Jay Park on January 10. Tickets and seating plans come from the organiser's official GDA channels, and most visitors stay in central Hanoi and take a car to the venue.
+quickAnswer: The 41st Golden Disc Awards (GDA) takes place in Hanoi on January 9-10, 2027, on an outdoor stage at the Vietnam Exposition Center in Dong Anh, north of the Red River. The announced lineup includes CORTIS, ZEROBASEONE and ALLDAY PROJECT on January 9, and IVE, HWASA and Jay Park on January 10. Tickets and seating plans come from the organiser's official GDA channels, and most visitors stay in central Hanoi and take a car to the venue.
 faq:
   - q: When and where is the 41st Golden Disc Awards held?
-    a: It takes place on January 9-10, 2027, on an outdoor stage at the Vietnam Exposition Center in Dong Anh district, Hanoi, north of the Red River.
+    a: It takes place on January 9-10, 2027, on an outdoor stage at the Vietnam Exposition Center in Dong Anh, Hanoi, north of the Red River.
   - q: How do people get to the Vietnam Exposition Center?
     a: Most attendees take Grab or another ride-hailing app from central Hanoi. Evening traffic over the Red River bridges is slow, and getting a car right after the show takes time.
   - q: Where do visitors usually stay for the GDA?
-    a: Most stay in the Old Quarter, Hoan Kiem or Tay Ho for the food and sights. Hotels in Dong Anh or near Noi Bai Airport mean a shorter trip to the venue.
+    a: Most stay in the Old Quarter, Hoan Kiem or Tay Ho for the food and sights. For a shorter trip, stay near the exhibition centre in Dong Anh, about 23 km by road from Noi Bai Airport.
   - q: What is the weather like in Hanoi in January?
     a: January is one of Hanoi's coolest months, and evenings are often chilly and damp. Fans waiting outside the venue usually wear layers and a jacket.
   - q: Are both nights the same show?
@@ -48,6 +48,7 @@ eventOrganizer:
   url: https://www.hll.kr
 eventOffers:
   url: https://www.maiseat.com
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights of K-pop in Hanoi
@@ -65,11 +66,11 @@ Singer Sung Si-kyung and actor Mun Ka-young host both nights.
 
 ## Getting to the Vietnam Exposition Center
 
-The Vietnam Exposition Center (Trung tâm Triển lãm Việt Nam) is a new, very large exhibition complex in Dong Anh district. It sits on the north side of the Red River, well away from the Old Quarter and Hoan Kiem Lake. Most visitors base themselves in one of these areas:
+The Vietnam Exposition Center (Trung tâm Triển lãm Việt Nam) is a new, very large exhibition complex in Dong Anh. It sits on the north side of the Red River, well away from the Old Quarter and Hoan Kiem Lake. Most visitors base themselves in one of these areas:
 
 - **Old Quarter / Hoan Kiem:** the most hotels and street food, but the longest ride to the venue.
 - **Tay Ho (West Lake):** a little closer to the bridges heading north.
-- **Dong Anh or near Noi Bai Airport:** the shortest trip, with fewer places to eat.
+- **Near the exhibition centre in Dong Anh:** the shortest trip, with fewer places to eat.
 
 Grab and other ride-hailing apps are the usual way to get there. Expect slow traffic over the river bridges in the evening. After the show, thousands of people request cars at the same moment, so many attendees walk away from the main gates before they book a ride.
 

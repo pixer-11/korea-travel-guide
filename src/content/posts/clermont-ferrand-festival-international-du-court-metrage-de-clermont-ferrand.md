@@ -38,9 +38,10 @@ faq:
   - q: Can I follow the films without speaking French?
     a: The programme gives the subtitle language for each session. Visitors without French usually use that note to plan their days, especially for the International competition.
   - q: How do I get to Clermont-Ferrand?
-    a: Direct trains from Paris-Bercy take roughly three and a half hours. The station is a short tram or bus ride from Place de Jaude, and Clermont-Ferrand Auvergne Airport at Aulnat handles a smaller number of flights.
+    a: Direct trains from Paris-Bercy take roughly three and a half hours. The station is a short ride from Place de Jaude on bus B, and Clermont-Ferrand Auvergne Airport at Aulnat handles a smaller number of flights.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Nine days given over to short films
@@ -83,7 +84,7 @@ Cards are accepted almost everywhere in French towns, including at cafés betwee
 
 ## Getting to Clermont and staying in winter
 
-Most visitors come by train. Direct services from Paris-Bercy take roughly three and a half hours, and Clermont-Ferrand's station sits just east of the centre, a short tram or bus ride from Jaude. Clermont-Ferrand Auvergne Airport, at Aulnat, has a smaller list of flights.
+Most visitors come by train. Direct services from Paris-Bercy take roughly three and a half hours, and Clermont-Ferrand's station sits just east of the centre, a short ride from Jaude on bus B. Clermont-Ferrand Auvergne Airport, at Aulnat, has a smaller list of flights.
 
 Late January in the Massif Central is properly cold. The Puy de Dôme, the volcano on the city's western skyline, is often white. Festivalgoers usually stay around Place de Jaude or near the station, so the walk back after a late screening stays short.
 

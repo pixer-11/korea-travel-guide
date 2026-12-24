@@ -37,12 +37,13 @@ faq:
   - q: Where are ticket prices and seat maps listed?
     a: On the promoter's official ticketing page. Ticket names often need to match the holder's ID, and resale tickets from social media are the most common source of scams.
   - q: What else is near the venue?
-    a: The Ancol complex also contains Pantai Ancol beach promenade, the Dunia Fantasi theme park and SeaWorld Ancol. Kota Tua, Jakarta's old town, is a short drive south.
+    a: The Ancol complex also contains Pantai Ancol beach promenade, the Dunia Fantasi theme park and SeaWorld Ancol. Kota Tua, Jakarta's old town, is a short drive west of Ancol.
 aiGenerated: true
 draft: false
 eventOrganizer:
   name: CK Star Entertainment Indonesia
   url: https://id.ckstarentertainment.com/events/exo-kase-fancon-tour-silent-city-in-jakarta/
+updatedDate: '2026-12-24'
 ---
 
 ## Two members, one stage by the bay
@@ -87,4 +88,4 @@ Payment around Ancol runs mostly on QRIS, the national QR code that GoPay, OVO, 
 
 Ancol fills a whole day if you let it. The promenade along Pantai Ancol faces the bay. Dunia Fantasi (Dufan), the long-running theme park, and SeaWorld Ancol aquarium are both inside the same complex.
 
-Out-of-town fans often stay at the hotels within Ancol so they can skip the late cross-city ride home. Others base themselves in central Jakarta and treat the trip north as part of the evening. Kota Tua, the old Dutch-era quarter around Fatahillah Square, is a short drive south and makes an easy morning visit the next day.
+Out-of-town fans often stay at the hotels within Ancol so they can skip the late cross-city ride home. Others base themselves in central Jakarta and treat the trip north as part of the evening. Kota Tua, the old Dutch-era quarter around Fatahillah Square, is west of Ancol and makes an easy morning visit the next day.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: pasay-katseye-the-wildworld-tour-manila
-srcHash: '1430e2c22510'
+srcHash: '7ebd09519fac'
 title: KATSEYE「THE WILDWORLD TOUR」马尼拉站：日期、门票与场馆（帕赛市）
 description: KATSEYE「THE WILDWORLD TOUR」马尼拉站共两晚，日程为2027年1月29日和30日，地点是帕赛市的SM亚洲商城体育馆。
 quickAnswer: KATSEYE「THE WILDWORLD TOUR」马尼拉站共两晚，日程为2027年1月29日和30日，地点是帕赛市的SM亚洲商城体育馆（SM Mall of Asia Arena）。本次演出的主办方是Live Nation Philippines，演出日期和购票链接都发布在其官网上。首晚门票已经售罄，1月30日这一场是Live Nation Philippines加开的第二晚。
@@ -11,7 +11,7 @@ faq:
   - q: 门票在哪里出售？
     a: 主办方Live Nation Philippines在其官网上发布演出日期和购票链接。由于重复票问题众所周知，购买转售票的粉丝通常只认官方渠道。
   - q: 怎样前往SM亚洲商城体育馆？
-    a: 距离最近的主要轨道交通车站是LRT-1 EDSA站和MRT-3 Taft Avenue站，出站后可换乘标有MOA字样的吉普尼或公交车前往商城综合体。Grab和出租车在商城车道上下客，尼诺伊·阿基诺国际机场（NAIA）离这里也只有一小段车程。
+    a: 可在LRT-1 EDSA站或MRT-3 Taft Avenue站下车，出站后换乘标有MOA字样的吉普尼或公交车前往商城综合体。Grab和出租车在商城车道上下客，尼诺伊·阿基诺国际机场（NAIA）离这里也只有一小段车程。
   - q: 粉丝通常住在哪里？
     a: 亚洲商城综合体内及马卡帕加尔大道沿线的酒店，包括紧邻商城的马尼拉康莱德酒店，都能步行到达体育馆，住客也就不必在散场后挤进车流。
   - q: 开演前，体育馆附近有什么可逛的？
@@ -20,7 +20,7 @@ faq:
 
 ## 马尼拉湾畔连唱两晚
 
-马尼拉站的日程为2027年1月29日和30日，两晚都在SM亚洲商城体育馆（SM Mall of Asia Arena）举行。这座带穹顶的室内场馆位于帕赛市湾城（Bay City）填海区，坐落在亚洲商城（Mall of Asia）综合体临海的一侧。
+马尼拉站的日程为2027年1月29日和30日，两晚都在SM亚洲商城体育馆（SM Mall of Asia Arena）举行。这座带穹顶的室内场馆位于帕赛市湾城（Bay City）填海区，坐落在亚洲商城（Mall of Asia）综合体内的Coral Way沿线。
 
 KATSEYE是HYBE与格芬唱片（Geffen Records）合作打造的全球女子组合。成员索菲亚（Sophia）是菲律宾人，当地粉丝一向把她当作自家人，因此马尼拉这一站多少有些“回家”的意味。WILDWORLD Tour则是组合这一轮巡演的名称。
 
@@ -32,9 +32,9 @@ KATSEYE是HYBE与格芬唱片（Geffen Records）合作打造的全球女子组�
 
 ## 如何前往湾城
 
-体育馆位于商城综合体最靠近海边的一端，出租车和Grab大多在商城自有的车道上下客。以下几点值得了解：
+体育馆位于Coral Way和Marina Way交叉口，出租车和Grab大多在商城自有的车道上下客。以下几点值得了解：
 
-- **轨道交通**：距离最近的主要车站是LRT-1 EDSA站和MRT-3 Taft Avenue站。出站后，可换乘标有“MOA”字样的吉普尼或公交车走完最后一段路。
+- **轨道交通**：在LRT-1 EDSA站或MRT-3 Taft Avenue站换车前往商城很方便。出站后，可换乘标有“MOA”字样的吉普尼或公交车走完最后一段路。
 - **航空**：尼诺伊·阿基诺国际机场（NAIA）离这里车程不远，从宿务、达沃或海外飞来的粉丝常常当天落地当天看演出。
 - **自驾**：体育馆的停车需求由商城的多层停车场承接。满场散场后，车辆驶离十分缓慢。
 - **住宿**：亚洲商城综合体内以及马卡帕加尔大道（Macapagal Boulevard）沿线的酒店，包括紧邻商城的马尼拉康莱德酒店（Conrad Manila），都在步行可达的范围内。

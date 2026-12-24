@@ -30,7 +30,7 @@ faq:
   - q: When is the India Open 2027?
     a: The Yonex Sunrise India Open 2027 runs from Tuesday 2 to Sunday 7 February 2027 in New Delhi. The finals are on the Sunday. It moved from its usual mid-January slot because of complaints about Delhi's winter air, and it returns to late January in 2028.
   - q: Where is the India Open played?
-    a: Recent editions were held at the Indira Gandhi Stadium complex near ITO in central New Delhi. Indraprastha station on the Blue Line is the nearest Metro stop. ITO on the Violet Line is a short auto-rickshaw ride away.
+    a: Recent editions were held at the Indira Gandhi Stadium complex near ITO in central New Delhi. For the main indoor arena, ITO on the Violet Line is closer than Indraprastha on the Blue Line.
   - q: Where are tickets and the schedule published?
     a: The Badminton Association of India organises the tournament and publishes tickets and the schedule on its official site. Daily order of play also appears on the BWF's tournament pages.
   - q: Which days are best to attend?
@@ -39,7 +39,7 @@ faq:
     a: There is a security check at the gate, and outside food, bottles and large bags are usually restricted. Fans who carry light get through fastest. UPI QR payment is widely used at the food stalls inside.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-01'
 ---
 
@@ -63,9 +63,9 @@ Early February in Delhi usually brings cool mornings and evenings and milder aft
 
 ## Inside the Indira Gandhi Stadium complex
 
-Recent editions were played at the Indira Gandhi Stadium complex. This large sports campus was built for the 1982 Asian Games and upgraded for the 2010 Commonwealth Games. It sits beside the Yamuna, just east of the ITO crossing and Vikas Marg, with several indoor arenas spread across the grounds.
+Recent editions were played at the Indira Gandhi Stadium complex. This large sports campus was built for the 1982 Asian Games and upgraded for the 2010 Commonwealth Games. It sits beside the Yamuna, just east of the ITO crossing and north of Vikas Marg, with several indoor arenas spread across the grounds.
 
-The Delhi Metro is the easiest way in. Indraprastha station on the Blue Line is the closest stop, within walking distance of the complex. ITO station on the Violet Line is a short auto-rickshaw ride away. Taxis and app cabs can be slow on the roads around ITO in the evening, so many fans use the Metro and walk the last stretch.
+The Delhi Metro is the easiest way in. ITO station on the Violet Line is closer to the main indoor arena than Indraprastha on the Blue Line. Taxis and app cabs can be slow on the roads around ITO in the evening, so many fans use the Metro and walk the last stretch.
 
 ## Following the draw from round one to the finals
 

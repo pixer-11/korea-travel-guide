@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-enhypen-blood-saga-world-tour
-srcHash: a2079e362b31
+srcHash: '8c8497b7de59'
 title: ENHYPEN BLOOD SAGA世界巡演柏林站：日期、门票与场馆
 description: ENHYPEN BLOOD SAGA世界巡演柏林站共两场，日程为2027年3月5日和6日，地点为弗里德里希斯海因（Friedrichshain）的Uber Arena。
 quickAnswer: ENHYPEN BLOOD SAGA世界巡演柏林站共两场，日程为2027年3月5日和6日，地点为弗里德里希斯海因（Friedrichshain）的Uber Arena。第二场是因需求旺盛而加开的加场（德语称Zusatzshow）。门票和演出详情由场馆在其官网uber-arena.de上发布。
@@ -13,7 +13,7 @@ faq:
   - q: 柏林站在哪个场馆举办？
     a: 两场均在弗里德里希斯海因的Uber Arena举办。场馆位于施普雷河东岸，与东边画廊（East Side Gallery）隔街相望。
   - q: 离Uber Arena最近的车站是哪个？
-    a: 华沙大街站（Warschauer Straße）有S-Bahn和U1线经过，步行约十分钟可到。沿河往西走不远就是柏林东站（Berlin Ostbahnhof），散场后那里通常没那么拥挤。
+    a: 从有S-Bahn和地铁U1、U3线停靠的华沙大街站（Warschauer Straße）步行到场馆约需5分钟，从柏林东站（Berlin Ostbahnhof）步行约需12分钟。
   - q: 演出开始前，场馆附近有什么可逛？
     a: 东边画廊的壁画就在马路对面，画廊东端是奥伯鲍姆桥（Oberbaum Bridge）；华沙大街站以北的Simon-Dach-Straße一带酒吧和餐馆林立。
 ---
@@ -39,14 +39,14 @@ faq:
 
 场馆位于弗里德里希斯海因，坐落在施普雷河东岸。这是一座现代化的大型碗状场馆，正面是弧形的玻璃幕墙。四面看台坡度都很陡，坐在高层看台也能直接俯视舞台，而不必隔着长长的大厅远望。
 
-场馆前是一片步行广场，四周餐厅、酒吧和一家电影院环绕。每逢开演前，广场上便挤满了交换小卡、拍照留念的粉丝。这里自然而然成了碰头地点，大部分入场队伍也在这里排起。
+场馆前的步行广场叫Uber Platz，周围有餐厅、酒吧和一家电影院。每逢开演前，广场上便挤满了交换小卡、拍照留念的粉丝。这里自然而然成了碰头地点，大部分入场队伍也在这里排起。
 
 ## 乘火车前往弗里德里希斯海因
 
 柏林的轨道交通网络通往场馆十分方便，步行范围内有两座车站：
 
-- **华沙大街站（Warschauer Straße）**：有S-Bahn多条线路（包括S5、S7和S75）经过，也是U1线的终点站；位于场馆以东，步行约十分钟
-- **柏林东站（Berlin Ostbahnhof）**：有区域列车和S-Bahn停靠；位于场馆以西，沿河步行不远即到
+- **华沙大街站（Warschauer Straße）**：有多条S-Bahn线路（包括S5、S7和S75）及地铁U1、U3线停靠，步行到场馆约需5分钟
+- **柏林东站（Berlin Ostbahnhof）**：有区域列车和S-Bahn停靠，步行到场馆约需12分钟
 
 开车前往往往得不偿失。大型演出前后，场馆周边道路堵塞严重，而火车运营到很晚。安可结束后，大部分观众会涌向华沙大街站；也有些粉丝选择步行去柏林东站，因为那里的站台通常没那么拥挤。
 

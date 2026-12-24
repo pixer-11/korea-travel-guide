@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaohsiung-nct-wish-tour-into-the-wish-face-our-wish
-srcHash: '7ae9d5a3fc6f'
+srcHash: '24788a4a6a81'
 title: 'Gira de NCT WISH (INTO THE WISH: Face Our WISH): fechas, entradas y recinto en Kaohsiung'
 description: 'La gira INTO THE WISH: Face Our WISH de NCT WISH tiene una única fecha en Kaohsiung: el 23 de enero de 2027, en el Kaohsiung Arena, situado en el distrito de Zuoying.'
 quickAnswer: 'La gira INTO THE WISH: Face Our WISH de NCT WISH tiene una única fecha en Kaohsiung: el 23 de enero de 2027, en el Kaohsiung Arena, situado en el distrito de Zuoying. El recinto queda a pocos pasos de la estación Kaohsiung Arena (R14), en la línea roja del metro (MRT). Quienes llegan en tren de alta velocidad solo tienen que recorrer dos paradas de metro desde Zuoying.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega desde el tren de alta velocidad?
     a: Desde la estación THSR de Zuoying, hay que tomar la línea roja del metro en Zuoying (R16) y viajar dos paradas hacia el sur hasta Kaohsiung Arena (R14).
   - q: ¿Dónde comen los aficionados cerca del recinto?
-    a: La mayoría recurre a la zona de restauración del sótano de Hanshin Arena, el centro comercial adosado al recinto, o va caminando hasta el mercado nocturno de Ruifeng, a poca distancia hacia el sureste.
+    a: La mayoría recurre a la zona de restauración del sótano de Hanshin Arena, el centro comercial adosado al recinto, o va caminando hasta el mercado nocturno de Ruifeng, a poca distancia hacia el suroeste.
   - q: ¿Dónde suele alojarse el público del concierto?
     a: Normalmente cerca de Zuoying, muy práctico por el THSR, o en los alrededores del Parque Central y de Formosa Boulevard, donde hay más restaurantes. Las tres zonas están en la misma línea roja del metro que el recinto.
 ---
@@ -50,6 +50,6 @@ Dejar propina no es costumbre, ni en el recinto ni en los puestos de comida cerc
 
 El barrio está preparado para recibir a un público de estas dimensiones. Hanshin Arena, el centro comercial adosado a uno de los lados del recinto, cuenta en el sótano con una zona de restauración con abundantes mesas a cubierto, lo que lo convierte en el punto de encuentro más cómodo para los grupos.
 
-A poca distancia a pie hacia el sureste se encuentra el mercado nocturno de Ruifeng (瑞豐夜市), uno de los más conocidos de Kaohsiung. Es una cuadrícula de pasillos estrechos repletos de puestos donde se venden, entre otras cosas, calamar a la parrilla, batido de papaya con leche y tofu fermentado. Solo abre determinadas noches de la semana; los listados de sus puestos indican cuáles.
+A poca distancia a pie hacia el suroeste se encuentra el mercado nocturno de Ruifeng (瑞豐夜市), uno de los más conocidos de Kaohsiung. Es una cuadrícula de pasillos estrechos repletos de puestos donde se venden, entre otras cosas, calamar a la parrilla, batido de papaya con leche y tofu fermentado. Solo abre determinadas noches de la semana; los listados de sus puestos indican cuáles.
 
 Quienes disponen de un día libre suelen ir al Estanque del Loto (Lotus Pond), en Zuoying, para ver las Pagodas del Dragón y del Tigre. Otros prefieren bajar por la línea roja hasta la estación Formosa Boulevard y contemplar el techo de vidrio de la Cúpula de la Luz (Dome of Light). Ambos lugares quedan a un trayecto sencillo en metro desde el recinto, así que el concierto puede servir de eje para un fin de semana en Kaohsiung.

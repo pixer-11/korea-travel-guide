@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-kenshi-yonezu-world-tour-ghost
-srcHash: 'f9824866fa3f'
+srcHash: 'db1dab8eb273'
 title: 'Kenshi Yonezu World Tour: GHOST: fechas, entradas y recinto (Singapur)'
 description: 'La gira Kenshi Yonezu World Tour: GHOST incluye dos fechas en Singapur, el 29 y el 30 de enero de 2027, ambas en el Singapore Indoor Stadium de Kallang.'
 quickAnswer: 'La gira Kenshi Yonezu World Tour: GHOST incluye dos fechas en Singapur, el 29 y el 30 de enero de 2027, ambas en el Singapore Indoor Stadium de Kallang. Las entradas y el programa se publican en ticketmaster.sg. La estación de MRT más cercana es Stadium (CC6), de la Circle Line, y desde allí se llega al recinto en un breve paseo a cubierto.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
     a: La más cercana es Stadium (CC6), de la Circle Line, a pocos minutos a pie por un recorrido cubierto. También se puede llegar andando desde Mountbatten (CC7) y desde Kallang (EW10, East-West Line), que al terminar el concierto suelen estar menos concurridas que Stadium.
   - q: ¿Dónde se puede comer antes del concierto?
-    a: La mayoría del público come en Kallang Wave Mall, un centro comercial unido al Singapore Sports Hub. Cuenta con un patio de comidas y restaurantes de cadena, y en las noches de concierto se llena de gente.
+    a: La mayoría del público come en Kallang Wave Mall, un centro comercial en The Kallang. Cuenta con un patio de comidas y restaurantes de cadena, y en las noches de concierto se llena de gente.
   - q: ¿Por qué canciones es conocido Kenshi Yonezu?
     a: Entre sus temas más conocidos figuran "Lemon", "Kick Back" (la apertura de Chainsaw Man), "Spinning Globe", de la película El chico y la garza, y "Paprika". Sus comienzos fueron como productor de Vocaloid con el nombre de Hachi. El repertorio de GHOST lo decide únicamente el artista.
 ---
@@ -49,20 +49,20 @@ Las entradas para ambas noches y el programa del evento se publican en ticketmas
 
 En Singapur, las ofertas de reventa no oficial en redes sociales y en portales de compraventa son la principal causa de que los aficionados pierdan dinero en los conciertos de gran demanda. Que un artista de esta talla ofrezca dos noches en un recinto de tamaño medio implica una demanda muy alta. Quienes se quedan sin entrada suelen recurrir solo a los canales oficiales en lugar de arriesgarse con desconocidos.
 
-## Cómo llegar al Sports Hub y volver
+## Cómo llegar a The Kallang y volver
 
-El Singapore Indoor Stadium se encuentra dentro del complejo Singapore Sports Hub, de modo que toda la señalización remite a este último. Hay tres estaciones de MRT a mano:
+El Singapore Indoor Stadium está en The Kallang y, desde la salida A de Stadium, se llega girando a la izquierda en OCBC Square. Hay tres estaciones de MRT a mano:
 
-- **Stadium (CC6, Circle Line)**: la más cercana, a pocos minutos a pie del recinto por un recorrido cubierto
-- **Mountbatten (CC7, Circle Line)**: una parada más allá, con un trayecto a pie algo más largo
-- **Kallang (EW10, East-West Line)**: a unos 10 a 15 minutos andando; resulta práctica para quien se dirige al centro financiero o hacia el aeropuerto de Changi
+- **Stadium (CC6, Circle Line)**: salga por la salida A de esta estación, la más cercana, siga recto hasta OCBC Square y gire a la izquierda hacia el pabellón.
+- **Mountbatten (CC7, Circle Line)**: está a una parada de Stadium y a unos 20 minutos a pie del recinto por la salida A.
+- **Kallang (EW10, East-West Line)**: siga el paso cubierto hasta The Kallang y continúe hacia el Singapore Indoor Stadium.
 
-Los torniquetes del MRT admiten tarjetas bancarias sin contacto y monederos móviles, por lo que el visitante no necesita una tarjeta de transporte aparte. Los taxis y los coches de aplicaciones de transporte pueden acceder, pero los puntos de recogida del entorno del Sports Hub se colapsan en cuanto el recinto se vacía.
+Los torniquetes del MRT admiten tarjetas bancarias sin contacto y monederos móviles, por lo que el visitante no necesita una tarjeta de transporte aparte. Los taxis y los coches de aplicaciones de transporte pueden acceder, pero los puntos de recogida del entorno de The Kallang se colapsan en cuanto el recinto se vacía.
 
 ## Cómo suele transcurrir una noche de concierto en Kallang
 
 Las giras japonesas por grandes recintos generan largas colas para la mercancía oficial. En conciertos como este, los aficionados suelen hacer cola en los puestos de venta horas antes de la apertura de puertas, y los artículos más populares pueden agotarse. Mucha gente dedica la primera noche a comprar recuerdos y la segunda, sencillamente, a disfrutar del concierto.
 
-Para cenar, el público suele acudir a Kallang Wave Mall, centro comercial unido al Sports Hub. Allí hay un patio de comidas, restaurantes de cadena y un supermercado, y en las noches de concierto se llena enseguida. El pago con tarjeta y con el móvil es habitual tanto en el centro comercial como en los puestos del recinto.
+Para cenar, el público suele acudir a Kallang Wave Mall, centro comercial en The Kallang. Allí hay un patio de comidas y restaurantes de cadena, y en las noches de concierto se llena enseguida. Está en obras hasta 2028, así que algunos locales están cerrados. El pago con tarjeta y con el móvil es habitual tanto en el centro comercial como en los puestos del recinto.
 
 La salida es lo que los residentes tienen más en cuenta. Tras el bis, toda la multitud llega a la vez a la estación de Stadium y las colas se prolongan a lo largo de buena parte de la pasarela. Por eso, muchos habituales de los conciertos prefieren caminar unos minutos más hasta Kallang o Mountbatten. Otros dejan pasar la aglomeración tomando algo en Kallang Wave Mall y vuelven a casa cuando los andenes ya se han despejado.

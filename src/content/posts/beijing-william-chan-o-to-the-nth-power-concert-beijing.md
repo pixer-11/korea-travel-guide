@@ -28,12 +28,12 @@ gallery: []
 tags:
   - beijing
   - event
-quickAnswer: William Chan "[O] to the Nth Power" Concert – Beijing has its date on January 9, 2027, and the venue is the National Indoor Stadium on the Olympic Green in Beijing's Chaoyang District. The arena sits beside the Bird's Nest and the Water Cube, a short walk from Line 8's Olympic Sports Center station.
+quickAnswer: William Chan "[O] to the Nth Power" Concert – Beijing has its date on January 9, 2027, and the venue is the National Indoor Stadium on the Olympic Green in Beijing's Chaoyang District. The arena sits beside the Bird's Nest and the Water Cube, within walking distance of Olympic Park station on Lines 8 and 15.
 faq:
   - q: When and where is William Chan's Beijing concert?
     a: The date is January 9, 2027, and the venue is the National Indoor Stadium on the Olympic Green in Chaoyang District, Beijing.
   - q: Which subway station is closest to the National Indoor Stadium?
-    a: Olympic Sports Center station on Line 8 is the closest. Olympic Park station (Lines 8 and 15) is one stop north, a longer walk past the Bird's Nest.
+    a: Olympic Park station on Lines 8 and 15 is closer. Olympic Sports Center station (Line 8) is one stop south, with a longer walk to the arena.
   - q: Can foreign visitors attend with a passport?
     a: Yes. Mainland China concerts use real-name ticketing, and international visitors register with their passport. The name on the ticket must match the ID shown at the gate.
   - q: What is the weather like in Beijing in January?
@@ -42,6 +42,7 @@ faq:
     a: The National Stadium (Bird's Nest) and the National Aquatics Center (Water Cube) are both on the Olympic Green, a few minutes' walk from the arena.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## One night, one arena
@@ -60,8 +61,8 @@ Seating rises in steep tiers on all sides. Upper-tier seats look down on the sta
 
 Line 8 is the standard route.
 
-- **Olympic Sports Center station (Line 8)** is the closest stop. From there it is a flat walk north-west across the Olympic Green.
-- **Olympic Park station (Lines 8 and 15)** is one stop further north and gives a longer walk past the Bird's Nest.
+- **Olympic Park station (Lines 8 and 15)** is the closer stop for the National Indoor Stadium on the west side of the Olympic Green.
+- **Olympic Sports Center station (Line 8)** is one stop farther south and leaves you with a longer walk.
 - **Taxis and DiDi** drop off on the surrounding ring of roads. After the show, ride-hail queues at the gates stretch for blocks. Many concertgoers walk a few streets away before ordering a car.
 
 January nights in Beijing usually sit well below freezing, and the wind across the open plaza is sharp. Fans waiting for security typically wear down jackets and gloves, then check bulky coats under their seats.

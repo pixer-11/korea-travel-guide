@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-kard-2027-world-tour-now-here
-srcHash: '0e76d6207b37'
+srcHash: '2aba921db693'
 title: KARD 2027「Now Here」世界巡演多伦多站：日期、门票与场馆
 description: KARD 2027「Now Here」世界巡演多伦多站的日期为2027年1月14日，场馆是位于多伦多东区皇后东街735号（735 Queen Street East）的The Opera House。
 quickAnswer: KARD 2027「Now Here」世界巡演多伦多站的日期为2027年1月14日，场馆是位于多伦多东区皇后东街735号（735 Queen Street East）的The Opera House。门票和巡演日程公布在envolprod.com上。同一周的加拿大行程还包括卡尔加里和温哥华两站。
@@ -11,7 +11,7 @@ faq:
   - q: KARD多伦多站的门票在哪里出售？
     a: 门票和完整巡演日程公布在本次巡演的官方票务页面envolprod.com上。
   - q: 乘公共交通怎么去The Opera House？
-    a: 先乘1号线到皇后站（Queen Station），再换乘向东行驶的501路皇后街有轨电车。电车过了唐河（Don River）大桥不远就到站，下车步行片刻即达场馆。
+    a: 先乘1号线到国王站（King Station），再到阿德莱德西街（Adelaide Street West）与央街（Yonge Street）的交叉口换乘东行的501路皇后街有轨电车。电车过了唐河（Don River）大桥不远就到站，下车步行片刻即达场馆。
   - q: The Opera House是坐席还是站席？
     a: 主场地以不对号入场的站席为主。这座建于1909年的老牌杂耍剧场另设楼座，可俯瞰舞台。
   - q: 这次巡演KARD还会去加拿大其他城市吗？
@@ -38,7 +38,7 @@ KARD多伦多站的演出日期为2027年1月14日。这支来自DSP Media的四
 
 ## 前往皇后街与布罗德维尤路口
 
-501路皇后街有轨电车沿皇后东街行驶，在离场馆大门不远处设有站点。从市中心出发的观众，通常先乘1号线到皇后站（Queen Station），再换乘东行的501路。电车先经过唐河（Don River）大桥，随后到达场馆附近。
+501路皇后街有轨电车沿皇后东街行驶，在离场馆大门不远处设有站点。从市中心出发，先乘1号线到国王站（King Station），再到阿德莱德西街（Adelaide Street West）与央街（Yonge Street）的交叉口换乘东行的501路。电车先经过唐河（Don River）大桥，随后到达场馆附近。
 
 场馆周边属于河滨区（Riverside），再往东便是莱斯利维尔（Leslieville）。这一带酒吧、早午餐店和小餐馆林立，演出当晚，歌迷一般就在这里吃饭，而不去市中心。皇后东街的停车位以路边咪表车位为主，坐有轨电车前往要方便得多。
 

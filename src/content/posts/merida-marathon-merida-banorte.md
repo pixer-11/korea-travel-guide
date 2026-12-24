@@ -25,7 +25,7 @@ faq:
   - q: What is the weather like for the race?
     a: January is Mérida's coolest month, and mornings are mild. It still warms up by late morning, so spectators usually stand in the shade along Paseo de Montejo.
   - q: What is near the start line?
-    a: Palacio Cantón, which houses the Museo Regional de Antropología, plus Quinta Montes Molina and the Casas Gemelas are all on Paseo de Montejo. Plaza Grande and the Cathedral of San Ildefonso are a short walk south.
+    a: Palacio Cantón, which houses the Museo Regional de Antropología, plus Quinta Montes Molina and the Casas Gemelas are all on Paseo de Montejo. Allow plenty of time to walk south from the monument to Plaza Grande and the Cathedral of San Ildefonso.
 aiGenerated: true
 draft: false
 heroImage:
@@ -36,6 +36,7 @@ heroImage:
   focus:
     x: 50
     'y': 35
+updatedDate: '2026-12-24'
 ---
 
 ## A finish line carved in stone
@@ -87,6 +88,6 @@ Post-race recovery in Mérida usually means Yucatecan food. Look for these:
 - **Sopa de lima**: a light broth with chicken, fried tortilla strips and the local lime
 - **Marquesitas**: rolled crêpes with Edam cheese, sold from carts around the plazas in the evening
 
-The Plaza Grande, the main square, is the natural evening stop. It faces the Cathedral of San Ildefonso, one of the oldest cathedrals on the American mainland, and the Casa de Montejo, whose carved stone doorway dates from the 1540s. Both are a short walk south of the boulevard.
+The Plaza Grande, the main square, is the natural evening stop. It faces the Cathedral of San Ildefonso, one of the oldest cathedrals on the American mainland, and the Casa de Montejo, whose carved stone doorway dates from the 1540s. Both are in the historic centre, south of Paseo de Montejo.
 
 Visitors staying longer often add a day trip. The ruins of Uxmal and the cenotes inland are within reach, and so is the Gulf coast at Progreso, about forty minutes north.

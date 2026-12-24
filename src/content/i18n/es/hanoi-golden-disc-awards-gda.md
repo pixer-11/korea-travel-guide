@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hanoi-golden-disc-awards-gda
-srcHash: 'bcf63573e6c9'
+srcHash: 'b2d337681107'
 title: 'Golden Disc Awards (GDA) en Hanói: fechas, entradas y recinto'
-description: Hanói acoge los días 9–10 de enero de 2027 la 41.ª edición de los Golden Disc Awards (GDA), que se celebrará en un escenario al aire libre del Centro de Exposiciones de Vietnam, situado en el distrito de Dong Anh, al norte del río Rojo.
-quickAnswer: Hanói acoge los días 9–10 de enero de 2027 la 41.ª edición de los Golden Disc Awards (GDA), que se celebrará en un escenario al aire libre del Centro de Exposiciones de Vietnam, situado en el distrito de Dong Anh, al norte del río Rojo. El cartel anunciado incluye a CORTIS, ZEROBASEONE y ALLDAY PROJECT el 9 de enero, y a IVE, HWASA y Jay Park el 10 de enero. Las entradas y los planos de asientos se publican en los canales oficiales de los GDA que gestiona el organizador. La mayoría de los visitantes se aloja en el centro de Hanói y llega al recinto en coche.
+description: Hanói acoge los días 9–10 de enero de 2027 la 41.ª edición de los Golden Disc Awards (GDA), que se celebrará en un escenario al aire libre del Centro de Exposiciones de Vietnam, situado en Dong Anh, al norte del río Rojo.
+quickAnswer: Hanói acoge los días 9–10 de enero de 2027 la 41.ª edición de los Golden Disc Awards (GDA), que se celebrará en un escenario al aire libre del Centro de Exposiciones de Vietnam, situado en Dong Anh, al norte del río Rojo. El cartel anunciado incluye a CORTIS, ZEROBASEONE y ALLDAY PROJECT el 9 de enero, y a IVE, HWASA y Jay Park el 10 de enero. Las entradas y los planos de asientos se publican en los canales oficiales de los GDA que gestiona el organizador. La mayoría de los visitantes se aloja en el centro de Hanói y llega al recinto en coche.
 faq:
   - q: ¿Cuándo y dónde se celebra la 41.ª edición de los Golden Disc Awards?
-    a: Se celebra los días 9–10 de enero de 2027 en un escenario al aire libre del Centro de Exposiciones de Vietnam, en el distrito hanoyés de Dong Anh, al norte del río Rojo.
+    a: Se celebra los días 9–10 de enero de 2027 en un escenario al aire libre del Centro de Exposiciones de Vietnam, en Dong Anh, Hanói, al norte del río Rojo.
   - q: ¿Cómo se llega al Centro de Exposiciones de Vietnam?
     a: La mayoría de los asistentes sale del centro de Hanói en Grab o con otra aplicación de vehículos con conductor. Por la tarde, el tráfico en los puentes sobre el río Rojo es lento, y conseguir coche justo al acabar la gala lleva su tiempo.
   - q: ¿Dónde suelen alojarse los visitantes que acuden a los GDA?
-    a: Casi todos se alojan en el Barrio Antiguo, en Hoan Kiem o en Tay Ho, por la gastronomía y los lugares de interés. Desde los hoteles de Dong Anh o de los alrededores del aeropuerto de Noi Bai, el trayecto hasta el recinto es más corto.
+    a: Casi todos se alojan en el Barrio Antiguo, en Hoan Kiem o en Tay Ho, por la gastronomía y los lugares de interés. Para acortar el trayecto, alójese cerca del centro de exposiciones de Dong Anh, a unos 23 km por carretera del aeropuerto de Noi Bai.
   - q: ¿Qué tiempo hace en Hanói en enero?
     a: Enero es uno de los meses más frescos en Hanói, y por la noche suele hacer frío y humedad. Los fans que esperan a las puertas del recinto suelen abrigarse con varias capas y una chaqueta.
   - q: ¿Es igual la gala de las dos noches?
@@ -33,11 +33,11 @@ El cantante Sung Si-kyung y la actriz Mun Ka-young presentan las dos noches.
 
 ## Cómo llegar al Centro de Exposiciones de Vietnam
 
-El Centro de Exposiciones de Vietnam (Trung tâm Triển lãm Việt Nam) es un recinto ferial nuevo y de enormes dimensiones en el distrito de Dong Anh. Se encuentra en la orilla norte del río Rojo, bastante lejos del Barrio Antiguo y del lago Hoan Kiem. Casi todos los visitantes eligen una de estas zonas para alojarse:
+El Centro de Exposiciones de Vietnam (Trung tâm Triển lãm Việt Nam) es un recinto ferial nuevo y de enormes dimensiones en Dong Anh. Se encuentra en la orilla norte del río Rojo, bastante lejos del Barrio Antiguo y del lago Hoan Kiem. Casi todos los visitantes eligen una de estas zonas para alojarse:
 
 - **Barrio Antiguo / Hoan Kiem:** reúne la mayor oferta de hoteles y comida callejera, aunque el trayecto hasta el recinto es el más largo.
 - **Tay Ho (Lago del Oeste):** queda algo más cerca de los puentes que llevan hacia el norte.
-- **Dong Anh o los alrededores del aeropuerto de Noi Bai:** el desplazamiento es el más corto, pero hay menos sitios donde comer.
+- **Alrededores del centro de exposiciones en Dong Anh:** el desplazamiento es el más corto, pero hay menos sitios donde comer.
 
 Lo habitual es ir con Grab u otra aplicación de vehículos con conductor. Por la tarde, el tráfico en los puentes sobre el río suele ser lento. Al terminar la gala, miles de personas piden coche a la vez, por lo que muchos asistentes se alejan de las puertas principales antes de reservar el trayecto.
 

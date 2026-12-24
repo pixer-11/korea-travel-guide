@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-blue-25th-anniversary-tour-kuala-lumpur
-srcHash: 'd074e00025e4'
+srcHash: 'c1ef73b0bc05'
 title: Blue乐队25周年巡演吉隆坡站：日期、门票与场馆（吉隆坡）
 description: Blue乐队25周年巡演吉隆坡站的演出日期为2027年1月24日（星期日），场馆是武吉免登城中城（Bukit Bintang City Centre）内的Zepp KL。门票按改期后的这一日期发售。
 quickAnswer: Blue乐队25周年巡演吉隆坡站的演出日期为2027年1月24日（星期日），场馆是武吉免登城中城（Bukit Bintang City Centre）内的Zepp KL。门票按改期后的这一日期发售。这场演出最初安排在2026年2月9日。离场馆最近的轨道交通站是汉都亚站（Hang Tuah），轻快铁（LRT）和吉隆坡单轨列车（KL Monorail）都在此停靠。
@@ -50,7 +50,7 @@ Zepp是日本的连锁Live House品牌，吉隆坡这家场馆沿用了品牌的
 搭乘轨道交通最为方便。汉都亚站同时有轻快铁（安邦线和大城堡线）和吉隆坡单轨列车停靠，出站后有一条有顶棚的步道通往BBCC综合体。
 
 - **从吉隆坡中环（KL Sentral）出发**：乘单轨列车可直达汉都亚站。
-- **从武吉免登酒店区出发**：乘单轨列车只需一站，也可沿汉都亚路步行约15分钟。
+- **从武吉免登酒店区出发**：乘坐开往吉隆坡中环（KL Sentral）的单轨列车，经过燕美站，在第二站汉都亚站下车。
 - **从唐人街茨厂街（Petaling Street）出发**：距离不远，可以步行，也可从人民广场站（Plaza Rakyat）乘轻快铁坐一站。
 - **自驾**：BBCC设有地下停车场，但散场后车辆要从与商场共用的停车场驶出，速度较慢。
 

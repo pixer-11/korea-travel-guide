@@ -33,13 +33,14 @@ faq:
   - q: When and where are the Zhang Jie 1982 Tour shows in Shanghai?
     a: 'There are six: January 14, 15 and 16, then January 22, 23 and 24, 2027. The venue for all six nights is Mercedes-Benz Arena Shanghai, on Shibo Avenue in the former Expo Park in Pudong.'
   - q: Which metro station is closest to Mercedes-Benz Arena?
-    a: Expo Avenue station on Line 13 is the closest. Line 8's China Art Museum and Yaohua Road stations are also a short walk away, and Yaohua Road connects to Line 7.
+    a: China Art Museum station on Line 8 is the closest. You can also walk from Expo Avenue on Line 13 or Yaohua Road on Lines 7 and 8.
   - q: Can foreigners buy tickets for Chinese concerts?
     a: Yes. Mainland arena shows are typically sold through apps such as Damai and Maoyan as real-name tickets. Foreign buyers register with their passport number and show the same passport at the gate.
   - q: What is near the arena before or after the show?
     a: The China Art Museum (the red former China Pavilion), the Expo Axis shopping and dining walkway, and the Huangpu riverside promenade are all within walking distance. Lujiazui is a short metro ride away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three names, one singer
@@ -68,10 +69,10 @@ The building sits on Shibo Avenue (世博大道) in the former Expo Park, a wide
 
 ## Riding the metro to Expo
 
-Nearly everyone arrives by metro. The two closest options are:
+Nearly everyone arrives by metro. The main routes are:
 
-- **Line 8, China Art Museum station or Yaohua Road station**: a straightforward walk west along the old Expo grounds.
-- **Line 13, Expo Avenue station (世博大道站)**: the closest stop to the arena's front, but it gets packed after a show.
+- **Line 8, China Art Museum station or Yaohua Road station**: take Exit 4 at China Art Museum or Exit 1 at Yaohua Road and walk toward the riverfront arena.
+- **Line 13, Expo Avenue station (世博大道站)**: use Exit 4 for the arena, though the walk is longer than from China Art Museum.
 - **Line 7, Yaohua Road station**: an interchange with Line 8, handy from Jing'an and Jing'an Temple.
 
 After the encore, attendees usually split up. Some walk ten minutes to a different station so they don't all crush into one entrance. Taxi and Didi pickups on Shibo Avenue back up badly, and Didi drivers often ask for a pickup spot a few blocks away. Shanghai's last trains run before midnight, so late finishes tend to push people onto ride-hailing.

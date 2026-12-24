@@ -1,6 +1,6 @@
 ---
 title: 'Tata Mumbai Marathon: Dates, Tickets & Venue (Mumbai)'
-description: The Tata Mumbai Marathon takes place on January 17, 2027 in Mumbai, its 22nd edition, with the main races starting and finishing in South Mumbai around Chhatrapati Shivaji Maharaj Terminus (CSMT) and Azad Maidan.
+description: The 22nd Tata Mumbai Marathon takes place on January 17, 2027 in Mumbai, with the full marathon starting at Chhatrapati Shivaji Maharaj Terminus (CSMT) and the half marathon traditionally starting at Mahim Reti Bunder.
 country: India
 region: Mumbai
 category: event
@@ -26,21 +26,22 @@ gallery: []
 tags:
   - mumbai
   - event
-quickAnswer: The Tata Mumbai Marathon takes place on January 17, 2027 in Mumbai, its 22nd edition, with the main races starting and finishing in South Mumbai around Chhatrapati Shivaji Maharaj Terminus (CSMT) and Azad Maidan. Runners enter through registration on the official race site run by organiser Procam International, not through tickets. Watching from the roadside is free, and Marine Drive is the classic place to stand.
+quickAnswer: The 22nd Tata Mumbai Marathon takes place on January 17, 2027 in Mumbai, with the full marathon starting at Chhatrapati Shivaji Maharaj Terminus (CSMT) and the half marathon traditionally starting at Mahim Reti Bunder. Runners enter through registration on the official race site run by organiser Procam International, not through tickets. Watching from the roadside is free, and Marine Drive is the classic place to stand.
 faq:
   - q: When is the Tata Mumbai Marathon 2027?
     a: The 22nd edition takes place on Sunday, January 17, 2027, in Mumbai. The races start in the early morning, before the day's heat and humidity build.
   - q: How do I get tickets or an entry?
     a: Runners register through the official Tata Mumbai Marathon site, run by organiser Procam International. Categories, entry details and fees are listed there. Spectators don't need tickets to watch from the roadside.
   - q: Where does the race start and finish?
-    a: The main races start and finish in South Mumbai, around CSMT and Azad Maidan. The full marathon route runs along Marine Drive, past Haji Ali and across the Bandra-Worli Sea Link.
+    a: The full marathon starts at CSMT, while the half marathon traditionally starts at Mahim Reti Bunder and finishes in South Mumbai. The full marathon route runs along Marine Drive, past Haji Ali and across the Bandra-Worli Sea Link.
   - q: What is the best way to reach the course on race day?
-    a: Take the suburban railway, because roads across South Mumbai close for the race. Get off at CSMT for the start and finish, Churchgate or Marine Lines for Marine Drive, and Mahalaxmi for Haji Ali.
+    a: Take the suburban railway, because roads across South Mumbai close for the race. Get off at CSMT for the full marathon start and the finish area, Churchgate or Marine Lines for Marine Drive, and Mahalaxmi for Haji Ali.
   - q: Where is the best place to watch?
     a: Marine Drive has long, open views along the seafront promenade. The finish area near Azad Maidan has the biggest crowds and the most noise.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Race morning on the Queen's Necklace
@@ -67,7 +68,7 @@ Spectators typically line Marine Drive, where the promenade wall gives a long, u
 
 Road closures cover much of South Mumbai on race morning, so most people travel by the suburban railway:
 
-- **CSMT** (Central and Harbour lines) for the start and finish area
+- **CSMT** (Central and Harbour lines) for the full marathon start and the finish area
 - **Churchgate** and **Marine Lines** (Western line) for Marine Drive
 - **Mahalaxmi** (Western line) for the Haji Ali section
 

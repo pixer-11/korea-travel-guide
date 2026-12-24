@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: london-enhypen-world-tour-blood-saga-in-london
-srcHash: '9df4b2ed989a'
+srcHash: '56f0b7494464'
 title: 'ENHYPEN WORLD TOUR ''BLOOD SAGA'' IN LONDON: fechas, entradas y recinto (Londres)'
 description: Las fechas de ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON en The O2, en la península de Greenwich, son el 8 y el 9 de marzo de 2027. Esas dos noches cierran el paso de la gira por el Reino Unido.
-quickAnswer: Las fechas de ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON en The O2, en la península de Greenwich, son el 8 y el 9 de marzo de 2027. Esas dos noches cierran el paso de la gira por el Reino Unido. El recinto está justo encima de la estación de North Greenwich, en la línea Jubilee. En la cartelera de eventos de The O2 figuran las entradas, la hora de apertura de puertas y las normas sobre bolsos de cada noche.
+quickAnswer: Las fechas de ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON en The O2, en la península de Greenwich, son el 8 y el 9 de marzo de 2027. Esas dos noches cierran el paso de la gira por el Reino Unido. El recinto está a tres minutos a pie de la estación de North Greenwich, en la línea Jubilee. En la cartelera de eventos de The O2 figuran las entradas, la hora de apertura de puertas y las normas sobre bolsos de cada noche.
 faq:
   - q: ¿Cuándo y dónde es la gira 'Blood Saga' de ENHYPEN en Londres?
     a: Las fechas son el lunes 8 y el martes 9 de marzo de 2027, en The O2, en la península de Greenwich. Son los conciertos confirmados como cierre de la gira en el Reino Unido.
@@ -32,7 +32,7 @@ Con un nombre como 'Blood Saga', la gira se adentra de lleno en ese universo. Es
 
 ## Cómo llegar a North Greenwich
 
-Lo habitual es ir en la línea Jubilee. La salida de la estación de North Greenwich da casi directamente a la explanada situada frente a la cúpula, de modo que desde los tornos hasta las entradas del pabellón hay apenas unos minutos a pie. Canary Wharf está a una parada, y London Bridge, a unos quince minutos.
+Lo habitual es ir en la línea Jubilee. La salida de la estación de North Greenwich da casi directamente a la explanada situada frente a la cúpula, de modo que desde los tornos hasta las entradas del pabellón hay apenas unos minutos a pie. Canary Wharf está a una parada, y London Bridge, a unos nueve minutos.
 
 Hay otras formas de llegar:
 
@@ -78,4 +78,4 @@ De vuelta en la cúpula, Up at The O2 organiza ascensos guiados por una pasarela
 
 La sala principal de The O2 es un recinto cerrado de gradas muy empinadas que rodean una pista central. Incluso desde el anfiteatro superior, el escenario se percibe más cerca que en muchos pabellones de capacidad parecida. Los planos de asientos de cada configuración aparecen junto a la venta de entradas.
 
-Al llegar desde el metro, el circuito de restaurantes y tiendas se extiende bajo el toldo interior de la carpa, y las entradas del pabellón quedan al fondo. El recorrido es más largo de lo que parece desde fuera, por lo que la mayoría de los fans deja un buen margen entre la cena y su hora de acceso.
+Al llegar desde el metro, encontrará un circuito de restaurantes y tiendas bajo el toldo interior de la carpa y podrá seguir las señales hasta su entrada al pabellón. El recorrido es más largo de lo que parece desde fuera, por lo que la mayoría de los fans deja un buen margen entre la cena y su hora de acceso.

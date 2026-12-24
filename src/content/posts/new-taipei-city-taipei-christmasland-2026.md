@@ -37,7 +37,7 @@ faq:
   - q: Do you need tickets for Christmasland?
     a: Earlier editions kept the outdoor plaza installations open to walk-in visitors. The organiser's official site has the details for any ticketed parts of the 2026 program.
   - q: How do I get there from central Taipei?
-    a: Take the Taipei Metro Blue Line (Bannan Line) to Banqiao Station, which takes about 20 minutes from Taipei Main Station. The HSR, Taiwan Railway and the Circular Line also stop at Banqiao. Exits 2 and 3A are the closest to the City Hall plaza.
+    a: Take the Taipei Metro Blue Line (Bannan Line) to Banqiao Station, about 12 minutes from Taipei Main Station. The HSR, Taiwan Railway and the Circular Line also stop at Banqiao. Exits 2 and 3A are the closest to the City Hall plaza.
   - q: How long should I spend there?
     a: Most visitors spend two to three hours walking the installations after dark. Some add the Lin Family Mansion and Garden near Fuzhong Station earlier in the day.
 aiGenerated: true
@@ -50,7 +50,7 @@ updatedDate: '2026-12-24'
 
 Banqiao turns into a Christmas set every winter. Taipei Christmasland, which the New Taipei City Tourism and Travel Department organises, is one of the biggest Christmas events in Taiwan. The 2026 dates are November 13 to December 27, forty-five days in all.
 
-The core is the open plaza at the foot of New Taipei City Hall. The tower stands over Banqiao Station, so commuters walk straight out of the ticket gates and into the decorations. The 2026 theme is travel, with the Japanese characters Kanahei's Small Animals (Piske and the pink rabbit Usagi) along for the trip, and the installations fill four zones between Banqiao and Fuzhong stations.
+The core is the open plaza at the foot of New Taipei City Hall. From Banqiao Station, follow the signs to New Taipei City Hall and Citizens' Square. The 2026 theme is travel, with the Japanese characters Kanahei's Small Animals (Piske and the pink rabbit Usagi) along for the trip, and the installations fill four zones between Banqiao and Fuzhong stations.
 
 ## What's on in 2026
 
@@ -67,9 +67,9 @@ The lights are on daily from 5:30pm to 11pm. Market stalls and rides open from 1
 
 ## Getting to Banqiao
 
-The trip is easy, which partly explains why the crowds are so large. Banqiao Station is one of the biggest transport hubs in greater Taipei. Under one roof it combines:
+The trip is easy, which partly explains why the crowds are so large. Banqiao Station is one of the biggest transport hubs in greater Taipei. The following services stop here, with a separate station for the Circular Line:
 
-- **Taipei Metro Bannan Line (Blue Line):** around 20 minutes from Taipei Main Station.
+- **Taipei Metro Bannan Line (Blue Line):** around 12 minutes from Taipei Main Station.
 - **Taiwan High Speed Rail:** the stop for visitors coming up from Taichung or Kaohsiung.
 - **Taiwan Railway:** local and express trains.
 - **Circular Line (Yellow Line):** handy if you are coming from Xinzhuang or Zhonghe.

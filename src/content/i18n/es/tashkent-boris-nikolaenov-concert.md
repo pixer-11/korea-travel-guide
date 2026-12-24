@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-boris-nikolaenov-concert
-srcHash: 'e9bd4b19ef97'
+srcHash: '1c3523e350c0'
 title: 'Concierto de Boris Nikolaenov en Taskent: fechas, entradas y recinto'
 description: El concierto de Boris Nikolaenov en Taskent es el 15 de enero de 2027 en el Complejo Deportivo Yunusabad, situado en Yunusobod, distrito del norte de la ciudad.
 quickAnswer: El concierto de Boris Nikolaenov en Taskent es el 15 de enero de 2027 en el Complejo Deportivo Yunusabad, situado en Yunusobod, distrito del norte de la ciudad. Las entradas y el plano de asientos corren a cargo del organizador, que es quien informa de los precios y los horarios de inicio. Para llegar en una fría noche de enero, la mayoría del público toma la línea Yunusobod del metro o pide un taxi por aplicación.
@@ -42,7 +42,7 @@ Los artistas de ese ámbito actúan con frecuencia en los pabellones deportivos 
 
 Yunusobod es un amplio distrito residencial al norte del centro, formado sobre todo por grandes avenidas y bloques de viviendas tanto de la época soviética como más recientes. Queda demasiado lejos de los monumentos de la ciudad vieja para ir a pie, así que conviene contar con un medio de transporte.
 
-- **Metro:** La línea Yunusobod, de color azul en el plano de la red, sube hacia el norte hasta el distrito. En el centro se puede hacer transbordo a ella en la estación Amir Temur Xiyoboni. Las estaciones de Taskent, con sus lámparas de araña y su piedra tallada, son famosas por sí mismas, de modo que el trayecto ya forma parte de la velada.
+- **Metro:** La línea Yunusobod, de color verde en el plano de la red, sube hacia el norte hasta el distrito. En el centro se puede hacer transbordo a ella en la estación Amir Temur Xiyoboni. Las estaciones de Taskent, con sus lámparas de araña y su piedra tallada, son famosas por sí mismas, de modo que el trayecto ya forma parte de la velada.
 - **Taxi:** Yandex Go es la aplicación de transporte más usada en Taskent. Muestra la tarifa antes de confirmar el viaje, lo que evita regatear con los taxis de la calle.
 - **Desde el centro:** En coche, el recorrido sigue las anchas avenidas que salen hacia el norte desde la plaza de Amir Temur. El viernes por la tarde, la hora punta hace que el tráfico sea más denso.
 

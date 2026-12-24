@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frisco-nexo-dallas-open-atp-500
-srcHash: 'dd0ee73b1cbc'
+srcHash: '7ce35f23a52c'
 title: 'Nexo Dallas Open (ATP 500): fechas, entradas y sede en Frisco'
 description: Las fechas del Nexo Dallas Open 2027 (ATP 500) son del 6 al 14 de febrero de 2027, en el Ford Center at The Star de Frisco (Texas). Las entradas por sesión se venden en dallasopen.com.
 quickAnswer: Las fechas del Nexo Dallas Open 2027 (ATP 500) son del 6 al 14 de febrero de 2027, y la sede es el Ford Center at The Star, en Frisco (Texas). Las entradas para cada sesión se venden en dallasopen.com. La semana arranca el sábado 6 de febrero con la exhibición All-American Classic y concluye con las finales del domingo 14 de febrero. El vigente campeón, Ben Shelton, figura entre los jugadores comprometidos con el torneo, junto con Taylor Fritz y Frances Tiafoe.
@@ -62,7 +62,7 @@ En los restaurantes de los alrededores de The Star, la propina sigue la costumbr
 
 ## Cómo llegar a The Star, en Frisco
 
-The Star se encuentra en el lado este de la Dallas North Tollway, a la altura de Warren Parkway, en el principal eje norte-sur de Frisco. Justo al sur discurre la Sam Rayburn Tollway (State Highway 121). Como el tren ligero DART no llega a Frisco, casi todo el mundo va en coche o en VTC.
+The Star se encuentra al oeste de la Dallas North Tollway, justo al norte de Warren Parkway, en el principal eje norte-sur de Frisco. Justo al sur discurre la Sam Rayburn Tollway (State Highway 121). Como el tren ligero DART no llega a Frisco, casi todo el mundo va en coche o en VTC.
 
 Los aeropuertos más cercanos son el Internacional de Dallas Fort Worth (DFW) y Dallas Love Field. A ambos se llega por autopista, y la duración del trayecto depende mucho del tráfico en las autopistas de peaje a la hora punta. Muchos visitantes se alojan en el propio Frisco, de modo que al terminar las sesiones nocturnas la vuelta al hotel es corta. El Omni Frisco Hotel está dentro del complejo de The Star.
 
@@ -73,7 +73,7 @@ En torno a la plaza central de The Star hay restaurantes y bares, todos a poca d
 A pocos minutos en coche, Frisco ofrece otras paradas:
 
 - **Toyota Stadium:** estadio del FC Dallas, club de la MLS, y sede del National Soccer Hall of Fame
-- **Stonebriar Centre:** el gran centro comercial regional, en el cruce de la Dallas North Tollway con la SH 121
+- **Stonebriar Centre:** el gran centro comercial regional, en el cruce de Preston Road con la SH 121
 - **National Videogame Museum:** un museo con abundantes máquinas recreativas, cerca del ayuntamiento de Frisco
 - **Frisco Square:** una manzana peatonal con restaurantes en el centro de la ciudad
 

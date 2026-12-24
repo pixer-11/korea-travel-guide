@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-jay-chou-carnival-ii-world-tour-kuala-lumpur
-srcHash: 'a32c3ea9fd43'
+srcHash: 'eabc2f5ee973'
 title: 'Gira mundial «Carnival II» de Jay Chou en Kuala Lumpur: fecha, entradas y recinto (Kuala Lumpur)'
 description: 'Las entradas para la gira mundial «Carnival II» de Jay Chou en Kuala Lumpur corresponden a una única fecha de 2027: el 23 de enero de 2027, en el Estadio Nacional TM (TM National Stadium) de Bukit Jalil, en Kuala Lumpur.'
 quickAnswer: 'Las entradas para la gira mundial «Carnival II» de Jay Chou en Kuala Lumpur corresponden a una única fecha de 2027: el 23 de enero de 2027, en el Estadio Nacional TM (TM National Stadium) de Bukit Jalil, en Kuala Lumpur. El estadio cuenta con parada propia en el tren ligero: la estación de Bukit Jalil, en la línea Sri Petaling del LRT. La mayoría de los seguidores prefiere ir y volver en tren para no pelearse con el tráfico al terminar el concierto.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Puede afectar la lluvia al concierto?
     a: Enero coincide con el monzón del nordeste, y en Kuala Lumpur son habituales los chubascos al caer la tarde. Como las gradas solo están cubiertas en parte, los asistentes habituales llevan un chubasquero ligero.
   - q: ¿Dónde se puede comer o alojarse cerca del estadio?
-    a: Muchos seguidores comen antes del concierto en el centro comercial Pavilion Bukit Jalil, a pocos minutos a pie del complejo. Los hoteles de Bukit Jalil y Sri Petaling quedan cerca de la línea del LRT, y quien prefiere el centro de la ciudad suele alojarse en Bukit Bintang.
+    a: Muchos seguidores comen antes del concierto en el centro comercial Pavilion Bukit Jalil, a unos 3 km a pie del estadio. Los hoteles de Bukit Jalil y Sri Petaling quedan cerca de la línea del LRT, y quien prefiere el centro de la ciudad suele alojarse en Bukit Bintang.
 ---
 
 ## Una sola noche, un solo estadio
@@ -28,7 +28,7 @@ Desde su debut en el año 2000, el cantante taiwanés ha marcado el rumbo del ma
 
 El estadio es un enorme cuenco con el centro al descubierto, rodeado por una cubierta en forma de anillo. Se construyó para los Juegos de la Mancomunidad de 1998 y figura entre los mayores estadios del Sudeste Asiático. Las gradas superiores son empinadas y quedan muy lejos del escenario, de modo que quienes se sientan allí pasan buena parte de la noche mirando las pantallas.
 
-El recinto forma parte del Complejo Deportivo Nacional de Bukit Jalil, en el sur de la ciudad. Al lado se encuentra el pabellón cubierto, y basta cruzar la avenida principal para llegar en pocos minutos a pie al centro comercial Pavilion Bukit Jalil. Muchos asistentes comen allí antes del concierto, lo que alivia la presión sobre los puestos de comida del interior del recinto.
+El recinto forma parte del Complejo Deportivo Nacional de Bukit Jalil, en el sur de la ciudad. Al lado se encuentra el pabellón cubierto, y hasta el centro comercial Pavilion Bukit Jalil hay unos 3 km a pie. Muchos asistentes comen allí antes del concierto, lo que alivia la presión sobre los puestos de comida del interior del recinto.
 
 ## Ida y vuelta en LRT
 

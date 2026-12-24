@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: seoul-sung-si-kyung-year-end-concert
-srcHash: '03a1d693abc7'
+srcHash: '0bae49de03dc'
 title: 'Concierto de fin de año de Sung Si-kyung: fechas, entradas y recinto (Seúl)'
 description: Las fechas del concierto de fin de año de Sung Si-kyung en el KSPO Dome, dentro del Parque Olímpico del distrito de Songpa (Seúl), van del 31 de diciembre de 2026 al 3 de enero de 2027. Cada entrada es válida para una sola de esas cuatro fechas.
-quickAnswer: Las fechas del concierto de fin de año de Sung Si-kyung en el KSPO Dome, dentro del Parque Olímpico del distrito de Songpa (Seúl), van del 31 de diciembre de 2026 al 3 de enero de 2027. Cada entrada es válida para una sola de esas cuatro fechas. Al recinto se llega en un breve paseo desde la estación Parque Olímpico (Olympic Park, línea 5) y desde la estación Mongchontoseong (línea 8). En torno al cambio de año, las noches de Seúl son muy frías y las temperaturas bajan bastante de cero. Por eso los aficionados suelen abrigarse tanto para la cola exterior como para el asiento.
+quickAnswer: Las fechas del concierto de fin de año de Sung Si-kyung en el KSPO Dome, dentro del Parque Olímpico del distrito de Songpa (Seúl), van del 31 de diciembre de 2026 al 3 de enero de 2027. Cada entrada es válida para una sola de esas cuatro fechas. El recinto queda a un breve paseo de la estación Parque Olímpico (Olympic Park, líneas 5 y 9), mientras que desde Mongchontoseong (línea 8) hay que cruzar el parque. En torno al cambio de año, las noches de Seúl son muy frías y las temperaturas bajan bastante de cero. Por eso los aficionados suelen abrigarse tanto para la cola exterior como para el asiento.
 faq:
   - q: ¿Cuándo y dónde es el concierto de fin de año de Sung Si-kyung?
     a: Las fechas van del 31 de diciembre de 2026 al 3 de enero de 2027. El escenario es el KSPO Dome, situado dentro del Parque Olímpico del distrito de Songpa, en el sureste de Seúl.
   - q: ¿Cuál es la estación de metro más cercana al KSPO Dome?
-    a: Desde la salida 3 de la estación Parque Olímpico (Olympic Park, línea 5) y desde la salida 1 de la estación Mongchontoseong (línea 8) hay unos 10 minutos a pie. Al terminar el concierto, mucha gente camina hasta la estación Bangi (línea 5) o hasta Jamsil para escapar de las aglomeraciones.
+    a: La salida 3 de Parque Olímpico (Olympic Park, líneas 5 y 9) es la más cercana y desde la salida 1 de Mongchontoseong (línea 8) hay que caminar bastante más. Al terminar el concierto, mucha gente camina hasta la estación Bangi (línea 5) o hasta Jamsil para escapar de las aglomeraciones.
   - q: ¿Hace falta un documento de identidad para entrar a un concierto en Seúl?
     a: En los grandes conciertos coreanos, las entradas con asiento reservado suelen ir a nombre de quien hizo la compra. Además, el personal de acceso comprueba a menudo un documento con fotografía. Quienes vienen del extranjero normalmente llevan el pasaporte.
   - q: ¿Se pueden hacer fotos o grabar durante el concierto?
     a: Por norma general, los conciertos coreanos prohíben grabar y fotografiar durante la actuación, y los acomodadores lo hacen cumplir. La mayoría de los aficionados fotografía el escenario antes de que empiece el espectáculo.
   - q: ¿Qué se puede hacer cerca del KSPO Dome?
-    a: Dentro del Parque Olímpico es posible recorrer las murallas de tierra de la fortaleza de Mongchontoseong y ver la Puerta de la Paz. Para comer, junto a la estación Bangi se encuentra el callejón gastronómico de Bangi-dong. El lago Seokchon y la Lotte World Tower, en Jamsil, quedan a una o dos paradas.
+    a: Dentro del Parque Olímpico es posible recorrer las murallas de tierra de la fortaleza de Mongchontoseong y ver la Puerta de la Paz. Para comer, diríjase al callejón gastronómico de Bangi-dong, en dirección a la estación de Jamsil. En Jamsil también están el lago Seokchon y la Lotte World Tower.
 ---
 
 ## Cuatro noches para despedir el año
@@ -30,15 +30,15 @@ Este gran pabellón cubierto tiene su propia historia. Se construyó para acoger
 
 El interior tiene forma de cuenco. Unas gradas escalonadas rodean una pista plana, y en los conciertos el escenario ocupa uno de los extremos. Es uno de los recintos grandes de referencia en la ciudad para los solistas capaces de llenar pabellones. Tanto la visibilidad como la circulación del público están pensadas justamente para veladas como esta.
 
-## En las líneas 5 y 8 hasta la puerta
+## Cómo llegar al recinto en metro
 
-Al parque dan servicio dos estaciones de metro:
+Para llegar al parque en metro, puede elegir entre estas estaciones:
 
-- **Estación Parque Olímpico (Olympic Park, línea 5)**: la salida 3 desemboca en el lado del parque más próximo a la cúpula.
+- **Estación Parque Olímpico (Olympic Park, líneas 5 y 9)**: la salida 3 desemboca en el lado del parque más próximo a la cúpula.
 - **Estación Mongchontoseong (línea 8)**: desde la salida 1 se entra por el lado oeste del parque, pasando junto a la Puerta de la Paz.
 - **Estación Jamsil (líneas 2 y 8)**: queda a una caminata más larga o a una parada por la línea 8, y resulta cómoda para quienes se alojan cerca de la Lotte World Tower.
 
-Desde cualquiera de las dos salidas más cercanas hay unos 10 minutos a pie por caminos amplios y asfaltados. Al acabar el concierto, miles de personas se dirigen a la vez hacia esas mismas dos estaciones. Por eso muchos asistentes prefieren caminar hasta la estación Bangi (línea 5) o hasta Jamsil y así evitan el gentío ante los torniquetes de los andenes.
+Desde Parque Olímpico hay un breve paseo, pero desde Mongchontoseong hay que cruzar el parque. Al acabar el concierto, miles de personas se dirigen a la vez hacia esas mismas dos estaciones. Por eso muchos asistentes prefieren caminar hasta la estación Bangi (línea 5) o hasta Jamsil y así evitan el gentío ante los torniquetes de los andenes.
 
 ## Cómo es el acceso a un concierto en un pabellón coreano
 
@@ -60,8 +60,8 @@ Como el pabellón tiene calefacción, surge el dilema de siempre. Los seulenses 
 
 ## Dónde comer en torno al Parque Olímpico, antes y después
 
-El cantante tiene en YouTube un canal de gastronomía muy popular, así que una buena comida encaja con la ocasión. La zona con más oferta está en el callejón gastronómico de Bangi-dong (방이동 먹자골목), junto a la estación Bangi de la línea 5, en la esquina suroeste del parque. Sus estrechas manzanas están repletas de locales de barbacoa, de guisos y de bares que cierran tarde.
+El cantante tiene en YouTube un canal de gastronomía muy popular, así que una buena comida encaja con la ocasión. Si busca variedad de restaurantes, diríjase hacia la estación de Jamsil para llegar al callejón gastronómico de Bangi-dong (방이동 먹자골목). Sus estrechas manzanas están repletas de locales de barbacoa, de guisos y de bares que cierran tarde.
 
-Para un ambiente más tranquilo, el lago Seokchon y la Lotte World Tower, en Jamsil, quedan a una o dos paradas. Sus centros comerciales y zonas de restauración facilitan una cena sin complicaciones antes del concierto. En Nochevieja la zona sigue animada hasta tarde, y el público que sale de la cúpula aumenta aún más el bullicio.
+Si busca un ambiente más tranquilo, puede acercarse al lago Seokchon y a la Lotte World Tower, en Jamsil. Sus centros comerciales y zonas de restauración facilitan una cena sin complicaciones antes del concierto. En Nochevieja la zona sigue animada hasta tarde, y el público que sale de la cúpula aumenta aún más el bullicio.
 
 Si dispone de una hora de luz, merece la pena recorrer las murallas cubiertas de hierba de Mongchontoseong, la fortaleza de tierra del reino de Baekje que se conserva dentro del Parque Olímpico. Es un remanso de calma frente a un pabellón lleno de gente cantando.

@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: auckland-bruno-mars-eden-park-shows
-srcHash: '2a31f8d2d146'
+srcHash: '7f2e7133d18c'
 title: 'Conciertos de Bruno Mars en Eden Park: fechas, entradas y recinto (Auckland)'
 description: Bruno Mars actúa en Eden Park, en el barrio de Kingsland (Auckland), el 13, 14 y 16 de marzo de 2027. Las entradas de las tres fechas están agotadas.
-quickAnswer: Bruno Mars actúa en Eden Park, en el barrio de Kingsland (Auckland), el 13, 14 y 16 de marzo de 2027. Las entradas de las tres fechas están agotadas. El estadio no dispone de aparcamiento para el público general en las noches de evento. Por eso, la mayoría de los asistentes va en tren hasta la estación de Kingsland, en la Western Line, y desde allí camina unos diez minutos hasta los accesos.
+quickAnswer: Bruno Mars actúa en Eden Park, en el barrio de Kingsland (Auckland), el 13, 14 y 16 de marzo de 2027. Las entradas de las tres fechas están agotadas. El estadio no dispone de aparcamiento para el público general en las noches de evento. Por eso, la mayoría de los asistentes toma la línea East West hasta la estación de Kingsland y desde allí camina unos cinco minutos hasta el estadio.
 faq:
   - q: ¿En qué fechas actúa Bruno Mars en Eden Park?
     a: Las fechas son el 13, 14 y 16 de marzo de 2027, y los tres conciertos tienen lugar en Eden Park, en Auckland. El 15 de marzo no hay concierto. Las entradas de las tres fechas están agotadas.
   - q: ¿Cómo se llega a Eden Park para el concierto?
-    a: La mayoría del público toma un tren de la Western Line hasta la estación de Kingsland y llega al estadio tras unos diez minutos a pie. La estación de Baldwin Avenue es una alternativa más tranquila. También hay autobuses que circulan por Dominion Road y Sandringham Road. Los días de evento, el aparcamiento en las calles cercanas queda reservado a los residentes.
+    a: La mayoría del público toma la línea East West hasta la estación de Kingsland y llega al estadio tras unos cinco minutos a pie. También se puede ir andando desde la estación de Morningside. También hay autobuses que circulan por Dominion Road y Sandringham Road. Los días de evento, el aparcamiento en las calles cercanas queda reservado a los residentes.
   - q: ¿Hay aparcamiento en Eden Park?
     a: El estadio no cuenta con aparcamiento para el público general. Además, los días de evento solo los residentes pueden aparcar en las calles de los alrededores. Por eso, la mayoría de los asistentes se desplaza en tren y autobús.
   - q: ¿Dónde suele comer la gente antes del concierto?
     a: A pocos minutos a pie de los accesos, en New North Road (Kingsland), hay bares, cafeterías y restaurantes que se llenan de aficionados en las noches de estadio. Muy cerca está el barrio de Mount Eden, una opción algo más tranquila.
   - q: ¿Dónde conviene alojarse para los conciertos de Auckland?
-    a: Lo habitual es alojarse en el centro de la ciudad, en torno a Britomart o Viaduct Harbour, que quedan a pocas paradas de Kingsland por la Western Line. El barrio de Mount Eden es la base más cercana y permite llegar al estadio a pie.
+    a: Lo habitual es alojarse en el centro, cerca de Britomart o Viaduct Harbour, y tomar la línea East West desde Waitematā hasta Kingsland. Si quiere llegar al estadio en un paseo corto, alójese en Kingsland.
 ---
 
 ## Tres noches en Kingsland
@@ -34,9 +34,9 @@ En los conciertos, el escenario se monta en uno de los fondos del campo. El púb
 
 Lo más sensato es organizarse en torno al tren, porque en las noches de evento todo funciona con transporte público.
 
-- La estación principal es la de **Kingsland** (Western Line). Al salir del andén, la multitud sube por New North Road y continúa por Sandringham Road. El trayecto a pie dura unos diez minutos.
-- Algo más al oeste, en la misma línea, está la **estación de Baldwin Avenue**, que a la vuelta suele estar menos concurrida.
-- Por Dominion Road y Sandringham Road, las dos vías que enmarcan el estadio, circulan **autobuses**.
+- La estación principal es la de **Kingsland** (East West Line). Al salir de la estación, siga las indicaciones hacia Eden Park. El trayecto a pie dura unos cinco minutos.
+- Desde la **estación de Morningside** también se llega fácilmente a pie al estadio.
+- Los **autobuses** circulan por Dominion Road y Sandringham Road, y esta última queda más cerca del estadio.
 - Ir **en coche** es la opción más complicada. Los días de evento, el aparcamiento en las calles cercanas pasa a estar reservado a los residentes, y el estadio no tiene aparcamiento para el público general.
 
 En los eventos de Eden Park, la entrada ha incluido a menudo el uso de los trenes y autobuses de Auckland Transport. Las condiciones impresas en cada entrada indican si esto se aplica a un concierto concreto.
@@ -54,12 +54,12 @@ Horas antes de que empiece la música, el barrio ya está lleno. New North Road,
 - **Pagos:** en Nueva Zelanda casi no se usa efectivo. Las tarjetas y el pago con el móvil se aceptan prácticamente en todas partes, incluido el interior del estadio.
 - **Propinas:** en Nueva Zelanda no se esperan. Redondear la cuenta cuando el servicio ha sido bueno es un detalle, no una obligación.
 - **Bolsos:** Eden Park publica en su propia web las normas sobre bolsos y acceso. Los aficionados que llevan poco equipaje suelen entrar antes.
-- **Salida:** el cuello de botella es el regreso a pie hasta la estación de Kingsland. El personal organiza a la multitud en filas y la deja pasar al andén por tandas. Mucha gente prefiere esperar en algún bar de Kingsland o ir caminando hasta Baldwin Avenue.
+- **Salida:** el cuello de botella es el regreso a pie hasta la estación de Kingsland. El personal organiza a la multitud en filas y la deja pasar al andén por tandas. Mucha gente prefiere esperar en algún bar de Kingsland o ir caminando hasta la estación de Morningside.
 
 Conviene conocer una costumbre local. Kingsland es un barrio residencial, y cuando el público vuelve a pie hay vecinos durmiendo en esas casas. Por eso, aquí se da por hecho que hay que bajar la voz al pasar por las calles residenciales.
 
 ## Alojamiento y planes para el día libre
 
-La mayoría de los visitantes se aloja en el centro, cerca de Britomart, Viaduct Harbour o Ponsonby. Desde Britomart, la Western Line llega a Kingsland en pocas paradas. El barrio de Mount Eden también queda cerca, y desde allí se puede ir andando al estadio. Gracias a sus cafeterías, es una base tranquila.
+La mayoría de los visitantes se aloja en el centro, cerca de Britomart, Viaduct Harbour o Ponsonby. Desde la estación de Waitematā, en Britomart, la línea East West llega directamente a Kingsland. El barrio de Mount Eden también queda cerca, y desde allí se puede ir andando al estadio. Gracias a sus cafeterías, es una base tranquila.
 
 El día libre del 15 de marzo es perfecto para subir a Maungawhau, el cono volcánico del monte Eden. Desde el borde de su cráter, cubierto de hierba, se domina todo el istmo, estadio incluido. Otra excursión sencilla de media jornada es tomar el ferri desde la terminal del centro hasta la isla Waiheke o Devonport.

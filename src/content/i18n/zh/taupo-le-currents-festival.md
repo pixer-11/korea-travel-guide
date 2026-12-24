@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: taupo-le-currents-festival
-srcHash: '3af637546963'
+srcHash: '2bfc4c8de2cc'
 title: Le Currents音乐节：日期、门票与场地（陶波）
 description: Le Currents音乐节的举办地点为新西兰陶波的河滨公园（Riverside Park），日期为2026年12月27日至28日。
 quickAnswer: Le Currents音乐节的举办地点为新西兰陶波的河滨公园（Riverside Park），日期为2026年12月27日至28日。这场为期两天的夏日音乐节在怀卡托河畔举行，从镇中心步行过去用不了多久。阵容、演出时间表和购票链接均由主办方在官网发布。
@@ -28,7 +28,7 @@ Le Currents是陶波的一场夏日音乐节，本届日程为2026年12月27日�
 
 公园本身就在陶波市中心，住在镇上的观众大多步行入场。陶波位于北岛中部，1号国道（State Highway 1）从镇上穿过。常见的自驾时间如下：
 
-- **奥克兰**：向南约三个半小时
+- **奥克兰**：车程约三个半小时
 - **罗托鲁瓦**：经5号国道（SH5）向北约一小时
 - **惠灵顿**：约五小时
 

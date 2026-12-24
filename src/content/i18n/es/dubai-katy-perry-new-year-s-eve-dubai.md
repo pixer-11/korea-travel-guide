@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-katy-perry-new-year-s-eve-dubai
-srcHash: '67445bba585b'
+srcHash: 'afdfe236d071'
 title: 'Katy Perry en la Nochevieja de Dubái: fechas, entradas y recinto (Dubái)'
 description: El concierto de Nochevieja de Katy Perry en Dubái es el jueves 31 de diciembre de 2026 en Atlantis, The Palm, el complejo situado en el extremo exterior de Palm Jumeirah.
 quickAnswer: El concierto de Nochevieja de Katy Perry en Dubái es el jueves 31 de diciembre de 2026 en Atlantis, The Palm, el complejo situado en el extremo exterior de Palm Jumeirah. Lo habitual es llegar a la isla en el monorraíl Palm Monorail o en taxi. En Nochevieja, el tráfico por la avenida principal de la isla avanza muy despacio. Los detalles de las entradas y los paquetes del espectáculo corren a cargo del propio Atlantis, The Palm a través de sus canales.
@@ -26,9 +26,9 @@ El complejo mira a mar abierto, hacia el golfo Arábigo. Por eso la Palmera es, 
 
 ## Cómo llegar a Palm Jumeirah el 31 de diciembre
 
-A la Palmera solo se accede por una carretera, y todos los invitados la utilizan. En Nochevieja, tanto el tronco como el túnel que pasa bajo la media luna se llenan horas antes de la medianoche. La mayoría de los asistentes opta por alguna de estas vías:
+En Nochevieja, salga con tiempo si va por carretera o tome el Palm Monorail hasta la estación Atlantis Aquaventure. La mayoría de los asistentes opta por alguna de estas vías:
 
-- **Palm Monorail:** une la estación Gateway con la estación Atlantis Aquaventure, ya en el complejo. Requiere un billete propio, ya que no está incluido en la tarjeta Nol.
+- **Palm Monorail:** une la estación Gateway con la estación Atlantis Aquaventure, ya en el complejo. Puede pagar el trayecto con la tarjeta nol.
 - **Metro y tranvía:** con la línea Roja se llega a DMCC o a Sobha Realty; allí se hace transbordo al tranvía de Dubái (Dubai Tram) hasta la parada Palm Jumeirah, que enlaza con Gateway.
 - **Taxi o aplicaciones de transporte:** los taxis de la RTA, Careem y Uber llegan hasta la explanada de entrada del complejo. Lo lento es el regreso pasada la medianoche.
 
@@ -49,6 +49,6 @@ Los Emiratos Árabes Unidos tienen sus propias normas, y en una noche señalada 
 - **Pagos:** en casi todo el complejo se aceptan tarjetas y Apple Pay. Es habitual dejar una propina de alrededor del 10 %, aunque muchos restaurantes ya incluyen un cargo por servicio.
 - **Vestimenta:** dentro del complejo lo normal es ir de etiqueta. En el metro, los centros comerciales y los taxis, la gente suele cubrirse hombros y rodillas.
 - **Fotografías:** grabar el escenario es algo corriente. En cambio, filmar de cerca a otros invitados sin su permiso infringe la ley de privacidad de los Emiratos.
-- **Salida:** a medianoche, todo el mundo se dirige a la vez hacia la avenida del tronco. Quienes van al monorraíl suelen caminar directamente hasta allí tras los fuegos, antes de que se forme la cola de taxis en la explanada.
+- **Salida:** el último monorraíl de Atlantis sale normalmente a las 22:00, así que reserve un coche para volver después de los fuegos de medianoche.
 
 Los asistentes suelen llevar encima el pasaporte o el documento de identidad emiratí (Emirates ID), ya que en los locales con licencia se comprueba la edad en la puerta.

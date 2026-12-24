@@ -1,6 +1,6 @@
 ---
 title: 'SEOULCon: Dates, Tickets & Venue (Seoul)'
-description: SEOULCon runs from December 29, 2026 to January 1, 2027 at Dongdaemun Design Plaza (DDP) in Seoul's Dongdaemun district, with New Year's Eve countdown night as its centrepiece.
+description: SEOULCon runs from December 29, 2026 to January 1, 2027 at Dongdaemun Design Plaza (DDP) in Jung-gu, Seoul, with New Year's Eve countdown night as its centrepiece.
 country: South Korea
 region: Seoul
 category: event
@@ -25,7 +25,7 @@ gallery: []
 tags:
   - seoul
   - event
-quickAnswer: SEOULCon runs from December 29, 2026 to January 1, 2027 at Dongdaemun Design Plaza (DDP) in Seoul's Dongdaemun district, with New Year's Eve countdown night as its centrepiece. The venue sits directly above Dongdaemun History & Culture Park Station (Lines 2, 4 and 5). Tickets, programme and timings are handled by the organiser on SEOULCon's official channels.
+quickAnswer: SEOULCon runs from December 29, 2026 to January 1, 2027 at Dongdaemun Design Plaza (DDP) in Jung-gu, Seoul, with New Year's Eve countdown night as its centrepiece. The venue sits directly above Dongdaemun History & Culture Park Station (Lines 2, 4 and 5). Tickets, programme and timings are handled by the organiser on SEOULCon's official channels.
 faq:
   - q: When and where is SEOULCon?
     a: SEOULCon runs from December 29, 2026 to January 1, 2027 at Dongdaemun Design Plaza (DDP) in Jung-gu, Seoul. Countdown night on December 31 is the centrepiece.
@@ -42,6 +42,7 @@ draft: false
 eventVerifiedOn: '2026-12-23'
 eventOffers:
   url: https://seoul-con.com/en/day3/163
+updatedDate: '2026-12-24'
 ---
 
 ## Four days on a silver curve
@@ -95,7 +96,7 @@ Korean crowds queue in tidy lines at station gates and escalators. Pushing forwa
 
 DDP sits inside one of the few districts in Seoul built to stay awake. The fashion malls around it, such as Doota and the wholesale buildings across Cheonggyecheon-ro, keep famously late hours. Wholesale floors trade through the night for retail buyers. Hours over the New Year holiday can differ from the usual pattern, so treat any one store as a maybe.
 
-On the Dongdaemun Station side, the alleys off Heunginjimun hold a cluster of Central Asian and Russian restaurants and shops. Signs there are in Cyrillic as often as Hangul. It is a useful place for a hot meal that isn't fried chicken.
+The alleys of Gwanghui-dong near Exit 5 of Dongdaemun History & Culture Park Station are home to a cluster of Central Asian and Russian restaurants and shops. Signs there are in Cyrillic as often as Hangul. It is a useful place for a hot meal that isn't fried chicken.
 
 ## Around DDP between sessions
 

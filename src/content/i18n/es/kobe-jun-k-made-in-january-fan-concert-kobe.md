@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kobe-jun-k-made-in-january-fan-concert-kobe
-srcHash: '4862d5bfa806'
+srcHash: 'a831496ed40f'
 title: '«Made in January», concierto para fans de JUN. K en Kobe: fechas, entradas y recinto'
 description: El concierto para fans «Made in January» de JUN. K en Kobe consta de dos funciones el 15 de enero de 2027 en el Kobe Bunka Hall (Hyogo Kobe Culture Hall). JYP Entertainment gestiona las entradas y los anuncios.
 quickAnswer: El concierto para fans «Made in January» de JUN. K en Kobe consta de dos funciones el 15 de enero de 2027 en el Kobe Bunka Hall (Hyogo Kobe Culture Hall). De las entradas y los anuncios se encarga JYP Entertainment. Esa fecha coincide con el cumpleaños de JUN. K. La sala se encuentra junto al parque Okurayama, a pocos pasos de la estación de Okurayama del metro municipal de Kobe.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay otras fechas además de la de Kobe?
     a: Sí. Después vienen otras dos funciones en Tokio el 30 de enero de 2027. Kobe es la única fecha en Kansai.
   - q: ¿Dónde suelen alojarse los seguidores?
-    a: Normalmente en Sannomiya o en los alrededores de la estación de Kobe, ambas zonas a un breve trayecto en metro de la sala. Algunos seguidores de Kansai prefieren alojarse en Osaka, a unos 20–30 minutos en tren.
+    a: Normalmente en Sannomiya, a dos paradas de metro de Okurayama, o cerca de la estación JR de Kobe, a unos diez minutos a pie de la sala. Algunos seguidores de Kansai prefieren alojarse en Osaka, a unos 20–30 minutos en tren.
 ---
 
 ## Un cumpleaños sobre un escenario de Kobe
@@ -52,7 +52,7 @@ Los días de concierto, las taquillas de monedas de la estación de Kobe y de Sa
 
 ## Aprovechar la noche en Kobe
 
-Casi todos los seguidores que vienen de fuera se alojan en Sannomiya o en los alrededores de la estación de Kobe. En ambas zonas abundan los hoteles y hay buena conexión en metro con la sala. Osaka-Umeda queda a unos 20–30 minutos en JR o en Hankyu, por lo que muchos seguidores de Kansai van y vuelven en el mismo día.
+Casi todos los seguidores que vienen de fuera se alojan en Sannomiya o en los alrededores de la estación de Kobe. En ambas zonas abundan los hoteles y se llega a la sala en metro desde Sannomiya o en unos diez minutos a pie desde la estación JR de Kobe. Osaka-Umeda queda a unos 20–30 minutos en JR o en Hankyu, por lo que muchos seguidores de Kansai van y vuelven en el mismo día.
 
 Qué hay cerca antes o después de la función:
 

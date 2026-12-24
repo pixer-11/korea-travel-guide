@@ -24,7 +24,7 @@ faq:
   - q: Where are tickets for the Ahmedabad concert sold?
     a: Only through thumpN. Seat categories, prices and entry rules are on the thumpN listing for the show. Tickets bought for January 9 stay valid for January 24.
   - q: How do I get to Narendra Modi Stadium?
-    a: The Ahmedabad Metro's North–South line ends at Motera Stadium station, next to the stadium. Change at Old High Court if you're coming from the East–West line. Autos, Uber, Ola and Rapido also serve Motera, but pickups get congested after the show.
+    a: Take the Ahmedabad Metro's North–South line and get off at Motera Stadium station, next to the stadium. Change at Old High Court if you're coming from the East–West line. Autos, Uber, Ola and Rapido also serve Motera, but pickups get congested after the show.
   - q: Can I drink alcohol at the concert?
     a: No. Gujarat is a dry state, so alcohol is not sold at the stadium. Visitors from other states can get a liquor permit through licensed outlets in some hotels.
   - q: What else is happening in Ahmedabad around January 24?
@@ -39,7 +39,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-23'
+updatedDate: '2026-12-24'
 eventOffers:
   url: https://thumpn.com/event/NDYGDK/arijit-singh-india-tour-ahmedabad
 ---
@@ -74,7 +74,7 @@ The stadium is in Motera, on the northern edge of Ahmedabad near the west bank o
 
 ## Getting to Motera
 
-The metro is how most fans get there. Motera Stadium station is the northern end of the Ahmedabad Metro's North–South line, which runs down the west side of the city through stops such as Sabarmati and Old High Court. Old High Court is where you change for the East–West line towards Thaltej and the eastern suburbs.
+The metro is how most fans get there. Ahmedabad Metro's North–South line runs through Old High Court and Sabarmati to Motera Stadium, with trains continuing towards Gandhinagar. Old High Court is where you change for the East–West line towards Thaltej and the eastern suburbs.
 
 Other ways to get there:
 

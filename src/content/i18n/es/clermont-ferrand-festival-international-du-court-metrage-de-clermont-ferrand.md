@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clermont-ferrand-festival-international-du-court-metrage-de-clermont-ferrand
-srcHash: 'b1e8ef2362be'
+srcHash: '3dcf7c489467'
 title: 'Festival Internacional de Cortometrajes de Clermont-Ferrand: fechas, entradas y sede (Clermont-Ferrand)'
 description: Las fechas de la edición de 2027 del Festival Internacional de Cortometrajes de Clermont-Ferrand son del 29 de enero al 6 de febrero. Las proyecciones tienen lugar en La Coopérative de Mai y en varias salas del centro de la ciudad.
 quickAnswer: Las fechas de la edición de 2027 del Festival Internacional de Cortometrajes de Clermont-Ferrand (Festival International du Court Métrage de Clermont-Ferrand) son del 29 de enero al 6 de febrero. Las proyecciones se reparten entre La Coopérative de Mai y distintas salas del centro de Clermont-Ferrand. Es la 49.ª edición y la organiza la asociación Sauve qui peut le court métrage. En clermont-filmfest.org figuran la programación, las modalidades de entrada y los precios.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se pueden seguir las películas sin hablar francés?
     a: En la programación se indica el idioma de los subtítulos de cada sesión. Quienes no hablan francés suelen organizar sus jornadas a partir de esa indicación, sobre todo en el caso de la competición internacional.
   - q: ¿Cómo se llega a Clermont-Ferrand?
-    a: Desde la estación de París-Bercy hay trenes directos que tardan unas tres horas y media. Entre la estación y la Place de Jaude hay un trayecto corto en tranvía o autobús. El aeropuerto de Clermont-Ferrand Auvergne, situado en Aulnat, opera un número más reducido de vuelos.
+    a: Desde la estación de París-Bercy hay trenes directos que tardan unas tres horas y media. Entre la estación y la Place de Jaude hay un trayecto corto en el autobús de la línea B. El aeropuerto de Clermont-Ferrand Auvergne, situado en Aulnat, opera un número más reducido de vuelos.
 ---
 
 ## Nueve días dedicados al cortometraje
@@ -58,7 +58,7 @@ En las ciudades francesas se acepta el pago con tarjeta casi en todas partes, ta
 
 ## Cómo llegar a Clermont y dónde alojarse en invierno
 
-La mayoría de los visitantes llega en tren. Desde París-Bercy hay servicios directos que tardan unas tres horas y media. La estación de Clermont-Ferrand queda justo al este del centro, a un breve trayecto en tranvía o autobús de Jaude. El aeropuerto de Clermont-Ferrand Auvergne, en Aulnat, ofrece una lista de vuelos más reducida.
+La mayoría de los visitantes llega en tren. Desde París-Bercy hay servicios directos que tardan unas tres horas y media. La estación de Clermont-Ferrand queda justo al este del centro, a un breve trayecto de Jaude en el autobús de la línea B. El aeropuerto de Clermont-Ferrand Auvergne, en Aulnat, ofrece una lista de vuelos más reducida.
 
 A finales de enero, el frío en el Macizo Central es de verdad. El Puy de Dôme, el volcán que se recorta en el horizonte al oeste de la ciudad, suele estar nevado. Los asistentes al festival se alojan normalmente en los alrededores de la Place de Jaude o cerca de la estación, para que el camino de vuelta tras una sesión nocturna sea corto.
 

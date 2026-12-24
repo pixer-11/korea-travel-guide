@@ -35,13 +35,14 @@ faq:
   - q: What distances does the race offer?
     a: There are four adult distances (5K, 15K, 30K and 45K) and a kids' race. PassTiming times the event, and passtiming.org has the details for each distance and the registration information.
   - q: How do I get to Kaş for the race?
-    a: Most visitors fly into Dalaman Airport, about two and a half hours' drive west, or Antalya Airport, about three and a half hours east on the D400 coast road. Intercity buses stop at the Kaş otogar, a downhill walk from the harbour square.
+    a: Most visitors fly into Dalaman Airport, about two and a half hours' drive west, or Antalya Airport, about three and a half hours east on the D400 coast road. Intercity buses arrive at the Kaş terminal in Ağullu, where you can take a minibus into town.
   - q: Where do runners usually stay?
     a: Usually in the old town around Uzun Çarşı, which is a short walk from Cumhuriyet Meydanı, or on the Çukurbağ Peninsula just west of the centre. Some seasonal places close in January, so the choice is smaller than in summer.
   - q: What is there to see in Kaş around race day?
     a: The Antiphellos theatre, the Lycian rock tombs above town, the Lion Tomb on Uzun Çarşı and the Friday market are all close to the centre. Kaputaş beach and the Kekova boat trips from Üçağız are a short drive away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A trail race that finishes by the sea
@@ -64,7 +65,7 @@ Some things hold for any trail out of Kaş. The stones are loose, some paths are
 
 ## Reaching Kaş in winter
 
-Kaş has no airport. Most visitors fly into Dalaman Airport, roughly two and a half hours' drive to the west, or Antalya Airport, about three and a half hours east along the coastal D400. Intercity buses stop at the Kaş otogar at the top of town, and from there it is a downhill walk to the harbour.
+Kaş has no airport. Most visitors fly into Dalaman Airport, roughly two and a half hours' drive to the west, or Antalya Airport, about three and a half hours east along the coastal D400. Intercity buses stop at the Kaş terminal in Ağullu, where you can catch a minibus into town and walk to the harbour.
 
 January is the off-season on this coast. People live in Kaş all year, but some seasonal guesthouses, beach clubs and boat trips close until spring. In winter, visitors usually stay in the old town around Uzun Çarşı or on the Çukurbağ Peninsula west of the centre.
 

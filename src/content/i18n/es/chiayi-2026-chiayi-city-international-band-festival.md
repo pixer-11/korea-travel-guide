@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chiayi-2026-chiayi-city-international-band-festival
-srcHash: 'd538d4ec0c39'
+srcHash: '53f5fec67f5a'
 title: 'Festival Internacional de Bandas de la Ciudad de Chiayi 2026: fechas, entradas y sede (Chiayi)'
 description: Del 18 de diciembre de 2026 al 1 de enero de 2027, las calles de Chiayi (Taiwán) acogen el Festival Internacional de Bandas de 2026, con bandas de música locales y llegadas de fuera que desfilan por toda la ciudad.
-quickAnswer: Las fechas de la edición de 2026 del Festival Internacional de Bandas de la Ciudad de Chiayi, en Taiwán, son del 18 de diciembre de 2026 al 1 de enero de 2027. Durante esos días, bandas de música locales y llegadas de fuera actúan por toda la ciudad. El festival lo organiza el Gobierno de la Ciudad de Chiayi, que publica el programa, las sedes y, en su caso, la información sobre entradas en sus canales oficiales del festival. Como la ciudad se encuentra en las principales líneas de la TRA y del tren de alta velocidad, resulta fácil visitarla en una excursión de un día desde Taipéi o Kaohsiung.
+quickAnswer: Las fechas de la edición de 2026 del Festival Internacional de Bandas de la Ciudad de Chiayi, en Taiwán, son del 18 de diciembre de 2026 al 1 de enero de 2027. Durante esos días, bandas de música locales y llegadas de fuera actúan por toda la ciudad. El festival lo organiza el Gobierno de la Ciudad de Chiayi, que publica el programa, las sedes y, en su caso, la información sobre entradas en sus canales oficiales del festival. Para hacer una excursión de un día desde Taipéi o Kaohsiung, puede llegar directamente al centro en tren de la TRA o tomar un autobús desde la estación de alta velocidad de Chiayi, en Taibao.
 faq:
   - q: ¿Cuándo es el Festival Internacional de Bandas de la Ciudad de Chiayi 2026?
     a: Sus fechas son del 18 de diciembre de 2026 al 1 de enero de 2027, de modo que los últimos días coinciden con las fiestas de Año Nuevo.
@@ -45,7 +45,7 @@ La mayoría de los visitantes viaja en tren, con dos opciones posibles:
 
 Desde Taipéi, los trenes rápidos de alta velocidad tardan alrededor de hora y media en llegar a Chiayi, y desde Kaohsiung el viaje es aún más corto. En el sur de Taiwán, las noches de diciembre son frescas y suelen ser secas, así que quienes asisten a los espectáculos al aire libre acostumbran a llevar una chaqueta ligera.
 
-El principal punto de referencia de la ciudad es la rotonda de la Fuente Central (Central Fountain), en el cruce de la calle Zhongshan con la calle Zhongzheng. De ahí parten casi todos los paseos por el centro.
+El principal punto de referencia de la ciudad es la rotonda de la Fuente Central (Central Fountain), en el cruce de la calle Zhongshan con la calle Wenhua. De ahí parten casi todos los paseos por el centro.
 
 ## Ver los desfiles al estilo de Chiayi
 

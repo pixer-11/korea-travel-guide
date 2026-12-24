@@ -32,20 +32,21 @@ gallery:
 tags:
   - buenos aires
   - event
-quickAnswer: 'María Becerra en Buenos Aires means two Quimera Tour shows at Movistar Arena in Villa Crespo, Buenos Aires: February 6, 2027 (sold out) and an added date on February 7, 2027. The arena sits on Avenida Humboldt, a short walk from subte Line B, and the venue''s own website carries its event calendar.'
+quickAnswer: 'María Becerra en Buenos Aires means two Quimera Tour shows at Movistar Arena in Villa Crespo, Buenos Aires: February 6, 2027 (sold out) and an added date on February 7, 2027. The arena sits on Humboldt Street, a short walk from subte Line B, and the venue''s own website carries its event calendar.'
 faq:
   - q: What are the dates and venue for María Becerra in Buenos Aires?
-    a: The dates are February 6 and 7, 2027, both at Movistar Arena on Avenida Humboldt in Villa Crespo, Buenos Aires. The February 6 show is a sold-out date; February 7 is an added second night on the Quimera Tour.
+    a: The dates are February 6 and 7, 2027, both at Movistar Arena on Humboldt Street in Villa Crespo, Buenos Aires. The February 6 show is a sold-out date; February 7 is an added second night on the Quimera Tour.
   - q: Where are tickets sold?
     a: Movistar Arena's own website lists its event calendar with ticket links, seating sections and prices for each show. Floor (campo) tickets and seated tickets are sold separately.
   - q: How do I get to Movistar Arena by public transport?
-    a: Take subte Line B to Dorrego or Malabia station on Avenida Corrientes, then walk a few blocks to the arena. Many colectivo lines also run along Corrientes. Both the subte and buses use a rechargeable SUBE card.
+    a: Take subte Line B to Dorrego station on Avenida Corrientes, then walk a few blocks to the arena. Many colectivo lines also run along Corrientes. Both the subte and buses use a rechargeable SUBE card.
   - q: What is the weather like in Buenos Aires in February?
     a: 'It is midsummer: warm, humid evenings and the chance of sudden thunderstorms. Movistar Arena is a covered venue, but queues outside are exposed to the weather.'
   - q: What is near the arena for food before or after the show?
     a: Villa Crespo has traditional bodegones and the outlet streets around Aguirre and Gurruchaga. Palermo Soho, just across Avenida Córdoba, has dense blocks of bars and restaurants that stay busy late into the night.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Two nights on Humboldt Street
 
@@ -65,7 +66,7 @@ That background changes how a hometown show feels. Many people in the room have 
 
 ## Inside Movistar Arena
 
-Movistar Arena is a covered, purpose-built concert venue. It sits on Avenida Humboldt in Villa Crespo, beside the stadium of Club Atlético Atlanta, the neighbourhood's football club.
+Movistar Arena is a covered, purpose-built concert venue. It sits on Humboldt Street in Villa Crespo, beside the stadium of Club Atlético Atlanta, the neighbourhood's football club.
 
 The building is designed for shows rather than sport:
 
@@ -78,7 +79,7 @@ Tickets for *campo* and for seated sections are sold separately. Fans who want t
 
 ## Getting to Villa Crespo
 
-Subte Line B is the easiest way in. It runs under Avenida Corrientes, and both **Dorrego** and **Malabia** stations are a walk of a few blocks to the arena. From the Microcentro the ride is direct, with no change of line.
+Subte Line B is the easiest way in. It runs under Avenida Corrientes, and the walk to the arena is shorter from **Dorrego** than from **Malabia**. From the Microcentro the ride is direct, with no change of line.
 
 Other options:
 

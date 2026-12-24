@@ -26,12 +26,12 @@ gallery: []
 tags:
   - paris
   - event
-quickAnswer: Hyper Weekend Festival in Paris is Radio France's contemporary music weekend, and the dates for the sixth edition are January 22-24, 2027, at the Maison de la Radio et de la Musique in the 16th arrondissement. Concerts are spread across the building's halls and studios, and Radio France's own site carries the programme and ticket links. The nearest stations are RER C Avenue du Président Kennedy, and Passy on Metro Line 6.
+quickAnswer: Hyper Weekend Festival in Paris is Radio France's contemporary music weekend, and the dates for the sixth edition are January 22-24, 2027, at the Maison de la Radio et de la Musique in the 16th arrondissement. Concerts are spread across the building's halls and studios, and Radio France's own site carries the programme and ticket links. The closest stop is Avenue du Président Kennedy on RER C, and Ranelagh on Metro Line 9 is also nearby.
 faq:
   - q: When and where is the Hyper Weekend Festival in 2027?
     a: The dates for the sixth edition are January 22-24, 2027. The venue for all three days is Radio France's Maison de la Radio et de la Musique, 116 avenue du Président Kennedy, in Paris's 16th arrondissement.
   - q: How do I get to the Maison de la Radio et de la Musique?
-    a: The closest stop is Avenue du Président Kennedy on RER C. Passy on Metro Line 6 is a short walk downhill, and Ranelagh on Line 9 is also close. From the Left Bank, Bir-Hakeim on Line 6 is across the Pont de Bir-Hakeim.
+    a: The closest stop is Avenue du Président Kennedy on RER C. Ranelagh on Line 9 is nearby, while Passy on Line 6 is a longer walk. From the Left Bank, Bir-Hakeim on Line 6 is across the Pont de Bir-Hakeim.
   - q: Where are the programme and tickets?
     a: Radio France organises the festival, and its website carries the programme and ticket links for each concert. The box office inside the Maison de la Radio et de la Musique handles Radio France concerts. Prices appear on each concert's ticketing page.
   - q: How much of the weekend should I plan to attend?
@@ -40,6 +40,7 @@ faq:
     a: Rue de Passy has cafés and brasseries. The Maison de Balzac is on rue Raynouard and the Musée Marmottan Monet is near Ranelagh. The Île aux Cygnes walkway is by the river, and the Trocadéro is about twenty minutes' walk along the Seine.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three days in a round building
@@ -67,11 +68,11 @@ Prices are listed for each concert on the ticketing pages. Pricing for Radio Fra
 The building sits on the riverbank, so the Seine is the easiest landmark. Your main options:
 
 - **RER C, Avenue du Président Kennedy**: the closest stop, a short walk along the river.
-- **Metro Line 6, Passy**: up the hill behind the building, a few minutes' walk downhill.
+- **Metro Line 6, Passy**: allow more time on foot than from Avenue du Président Kennedy on RER C.
 - **Metro Line 9, Ranelagh**: a quieter residential walk through the 16th.
 - **Metro Line 6, Bir-Hakeim**: across the river, with a walk over the Pont de Bir-Hakeim. Most people ride the elevated line here for the view.
 
-Coming from the Left Bank, the Pont de Grenelle also leads almost straight to the building. Paris in late January is usually cold and often damp. The walk from Passy is short, but it is exposed to the wind off the river.
+Coming from the Left Bank, the Pont de Grenelle also leads almost straight to the building. Paris in late January is usually cold and often damp. On the walk from Passy, you’ll feel the wind off the river.
 
 ## Moving between rooms in the round house
 

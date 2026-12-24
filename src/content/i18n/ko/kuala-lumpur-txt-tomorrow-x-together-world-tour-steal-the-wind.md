@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: kuala-lumpur-txt-tomorrow-x-together-world-tour-steal-the-wind
-srcHash: 'a4556ae458df'
+srcHash: '32d9ba098b0d'
 title: '투모로우바이투게더(TXT) 월드투어 ''Steal the Wind'' 쿠알라룸푸르 공연: 일정·티켓·공연장 안내'
 description: 투모로우바이투게더(TXT) 월드투어 'Steal the Wind'의 쿠알라룸푸르 공연 일정은 2027년 3월 13일 토요일입니다. 2027년 공연의 일정과 공연장, 티켓 정보는 투어 주최사의 공식 안내에 나와 있습니다.
 quickAnswer: 투모로우바이투게더(TXT) 월드투어 'Steal the Wind'의 쿠알라룸푸르 공연 일정은 2027년 3월 13일 토요일입니다. 2027년 공연의 일정과 공연장, 티켓 정보는 투어 주최사의 공식 안내에 나와 있습니다. 이번 쿠알라룸푸르 공연은 다섯 번째 월드투어의 일정 가운데 하나이며, 같은 투어에는 가오슝과 자카르타도 포함되어 있습니다.
@@ -40,7 +40,7 @@ faq:
 
 쿠알라룸푸르에서 스타디움이나 아레나 규모로 치러진 K팝 콘서트는 대부분 도심 남쪽의 부킷잘릴 국립 스포츠 콤플렉스(Bukit Jalil National Sports Complex)를 무대로 삼아 왔습니다. 이 단지 안에는 국립 경기장과 대형 실내 아레나가 함께 있습니다. 바로 옆에는 스리 프탈링선(Sri Petaling Line)의 부킷잘릴(Bukit Jalil) 경전철(LRT)역이 있습니다.
 
-이번 공연의 공연장은 주최사 공식 안내에 명시되어 있으며, 이 글에서는 장소를 미리 단정하지 않습니다. 만약 부킷잘릴이 공연장이라면 KL 센트럴(KL Sentral)이나 부킷빈탕(Bukit Bintang) 일대에서 LRT로 30분 남짓 걸립니다. 길 건너편의 대형 쇼핑몰 파빌리온 부킷잘릴(Pavilion Bukit Jalil)은 팬들이 입장 전에 식사를 하거나 비를 피하는 곳으로 자주 쓰입니다.
+이번 공연의 공연장은 주최사 공식 안내에 명시되어 있으며, 이 글에서는 장소를 미리 단정하지 않습니다. 만약 부킷잘릴이 공연장이라면 KL 센트럴(KL Sentral)이나 부킷빈탕(Bukit Bintang) 일대에서 LRT로 30분 남짓 걸립니다. 입장 전에 식사를 하거나 비를 피하려면 아완 베사르(Awan Besar) LRT역에서 셔틀버스를 타고 파빌리온 부킷잘릴(Pavilion Bukit Jalil)로 가세요.
 
 ## 오후의 폭우와 하리 라야 연휴
 

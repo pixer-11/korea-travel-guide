@@ -52,34 +52,18 @@ quickAnswer: >-
   and get there on the free resort shuttles or the Taipa Line light rail.
 faq:
   - q: How do I get to the Cotai Strip from the Macau ferry terminals?
-    a: >-
-      Take one of the free resort shuttle buses from the Outer Harbour Ferry
-      Terminal, Taipa Ferry Terminal or Border Gate. You can also ride the Taipa
-      Line light rail to Cotai East or Cotai West station, or take a taxi.
+    a: Take one of the free resort shuttle buses from the Outer Harbour Ferry Terminal, Taipa Ferry Terminal or Border Gate. You can also ride the Taipa Line light rail to Cotai East or Cotai West station, or take a taxi.
   - q: What is the best time to visit the Cotai Strip?
-    a: >-
-      Go in the evening, when the resort façades along Estrada do Istmo are lit
-      up. The strip is open 24 hours, so you can arrive late afternoon, eat
-      indoors and stay well into the night. Weekdays are usually less crowded
-      than weekends and public holidays.
+    a: Go in the evening, when the resort façades along Estrada do Istmo are lit up. The strip is open 24 hours, so you can arrive late afternoon, eat indoors and stay well into the night. Weekdays are usually less crowded than weekends and public holidays.
   - q: How long should I spend on the Cotai Strip?
-    a: >-
-      Plan three to five hours for a first visit covering three or four resorts.
-      Make it a full day if you add Taipa Village nearby or book a show.
+    a: Plan three to five hours for a first visit covering three or four resorts. Make it a full day if you add Taipa Village nearby or book a show.
   - q: Do I need to gamble or be 21 to visit?
-    a: >-
-      No. The malls, restaurants, lobbies and outdoor areas are open to
-      everyone. Only the gaming floors require you to be 21, so bring your
-      passport in case you're asked for ID.
+    a: No. The malls, restaurants, lobbies and outdoor areas are open to everyone. Only the gaming floors require you to be 21, so bring your passport in case you're asked for ID.
   - q: What is near the Cotai Strip?
-    a: >-
-      Taipa Village, with its lanes around Rua do Cunha and the Taipa
-      Houses-Museum, is just to the north. Coloane village and Hac Sa beach are
-      a short taxi ride south, and the Lotus Bridge crossing to Hengqin is at
-      the strip's western edge.
+    a: Taipa Village, with its lanes around Rua do Cunha and the Taipa Houses-Museum, is just to the north. Coloane village and Hac Sa beach are a short taxi ride south, and the LRT takes you from Lotus station to Hengqin station at the port.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-07'
+updatedDate: '2026-12-24'
 ---
 
 Stand on the footbridge over Estrada do Istmo after sunset and turn slowly. On one side, a half-scale Eiffel Tower is lit gold. Behind you, a replica of Big Ben glows above The Londoner. Across the road, the steel lattice of Morpheus has a hole cut through its middle. None of this land existed a generation ago, and the buildings seem to know it.
@@ -96,11 +80,11 @@ Most visitors never pay to reach Cotai. The big resorts run free shuttle buses f
 
 Other options:
 
-- **Macau Light Rapid Transit, Taipa Line:** Cotai East and Cotai West stations sit closest to the resorts, with Lotus station near the Lotus Bridge crossing to Hengqin.
+- **Macau Light Rapid Transit, Taipa Line:** Cotai East and Cotai West serve the resorts, and at Lotus you can change to the Hengqin Line for Hengqin station at the port.
 - **Taxi:** easy to find at every resort's taxi rank, harder to hail on the road itself.
 - **From Macau airport:** a short taxi ride, or the Taipa Line from Airport station.
 
-## The resorts, north to south
+## Resorts along the Strip and nearby
 
 You can't see everything in one night, so pick three or four.
 
@@ -108,8 +92,8 @@ You can't see everything in one night, so pick three or four.
 - **The Parisian Macao:** the Eiffel Tower replica out front has an observation deck high up, and the views down Estrada do Istmo are the best overview you'll get.
 - **The Londoner Macao:** formerly Sands Cotai Central, rebuilt with a Houses of Parliament façade and red-phone-box styling inside.
 - **City of Dreams:** home to Morpheus, the Zaha Hadid hotel opened in 2018, with its exposed exoskeleton and three voids through the tower.
-- **Galaxy Macau and Studio City:** a little west, worth it if you want the full sweep of the skyline.
-- **Wynn Palace:** at the northern end near the Lotus area, known for its performance lake fountain and the SkyCab gondola that glides over it.
+- **Galaxy Macau and Studio City:** Galaxy is west of The Venetian and Studio City is at the southern end of the Strip.
+- **Wynn Palace:** near Cotai East station, known for its performance lake fountain and the SkyCab gondola that glides over it.
 
 ## After dark on Estrada do Istmo
 

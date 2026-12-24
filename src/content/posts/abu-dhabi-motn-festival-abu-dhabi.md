@@ -75,7 +75,7 @@ MOTN also has shorter runs in Al Ain and Al Dhafra, held from November 28 to Dec
 
 ## Getting there without a metro
 
-There is no metro in Abu Dhabi, so most festival-goers come by taxi or ride-hail. Inside the city, the official cream-and-gold taxis, Uber and Careem all operate, and a ride from most central districts is short. City buses also run along the Corniche Road corridor.
+There is no metro in Abu Dhabi, so most festival-goers come by taxi or ride-hail. Inside the city, the official silver taxis with yellow roof signs, Uber and Careem all operate, and a ride from most central districts is short. City buses also run along the Corniche Road corridor.
 
 Coming from Dubai, the drive along the E11 takes about 90 minutes without heavy traffic. Zayed International Airport is about 30 to 40 minutes from the Corniche by car. The festival has free parking in the Nation Towers car park opposite the Corniche, but you can't reserve a space. On busy nights it fills up, so a lot of visitors don't drive the last stretch. They take a taxi instead, or park further inland and walk in.
 

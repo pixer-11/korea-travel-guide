@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-cornwall-park
-srcHash: 'e0ffcf31a315'
+srcHash: '429d6bde711e'
 title: 'Cornwall Park: guía de viaje de Auckland (4.8★)'
 description: 'En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. 4.8★ (11,491 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Epsom, en Auckland, Cornwall Park combina amplias praderas con una granja en activo que rodea el cono volcánico de Maungakiekie / One Tree Hill. Corredores, ciclistas y aficionados al pícnic encuentran allí un café con heladería artesanal. Entre semana, las horas más tranquilas van de 7am a 9am y de 6pm a 8pm. Los fines de semana, la calma se limita a la franja de 7am a 8am y a la de 6pm a 8pm. Conviene evitar los sábados y domingos entre las 8am y las 5pm, cuando hay más gente.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Cornwall Park?
     a: Entre semana, las horas más tranquilas van de 7am a 9am y de 6pm a 8pm. Los fines de semana, la calma se concentra de 7am a 8am y de 6pm a 8pm. Conviene evitar los sábados y domingos entre las 8am y las 5pm, que es cuando hay más gente.
   - q: ¿Cómo se llega a Cornwall Park en transporte público?
-    a: Tome el tren de la Southern Line hasta la estación de Greenlane (Greenlane Station) y camine unos 15–20 minutos hacia el oeste por Green Lane hasta el parque. Los autobuses de Manukau Road paran cerca del lado oeste.
+    a: Tome la South City Line hasta la estación de Greenlane (Greenlane Station) y camine unos 15 minutos por Green Lane West hasta el parque. Los autobuses de Manukau Road paran cerca del lado oeste.
   - q: ¿Cuánto tiempo hay que dedicar a Cornwall Park?
     a: Calcule entre dos y tres horas para subir a Maungakiekie / One Tree Hill, ver Acacia Cottage y Huia Lodge y hacer una parada en el café. Si solo quiere caminar o correr por los caminos, necesitará mucho menos.
   - q: ¿Sigue habiendo un árbol en One Tree Hill?
@@ -64,6 +64,6 @@ Actualmente el parque abre todos los días de 7am a 8pm. Como el horario cambia 
 
 El parque se encuentra en Green Lane West, en Epsom, a unos 5km al sur del centro de la ciudad. Lo más cómodo es llegar en coche por Green Lane West o Manukau Road; hay plazas de aparcamiento a lo largo de los caminos interiores.
 
-En tren, tome la Southern Line hasta la estación de Greenlane (Greenlane Station). Desde allí, un paseo de unos 15–20 minutos hacia el oeste por Green Lane lleva hasta las puertas del parque. Los autobuses de Manukau Road paran cerca de la entrada oeste.
+En tren, tome la South City Line hasta la estación de Greenlane (Greenlane Station). Desde allí, un paseo de unos 15 minutos por Green Lane West lleva hasta las puertas del parque. Los autobuses de Manukau Road paran cerca de la entrada oeste.
 
 En el contiguo One Tree Hill Domain se encuentra el observatorio Stardome (Stardome Observatory), de modo que la visita al parque puede completarse con una sesión nocturna. Justo al otro lado de Green Lane está el hipódromo de Ellerslie (Ellerslie Racecourse).

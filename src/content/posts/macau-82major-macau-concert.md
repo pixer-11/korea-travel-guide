@@ -45,6 +45,7 @@ faq:
     a: Taipa Village, a short taxi ride away, has Macanese bakeries and egg tart shops. Studio City's Golden Reel Ferris wheel is inside the resort, and the Ruins of St. Paul's are on the Macau peninsula.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## One night of 82CLUB in Cotai
@@ -68,7 +69,7 @@ You can't miss the resort from the road. Its two towers are joined by the Golden
 
 Most international fans arrive through Hong Kong. Fast ferries cross the Pearl River estuary to the Taipa Ferry Terminal and the Outer Harbour Ferry Terminal. Buses also cross the Hong Kong–Zhuhai–Macao Bridge to the Macau port. From each of these, the big Cotai resorts run free shuttle buses, and Studio City has its own branded coaches.
 
-Studio City sits at the southern end of the Strip, close to the Lotus Bridge crossing into Hengqin. That makes it an easy trip for fans coming from Zhuhai and Guangdong. Taxis from the ferry terminals are short rides, though queues often build when ferries arrive. Many fans just walk over to the shuttle bays instead.
+From Hengqin Port, take the Hengqin Line from Hengqin station to Lotus and walk to Studio City at the southern end of the Strip. That makes it an easy trip for fans coming from Zhuhai and Guangdong. Taxis from the ferry terminals are short rides, though queues often build when ferries arrive. Many fans just walk over to the shuttle bays instead.
 
 ## Where the crowd stays and eats
 

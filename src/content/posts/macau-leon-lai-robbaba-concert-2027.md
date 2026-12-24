@@ -51,6 +51,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-09'
+updatedDate: '2026-12-24'
 ---
 
 ## A pirate ship for a Heavenly King
@@ -74,7 +75,7 @@ Cotai is reclaimed land between Taipa and Coloane. The hotels there are big enou
 How most visitors get there:
 
 - **From Hong Kong:** ferry to the Macau Outer Harbour or Taipa ferry terminals, or a cross-border bus over the Hong Kong–Zhuhai–Macau Bridge.
-- **From mainland China:** on foot through the Border Gate (Gongbei) crossing, or through the Lotus checkpoint, which leads straight into Cotai.
+- **From mainland China:** cross on foot at the Border Gate (Gongbei) or use Hengqin Port for Cotai.
 - **Inside Macau:** the free shuttle buses that the big resorts run from the ports and border crossings, plus the Light Rail Taipa line along the Cotai Strip.
 
 Taxis are the weak link after a show. When two arena crowds and a busy casino weekend come out together, the rank fills fast. Many attendees choose a room within walking distance and skip the problem.

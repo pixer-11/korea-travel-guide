@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: garmisch-partenkirchen-four-hills-tournament-vierschanzentournee-oberstdorf-garm
-srcHash: '04fc7da25dcd'
+srcHash: '205b301f7b0b'
 title: 'Torneo de los Cuatro Trampolines (Vierschanzentournee), etapas de Oberstdorf y Garmisch-Partenkirchen: fechas, entradas y sede (Garmisch-Partenkirchen)'
 description: Las fechas de la edición 2026–27 del Torneo de los Cuatro Trampolines (Vierschanzentournee) en sus etapas alemanas son el 28 y 29 de diciembre de 2026 en el Schattenbergschanze de Oberstdorf, y el 31 de diciembre de 2026 y el 1 de enero de 2027 en el Große Olympiaschanze de Garmisch-Partenkirchen.
 quickAnswer: Las fechas de la edición 2026–27 del Torneo de los Cuatro Trampolines (Vierschanzentournee) en sus etapas de Oberstdorf y Garmisch-Partenkirchen son el 28 y 29 de diciembre de 2026 en el Schattenbergschanze de Oberstdorf, y el 31 de diciembre de 2026 y el 1 de enero de 2027 en el Große Olympiaschanze de Garmisch-Partenkirchen. Se trata de la 75.ª edición. La Federación Internacional de Esquí (FIS), organizadora de la prueba, publica el calendario y los enlaces de venta de entradas en fis-ski.com.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cómo funciona el formato de la competición?
     a: Tras la clasificación, 50 saltadores se enfrentan en 25 duelos directos. Los 25 vencedores y los cinco mejores perdedores pasan a una ronda final de 30. El ganador absoluto, que recibe el Águila de Oro, es el saltador que suma más puntos en los cuatro trampolines.
   - q: ¿Qué más puede hacerse en Garmisch-Partenkirchen durante el torneo?
-    a: Junto al estadio de saltos arranca el sendero de la garganta del Partnach. En Partenkirchen se encuentran las casas pintadas de la Ludwigstraße. A la Zugspitze, la cumbre más alta de Alemania, se sube en el teleférico del Eibsee o en el tren de cremallera.
+    a: Junto al estadio de saltos arranca el sendero de la garganta del Partnach. En Partenkirchen se encuentran las casas pintadas de la Ludwigstraße. Para subir a la Zugspitze, la cumbre más alta de Alemania, tome el teleférico del Eibsee o el tren de cremallera con transbordo al teleférico Gletscherbahn.
 ---
 
 ## Un trampolín que desemboca en un estadio
 
-En el Große Olympiaschanze, el salto termina dentro de un auténtico recinto deportivo. El trampolín desciende por las laderas del Gudiberg, en el extremo sur de Garmisch, y su pista de frenado se allana hasta fundirse con la herradura de gradas que albergó el estadio de esquí de los Juegos Olímpicos de Invierno de 1936. Al fondo se alza la cordillera de Wetterstein, que culmina en la Zugspitze, la cima más alta de Alemania.
+En el Große Olympiaschanze, el salto termina dentro de un auténtico recinto deportivo. El trampolín desciende por las laderas del Gudiberg, justo al sur de Partenkirchen, y su pista de frenado se allana hasta fundirse con la herradura de gradas que albergó el estadio de esquí de los Juegos Olímpicos de Invierno de 1936. Al fondo se alza la cordillera de Wetterstein, que culmina en la Zugspitze, la cima más alta de Alemania.
 
 Con un tamaño HS 142, permite que los mejores saltadores aterricen mucho más allá de los 130 metros. Desde las gradas, cada esquiador aparece como una silueta oscura que se despega de la mesa de batida. Su figura crece en el aire hasta que toma tierra casi a la altura del público. El día de Año Nuevo ondean en las tribunas banderas de Polonia, Noruega, Eslovenia, Austria y Alemania.
 
@@ -43,8 +43,8 @@ Cada trampolín tiene su propio ganador, pero el título del torneo es para quie
 
 Ambas localidades cuentan con conexión ferroviaria, y el tren es el medio que elige la mayoría de los visitantes.
 
-- **Garmisch-Partenkirchen:** los trenes regionales desde la estación central de Múnich (München Hauptbahnhof) tardan alrededor de una hora y media. El estadio de saltos queda unos 25 minutos a pie hacia el sur desde la estación de Garmisch-Partenkirchen. Los días de competición suele haber autobuses lanzadera.
-- **Oberstdorf:** la localidad se encuentra al final de un ramal, al que normalmente se llega haciendo transbordo en Immenstadt. El Schattenbergschanze se levanta en el extremo sur del pueblo y puede alcanzarse a pie desde la estación.
+- **Garmisch-Partenkirchen:** los trenes regionales desde la estación central de Múnich (München Hauptbahnhof) tardan alrededor de una hora y media. El estadio de saltos queda a unos 25 minutos a pie desde la estación de Garmisch-Partenkirchen. Los días de competición suele haber autobuses lanzadera.
+- **Oberstdorf:** la localidad se encuentra al final de un ramal, con trenes regionales directos desde Múnich y Ulm que pasan por Immenstadt. El Schattenbergschanze se levanta en el extremo este del pueblo, en Am Faltenbach 27, y puede alcanzarse a pie desde la estación.
 
 Las carreteras de acceso a ambos valles son estrechas y el aparcamiento escasea los días de competición. Muchos visitantes se alojan en Múnich o en pueblos situados a lo largo de la línea, como Farchant, Oberau o Mittenwald, y llegan en tren.
 
@@ -63,4 +63,4 @@ En Nochevieja, Garmisch-Partenkirchen se llena de aficionados y turistas, y a me
 
 La localidad nació en 1935 de la fusión de dos villas con mercado, en vísperas de los Juegos Olímpicos, y la diferencia entre ambas mitades todavía se percibe. En Partenkirchen, la Ludwigstraße está flanqueada por casas cuyas fachadas lucen Lüftlmalerei, las escenas pintadas propias de la Alta Baviera. Al otro lado del arroyo Partnach, Garmisch concentra el centro peatonal y la mayor parte de los comercios.
 
-Cerca del estadio de saltos comienza el sendero que conduce a la garganta del Partnach (Partnachklamm). En invierno, de las paredes rocosas que bordean la pasarela cuelgan carámbanos. Para alcanzar la cumbre, tanto el teleférico del Eibsee como el tren de cremallera de la Zugspitze suben hasta el techo de Alemania. Si el día de Año Nuevo amanece despejado, esa es la misma cresta que se contempla detrás de los saltadores.
+Cerca del estadio de saltos comienza el sendero que conduce a la garganta del Partnach (Partnachklamm). En invierno, de las paredes rocosas que bordean la pasarela cuelgan carámbanos. Para alcanzar la cumbre, tome el teleférico del Eibsee directamente o suba en el tren de cremallera de la Zugspitze hasta la meseta y allí cambie al teleférico Gletscherbahn. Si el día de Año Nuevo amanece despejado, esa es la misma cresta que se contempla detrás de los saltadores.

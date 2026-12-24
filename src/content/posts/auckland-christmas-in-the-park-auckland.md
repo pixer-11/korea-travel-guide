@@ -27,7 +27,7 @@ faq:
   - q: Do I need a ticket?
     a: No. The main concert is free and the general lawn needs no ticket. The organiser's official site carries any information on entry arrangements or paid extras.
   - q: What is the best way to get there?
-    a: The train. Grafton Station (Western Line) and Parnell Station are both a short walk from the Domain. Parking nearby is very limited, and many people walk up from Britomart, Parnell or Newmarket instead.
+    a: The train. Grafton and Parnell stations are both on the South City Line, about a 15-minute walk from the Domain. Parking nearby is very limited, and many people walk up from Britomart, Parnell or Newmarket instead.
   - q: How long do people usually stay?
     a: Most make an afternoon and evening of it. They arrive in the afternoon to claim a spot on the slope, picnic, and stay through to the finale, which has ended in fireworks at past editions.
   - q: What's nearby to see before the concert?
@@ -43,6 +43,7 @@ heroImage:
     x: 50
     'y': 45
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 ## A city picnic on a volcano
 
@@ -70,7 +71,7 @@ Mid-December evenings in Auckland stay light well into the night. So most of the
 
 ## Reaching the Domain by train and on foot
 
-Two train stations sit close by, and most regulars treat driving as a last resort. Grafton Station, on the Western Line, is just south of the Domain. Parnell Station is on the eastern side, below the museum. Both are a short uphill walk from the lawn.
+Two train stations sit close by, and most regulars treat driving as a last resort. South City Line trains stop at both Grafton and Parnell, with Grafton also served by the Onehunga West Line. Allow about 15 minutes to walk from either station to the Domain.
 
 Britomart, the main downtown transport hub, is a 25–30 minute walk away. You go up through the city fringe or along Parnell Rise. Streets around the park are narrow and residential, so parking is scarce on a night like this. A lot of people walk in from the central city, Newmarket or Parnell and make it part of the outing.
 

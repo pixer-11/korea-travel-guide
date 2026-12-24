@@ -49,6 +49,7 @@ draft: false
 eventOrganizer:
   name: OCESA
   url: https://www.ocesa.com.mx/
+updatedDate: '2026-12-24'
 ---
 
 ## Four cellos at 2,240 metres
@@ -59,7 +60,7 @@ Three decades on, the band is a full metal act with drums, original songs and gu
 
 ## The date and the hall
 
-The Mexico City date is Saturday, January 16, 2027, and the venue is Auditorio Nacional. The building stands at Paseo de la Reforma 50, in the Miguel Hidalgo borough. It faces the first section of Bosque de Chapultepec, with the Polanco district rising behind it.
+The Mexico City date is Saturday, January 16, 2027, and the venue is Auditorio Nacional. The building stands at Paseo de la Reforma 50, in the Miguel Hidalgo borough. It stands beside Campo Marte, on the edge of Bosque de Chapultepec.
 
 Auditorio Nacional is the city's main indoor hall for big concerts. It holds roughly 10,000 people over a steep floor and tiered upper levels. The rake is the point: even the high seats look down onto the stage rather than across a sea of heads. That suits a band whose drama is in watching four bowing arms move together.
 

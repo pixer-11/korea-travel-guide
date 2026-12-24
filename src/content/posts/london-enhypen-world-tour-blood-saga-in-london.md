@@ -36,7 +36,7 @@ gallery:
 tags:
   - london
   - event
-quickAnswer: ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON takes place at The O2 on the Greenwich Peninsula on 8 and 9 March 2027, two nights that close the tour's UK run. The venue sits directly above North Greenwich station on the Jubilee line. Tickets, door times and bag rules for each night appear on The O2's event listings.
+quickAnswer: ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON takes place at The O2 on the Greenwich Peninsula on 8 and 9 March 2027, two nights that close the tour's UK run. The venue is a three-minute walk from North Greenwich station on the Jubilee line. Tickets, door times and bag rules for each night appear on The O2's event listings.
 faq:
   - q: When and where is ENHYPEN's 'Blood Saga' tour in London?
     a: It takes place at The O2 on the Greenwich Peninsula on Monday 8 and Tuesday 9 March 2027. These are the tour's confirmed UK finale shows.
@@ -51,6 +51,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights under the white tent
@@ -67,7 +68,7 @@ A tour called 'Blood Saga' leans straight into that lore. Expect the fandom, kno
 
 ## Getting to North Greenwich
 
-The Jubilee line is the standard route. North Greenwich station opens almost straight onto the plaza in front of the dome, so you walk a few minutes from the ticket gates to the arena entrances. It is one stop from Canary Wharf and about fifteen minutes from London Bridge.
+The Jubilee line is the standard route. North Greenwich station opens almost straight onto the plaza in front of the dome, so you walk a few minutes from the ticket gates to the arena entrances. It is one stop from Canary Wharf and about nine minutes from London Bridge.
 
 Other ways in:
 
@@ -113,4 +114,4 @@ Back at the dome, Up at The O2 runs guided climbs over the roof fabric on a walk
 
 The O2's main room is a steep, enclosed bowl wrapped around a central floor. Even the upper tier feels closer to the stage than in many arenas of similar size. Seating plans for each configuration appear with the ticket listings.
 
-Coming in from the Tube, the circuit of restaurants and shops sits under the tent's inner canopy. The arena entrances are at the far end. The walk is longer than it looks from outside, so most fans leave plenty of slack between dinner and their entry time.
+Coming in from the Tube, the circuit of restaurants and shops sits under the tent's inner canopy. Follow the signs to your arena entrance. The walk is longer than it looks from outside, so most fans leave plenty of slack between dinner and their entry time.

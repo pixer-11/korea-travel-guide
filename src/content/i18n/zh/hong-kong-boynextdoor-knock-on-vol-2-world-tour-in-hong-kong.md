@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong
-srcHash: 'd685ac6e6d5b'
+srcHash: '5b9b1d88dfdd'
 title: BOYNEXTDOOR“KNOCK ON Vol.2”世界巡回演唱会香港站：日期、门票与场馆（香港）
 description: BOYNEXTDOOR“KNOCK ON Vol.2”世界巡回演唱会香港站的日程为2027年1月16日至17日，场地是香港国际机场旁亚洲国际博览馆（AsiaWorld-Expo）的AsiaWorld-Arena（1号展馆）。
 quickAnswer: BOYNEXTDOOR“KNOCK ON Vol.2”世界巡回演唱会香港站的日程为2027年1月16日至17日，场地是香港国际机场旁亚洲国际博览馆（AsiaWorld-Expo）的AsiaWorld-Arena（1号展馆）。门票及活动时间表均发布在asiaworld-expo.com上。前往场馆最方便的是港铁机场快线，终点博览馆站（AsiaWorld-Expo Station）就紧挨着展馆。
@@ -13,7 +13,7 @@ faq:
   - q: 乘公共交通怎么去亚洲国际博览馆？
     a: 在香港站、九龙站或青衣站搭乘港铁机场快线，坐到终点博览馆站即可，车站就在展馆旁边。也可以乘港铁东涌线到东涌，再换乘巴士或出租车。
   - q: 歌迷一般住在哪里？
-    a: 香港天际万豪酒店（Hong Kong SkyCity Marriott）就在亚洲国际博览馆隔壁，富豪机场酒店（Regal Airport Hotel）与航站楼相连。东涌的东荟城（Citygate）一带酒店更多，距昂坪360只有一站港铁。
+    a: 香港天际万豪酒店（Hong Kong SkyCity Marriott）就在亚洲国际博览馆隔壁，富豪机场酒店（Regal Airport Hotel）与航站楼相连。东涌的东荟城（Citygate）一带酒店更多，步行不远就能到昂坪360缆车站。
   - q: 附近还有什么可玩？
     a: 昂坪360和天坛大佛、大澳渔村，以及东涌的东荟城名店仓（Citygate Outlets）。
 ---

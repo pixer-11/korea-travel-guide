@@ -40,6 +40,7 @@ faq:
     a: Kowloon City's restaurant streets and Kowloon Walled City Park are close by. Kai Tak Runway Park and the Cruise Terminal sit at the end of the old runway, with views across Victoria Harbour.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Seven days of snooker at Kai Tak
@@ -55,7 +56,7 @@ World Snooker Tour publishes the session times, the draw and ticket links on wor
 The sports park sits between Kowloon City and To Kwa Wan, and the MTR is the simplest way in:
 
 - **Kai Tak Station** (Tuen Ma Line) is the closest stop to the sports park.
-- **Sung Wong Toi Station** (Tuen Ma Line) is the other option, on the park's southern side.
+- **Sung Wong Toi Station** (Tuen Ma Line) is also about a 10-minute walk from the park.
 - The Tuen Ma Line connects at **Hung Hom** with the East Rail Line and at **Diamond Hill** with the Kwun Tong Line.
 
 Visitors staying in Tsim Sha Tsui or Hung Hom are a short ride away. From Hong Kong Island, the usual route is cross-harbour to Hung Hom and then onto the Tuen Ma Line. An Octopus card or a contactless bank card works at MTR gates.

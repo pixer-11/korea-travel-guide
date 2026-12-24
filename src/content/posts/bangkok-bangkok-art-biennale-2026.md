@@ -39,6 +39,7 @@ eventOrganizer:
   name: Bangkok Art Biennale Foundation
   url: https://bkkartbiennale.com
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Five months of art, all over the city
@@ -62,7 +63,7 @@ Trains and boats cover most of the distances between venues in past editions:
 - **Bangkok Art and Culture Centre:** BTS National Stadium station (Silom Line), linked by skywalk. Siam station is a short walk away.
 - **Wat Pho:** MRT Sanam Chai station (Blue Line), a few minutes' walk.
 - **Wat Arun:** the short cross-river ferry from Tha Tien pier, next to Wat Pho.
-- **Riverside venues:** the Chao Phraya Express Boat. Sathien pier connects to BTS Saphan Taksin.
+- **Riverside venues:** the Chao Phraya Express Boat. Sathorn Pier connects to BTS Saphan Taksin.
 
 Road traffic between the old town and the commercial districts can be slow. For that reason, visitors usually take the boat or the train and save Grab rides for the last stretch.
 
@@ -87,4 +88,4 @@ Inside the galleries the mood is quieter. Large bags sometimes go to a cloakroom
 
 Each cluster of venues comes with neighbours worth an hour of your time. Near Wat Pho, the Grand Palace is a short walk north. The lanes around Tha Tien pier smell of the dried seafood sold in their old shopfronts.
 
-Across from the Bangkok Art and Culture Centre, the MBK Center and Siam's malls are a few minutes away along the skywalk. Jim Thompson House, the teak home of the American silk merchant, is one stop from National Stadium. In the evening, the riverbank by Tha Tien looks straight across to Wat Arun as the lights come on along its spire.
+Across from the Bangkok Art and Culture Centre, the MBK Center and Siam's malls are a few minutes away along the skywalk. Jim Thompson House, the teak home of the American silk merchant, is a short walk from Exit 1 of National Stadium station. In the evening, the riverbank by Tha Tien looks straight across to Wat Arun as the lights come on along its spire.

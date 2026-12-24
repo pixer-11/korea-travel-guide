@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta
-srcHash: '7a00c6c59d2c'
+srcHash: 'd227ce4add79'
 title: 'Gira mundial de TXT 2027 ''STEAL THE WIND'' en Yakarta: fecha, entradas y recinto (Yakarta)'
 description: La gira mundial de TXT 2027 'STEAL THE WIND' tiene una sola fecha en Yakarta, el sábado 20 de marzo de 2027, en el Beach City International Stadium (BCIS) de Ancol, en Yakarta Norte.
 quickAnswer: 'La gira mundial de TXT 2027 ''STEAL THE WIND'' tiene una sola fecha en Yakarta: el sábado 20 de marzo de 2027, en el Beach City International Stadium (BCIS), situado en Ancol, en Yakarta Norte. El promotor es iME Indonesia, cuyos canales oficiales publican los enlaces de venta de entradas y el plano de asientos de esta fecha. La mayoría de los seguidores llega a Ancol en Grab o Gojek, o bien en el Corredor 5 de TransJakarta, que termina allí.'
@@ -66,7 +66,7 @@ Al terminar el bis, todo el mundo abre a la vez la aplicación de transporte. Mu
 
 Son muchos los visitantes que aprovechan el concierto para alargar la estancia, y Ancol por sí solo da para un día entero.
 
-- **Dunia Fantasi (Dufan):** el parque temático del complejo, a un corto paseo del BCIS.
+- **Dunia Fantasi (Dufan):** para llegar al parque temático del complejo, tome el autobús Wara-Wiri de Ancol.
 - **SeaWorld Ancol y Ocean Dream Samudra:** el acuario y los espectáculos marinos, dentro del mismo recinto.
 - **Las playas de Ancol y Pasar Seni:** un paseo marítimo y el mercado de arte, con talleres y pequeñas galerías.
 - **Kota Tua:** la antigua Batavia, a poca distancia en coche hacia el suroeste, articulada en torno a la plaza Fatahillah y el Museo de Historia de Yakarta.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manchester-nba-manchester-game-2027
-srcHash: '4103f0d5e094'
+srcHash: '606f0ce9e74e'
 title: 'Partido de la NBA en Mánchester 2027: fecha, entradas y recinto'
 description: El partido de la NBA en Mánchester 2027 enfrenta a los New Orleans Pelicans y los San Antonio Spurs en el Co-op Live el domingo 17 de enero de 2027. Es el primer partido de temporada regular de la liga en la ciudad.
 quickAnswer: El partido de la NBA en Mánchester 2027 enfrenta a los New Orleans Pelicans y los San Antonio Spurs en el Co-op Live, en Mánchester, el domingo 17 de enero de 2027. Es el primer partido de temporada regular que la NBA disputa en la ciudad. La propia NBA publica las entradas y la información del evento en nbaevents.nba.com/manchester. El pabellón se encuentra en el Etihad Campus, al este de Mánchester, y lo habitual es llegar en el tranvía Metrolink hasta la parada Etihad Campus.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas para el partido de la NBA en Mánchester?
     a: La NBA publica los enlaces de venta y la información del evento en nbaevents.nba.com/manchester, que es la página oficial de entradas del partido. Allí figuran también los precios y la hora del salto inicial.
   - q: ¿Cómo se llega al Co-op Live en transporte público?
-    a: Desde Piccadilly, el tranvía Metrolink de la línea de Ashton-under-Lyne lleva hasta la parada Etihad Campus, a pocos minutos a pie del pabellón. Una parada más allá está Velopark, muy práctica cuando el andén principal se llena al terminar el partido.
+    a: Desde Piccadilly, el tranvía Metrolink de la línea de Ashton-under-Lyne lleva hasta la parada Etihad Campus, a pocos minutos a pie del pabellón. Para volver, utilice también Etihad Campus, ya que Velopark cierra al terminar los eventos.
   - q: ¿Es un partido oficial de la NBA o una exhibición?
     a: Es un partido de temporada regular, el primero que la NBA disputa en Mánchester, de modo que el resultado cuenta en la clasificación de ambos equipos.
   - q: ¿Dónde suelen alojarse y comer los visitantes?
@@ -42,19 +42,19 @@ El complejo se construyó con motivo de los Juegos de la Mancomunidad de 2002. E
 
 ## El tranvía de la línea de Ashton
 
-La mayoría de los aficionados va en Metrolink. La parada Etihad Campus pertenece a la línea de Ashton-under-Lyne, que sale de Piccadilly en dirección este. Cuando el andén principal está abarrotado, la siguiente parada, Velopark, es una buena alternativa.
+La mayoría de los aficionados va en Metrolink. La parada Etihad Campus pertenece a la línea de Ashton-under-Lyne, que sale de Piccadilly en dirección este. La siguiente parada, Velopark, cierra al terminar los eventos para controlar las aglomeraciones.
 
 - **Desde la estación de Piccadilly:** los tranvías con destino Ashton-under-Lyne llegan a Etihad Campus en pocos minutos.
-- **A pie:** desde el Northern Quarter o Ancoats hay unos 30–40 minutos de paseo, en su mayor parte por Ashton Old Road o por el camino de sirga del canal de Ashton.
+- **A pie:** desde Piccadilly, siga las farolas azules de la ruta peatonal CityLink hasta el pabellón, pasando por Ancoats, New Islington y Holt Town.
 - **Taxis y vehículos con conductor:** llegar no plantea problemas. Para volver tras la bocina final, en cambio, hay que tener paciencia, porque todos los coches del este de Mánchester buscan salir por las mismas calles.
 
 Quienes vienen de fuera de la ciudad suelen llegar a Manchester Piccadilly, con trenes directos desde Londres Euston, Birmingham, Leeds y el aeropuerto de Mánchester.
 
 ## Un domingo por la noche en enero
 
-El calendario condiciona todo el viaje. A mediados de enero, Mánchester es una ciudad fría y casi siempre lluviosa, donde anochece a media tarde. De día, el paseo junto al canal resulta agradable; en una noche de invierno, sin embargo, conviene más ir por las avenidas principales, que están iluminadas.
+El calendario condiciona todo el viaje. A mediados de enero, Mánchester es una ciudad fría y casi siempre lluviosa, donde anochece a media tarde. En las noches de invierno, siga las farolas azules de la ruta peatonal CityLink.
 
-Al ser domingo, muchos visitantes pasan la noche en la ciudad y regresan el lunes por la mañana. Los hoteles del centro, en las zonas de Piccadilly, Deansgate y Salford Quays, son la base habitual, y desde Piccadilly sale la conexión de tranvía más directa con el pabellón.
+Al ser domingo, muchos visitantes pasan la noche en la ciudad y regresan el lunes por la mañana. Los hoteles de las zonas de Piccadilly, Deansgate y Salford Quays son la base habitual, y desde Piccadilly sale la conexión de tranvía más directa con el pabellón.
 
 El abrigo no es un detalle menor: las colas ante los controles de seguridad se forman al aire libre, y el público espera en una explanada descubierta antes de entrar al calor.
 
@@ -65,7 +65,7 @@ Las noches de pabellón en Mánchester siguen una rutina muy conocida, y los hab
 - **Apertura y seguridad:** lo normal es que el público llegue más o menos una hora antes del salto inicial y pase directamente al registro de bolsos. En los pabellones británicos, los bolsos grandes son la causa más frecuente de retrasos, así que los asiduos van ligeros de equipaje.
 - **Pagos dentro del recinto:** los pabellones británicos funcionan casi por completo con tarjeta y pago sin contacto, y en barras y puestos de comida lo habitual es pagar con el móvil.
 - **Entradas en el móvil:** en los grandes eventos de pabellón, la entrada digital es la norma. Los aficionados suelen tenerla abierta antes de llegar al control, porque la cobertura falla cuando miles de teléfonos se concentran en la misma explanada.
-- **La avalancha de la salida:** en cuanto acaba el partido, el andén del tranvía de Etihad Campus se llena casi al instante. Hay quien prefiere caminar diez minutos hasta Velopark o en dirección a Ancoats antes que esperar; otros se quedan en su asiento para disfrutar de lo que ocurre tras el final y dejan pasar la primera oleada.
+- **La avalancha de la salida:** en cuanto acaba el partido, el andén del tranvía de Etihad Campus se llena casi al instante. Hay quien prefiere seguir a pie la ruta CityLink hacia Ancoats antes que esperar, mientras que otros se quedan en su asiento para disfrutar de lo que ocurre tras el final y dejan pasar la primera oleada.
 
 Los partidos de la NBA en el extranjero tienen, además, un ambiente propio. En la grada se ven camisetas de todos los equipos de la liga, no solo de estos dos. Los tiempos muertos se llenan de música, regalos y espectáculos en la pantalla gigante al más puro estilo estadounidense, y a quien asiste por primera vez suele sorprenderle el ruido que llega a alcanzar el pabellón.
 

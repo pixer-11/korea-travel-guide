@@ -24,7 +24,7 @@ faq:
   - q: How do I get to AsiaWorld-Expo by public transport?
     a: Take the MTR Airport Express from Hong Kong, Kowloon or Tsing Yi station to its last stop, AsiaWorld-Expo Station, which is beside the halls. Another route is the MTR Tung Chung Line to Tung Chung, then a bus or taxi.
   - q: Where do fans usually stay?
-    a: Hong Kong SkyCity Marriott is next to AsiaWorld-Expo and Regal Airport Hotel is connected to the terminal. Tung Chung has more hotels around Citygate, one MTR stop from Ngong Ping 360.
+    a: Hong Kong SkyCity Marriott is next to AsiaWorld-Expo and Regal Airport Hotel is connected to the terminal. Tung Chung has more hotels around Citygate, a short walk from the Ngong Ping 360 cable car terminal.
   - q: What else is nearby?
     a: Ngong Ping 360 and the Tian Tan Buddha, Tai O fishing village, and Citygate Outlets in Tung Chung.
 aiGenerated: true
@@ -39,7 +39,7 @@ heroImage:
     'y': 23
     top: 10
     bottom: 35
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVenue: AsiaWorld-Arena (Hall 1), AsiaWorld-Expo
 eventVerifiedOn: '2026-12-01'
 ---
@@ -71,7 +71,7 @@ Inside, merch lines form well before doors open, and many fans spend the afterno
 
 January is Hong Kong's cool, dry month, usually mild during the day and cooler at night by the water. That makes it good weather for the outdoor parts of Lantau before an evening show.
 
-- **Ngong Ping 360:** the cable car leaves from Tung Chung MTR and climbs to the Tian Tan Buddha and Po Lin Monastery.
+- **Ngong Ping 360:** the cable car leaves from a terminal a short walk from Tung Chung MTR Station and climbs to the Tian Tan Buddha and Po Lin Monastery.
 - **Tai O:** this stilt-house fishing village on Lantau's western shore is reached by bus from Tung Chung.
 - **Citygate Outlets:** the mall sits above Tung Chung Station and has food courts for an early dinner.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: taipei-jeonghan-x-joshua-seventeen-taipei
-srcHash: 'c18d8daebbd4'
+srcHash: '550ac7eeff7a'
 title: 'JEONGHAN X JOSHUA (SEVENTEEN) en Taipéi: fechas, entradas y recinto (Taipéi)'
 description: 'JEONGHAN X JOSHUA (SEVENTEEN) actúa en el Taipei Arena los días 8, 9 y 10 de enero de 2027. La demanda de entradas fue enorme: las del 9 y el 10 de enero se agotaron al instante y por eso se añadió la función del 8 de enero.'
-quickAnswer: 'Las fechas de JEONGHAN X JOSHUA (SEVENTEEN) en Taipéi son el 8, el 9 y el 10 de enero de 2027, en el Taipei Arena. Las entradas tuvieron una demanda altísima: como las del 9 y el 10 de enero se agotaron al instante, se sumó la función del 8 de enero. La gira lleva el nombre de ''JOURNEY INTO [DREAMING] - TAIPEI''. El pabellón se alza justo encima de la estación de metro Taipei Arena, en la línea verde Songshan–Xindian.'
+quickAnswer: 'Las fechas de JEONGHAN X JOSHUA (SEVENTEEN) en Taipéi son el 8, el 9 y el 10 de enero de 2027, en el Taipei Arena. Las entradas tuvieron una demanda altísima: como las del 9 y el 10 de enero se agotaron al instante, se sumó la función del 8 de enero. La gira lleva el nombre de ''JOURNEY INTO [DREAMING] - TAIPEI''. El pabellón está junto a la salida 2 de la estación de metro Taipei Arena, en la línea verde Songshan–Xindian.'
 faq:
   - q: ¿Cuáles son las fechas de JEONGHAN X JOSHUA en Taipéi?
     a: Las tres funciones son el 8, el 9 y el 10 de enero de 2027, todas en el Taipei Arena. La del 8 de enero se añadió después de que las entradas del 9 y el 10 se agotaran al instante.
   - q: ¿Cómo se llega en metro al Taipei Arena?
-    a: Hay que tomar la línea verde Songshan–Xindian hasta la estación Taipei Arena (G16). La salida 2 desemboca junto al pabellón. A unos 10 minutos a pie queda también la estación Nanjing Fuxing, donde paran las líneas marrón y verde.
+    a: Hay que tomar la línea verde Songshan–Xindian hasta la estación Taipei Arena (G17). La salida 2 desemboca junto al pabellón. A unos 10 minutos a pie queda también la estación Nanjing Fuxing, donde paran las líneas marrón y verde.
   - q: ¿Qué conviene llevar al concierto?
     a: La mayoría de los fans acude con el bastón luminoso oficial de SEVENTEEN, una tarjeta EasyCard para el metro y la entrada impresa o en formato digital. Las normas sobre bolsos y cámaras de cada función las fija el organizador.
   - q: ¿Dónde suelen alojarse los fans que van a conciertos en el Taipei Arena?
@@ -31,8 +31,8 @@ El Taipei Arena es un gran pabellón de forma rectangular situado en No. 2, Sect
 Desde mediados de la década de 2000 es la sala de referencia de Taipéi para las giras de K-pop. Antes de cada concierto, la vida se concentra en la explanada de la entrada: allí los fans intercambian fotocartas y reparten regalos hechos por ellos mismos, y allí suele formarse también la cola para comprar los productos oficiales.
 
 Llegar no tiene complicación:
-- **Metro:** estación Taipei Arena (G16, línea verde Songshan–Xindian). La salida 2 desemboca junto al pabellón.
-- **Estación alternativa:** desde Nanjing Fuxing (líneas marrón y verde) hay unos 10 minutos a pie en dirección oeste por la avenida Nanjing Este.
+- **Metro:** estación Taipei Arena (G17, línea verde Songshan–Xindian). La salida 2 desemboca junto al pabellón.
+- **Estación alternativa:** desde Nanjing Fuxing (líneas marrón y verde), camine hacia el este por la avenida Nanjing Este.
 - **Desde el aeropuerto:** el aeropuerto de Songshan queda al norte, a poca distancia en taxi o en metro. Es donde aterrizan a menudo los fans que vuelan desde Seúl, Tokio o Shanghái.
 
 ## Así se viven las noches CARAT en Taipéi

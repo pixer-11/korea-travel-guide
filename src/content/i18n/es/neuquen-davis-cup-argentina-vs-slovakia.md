@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: neuquen-davis-cup-argentina-vs-slovakia
-srcHash: 'ebacc4eba8bd'
+srcHash: '275692bcdbf1'
 title: 'Copa Davis: Argentina vs. Eslovaquia: fechas, entradas y sede (Neuquén)'
 description: En el Estadio Ruca Che de Neuquén (Argentina) se disputa la primera ronda de los Qualifiers de la Copa Davis entre Argentina y Eslovaquia. Las fechas oficiales de la serie son del 5 al 7 de febrero de 2027, y los partidos entre ambos equipos están programados para el 5 y el 6 de febrero, sobre polvo de ladrillo bajo techo.
 quickAnswer: En el Estadio Ruca Che de Neuquén (Argentina) se disputa la primera ronda de los Qualifiers de la Copa Davis entre Argentina y Eslovaquia. Las fechas oficiales de la serie son del 5 al 7 de febrero de 2027, y los partidos entre ambos equipos están programados para el 5 y el 6 de febrero, sobre polvo de ladrillo bajo techo. La Federación Internacional de Tenis organiza la competición y publica los calendarios y resultados de cada serie en su web oficial, daviscup.com.
@@ -59,7 +59,7 @@ Aquí las noches empiezan tarde. Los restaurantes de Neuquén se llenan a partir
 
 Neuquén, capital de la provincia homónima, se asienta en la confluencia de los ríos Limay y Neuquén. La mayoría de los visitantes llega en avión al Aeropuerto Internacional Presidente Perón (NQN), a pocos minutos en coche del centro. Los vuelos directos desde Buenos Aires duran unas dos horas.
 
-Desde Buenos Aires, Bariloche y Mendoza también llegan autobuses de larga distancia a la terminal principal de la ciudad. En esas rutas lo normal son los servicios nocturnos. Al otro lado del Limay se encuentra Cipolletti, en la provincia de Río Negro, donde algunos visitantes se alojan cuando los hoteles de Neuquén se llenan.
+Desde Buenos Aires, Bariloche y Mendoza también llegan autobuses de larga distancia a la terminal principal de la ciudad. En esas rutas lo normal son los servicios nocturnos. Al otro lado del río Neuquén se encuentra Cipolletti, en la provincia de Río Negro, donde algunos visitantes se alojan cuando los hoteles de Neuquén se llenan.
 
 Febrero es pleno verano en el norte de la Patagonia, con un clima caluroso, seco y a menudo ventoso. El estadio protege la cancha de las inclemencias, pero el trayecto entre el hotel y el recinto se hace bajo un sol intenso.
 

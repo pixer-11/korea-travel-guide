@@ -41,13 +41,14 @@ faq:
   - q: Where are tickets for KARD in Toronto sold?
     a: Tickets and the full tour schedule are published on envolprod.com, the tour's official ticket page.
   - q: How do I get to The Opera House by transit?
-    a: Take Line 1 to Queen Station, then the 501 Queen streetcar east. It stops a short walk from the venue, just past the Don River bridge.
+    a: Take Line 1 to King Station, then board the eastbound 501 Queen streetcar on Adelaide Street West at Yonge Street. It stops a short walk from the venue, just past the Don River bridge.
   - q: Is The Opera House seated or standing?
     a: The main floor is mostly general-admission standing. There is also a balcony that overlooks the stage of this 1909 former vaudeville theatre.
   - q: Does KARD play other Canadian cities on this tour?
     a: Yes. The Canadian leg also includes Calgary and Vancouver in the same week as the Toronto show.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Four voices, one January night on Queen East
@@ -70,7 +71,7 @@ The main floor is mostly standing room, and the balcony looks straight down onto
 
 ## Getting to Queen and Broadview
 
-The 501 Queen streetcar runs along Queen Street East and stops a short walk from the door. Riders coming from downtown usually take Line 1 to Queen Station and catch the 501 eastbound. The streetcar crosses the Don River bridge before reaching the venue.
+The 501 Queen streetcar runs along Queen Street East and stops a short walk from the door. From downtown, take Line 1 to King Station and catch the eastbound 501 on Adelaide Street West at Yonge Street. The streetcar crosses the Don River bridge before reaching the venue.
 
 The surrounding blocks are Riverside, which runs into Leslieville. The strip is lined with bars, brunch places and small restaurants. On show nights fans usually eat along it rather than downtown. Parking on Queen East is mostly metered on-street spaces, and the venue is far easier to reach by streetcar.
 

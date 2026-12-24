@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-aespa-synk-compl-xity-tour
-srcHash: '1084e0f88606'
+srcHash: '1d94f75e055f'
 title: 'aespa SYNK: COMPLÆXITY Tour en París: fechas, entradas y recinto'
 description: 'La gira SYNK: COMPLÆXITY de aespa llega el martes 2 de febrero de 2027 al Accor Arena, en el barrio parisino de Bercy (distrito 12).'
 quickAnswer: 'La gira SYNK: COMPLÆXITY de aespa llega el martes 2 de febrero de 2027 al Accor Arena, en el barrio parisino de Bercy (distrito 12). Junto al pabellón se encuentra la estación de metro Bercy, de las líneas 6 y 14. El calendario de eventos y la venta de entradas están en la web oficial del propio recinto.'
@@ -41,9 +41,9 @@ El metro deja prácticamente en la puerta. La estación **Bercy**, de las línea
 
 Hay otras alternativas prácticas:
 
-- **Gare de Lyon** (RER A y D, líneas de metro 1 y 14): un paseo de unos 10–15 minutos hacia el este por el bulevar
+- **Gare de Lyon** (RER A y D, líneas de metro 1 y 14): unos 10 minutos a pie hacia el noroeste desde el recinto
 - **Cour Saint-Émilion** (línea 14): a una parada de distancia, junto a Bercy Village
-- **Quai de la Gare** (línea 6): en la otra orilla del Sena, comunicada con el recinto por la pasarela peatonal Simone-de-Beauvoir
+- **Quai de la Gare** (línea 6): en la otra orilla del Sena, al cruzar el puente de Bercy
 
 Como en las noches de concierto los aparcamientos cercanos se llenan enseguida, la mayoría de los fans opta por el transporte público.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pak-kret-katseye-the-wildworld-tour-bangkok
-srcHash: '4caad93a4ccb'
+srcHash: 'a9cb0fa7aa97'
 title: 'KATSEYE The Wildworld Tour en Bangkok: fechas, entradas y recinto (Pak Kret)'
 description: La cita de KATSEYE The Wildworld Tour en Bangkok es el 12 de febrero de 2027 en el Impact Arena de Muang Thong Thani, en Pak Kret (provincia de Nonthaburi), justo al norte de Bangkok.
 quickAnswer: La cita de KATSEYE The Wildworld Tour en Bangkok es el 12 de febrero de 2027 en el Impact Arena de Muang Thong Thani, en Pak Kret (provincia de Nonthaburi), justo al norte de Bangkok. Las entradas se venden a través del distribuidor tailandés autorizado de la gira, y comprarlas en reventa fuera de ese canal implica los riesgos habituales. La mayoría de los fans llega al recinto en la línea Rosa del MRT (Pink Line) o con una aplicación de transporte, y la salida tras el concierto suele ser lenta.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto de KATSEYE The Wildworld Tour en Bangkok?
     a: La fecha es el 12 de febrero de 2027 y el recinto, el Impact Arena de Muang Thong Thani, en el distrito de Pak Kret (Nonthaburi), justo al norte de Bangkok.
   - q: ¿Cómo se llega al Impact Arena en transporte público?
-    a: La línea Rosa del MRT (Pink Line) tiene una estación, Muang Thong Thani, que da servicio al complejo Impact. Esta línea enlaza con la línea Sukhumvit del BTS en Wat Phra Sri Mahathat, con la línea Roja del SRT en Lak Si y con la línea Morada del MRT en Nonthaburi Civic Center. Muchos visitantes prefieren recurrir a Grab o Bolt.
+    a: Tome la línea Rosa del MRT (Pink Line) hasta Muang Thong Thani (PK10) y allí cambie al ramal que lleva a IMPACT Muang Thong Thani (MT01). Esta línea enlaza con la línea Sukhumvit del BTS en Wat Phra Sri Mahathat, con la línea Roja del SRT en Lak Si y con la línea Morada del MRT en Nonthaburi Civic Center. Muchos visitantes prefieren recurrir a Grab o Bolt.
   - q: ¿Dónde se venden las entradas?
     a: Las entradas se venden a través del distribuidor tailandés autorizado de la gira, que también muestra el plano de asientos, las zonas y los horarios del espectáculo. La reventa fuera de ese canal implica los riesgos habituales, y es frecuente que las entradas vayan a nombre del comprador.
   - q: ¿Es complicado salir del Impact Arena después del concierto?
@@ -36,7 +36,7 @@ La gira lleva por nombre The Wildworld Tour. El repertorio y los horarios del es
 
 ## La línea Rosa y la carretera hacia el norte
 
-Muang Thong Thani queda fuera del alcance de la red tradicional del BTS y del MRT, así que la forma de llegar condiciona toda la noche. La principal opción ferroviaria es la línea Rosa del MRT (Pink Line), un monorraíl elevado que recorre la avenida Chaeng Watthana y cuya estación de Muang Thong Thani da servicio al complejo Impact.
+Muang Thong Thani queda fuera del alcance de la red tradicional del BTS y del MRT, así que la forma de llegar condiciona toda la noche. La principal opción ferroviaria es la línea Rosa del MRT (Pink Line), un monorraíl elevado que recorre la avenida Chaeng Watthana, con transbordo en Muang Thong Thani (PK10) al ramal que lleva a IMPACT Muang Thong Thani (MT01).
 
 La línea Rosa enlaza con el resto de la red en estas estaciones:
 

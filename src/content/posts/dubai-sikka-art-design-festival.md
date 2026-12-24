@@ -29,20 +29,21 @@ gallery: []
 tags:
   - dubai
   - event
-quickAnswer: The Sikka Art & Design Festival dates in Dubai are January 15–24, 2027, and the venue is Al Shindagha Historic Neighbourhood together with Al Fahidi Historical Neighbourhood on the Bur Dubai side of the Creek. Dubai Culture organises it and publishes entry and ticket details along with the daily programme. Al Fahidi and Al Ghubaiba stations on the Metro Green Line put you within walking distance of both quarters.
+quickAnswer: The Sikka Art & Design Festival dates in Dubai are January 15–24, 2027, and the venue is Al Shindagha Historic Neighbourhood together with Al Fahidi Historical Neighbourhood on the Bur Dubai side of the Creek. Dubai Culture organises it and publishes entry and ticket details along with the daily programme. On the Metro Green Line, get off at Sharaf DG for Al Fahidi or Al Ghubaiba for Al Shindagha.
 faq:
   - q: When and where is the Sikka Art & Design Festival 2027?
     a: The dates are January 15–24, 2027. The venues are Al Shindagha Historic Neighbourhood and Al Fahidi Historical Neighbourhood, both on the Bur Dubai side of Dubai Creek. It is the festival's 15th edition, organised by Dubai Culture.
   - q: Where are tickets and the schedule published?
     a: Dubai Culture, the organiser, publishes entry and ticketing details, the daily programme and the participating artists through its official channels. Times for film screenings and live performances vary by day within that programme.
   - q: How do I get to the festival by public transport?
-    a: Take the Dubai Metro Green Line. Al Fahidi Station is the closest stop for Al Fahidi, and Al Ghubaiba Station serves Al Shindagha. From Deira, an abra crosses the Creek to Bur Dubai, and you pay the fare in cash on board.
+    a: Take the Dubai Metro Green Line. Get off at Sharaf DG Station for Al Fahidi and Al Ghubaiba Station for Al Shindagha. From Deira, an abra crosses the Creek to Bur Dubai, and you pay the fare in cash on board.
   - q: How long should I spend at Sikka?
     a: Seeing both neighbourhoods properly takes a full evening, and many people split it into two visits, one for Al Fahidi and one for Al Shindagha. The two are about a 20-minute walk apart along the Creek.
   - q: What else is nearby?
     a: Al Fahidi has the Arabian Tea House, the Coffee Museum and the Sheikh Mohammed Centre for Cultural Understanding. Al Shindagha has the Al Shindagha Museum. A short abra ride across the Creek takes you to the Spice Souk and Gold Souk in Deira.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Lanes first, galleries second
@@ -74,7 +75,7 @@ Many people split the festival over two visits, one for each neighbourhood. Ten 
 
 Both venues are easy to reach without a car. Streets in the old quarter are narrow, so public transport is the simpler option.
 
-- **Al Fahidi Station (Green Line):** the closest stop for Al Fahidi, a short walk north towards the Creek.
+- **Sharaf DG Station (Green Line):** a short walk towards the Creek brings you to Al Fahidi.
 - **Al Ghubaiba Station (Green Line):** the stop for Al Shindagha, beside the Al Ghubaiba bus station and abra landing.
 - **Abra from Deira:** the wooden water taxis cross the Creek from the Deira Old Souk side to Bur Dubai. You pay in cash on board.
 - **Taxi or ride-hail:** drivers know Al Shindagha Museum and Al Fahidi Historical Neighbourhood by name.

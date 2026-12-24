@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: valencia-fallas-2027-crida-opening-ceremony
-srcHash: '06e535fe658d'
+srcHash: '22435fa2d880'
 title: 2027年瓦伦西亚法雅节开幕式“宣召”（Crida）：日期、门票与场地
 description: 2027年瓦伦西亚法雅节开幕式“宣召”的日期为2027年2月28日（星期日），地点在塞拉诺斯城门（Torres de Serranos）。这座中世纪城门位于老城卡门区（El Carmen）的边缘。
 quickAnswer: 2027年瓦伦西亚法雅节开幕式“宣召”的日期为2027年2月28日（星期日），地点在卡门区（El Carmen）老城边缘的中世纪城门塞拉诺斯城门（Torres de Serranos）。仪式在露天举行，观众分散在广场、桥上和下方的图里亚河旧河床观看，站着看不需要门票。仪式由法雅节中央委员会（Junta Central Fallera）主办，本届法雅节的日程一直持续到2027年3月19日。
@@ -11,7 +11,7 @@ faq:
   - q: 观看“宣召”需要门票吗？
     a: 不需要。“宣召”是对公众开放的露天仪式，观众可以在福埃罗斯广场（Plaza de los Fueros）、塞拉诺斯桥（Puente de Serranos）和图里亚河旧河床观看。站位先到先得。
   - q: 怎样前往塞拉诺斯城门？
-    a: 离这里最近的瓦伦西亚地铁（Metrovalencia）站是有轨电车4号线的Pont de Fusta站，出站后沿河往东走一小段即到。从圣母广场（Plaza de la Virgen）出发，穿过卡门区步行约十分钟。仪式当晚，城门周边街道通常禁止车辆通行。
+    a: 从瓦伦西亚地铁（Metrovalencia）有轨电车4号线的Pont de Fusta站下车，穿过图里亚花园就到塔楼。从圣母广场（Plaza de la Virgen）出发，穿过卡门区步行约十分钟。仪式当晚，城门周边街道通常禁止车辆通行。
   - q: 在哪里观看效果最好？
     a: 塔楼正下方的福埃罗斯广场离致辞位置最近；在塞拉诺斯桥上可以正面欣赏塔楼和烟花；图里亚河旧河床空间更宽敞，只是在那里不太容易听清致辞。
   - q: “宣召”之后还有哪些活动？
@@ -32,7 +32,7 @@ faq:
 
 ## 如何前往塞拉诺斯城门
 
-塔楼位于卡门区（El Carmen）北缘，隔着图里亚花园与塞拉诺斯桥（Puente de Serranos）相望。离这里最近的瓦伦西亚地铁（Metrovalencia）站是有轨电车4号线的Pont de Fusta站，出站后沿河岸往东走一小段就到。
+塔楼位于卡门区（El Carmen）北缘，隔着图里亚花园与塞拉诺斯桥（Puente de Serranos）相望。从瓦伦西亚地铁（Metrovalencia）有轨电车4号线的Pont de Fusta站下车，穿过图里亚花园就到塔楼。
 
 从圣母广场（Plaza de la Virgen）和大教堂出发，穿过卡门区的窄巷步行约十分钟即可抵达。仪式当晚，城门周边街道通常禁止车辆通行。大多数观众步行或乘公共交通前来，出租车一般在几个街区外就让乘客下车。
 

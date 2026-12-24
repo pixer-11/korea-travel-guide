@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pasay-home-credit-takbo-para-sa-life-2027-manila-leg
-srcHash: '7a1f79adc05b'
+srcHash: 'f65630df40a9'
 title: 'Home Credit Takbo Para sa Life 2027, etapa de Manila: fechas, inscripciones y sede (Pasay)'
 description: La etapa de Manila de la Home Credit Takbo Para sa Life 2027 se celebra el 17 de enero de 2027 en el SM MOA Complex de Pasay, con recorridos de 16K, 10K, 5K y 3K.
 quickAnswer: La etapa de Manila de la Home Credit Takbo Para sa Life 2027 se celebra el 17 de enero de 2027 en el SM MOA Complex de Pasay, con recorridos de 16K, 10K, 5K y 3K. Los enlaces de inscripción y los detalles de la prueba se publican en los canales oficiales del organizador. Para llegar a este complejo junto a la bahía, la mayoría de los corredores recurre a Grab o al autobús EDSA Carousel.
@@ -34,7 +34,7 @@ Puede inscribirse en una de estas cuatro distancias:
 El complejo se halla en el extremo occidental de la EDSA, junto a la bahía de Manila. Sus edificios más conocidos sirven como cómodos puntos de encuentro: el SM Mall of Asia, el MOA Arena, el SMX Convention Center y el paseo de Seaside Boulevard.
 
 - **Autobús EDSA Carousel**: la línea del carril exclusivo para autobuses tiene una parada en Mall of Asia en su trayecto hacia la PITX.
-- **LRT-1**: las estaciones más cercanas son EDSA y Baclaran. Desde cualquiera de ellas, basta un breve trayecto en jeepney o en Grab hacia el oeste por la prolongación de la EDSA.
+- **LRT-1**: en la estación de EDSA, tome un jeepney o un autobús hacia el Mall of Asia.
 - **Grab y taxis**: son la opción habitual cuando la salida es antes del amanecer, porque a esas horas apenas hay transporte público. Debido a los cortes de tráfico, a menudo hay que bajarse en las inmediaciones del complejo.
 - **En coche**: los aparcamientos del MOA atienden el tráfico de la carrera. Sus salidas se colapsan cuando todas las distancias terminan a la vez.
 

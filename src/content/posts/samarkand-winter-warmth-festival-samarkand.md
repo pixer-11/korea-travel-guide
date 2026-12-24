@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-23'
+updatedDate: '2026-12-24'
 ---
 
 ## Soup weather on the Registan
@@ -68,7 +69,7 @@ You will see round **non** next to almost everything. Samarkand's version is fam
 
 Most visitors reach Samarkand on the Afrosiyob high-speed train from Tashkent, which takes a little over two hours. Samarkand railway station is in the newer northwest of the city. From there, a taxi to Registan is a short ride, and Yandex Go works across the city.
 
-Registan itself sits beside University Boulevard and the pedestrianised Tashkent Street. Visitors staying in the old town usually just walk. The guesthouses around Gur-e-Amir and Bibi-Khanym are all within easy walking distance.
+Registan Square fronts Registan Street beside the pedestrianised Islam Karimov Street, formerly Tashkent Street. Visitors staying in the old town usually just walk. The guesthouses around Gur-e-Amir and Bibi-Khanym are all within easy walking distance.
 
 ## Eating the Samarkand way
 
@@ -86,6 +87,6 @@ Most people come in layers: a warm coat, a hat and gloves. The festival stays ou
 
 The three madrasas frame the square. Ulugh Beg Madrasa on the west side dates from the 1420s. Sher-Dor, opposite it, is known for the tiger-and-sun mosaics over its portal. Tilya-Kori, between them, has a gilded mosque interior.
 
-Walk northeast along Tashkent Street to reach Bibi-Khanym Mosque, Timur's huge congregational mosque. Siab Bazaar is right beside it, where dried fruit, nuts and more non are sold year-round. Gur-e-Amir, the mausoleum of Timur, is a short walk southwest of Registan. Its ribbed blue dome makes it easy to spot.
+Walk northeast along Islam Karimov Street to reach Bibi-Khanym Mosque, Timur's huge congregational mosque. Siab Bazaar is right beside it, where dried fruit, nuts and more non are sold year-round. Gur-e-Amir, the mausoleum of Timur, is a short walk southwest of Registan. Its ribbed blue dome makes it easy to spot.
 
 Together, the festival and these three sights fill an easy half day. Most visitors pair one meal at the festival with a walk through the old city.

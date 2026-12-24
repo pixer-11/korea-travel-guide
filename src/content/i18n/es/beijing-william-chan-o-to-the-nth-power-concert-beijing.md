@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: beijing-william-chan-o-to-the-nth-power-concert-beijing
-srcHash: 'aac1363741ad'
+srcHash: 'fbd7dd916dc7'
 title: 'Concierto de William Chan «[O] to the Nth Power» en Pekín: fecha, entradas y recinto'
 description: El concierto de William Chan «[O] to the Nth Power» en Pekín tiene fecha el 9 de enero de 2027, en el Estadio Cubierto Nacional, situado en la explanada olímpica del distrito de Chaoyang.
-quickAnswer: El concierto de William Chan «[O] to the Nth Power» en Pekín tiene fecha el 9 de enero de 2027, y el recinto es el Estadio Cubierto Nacional (National Indoor Stadium), en la explanada olímpica (Olympic Green) del distrito pekinés de Chaoyang. El pabellón se alza junto al Nido de Pájaro y el Cubo de Agua, a pocos minutos a pie de la estación Centro Deportivo Olímpico (Olympic Sports Center), en la línea 8.
+quickAnswer: El concierto de William Chan «[O] to the Nth Power» en Pekín tiene fecha el 9 de enero de 2027, y el recinto es el Estadio Cubierto Nacional (National Indoor Stadium), en la explanada olímpica (Olympic Green) del distrito pekinés de Chaoyang. El pabellón se alza junto al Nido de Pájaro y el Cubo de Agua, a un paseo de la estación Parque Olímpico (Olympic Park), en las líneas 8 y 15.
 faq:
   - q: ¿Cuándo y dónde es el concierto de William Chan en Pekín?
     a: La fecha es el 9 de enero de 2027, y el recinto es el Estadio Cubierto Nacional, en la explanada olímpica del distrito de Chaoyang, en Pekín.
   - q: ¿Cuál es la estación de metro más cercana al Estadio Cubierto Nacional?
-    a: La más cercana es la estación Centro Deportivo Olímpico (Olympic Sports Center), de la línea 8. Una parada más al norte se encuentra la estación Parque Olímpico (Olympic Park), de las líneas 8 y 15, desde la que hay que caminar más, pasando junto al Nido de Pájaro.
+    a: La más cercana es la estación Parque Olímpico (Olympic Park), de las líneas 8 y 15. Una parada más al sur se encuentra la estación Centro Deportivo Olímpico (Olympic Sports Center), de la línea 8, desde la que hay que caminar más hasta el pabellón.
   - q: ¿Pueden asistir los visitantes extranjeros con su pasaporte?
     a: Sí. Los conciertos de la China continental emplean entradas nominativas, y los visitantes internacionales se registran con su pasaporte. El nombre de la entrada debe coincidir con el del documento que se presenta en la puerta.
   - q: ¿Qué tiempo hace en Pekín en enero?
@@ -34,8 +34,8 @@ Las gradas rodean el escenario por todos los lados con una pendiente pronunciada
 
 La ruta habitual es la línea 8.
 
-- **Estación Centro Deportivo Olímpico (Olympic Sports Center), línea 8**: es la parada más cercana. Desde allí se llega con un paseo llano en dirección noroeste a través de la explanada olímpica.
-- **Estación Parque Olímpico (Olympic Park), líneas 8 y 15**: queda una parada más al norte y obliga a caminar más, pasando junto al Nido de Pájaro.
+- **Estación Parque Olímpico (Olympic Park), líneas 8 y 15**: es la parada más cercana al Estadio Cubierto Nacional, en el lado oeste de la explanada olímpica.
+- **Estación Centro Deportivo Olímpico (Olympic Sports Center), línea 8**: queda una parada más al sur y desde allí hay que caminar más.
 - **Taxis y DiDi**: dejan a los pasajeros en las calles que rodean el recinto. Al terminar el concierto, las colas para los vehículos de alquiler con conductor se extienden varias manzanas desde las puertas, así que muchos asistentes se alejan unas cuantas calles antes de pedir el coche.
 
 En enero, las noches de Pekín suelen rondar temperaturas muy por debajo de cero, y en la explanada abierta sopla un viento cortante. Durante la espera del control de seguridad, los aficionados suelen llevar plumíferos y guantes, y una vez dentro guardan los abrigos voluminosos bajo el asiento.

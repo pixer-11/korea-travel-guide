@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: buenos-aires-tan-bionica-en-buenos-aires
-srcHash: '3e8a4c44ff0c'
+srcHash: '7f46caa4dc99'
 title: Tan Biónica布宜诺斯艾利斯演唱会：日期、门票与场馆（布宜诺斯艾利斯）
 description: Tan Biónica布宜诺斯艾利斯演唱会共两场，日程为2027年2月11日和12日，地点是布宜诺斯艾利斯比利亚克雷斯波区（Villa Crespo）的Movistar Arena。
-quickAnswer: Tan Biónica布宜诺斯艾利斯演唱会共两场，日程为2027年2月11日和12日，地点是布宜诺斯艾利斯比利亚克雷斯波区（Villa Crespo）的Movistar Arena。门票和演出信息都发布在场馆自己的演出日历上。大多数歌迷乘地铁B线到Dorrego站或Malabia站，也有不少人打车或用网约车前往。
+quickAnswer: Tan Biónica布宜诺斯艾利斯演唱会共两场，日程为2027年2月11日和12日，地点是布宜诺斯艾利斯比利亚克雷斯波区（Villa Crespo）的Movistar Arena。门票和演出信息都发布在场馆自己的演出日历上。大多数歌迷乘地铁B线到离场馆最近的Dorrego站，也有不少人打车或用网约车前往。
 faq:
   - q: Tan Biónica布宜诺斯艾利斯演唱会的时间和地点是？
     a: 演出日期为2027年2月11日和12日，分别是星期四和星期五。两晚都在布宜诺斯艾利斯比利亚克雷斯波区洪堡街（Humboldt）上的Movistar Arena举行。
   - q: 乘公共交通怎么去Movistar Arena？
-    a: 沿科连特斯大街（Avenida Corrientes）运行的地铁B线可到Dorrego站或Malabia站，出站后步行几个街区即到。科连特斯大街上也有多条公交线路经过。由于地铁并非通宵运营，散场后大多数人都打车或用网约车离开。
+    a: 乘沿科连特斯大街（Avenida Corrientes）运行的地铁B线到Dorrego站，出站后步行几个街区即到。科连特斯大街上也有多条公交线路经过。由于地铁并非通宵运营，散场后大多数人都打车或用网约车离开。
   - q: 门票在哪里出售？
     a: Movistar Arena官网的演出页面列有购票链接、座位分区以及各区票价。为了避开街头黄牛的假票，本地歌迷一般都通过场馆官方渠道购票。
   - q: 2月的布宜诺斯艾利斯天气如何？
@@ -38,7 +38,7 @@ Movistar Arena官网上有场馆的演出日历、座位图以及每场演出的
 
 ## 前往比利亚克雷斯波
 
-地铁B线在科连特斯大街地下穿行。观众最常用的是Dorrego和Malabia两站，出站后穿过几条居民街区，步行不远就到场馆。B线起点是五月广场（Plaza de Mayo）附近的Leandro N. Alem站，对住在市中心酒店的人来说，这是最省事的公共交通路线。
+地铁B线在科连特斯大街地下穿行。Dorrego站离场馆最近，从Malabia站出发则要穿过居民区，多走一段路。B线起点是五月广场（Plaza de Mayo）附近的Leandro N. Alem站，对住在市中心酒店的人来说，这是最省事的公共交通路线。
 
 科连特斯大街上也有许多公交线路经过。真正麻烦的是回程：地铁并非通宵运营，演出散场又晚，大多数人只能打车或用网约车。数千人同时离场，洪堡街上叫车往往要等很久，往科连特斯大街方向走上几个街区，通常会顺利一些。
 
@@ -61,7 +61,7 @@ Movistar Arena官网上有场馆的演出日历、座位图以及每场演出的
 
 演唱会在晚上，白天的时间很好安排：
 
-- **百年公园（Parque Centenario）**：圆形的绿地公园，往东坐车不远，跑步的人和带孩子的家庭络绎不绝
+- **百年公园（Parque Centenario）**：圆形的绿地公园，往东南方向坐车不远，跑步的人和带孩子的家庭络绎不绝
 - **巴勒莫苏荷（Palermo Soho）**：Plaza Serrano周边的石板街，商店和咖啡馆遍布
 - **科连特斯大街折扣店**：服装店集中在比利亚克雷斯波的Aguirre街和Gurruchaga街一带
 - **查卡里塔公墓（Chacarita Cemetery）**：面积很大，比雷科莱塔公墓清静得多

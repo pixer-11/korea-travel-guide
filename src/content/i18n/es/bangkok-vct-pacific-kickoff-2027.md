@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-vct-pacific-kickoff-2027
-srcHash: '6a0a74215c75'
+srcHash: '93e686442b3b'
 title: 'VCT Pacific Kickoff 2027: fechas, entradas y sede (Bangkok)'
 description: El VCT Pacific Kickoff 2027 abre el Valorant Champions Tour en la región del Pacífico. Las fechas son del 11 al 31 de enero de 2027, y la sede es centralwOrld LIVE, en el distrito bangkokiano de Ratchaprasong.
 quickAnswer: El VCT Pacific Kickoff 2027 es el torneo con el que arranca el Valorant Champions Tour en la región del Pacífico. Sus fechas son del 11 al 31 de enero de 2027, y su sede es centralwOrld LIVE, en el distrito de Ratchaprasong, en Bangkok. Riot Games publica el calendario y los enlaces de venta de entradas en valorantesports.com. El recinto se encuentra dentro del centro comercial centralwOrld, a pocos pasos de la estación BTS Chit Lom por la pasarela elevada.
@@ -31,7 +31,7 @@ La sede está dentro de un centro comercial. centralwOrld LIVE es la sala de eve
 Llegar es sencillo:
 
 - **BTS Chit Lom** (línea Sukhumvit): la pasarela elevada de Ratchaprasong (Ratchaprasong Skywalk) conduce desde la estación hasta el centro comercial sin pisar la calle en ningún momento.
-- **BTS Siam**: desde aquí se camina hacia el este por un recorrido cubierto, más largo, que pasa junto a Siam Paragon y Siam Discovery.
+- **BTS Siam**: siga la pasarela cubierta hacia el cruce de Ratchaprasong y centralwOrld, un recorrido algo más largo.
 - **Taxi o Grab**: los conductores conocen «centralwOrld». Por la tarde el tráfico en Rama I y Ratchadamri suele avanzar despacio, por lo que el BTS acostumbra a ser más rápido.
 
 Enero corresponde a la estación fresca y seca de Bangkok. Aunque los días siguen siendo cálidos, gracias a la pasarela elevada el trayecto entre el tren y la entrada se hace a resguardo del sol.
@@ -56,6 +56,6 @@ Otros paseos cortos:
 
 - **Gaysorn Village** y **Central Chidlom**, centros comerciales de alta gama a los que se accede por la pasarela elevada.
 - El **mercado de Pratunam** (Pratunam Market) y **Platinum Fashion Mall**, al norte, al otro lado del canal, para comprar ropa barata.
-- **Siam Square** y **MBK Center**, dos paradas de BTS al oeste, con patios de comidas y tiendas de electrónica.
+- Para **Siam Square**, tome la línea Sukhumvit una parada desde Chit Lom hasta Siam, y para **MBK Center**, cambie allí a la línea Silom hasta National Stadium.
 
 La mayoría de los aficionados que vienen de fuera se alojan en Ratchaprasong, Siam o Sukhumvit, zonas desde las que el BTS lleva directamente hasta Chit Lom. Desde los hoteles cercanos a Pratunam se puede ir andando al centro comercial.

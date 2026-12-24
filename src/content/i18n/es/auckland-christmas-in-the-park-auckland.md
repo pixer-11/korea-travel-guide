@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-christmas-in-the-park-auckland
-srcHash: 'c9d8d4c68643'
+srcHash: '1954f1f31978'
 title: 'Christmas in the Park Auckland: fechas, entradas y recinto (Auckland)'
 description: La fecha anunciada para Coca-Cola Christmas in the Park Auckland era el sábado 12 de diciembre de 2026. El escenario era Auckland Domain, el gran parque que linda con el centro de la ciudad, cerca de Parnell y Grafton.
 quickAnswer: La fecha anunciada para Coca-Cola Christmas in the Park Auckland era el sábado 12 de diciembre de 2026. El escenario era Auckland Domain, el gran parque que linda con el centro de la ciudad, cerca de Parnell y Grafton. No se cobraba entrada al césped principal del concierto y el público podía llegar a las 250,000 personas. Por eso la mayoría acudía en tren o a pie con su manta de pícnic y se quedaba hasta el final.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hacía falta entrada?
     a: No. El concierto principal era gratuito y para acceder al césped general no se necesitaba entrada. En la web oficial del organizador figuraba toda la información sobre el acceso y los extras de pago.
   - q: ¿Cuál era la mejor forma de llegar?
-    a: En tren. Desde la estación de Grafton (Western Line) y desde la de Parnell se llega al Domain con un paseo corto. En los alrededores apenas hay aparcamiento, de modo que mucha gente prefería subir a pie desde Britomart, Parnell o Newmarket.
+    a: En tren. Desde las estaciones de Grafton y Parnell, ambas en la South City Line, hay unos 15 minutos a pie hasta el Domain. En los alrededores apenas hay aparcamiento, de modo que mucha gente prefería subir a pie desde Britomart, Parnell o Newmarket.
   - q: ¿Cuánto tiempo solía quedarse la gente?
     a: La mayoría le dedicaba la tarde y la noche. Llegaba por la tarde para hacerse con un sitio en la ladera, comía allí al aire libre y se quedaba hasta el final, que en ediciones anteriores se cerró con fuegos artificiales.
   - q: ¿Qué había cerca para ver antes del concierto?
@@ -44,7 +44,7 @@ A mediados de diciembre, en Auckland la luz natural dura hasta bien entrada la n
 
 ## Cómo llegar al Domain en tren y a pie
 
-Hay dos estaciones de tren muy cerca, y los asiduos solo recurrían al coche como último recurso. Al sur del Domain se encuentra la estación de Grafton, en la Western Line, y en el lado este, bajo el museo, la de Parnell. Desde cualquiera de las dos se llega al césped con un breve paseo cuesta arriba.
+Hay dos estaciones de tren muy cerca, y los asiduos solo recurrían al coche como último recurso. La South City Line para en Grafton y Parnell, y la Onehunga West Line también para en Grafton. Desde cualquiera de las dos estaciones hay unos 15 minutos a pie hasta el Domain.
 
 Britomart, el principal nudo de transporte del centro, queda a 25–30 minutos a pie, subiendo por las calles del borde del centro o por Parnell Rise. Las calles que rodean el parque son estrechas y residenciales, así que en una noche así aparcar resultaba muy difícil. Mucha gente llegaba caminando desde el centro, Newmarket o Parnell y hacía del trayecto parte del plan.
 

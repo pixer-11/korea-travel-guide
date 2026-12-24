@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: auckland-dinosaur-jr-auckland
-srcHash: '38e3b77a25bb'
+srcHash: 'f1cfbadda1a8'
 title: 'Dinosaur Jr. en Auckland: fechas, entradas y recinto (Auckland)'
-description: El trío estadounidense de rock alternativo Dinosaur Jr. encabeza un concierto en Auckland el sábado 16 de enero de 2027. El escenario es el Gran Salón del Auckland Town Hall, en la parte alta de Queen Street, junto a la plaza Aotea.
-quickAnswer: El trío estadounidense de rock alternativo Dinosaur Jr. encabeza un concierto en Auckland el sábado 16 de enero de 2027. El escenario es el Gran Salón del Auckland Town Hall, en la parte alta de Queen Street, junto a la plaza Aotea (Aotea Square). La ficha del evento y las entradas están publicadas en ticketmaster.co.nz. El grupo tiene fama de tocar a un volumen descomunal, de modo que la mayoría de sus seguidores habituales lleva tapones para los oídos.
+description: El trío estadounidense de rock alternativo Dinosaur Jr. encabeza un concierto en Auckland el sábado 16 de enero de 2027. El escenario es el Gran Salón del Auckland Town Hall, en Queen Street, junto a la plaza Aotea.
+quickAnswer: El trío estadounidense de rock alternativo Dinosaur Jr. encabeza un concierto en Auckland el sábado 16 de enero de 2027. El escenario es el Gran Salón del Auckland Town Hall, en Queen Street, junto a la plaza Aotea (Aotea Square). La ficha del evento y las entradas están publicadas en ticketmaster.co.nz. El grupo tiene fama de tocar a un volumen descomunal, de modo que la mayoría de sus seguidores habituales lleva tapones para los oídos.
 faq:
   - q: ¿Cuándo y dónde toca Dinosaur Jr. en Auckland?
-    a: La fecha en Auckland es el sábado 16 de enero de 2027. El concierto tiene lugar en el Gran Salón del Auckland Town Hall, situado en la parte alta de Queen Street, junto a la plaza Aotea.
+    a: La fecha en Auckland es el sábado 16 de enero de 2027. El concierto tiene lugar en el Gran Salón del Auckland Town Hall, situado en el 301–317 de Queen Street, junto a la plaza Aotea.
   - q: ¿Dónde se venden las entradas?
     a: La venta corre a cargo de Ticketmaster Nueva Zelanda, en ticketmaster.co.nz. En la ficha del evento figuran las categorías de entrada, los precios vigentes y el horario de apertura de puertas.
   - q: ¿Cómo se llega al Auckland Town Hall en transporte público?
-    a: El principal nudo de trenes y ferris es la estación de Britomart, al pie de Queen Street; desde allí se sube a pie por esa misma calle, cuesta arriba, hasta el edificio. Además, muchos autobuses paran en Queen Street y en Wellesley Street, a pocos minutos de la entrada.
+    a: Para llegar al Town Hall en tren, bájese en Te Waihorotiu y tome la salida de Wellesley Street West. Además, muchos autobuses paran en Queen Street y en Wellesley Street, a pocos minutos de la entrada.
   - q: ¿Hacen falta tapones para los oídos en un concierto de Dinosaur Jr.?
     a: Así lo cree la mayoría de sus seguidores habituales. El grupo es célebre por tocar a un volumen altísimo, y la forma alargada y elevada del Gran Salón, en caja de zapatos, proyecta el sonido con mucha fuerza. Los tapones con filtro para músicos reducen el volumen sin apagar el sonido de las guitarras.
   - q: ¿Dónde se puede comer o tomar algo antes o después del concierto?
@@ -20,7 +20,7 @@ faq:
 
 ## Un sábado por la noche bajo la torre del reloj
 
-Cuesta creer que solo tres personas armen semejante estruendo. La cita en Auckland es el sábado 16 de enero de 2027, en el Gran Salón (Great Hall) del Auckland Town Hall, el edificio eduardiano coronado por una torre con reloj que se alza en la parte alta de Queen Street.
+Cuesta creer que solo tres personas armen semejante estruendo. La cita en Auckland es el sábado 16 de enero de 2027, en el Gran Salón (Great Hall) del Auckland Town Hall, el edificio eduardiano coronado por una torre con reloj que se alza en Queen Street.
 
 Dinosaur Jr. encabeza el cartel, así que la noche es enteramente suya. A mediados de enero Auckland vive en pleno verano: cuando el público se reúne en la escalinata todavía suele quedar luz, y el centro de la ciudad bulle con el ambiente de las vacaciones escolares.
 
@@ -50,11 +50,11 @@ Las entradas para Dinosaur Jr. en Auckland se venden a través de Ticketmaster N
 
 En recintos de este aforo es habitual la reventa en webs no oficiales. La ficha de Ticketmaster es la que coincide con lo que el personal escanea en la puerta. Quienes vienen del extranjero o de fuera de Auckland suelen llevar la entrada descargada en el móvil, porque la cobertura dentro de un edificio de piedra abarrotado puede fallar.
 
-## Cómo llegar a la parte alta de Queen Street
+## Cómo llegar a Queen Street
 
 El Town Hall se encuentra en Queen Street, junto a la plaza Aotea. Esta calle, la principal arteria comercial de Auckland, sube desde el puerto hasta el edificio.
 
-- **Tren:** el principal nudo ferroviario es la estación de Britomart, al pie de Queen Street. Desde allí hay un paseo constante cuesta arriba por Queen Street hasta el salón.
+- **Tren:** bájese en Te Waihorotiu y tome la salida de Wellesley Street West hacia la plaza Aotea y el Town Hall.
 - **Autobús:** numerosas líneas del centro recorren Queen Street, Wellesley Street y Symonds Street, todas a pocos minutos a pie.
 - **Coche:** el aparcamiento Civic está bajo la zona de la plaza Aotea. Un sábado por la noche lo comparten también los asistentes al Aotea Centre y al Civic Theatre.
 - **Ferri:** quienes se alojan en North Shore o en Waiheke suelen llegar por la terminal de ferris Downtown, cerca de Britomart.
@@ -69,7 +69,7 @@ Antes de que abran las puertas, el público suele concentrarse en la plaza Aotea
 
 En las barras del interior se paga casi siempre con tarjeta o con el móvil, como en casi toda Nueva Zelanda, y no se espera propina. El público neozelandés de los conciertos suele ser tranquilo: se charla entre canción y canción, muchos se acercan a la barra durante los temas nuevos más pausados y luego se abren paso hacia delante cuando suenan los grandes éxitos.
 
-Al encenderse las luces, la sala se vacía deprisa. En cuestión de minutos se llenan la parte alta de Queen Street y las paradas de autobús de Wellesley Street. Quienes vuelven a la zona del puerto suelen bajar andando hasta Britomart en lugar de esperar.
+Al encenderse las luces, la sala se vacía deprisa. En cuestión de minutos se llenan el tramo de Queen Street frente al Town Hall y las paradas de autobús de Wellesley Street. Quienes vuelven a la zona del puerto suelen bajar andando hasta Britomart en lugar de esperar.
 
 ## Antes y después: de K Road al puerto
 

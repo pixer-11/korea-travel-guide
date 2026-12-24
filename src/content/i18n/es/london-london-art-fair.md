@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-london-art-fair
-srcHash: '485fe7faaec8'
+srcHash: '206fc6bf1952'
 title: 'London Art Fair: fechas, entradas y sede (Londres)'
 description: Las fechas de la edición de 2027 de London Art Fair son del 20 al 24 de enero, en el Business Design Centre de Upper Street (Islington), con una velada de preestreno el 19 de enero.
 quickAnswer: Las fechas de la edición de 2027 de London Art Fair son del 20 al 24 de enero, en el Business Design Centre de Upper Street (Islington), con una velada de preestreno el 19 de enero. El organizador publica las entradas y la información para visitantes en londonartfair.co.uk. La parada de metro más próxima es Angel, en la línea Northern, a pocos minutos a pie de la entrada.
@@ -54,7 +54,7 @@ En la década de 1980, la nave se reconvirtió en el Business Design Centre. Hoy
 
 La dirección es 52 Upper Street, London N1. Pocos recintos grandes de Londres resultan tan sencillos de alcanzar.
 
-- **Angel (línea Northern, ramal de Bank):** es la estación de metro más cercana. Gire a la izquierda por Islington High Street hasta Upper Street; en pocos minutos verá a su derecha la larga fachada del centro.
+- **Angel (línea Northern, ramal de Bank):** es la estación de metro más cercana. Siga por Islington High Street hasta Upper Street, cruce la calle y gire a la izquierda por Berners Road para llegar al centro.
 - **Highbury & Islington (línea Victoria, London Overground):** desde aquí hay unos 15 minutos a pie bajando hacia el sur por Upper Street, entre hileras de restaurantes.
 - **Autobuses:** por Upper Street pasan numerosas líneas, entre ellas algunas procedentes de King's Cross y de la City.
 
@@ -86,4 +86,4 @@ A pocos minutos a pie de la entrada se encuentran:
 - **Estorick Collection of Modern Italian Art:** en Canonbury Square, a un breve paseo hacia el noreste. Es la segunda parada lógica para quien aún tenga ganas de arte moderno.
 - **Sadler's Wells:** el teatro de danza de Rosebery Avenue, a un corto paseo al suroeste de Angel.
 
-En enero, Londres tiene pocas horas de luz y llueve a menudo, por lo que una nave cubierta y una calle repleta de restaurantes forman una combinación muy cómoda. Muchos visitantes le dedican el día entero: la feria por la tarde, la cena en Upper Street y, para volver a casa, la línea Northern desde Angel.
+En enero, Londres tiene pocas horas de luz y llueve a menudo, por lo que una nave cubierta y una calle repleta de restaurantes forman una combinación muy cómoda. Muchos visitantes pasan la tarde en la feria y cenan en Upper Street, pero el 23 y el 24 de enero tendrá que volver desde otra estación porque Angel solo permitirá la salida de viajeros.

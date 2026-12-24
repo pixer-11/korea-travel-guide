@@ -27,7 +27,7 @@ faq:
   - q: When and where is the Malaysia Muslim Festival 2027?
     a: It runs from January 28 to 31, 2027 (Thursday to Sunday) at the World Trade Centre Kuala Lumpur on Jalan Tun Ismail. The venue is still widely known as PWTC, its former name.
   - q: What's the easiest way to get to WTC Kuala Lumpur?
-    a: Take the LRT to PWTC station on the Ampang and Sri Petaling lines. It sits beside the complex and a covered walkway runs to the venue. Sultan Ismail station on the KL Monorail is also within walking distance, and Grab drivers recognise both "PWTC" and "WTC Kuala Lumpur".
+    a: Take the LRT to PWTC station on the Ampang and Sri Petaling lines. It sits beside the complex and a covered walkway runs to the venue. Sultan Ismail LRT station is also within walking distance, and Grab drivers recognise both "PWTC" and "WTC Kuala Lumpur".
   - q: What is there to do at the festival?
     a: It's an Islamic cultural festival with exhibitions, interactive displays and lectures. Half a day covers the exhibits, and a full day lets you fit in one or more lectures.
   - q: Can non-Muslims attend, and what should they wear?
@@ -37,6 +37,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 Four days, one convention centre, and a programme built around three things: exhibitions, interactive displays and lectures. The Malaysia Muslim Festival returns to the World Trade Centre Kuala Lumpur from **January 28 to 31, 2027**. It's an annual Islamic cultural festival in a city where the call to prayer carries over the traffic five times a day, so the subject matter belongs here.
@@ -69,7 +70,7 @@ The train is the simplest way to get here. **PWTC LRT station**, on the Ampang a
 
 Other options:
 
-- **Sultan Ismail station** (KL Monorail, plus the Ampang/Sri Petaling lines) is a short walk away, though you'll cross busy roads.
+- **Sultan Ismail station** on the Ampang and Sri Petaling LRT lines is within walking distance, though you'll cross busy roads.
 - **Grab** is the standard ride-hailing app in KL. Typing "PWTC" or "WTC Kuala Lumpur" usually pins the right entrance.
 - **Driving** means using the complex's own car parks. On convention weekends they fill up, and Jalan Tun Ismail backs up with them.
 
@@ -103,7 +104,7 @@ Most of this is common sense, but a few habits make a visit smoother. This appli
 
 The festival makes a good base for exploring this end of the city. A few places to try:
 
-- **Chow Kit**: the wet market and the Bazaar Baru Chow Kit stalls are a short walk or one Monorail stop away. They're best visited in the morning, when the produce is fresh.
+- **Chow Kit**: the wet market and the Bazaar Baru Chow Kit stalls are within walking distance. They're best visited in the morning, when the produce is fresh.
 - **Kampung Baru**: a Malay village of wooden houses that has survived against the Petronas Towers skyline. It's known for nasi lemak and Malay rice stalls, and it's a short Grab ride east.
 - **Masjid Jamek**: one of KL's oldest mosques, built in 1909 where the Klang and Gombak rivers meet. It's a few LRT stops south.
 - **Masjid Negara and the Islamic Arts Museum Malaysia**: the National Mosque and the museum sit together near the Lake Gardens. Together they make a natural follow-on day after the festival's exhibitions.

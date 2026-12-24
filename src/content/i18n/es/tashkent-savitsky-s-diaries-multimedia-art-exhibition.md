@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tashkent-savitsky-s-diaries-multimedia-art-exhibition
-srcHash: 'a77e9223d4e2'
+srcHash: '1a7b2f155704'
 title: 'Exposición multimedia Los diarios de Savitski: fechas, entradas y sede (Taskent)'
 description: La exposición multimedia Los diarios de Savitski ocupa la segunda planta del Tashkent City Mall, en el nuevo distrito de Tashkent City, en Taskent. Su fecha de cierre es el 24 de enero de 2027.
 quickAnswer: La exposición multimedia Los diarios de Savitski ocupa la segunda planta del Tashkent City Mall, en el nuevo distrito de Tashkent City, en Taskent. Su fecha de cierre es el 24 de enero de 2027. La muestra gira en torno a los diarios de Ígor Savitski, el coleccionista que dio origen al museo de Nukus dedicado a la vanguardia soviética prohibida. La visita dura alrededor de una hora y combina muy bien con un paseo por el parque Tashkent City, situado justo al lado.
 faq:
   - q: ¿Dónde se encuentra exactamente la exposición Los diarios de Savitski?
-    a: En la segunda planta del Tashkent City Mall, dentro del distrito de negocios de Tashkent City y cerca de la plaza Amir Timur. Las estaciones de metro más próximas son Paxtakor y Xalqlar Do'stligi, ambas de la línea Chilonzor.
+    a: En la segunda planta del Tashkent City Mall, en el número 7 de la calle Botir Zokirov, dentro del distrito de negocios de Tashkent City. Puede bajarse en la estación de metro de Paxtakor o en la de Alisher Navoiy, conectada con ella.
   - q: ¿Cuáles son las fechas de la exposición?
     a: La fecha de cierre es el 24 de enero de 2027.
   - q: ¿Cuánto tiempo lleva la visita?
@@ -30,7 +30,7 @@ En lugar de partir de los lienzos, la exposición toma como punto de partida sus
 
 La fecha de cierre es el 24 de enero de 2027. La muestra ocupa la segunda planta del Tashkent City Mall, el gran centro comercial acristalado del distrito de negocios de Tashkent City.
 
-Tashkent City queda al oeste de la plaza Amir Timur, a poca distancia del Teatro Alisher Navoi y de la torre del Hilton. Las paradas de metro más cercanas son Paxtakor y Xalqlar Do'stligi, ambas en la línea Chilonzor. Desde cualquiera de las dos, basta un corto paseo a través del distrito para llegar al centro comercial.
+En Tashkent City se encuentran el parque Tashkent City Park y el hotel Hilton. Las paradas de metro cercanas son Paxtakor, de la línea Chilonzor, y Alisher Navoiy, de la línea Oʻzbekiston. Desde cualquiera de las dos, basta un corto paseo a través del distrito para llegar al centro comercial.
 
 Para cualquier consulta sobre el acceso, el mostrador de la exposición se encuentra en la segunda planta.
 

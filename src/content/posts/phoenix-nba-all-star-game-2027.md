@@ -37,11 +37,12 @@ faq:
   - q: Where are tickets and the schedule published?
     a: The National Basketball Association publishes the weekend schedule and its authorised ticket links on nba.com. Prices are listed there, not here.
   - q: How do people get to the arena from the airport?
-    a: From Phoenix Sky Harbor, the PHX Sky Train connects to Valley Metro Rail at 44th Street/Washington. Trains run west to the 3rd Street/Washington and 3rd Street/Jefferson stops, which are a short walk from the arena.
+    a: From Phoenix Sky Harbor, the PHX Sky Train connects to Valley Metro Rail at 44th Street/Washington. Take a westbound train to 3rd Street/Washington, a short walk from the arena, and use 3rd Street/Jefferson for the eastbound return.
   - q: What is the weather like in Phoenix in February?
     a: Days are typically mild and sunny, with highs in the upper 60s to low 70s Fahrenheit. Evenings cool off quickly into the 40s, so most fans bring a light jacket for after the game.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Sunday, February 21, on Jefferson Street

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: las-palmas-de-gran-canaria-canary-islands-music-festival-festival-de-musica-de-c
-srcHash: '7a372bec04f0'
+srcHash: '0c855ccf3a7f'
 title: 'Festival de Música de Canarias: fechas, entradas y sede (Las Palmas de Gran Canaria)'
-description: Las fechas de la edición de 2027 del Festival de Música de Canarias en Las Palmas de Gran Canaria son del 9 de enero al 4 de febrero. Los conciertos tienen como sede el Auditorio Alfredo Kraus, en el extremo norte de la playa de Las Canteras.
-quickAnswer: Las fechas de la edición de 2027 del Festival de Música de Canarias en Las Palmas de Gran Canaria son del 9 de enero al 4 de febrero. Los conciertos tienen como sede el Auditorio Alfredo Kraus, en el extremo norte de la playa de Las Canteras. El organizador publica las entradas y el calendario de conciertos en auditorioalfredokraus.es.
+description: Las fechas de la edición de 2027 del Festival de Música de Canarias en Las Palmas de Gran Canaria son del 9 de enero al 4 de febrero. Los conciertos tienen como sede el Auditorio Alfredo Kraus, en el extremo suroeste de la playa de Las Canteras.
+quickAnswer: Las fechas de la edición de 2027 del Festival de Música de Canarias en Las Palmas de Gran Canaria son del 9 de enero al 4 de febrero. Los conciertos tienen como sede el Auditorio Alfredo Kraus, en el extremo suroeste de la playa de Las Canteras. El organizador publica las entradas y el calendario de conciertos en auditorioalfredokraus.es.
 faq:
   - q: ¿Cuáles son las fechas del Festival de Música de Canarias de 2027?
     a: Las fechas de la edición de 2027 son del 9 de enero al 4 de febrero. En Las Palmas de Gran Canaria, los conciertos tienen como sede el Auditorio Alfredo Kraus.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué ropa conviene llevar a un concierto del festival?
     a: Lo habitual es un estilo elegante pero informal. Algunos asistentes locales van de traje, aunque es frecuente ver pantalones de vestir o vaqueros con chaqueta. Las noches de enero junto al mar son templadas, pero una prenda ligera de abrigo resulta útil para el paseo por la orilla.
   - q: ¿Qué más hay cerca del auditorio?
-    a: A la salida misma se extienden el Paseo de Las Canteras y sus bares de tapas, y el Palacio de Congresos de Canarias está justo al lado. Vegueta, el casco antiguo de Las Palmas, y el museo Casa de Colón quedan a un corto trayecto en guagua.
+    a: A la salida misma se extienden el Paseo de Las Canteras y sus bares de tapas, y el Palacio de Congresos de Canarias está en el mismo edificio. Vegueta, el casco antiguo de Las Palmas, y el museo Casa de Colón quedan a un corto trayecto en guagua.
 ---
 
 ## Orquestas en pleno invierno atlántico
@@ -28,11 +28,11 @@ Su gran atractivo es el calendario. En enero, la mayoría de las salas de concie
 
 En la punta occidental de la playa de Las Canteras se alza el Auditorio Alfredo Kraus, un macizo bloque revestido de piedra. Obra del arquitecto catalán Óscar Tusquets, abrió sus puertas en 1997. Su nombre rinde homenaje al tenor Alfredo Kraus, nacido en Las Palmas en 1927.
 
-La sala sinfónica principal rompe con una de las normas del diseño de auditorios: tras el escenario, un alto ventanal enmarca el Atlántico abierto, de modo que la orquesta toca con el océano de fondo. Desde las filas superiores y los palcos laterales se disfruta de la vista más amplia. Justo al lado se encuentra el Palacio de Congresos de Canarias, y ambos edificios dan a una amplia plaza frente al mar.
+La sala sinfónica principal rompe con una de las normas del diseño de auditorios: tras el escenario, un alto ventanal enmarca el Atlántico abierto, de modo que la orquesta toca con el océano de fondo. Desde las filas superiores y los palcos laterales se disfruta de la vista más amplia. El Palacio de Congresos de Canarias forma parte del propio auditorio, que da a una amplia plaza frente al mar.
 
 ## Cómo llegar a Las Canteras y al auditorio
 
-La mayoría de los visitantes se aloja a lo largo de Las Canteras o en los alrededores del Parque Santa Catalina. Desde cualquiera de las dos zonas, al auditorio se llega con un paseo llano por el Paseo de Las Canteras, que bordea la playa. Otras opciones:
+La mayoría de los visitantes se aloja a lo largo de Las Canteras o en los alrededores del Parque Santa Catalina. Desde cualquiera de las dos zonas, al auditorio se llega con un paseo llano por el Paseo de Las Canteras, que bordea la playa. Cómo llegar:
 
 - **A pie:** el paseo recorre toda la playa y termina en la plaza del auditorio.
 - **En guagua urbana:** las guaguas amarillas de Guaguas Municipales dan servicio al barrio de Guanarteme, situado detrás del auditorio.

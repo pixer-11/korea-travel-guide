@@ -17,16 +17,16 @@ eventFactsAsked: true
 tags:
   - kaohsiung
   - event
-quickAnswer: 'Westlife 25: The Anniversary World Tour Kaohsiung is dated January 30, 2027, a Saturday, at Kaohsiung Arena in the city''s Zuoying District. The venue sits directly above Kaohsiung Arena Station (R14) on the MRT Red Line, which also serves the airport and the high-speed rail station. Tickets for Taiwanese arena shows usually go through the big local platforms.'
+quickAnswer: 'Westlife 25: The Anniversary World Tour Kaohsiung is dated January 30, 2027, a Saturday, at Kaohsiung Arena in the city''s Zuoying District. The venue is a short walk from Exit 5 of Kaohsiung Arena Station (R14) on the MRT Red Line, which also serves the airport and the high-speed rail station. Tickets for Taiwanese arena shows usually go through the big local platforms.'
 faq:
   - q: When and where is Westlife playing in Kaohsiung?
     a: The date is Saturday, January 30, 2027, and the venue is Kaohsiung Arena (高雄巨蛋) on Bo'ai Road in Zuoying District. It is part of Westlife's 25th Anniversary World Tour.
   - q: How do I get to Kaohsiung Arena by public transport?
-    a: Take the MRT Red Line to Kaohsiung Arena Station (R14), which sits beside the venue. The same line runs direct from Kaohsiung International Airport (R4) and from Zuoying (R16), where the high-speed rail from Taipei arrives.
+    a: Take the MRT Red Line to Kaohsiung Arena Station (R14) and walk to the venue from Exit 5. The same line runs direct from Kaohsiung International Airport (R4) and from Zuoying (R16), where the high-speed rail from Taipei arrives.
   - q: Where are tickets sold for concerts at Kaohsiung Arena?
     a: Big concerts in Taiwan usually sell through local platforms such as tixCraft, KKTIX or ibon. The promoter picks the platform for each show, and that seller's page carries the seat map and prices. Fans generally avoid unofficial resale.
   - q: Where can I eat near Kaohsiung Arena before the show?
-    a: Ruifeng Night Market is a few minutes' walk south and is busy on Saturday evenings. Look for grilled squid, oyster omelettes and bubble tea. Hanshin Arena shopping mall across the road has an indoor food court.
+    a: Ruifeng Night Market is a short walk away and is busy on Saturday evenings. Look for grilled squid, oyster omelettes and bubble tea. The adjoining Hanshin Arena shopping mall has an indoor food court.
   - q: What is the weather like in Kaohsiung in late January?
     a: It's the dry season, with mild, often sunny days and cooler evenings, so a light jacket is enough. The concert falls a week before Lunar New Year, when trains and hotels across Taiwan get busier.
 aiGenerated: true
@@ -44,6 +44,7 @@ heroImage:
 eventOrganizer:
   name: Live Nation Taiwan
   url: https://www.livenation.com.tw/event/westlife-25-the-anniversary-world-tour-kaohsiung-tickets-edp1686626
+updatedDate: '2026-12-24'
 ---
 
 ## Twenty-five years, one Saturday in Zuoying
@@ -74,7 +75,7 @@ Floor sections at Taiwanese arena concerts are usually seated and numbered rathe
 
 ## Riding the Red Line to R14
 
-The MRT is the easy way in. Kaohsiung Arena Station (R14, 巨蛋站) on the Red Line sits at the arena's doorstep. Exits are signposted for the dome and for the Hanshin Arena shopping mall across the road.
+The MRT is the easy way in. Kaohsiung Arena Station (R14, 巨蛋站) on the Red Line is a short walk from the arena. Use Exit 5 for the dome and the adjoining Hanshin Arena shopping mall.
 
 The same Red Line links most arrivals:
 
@@ -86,7 +87,7 @@ Most visitors from Taipei take the high-speed rail to Zuoying, which runs in abo
 
 ## Ruifeng Night Market before the doors
 
-The arena's best neighbour is a car park full of food stalls. Ruifeng Night Market (瑞豐夜市) sits a few minutes' walk south of the dome. It's one of Kaohsiung's best-known night markets, and Saturday is one of its busiest evenings.
+The arena's best neighbour is a car park full of food stalls. Ruifeng Night Market (瑞豐夜市) is a short walk from the dome, near Exit 1 of Kaohsiung Arena Station. It's one of Kaohsiung's best-known night markets, and Saturday is one of its busiest evenings.
 
 Stalls pack the aisles tightly, so arriving with a plan helps. Look out for these:
 
@@ -95,7 +96,7 @@ Stalls pack the aisles tightly, so arriving with a plan helps. Look out for thes
 - **Bubble tea**, from more stands than you can count
 - **Stinky tofu**, which you will find by nose alone
 
-Concert nights draw fans here for a pre-show dinner. Plenty also wander back after the encore while the stalls are still lit. Across the street, Hanshin Arena's food court offers a sit-down, air-conditioned alternative.
+Concert nights draw fans here for a pre-show dinner. Plenty also wander back after the encore while the stalls are still lit. Back at the arena complex, Hanshin Arena's food court offers a sit-down, air-conditioned alternative.
 
 ## Getting in and out with the regulars
 
@@ -115,4 +116,4 @@ Late January is dry-season Kaohsiung. Days are mild and often sunny, and evening
 
 The date also falls a week before Lunar New Year on February 6, 2027. Trains and hotels across Taiwan get busier as families travel home. Visitors usually stay around Zuoying or near Central Park and Formosa Boulevard, all a few stops from the arena on the Red Line.
 
-A free daytime fills easily nearby. Lotus Pond (蓮池潭) is one stop north, with the Dragon and Tiger Pagodas standing over the water. Pier-2 Art Center and the ferry to Cijin Island are further south. Both reward a slow Saturday morning before an evening of songs you have known for half your life.
+A free daytime fills easily nearby. For the Dragon and Tiger Pagodas at Lotus Pond (蓮池潭), take the Red Line one stop north to Ecological District (R15), then catch a connecting bus. Pier-2 Art Center and the ferry to Cijin Island are further south. Both reward a slow Saturday morning before an evening of songs you have known for half your life.

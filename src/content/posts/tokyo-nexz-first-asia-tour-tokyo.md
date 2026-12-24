@@ -42,6 +42,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://eplus.jp/nexz/
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights in Chōfu
@@ -54,9 +55,9 @@ NEXZ is the JYP Entertainment boy group formed through Nizi Project Season 2, th
 
 The arena is the main hall of Musashino Forest Sport Plaza. It sits right beside Ajinomoto Stadium, home ground of FC Tokyo, in a flat stretch of sports grounds and parkland in Chōfu.
 
-- **Station:** Tobitakyu, Keio Line, a few minutes' walk south to the arena.
+- **Station:** Tobitakyu on the Keio Line, about five minutes' walk from the north exit to the arena.
 - **From Shinjuku:** Keio Line westbound. Limited express trains skip Tobitakyu, so riders usually change to a local at Chōfu.
-- **Seiyu side:** the Seibu Tamagawa Line's Tama Station is a longer walk away.
+- **Seibu Line:** the Seibu Tamagawa Line's Tama Station is a longer walk away.
 - **After the show:** expect a slow platform at Tobitakyu, which is a small suburban station built for commuters, not arena crowds.
 
 The arena's lockers are limited, and Tobitakyu has only a handful. Fans carrying large bags often leave them at coin lockers in Shinjuku or Chōfu.

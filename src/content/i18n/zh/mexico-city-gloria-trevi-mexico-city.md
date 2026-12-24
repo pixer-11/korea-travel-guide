@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-gloria-trevi-mexico-city
-srcHash: '6a9d381b252d'
+srcHash: '502546df0061'
 title: 格洛丽亚·特雷维墨西哥城演唱会：日期、门票与场馆（墨西哥城）
 description: 格洛丽亚·特雷维墨西哥城演唱会日期为2027年1月22日，场馆是国家礼堂（Auditorio Nacional）。礼堂位于改革大道（Paseo de la Reforma）旁，紧挨查普尔特佩克森林公园（Bosque de Chapultepec）。
 quickAnswer: 格洛丽亚·特雷维墨西哥城演唱会日期为2027年1月22日，场馆是国家礼堂（Auditorio Nacional）。礼堂位于改革大道（Paseo de la Reforma）旁，紧挨查普尔特佩克森林公园（Bosque de Chapultepec）。最近的地铁站是7号线礼堂站（Auditorio），出站几乎就到礼堂台阶下。场馆官网auditorio.com.mx上有演出日程，也列出了授权售票方。
@@ -60,7 +60,7 @@ faq:
 
 礼堂所在的这一带，足够消磨一个下午。隔着改革大道，波兰科区街道规整，餐馆和咖啡馆一路延伸到马萨里克总统大道（Avenida Presidente Masaryk）。从塔可小店到正式餐厅应有尽有，许多观众都在这里吃完饭再去看演出。
 
-在公园一侧，沿改革大道往东步行不远，便是**国家人类学博物馆**（Museo Nacional de Antropología）。单是馆内那块阿兹特克太阳石，就值得花上一两个小时。**塔马约博物馆**（Museo Tamayo）和**查普尔特佩克森林公园**（Bosque de Chapultepec）第一区的步道也都近在咫尺。
+沿改革大道往东走一小段，再穿过大道，就能到达**国家人类学博物馆**（Museo Nacional de Antropología）。单是馆内那块阿兹特克太阳石，就值得花上一两个小时。**塔马约博物馆**（Museo Tamayo）和**查普尔特佩克森林公园**（Bosque de Chapultepec）第一区的步道也都近在咫尺。
 
 主厅旁边就是**礼堂月亮厅**（Lunario del Auditorio），这是同一综合体旗下规模较小的俱乐部式场地。要找个地标和朋友碰头，记住它会很方便。
 

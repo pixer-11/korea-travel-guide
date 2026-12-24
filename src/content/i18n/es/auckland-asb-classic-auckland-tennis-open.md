@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: auckland-asb-classic-auckland-tennis-open
-srcHash: '97b29d0aa3fd'
+srcHash: '12c6ddbb2cf2'
 title: 'ASB Classic (Abierto de Tenis de Auckland): fechas, entradas y sede (Auckland)'
 description: El ASB Classic (Abierto de Tenis de Auckland) 2027 se disputará del 4 al 16 de enero en el Manuka Doctor Arena, situado en Stanley Street, en el barrio de Parnell (Auckland). La organización publica en su web oficial las entradas y el orden de juego de cada jornada.
-quickAnswer: El ASB Classic (Abierto de Tenis de Auckland) 2027 se disputará del 4 al 16 de enero en el Manuka Doctor Arena, situado en Stanley Street, en el barrio de Parnell (Auckland). La organización publica en su web oficial las entradas y el orden de juego de cada jornada. En el cuadro de 2027 figuran los vigentes campeones, Jakub Menšík y Elina Svitolina. Desde Britomart y el centro de la ciudad se llega a las pistas a pie.
+quickAnswer: El ASB Classic (Abierto de Tenis de Auckland) 2027 se disputará del 4 al 16 de enero en el Manuka Doctor Arena, situado en Stanley Street, en el barrio de Parnell (Auckland). La organización publica en su web oficial las entradas y el orden de juego de cada jornada. En el cuadro de 2027 figuran los vigentes campeones, Jakub Menšík y Elina Svitolina. Las pistas quedan a unos 10 minutos a pie de la estación de Parnell.
 faq:
   - q: ¿Cuándo se celebra el ASB Classic 2027?
     a: La edición de 2027 tendrá lugar del 4 al 16 de enero en el Manuka Doctor Arena, en Parnell (Auckland). Por tradición, la primera semana corresponde al torneo femenino (WTA) y la segunda, al masculino (ATP).
   - q: ¿Quién juega en el ASB Classic 2027?
     a: 'Los dos vigentes campeones figuran en el cuadro de 2027: Elina Svitolina en el femenino y Jakub Menšík en el masculino. En la web oficial de la organización se pueden consultar la lista completa de jugadores y el orden de juego de cada jornada.'
   - q: ¿Cómo se llega al Manuka Doctor Arena?
-    a: El recinto se encuentra en Stanley Street, en Parnell. La mayoría del público va caminando desde el Britomart Transport Centre, terminal céntrica de los trenes y de muchos autobuses de Auckland; el paseo dura unos 15–20 minutos. Durante las sesiones apenas hay aparcamiento en los alrededores.
+    a: El recinto se encuentra en Stanley Street, en Parnell. Tome un tren de la línea South City hasta la estación de Parnell y camine unos 10 minutos hasta el recinto. Durante las sesiones apenas hay aparcamiento en los alrededores.
   - q: ¿Qué conviene llevar para pasar una jornada de tenis en Auckland?
     a: Las gradas están al aire libre en pleno verano, y la radiación ultravioleta en Auckland es muy intensa. Los asiduos llevan sombrero, gafas de sol, protector solar y un chubasquero ligero por si cae algún chaparrón, y procuran que el bolso sea pequeño.
   - q: ¿Qué se puede hacer cerca de la sede del ASB Classic?
@@ -37,9 +37,9 @@ Este relevo entre semanas resulta decisivo para quien solo pase en Auckland una 
 
 ## Cómo llegar al Manuka Doctor Arena
 
-Como el recinto está cerca del centro financiero, la mayoría del público acude sin coche. Desde el **Britomart Transport Centre**, al pie de Queen Street, hay unos 15–20 minutos a pie: se camina hacia el este por Beach Road y luego se sube por Stanley Street. Britomart es el punto de partida más lógico, pues allí terminan los trenes de todas las líneas de Auckland y muchos autobuses.
+Como el recinto está cerca del centro financiero, la mayoría del público acude sin coche. Desde la **estación de Waitematā**, en Britomart, tome la línea South City hacia Newmarket vía Parnell y baje en Parnell, a unos 10 minutos a pie del recinto.
 
-Quienes llegan en ferri desde Devonport o Waiheke desembarcan en la terminal Downtown y hacen el mismo recorrido, con unos pocos minutos más de paseo. En Parnell escasea el aparcamiento durante las sesiones del torneo. Los visitantes alojados en el centro o en el propio Parnell suelen ir andando, y para las sesiones nocturnas se recurre a los vehículos con conductor contratados por aplicación.
+Si llega en ferri desde Devonport o Waiheke a la terminal Downtown, puede caminar hasta la cercana estación de Waitematā y tomar el mismo tren. En Parnell escasea el aparcamiento durante las sesiones del torneo. Los visitantes alojados en el centro o en el propio Parnell suelen ir andando, y para las sesiones nocturnas se recurre a los vehículos con conductor contratados por aplicación.
 
 ## Cambios de lado y buenos modales en la grada
 

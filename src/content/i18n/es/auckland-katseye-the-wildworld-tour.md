@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: auckland-katseye-the-wildworld-tour
-srcHash: 'a33b7e7cfb76'
+srcHash: 'e85ca52ded96'
 title: 'KATSEYE: The Wildworld Tour en Auckland: fechas, entradas y recinto'
 description: The Wildworld Tour de KATSEYE tiene dos fechas en Auckland, el 5 y el 6 de marzo de 2027. Ambos conciertos son en el Spark Arena de Mahuhu Crescent, a poca distancia a pie al este de Britomart.
 quickAnswer: 'The Wildworld Tour de KATSEYE tiene dos fechas en Auckland: el 5 y el 6 de marzo de 2027. Los dos conciertos son en el Spark Arena, situado en Mahuhu Crescent, a un corto paseo al este de Britomart. La promotora es Live Nation New Zealand, y tanto la venta de entradas como los horarios se gestionan a través de ticketmaster.co.nz.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: La página oficial de venta es ticketmaster.co.nz, y Live Nation New Zealand actúa como promotora. Ticketmaster publica los precios, las zonas de asientos y los horarios de cada noche.
   - q: ¿Cómo se llega al Spark Arena?
-    a: La mayoría del público va en transporte público. Britomart, el principal nudo de trenes, autobuses y ferris, queda a unos 10 minutos a pie hacia el oeste por Quay Street y Beach Road. En las noches de concierto, los aparcamientos de los alrededores de Quay Park se llenan enseguida.
+    a: La mayoría del público va en transporte público. Desde la estación de Waitematā, en Britomart, camine por Britomart Place y Beach Road hasta Mahuhu Crescent. En las noches de concierto, los aparcamientos de los alrededores de Quay Park se llenan enseguida.
   - q: ¿La pista es de pie o con asientos?
     a: En los conciertos de pop del Spark Arena, la pista suele ser de entrada general de pie y está rodeada de gradas con asientos. La distribución de cada noche aparece en la ficha del evento en Ticketmaster.
   - q: ¿Dónde se puede comer cerca antes o después del concierto?
@@ -36,7 +36,7 @@ El Spark Arena es el principal pabellón cubierto de Auckland. Se encuentra en Q
 
 La mayoría del público llega en transporte público:
 
-- **En tren o autobús:** Britomart, el principal nudo ferroviario y de autobuses de la ciudad, queda a unos 10 minutos a pie hacia el oeste por Quay Street y Beach Road.
+- **En tren o autobús:** desde la estación de Waitematā, en Britomart, siga por Britomart Place y Beach Road hasta Mahuhu Crescent.
 - **En ferri:** la terminal Downtown Ferry Terminal está junto a Britomart, así que quienes vienen de Devonport o Waiheke recorren el mismo trayecto a pie.
 - **A pie desde el centro financiero:** los hoteles de Queen Street están a 15–20 minutos caminando.
 - **En coche:** en las noches de concierto los aparcamientos de los alrededores de Quay Park se llenan enseguida, y a la salida las calles se colapsan.

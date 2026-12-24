@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-iu-world-tour-concert
-srcHash: '945661437ede'
+srcHash: 'cc44d7ded863'
 title: 'Gira mundial de IU en Bangkok: fechas, entradas y recinto'
 description: La gira mundial de IU tiene dos fechas en Bangkok, el 16 y el 17 de enero de 2027. Ambas noches el escenario es el Estadio Nacional Rajamangala, en el barrio de Hua Mak, al este de la ciudad.
 quickAnswer: La gira mundial de IU tiene dos fechas en Bangkok, el 16 y el 17 de enero de 2027. Las dos noches el recinto es el Estadio Nacional Rajamangala, situado en Hua Mak, al este de la ciudad. El promotor de la gira y su plataforma oficial de venta de entradas son quienes publican las entradas, los planos de asientos y los precios. Como ninguna estación de tren queda junto a las puertas del estadio, los fans suelen combinar el Airport Rail Link con un breve trayecto en taxi o en Grab.
@@ -83,7 +83,7 @@ Al planear la vuelta conviene tener presente el horario nocturno del Airport Rai
 
 ## Dónde se alojan y comen los fans
 
-La mayoría de los visitantes extranjeros se aloja en el centro y se desplaza hasta Hua Mak. Los hoteles próximos al Airport Rail Link, en Phaya Thai, Ratchaprarop y Makkasan, gozan de gran aceptación porque simplifican el trayecto, y además tienen conexión con el BTS y el MRT.
+La mayoría de los visitantes extranjeros se aloja en el centro y se desplaza hasta Hua Mak. Los hoteles próximos al Airport Rail Link, en Phaya Thai, Ratchaprarop y Makkasan, son populares porque facilitan el trayecto, con conexión al BTS en Phaya Thai y al MRT en Makkasan.
 
 Para quien prefiera quedarse cerca del estadio, la zona de **Ramkhamhaeng** y **Bang Kapi** cuenta con abundantes hoteles económicos y apartamentos con servicios, pensados sobre todo para estudiantes y viajeros de negocios locales. Es una estancia más tranquila, con más comida callejera y menos bares.
 

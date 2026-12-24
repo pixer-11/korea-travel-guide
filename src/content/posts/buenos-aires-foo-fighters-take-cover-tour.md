@@ -1,6 +1,6 @@
 ---
 title: 'Foo Fighters - Take Cover Tour: Dates, Tickets & Venue (Buenos Aires)'
-description: 'Foo Fighters - Take Cover Tour in Buenos Aires has one date: February 25, 2027, at Estadio Monumental de River Plate in the Núñez neighbourhood.'
+description: 'Foo Fighters - Take Cover Tour in Buenos Aires has one date: February 25, 2027, at Estadio Monumental de River Plate in the Belgrano neighbourhood.'
 country: Argentina
 region: Buenos Aires
 category: event
@@ -28,12 +28,12 @@ gallery: []
 tags:
   - buenos aires
   - event
-quickAnswer: 'Foo Fighters - Take Cover Tour in Buenos Aires has one date: February 25, 2027, at Estadio Monumental de River Plate in the Núñez neighbourhood. Tickets are sold through the promoter''s authorised platform. Most fans reach the stadium on the Tren Mitre to Belgrano C or Núñez, or on Subte Line D, then walk the last stretch.'
+quickAnswer: 'Foo Fighters - Take Cover Tour in Buenos Aires has one date: February 25, 2027, at Estadio Monumental de River Plate in the Belgrano neighbourhood. Tickets are sold through the promoter''s authorised platform. Most fans reach the stadium on the Tren Mitre to Belgrano C or Núñez, or on Subte Line D, then walk the last stretch.'
 faq:
   - q: When and where is the Foo Fighters Take Cover Tour show in Buenos Aires?
-    a: The date is February 25, 2027, and the venue is Estadio Monumental de River Plate, on Avenida Figueroa Alcorta in Núñez.
+    a: The date is February 25, 2027, and the venue is Estadio Monumental de River Plate, on Avenida Figueroa Alcorta in Belgrano.
   - q: What is the best public transport to Estadio Monumental?
-    a: The Tren Mitre to Belgrano C or Núñez stations, or Subte Line D to Congreso de Tucumán or Juramento. From any of them, expect a walk of roughly 15–20 minutes.
+    a: Take the Tren Mitre to Belgrano C or Núñez, or Subte Line D to Congreso de Tucumán. Allow extra walking time from the Subte.
   - q: Where do visitors usually stay for a Monumental concert?
     a: Belgrano, Palermo and Recoleta are the usual choices. They have plenty of hotels and are a short train or taxi ride from the stadium.
   - q: What should I expect at the entrance?
@@ -47,23 +47,24 @@ eventOffers:
 eventOrganizer:
   name: DF Entertainment
   url: https://dfentertainment.com/shows/foo-fighters
+updatedDate: '2026-12-24'
 ---
 
 ## One night at River's ground
 
 The Buenos Aires date is February 25, 2027. The venue is Estadio Monumental de River Plate, home of Club Atlético River Plate. It is part of Foo Fighters' Take Cover Tour.
 
-The Monumental opened in 1938 and hosted the 1978 World Cup final. It is a steep concrete bowl on Avenida Figueroa Alcorta in Núñez, close to the Río de la Plata. For a stadium rock band like Foo Fighters, whose catalogue runs back to Dave Grohl's 1995 debut album, a football ground this size fits.
+The Monumental opened in 1938 and hosted the 1978 World Cup final. It is a steep concrete bowl on Avenida Figueroa Alcorta in Belgrano, close to the Río de la Plata. For a stadium rock band like Foo Fighters, whose catalogue runs back to Dave Grohl's 1995 debut album, a football ground this size fits.
 
-## Getting to Núñez
+## Getting to the stadium
 
-Driving is a poor option. The police cordon around the stadium closes nearby streets for hours on show nights. Most fans use rail:
+Driving is a poor option. The police cordon around the stadium closes nearby streets for hours on show nights. Most fans use public transport:
 
-- **Tren Mitre (Tigre branch):** Belgrano C or Núñez stations, each roughly a 15–20 minute walk to the stadium.
-- **Subte Line D:** Congreso de Tucumán, Juramento or José Hernández, then a walk east along Monroe or Juramento.
-- **Buses:** many routes run along Avenida del Libertador and Avenida Cabildo, both a short walk from the gates.
+- **Tren Mitre (Tigre branch):** get off at Belgrano C or Núñez and walk to the stadium.
+- **Subte Line D:** get off at Congreso de Tucumán and allow for a long walk to the stadium.
+- **Buses:** many routes run along Avenida del Libertador and Avenida Cabildo, but the walk to the gates is shorter from Libertador.
 
-Visitors usually stay in Belgrano, Palermo or Recoleta. All three are a short train or taxi ride from Núñez.
+Visitors usually stay in Belgrano, Palermo or Recoleta. All three are a short train or taxi ride from the stadium.
 
 ## Tickets, sectors and the heat
 

@@ -37,7 +37,7 @@ faq:
   - q: What is the weather like in Gisborne in late January?
     a: 'It is high summer: long, warm days and strong UV, even when it''s cloudy. Runners and spectators usually wear sunscreen, a hat and sunglasses.'
   - q: What is there to do nearby after the race?
-    a: Swim at Waikanae Beach, walk up Titirangi (Kaiti Hill) to the lookout and the Cook landing site, visit Tairāwhiti Museum or a Chardonnay cellar door. With a car you can reach Eastwood Hill Arboretum or the Rere Rockslide.
+    a: Swim at Waikanae Beach, visit the Cook landing site at the foot of Titirangi (Kaiti Hill), walk up to the lookout or visit Tairāwhiti Museum or a Chardonnay cellar door. With a car you can reach Eastwood Hill Arboretum or the Rere Rockslide.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'

@@ -41,6 +41,7 @@ faq:
     a: Cash and Octopus are widely accepted, and many stalls take mobile wallets such as Alipay HK, WeChat Pay or PayMe. Card acceptance varies from stall to stall.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A city park turned into a market grid
@@ -69,7 +70,7 @@ Free samples are a large part of the experience. Many stalls hand out tastes of 
 
 ## Getting to Victoria Park
 
-The MTR Island Line serves the park from two sides. Tin Hau Station, Exit A2, puts you a short walk from the park's eastern edge. Causeway Bay Station, Exit E, leads onto Great George Street, and the park lies a few minutes north across Gloucester Road.
+The MTR Island Line serves the park from two sides. Tin Hau Station, Exit A2, puts you a short walk from the park's eastern edge. From Causeway Bay Station, Exit E, walk east along Great George Street to the park entrance.
 
 Taxis drop off along Causeway Road and Hing Fat Street. Trams along Causeway Road stop close by and suit anyone coming from Central or North Point. Parking around Causeway Bay is scarce during the expo, so most visitors use public transport.
 

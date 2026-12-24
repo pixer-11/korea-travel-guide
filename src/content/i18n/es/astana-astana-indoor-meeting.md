@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-astana-indoor-meeting
-srcHash: 'fe8872d2b603'
+srcHash: '531e104e7f0f'
 title: 'Mitin de Pista Cubierta de Astaná: fechas, entradas y sede (Astaná)'
 description: El Mitin de Pista Cubierta de Astaná, cuya denominación oficial es IV Mitin de Pista Cubierta de Astaná por los Premios Amin Tuyakov, figura en el calendario de World Athletics con fecha del 30 de enero de 2027.
 quickAnswer: El Mitin de Pista Cubierta de Astaná, cuya denominación oficial es IV Mitin de Pista Cubierta de Astaná por los Premios Amin Tuyakov, figura en el calendario de World Athletics con fecha del 30 de enero de 2027. La sede es el complejo de atletismo QAZAQSTAN (Track & Field complex QAZAQSTAN), en Astaná (Kazajistán). Al tratarse de una competición de una sola jornada en pleno invierno kazajo, la mayoría de los visitantes combina el abrigo del pabellón con un breve recorrido por los monumentos de la margen izquierda de la capital.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué frío hace en Astaná a finales de enero?
     a: Muchísimo. Astaná es una de las capitales más frías del mundo y, a finales de enero, las temperaturas suelen quedarse muy por debajo de cero, a lo que se suma el viento. Lo habitual es ir con ropa de invierno completa y dejarla en el guardarropa del pabellón.
   - q: ¿Qué más se puede visitar en Astaná durante los días del mitin?
-    a: 'El complemento clásico son los monumentos de la margen izquierda: la torre Bayterek, el centro comercial Khan Shatyr con forma de tienda de campaña, la esfera Nur Alem de la Expo 2017 y la mezquita Hazrat Sultan. Varios de ellos son espacios cubiertos, algo que se agradece en enero.'
+    a: El recorrido clásico incluye la torre Bayterek, el centro comercial Khan Shatyr con forma de tienda de campaña y la esfera Nur Alem de la Expo 2017 en la margen izquierda, además de la mezquita Hazrat Sultan en la derecha. Varios de ellos son espacios cubiertos, algo que se agradece en enero.
 ---
 
 A finales de enero, el viento de la estepa barre Astaná sin encontrar obstáculos, y durante semanas enteras la ciudad no sale de temperaturas muy inferiores a cero. Dentro del complejo de atletismo QAZAQSTAN (Track & Field complex QAZAQSTAN), en cambio, los velocistas sueltan las piernas en camiseta de tirantes junto a un óvalo con curvas peraltadas. Ese contraste es precisamente lo que justifica acudir aquí a una competición en pista cubierta.
@@ -70,7 +70,7 @@ Una competición de una sola jornada deja tiempo para conocer la ciudad. La arqu
 - **Torre Bayterek**: la columna blanca coronada por una esfera dorada, en cuyo interior hay un mirador.
 - **Khan Shatyr**: el inmenso centro comercial con forma de tienda de campaña diseñado por Norman Foster, un lugar cálido para pasear en una tarde gélida.
 - **Nur Alem**: la gigantesca esfera de cristal construida para la Expo 2017, que hoy alberga un museo dedicado a la energía del futuro.
-- **Mezquita Hazrat Sultan**: una de las mayores mezquitas de Asia Central, de cúpulas blancas, abierta a los visitantes respetuosos fuera de las horas de oración.
+- **Mezquita Hazrat Sultan**: en la margen derecha del río, esta gran mezquita de cúpulas blancas recibe a los visitantes respetuosos fuera de las horas de oración.
 
 A finales de enero los días son cortos. Lo habitual es hacer turismo por la mañana y a primera hora de la tarde, y después buscar refugio bajo techo. Como los edificios de la margen izquierda se iluminan al anochecer, sigue mereciendo la pena pasar por delante de ellos en taxi por la noche.
 

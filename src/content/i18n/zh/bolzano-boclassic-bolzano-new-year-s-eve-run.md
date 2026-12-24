@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bolzano-boclassic-bolzano-new-year-s-eve-run
-srcHash: '9b11ebebe5f3'
+srcHash: '2cbce9e6d620'
 title: BOclassic博尔扎诺跨年长跑：日期、门票与场地（博尔扎诺）
 description: BOclassic博尔扎诺跨年长跑是当地圣西尔维斯特长跑（Corsa di San Silvestro）的第52届赛事，日期为2026年12月31日，起终点均设在老城区的瓦尔特广场（Piazza Walther）。
 quickAnswer: BOclassic博尔扎诺跨年长跑是当地圣西尔维斯特长跑（Corsa di San Silvestro）的第52届赛事，日期为2026年12月31日，起终点均设在老城区的瓦尔特广场（Piazza Walther）。精英组参赛选手包括耶曼·克里帕（Yeman Crippa）和米科尔·马约里（Micol Majori）。各项大众组比赛的赛程与报名信息由主办方发布在boclassic.it上。
@@ -15,7 +15,7 @@ faq:
   - q: 精英组有哪些选手？
     a: 精英组参赛选手包括耶曼·克里帕和米科尔·马约里。完整的参赛名单见官方网站。
   - q: 从火车站怎么去瓦尔特广场？
-    a: 博尔扎诺火车站（Bolzano/Bozen）位于布伦纳铁路线上。出站后沿车站大道（Viale Stazione）向北步行约五分钟，即可到达瓦尔特广场。
+    a: 博尔扎诺火车站（Bolzano/Bozen）位于布伦纳铁路线上。出站后沿车站大道（Viale della Stazione）步行不远，即可到达瓦尔特广场。
 ---
 
 ## 绕着大教堂跑完一年中的最后一场比赛
@@ -62,7 +62,7 @@ BOclassic每年12月31日举行。起点和终点都在瓦尔特广场，整条�
 
 ## 12月31日如何前往博尔扎诺
 
-博尔扎诺位于连接维罗纳和因斯布鲁克的布伦纳铁路线上，区域列车和长途列车都停靠博尔扎诺火车站（Bolzano/Bozen）。出站后沿车站大道（Viale Stazione）向北走，一路平坦，约五分钟即可到达瓦尔特广场。
+博尔扎诺位于连接维罗纳和因斯布鲁克的布伦纳铁路线上，区域列车和长途列车都停靠博尔扎诺火车站（Bolzano/Bozen）。出站后沿车站大道（Viale della Stazione）走一小段平路，即可到达瓦尔特广场。
 
 老城区大部分是步行区，比赛期间还会有更多路段封闭。从周边山谷开车进城的人，把车停在市中心边缘的停车楼最为方便。在当地跨年的游客通常会住在老城区或火车站附近，去哪里都能步行。
 

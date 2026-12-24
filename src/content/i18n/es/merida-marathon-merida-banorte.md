@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-marathon-merida-banorte
-srcHash: 'd019854e43cb'
+srcHash: 'af20948cb785'
 title: 'Marathon Mérida Banorte: fechas, inscripción y sede (Mérida)'
 description: El Marathon Mérida Banorte 2027 es el domingo 10 de enero de 2027 en Mérida, Yucatán. La salida y la meta están en el Monumento a la Patria, sobre el Paseo de Montejo.
 quickAnswer: El Marathon Mérida Banorte 2027 es el domingo 10 de enero de 2027 en Mérida, Yucatán. Tanto la salida como la meta están en el Monumento a la Patria, sobre el Paseo de Montejo. La carrera forma parte de los festejos por el 485 aniversario de la ciudad. Los corredores se inscriben por los canales oficiales del organizador; el público no necesita entrada para verla desde el bulevar.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué clima suele hacer el día de la carrera?
     a: Enero es el mes más fresco en Mérida y las mañanas son templadas. Aun así, el calor aprieta hacia el final de la mañana, por lo que el público suele buscar la sombra a lo largo del Paseo de Montejo.
   - q: ¿Qué hay cerca de la salida?
-    a: Sobre el mismo Paseo de Montejo se encuentran el Palacio Cantón, sede del Museo Regional de Antropología, la Quinta Montes Molina y las Casas Gemelas. La Plaza Grande y la Catedral de San Ildefonso quedan a poca distancia a pie, hacia el sur.
+    a: Sobre el mismo Paseo de Montejo se encuentran el Palacio Cantón, sede del Museo Regional de Antropología, la Quinta Montes Molina y las Casas Gemelas. Si va a pie desde el monumento hasta la Plaza Grande y la Catedral de San Ildefonso, hacia el sur, reserve tiempo suficiente para el recorrido.
 ---
 
 ## Una meta labrada en piedra
@@ -67,6 +67,6 @@ En Mérida, recuperarse después de la carrera suele significar comida yucateca.
 - **Sopa de lima**: caldo ligero con pollo, tiras de tortilla frita y la lima de la región
 - **Marquesitas**: crepas enrolladas con queso edam que, al caer la tarde, se venden en carritos alrededor de las plazas
 
-Para la noche, la parada obligada es la Plaza Grande, la plaza principal. Frente a ella se levantan la Catedral de San Ildefonso, una de las más antiguas del continente americano, y la Casa de Montejo, cuya portada de piedra labrada data de la década de 1540. Ambas quedan a un paseo corto hacia el sur del bulevar.
+Para la noche, la parada obligada es la Plaza Grande, la plaza principal. Frente a ella se levantan la Catedral de San Ildefonso, una de las más antiguas del continente americano, y la Casa de Montejo, cuya portada de piedra labrada data de la década de 1540. Ambas se encuentran en el Centro Histórico, al sur del Paseo de Montejo.
 
 Quienes alargan la estancia suelen añadir una excursión de un día. Las ruinas de Uxmal y los cenotes del interior quedan al alcance, igual que la costa del Golfo en Progreso, a unos cuarenta minutos al norte.

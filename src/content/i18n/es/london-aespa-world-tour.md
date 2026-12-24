@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: london-aespa-world-tour
-srcHash: '2d56933efa08'
+srcHash: '0dfc2e952f9f'
 title: 'Gira mundial de aespa: fechas, entradas y recinto (Londres)'
 description: La gira mundial de aespa llega a Londres el sábado 16 January 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto.
-quickAnswer: La gira mundial de aespa llega a Londres el sábado 16 January 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto. Justo debajo se encuentra la estación de North Greenwich, de la línea Jubilee, por donde entra y sale la mayoría del público.
+quickAnswer: La gira mundial de aespa llega a Londres el sábado 16 January 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto. Para llegar al recinto, cruce la plaza desde la estación de North Greenwich, de la línea Jubilee, que utiliza la mayoría del público.
 faq:
   - q: ¿Cuándo y dónde actúa aespa en Londres dentro de su gira mundial?
     a: aespa actúa el sábado 16 January 2027 en el pabellón The O2, situado en la península de Greenwich, al sureste de Londres.

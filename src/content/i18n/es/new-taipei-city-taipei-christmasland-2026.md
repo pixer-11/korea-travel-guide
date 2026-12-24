@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-taipei-city-taipei-christmasland-2026
-srcHash: 'e01de3dbebf8'
+srcHash: 'f0b3baf89ee7'
 title: 'Taipei Christmasland 2026: fechas, entradas y recintos (Nuevo Taipéi)'
 description: Las fechas de Taipei Christmasland 2026 son del 13 de noviembre al 27 de diciembre. Ocupa cuatro zonas de Banqiao, en Nuevo Taipéi, con la plaza del Ayuntamiento, junto a la estación de Banqiao, como epicentro.
 quickAnswer: Las fechas de Taipei Christmasland 2026 son del 13 de noviembre al 27 de diciembre. Ocupa cuatro zonas de Banqiao, en Nuevo Taipéi, con la plaza del Ayuntamiento (New Taipei City Hall), junto a la estación de Banqiao, como epicentro. Las luces se encienden a diario de 17:30 a 23:00 y el espectáculo principal se proyecta sobre el Ayuntamiento cada media hora; el último con sonido es el de las 22:00. Por tradición, las instalaciones al aire libre son de acceso libre para cualquiera que quiera pasear entre ellas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hace falta entrada para Christmasland?
     a: En ediciones anteriores, las instalaciones al aire libre de la plaza eran de acceso libre. En la web oficial de los organizadores encontrará los detalles sobre las partes del programa de 2026 que requieran entrada, si las hubiera.
   - q: ¿Cómo se llega desde el centro de Taipéi?
-    a: Tome la línea azul del metro de Taipéi (línea Bannan) hasta la estación de Banqiao; el trayecto dura unos 20 minutos desde la estación Principal de Taipéi. En Banqiao también paran el tren de alta velocidad, los Ferrocarriles de Taiwán y la Línea Circular. Las salidas 2 y 3A son las más cercanas a la plaza del Ayuntamiento.
+    a: Tome la línea azul del metro de Taipéi (línea Bannan) hasta la estación de Banqiao, a unos 12 minutos de la estación Principal de Taipéi. En Banqiao también paran el tren de alta velocidad, los Ferrocarriles de Taiwán y la Línea Circular. Las salidas 2 y 3A son las más cercanas a la plaza del Ayuntamiento.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre dos y tres horas recorriendo las instalaciones de noche. Algunos aprovechan para visitar antes, durante el día, la Mansión y Jardín de la Familia Lin, cerca de la estación de Fuzhong.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Cada invierno, Banqiao se convierte en un auténtico decorado navideño. Organizado por el Departamento de Turismo y Viajes de Nuevo Taipéi, Taipei Christmasland es uno de los mayores eventos navideños de Taiwán. Las fechas de 2026 son del 13 de noviembre al 27 de diciembre, cuarenta y cinco días en total.
 
-El corazón de la celebración es la explanada abierta que se extiende a los pies del Ayuntamiento de Nuevo Taipéi (New Taipei City Hall). Como la torre se alza justo sobre la estación de Banqiao, quienes salen por los tornos se encuentran directamente con la decoración. El tema de 2026 es el viaje, con los personajes japoneses de Kanahei (Piske y el conejo rosa Usagi) como compañeros de ruta, y las instalaciones ocupan cuatro zonas entre las estaciones de Banqiao y Fuzhong.
+El corazón de la celebración es la explanada abierta que se extiende a los pies del Ayuntamiento de Nuevo Taipéi (New Taipei City Hall). Desde la estación de Banqiao, siga las indicaciones hacia el Ayuntamiento de Nuevo Taipéi y la Plaza de los Ciudadanos. El tema de 2026 es el viaje, con los personajes japoneses de Kanahei (Piske y el conejo rosa Usagi) como compañeros de ruta, y las instalaciones ocupan cuatro zonas entre las estaciones de Banqiao y Fuzhong.
 
 ## Qué ver en 2026
 
@@ -39,9 +39,9 @@ Las luces se encienden a diario de 17:30 a 23:00. Los puestos y las atracciones 
 
 ## Cómo llegar a Banqiao
 
-Llegar es sencillo, y eso explica en parte las enormes multitudes. La estación de Banqiao es uno de los principales nudos de transporte del área metropolitana de Taipéi y reúne bajo un mismo techo las siguientes conexiones:
+Llegar es sencillo, y eso explica en parte las enormes multitudes. La estación de Banqiao es uno de los principales nudos de transporte del área metropolitana de Taipéi y ofrece las siguientes conexiones, con la Línea Circular en un edificio aparte:
 
-- **Línea Bannan del metro de Taipéi (línea azul):** unos 20 minutos desde la estación Principal de Taipéi (Taipei Main Station).
+- **Línea Bannan del metro de Taipéi (línea azul):** unos 12 minutos desde la estación Principal de Taipéi (Taipei Main Station).
 - **Tren de alta velocidad de Taiwán:** la parada que utilizan quienes suben desde Taichung o Kaohsiung.
 - **Ferrocarriles de Taiwán:** trenes regionales y exprés.
 - **Línea Circular (línea amarilla):** muy práctica si viene desde Xinzhuang o Zhonghe.

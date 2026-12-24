@@ -32,15 +32,16 @@ faq:
   - q: What distances are there, and can children take part?
     a: The distances run from a 50m dash up to the 7.5km main race, so children and adults can race on the same morning. Sports Perú Entertainment, the organiser, sets the age categories for each distance.
   - q: How do you get to Santa María del Mar from central Lima?
-    a: Take the Panamericana Sur south for about 50 km. The Santa María del Mar exit is between Punta Negra and San Bartolo. Without traffic the drive takes about an hour, but summer weekend beach traffic often makes it longer. Buses heading south from Puente Atocongo and ride-hailing apps also cover the route.
+    a: Take the Panamericana Sur south for about 50 km. Look for the Santa María del Mar exit after San Bartolo. Without traffic the drive takes about an hour, but summer weekend beach traffic often makes it longer. Buses heading south from Puente Atocongo and ride-hailing apps also cover the route.
   - q: What is the weather like for a January race?
     a: January is summer in Lima. The coast is usually sunny and humid, with little shade on the seafront, so runners typically wear caps and sunscreen. The ocean stays cold all year because of the Humboldt Current.
   - q: What else is nearby after the race?
-    a: San Bartolo, just south, has a long beach and plenty of restaurants. Punta Hermosa and Punta Negra, to the north, are surf towns. Pucusana, further south, is a fishing cove with boat trips out to see sea lions.
+    a: San Bartolo, just north, has a long beach and plenty of restaurants. Punta Hermosa and Punta Negra, to the north, are surf towns. Pucusana, further south, is a fishing cove with boat trips out to see sea lions.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.eventrid.pe/eventos/swimbikerunperu/carrerasantamaria
+updatedDate: '2026-12-24'
 ---
 
 ## A race on Lima's summer coast
@@ -71,7 +72,7 @@ The setting is compact. The streets are short and the houses are low, so the oce
 
 ## Getting down the Panamericana Sur
 
-There's one road to know: the Panamericana Sur. It runs south from Lima past Lurín, Punta Hermosa and Punta Negra. The Santa María del Mar exit sits close to the 50-kilometre mark, between Punta Negra and San Bartolo.
+There's one road to know: the Panamericana Sur. It runs south from Lima past Lurín, Punta Hermosa and Punta Negra. Look for the Santa María del Mar exit near the 50-kilometre mark, after San Bartolo.
 
 From Miraflores or Barranco, the drive usually takes about an hour when the road is clear. Summer weekend mornings are a different story. Traffic heading for the beaches builds steadily, and runners usually allow extra time for it. Many carpool, because parking in a small resort fills up quickly on a race day.
 
@@ -106,8 +107,8 @@ On the morning, the start area is mostly Limeños who drove down at dawn. Small 
 
 Most people don't drive straight back to Lima. They stay on the coast for the day, and the beach towns are close together.
 
-- **San Bartolo**, just south, has a long beach, a seafront promenade and more places to eat than Santa María.
-- **Punta Hermosa** and **Punta Negra**, just north, are surf towns. Peña Hermosa and Señoritas are among the breaks that attract Lima's surfers.
+- **San Bartolo**, just north, has a long beach, a seafront promenade and more places to eat than Santa María.
+- **Punta Hermosa** and **Punta Negra**, further north, are surf towns. Caballeros and Señoritas are among the breaks that attract Lima's surfers.
 - **Pucusana**, further south, is a working fishing cove where small boats take visitors out to the sea lions.
 
 Ceviche is the natural post-race meal on this coast, usually eaten at lunchtime, as Peruvians do. Runners who don't want the Panamericana traffic often book a night in San Bartolo or Punta Hermosa and drive back on Sunday.

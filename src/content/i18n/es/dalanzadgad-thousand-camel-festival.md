@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dalanzadgad-thousand-camel-festival
-srcHash: 'b63fa9d91efa'
+srcHash: '7a5a25fe7d90'
 title: 'Festival de los Mil Camellos: fechas, entradas y sede (Dalanzadgad)'
 description: El Festival de los Mil Camellos, en Dalanzadgad (Gobi meridional, Mongolia), se ha adelantado al 24 y el 25 de enero de 2027. Inicialmente estaba previsto del 29 al 31 de enero.
 quickAnswer: Las fechas de la edición de 2027 del Festival de los Mil Camellos son el 24 y el 25 de enero, en Dalanzadgad, capital de la provincia mongola de Ömnögovi (Gobi meridional). Estaba previsto del 29 al 31 de enero, pero a mediados de diciembre se adelantó. La mayoría de los visitantes extranjeros llegan en avión desde Ulán Bator o recorren por carretera asfaltada el largo trayecto hacia el sur, a menudo dentro de un circuito invernal por el Gobi.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué temperaturas hace durante el festival?
     a: La segunda quincena de enero es una de las épocas más frías del año en el Gobi. Por la noche, el termómetro baja muy por debajo de cero, y en el recinto de las carreras, totalmente abierto, sopla el viento. El público se abriga con parkas de plumas, capas térmicas, botas aislantes y prendas que cubren el rostro.
   - q: ¿Qué más se puede visitar cerca de Dalanzadgad?
-    a: Muy cerca de la ciudad comienza el Parque Nacional Gobi Gurvan Saikhan. Dentro de él se encuentran el desfiladero helado de Yolyn Am, los acantilados de Bayanzag (los Acantilados Llameantes) y, más al oeste, las dunas de Khongoryn Els.
+    a: Muy cerca de la ciudad comienza el Parque Nacional Gobi Gurvan Saikhan. Dentro del parque se encuentran el desfiladero helado de Yolyn Am y, más al oeste, las dunas de Khongoryn Els, mientras que los Acantilados Llameantes de Bayanzag quedan cerca de Bulgan.
 ---
 
 ## Dos días de carreras de camellos bactrianos

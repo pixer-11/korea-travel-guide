@@ -44,7 +44,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-22'
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-24'
 eventOffers:
   url: https://billetterie.accorarena.com/en/manifestation/aespa-live-tour-synk-compl-xity-ticket/idmanif/657789
 ---
@@ -72,9 +72,9 @@ The Métro takes you almost to the door. **Bercy** station on Lines 6 and 14 ope
 
 Other useful approaches:
 
-- **Gare de Lyon** (RER A and D, Métro Lines 1 and 14): a walk of about 10–15 minutes east along the boulevard
+- **Gare de Lyon** (RER A and D, Métro Lines 1 and 14): about a 10-minute walk northwest from the arena
 - **Cour Saint-Émilion** (Line 14): one stop on, beside Bercy Village
-- **Quai de la Gare** (Line 6): across the Seine, linked by the Passerelle Simone-de-Beauvoir footbridge
+- **Quai de la Gare** (Line 6): across the Seine via the Pont de Bercy
 
 Parking near the arena fills fast on concert nights, so most fans come by public transport.
 

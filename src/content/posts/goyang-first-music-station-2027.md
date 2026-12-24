@@ -22,12 +22,12 @@ gallery: []
 tags:
   - goyang
   - event
-quickAnswer: First Music Station 2027 takes place on 30–31 January 2027 at KINTEX in Goyang's Ilsan district, on Seoul's northwestern edge. AxMxP is among the acts news outlets have reported for these dates. The organiser publishes ticket links and the full bill on its official site, and most fans reach the venue on Seoul Subway Line 3 to Daehwa Station.
+quickAnswer: First Music Station 2027 takes place on 30–31 January 2027 at KINTEX in Goyang's Ilsan district, on Seoul's northwestern edge. AxMxP is among the acts news outlets have reported for these dates. The organiser publishes ticket links and the full bill on its official site, and the closest station is KINTEX on GTX-A.
 faq:
   - q: When and where is First Music Station 2027?
     a: It takes place on 30–31 January 2027 at KINTEX (Korea International Exhibition Center) in the Ilsan district of Goyang, just northwest of Seoul.
   - q: What is the nearest subway station to KINTEX?
-    a: Daehwa Station, the western terminus of Seoul Subway Line 3. It is about a 15–20 minute walk or a short taxi ride to the exhibition halls, and roughly an hour on Line 3 from central Seoul.
+    a: KINTEX Station on GTX-A is closest to the exhibition halls, with Daehwa Station on Seoul Subway Line 3 a longer walk away.
   - q: Who is on the lineup?
     a: News outlets have reported AxMxP joining the bill for these dates. The organiser publishes the full lineup and the day-by-day split on its official site.
   - q: Do I need ID to get in?
@@ -39,6 +39,7 @@ draft: false
 eventVerifiedOn: '2026-12-16'
 eventOffers:
   url: https://world.nol.com/en/ticket/products/26016908
+updatedDate: '2026-12-24'
 ---
 
 ## Two days indoors at the coldest point of the year
@@ -57,15 +58,15 @@ That scale shapes a concert here. Expect a flat floor, high industrial ceilings,
 
 The neighbours are useful on a long festival day:
 
-- **Hyundai Motor Studio Goyang**, beside Exhibition Centre 1, with cafés and indoor space
+- **Hyundai Motorstudio Goyang**, near Exit 1 of KINTEX Station, with cafés and indoor space
 - **One Mount**, a shopping and leisure complex a few minutes away
 - **Ilsan Lake Park**, a large artificial lake with walking paths, east of the venue
 
 ## Getting to KINTEX from Seoul and the airports
 
-Line 3 does most of the work. **Daehwa Station**, the western end of Seoul Subway Line 3, is the closest stop. From there it is roughly a 15–20 minute walk or a short taxi ride to the halls.
+The closest stop is **KINTEX Station** on GTX-A, though Seoul Subway Line 3 also takes you to Daehwa Station. From there it is roughly a 15–20 minute walk or a short taxi ride to the halls.
 
-From central Seoul stations on the same line, such as Gyeongbokgung or Jongno 3-ga, the ride is close to an hour with no changes. Gimpo Airport is the nearer airport. Incheon International Airport has limousine bus routes into Ilsan.
+From Gyeongbokgung or Jongno 3-ga in central Seoul, Line 3 takes you to Daehwa in close to an hour with no changes. Gimpo Airport is the nearer airport. Incheon International Airport has limousine bus routes into Ilsan.
 
 When a show ends, the taxi rank outside KINTEX fills fast. Many attendees usually walk back to Daehwa in a steady stream rather than wait.
 

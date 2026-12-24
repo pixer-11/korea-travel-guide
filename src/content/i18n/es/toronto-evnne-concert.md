@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-evnne-concert
-srcHash: 'a93299b0a9aa'
+srcHash: '16ed77d5d0a1'
 title: 'Concierto de EVNNE en Toronto: fechas, entradas y recinto'
 description: Dentro de su gira de conciertos para fans 'ONE TAKE', EVNNE actúa en Toronto el viernes 15 de enero de 2027 a las 6:30 PM, en The Opera House (735 Queen Street East).
 quickAnswer: Dentro de su gira de conciertos para fans 'ONE TAKE', EVNNE actúa en Toronto el viernes 15 de enero de 2027 a las 6:30 PM, en The Opera House (735 Queen Street East). Live Nation publica las fechas y los enlaces de venta de entradas en livenation.com. La parada del tranvía 501 Queen queda a pocos pasos de la puerta.
@@ -32,7 +32,7 @@ Con un aforo inferior a mil personas, incluso desde la pared del fondo se está 
 
 ## Cómo llegar al 735 de Queen Street East
 
-El recinto se encuentra entre Leslieville y Riverside, justo al este del río Don. La mayoría del público llega en la red de transporte de Toronto (TTC):
+El recinto se encuentra en el barrio de Riverside, justo al este del río Don. La mayoría del público llega en la red de transporte de Toronto (TTC):
 
 - **Tranvía 501 Queen:** recorre Queen Street y tiene parada a pocos pasos de la entrada.
 - **Línea 2 (Bloor–Danforth) hasta la estación Broadview:** desde allí, el tranvía 504 King baja hacia el sur por Broadview hasta Queen Street; luego basta con caminar un poco hacia el este.

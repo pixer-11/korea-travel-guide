@@ -32,12 +32,12 @@ gallery: []
 tags:
   - milan
   - event
-quickAnswer: 'The aespa SYNK: COMPLÆXITY World Tour plays Milan on January 29, 2027, at the Unipol Dome in Santa Giulia, and tickets for that 2027 night are for the group''s first-ever show in Italy. The arena is reached on the M3 yellow metro line or by train to Milano Rogoredo, with Milan''s late-January evening cold waiting outside.'
+quickAnswer: 'The aespa SYNK: COMPLÆXITY World Tour plays Milan on January 29, 2027, at the Unipol Dome in Santa Giulia, and tickets for that 2027 night are for the group''s first-ever show in Italy. Take the yellow M3 metro line or a train to Milano Rogoredo, then catch the event shuttle or walk about 25 minutes to the arena.'
 faq:
   - q: When and where is aespa's Milan concert?
     a: On January 29, 2027, at the Unipol Dome in the Santa Giulia district of south-east Milan, next to Rogoredo. It is the group's first-ever show in Italy.
   - q: How do I get to the Unipol Dome by public transport?
-    a: Take the M3 yellow metro line to Rogoredo FS, which runs direct from Milano Centrale and Duomo. Milano Rogoredo is also a railway station served by Frecciarossa, Italo and suburban S-line trains, and the arena is walkable from it.
+    a: Take the M3 yellow metro line to Rogoredo FS, which runs direct from Milano Centrale and Duomo. Frecciarossa, Italo and suburban S-line trains also stop at Milano Rogoredo, about a 25-minute walk from the arena.
   - q: What is the Unipol Dome like?
     a: It is a new arena of roughly 16,000 capacity, built as the ice hockey venue for the Milano Cortina 2026 Winter Olympics. Tiered seating surrounds a flat central floor.
   - q: What's the weather like for a late-January concert in Milan?
@@ -47,6 +47,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Italy's first aespa night
@@ -61,14 +62,14 @@ The neighbourhood is mostly offices, new apartment blocks and wide roads. It is 
 
 ## Getting to Rogoredo
 
-Almost everyone arrives through Milano Rogoredo, a combined metro and railway station that is walkable from the arena.
+From Milano Rogoredo metro and railway station, take the event shuttle or walk about 25 minutes to the arena. Tram 27 also serves the venue.
 
 - **Metro:** the M3 yellow line runs straight to Rogoredo FS from Milano Centrale and from Duomo, with no changes.
 - **Rail:** Frecciarossa and Italo high-speed trains stop at Rogoredo, and so do suburban S-line services. Fans coming from other Italian cities can step off without crossing the city.
 - **From Malpensa:** take the Malpensa Express to Centrale, then the M3 south.
 - **Payment:** the ATM metro turnstiles accept contactless bank cards, so nobody needs to queue at ticket machines after the show.
 
-Out-of-town fans usually stay near Centrale or along the M3. That keeps the trip home to one metro ride.
+Out-of-town fans usually stay near Centrale or along the M3. Once back at Rogoredo, they can take the M3 home without changing.
 
 ## Concert night with MY in Milan
 
@@ -80,4 +81,4 @@ European K-pop shows have their own routine, and this one follows it.
 - **Merch:** the official merchandise stands draw the longest outdoor queues of the day. They are often busier than the entry lines.
 - **Weather:** late-January evenings in Milan hover near freezing, and Po Valley fog is common. Fans queuing outside layer up and carry a bag small enough for arena security.
 
-When the show ends, roughly 16,000 people head for Rogoredo at once. The M3 platforms are the pinch point. Fans staying centrally usually walk straight down to the metro rather than stopping for photos outside, which beats the worst of the crush.
+When the show ends, roughly 16,000 people head for Rogoredo at once. The M3 platforms are the pinch point. If you're heading back to the centre on the M3, allow about 25 minutes to walk to Rogoredo.

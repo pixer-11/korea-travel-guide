@@ -29,7 +29,7 @@ gallery: []
 tags:
   - chiayi
   - event
-quickAnswer: The 2026 Chiayi City International Band Festival runs in Chiayi City, Taiwan, from December 18, 2026 to January 1, 2027, with visiting and local marching bands performing across the city. Chiayi City Government runs the festival, and the programme, venues and any ticketing appear on its official festival channels. The city sits on the main TRA and High Speed Rail lines, so a day trip from Taipei or Kaohsiung is easy.
+quickAnswer: The 2026 Chiayi City International Band Festival runs in Chiayi City, Taiwan, from December 18, 2026 to January 1, 2027, with visiting and local marching bands performing across the city. Chiayi City Government runs the festival, and the programme, venues and any ticketing appear on its official festival channels. For a day trip from Taipei or Kaohsiung, take a TRA train straight into town or a bus from HSR Chiayi Station in Taibao.
 faq:
   - q: When is the 2026 Chiayi City International Band Festival?
     a: It runs from December 18, 2026 to January 1, 2027, so the last days fall over the New Year holiday.
@@ -44,6 +44,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Two weeks of brass in Taiwan's band city
@@ -73,7 +74,7 @@ Most visitors come by rail. You have two choices:
 
 Fast HSR trains reach Chiayi from Taipei in roughly an hour and a half. Kaohsiung is closer still. December evenings in southern Taiwan are cool and usually dry, so people at outdoor shows tend to bring a light jacket.
 
-The Central Fountain roundabout, where Zhongshan Road meets Zhongzheng Road, is the city's main landmark. Most downtown walks start from there.
+The Central Fountain roundabout, where Zhongshan Road meets Wenhua Road, is the city's main landmark. Most downtown walks start from there.
 
 ## Watching the parades the Chiayi way
 

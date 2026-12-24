@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: buenos-aires-maria-becerra-en-buenos-aires
-srcHash: '6c1186e8cf49'
+srcHash: 'd44dbb453c98'
 title: 'María Becerra en Buenos Aires: fechas, entradas y estadio (Buenos Aires)'
 description: 'María Becerra llega a Buenos Aires con dos conciertos del Quimera Tour en el Movistar Arena de Villa Crespo: el 6 de febrero de 2027, con las entradas agotadas, y una fecha adicional el 7 de febrero de 2027.'
-quickAnswer: 'María Becerra llega a Buenos Aires con dos conciertos del Quimera Tour en el Movistar Arena de Villa Crespo: el 6 de febrero de 2027, con las entradas agotadas, y una fecha adicional el 7 de febrero de 2027. El estadio está sobre la avenida Humboldt, a pocos minutos a pie de la línea B del subte. Su calendario de eventos figura en el sitio web oficial del recinto.'
+quickAnswer: 'María Becerra llega a Buenos Aires con dos conciertos del Quimera Tour en el Movistar Arena de Villa Crespo: el 6 de febrero de 2027, con las entradas agotadas, y una fecha adicional el 7 de febrero de 2027. El estadio está sobre la calle Humboldt, a pocos minutos a pie de la línea B del subte. Su calendario de eventos figura en el sitio web oficial del recinto.'
 faq:
   - q: ¿Cuáles son las fechas y el lugar de los conciertos de María Becerra en Buenos Aires?
-    a: Las fechas son el 6 y el 7 de febrero de 2027. Ambos conciertos son en el Movistar Arena, sobre la avenida Humboldt, en el barrio porteño de Villa Crespo. Las entradas para el 6 de febrero están agotadas; el 7 de febrero es una segunda noche que se añadió al Quimera Tour.
+    a: Las fechas son el 6 y el 7 de febrero de 2027. Ambos conciertos son en el Movistar Arena, sobre la calle Humboldt, en el barrio porteño de Villa Crespo. Las entradas para el 6 de febrero están agotadas; el 7 de febrero es una segunda noche que se añadió al Quimera Tour.
   - q: ¿Dónde se venden las entradas?
     a: El sitio web oficial del Movistar Arena publica su calendario de eventos con los enlaces de venta, los sectores y los precios de cada espectáculo. Las entradas de campo y las de platea se venden por separado.
   - q: ¿Cómo se llega al Movistar Arena en transporte público?
-    a: La línea B del subte lleva hasta las estaciones Dorrego o Malabia, sobre la avenida Corrientes. Desde allí, el estadio queda a pocas cuadras a pie. Por Corrientes también circulan numerosas líneas de colectivo. Tanto el subte como los colectivos se pagan con la tarjeta recargable SUBE.
+    a: Tome la línea B del subte hasta la estación Dorrego, sobre la avenida Corrientes, y camine unas pocas cuadras hasta el estadio. Por Corrientes también circulan numerosas líneas de colectivo. Tanto el subte como los colectivos se pagan con la tarjeta recargable SUBE.
   - q: ¿Qué tiempo hace en Buenos Aires en febrero?
     a: Es pleno verano. Las noches son cálidas y húmedas, y pueden desatarse tormentas repentinas. El Movistar Arena es un recinto techado, pero las filas de afuera quedan a la intemperie.
   - q: ¿Dónde se puede comer cerca del estadio antes o después del concierto?
     a: En Villa Crespo hay bodegones tradicionales, además de las calles de outlets en torno a Aguirre y Gurruchaga. Al otro lado de la avenida Córdoba está Palermo Soho, con manzanas enteras de bares y restaurantes que siguen llenos hasta muy tarde.
 ---
 
-## Dos noches en la avenida Humboldt
+## Dos noches en la calle Humboldt
 
 Son dos noches, y ambas en el mismo estadio. Las fechas son el 6 y el 7 de febrero de 2027, y los dos conciertos son en el Movistar Arena de Buenos Aires. Ambos forman parte del Quimera Tour de María Becerra.
 
@@ -36,7 +36,7 @@ Esa trayectoria hace que un concierto en casa se viva de otra manera. Muchos de 
 
 ## El Movistar Arena por dentro
 
-El Movistar Arena es un recinto techado construido específicamente para conciertos. Se encuentra sobre la avenida Humboldt, en Villa Crespo, junto al estadio del Club Atlético Atlanta, el equipo de fútbol del barrio.
+El Movistar Arena es un recinto techado construido específicamente para conciertos. Se encuentra sobre la calle Humboldt, en Villa Crespo, junto al estadio del Club Atlético Atlanta, el equipo de fútbol del barrio.
 
 El edificio está pensado para espectáculos, no para el deporte:
 
@@ -49,7 +49,7 @@ Las entradas de *campo* y las de los sectores con asiento se venden por separado
 
 ## Cómo llegar a Villa Crespo
 
-La forma más sencilla de llegar es la línea B del subte, que recorre la avenida Corrientes por debajo. Desde las estaciones **Dorrego** y **Malabia** hay unas pocas cuadras a pie hasta el estadio. Desde el Microcentro el viaje es directo y no requiere combinar con otra línea.
+La forma más sencilla de llegar es la línea B del subte, que recorre la avenida Corrientes por debajo. Desde **Dorrego** hay menos camino a pie hasta el estadio que desde **Malabia**. Desde el Microcentro el viaje es directo y no requiere combinar con otra línea.
 
 Otras opciones:
 

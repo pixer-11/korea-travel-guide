@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: kuala-lumpur-txt-tomorrow-x-together-world-tour-steal-the-wind
-srcHash: 'a4556ae458df'
+srcHash: '32d9ba098b0d'
 title: TXT（TOMORROW X TOGETHER）ワールドツアー「Steal the Wind」クアラルンプール公演の日程・チケット・会場
 description: TXT（TOMORROW X TOGETHER）のワールドツアー「Steal the Wind」クアラルンプール公演は2027年3月13日（土）です。2027年公演の日程・会場・チケットの情報は、ツアー主催者の公式案内に掲載されています。
 quickAnswer: TXT（TOMORROW X TOGETHER）のワールドツアー「Steal the Wind」クアラルンプール公演は2027年3月13日（土）です。2027年公演の日程・会場・チケットの情報は、ツアー主催者の公式案内に掲載されています。この夜のKL公演は、グループにとって5回目となるワールドツアーの一環です。同じツアーでは高雄とジャカルタも訪れます。
@@ -40,7 +40,7 @@ faq:
 
 KLでスタジアムやアリーナ規模のK-POPコンサートが開かれる場合、その多くは市中心部の南に位置するブキット・ジャリル国立スポーツコンプレックス（Bukit Jalil National Sports Complex）が会場でした。敷地内には国立競技場と大型の屋内アリーナがそろっています。LRTスリ・プタリン線（Sri Petaling Line）のブキット・ジャリル（Bukit Jalil）駅のすぐ隣です。
 
-今回の会場は主催者の案内に記載されており、このガイドでは特定の会場を前提にしていません。もしブキット・ジャリルが会場となる場合、KLセントラル（KL Sentral）やブキッ・ビンタン（Bukit Bintang）周辺からはLRTでおよそ30分です。道路を挟んだ向かいにある大型モール、パビリオン・ブキット・ジャリル（Pavilion Bukit Jalil）は、開場前のファンが食事をしたり、雨や日差しをしのいだりする定番の場所です。
+今回の会場は主催者の案内に記載されており、このガイドでは特定の会場を前提にしていません。もしブキット・ジャリルが会場となる場合、KLセントラル（KL Sentral）やブキッ・ビンタン（Bukit Bintang）周辺からはLRTでおよそ30分です。開場前の食事や雨宿りに便利なパビリオン・ブキット・ジャリル（Pavilion Bukit Jalil）へは、LRTのアワン・ブサール（Awan Besar）駅からシャトルバスで行けます。
 
 ## 午後の雷雨とハリラヤの時期
 

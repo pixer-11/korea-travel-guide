@@ -54,34 +54,18 @@ quickAnswer: >-
   a clear day, and leave about 1–2 hours for the decks alone.
 faq:
   - q: How do I get to Sky Tower from the waterfront or train station?
-    a: >-
-      Walk about 10–15 minutes uphill from Waitematā (Britomart) station, via
-      Queen Street or Albert Street, to the corner of Victoria Street West and
-      Federal Street in Auckland CBD. Many city buses stop within a block or
-      two.
+    a: Take the Victoria Street West exit at Te Waihorotiu Station or walk uphill from the waterfront via Queen Street or Albert Street, to the corner of Victoria Street West and Federal Street in Auckland CBD. Many city buses stop within a block or two.
   - q: What are Sky Tower's opening hours?
-    a: >-
-      At the moment it opens at 9:30am every day. It closes at 8pm Monday to
-      Thursday and 8:30pm Friday to Sunday. Hours can change through the year,
-      so check the official site for the current schedule and last entry.
+    a: At the moment it opens at 9:30am every day. It closes at 8pm Monday to Thursday and 8:30pm Friday to Sunday. Hours can change through the year, so check the official site for the current schedule and last entry.
   - q: How long should I spend at Sky Tower?
-    a: >-
-      Allow 1–2 hours for the main observation level at 186 metres and the Sky
-      Deck at 220 metres. Add a little over an hour for the SkyWalk, or around
-      an hour for the SkyJump including preparation.
+    a: Allow 1–2 hours for the main observation level at 186 metres and the Sky Deck at 220 metres. Add a little over an hour for the SkyWalk, or around an hour for the SkyJump including preparation.
   - q: When is the best time to go up?
-    a: >-
-      Go on a clear day with a high cloud base, because low cloud can hide the
-      view completely. In winter, a late-afternoon visit lets you see daylight,
-      sunset and the city lights in one trip.
-  - q: 'Do I need to book the SkyWalk, SkyJump or Orbit restaurant in advance?'
-    a: >-
-      Yes, booking ahead is strongly recommended for all three, especially at
-      weekends and for dinner at Orbit 360° Dining. Prices and availability are
-      listed on the official Sky Tower website.
+    a: Go on a clear day with a high cloud base, because low cloud can hide the view completely. In winter, a late-afternoon visit lets you see daylight, sunset and the city lights in one trip.
+  - q: Do I need to book the SkyWalk, SkyJump or Orbit restaurant in advance?
+    a: Yes, booking ahead is strongly recommended for all three, especially at weekends and for dinner at Orbit 360° Dining. Prices and availability are listed on the official Sky Tower website.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-20'
+updatedDate: '2026-12-24'
 ---
 
 ## A Needle Over the Harbour City
@@ -139,4 +123,4 @@ From outside, the tower itself is worth watching after dark. The shaft and pod a
 
 You are in the middle of downtown, so the tower is easy to combine with other stops. **Federal Street**, at its foot, is a short pedestrianised dining strip. **Auckland Art Gallery Toi o Tāmaki** and the old trees of **Albert Park** are about a ten-minute walk east.
 
-Walk downhill and you reach **Viaduct Harbour** and **Wynyard Quarter**, with their waterfront bars and the marina you just saw from above. The main rail and ferry hub, **Waitematā (Britomart) station**, is roughly a 10–15 minute walk away at the bottom of Queen Street. From there, ferries cross to Devonport and out to Rangitoto, if the view gave you ideas.
+Walk downhill and you reach **Viaduct Harbour** and **Wynyard Quarter**, with their waterfront bars and the marina you just saw from above. At the bottom of Queen Street, **Waitematā (Britomart) station** is close to the Downtown Ferry Terminal. From the terminal, ferries cross to Devonport and out to Rangitoto, if the view gave you ideas.

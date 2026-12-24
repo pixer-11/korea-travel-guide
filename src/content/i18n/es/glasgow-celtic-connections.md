@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: glasgow-celtic-connections
-srcHash: 'ae5d888481a4'
+srcHash: '73151241c4a0'
 title: 'Celtic Connections: fechas, entradas y sede principal (Glasgow)'
 description: Las fechas de la edición de 2027 de Celtic Connections, el festival de folk, músicas de raíz y músicas del mundo de Glasgow, son del 14 al 31 de enero. Los conciertos se reparten por distintas salas de la ciudad, y el centro neurálgico es el Glasgow Royal Concert Hall, en Buchanan Street.
-quickAnswer: Las fechas de la edición de 2027 de Celtic Connections, el festival de folk, músicas de raíz y músicas del mundo de Glasgow, son del 14 al 31 de enero. Los conciertos se reparten por distintas salas de la ciudad, y el centro neurálgico es el Glasgow Royal Concert Hall, en Buchanan Street. En su web oficial, el festival publica la programación completa y los enlaces de venta de entradas. Justo delante de la sede principal está la estación de metro de Buchanan Street.
+quickAnswer: Las fechas de la edición de 2027 de Celtic Connections, el festival de folk, músicas de raíz y músicas del mundo de Glasgow, son del 14 al 31 de enero. Los conciertos se reparten por distintas salas de la ciudad, y el centro neurálgico es el Glasgow Royal Concert Hall, en Buchanan Street. En su web oficial, el festival publica la programación completa y los enlaces de venta de entradas. Desde la estación de metro de Buchanan Street, basta con subir un tramo de la calle hasta la sede principal.
 faq:
   - q: ¿Cuáles son las fechas de Celtic Connections 2027?
     a: 'Las fechas de la edición de 2027 son del 14 al 31 de enero: dieciocho días de conciertos en salas de toda Glasgow. La organización publica la programación completa en la web oficial de Celtic Connections.'
   - q: ¿Dónde está la sede principal?
-    a: El centro neurálgico del festival es el Glasgow Royal Concert Hall, situado en lo alto de Buchanan Street, donde esta se cruza con Sauchiehall Street. La estación de metro de Buchanan Street queda justo delante, la estación de tren de Queen Street está a unos cinco minutos a pie y la estación de autobuses de Buchanan (Buchanan Bus Station) se encuentra justo detrás del auditorio.
+    a: El centro neurálgico del festival es el Glasgow Royal Concert Hall, situado en lo alto de Buchanan Street, donde esta se cruza con Sauchiehall Street. La estación de metro de Buchanan Street queda un poco más abajo en la misma calle, la estación de tren de Queen Street está a unos cinco minutos a pie y la estación de autobuses de Buchanan (Buchanan Bus Station) se encuentra justo detrás del auditorio.
   - q: ¿Hace falta una entrada distinta para cada concierto?
     a: Sí. Cada concierto tiene su propia entrada y no existe un abono único para todo el festival. Los enlaces de venta de cada espectáculo figuran en la web oficial del festival.
   - q: ¿Cuánto tiempo suele quedarse la gente?
@@ -38,7 +38,7 @@ La sede principal se alza en lo alto de Buchanan Street, en el cruce con Sauchie
 
 Llegar no tiene complicación:
 
-- **Metro:** la estación de Buchanan Street, en la única línea circular de Glasgow, tiene su salida casi a la puerta del auditorio.
+- **Metro:** baje en Buchanan Street, en la única línea circular de Glasgow, y suba por la calle hasta el auditorio.
 - **Tren:** la estación de Glasgow Queen Street queda a unos cinco minutos a pie, cuesta abajo. Glasgow Central está más al sur y el paseo es más largo.
 - **Autocar:** la estación de autobuses de Buchanan (Buchanan Bus Station) está justo detrás del auditorio, algo muy práctico para quien llega desde Edimburgo o desde otros puntos de Escocia.
 

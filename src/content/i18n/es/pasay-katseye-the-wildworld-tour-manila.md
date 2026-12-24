@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pasay-katseye-the-wildworld-tour-manila
-srcHash: '1430e2c22510'
+srcHash: '7ebd09519fac'
 title: 'KATSEYE: THE WILDWORLD TOUR en Manila: fechas, entradas y recinto (Pasay)'
 description: 'KATSEYE: THE WILDWORLD TOUR llega a Manila con dos noches en el SM Mall of Asia Arena de Pasay, el 29 y el 30 de enero de 2027.'
 quickAnswer: 'KATSEYE: THE WILDWORLD TOUR en Manila consta de dos noches, el 29 y el 30 de enero de 2027, ambas en el SM Mall of Asia Arena de Pasay. La organización corre a cargo de Live Nation Philippines, que publica en su web oficial las fechas y los enlaces de venta. Como las entradas de la primera noche se agotaron, Live Nation Philippines añadió una segunda fecha: el 30 de enero.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: Live Nation Philippines, la empresa organizadora, publica en su web oficial las fechas y los enlaces de venta. Quienes compran en reventa suelen limitarse a los canales oficiales, ya que las entradas duplicadas son un problema conocido.
   - q: ¿Cómo se llega al SM Mall of Asia Arena?
-    a: Las paradas ferroviarias principales más cercanas son EDSA, de la LRT-1, y Taft Avenue, de la MRT-3. Desde allí, los jeepneys y autobuses con el letrero MOA llegan hasta el complejo. Los vehículos de Grab y los taxis dejan a los pasajeros en los accesos del centro comercial, y el aeropuerto NAIA queda a poca distancia.
+    a: En EDSA, de la LRT-1, o en Taft Avenue, de la MRT-3, tome un autobús o jeepney con el letrero MOA hasta el centro comercial. Los vehículos de Grab y los taxis dejan a los pasajeros en los accesos del centro comercial, y el aeropuerto NAIA queda a poca distancia.
   - q: ¿Dónde suelen alojarse los fans?
     a: Los hoteles situados dentro del complejo Mall of Asia y a lo largo de Macapagal Boulevard, entre ellos el Conrad Manila, contiguo al centro comercial, permiten llegar al recinto a pie. Así, sus huéspedes se libran del tráfico de la salida.
   - q: ¿Qué se puede hacer cerca del recinto antes del concierto?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches junto a la bahía de Manila
 
-Las fechas en Manila son el 29 y el 30 de enero de 2027. Ambos conciertos tienen como escenario el SM Mall of Asia Arena, un recinto cubierto con cúpula que se alza en el extremo del complejo Mall of Asia más próximo a la bahía, dentro de la zona de terrenos ganados al mar de Bay City, en Pasay.
+Las fechas en Manila son el 29 y el 30 de enero de 2027. Ambos conciertos tienen como escenario el SM Mall of Asia Arena, un recinto cubierto con cúpula situado en Coral Way, en el complejo Mall of Asia de la zona de terrenos ganados al mar de Bay City, en Pasay.
 
 KATSEYE es un grupo femenino internacional nacido de la colaboración entre HYBE y Geffen Records. Para Sophia, que es filipina, la parada en Manila tiene algo de regreso a casa, y el público local la considera una más de los suyos. Con el nombre de WILDWORLD Tour, el grupo identifica esta serie de conciertos.
 
@@ -32,9 +32,9 @@ En los grandes conciertos de Manila, la reventa a través de redes sociales es h
 
 ## Cómo llegar a Bay City
 
-El recinto ocupa el extremo del complejo comercial más cercano al agua, y la mayoría de los taxis y vehículos de Grab dejan a los pasajeros en los accesos propios del centro comercial. Conviene tener en cuenta lo siguiente:
+El recinto se encuentra en la esquina de Coral Way y Marina Way, y la mayoría de los taxis y vehículos de Grab dejan a los pasajeros en los accesos propios del centro comercial. Conviene tener en cuenta lo siguiente:
 
-- **Tren:** Las paradas principales más cercanas son la estación EDSA, de la LRT-1, y Taft Avenue, de la MRT-3. Para el último tramo hay jeepneys y autobuses con el letrero «MOA».
+- **Tren:** La estación EDSA, de la LRT-1, y Taft Avenue, de la MRT-3, son puntos de transbordo prácticos para llegar al centro comercial. Para el último tramo hay jeepneys y autobuses con el letrero «MOA».
 - **Avión:** El aeropuerto NAIA queda a poca distancia, de modo que los fans que vienen de Cebú, Dávao o del extranjero suelen aterrizar el mismo día.
 - **Coche:** Los aparcamientos de varias plantas del centro comercial dan servicio al recinto. Con el aforo completo, la salida resulta lenta.
 - **Alojamiento:** Desde los hoteles del complejo Mall of Asia y de Macapagal Boulevard, entre ellos el Conrad Manila, situado junto al centro comercial, se llega a pie.

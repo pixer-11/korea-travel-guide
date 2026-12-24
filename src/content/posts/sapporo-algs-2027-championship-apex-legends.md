@@ -40,6 +40,7 @@ faq:
     a: Try miso ramen at Ganso Ramen Yokocho in Susukino, soup curry or jingisukan grilled lamb, and seafood near Nijo Market. You can also walk Odori Park to the Sapporo TV Tower. The Sapporo Snow Festival is held in Odori Park every February.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Four days under the silver dome
 
@@ -90,7 +91,7 @@ Paying is easy for international visitors:
 
 ## Miso ramen after the final game
 
-Sapporo is the home of miso ramen, and that is how the night usually ends. After four days of watching zone circles shrink, most fans head back to Susukino, the city's main nightlife district. It sits two Toho Line stops past Odori, or a short walk from it.
+Sapporo is the home of miso ramen, and that is how the night usually ends. After four days of watching zone circles shrink, most fans head back to Susukino, the city's main nightlife district. Susukino is one stop from Odori on the Namboku Line, or a short walk away.
 
 Ganso Ramen Yokocho is a narrow alley of tiny ramen counters near Susukino crossing. Bowls arrive thick with miso broth, often topped with bean sprouts and sweetcorn, sometimes with a pat of butter. Expect a short wait outside on busy nights. Inside, the stools sit side by side and conversation stays quiet.
 

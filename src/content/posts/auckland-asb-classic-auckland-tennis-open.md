@@ -33,14 +33,14 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: The ASB Classic (Auckland Tennis Open) 2027 runs from January 4 to 16 at the Manuka Doctor Arena on Stanley Street in Parnell, Auckland, and the organiser publishes tickets and the daily order of play on its official site. The 2027 field includes the defending champions Jakub Menšík and Elina Svitolina. The courts are a walk from Britomart and the city centre.
+quickAnswer: The ASB Classic (Auckland Tennis Open) 2027 runs from January 4 to 16 at the Manuka Doctor Arena on Stanley Street in Parnell, Auckland, and the organiser publishes tickets and the daily order of play on its official site. The 2027 field includes the defending champions Jakub Menšík and Elina Svitolina. The courts are a 10-minute walk from Parnell Station.
 faq:
   - q: When is the ASB Classic 2027?
     a: The 2027 ASB Classic runs from January 4 to 16 at the Manuka Doctor Arena in Parnell, Auckland. Traditionally the women's (WTA) event takes the first week and the men's (ATP) event the second.
   - q: Who is playing at the 2027 ASB Classic?
     a: 'The 2027 field features both defending champions: Elina Svitolina in the women''s draw and Jakub Menšík in the men''s draw. The organiser''s official site carries the full player list and the daily order of play.'
   - q: How do I get to the Manuka Doctor Arena?
-    a: The arena is on Stanley Street in Parnell. Most people walk the roughly 15–20 minutes from Britomart Transport Centre, the downtown terminus for Auckland's trains and many buses. Parking nearby is limited during sessions.
+    a: The arena is on Stanley Street in Parnell. Take a South City train to Parnell Station, then walk about 10 minutes to the arena. Parking nearby is limited during sessions.
   - q: What should I bring for a day at the tennis in Auckland?
     a: The stands are open-air in high summer, and Auckland's UV is intense. Regulars bring a hat, sunglasses, sunscreen and a light rain jacket for passing showers, and keep their bags small.
   - q: What is there to do near the ASB Classic venue?
@@ -48,6 +48,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
+updatedDate: '2026-12-24'
 ---
 
 ## The fortnight on Stanley Street
@@ -69,9 +70,9 @@ The changeover between weeks matters to visitors in Auckland for only part of th
 
 ## Getting to Manuka Doctor Arena
 
-The arena is close to the CBD, and most people get there without a car. From **Britomart Transport Centre** at the bottom of Queen Street, it is roughly a 15–20 minute walk east along Beach Road and up into Stanley Street. Trains on every Auckland line and many buses terminate at Britomart, so it is the natural starting point.
+The arena is close to the CBD, and most people get there without a car. From **Waitematā Station** in Britomart, take a South City train towards Newmarket via Parnell and get off at Parnell Station, a 10-minute walk from the arena.
 
-Ferry passengers arriving at the Downtown terminal from Devonport or Waiheke follow the same walk, starting a few minutes further back. Parking around Parnell is limited during tournament sessions. Visitors staying in the central city or Parnell usually just walk, and rideshare drop-offs take care of the late sessions.
+Ferry passengers arriving at the Downtown terminal from Devonport or Waiheke can walk to nearby Waitematā Station and take the same train. Parking around Parnell is limited during tournament sessions. Visitors staying in the central city or Parnell usually just walk, and rideshare drop-offs take care of the late sessions.
 
 ## Changeovers and court manners
 

@@ -31,7 +31,7 @@ faq:
   - q: Where was the first Philippine Women's Open held?
     a: The inaugural January 2026 edition was played at Rizal Memorial Tennis Center, inside the Rizal Memorial Sports Complex on Pablo Ocampo Street in Malate, Manila.
   - q: How do I get to Rizal Memorial Tennis Center by train?
-    a: Take LRT Line 1 to Vito Cruz station on Taft Avenue. The sports complex is a few minutes' walk east of the station.
+    a: Take LRT Line 1 to Vito Cruz station on Taft Avenue. From the station, walk west along Pablo Ocampo Street to the sports complex.
   - q: Which players took part in the first edition?
     a: The inaugural tournament drew players from Hong Kong, China, Taiwan and Thailand.
   - q: What is the weather like for a January tournament in Manila?
@@ -39,6 +39,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## The Philippines' own WTA week
@@ -51,11 +52,11 @@ That first draw had a strongly regional flavour, with players from Hong Kong, Ch
 
 The 2026 matches were played at Rizal Memorial Tennis Center. It sits inside the Rizal Memorial Sports Complex on Pablo Ocampo Street in Malate, the city's oldest major sports ground.
 
-The tennis courts share the grounds with Rizal Memorial Coliseum, the old baseball stadium and Ninoy Aquino Stadium. Across Taft Avenue is the De La Salle University campus. From the complex, Manila Bay and the Roxas Boulevard seafront are a short ride west.
+The tennis courts share the grounds with Rizal Memorial Coliseum, the old baseball stadium and Ninoy Aquino Stadium. The De La Salle University campus is just north of the complex, on the same side of Taft Avenue. From the complex, Manila Bay and the Roxas Boulevard seafront are a short ride west.
 
 Getting there:
 
-- **LRT Line 1:** Vito Cruz station on Taft Avenue, a few minutes' walk east to the complex gates.
+- **LRT Line 1:** get off at Vito Cruz on Taft Avenue and walk west along Pablo Ocampo Street to the complex gates.
 - **Grab or taxi:** easiest from Makati or BGC, though Taft Avenue traffic slows to a crawl at rush hour.
 - **On foot from Malate:** hotels around Remedios Circle and Adriatico Street are within walking or short-ride distance.
 

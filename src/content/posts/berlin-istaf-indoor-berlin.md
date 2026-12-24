@@ -31,7 +31,7 @@ faq:
   - q: When is ISTAF Indoor Berlin 2027?
     a: The 2027 edition is dated February 5, 2027. The organiser publishes dates and programme details on its official site.
   - q: Where is the Uber Arena and how do I get there?
-    a: It's in Friedrichshain on the east bank of the Spree, formerly called the O2 World and the Mercedes-Benz Arena. The nearest stations are Warschauer Straße (S-Bahn, U1 and tram M10) and Ostbahnhof. Each is roughly a ten-minute walk away.
+    a: It's in Friedrichshain on the east bank of the Spree, formerly called the O2 World and the Mercedes-Benz Arena. The arena is about a five-minute walk from Warschauer Straße (S-Bahn, U1, U3 and tram M10) and a 12-minute walk from Ostbahnhof.
   - q: Where are tickets sold?
     a: The organiser publishes ticket links on its official ISTAF Indoor site. Seat maps are shown through the arena's ticketing.
   - q: Which seats are best for watching athletics indoors?
@@ -41,6 +41,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## A track meet under a roof
@@ -68,17 +69,17 @@ The venue sits in Friedrichshain, on the east bank of the Spree. It opened in 20
 
 Public transport is the usual way in:
 
-- **Warschauer Straße**: S-Bahn lines and the U1. From here it's about a ten-minute walk down past the old railway bridges.
-- **Ostbahnhof**: regional and S-Bahn trains, a walk of similar length from the other side.
+- **Warschauer Straße**: S-Bahn lines and the U1 and U3. From here it's about a five-minute walk to the arena.
+- **Ostbahnhof**: regional and S-Bahn trains, about a 12-minute walk from the arena.
 - **Tram M10**: terminates at Warschauer Straße.
 
-Out front is a pedestrian plaza lined with restaurants, a cinema and the Uber Eats Music Hall. Across Mühlenstraße, the East Side Gallery runs along the river. It's the longest surviving stretch of the Berlin Wall, painted end to end.
+Out front is Uber Platz, a pedestrian plaza lined with restaurants, a cinema and the Uber Eats Music Hall. Across Mühlenstraße, the East Side Gallery runs along the river. It's the longest surviving stretch of the Berlin Wall, painted end to end.
 
 ## Inside on meeting night
 
 Fans usually get to the arena well before the first event. That leaves time for the security line, the coat check and a bratwurst or pretzel from the concourse stands. The concourse loops right around the bowl, so you can wander between sections without going back outside.
 
-February in Berlin is cold and often grey, and the walk from the station is exposed beside the river. Most people come in a heavy coat and leave it at the cloakroom. Inside, with a full house and fast racing, the arena warms up quickly.
+February in Berlin is cold and often grey, so wrap up for the walk from the station. Most people come in a heavy coat and leave it at the cloakroom. Inside, with a full house and fast racing, the arena warms up quickly.
 
 Bring a pair of binoculars if you're sitting high and want to follow the field events. They often run at the same time as races, at the far end of the infield.
 

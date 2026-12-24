@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: santa-clara-stray-kids-world-tour-run-it-santa-clara
-srcHash: '9b65cacbc54f'
+srcHash: '930a1f12bcb7'
 title: 'Stray Kids World Tour [RUN IT] - Santa Clara: fechas, entradas y recinto (Santa Clara)'
 description: El Levi's Stadium de Santa Clara (California) acoge el concierto de estadio Stray Kids World Tour [RUN IT] - Santa Clara, con fecha del 22 de mayo de 2027.
 quickAnswer: El Levi's Stadium de Santa Clara (California) acoge el concierto de estadio Stray Kids World Tour [RUN IT] - Santa Clara, con fecha del 22 de mayo de 2027. Las entradas y toda la información del evento figuran en la página de Live Nation, en livenation.com. Para llegar, la mayoría del público toma el tren ligero de la VTA o los trenes regionales hasta las paradas de Great America, contiguas al estadio.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: Las entradas están en la página del evento de Live Nation, en livenation.com, que también recoge la información sobre asientos y sobre el recinto. Allí se publican los precios.
   - q: ¿Cómo se llega al Levi's Stadium sin coche?
-    a: El tren ligero de la VTA para en las estaciones de Great America y Lick Mill, ambas a pocos minutos a pie. Los trenes ACE y Capitol Corridor paran en Santa Clara–Great America. Desde San Francisco, lo habitual es tomar Caltrain hasta Mountain View y allí cambiar al tren ligero.
+    a: El tren ligero de la VTA para en las estaciones de Great America y Lick Mill, ambas a pocos minutos a pie. Los trenes de Capitol Corridor paran en Santa Clara–Great America y ACE ofrece trenes especiales para algunos eventos. Desde San Francisco, lo habitual es tomar Caltrain hasta Mountain View y allí cambiar al tren ligero.
   - q: ¿Qué bolsas se admiten en el Levi's Stadium?
     a: El estadio aplica la política de bolsas transparentes de la NFL. Con una bolsa transparente pequeña o un bolso de mano pequeño, el control de seguridad resulta más ágil.
   - q: ¿Dónde come y se aloja el público en los alrededores?
@@ -35,7 +35,7 @@ En los grandes conciertos de K-pop en estadios, los precios de reventa oscilan m
 El estadio se concibió en torno al ferrocarril, y el tren es la forma más cómoda de ir y volver. Estas son las principales alternativas:
 
 - **Tren ligero de la VTA:** las estaciones de Great America y Lick Mill quedan a pocos minutos a pie de los accesos.
-- **Trenes ACE y Capitol Corridor:** ambas líneas regionales paran en la estación de Santa Clara–Great America, justo al lado del estadio.
+- **Trenes ACE y Capitol Corridor:** los trenes de Capitol Corridor paran en Santa Clara–Great America, cerca del estadio, y los de ACE prestan servicio especial para algunos eventos.
 - **Caltrain:** quienes vienen desde San Francisco suelen hacer transbordo en Mountain View al tren ligero de la VTA.
 - **En avión:** el aeropuerto más próximo es el Aeropuerto Internacional Mineta de San José (SJC), a un breve trayecto en coche hacia el sur. El de San Francisco (SFO) queda a cerca de una hora en coche, península arriba.
 
@@ -56,7 +56,7 @@ En los conciertos de K-pop en estadios, las colas para los artículos oficiales 
 
 Conviene llevar una prenda de abrigo. A finales de mayo, los días en Santa Clara suelen ser cálidos y secos, pero al ponerse el sol el estadio descubierto puede refrescar enseguida, sobre todo en las gradas superiores.
 
-Antes del concierto, los alrededores inmediatos del estadio ofrecen poco más que hoteles, oficinas y, justo al lado, el parque de atracciones California's Great America. Para comer en condiciones, lo habitual es recorrer unas cuantas paradas de tren ligero hasta Castro Street, en Mountain View, o hasta el centro de San José. En ambos sitios abundan los restaurantes coreanos, vietnamitas y mexicanos.
+Antes del concierto, los alrededores inmediatos del estadio ofrecen poco más que hoteles, oficinas y, justo al lado, el parque de atracciones California's Great America. Para comer en condiciones, tome la línea naranja hasta Mountain View para ir a Castro Street o la línea verde hasta el centro de San José. En ambos sitios abundan los restaurantes coreanos, vietnamitas y mexicanos.
 
 ## Dónde suele alojarse el público
 

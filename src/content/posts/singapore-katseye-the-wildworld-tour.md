@@ -37,13 +37,14 @@ faq:
   - q: Where are tickets sold?
     a: Tickets are sold through Ticketmaster Singapore at ticketmaster.sg. That page carries the seating plan, the price categories and the purchase links.
   - q: What is the nearest MRT station to the Singapore Indoor Stadium?
-    a: Stadium MRT (CC6) on the Circle Line is the closest, a short covered walk away. Kallang MRT (EW10) on the East-West Line is about 15 minutes on foot and is often less crowded after a show.
+    a: Stadium MRT (CC6) on the Circle Line is the closest, a short covered walk away. Kallang MRT (EW10) on the East-West Line is a longer walk and is often less crowded after a show.
   - q: Where can I eat near the venue?
-    a: Kallang Wave Mall is linked to the Sports Hub and has chains, casual restaurants and a supermarket. For hawker food, Old Airport Road Food Centre is a short taxi ride east.
+    a: Kallang Wave Mall is in The Kallang and has chains and casual restaurants. For hawker food, Old Airport Road Food Centre is a short taxi ride east.
   - q: What can I bring into the stadium?
-    a: The venue's prohibited-items list, covering items like professional cameras and large bags, is posted on the Singapore Sports Hub website. Most fans use e-tickets on the Ticketmaster app.
+    a: The venue's prohibited-items list, covering items like professional cameras and large bags, is posted on The Kallang website. Most fans use e-tickets on the Ticketmaster app.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## One night in Kallang
@@ -66,11 +67,11 @@ The arena is one of Singapore's main venues for touring K-pop and pop acts. It i
 
 ## Getting to the stadium
 
-The building sits within the Singapore Sports Hub, next to the National Stadium. Public transport is the simplest route in:
+The building sits in The Kallang, next to the National Stadium. Public transport is the simplest route in:
 
-- **Stadium MRT (CC6, Circle Line):** the closest station, a short covered walk to the arena.
-- **Kallang MRT (EW10, East-West Line):** about 15 minutes on foot, useful if you're coming from the CBD or Changi side.
-- **Taxis and ride-hailing:** drop-offs are around Stadium Road, though the queues after the show are long.
+- **Stadium MRT (CC6, Circle Line):** from the nearest station, take Exit A, walk straight into OCBC Square and turn left for the arena.
+- **Kallang MRT (EW10, East-West Line):** follow the sheltered walkway to The Kallang, then continue to the Indoor Stadium.
+- **Taxis and ride-hailing:** use taxi stand I28 for taxis or Pick-up Bay B1 for ride-hailing.
 
 When a show ends, Stadium MRT fills up fast. Plenty of attendees walk to Kallang station instead, or wait in Kallang Wave Mall until the platforms clear.
 
@@ -80,15 +81,15 @@ Singapore concert crowds are orderly and queue-minded. People form lines without
 
 Common habits on show nights:
 
-- **Freebies and photocards:** fan-organised giveaways usually gather on the open concourse around the Sports Hub before doors.
+- **Freebies and photocards:** fan-organised giveaways usually gather on the open concourse around The Kallang before doors.
 - **Fanchants:** regulars learn the chants for the bigger singles before the night, and the room is loud during "Gabriela" and "Touch".
 - **Payment:** contactless cards and mobile wallets work across Kallang Wave Mall and most food outlets nearby.
-- **House rules:** the venue's prohibited-items list, covering professional cameras and large bags, is posted on the Singapore Sports Hub site.
+- **House rules:** the venue's prohibited-items list, covering professional cameras and large bags, is posted on The Kallang site.
 
 Filming whole songs on a raised phone blocks the people behind you. Short clips are the usual courtesy here.
 
 ## Eating before and after
 
-Kallang Wave Mall is linked to the Sports Hub, and it handles most of the pre-show eating. It has fast-food chains, casual restaurants and a supermarket for water and snacks. It gets crowded in the hours before any arena show.
+Kallang Wave Mall is in The Kallang, and it handles most of the pre-show eating. It has fast-food chains and casual restaurants. Some shops are shut during a renovation that runs until 2028. It gets crowded in the hours before any arena show.
 
 For hawker food, Old Airport Road Food Centre is a short taxi ride east. It is one of the city's best-known centres, with rows of stalls selling char kway teow, satay and Hokkien mee. If you have time after the show, the Kallang riverside promenade along the water gives you a view back toward the Marina Bay skyline. It's also a quieter walk than the station crush.

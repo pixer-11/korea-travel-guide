@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-xlov-tour-melbourne
-srcHash: 'ede3f78c9815'
+srcHash: '4eb1c2e5a75f'
 title: 'XLOV Tour Melbourne: fechas, entradas y recinto (Melbourne)'
 description: El grupo de K-pop XLOV ofrece una única noche en Melbourne con su gira «2027 XLOV Tour L:(O)v or (X) In AUSTRALIA». La cita es el viernes 26 de marzo de 2027, en el Palais Theatre de St Kilda.
 quickAnswer: El grupo de K-pop XLOV ofrece una única noche en Melbourne con su gira «2027 XLOV Tour L:(O)v or (X) In AUSTRALIA». La cita es el viernes 26 de marzo de 2027, en el Palais Theatre de St Kilda. Las entradas y los planos de asientos del concierto están en Ticketmaster Australia (ticketmaster.com.au). Desde el centro de la ciudad (CBD), la mayoría de los fans llega a St Kilda en tranvía.
@@ -63,6 +63,6 @@ Algunas costumbres de los vecinos y de los asiduos a los conciertos:
 
 Las calles que rodean el teatro mantienen el bullicio hasta bien entrada la noche. A dos minutos a pie hacia el interior está Acland Street, famosa por sus antiguas pastelerías de estilo europeo, con escaparates repletos de tartas de queso y kugelhopf. Para tomar algo o cenar tarde, los bares y restaurantes están en Fitzroy Street.
 
-A finales de marzo, Melbourne entra en el comienzo del otoño y las noches junto al mar todavía suelen ser templadas. Un breve paseo hacia el sur lleva al muelle de St Kilda (St Kilda Pier). Al anochecer, una colonia de pingüinos pequeños llega a tierra en el rompeolas del extremo, y los voluntarios piden a los visitantes que no usen el flash del móvil.
+A finales de marzo, Melbourne entra en el comienzo del otoño y las noches junto al mar todavía suelen ser templadas. Camine hacia el noroeste por el paseo marítimo hasta el muelle de St Kilda (St Kilda Pier). Al anochecer, una colonia de pingüinos pequeños llega a tierra en el rompeolas del extremo, y los voluntarios piden a los visitantes que no usen el flash del móvil.
 
 Quienes se quedan a dormir suelen alojarse en el propio St Kilda o en el centro. El tranvía une ambas zonas con facilidad para volver el sábado por la mañana.

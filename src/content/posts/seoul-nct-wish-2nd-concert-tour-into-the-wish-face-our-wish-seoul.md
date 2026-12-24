@@ -42,13 +42,14 @@ faq:
   - q: Where is the venue?
     a: All three nights are at Gocheok Sky Dome in Guro-gu, southwest Seoul. It is a covered baseball stadium and the home ground of the Kiwoom Heroes.
   - q: What is the nearest subway station to Gocheok Sky Dome?
-    a: Guil Station on Seoul Subway Line 1. From Exit 2 the dome is about a 10-minute walk across the Anyangcheon stream. Coming from Line 2, change at Sindorim.
+    a: Guil Station on Seoul Subway Line 1. From Exit 2 the dome is about a three-minute walk straight ahead. Coming from Line 2, change at Sindorim.
   - q: Who organises the tour and where do ticket notices appear?
     a: SM Entertainment, NCT WISH's agency, is the organiser and carries the schedule and ticket notices on its official channels.
   - q: Do I need ID to collect concert tickets in Korea?
     a: Usually, yes. Korean concert tickets are normally tied to the buyer's name, and staff often ask for photo ID that matches the booking. International fans typically bring their passport.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Three nights under one roof
@@ -69,10 +70,10 @@ Upper-tier seats look down at a steep angle and are a long way from the stage. F
 
 ## Getting to Guil Station and back
 
-The simplest route is Seoul Subway Line 1 to **Guil Station**. From Exit 2, the dome is roughly a 10-minute walk across the Anyangcheon stream. From central Seoul, Line 1 runs straight through Seoul Station and Yongsan, so there are no changes to make.
+The simplest route is Seoul Subway Line 1 to **Guil Station**. From Exit 2, walk straight ahead for about three minutes to reach the dome. From central Seoul, Line 1 runs straight through Seoul Station and Yongsan, so there are no changes to make.
 
 - **Nearest station:** Guil (Line 1), Exit 2
-- **From Gangnam or Hongdae:** take Line 2 to Sindorim, then change to Line 1 southbound
+- **From Gangnam or Hongdae:** take Line 2 to Sindorim, then change to a Line 1 local train toward Incheon
 - **Driving:** parking near the dome is very limited on concert nights, and most attendees go by subway
 
 After the encore, a whole stadium heads for one platform at once. Guil gets packed, so many fans walk further, to Gaebong or Sindorim, or they wait in the area until the rush has passed.

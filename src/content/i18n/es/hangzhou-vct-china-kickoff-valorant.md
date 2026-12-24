@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hangzhou-vct-china-kickoff-valorant
-srcHash: '5734fb614f91'
+srcHash: 'fdf945be253a'
 title: 'VCT China Kickoff (Valorant): fechas, entradas y sede en Hangzhou'
 description: Con el VCT China Kickoff (Valorant), en Hangzhou, arranca la temporada china de Valorant de 2027.
 quickAnswer: Con el VCT China Kickoff (Valorant), en Hangzhou, arranca la temporada china de Valorant de 2027. Las fechas de esta edición son del 14 al 31 de enero de 2027, y la sede es el Centro de Deportes Electrónicos de Hangzhou (Hangzhou Esports Center). Allí, 12 equipos luchan por las plazas para el Masters Seúl. Riot Games publica el calendario y la información sobre las entradas en valorantesports.com.
@@ -63,4 +63,4 @@ Un torneo de dieciocho días deja muchos días libres, y Hangzhou sabe aprovecha
 
 Al oeste del lago, en un valle boscoso, se encuentran el templo Lingyin y los budas tallados de Feilai Feng. Más hacia el interior de las colinas, en las aldeas de Longjing, se cultiva el té verde que ha dado fama mundial al nombre de la ciudad. Para cenar, los visitantes suelen acudir a la calle Hefang y a los alrededores de la plaza Wushan, donde abundan los aperitivos y platos como el cerdo Dongpo o el pescado del Lago del Oeste en salsa de vinagre.
 
-El Gran Canal atraviesa el propio distrito de Gongshu, no muy lejos del pabellón. Las antiguas calles junto al canal, en torno al puente Gongchen, invitan a un paseo tranquilo antes o después de una jornada de partidas.
+El Gran Canal atraviesa el propio distrito de Gongshu. Antes o después de una jornada de partidas, puede tomar un taxi hasta el puente Gongchen y recorrer a pie las antiguas calles junto al canal.

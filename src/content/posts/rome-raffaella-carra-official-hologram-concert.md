@@ -43,6 +43,7 @@ eventOrganizer:
   url: https://www.laser-man.it/
 eventOffers:
   url: https://www.vivaticket.com/it/ticket/raffaella-carra-official-hologram-concert/320642
+updatedDate: '2026-12-24'
 ---
 
 ## A Carrà night in EUR
@@ -86,4 +87,4 @@ Some practical habits:
 - **Singing along:** Italians sing every word, in Italian. Learning the chorus of *Tanti auguri* is half the fun.
 - **Dress:** late-December Rome is cold after dark. Most people wear layers they can leave at the cloakroom.
 
-For dinner, EUR's restaurants around Viale Europa are the natural pre-show stop. The pizzerias of Garbatella sit two Metro B stops back toward the centre.
+For dinner, EUR's restaurants around Viale Europa are the natural pre-show stop. For the pizzerias of Garbatella, take Metro B five stops from EUR Fermi toward the centre.

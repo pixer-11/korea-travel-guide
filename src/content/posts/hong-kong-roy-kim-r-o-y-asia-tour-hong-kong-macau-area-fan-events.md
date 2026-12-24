@@ -39,7 +39,7 @@ faq:
   - q: Where are tickets sold?
     a: Cityline (cityline.com) and the Damai app. General sale opened on October 21, 2026. All tickets are for seats, with no standing area.
   - q: How do I get there by MTR?
-    a: Take Exit E2 at Mong Kok station and walk for about ten minutes, or use Mong Kok East on the East Rail Line, which is about five minutes away. Mong Kok East has direct trains from Lo Wu and Lok Ma Chau.
+    a: For the shorter walk, use Mong Kok Exit E2, or walk from Mong Kok East on the East Rail Line. Mong Kok East has direct trains from Lo Wu and Lok Ma Chau.
   - q: Which other cities are on the Asia tour?
     a: Bangkok on January 16 (Phenix Grand Ballroom), Taipei on January 30 (Zepp New Taipei) and Tokyo on February 6 (Toyosu PIT).
 aiGenerated: true
@@ -68,13 +68,13 @@ General sale opened on October 21, 2026, so check what is left before you book a
 
 The concert is at **MacPherson Stadium** (麥花臣場館), an indoor hall at 38 Nelson Street run by the Hong Kong Playground Association. Mong Kok Stadium (旺角大球場) is an outdoor football ground further north, by the Flower Market. Show a taxi driver the Chinese name and you will arrive at the right one.
 
-From Mong Kok MTR station, take Exit E2 and walk for about ten minutes. Mong Kok East station, on the East Rail Line, is closer: about five minutes on foot.
+From Mong Kok MTR station, take Exit E2 and walk along Nelson Street to the stadium.
 
 ## Coming from Macau or Shenzhen
 
 - **Macau by ferry:** TurboJET runs from the Outer Harbour terminal to Sheung Wan in about an hour. Take the Island Line to Central and change to the Tsuen Wan Line for Mong Kok.
-- **Macau by bridge:** the shuttle bus ends at Hong Kong Port. From Tung Chung station, ride to Lai King and change to the Tsuen Wan Line.
-- **Shenzhen:** the East Rail Line runs from Lo Wu and Lok Ma Chau straight to Mong Kok East, the station nearest the hall.
+- **Macau by bridge:** at Hong Kong Port, change from the bridge shuttle to bus B6 for Tung Chung station. From Tung Chung station, ride to Lai King and change to the Tsuen Wan Line.
+- **Shenzhen:** the East Rail Line runs from Lo Wu and Lok Ma Chau straight to Mong Kok East, a longer walk from the hall than Mong Kok.
 
 Everyone clears immigration, so carry a passport or travel permit. With a 6 pm start, going home the same night is possible. Trains to the border and late ferries stop earlier than the city lines do, so look up the last one before the show, or take a room in Mong Kok or Jordan.
 

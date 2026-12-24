@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-gloria-trevi-mexico-city
-srcHash: '6a9d381b252d'
+srcHash: '502546df0061'
 title: 'Gloria Trevi en Ciudad de México: fecha, boletos y recinto'
 description: El concierto de Gloria Trevi en Ciudad de México es el 22 de enero de 2027 en el Auditorio Nacional. El recinto está sobre Paseo de la Reforma, en el límite del Bosque de Chapultepec.
 quickAnswer: El concierto de Gloria Trevi en Ciudad de México es el 22 de enero de 2027 en el Auditorio Nacional. El recinto está sobre Paseo de la Reforma, en el límite del Bosque de Chapultepec. La estación de Metro más cercana es Auditorio, de la Línea 7, cuya salida queda prácticamente al pie de la escalinata. En su propio sitio, auditorio.com.mx, el recinto publica su calendario de eventos y la lista de vendedores autorizados.
@@ -60,7 +60,7 @@ Ir en coche propio es la alternativa más lenta. El recinto tiene un estacionami
 
 El Auditorio se ubica en una zona con opciones de sobra para llenar una tarde. Justo enfrente, al otro lado de Reforma, la retícula de restaurantes y cafés de Polanco se extiende hacia la Avenida Presidente Masaryk. Ahí cenan muchos asistentes antes del concierto, ya sea en taquerías o en restaurantes formales.
 
-Del lado del parque, una breve caminata hacia el oriente por Reforma lleva al **Museo Nacional de Antropología**, donde la Piedra del Sol mexica bien vale por sí sola un par de horas. También quedan cerca el **Museo Tamayo** y los senderos de la primera sección del **Bosque de Chapultepec**.
+Camine un poco hacia el oriente por Reforma y cruce la avenida para llegar al **Museo Nacional de Antropología**, donde la Piedra del Sol mexica bien vale por sí sola un par de horas. También quedan cerca el **Museo Tamayo** y los senderos de la primera sección del **Bosque de Chapultepec**.
 
 Junto a la sala principal está el **Lunario del Auditorio**, un foro más pequeño, de estilo club, que administra el mismo complejo. Conviene tenerlo presente como punto de encuentro con los amigos.
 

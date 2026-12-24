@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-k-pop-fever
-srcHash: 'e946802d2e18'
+srcHash: '795f2bb04803'
 title: 'K-Pop Fever: fechas, entradas y recinto (Estambul)'
 description: K-Pop Fever tiene una única función en Estambul, el 31 de enero de 2027. El escenario es el Turkcell Sahnesi de Zorlu PSM, el centro de artes escénicas del complejo Zorlu Center.
 quickAnswer: K-Pop Fever tiene una única función en Estambul, el 31 de enero de 2027. El escenario es el Turkcell Sahnesi de Zorlu PSM, el centro de artes escénicas del complejo Zorlu Center. Se trata de un espectáculo tributo en el que un elenco de 12 cantantes y bailarines interpreta grandes éxitos del K-pop con sus coreografías. Las entradas y los detalles del espectáculo están en zorlupsm.com.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: La venta de entradas se hace en zorlupsm.com, donde la función del 31 de enero de 2027 tiene su propia página. Allí figuran también los precios.
   - q: ¿Cómo se llega a Zorlu PSM en transporte público?
-    a: Puede tomar la línea M2 del metro hasta Gayrettepe, a pocos minutos a pie, o el Metrobüs hasta Zincirlikuyu. Desde Sultanahmet, tome el tranvía o el Marmaray y haga transbordo a la M2 en Yenikapı o en Şişhane.
+    a: Puede tomar la línea M2 del metro hasta Gayrettepe, a pocos minutos a pie, o el Metrobüs hasta Zincirlikuyu. Desde Sultanahmet, tome el tranvía T1 hasta Laleli-İstanbul Üniversitesi y camine hasta Vezneciler para enlazar con la M2.
   - q: ¿Hay algo que hacer cerca antes del espectáculo?
     a: El propio Zorlu Center reúne numerosos restaurantes y cafeterías. Ortaköy y la ribera del Bósforo quedan a un breve trayecto en taxi.
 ---
@@ -45,8 +45,8 @@ Zorlu PSM se encuentra dentro de Zorlu Center, el gran complejo de usos mixtos d
 En una tarde de enero, el transporte sobre raíles resulta más práctico que el taxi, ya que el tráfico de Estambul en Büyükdere y en los accesos a los puentes del Bósforo es célebre por su lentitud en hora punta. Las principales opciones son las siguientes:
 
 - **Metro M2:** la parada más cercana es Gayrettepe, a pocos minutos a pie.
-- **Metrobüs:** la parada de Zincirlikuyu está justo al sur del complejo y conecta con la orilla asiática a través del 15 Temmuz Şehitler Köprüsü.
-- **Desde la ciudad antigua:** tome el tranvía o el Marmaray y haga transbordo a la M2 en Yenikapı o en Şişhane.
+- **Metrobüs:** la parada de Zincirlikuyu conecta con el complejo por un túnel peatonal y con la orilla asiática a través del 15 Temmuz Şehitler Köprüsü.
+- **Desde la ciudad antigua:** tome el Marmaray hasta Yenikapı para enlazar con la M2, o el tranvía T1 hasta Laleli-İstanbul Üniversitesi y camine hasta Vezneciler para tomar la M2.
 
 La İstanbulkart sirve para el metro, el Metrobüs, el tranvía y los ferris. De todos modos, la mayoría de los visitantes se limita a pasar una tarjeta bancaria sin contacto por los torniquetes.
 

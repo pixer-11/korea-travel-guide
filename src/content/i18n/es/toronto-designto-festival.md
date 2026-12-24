@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-designto-festival
-srcHash: '7e0c8d11bf01'
+srcHash: 'a230790231e2'
 title: 'DesignTO Festival: fechas, entradas y sede (Toronto)'
 description: Las fechas del DesignTO Festival en Toronto son del 22 al 31 de enero de 2027. Sus exposiciones, instalaciones y charlas se reparten por varias sedes de la ciudad en lugar de concentrarse en un único recinto.
 quickAnswer: Las fechas del DesignTO Festival en Toronto son del 22 al 31 de enero de 2027. Sus exposiciones, instalaciones y charlas no se concentran en un único recinto, sino que se reparten por varias sedes de la ciudad. DesignTO, la entidad organizadora, publica en su sitio web el programa, las direcciones de cada sede y los enlaces de entradas cuando los hay. La mayoría de los visitantes organiza su recorrido por barrios y lo hace a pie, con el tranvía como enlace entre una zona y otra.
@@ -42,7 +42,7 @@ Para ver las instalaciones en escaparates y las exposiciones de acceso libre no 
 
 La mayor parte de las obras se concentra en las calles comerciales de Toronto, todas ellas conectadas por la red de transporte público TTC:
 
-- **Tranvía 501 Queen:** recorre Queen Street de punta a punta; atraviesa Queen West, pasa junto a Trinity Bellwoods Park y continúa hacia el este hasta Leslieville.
+- **Tranvía 501 Queen:** pasa por Queen West y Trinity Bellwoods Park, con desvíos en el centro y por Gerrard Street East entre Broadview y Coxwell.
 - **Tranvía 505 Dundas:** da servicio a Dundas West y Chinatown.
 - **Línea 1 (Yonge–University):** las estaciones Osgoode y Queen dejan al viajero en Queen Street, en pleno centro.
 - **Línea 2 (Bloor–Danforth):** para las sedes situadas más al norte, en torno a Bloor Street.

@@ -40,11 +40,12 @@ faq:
   - q: Where are tickets sold?
     a: Tickets are sold on zorlupsm.com, which has a dedicated event page for the January 31, 2027 show. Prices are shown there.
   - q: How do I get to Zorlu PSM by public transport?
-    a: Take the M2 metro to Gayrettepe, which is a short walk away, or the Metrobüs to Zincirlikuyu. From Sultanahmet, ride the tram or Marmaray and change to the M2 at Yenikapı or Şişhane.
+    a: Take the M2 metro to Gayrettepe, which is a short walk away, or the Metrobüs to Zincirlikuyu. From Sultanahmet, take the T1 tram to Laleli-İstanbul Üniversitesi and walk to Vezneciler for the M2.
   - q: Is there anything to do nearby before the show?
     a: Zorlu Center has many restaurants and cafés under the same roof. Ortaköy and the Bosphorus waterfront are a short taxi ride away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Nobody on this stage is a chart-topping idol flown in from Seoul. That is the whole point. K-Pop Fever is a tribute production with a cast of 12 singers and dancers. They rebuild the genre's hits and its tightly drilled choreography for a theatre audience, so you get the formation changes and the synchronised moves without an arena tour.
@@ -74,8 +75,8 @@ Zorlu PSM sits inside Zorlu Center, the large mixed-use complex on Büyükdere C
 On a January evening, rail beats a taxi. Istanbul traffic along Büyükdere and the Bosphorus bridge approaches is notoriously slow at rush hour. Your main options:
 
 - **M2 metro:** Gayrettepe station is the nearest stop and a short walk away.
-- **Metrobüs:** the Zincirlikuyu stop sits just south of the complex and links to the Asian side over the 15 Temmuz Şehitler Köprüsü.
-- **From the old city:** ride the tram or Marmaray, then change to the M2 at Yenikapı or Şişhane.
+- **Metrobüs:** the Zincirlikuyu stop connects to the complex by pedestrian tunnel and to the Asian side over the 15 Temmuz Şehitler Köprüsü.
+- **From the old city:** take Marmaray to Yenikapı for the M2, or take the T1 tram to Laleli-İstanbul Üniversitesi and walk to Vezneciler for the M2.
 
 An İstanbulkart covers the metro, Metrobüs, tram and ferries. Most visitors simply tap a contactless bank card at the gates instead.
 

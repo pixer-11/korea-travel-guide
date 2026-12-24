@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-gorillaz-mumbai-2027
-srcHash: '9255d488962b'
+srcHash: '3d23e259aca8'
 title: 'Gorillaz en Mumbai 2027: fechas, entradas y recinto (Mumbai)'
 description: Gorillaz ofrece en Mumbai un único concierto el 27 de enero de 2027, en el Jio World Garden del Bandra Kurla Complex (BKC).
 quickAnswer: Gorillaz ofrece en Mumbai un único concierto el 27 de enero de 2027, en el Jio World Garden del Bandra Kurla Complex (BKC). Esta fecha forma parte de la primera gira de la banda por la India, que pasa también por Bengaluru y Guwahati. Las entradas y sus precios figuran en la página oficial de venta del concierto, y el calendario de la gira puede consultarse en gorillaz.com, el sitio de la propia banda.
@@ -70,4 +70,4 @@ El propio BKC cuenta con hoteles de negocios, como el Trident BKC y el Sofitel M
 
 Si dispone de un día libre en Mumbai, Bandra da para llenarlo sin esfuerzo. Tanto Carter Road como Bandstand discurren junto al mar. Al lado de Bandstand, el puente Bandra–Worli Sea Link cruza la bahía, y en la colina que se alza sobre él se encuentra la iglesia de Mount Mary.
 
-Hill Road y Linking Road son ideales para ir de compras en puestos callejeros y comer algo rápido. Y para la hora previa al concierto está el centro comercial Jio World Drive, junto al recinto, con zonas de restauración y aire acondicionado.
+Hill Road y Linking Road son ideales para ir de compras en puestos callejeros y comer algo rápido. En la hora previa al concierto puede comer algo en el centro comercial Jio World Plaza, cerca del recinto.

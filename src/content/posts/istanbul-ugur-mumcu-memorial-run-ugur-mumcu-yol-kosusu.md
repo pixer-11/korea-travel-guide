@@ -40,6 +40,7 @@ faq:
     a: Kartal Municipality and the running club Team Kronos organise it, and PassTiming provides the timing.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A race on an anniversary
@@ -62,7 +63,7 @@ The square is flat, open and right beside the sea. That shapes the morning in Ja
 
 Most participants come by train rather than car. The Marmaray suburban line has a Kartal station close to the shore. It links Kartal directly with Ayrılık Çeşmesi, Üsküdar and, under the Bosphorus, the European side at Sirkeci and Yenikapı.
 
-The M4 metro (Kadıköy–Tavşantepe) also stops at Kartal, but that station sits inland on the D-100 highway. From there it is a longer walk or a short bus ride down to the coast. Both lines take the Istanbulkart, the city's reloadable transit card, sold at machines in the stations.
+The M4 metro (Kadıköy–Sabiha Gökçen Airport) also stops at Kartal, but that station sits inland on the D-100 highway. From there it is a longer walk or a short bus ride down to the coast. Both lines take the Istanbulkart, the city's reloadable transit card, sold at machines in the stations.
 
 Visitors staying in Kadıköy usually reach Kartal by M4 or Marmaray. From Sultanahmet or Taksim, people normally head for the Marmaray at Sirkeci or Yenikapı.
 

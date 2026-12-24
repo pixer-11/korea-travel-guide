@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: frisco-nexo-dallas-open-atp-500
-srcHash: 'dd0ee73b1cbc'
+srcHash: '7ce35f23a52c'
 title: Nexo达拉斯公开赛（ATP 500）：赛期、门票与场馆（弗里斯科）
 description: 2027年Nexo达拉斯公开赛（ATP 500）赛期为2027年2月6日至14日，比赛场馆是得克萨斯州弗里斯科的星城福特中心（Ford Center at The Star），单场次门票在dallasopen.com发售。
 quickAnswer: 2027年Nexo达拉斯公开赛（ATP 500）赛期为2027年2月6日至14日，比赛场馆是得克萨斯州弗里斯科的星城福特中心（Ford Center at The Star），单场次门票在dallasopen.com发售。2月6日（周六）的全美经典表演赛（All-American Classic）为整周赛事拉开序幕，2月14日（周日）进行决赛。卫冕冠军本·谢尔顿、泰勒·弗里茨和弗朗西斯·蒂亚福均已确认参赛。
@@ -62,7 +62,7 @@ faq:
 
 ## 前往弗里斯科星城
 
-星城位于达拉斯北收费公路（Dallas North Tollway）东侧、沃伦大道（Warren Parkway）路口，地处弗里斯科南北向的主干道沿线。萨姆·雷伯恩收费公路（Sam Rayburn Tollway，即121号州道）就在南边不远处。DART轻轨不通弗里斯科，所以几乎所有人都是自驾或打网约车前往。
+星城位于达拉斯北收费公路（Dallas North Tollway）西侧、沃伦大道（Warren Parkway）北侧，地处弗里斯科南北向的主干道沿线。萨姆·雷伯恩收费公路（Sam Rayburn Tollway，即121号州道）就在南边不远处。DART轻轨不通弗里斯科，所以几乎所有人都是自驾或打网约车前往。
 
 离这里最近的机场是达拉斯-沃斯堡国际机场（DFW）和达拉斯爱田机场（Dallas Love Field）。从两座机场过来都要走一段高速公路，用时多少主要看高峰时段收费公路的路况。不少游客直接住在弗里斯科，看完夜场回酒店只需很短的路程。弗里斯科欧姆尼酒店（Omni Frisco Hotel）就在星城园区内。
 
@@ -73,7 +73,7 @@ faq:
 开车不远还有这些弗里斯科去处：
 
 - **丰田体育场（Toyota Stadium）**：美国职业足球大联盟达拉斯FC的主场，美国国家足球名人堂也设在这里
-- **斯通布赖尔购物中心（Stonebriar Centre）**：位于达拉斯北收费公路与SH 121交汇处的大型区域性商场
+- **斯通布赖尔购物中心（Stonebriar Centre）**：位于普雷斯顿路（Preston Road）与SH 121交汇处的大型区域性商场
 - **美国国家电子游戏博物馆（National Videogame Museum）**：靠近弗里斯科市政厅，馆内街机众多
 - **弗里斯科广场（Frisco Square）**：市中心一带适合步行的街区，餐厅云集
 

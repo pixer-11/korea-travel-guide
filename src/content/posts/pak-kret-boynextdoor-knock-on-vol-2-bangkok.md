@@ -32,7 +32,7 @@ faq:
   - q: When and where is BOYNEXTDOOR Knock On Vol.2 Bangkok?
     a: It takes place on January 30, 2027 at IMPACT Arena in Muang Thong Thani, Pak Kret district, Nonthaburi province, just north of Bangkok.
   - q: How do I get to IMPACT Arena from central Bangkok?
-    a: The MRT Pink Line runs along Chaeng Watthana Road and serves Muang Thong Thani, with connections to the BTS Sukhumvit Line at Wat Phra Sri Mahathat and the MRT Purple Line at Khae Rai. Taxis and Grab also go direct, but traffic around big events is heavy.
+    a: The MRT Pink Line runs along Chaeng Watthana Road and serves Muang Thong Thani, with connections to the BTS Sukhumvit Line at Wat Phra Sri Mahathat and the MRT Purple Line at Nonthaburi Civic Center. Taxis and Grab also go direct, but traffic around big events is heavy.
   - q: Which airport is closest to the venue?
     a: Don Mueang International Airport is the closest, a short drive from Muang Thong Thani. Suvarnabhumi is much further away on the other side of Bangkok.
   - q: Where do fans usually stay?
@@ -44,6 +44,7 @@ draft: false
 eventVerifiedOn: '2026-12-01'
 eventOffers:
   url: https://www.fantopia.io/shows/thailand/n0wwcatg.html
+updatedDate: '2026-12-24'
 ---
 
 ## One night at IMPACT Arena
@@ -62,7 +63,7 @@ Air conditioning keeps the interior cool, which surprises people coming in from 
 
 Most of the work of the night is in the journey. Muang Thong Thani lies off Chaeng Watthana Road, north of central Bangkok. Your main options:
 
-- **MRT Pink Line**: the monorail runs along Chaeng Watthana Road and serves Muang Thong Thani. It links to the BTS Sukhumvit Line at Wat Phra Sri Mahathat and to the MRT Purple Line at Khae Rai.
+- **MRT Pink Line**: the monorail runs along Chaeng Watthana Road and serves Muang Thong Thani. It links to the BTS Sukhumvit Line at Wat Phra Sri Mahathat and to the MRT Purple Line at Nonthaburi Civic Center.
 - **Taxi or Grab**: direct from central Bangkok, though the expressways and Chaeng Watthana Road clog badly around big events.
 - **From Don Mueang Airport**: the closest airport, a short drive east, handy for fans flying in on low-cost carriers from around Asia.
 

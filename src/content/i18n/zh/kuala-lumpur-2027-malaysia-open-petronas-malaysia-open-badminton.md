@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-2027-malaysia-open-petronas-malaysia-open-badminton
-srcHash: 'bada07037daa'
+srcHash: '07a215eb5db6'
 title: 2027年马来西亚羽毛球公开赛（Petronas Malaysia Open）：赛期、门票与场馆（吉隆坡）
 description: 2027年马来西亚羽毛球公开赛（国油马来西亚公开赛）赛期为2027年1月21日至31日，比赛场馆是吉隆坡武吉加里尔（Bukit Jalil）的Unifi体育馆，即人们长期熟知的亚通体育馆（Axiata Arena）。
 quickAnswer: 2027年马来西亚羽毛球公开赛（国油马来西亚公开赛，Petronas Malaysia Open）赛期为2027年1月21日至31日，比赛在吉隆坡武吉加里尔的Unifi体育馆（Unifi Arena）举行。这座场馆过去长期名为亚通体育馆（Axiata Arena）。本届赛事为期十一天，属于世界羽联超级1000级别，是2027年世界巡回赛的揭幕站，也是首个采用全新3x15计分制的赛事。门票已于2026年11月24日在ticket2u.com.my开售。
@@ -15,7 +15,7 @@ faq:
   - q: 全新的3x15计分制是怎么回事？
     a: 比赛采用三局两胜，每局打到15分。2027年马来西亚公开赛是首个启用这一计分制的赛事，整个2027–2028年世界羽联世界巡回赛赛历都沿用该规则。
   - q: 两节比赛之间，场馆附近有什么去处？
-    a: 紧邻体育中心的武吉加里尔柏威年广场（Pavilion Bukit Jalil）里有美食广场和各式餐厅。武吉加里尔休闲公园（Bukit Jalil Recreational Park）就在附近。乘轻快铁坐一站即到大城堡（Sri Petaling），那里的中餐馆和嘛嘛档颇有名气。
+    a: 从阿旺柏沙轻快铁站（Awan Besar）搭接驳巴士可到武吉加里尔柏威年广场（Pavilion Bukit Jalil），里面有美食广场和各式餐厅。武吉加里尔休闲公园（Bukit Jalil Recreational Park）就在附近。乘轻快铁坐一站即到大城堡（Sri Petaling），那里的中餐馆和嘛嘛档颇有名气。
 ---
 
 ## 一月里的十一天
@@ -65,7 +65,7 @@ Grab等网约车应用是另一种常见选择。热门比赛日的晚上，每�
 
 ## 体育中心周边
 
-武吉加里尔基本上是一个体育片区，但附近的去处足以打发两节比赛之间的空档。紧邻体育中心的武吉加里尔柏威年广场（Pavilion Bukit Jalil）是一座较新的大型购物中心，里面有美食广场和各式餐厅，冷气充足，许多观众都在这里解决两场比赛之间的用餐。
+武吉加里尔基本上是一个体育片区，但附近的去处足以打发两节比赛之间的空档。从阿旺柏沙轻快铁站（Awan Besar）搭接驳巴士可到武吉加里尔柏威年广场（Pavilion Bukit Jalil），这座大型购物中心里有美食广场和各式餐厅，冷气充足，许多观众都在这里解决两场比赛之间的用餐。
 
 武吉加里尔休闲公园（Bukit Jalil Recreational Park）就在附近，林荫小道在较为凉爽的清晨走起来颇为惬意。想体验更地道的本地风情，可乘轻快铁坐一站到大城堡（Sri Petaling）。那里中餐馆和嘛嘛档密集，营业到很晚依旧热闹，看完夜场去吃正合适。
 

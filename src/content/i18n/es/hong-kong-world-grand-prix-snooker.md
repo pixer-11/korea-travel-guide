@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-world-grand-prix-snooker
-srcHash: 'bc8936107a96'
+srcHash: 'c8f2c99b1843'
 title: 'World Grand Prix de snooker: fechas, entradas y sede (Hong Kong)'
 description: Las fechas del World Grand Prix de snooker 2027 son del 21 al 27 de febrero de 2027, y la sede es el Kai Tak Arena, situado en Kai Tak (Kowloon, Hong Kong).
 quickAnswer: Las fechas del World Grand Prix de snooker 2027 son del 21 al 27 de febrero de 2027, y la sede es el Kai Tak Arena, situado en Kai Tak (Kowloon, Hong Kong). En worldsnooker.com, el World Snooker Tour publica el programa de cada jornada y los enlaces para la compra de entradas.
@@ -31,7 +31,7 @@ En worldsnooker.com, el World Snooker Tour publica los horarios de cada sesión,
 El parque deportivo se encuentra entre Kowloon City y To Kwa Wan, y lo más sencillo para llegar es el MTR:
 
 - La parada más cercana al parque deportivo es la **estación de Kai Tak** (línea Tuen Ma).
-- La otra opción es la **estación de Sung Wong Toi** (línea Tuen Ma), en el lado sur del parque.
+- Desde la **estación de Sung Wong Toi** (línea Tuen Ma) también se llega al parque en unos 10 minutos a pie.
 - La línea Tuen Ma enlaza en **Hung Hom** con la línea East Rail y en **Diamond Hill** con la línea Kwun Tong.
 
 Desde Tsim Sha Tsui o Hung Hom, el trayecto es corto. Quienes se alojan en la isla de Hong Kong suelen cruzar el puerto hasta Hung Hom y allí tomar la línea Tuen Ma. En los tornos del MTR se admiten tanto la tarjeta Octopus como las tarjetas bancarias sin contacto.

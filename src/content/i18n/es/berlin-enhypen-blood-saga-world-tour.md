@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-enhypen-blood-saga-world-tour
-srcHash: a2079e362b31
+srcHash: '8c8497b7de59'
 title: 'ENHYPEN Blood Saga World Tour en Berlín: fechas, entradas y recinto'
 description: Las entradas de la gira mundial Blood Saga de ENHYPEN en Berlín corresponden a dos noches, el 5 y el 6 de marzo de 2027, en el Uber Arena de Friedrichshain.
 quickAnswer: Las entradas de la gira mundial Blood Saga de ENHYPEN en Berlín corresponden a dos noches, el 5 y el 6 de marzo de 2027, en el Uber Arena de Friedrichshain. La segunda es una función adicional (Zusatzshow) que se añadió por la gran demanda. El propio recinto publica las entradas y los detalles del evento en su web, uber-arena.de.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué recinto acoge los conciertos de Berlín?
     a: Las dos noches tienen lugar en el Uber Arena de Friedrichshain, en la orilla oriental del Spree y frente a la East Side Gallery.
   - q: ¿Cuál es la estación más cercana al Uber Arena?
-    a: Warschauer Straße, con servicio de S-Bahn y de la U1, queda a unos diez minutos a pie. Hacia el oeste, a un breve paseo junto al río, está Berlin Ostbahnhof, que suele estar menos concurrida a la salida del concierto.
+    a: Warschauer Straße, con servicio de S-Bahn, U1 y U3, queda a unos cinco minutos a pie del recinto y Berlin Ostbahnhof, a unos doce minutos.
   - q: ¿Qué se puede hacer cerca del recinto antes del concierto?
     a: Justo al otro lado de la calle se encuentran los murales de la East Side Gallery, en cuyo extremo oriental se alza el puente Oberbaum. Los bares y restaurantes de la zona de Simon-Dach-Straße quedan muy cerca, al norte de la estación de Warschauer Straße.
 ---
@@ -39,14 +39,14 @@ El nombre de la gira remite a la «sangre» y a la temática vampírica que reco
 
 El recinto se encuentra en Friedrichshain, en la orilla oriental del Spree. Se trata de un gran pabellón moderno con una fachada de cristal curvada. Las gradas se elevan con fuerte pendiente por todos los lados, así que desde los anfiteatros superiores el escenario se ve justo debajo, y no al fondo de una sala alargada.
 
-Delante del recinto se extiende una plaza peatonal rodeada de restaurantes, bares y un cine. Antes de cada concierto se llena de seguidores que intercambian fotocartas y se hacen fotos. Es el punto de encuentro natural y allí se forma la mayor parte de la cola de entrada.
+Delante del recinto se extiende Uber Platz, una plaza peatonal rodeada de restaurantes, bares y un cine. Antes de cada concierto se llena de seguidores que intercambian fotocartas y se hacen fotos. Es el punto de encuentro natural y allí se forma la mayor parte de la cola de entrada.
 
 ## Cómo llegar a Friedrichshain en tren
 
 La red ferroviaria de Berlín da buen servicio al recinto, con dos estaciones a las que se puede ir a pie:
 
-- **Warschauer Straße:** líneas de S-Bahn (entre ellas, la S5, la S7 y la S75) y cabecera de la U1; queda a unos diez minutos andando, al este del recinto
-- **Berlin Ostbahnhof:** trenes regionales y de S-Bahn; se llega con un breve paseo hacia el oeste junto al río
+- **Warschauer Straße:** líneas de S-Bahn (entre ellas, la S5, la S7 y la S75) y de metro U1 y U3, a unos cinco minutos a pie del recinto
+- **Berlin Ostbahnhof:** trenes regionales y de S-Bahn, a unos doce minutos a pie del recinto
 
 Ir en coche rara vez compensa. Las calles de alrededor se colapsan antes y después de los grandes conciertos, mientras que los trenes funcionan hasta tarde. Tras el bis, la mayoría del público se dirige en masa hacia Warschauer Straße, aunque algunos seguidores prefieren caminar hasta Ostbahnhof porque sus andenes suelen estar menos abarrotados.
 

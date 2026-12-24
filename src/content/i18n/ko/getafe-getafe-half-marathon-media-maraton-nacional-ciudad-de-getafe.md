@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: getafe-getafe-half-marathon-media-maraton-nacional-ciudad-de-getafe
-srcHash: '9bba064ed421'
+srcHash: '9ac1f5aed2cc'
 title: '헤타페 하프 마라톤(Media Maratón Nacional Ciudad de Getafe): 일정, 참가 신청, 장소 (헤타페)'
 description: 헤타페 하프 마라톤(Media Maratón Nacional Ciudad de Getafe)은 마드리드 바로 남쪽에 있는 도시 헤타페의 도로를 달리는 21.097km 레이스입니다.
 quickAnswer: 헤타페 하프 마라톤(Media Maratón Nacional Ciudad de Getafe)은 마드리드 바로 남쪽에 있는 도시 헤타페의 도로를 달리는 21.097km 레이스입니다. 제27회 대회 일정은 2027년 1월 31일 일요일입니다. 출발 시각은 오전 10시 30분이고, 출발 지점은 후안 데 라 시에르바 경기장(Estadio Juan de la Cierva) 옆 후안 데 보르본 대로(Avenida Juan de Borbón)입니다. 마드리드에서 오는 주자 대부분은 세르카니아스 C-4호선이나 메트로 12호선을 이용합니다.
@@ -15,7 +15,7 @@ faq:
   - q: 1월 말 헤타페의 대회 날씨는 보통 어떤가요?
     a: 1월 말 중앙 고원 지대의 아침은 대개 처음에는 춥다가 오전 중반쯤이면 누그러지고, 공기가 건조합니다. 주자들은 흔히 버려도 되는 윗옷을 걸치고 장갑을 낀 채 출발합니다.
   - q: 대회가 끝난 뒤 헤타페 근처에서 둘러볼 만한 곳이 있나요?
-    a: 헤타페 남쪽에 있는 언덕 세로 데 로스 앙헬레스(Cerro de los Ángeles)에는 예수 성심 기념비가 있고, 마드리드 쪽 전망이 펼쳐집니다. 시내 중심가에는 산타 마리아 막달레나 대성당(Catedral de Santa María Magdalena)이 있습니다.
+    a: 헤타페 도심 동쪽에 있는 언덕 세로 데 로스 앙헬레스(Cerro de los Ángeles)에는 예수 성심 기념비가 있고, 마드리드 쪽 전망이 펼쳐집니다. 시내 중심가에는 산타 마리아 막달레나 대성당(Catedral de Santa María Magdalena)이 있습니다.
 ---
 
 ## 마드리드 남쪽 끝자락에서 달리는 겨울 하프
@@ -53,7 +53,7 @@ faq:
 
 대부분의 주자는 열차를 타고 오며, 일요일 아침에는 이 방법이 가장 편합니다. 주요 경로는 다음과 같습니다.
 
-- **세르카니아스 C-4호선:** 마드리드의 아토차(Atocha)역과 솔(Sol)역을 출발해 헤타페를 지납니다. 헤타페 안에서는 헤타페 센트로(Getafe Centro), 헤타페 섹토르 3(Getafe Sector 3), 라스 마르가리타스 우니베르시다드(Las Margaritas Universidad), 엘 카사르(El Casar)역에 정차합니다.
+- **세르카니아스 C-4호선:** 마드리드의 솔(Sol)역과 아토차(Atocha)역을 지나 헤타페의 라스 마르가리타스 우니베르시다드(Las Margaritas Universidad), 헤타페 센트로(Getafe Centro), 헤타페 섹토르 3(Getafe Sector 3)역에 정차합니다.
 - **메트로 12호선(메트로수르, MetroSur):** 헤타페 시내를 순환하는 노선으로, 헤타페 센트랄(Getafe Central), 후안 데 라 시에르바(Juan de la Cierva), 콘세르바토리오(Conservatorio), 알론소 데 멘도사(Alonso de Mendoza), 엘 카사르, 로스 에스파르탈레스(Los Espartales) 등에 정차합니다.
 - **환승:** C-4호선과 12호선은 헤타페 센트랄에서 만납니다. 마드리드 도심에서 오는 열차도 이곳에서 서로 연결됩니다.
 
@@ -82,6 +82,6 @@ faq:
 
 ## 완주 후 헤타페 둘러보기
 
-다리에 아직 힘이 남아 있다면 남쪽으로 조금만 가서 세로 데 로스 앙헬레스(Cerro de los Ángeles)에 올라 보세요. 헤타페에 있는 나지막한 언덕으로, 예로부터 이베리아반도의 지리적 중심이라 불려 왔습니다. 정상에는 예수 성심 기념비와 작은 은수처 성당이 있으며, 맑은 겨울날에는 평원 너머로 마드리드의 스카이라인이 한눈에 들어옵니다.
+다리에 아직 힘이 남아 있다면 헤타페 도심에서 동쪽으로 가서 세로 데 로스 앙헬레스(Cerro de los Ángeles)에 올라 보세요. 헤타페에 있는 나지막한 언덕으로, 예로부터 이베리아반도의 지리적 중심이라 불려 왔습니다. 정상에는 예수 성심 기념비와 작은 은수처 성당이 있으며, 맑은 겨울날에는 평원 너머로 마드리드의 스카이라인이 한눈에 들어옵니다.
 
 시내와 더 가까운 곳에는 산타 마리아 막달레나 대성당(Catedral de Santa María Magdalena)이 있습니다. 헤타페의 중심 성당이자 교구의 주교좌 성당입니다. 주변의 보행자 거리는 평탄해서 뭉친 종아리를 풀며 가볍게 걷기에 좋습니다. 산책을 마친 뒤 C-4호선을 타면 금세 아토차에 도착하니, 시내에서 스페인식 늦은 점심을 즐기기에도 충분합니다.

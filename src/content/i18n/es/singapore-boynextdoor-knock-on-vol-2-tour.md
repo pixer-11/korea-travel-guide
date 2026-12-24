@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: singapore-boynextdoor-knock-on-vol-2-tour
-srcHash: '699a69853542'
+srcHash: 'b10b7e33e9a4'
 title: 'Gira ''Knock On Vol.2'' de BoyNextDoor en Singapur: fecha, entradas y recinto'
 description: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang.
-quickAnswer: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang. El pabellón forma parte del complejo Singapore Sports Hub y queda a un breve paseo cubierto de la estación Stadium, en la línea Circle del MRT, por lo que la mayoría del público llega y se marcha en tren.
+quickAnswer: La gira 'Knock On Vol.2' de BoyNextDoor pasa por Singapur el sábado 23 de enero de 2027, con parada en el Singapore Indoor Stadium de Kallang. El pabellón forma parte del complejo The Kallang, antes Singapore Sports Hub, y queda a un breve paseo cubierto de la estación Stadium, en la línea Circle del MRT, por lo que la mayoría del público llega y se marcha en tren.
 faq:
   - q: ¿Cuándo y dónde actúa BoyNextDoor en Singapur?
     a: Dentro de la gira 'Knock On Vol.2', BoyNextDoor actúa el sábado 23 de enero de 2027 en el Singapore Indoor Stadium, en el barrio de Kallang.
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
-    a: La más próxima es Stadium (CC6), en la línea Circle, desde donde se llega con un paseo corto y casi todo a cubierto. A unos 10–15 minutos a pie queda Kallang (EW10), en la línea East-West, que suele estar menos concurrida al terminar el concierto.
+    a: La más próxima es Stadium (CC6), en la línea Circle, desde donde se llega con un paseo corto y casi todo a cubierto. Para llegar a Kallang (EW10), en la línea East-West, hay que caminar algo más y cruzar Nicoll Highway, pero la estación suele estar menos concurrida al terminar el concierto.
   - q: ¿Dónde se consiguen las entradas y los horarios?
     a: De la venta de entradas, los planos de asientos, los horarios y las normas de acceso se encargan el promotor oficial de la gira y su plataforma de venta asociada. Los canales oficiales de BoyNextDoor remiten a ambos.
   - q: ¿Qué tiempo hace en Singapur en enero?
     a: Es la temporada del monzón del noreste, con calor, mucha humedad y chaparrones intensos frecuentes. Para las colas de productos oficiales al aire libre, el público suele llevar un paraguas plegable. El pabellón, en cambio, cuenta con aire acondicionado.
   - q: ¿Dónde se puede comer cerca del recinto?
-    a: Junto al estadio se encuentra el centro comercial Kallang Wave Mall, con patio de comidas, supermercado y restaurantes informales. Un poco más al este, a un corto trayecto en taxi, está Old Airport Road Food Centre, uno de los mercados de comida callejera más conocidos de Singapur.
+    a: Junto al estadio se encuentra el centro comercial Kallang Wave Mall, con patio de comidas y restaurantes informales. Un poco más al este, a un corto trayecto en taxi, está Old Airport Road Food Centre, uno de los mercados de comida callejera más conocidos de Singapur.
 ---
 
-Un sábado de concierto, Kallang se tiñe de dos colores: el verde y gris del hormigón del Sports Hub y el resplandor de unos cuantos miles de barras de luz a la espera de encenderse. Con su gira 'Knock On Vol.2', BoyNextDoor llega al **Singapore Indoor Stadium el 23 de enero de 2027**. Será una sola noche bajo el tejado en forma de pagoda del pabellón, a orillas de la bahía de Kallang (Kallang Basin).
+Un sábado de concierto, Kallang se tiñe de dos colores: el verde y gris del hormigón del complejo deportivo y el resplandor de unos cuantos miles de barras de luz a la espera de encenderse. Con su gira 'Knock On Vol.2', BoyNextDoor llega al **Singapore Indoor Stadium el 23 de enero de 2027**. Será una sola noche bajo el tejado en forma de pagoda del pabellón, a orillas de la bahía de Kallang (Kallang Basin).
 
 ## Un sábado en Kallang
 
@@ -40,9 +40,9 @@ Como las gradas son muy empinadas, desde el anfiteatro superior la visión del e
 
 ## El paseo desde la estación Stadium
 
-Llegar es lo más sencillo. La estación **Stadium (CC6)**, en la línea Circle del MRT, desemboca casi directamente en la explanada del Sports Hub. Desde allí, un paseo corto y casi todo a cubierto bordea la cúpula del Estadio Nacional hasta los accesos del Indoor Stadium.
+Llegar es lo más sencillo. La estación **Stadium (CC6)**, en la línea Circle del MRT, desemboca casi directamente en la explanada de The Kallang. Desde allí, un paseo corto y casi todo a cubierto bordea la cúpula del Estadio Nacional hasta los accesos del Indoor Stadium.
 
-La alternativa es la estación **Kallang (EW10)**, en la línea East-West. Exige una caminata más larga, de unos 10–15 minutos, cruzando el río Kallang, pero resulta práctica cuando el andén de la línea Circle se colapsa al acabar el concierto.
+La alternativa es la estación **Kallang (EW10)**, en la línea East-West. Siga la pasarela cubierta que cruza Nicoll Highway hacia The Kallang, un recorrido algo más largo que resulta práctico cuando se llena el andén de la línea Circle al acabar el concierto.
 
 Tras el bis, la estación Stadium se llena enseguida. Muchos fans prefieren ir andando hasta Kallang o quedarse un rato en el centro comercial antes que sumarse a la primera avalancha hacia las escaleras mecánicas. Los taxis y los vehículos con conductor solicitados por aplicación se acumulan en Stadium Boulevard, donde las esperas también se alargan por el mismo motivo.
 
@@ -54,7 +54,7 @@ La comunidad de fans de BoyNextDoor se llama ONEDOOR, y la noche del concierto l
 
 - **Regalos:** antes de que se abran las puertas, en la explanada es habitual que los fans intercambien o repartan pequeñas fotocartas y pegatinas. Es algo informal y cordial, y suele ocurrir cerca de los accesos.
 - **Colas:** en los conciertos de K-pop de este recinto, las filas para comprar productos oficiales suelen formarse horas antes de la apertura de puertas. Quien solo quiere la barra de luz suele ponerse a la cola a primera hora del día.
-- **Pago:** Singapur funciona casi por completo sin efectivo. En los alrededores del Sports Hub se aceptan tarjetas y monederos móviles prácticamente en todas partes.
+- **Pago:** Singapur funciona casi por completo sin efectivo. En los alrededores de The Kallang se aceptan tarjetas y monederos móviles prácticamente en todas partes.
 - **Cámaras:** en los conciertos de K-pop suele prohibirse la entrada de cámaras profesionales con objetivos intercambiables. Las normas sobre grabar con el móvil dependen de cada promotor y figuran en las condiciones de la entrada.
 
 El público singapurense es ordenado. En la pista está mal visto empujar hacia la valla, y el personal controla las colas con firmeza por sectores.
@@ -65,11 +65,11 @@ En Singapur, enero coincide con la temporada del monzón del noreste. Por la tar
 
 Casi todo el recorrido desde la estación Stadium está cubierto, pero las colas de productos oficiales y los puntos de intercambio de fotocartas no siempre están resguardados. Los fans suelen llevar un paraguas plegable y algo con lo que proteger de la lluvia las pancartas impresas. Dentro, el aire acondicionado puede resultar fresco tras una hora de espera a la intemperie, así que conviene una prenda ligera de abrigo.
 
-## Dónde comer en el Sports Hub
+## Dónde comer en The Kallang
 
-Junto al Indoor Stadium se alza **Kallang Wave Mall**. Este centro comercial reúne un supermercado, un patio de comidas y numerosos restaurantes informales de cadena, y las noches de concierto hace las veces de sala de espera para medio público. En las horas previas a la apertura de puertas, las mesas se ocupan rápidamente.
+Junto al Indoor Stadium se alza **Kallang Wave Mall**. Este centro comercial reúne un patio de comidas y restaurantes informales de cadena, y las noches de concierto hace las veces de sala de espera para medio público. Está en obras hasta 2028, así que algunos locales están cerrados. En las horas previas a la apertura de puertas, las mesas se ocupan rápidamente.
 
-Para una auténtica comida singapurense, **Old Airport Road Food Centre**, a un corto trayecto en taxi hacia el este, es uno de los mercados de comida callejera más conocidos de la ciudad. En sus puestos se sirven char kway teow, satay y rojak. Más cerca de la bahía, el paseo junto al agua del **Singapore Sports Hub**, a lo largo de la Kallang Basin, es el lugar donde la gente se sienta a comer algo para llevar mientras se encienden las luces del estadio.
+Para una auténtica comida singapurense, **Old Airport Road Food Centre**, a un corto trayecto en taxi hacia el este, es uno de los mercados de comida callejera más conocidos de la ciudad. En sus puestos se sirven char kway teow, satay y rojak. Más cerca de la bahía, el paseo junto al agua de **The Kallang**, a lo largo de la Kallang Basin, es el lugar donde la gente se sienta a comer algo para llevar mientras se encienden las luces del estadio.
 
 ## Alojamiento cercano y regreso
 

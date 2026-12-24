@@ -39,7 +39,7 @@ faq:
   - q: How long does an André Rieu concert last?
     a: His concerts usually run well past two hours, with an interval and a long run of encores. The exact running order for Munich is not public in advance.
   - q: What else is near the Olympiahalle?
-    a: BMW Welt and the BMW Museum are just across Lerchenauer Straße, and the park's Olympiaberg hill has a view over the city. The Olympiaturm tower beside the hall is closed for renovation. Schwabing's restaurants are a few U3 stops south.
+    a: BMW Welt is on the park side of Lerchenauer Straße, the BMW Museum is across the road, and the park's Olympiaberg hill has a view over the city. The Olympiaturm tower beside the hall is closed for renovation. Schwabing's restaurants are a few U3 stops south.
 aiGenerated: true
 draft: false
 eventOrganizer:
@@ -78,7 +78,7 @@ On a January evening the walk in is half the experience. The canopy is lit from 
 
 The simplest route is the U-Bahn. Line U3 runs directly from Marienplatz and Odeonsplatz in the centre to **Olympiazentrum** station. From there, signposted paths lead across a footbridge into the park, a walk of about ten minutes to the hall.
 
-On concert nights the U3 platforms fill quickly after the final encore. Many attendees walk a few minutes further to **Petuelring** station, also on the U3, to avoid the crush at Olympiazentrum.
+On concert nights the U3 platforms fill quickly after the final encore. To avoid the crush at Olympiazentrum, you can take the longer walk to **Petuelring** station, also on the U3.
 
 Driving is possible: the Olympiapark has its own car parks. Exit traffic after a full arena empties tends to be slow, which is why most locals take the train. Some Munich event tickets double as public transport tickets on the MVV network; the ticket itself states whether that applies.
 
@@ -107,7 +107,7 @@ A few local habits worth knowing:
 
 The park is worth more than the walk to the doors. The **Olympiaberg**, a 60-metre hill you can climb at any time, looks across Munich and, on clear days, to the Alps. The **Olympiaturm**, the television tower beside the hall, has been closed for renovation since 1 June 2024. The park's operator expects it to reopen from October 2027.
 
-Across Lerchenauer Straße stand **BMW Welt**, the brand's glass-and-steel showroom, and the bowl-shaped **BMW Museum** next to the company's four-cylinder headquarters tower. Both make a natural afternoon stop before an evening concert.
+On the park side of Lerchenauer Straße stands **BMW Welt**, the brand's glass-and-steel showroom, with the bowl-shaped **BMW Museum** across the road beside the company's four-cylinder headquarters tower. Both make a natural afternoon stop before an evening concert.
 
 For dinner, many concert-goers head back into **Schwabing** or the Maxvorstadt on the U3, where traditional beer halls and smaller restaurants line the streets around Münchner Freiheit and Universität. Others stay put in the park, since the hall's own food stands cover a quick pretzel and a beer.
 

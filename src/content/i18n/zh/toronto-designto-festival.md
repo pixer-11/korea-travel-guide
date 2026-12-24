@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-designto-festival
-srcHash: '7e0c8d11bf01'
+srcHash: 'a230790231e2'
 title: DesignTO设计节：日期、门票与场地（多伦多）
 description: 多伦多DesignTO设计节的日程为2027年1月22日至31日。展览、装置和讲座并不集中在一处，而是分布在城中多个场地。
 quickAnswer: 多伦多DesignTO设计节的日程为2027年1月22日至31日。展览、装置和讲座并不集中在一处，而是分布在城中多个场地。活动节目单、各场地地址以及门票链接，均由主办方DesignTO发布在其官网上。多数观众会按街区规划路线步行参观，不同片区之间则乘有轨电车往来。
@@ -42,7 +42,7 @@ DesignTO设计节没有主入口。2027年这一届为期十天，日程为1月2
 
 大部分作品集中在多伦多的几条商业街上，TTC公交把它们串了起来：
 
-- **501路皇后街（Queen）有轨电车：** 贯穿皇后街（Queen Street）全程，途经皇后西（Queen West）和三一贝尔伍兹公园（Trinity Bellwoods Park），向东一直开到莱斯利维尔（Leslieville）。
+- **501路皇后街（Queen）有轨电车：** 途经皇后西和三一贝尔伍兹公园，在市中心绕行，布罗德维尤至考克斯韦尔段改走杰拉德东街。
 - **505路登打士街（Dundas）有轨电车：** 覆盖登打士西（Dundas West）和唐人街。
 - **1号线（央街–大学线，Yonge–University）：** 在奥斯古德站（Osgoode）或皇后站（Queen）下车，就到了市中心的皇后街。
 - **2号线（布洛尔–丹佛斯线，Bloor–Danforth）：** 适合前往北边布洛尔街（Bloor Street）一带的场地。

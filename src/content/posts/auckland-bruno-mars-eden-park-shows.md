@@ -32,23 +32,24 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: The Bruno Mars Eden Park Shows in Auckland are on March 13, 14 and 16, 2027, at Eden Park in the suburb of Kingsland, and all three dates are sold out. Most fans get there by train to Kingsland station on the Western Line and walk about ten minutes to the gates, because the stadium has no general public parking on event nights.
+quickAnswer: The Bruno Mars Eden Park Shows in Auckland are on March 13, 14 and 16, 2027, at Eden Park in the suburb of Kingsland, and all three dates are sold out. Most fans take the East West Line to Kingsland station and walk about five minutes to the stadium, because there is no general public parking on event nights.
 faq:
   - q: What are the dates of the Bruno Mars Eden Park shows?
     a: The dates are March 13, 14 and 16, 2027. All three are at Eden Park in Auckland, and there is no show on March 15. All three dates are sold out.
   - q: How do I get to Eden Park for the concert?
-    a: Most fans take a Western Line train to Kingsland station and walk about ten minutes to the stadium. Baldwin Avenue station is a quieter alternative, and buses run along Dominion Road and Sandringham Road. Nearby streets are resident-only parking on event days.
+    a: Most fans take the East West Line to Kingsland station and walk about five minutes to the stadium. Morningside station is also within walking distance, and buses run along Dominion Road and Sandringham Road. Nearby streets are resident-only parking on event days.
   - q: Is there parking at Eden Park?
     a: There is no general public parking at the stadium. The surrounding streets are restricted to residents on event days, which is why most attendees use trains and buses.
   - q: Where do people eat before the show?
     a: New North Road in Kingsland has bars, cafés and restaurants a short walk from the gates. They fill with fans on stadium nights, and Mount Eden village nearby is a slightly calmer option.
   - q: Where should I stay for the Auckland shows?
-    a: Visitors usually stay in the central city around Britomart or Viaduct Harbour, which is a few stops from Kingsland on the Western Line. Mount Eden village is the closest base you can walk from.
+    a: Visitors usually stay around Britomart or Viaduct Harbour and take the East West Line from Waitematā to Kingsland. For a short walk to the stadium, stay in Kingsland itself.
 aiGenerated: true
 draft: false
 eventOrganizer:
   name: Live Nation New Zealand
   url: https://www.livenation.co.nz/bruno-mars-tickets-adp147754
+updatedDate: '2026-12-24'
 ---
 
 ## Three nights in Kingsland
@@ -67,9 +68,9 @@ For a concert, the stage goes at one end of the pitch. Fans fill the field and t
 
 Plan around the train. Event nights here run on public transport.
 
-- **Kingsland station** (Western Line) is the main one. From the platform, the crowd heads up New North Road and along Sandringham Road. The walk takes around ten minutes.
-- **Baldwin Avenue station**, also on the Western Line, sits further west and is often quieter on the way home.
-- **Buses** run along Dominion Road and Sandringham Road, and both roads frame the stadium.
+- **Kingsland station** (East West Line) is the main one. From the station, follow the signs to Eden Park. The walk takes around five minutes.
+- **Morningside station** is also within easy walking distance of the stadium.
+- **Buses** run along Dominion Road and Sandringham Road, with Sandringham Road closer to the stadium.
 - **Driving** is the hard option. The surrounding streets switch to resident-only parking on event days, and the stadium has no general public car park.
 
 Eden Park events have often bundled Auckland Transport train and bus travel into the ticket. The terms printed on your ticket say whether that applies to a particular show.
@@ -87,12 +88,12 @@ The neighbourhood fills hours before the music starts. New North Road in Kingsla
 - **Paying:** New Zealand is close to cashless. Cards and phone payments work almost everywhere, including inside the stadium.
 - **Tipping:** it is not expected in New Zealand. Rounding up for good service is a kind gesture, not an obligation.
 - **Bags:** Eden Park publishes its bag and entry rules on its own site. Fans who travel light usually get through the gates faster.
-- **Leaving:** the walk back to Kingsland station is the bottleneck. Staff hold crowds in lines and let them onto the platform in batches. Many people wait it out at a Kingsland bar, or walk to Baldwin Avenue instead.
+- **Leaving:** the walk back to Kingsland station is the bottleneck. Staff hold crowds in lines and let them onto the platform in batches. Many people wait it out at a Kingsland bar, or walk to Morningside station instead.
 
 One local habit is worth knowing about. Kingsland is a lived-in suburb, so there are people asleep in those villas when the crowds walk home. Keeping the noise down on the residential streets is part of the deal here.
 
 ## Staying and making a day of it
 
-Most visitors stay in the central city, near Britomart, Viaduct Harbour or Ponsonby. From Britomart, the Western Line reaches Kingsland in a few stops. Mount Eden village is also close, and you can walk from there to the stadium. Its cafés make it a calm base.
+Most visitors stay in the central city, near Britomart, Viaduct Harbour or Ponsonby. From Waitematā station in Britomart, take the East West Line to Kingsland. Mount Eden village is also close, and you can walk from there to the stadium. Its cafés make it a calm base.
 
 The free day on March 15 works well for Maungawhau, the volcanic cone of Mount Eden. Its grassed crater rim looks out over the whole isthmus, the stadium included. The ferries from the downtown terminal to Waiheke Island or Devonport are an easy half-day trip.

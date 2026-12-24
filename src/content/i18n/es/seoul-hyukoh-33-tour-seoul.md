@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-hyukoh-33-tour-seoul
-srcHash: '0a989f4c1546'
+srcHash: '41e4773ad4c2'
 title: 'HYUKOH 33 Tour (Seúl): fechas, entradas y recinto'
 description: El HYUKOH 33 Tour en Seúl consta de tres conciertos en el Olympic Hall del Parque Olímpico (Olympic Park), en el distrito de Songpa-gu, los días 15, 16 y 17 de enero de 2027.
 quickAnswer: El HYUKOH 33 Tour en Seúl consta de tres conciertos en el Olympic Hall del Parque Olímpico (Olympic Park), en el distrito de Songpa-gu, los días 15, 16 y 17 de enero de 2027. Con estas tres noches arranca la gira mundial [33] de HYUKOH, que después sigue por Taipéi, Tokio, Norteamérica y Londres. La mayoría de los seguidores llega en metro y se baja en la estación Olympic Park, de la línea 5.
@@ -45,7 +45,7 @@ Por los límites del parque pasan tres líneas de metro:
 - **Estación Mongchontoseong (línea 8):** en el lado oeste, junto a la Puerta de la Paz Mundial
 - **Estación Hanseong Baekje (línea 9):** en la esquina suroeste
 
-Desde el lado de las líneas 8 o 9 hay que atravesar a pie un buen trecho de parque abierto. En enero ese paseo resulta frío, así que casi todos toman la línea 5 hasta la estación más próxima a la sala. Al terminar el concierto, una gran multitud se dirige a la vez hacia el metro, y en las calles del parque cuesta encontrar taxi justo después de la función.
+Desde Mongchontoseong o Hanseong Baekje hay que atravesar a pie un buen trecho de parque abierto. En enero ese paseo resulta frío, así que tome la línea 5 o la 9 hasta Olympic Park, la estación más próxima a la sala. Al terminar el concierto, una gran multitud se dirige a la vez hacia el metro, y en las calles del parque cuesta encontrar taxi justo después de la función.
 
 ## El parque a mediados de enero
 
@@ -70,6 +70,6 @@ Una vez empieza el concierto, la sala canta en coreano, a menudo a pleno pulmón
 
 ## Dónde comer y dormir cerca del parque
 
-Songpa-gu ofrece muchas opciones antes y después del concierto. A poca distancia del parque, cerca de la estación Bangi de la línea 5, se encuentra el callejón gastronómico de Bangi-dong: una cuadrícula de restaurantes de barbacoa y bares al estilo de los pojangmacha que siguen llenos hasta tarde las noches de fin de semana.
+Songpa-gu ofrece muchas opciones antes y después del concierto. A poca distancia del parque, cerca de la estación Jamsil de las líneas 2 y 8, se encuentra el callejón gastronómico de Bangi-dong, una cuadrícula de restaurantes de barbacoa y bares al estilo de los pojangmacha que siguen llenos hasta tarde las noches de fin de semana.
 
 Quienes llegan en avión para más de una noche suelen alojarse en Jamsil, cerca de la Lotte World Tower y del lago Seokchon, con conexión directa en metro con el Parque Olímpico. Hongdae y Mapo quedan al otro lado de la ciudad, a un largo trayecto, pero tienen sentido para quienes quieran pasar los días entre conciertos en los barrios donde nació la escena independiente de Seúl.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-t-coliseum-live-2027-aaron-kwok-various-cantopop-acts
-srcHash: '5761158308cd'
+srcHash: '07c9eebd53be'
 title: 'T-Coliseum Live 2027 (Aaron Kwok / varios artistas de cantopop): fechas, entradas y recinto (Hong Kong)'
 description: Bajo el nombre T-Coliseum Live 2027 (Aaron Kwok / varios artistas de cantopop) se esconde en realidad Gareth.T Coliseum Live 2027, la primera serie de conciertos en solitario del cantante en el Coliseo de Hong Kong, en Hung Hom.
 quickAnswer: 'Bajo el nombre T-Coliseum Live 2027 (Aaron Kwok / varios artistas de cantopop) se esconde en realidad Gareth.T Coliseum Live 2027, la primera serie de conciertos en solitario del cantante en el Coliseo de Hong Kong (Hong Kong Coliseum), en Hung Hom. No se trata de un espectáculo de Aaron Kwok. Las fechas de esta serie son cuatro noches: el 20, 21, 22 y 23 de enero de 2027. El pabellón se alza justo encima de la estación de Hung Hom del MTR.'
@@ -46,7 +46,7 @@ Los precios, los planos de asientos y las condiciones de venta figuran en las p�
 
 ## Cómo llegar a Hung Hom y cómo volver
 
-El Coliseo está construido sobre la estación de Hung Hom, punto de encuentro de la línea East Rail y la línea Tuen Ma. Desde el vestíbulo de la estación, una pasarela cubierta lleva hasta la plataforma del pabellón, y los carteles indican el camino hacia el Hong Kong Coliseum. Desde la isla de Hong Kong basta con tomar la línea East Rail en Admiralty: Hung Hom es la siguiente parada, al otro lado del puerto.
+El Coliseo está construido sobre la estación de Hung Hom, punto de encuentro de la línea East Rail y la línea Tuen Ma. Desde el vestíbulo de la estación, una pasarela cubierta lleva hasta la plataforma del pabellón, y los carteles indican el camino hacia el Hong Kong Coliseum. Desde la isla de Hong Kong, tome la línea East Rail en Admiralty y baje en la segunda parada, Hung Hom, después de Exhibition Centre.
 
 Otras formas de llegar:
 - **Autobuses que cruzan el puerto**: paran en la plaza de peaje del túnel Cross-Harbour, junto a la estación.

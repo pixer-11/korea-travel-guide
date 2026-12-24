@@ -45,6 +45,7 @@ draft: false
 eventOrganizer:
   name: Leo Presents
   url: https://www.leopresents.com/
+updatedDate: '2026-12-24'
 ---
 
 ## A band, not a backing track
@@ -67,11 +68,11 @@ In 1898 the building became a home for artists, musicians and publishers. It sti
 
 The theater is a historic proscenium room with a balcony. It is far smaller than the arenas that bigger K-pop tours play. Because the room is so compact, even the balcony seats feel close to the band.
 
-Across the street is Grant Park. A block north is the Art Institute of Chicago, with its pair of bronze lions on the Michigan Avenue steps. A few doors south, the Auditorium Theatre stands at the corner of Congress Parkway.
+Across the street is Grant Park. A block north is the Art Institute of Chicago, with its pair of bronze lions on the Michigan Avenue steps. A few doors south, the Auditorium Theatre is on Ida B. Wells Drive between Michigan and Wabash avenues.
 
 ## Getting to South Michigan Avenue
 
-The Loop's elevated tracks run two blocks west of the theater, so the L is the simplest way in. The useful stations are:
+The Loop's elevated tracks run one block west of the theater along Wabash Avenue, so the L is the simplest way in. The useful stations are:
 
 - **Adams/Wabash** (Brown, Green, Orange, Pink and Purple lines): about a five-minute walk.
 - **Harold Washington Library–State/Van Buren** (Brown, Orange, Pink and Purple): close to the south end of the block.

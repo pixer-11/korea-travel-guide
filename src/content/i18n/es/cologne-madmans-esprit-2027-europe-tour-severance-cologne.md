@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cologne-madmans-esprit-2027-europe-tour-severance-cologne
-srcHash: 'fd7998973447'
+srcHash: '1f0e73511bfc'
 title: 'Madmans Esprit 2027 Europe Tour Severance - Cologne: fechas, entradas y recinto (Colonia)'
 description: Madmans Esprit 2027 Europe Tour Severance - Cologne es la parada del grupo en Colonia, el martes 2 de febrero de 2027, en el Club Volta del barrio de Mülheim.
 quickAnswer: Madmans Esprit 2027 Europe Tour Severance - Cologne es la parada del grupo en Colonia, el martes 2 de febrero de 2027, en el Club Volta del barrio de Mülheim. Colonia figura entre las 12 ciudades de la gira SEVERANCE, que arranca en Helsinki el 25 de enero y termina en Bucarest el 14 de febrero.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde es el concierto de Madmans Esprit en Colonia?
     a: El martes 2 de febrero de 2027, en el Club Volta, situado en la Schanzenstraße del barrio colonés de Mülheim. Esta fecha forma parte de la gira SEVERANCE, que recorre 12 ciudades.
   - q: ¿Cómo se llega al Club Volta en transporte público?
-    a: Desde la estación de Köln-Mülheim, a la que llegan el S-Bahn (S6 o S11) y los trenes regionales, quedan unos 10 minutos a pie. Todavía más cerca queda la parada de Keupstraße, en la línea 4 del tranvía.
+    a: Puede llegar en el S-Bahn (S6 o S11) o en tren regional hasta Köln-Mülheim y seguir a pie. Si prefiere caminar menos, tome la línea 4 del tranvía hasta Keupstraße, a unos cinco minutos a pie del recinto.
   - q: ¿Dónde se venden las entradas?
     a: Los enlaces de venta y el horario de apertura de puertas figuran en los anuncios de la gira publicados por el grupo y en la ficha del evento del Club Volta.
   - q: ¿Coincide la fecha con el Carnaval de Colonia?
@@ -32,7 +32,7 @@ El Club Volta se encuentra en la Schanzenstraße, dentro del antiguo recinto ind
 
 Cómo llegar:
 
-- **Estación de Köln-Mülheim:** paran aquí las líneas S6 y S11 del S-Bahn y los trenes regionales; desde allí hay unos 10 minutos a pie.
+- **Estación de Köln-Mülheim:** llegue en el S-Bahn (S6 o S11) o en tren regional y tome el autobús 150 hasta Schanzenstraße/Schauspielhaus.
 - **Línea 4 del tranvía:** la parada de Keupstraße queda a un corto paseo del recinto.
 - **Desde el centro:** el trayecto en S-Bahn entre Köln Hbf y Mülheim, que cruza el Rin, dura pocos minutos.
 

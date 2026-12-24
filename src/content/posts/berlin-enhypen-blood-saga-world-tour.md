@@ -37,7 +37,7 @@ faq:
   - q: Which venue hosts the Berlin shows?
     a: Both nights are at Uber Arena in Friedrichshain, on the east bank of the Spree, opposite the East Side Gallery.
   - q: What is the nearest station to Uber Arena?
-    a: Warschauer Straße (S-Bahn plus the U1) is about a ten-minute walk away. Berlin Ostbahnhof is a short walk west along the river and is often less crowded after the show.
+    a: Warschauer Straße (S-Bahn, U1 and U3) is about a five-minute walk from the arena, while Berlin Ostbahnhof is about 12 minutes away on foot.
   - q: What is there to do near the arena before the concert?
     a: The East Side Gallery murals are directly across the road, the Oberbaum Bridge is at its eastern end, and the bars and restaurants around Simon-Dach-Straße are just north of Warschauer Straße station.
 aiGenerated: true
@@ -66,14 +66,14 @@ The tour's name ties into the "blood" and vampire themes running through ENHYPEN
 
 The arena sits in Friedrichshain, on the east bank of the Spree. It is a big modern bowl with a curved glass facade. Seating rises steeply on all sides, so sightlines from the upper tiers look straight down onto the stage rather than across a long hall.
 
-In front of the arena is a pedestrian plaza lined with restaurants, bars and a cinema. Before a show it fills with fans swapping photocards and taking pictures. The plaza is the natural meeting point, and it is where most of the pre-show queue forms.
+Uber Platz, the pedestrian plaza in front of the arena, is lined with restaurants, bars and a cinema. Before a show it fills with fans swapping photocards and taking pictures. The plaza is the natural meeting point, and it is where most of the pre-show queue forms.
 
 ## Reaching Friedrichshain by train
 
 Berlin's rail network serves the arena well. Two stations sit within walking distance:
 
-- **Warschauer Straße:** S-Bahn lines (including S5, S7 and S75) plus the U1 terminus; around a ten-minute walk east of the arena
-- **Berlin Ostbahnhof:** regional and S-Bahn trains; a short walk west along the river
+- **Warschauer Straße:** S-Bahn lines (including S5, S7 and S75) plus the U1 and U3, about a five-minute walk from the arena
+- **Berlin Ostbahnhof:** regional and S-Bahn trains, about a 12-minute walk from the arena
 
 Driving rarely makes sense. Streets around the arena clog up before and after big shows, and the trains run late. After the encore, most of the crowd streams towards Warschauer Straße. Some fans walk to Ostbahnhof instead because the platforms there are usually less packed.
 

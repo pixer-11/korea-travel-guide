@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gisborne-first-light-marathon-gisborne
-srcHash: 280b7f3d99b3
+srcHash: 'a0d782ff8c62'
 title: 'First Light Marathon Gisborne: fechas, inscripciones y sede (Gisborne)'
 description: La fecha del First Light Marathon Gisborne es el sábado 23 de enero de 2027. La carrera se disputa en Gisborne, en la costa este de la Isla Norte de Nueva Zelanda.
 quickAnswer: La fecha del First Light Marathon Gisborne es el sábado 23 de enero de 2027, en Gisborne, en la costa este de la Isla Norte de Nueva Zelanda. El maratón, el medio maratón y la carrera popular de 6km salen y terminan junto al Midway Surf Club, frente a la playa. Quienes vienen del extranjero solo pueden inscribirse con el paquete turístico de cinco días de la organización, y la web oficial fija el 18 de noviembre de 2026 como último día para apuntarse. La mayoría de los visitantes llega en avión al aeropuerto de Gisborne desde Auckland o Wellington.
@@ -17,7 +17,7 @@ faq:
   - q: ¿Qué tiempo hace en Gisborne a finales de enero?
     a: 'Es pleno verano: los días son largos y cálidos, y la radiación ultravioleta es intensa incluso con el cielo nublado. Tanto corredores como espectadores suelen llevar protector solar, sombrero y gafas de sol.'
   - q: ¿Qué se puede hacer en los alrededores después de la carrera?
-    a: Bañarse en la playa de Waikanae, subir a pie al mirador de Titirangi (Kaiti Hill) y al lugar del desembarco de Cook, o visitar el Museo Tairāwhiti o alguna bodega de Chardonnay. Con coche se llega al arboreto Eastwood Hill o al tobogán natural de Rere (Rere Rockslide).
+    a: Puede bañarse en la playa de Waikanae, visitar el lugar del desembarco de Cook al pie de Titirangi (Kaiti Hill), subir al mirador o visitar el Museo Tairāwhiti o alguna bodega de Chardonnay. Con coche se llega al arboreto Eastwood Hill o al tobogán natural de Rere (Rere Rockslide).
 ---
 
 ## Una carrera con nombre de amanecer

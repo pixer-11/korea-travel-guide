@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: elmont-2027-nhl-all-star-game
-srcHash: '3aaf46655572'
+srcHash: 'd8eb27d96e56'
 title: 'Juego de las Estrellas de la NHL 2027: fechas, entradas y sede (Elmont)'
 description: El Juego de las Estrellas de la NHL 2027 en Elmont (Nueva York) tiene fecha el 6 de febrero de 2027. La sede es el UBS Arena, casa de los New York Islanders, junto a Belmont Park.
-quickAnswer: El Juego de las Estrellas de la NHL 2027 (NHL All-Star Game) tiene fecha el 6 de febrero de 2027 en Elmont, Nueva York. La sede es el UBS Arena, casa de los New York Islanders, situado junto a Belmont Park. La Liga Nacional de Hockey publica el calendario y los enlaces de venta de entradas en nhl.com. La mayoría de los aficionados llega en el tren de cercanías Long Island Rail Road, cuya estación Elmont-UBS Arena se encuentra justo al lado del pabellón.
+quickAnswer: El Juego de las Estrellas de la NHL 2027 (NHL All-Star Game) tiene fecha el 6 de febrero de 2027 en Elmont, Nueva York. La sede es el UBS Arena, casa de los New York Islanders, situado junto a Belmont Park. La Liga Nacional de Hockey publica el calendario y los enlaces de venta de entradas en nhl.com. La mayoría de los aficionados toma el Long Island Rail Road hasta la estación Elmont-UBS Arena, desde donde se llega al pabellón en 10 a 15 minutos a pie o en autobús lanzadera.
 faq:
   - q: ¿Cuándo y dónde es el Juego de las Estrellas de la NHL 2027?
     a: La fecha es el 6 de febrero de 2027 y la sede es el UBS Arena de Elmont, Nueva York, casa de los New York Islanders. Se trata de la 69.ª edición del partido.
   - q: ¿Dónde se publican las entradas y el calendario?
     a: La Liga Nacional de Hockey publica en nhl.com el calendario del Juego de las Estrellas, las plantillas y los enlaces de venta de entradas.
   - q: ¿Cómo llega la mayoría de los aficionados al UBS Arena?
-    a: Lo habitual es tomar el Long Island Rail Road hasta la estación Elmont-UBS Arena, a pocos minutos a pie del pabellón. Quienes salen de Manhattan o del aeropuerto JFK suelen hacer transbordo en Jamaica. Los que van en coche aparcan en los estacionamientos de Belmont Park, con acceso desde Hempstead Turnpike y la Cross Island Parkway.
+    a: Lo habitual es tomar el Long Island Rail Road hasta la estación Elmont-UBS Arena y caminar de 10 a 15 minutos o tomar el autobús lanzadera hasta el pabellón. Desde Penn Station y Grand Central Madison, en Manhattan, hay trenes directos, y desde el aeropuerto JFK se hace transbordo en Jamaica. Los que van en coche aparcan en los estacionamientos de Belmont Park, con acceso desde Hempstead Turnpike y la Cross Island Parkway.
   - q: ¿Ha acogido Long Island el Juego de las Estrellas en otra ocasión?
     a: Sí. Los Islanders fueron anfitriones de la edición de 1983 en el Nassau Veterans Memorial Coliseum de Uniondale. Aquella noche Wayne Gretzky marcó cuatro goles en un solo periodo y fue elegido jugador más valioso.
   - q: ¿Dónde suelen alojarse los visitantes?
@@ -45,7 +45,7 @@ La NHL suele acompañar el partido con un concurso de habilidades y diversas act
 
 ## Cómo llegar a Elmont la noche del partido
 
-La mayoría de los aficionados viaja en tren. El Long Island Rail Road para en la estación Elmont-UBS Arena, a pocos minutos a pie de las puertas del pabellón. Los trenes enlazan en Jamaica, donde suelen hacer transbordo los viajeros procedentes de Manhattan y Brooklyn, así como quienes llegan en el AirTrain desde el JFK.
+La mayoría de los aficionados viaja en tren. El Long Island Rail Road para en la estación Elmont-UBS Arena, desde donde puede caminar de 10 a 15 minutos o tomar el autobús lanzadera hasta el pabellón. Hay trenes directos desde Penn Station y Grand Central Madison, en Manhattan, y quienes vienen de Brooklyn o del JFK pueden hacer transbordo en Jamaica.
 
 También se puede ir en coche, aunque se tarda más. Tanto la Cross Island Parkway como Hempstead Turnpike absorben el tráfico del pabellón. Se aparca en los estacionamientos de Belmont Park, y el propio pabellón detalla sus opciones de aparcamiento en su web. Los visitantes de fuera suelen alojarse en Manhattan o en Queens y desplazarse en tren, o bien quedarse cerca de Garden City y de los principales núcleos de Long Island.
 

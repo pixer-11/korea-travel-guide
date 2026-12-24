@@ -37,22 +37,23 @@ tags:
 quickAnswer: 'The Aespa ''Synk: Complæxity'' World Tour – Berlin show takes place on January 26, 2027 at Uber Arena in Friedrichshain, Berlin, with tickets sold through the arena''s event listings. The venue is a short walk from Warschauer Straße station on the S-Bahn and U1, beside the East Side Gallery.'
 faq:
   - q: When and where is Aespa's Berlin concert?
-    a: 'The ''Synk: Complæxity'' tour plays Uber Arena on Mercedes-Platz in Friedrichshain, Berlin, on January 26, 2027.'
+    a: 'The ''Synk: Complæxity'' tour plays Uber Arena on Uber Platz in Friedrichshain, Berlin, on January 26, 2027.'
   - q: What is the nearest station to Uber Arena?
-    a: Warschauer Straße, served by S-Bahn lines S3, S5, S7 and S9 and U-Bahn U1 and U3, is about a ten-minute walk away. Ostbahnhof is a similar distance to the west.
+    a: Warschauer Straße, served by S-Bahn lines S3, S5, S7 and S9 and U-Bahn U1 and U3, is about a five-minute walk away, while Ostbahnhof is about 12 minutes away on foot.
   - q: Where are tickets and seating plans listed?
     a: Uber Arena's own website carries its event calendar, seating plans and ticket links for its concerts, including current prices.
   - q: What is there to do near the venue before the show?
-    a: The East Side Gallery stretch of the Berlin Wall runs along the Spree beside the arena. Mercedes-Platz has restaurants, a cinema and a bowling alley, and Friedrichshain's bars are a short walk north.
+    a: The East Side Gallery stretch of the Berlin Wall runs along the Spree beside the arena. Uber Platz has restaurants, a cinema and a bowling alley, and Friedrichshain's bars are a short walk away.
   - q: What is the weather like in Berlin in late January?
     a: It is usually cold, often around freezing. Fans queuing outside for standing areas typically wear warm layers and check their coats inside.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 ## One night on the Spree
 
-Aespa plays Berlin on January 26, 2027. The stop is part of the 'Synk: Complæxity' world tour, and the venue is Uber Arena, the city's largest indoor hall. It sits on Mercedes-Platz in Friedrichshain, a few minutes from the river.
+Aespa plays Berlin on January 26, 2027. The stop is part of the 'Synk: Complæxity' world tour, and the venue is Uber Arena, the city's largest indoor hall. It sits on Uber Platz in Friedrichshain, a few minutes from the river.
 
 The group is Karina, Giselle, Winter and Ningning, an SM Entertainment act that debuted in 2020 with "Black Mamba". Their earlier tours carried the same "Synk" naming: Synk: Hyper Line and Synk: Parallel Line. The tour is likely to draw on the group's catalogue, from "Next Level" and "Savage" to "Supernova" and "Whiplash".
 
@@ -62,15 +63,15 @@ For years the arena carried the name Mercedes-Benz Arena. It hosts ice hockey cl
 
 Concert layouts usually split into a standing floor and tiered seating on three sides. Seats in the side blocks closest to the stage often give a clearer view than the back of the floor. The arena's own website carries its event calendar, seating plans, ticket links and prices.
 
-## Getting to Mercedes-Platz
+## Getting to Uber Platz
 
 Rail is the easiest route, and most fans take it.
 
-- **Warschauer Straße:** S-Bahn lines S3, S5, S7 and S9, plus U-Bahn U1 and U3. A walk of roughly ten minutes south across the plaza.
-- **Ostbahnhof:** S-Bahn and regional trains, a short walk from Mercedes-Platz.
+- **Warschauer Straße:** S-Bahn lines S3, S5, S7 and S9, plus U-Bahn U1 and U3. The arena is about a five-minute walk from the station.
+- **Ostbahnhof:** S-Bahn and regional trains, about a 12-minute walk from Uber Platz.
 - **On foot from the river:** the East Side Gallery, the longest surviving stretch of the Berlin Wall, runs along the Spree right beside the arena.
 
-Mercedes-Platz itself is ringed with restaurants, a cinema and a bowling alley. Fans tend to fill these in the hours before the show, so a sit-down meal right outside the arena often means a wait.
+Uber Platz itself is ringed with restaurants, a cinema and a bowling alley. Fans tend to fill these in the hours before the show, so a sit-down meal right outside the arena often means a wait.
 
 ## How MY fans handle a Berlin arena night
 

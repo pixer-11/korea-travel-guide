@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: toronto-evnne-concert
-srcHash: 'a93299b0a9aa'
+srcHash: '16ed77d5d0a1'
 title: '이븐(EVNNE) 토론토 콘서트: 일정, 티켓, 공연장 안내'
 description: 이븐(EVNNE)의 팬콘서트 투어 'ONE TAKE'에는 토론토 공연도 포함되어 있습니다. 일정은 2027년 1월 15일(금) 오후 6시 30분이며, 장소는 735 Queen Street East에 자리한 디 오페라 하우스(The Opera House)입니다.
 quickAnswer: 이븐(EVNNE)의 팬콘서트 투어 'ONE TAKE'에는 토론토 공연도 포함되어 있습니다. 일정은 2027년 1월 15일(금) 오후 6시 30분이며, 장소는 735 Queen Street East에 자리한 디 오페라 하우스(The Opera House)입니다. 공연 일정과 티켓 링크는 라이브 네이션(Live Nation)이 livenation.com에 공개하고 있습니다. 501번 퀸 노면전차 정류장에서 공연장 입구까지는 걸어서 금방입니다.
@@ -32,7 +32,7 @@ faq:
 
 ## 735 Queen Street East 찾아가기
 
-공연장은 돈강(Don River) 바로 동쪽, 레슬리빌(Leslieville)과 리버사이드(Riverside) 사이에 있습니다. 대부분의 관객은 TTC 대중교통을 이용합니다.
+공연장은 돈강(Don River) 바로 동쪽의 리버사이드(Riverside)에 있습니다. 대부분의 관객은 TTC 대중교통을 이용합니다.
 
 - **501번 퀸 노면전차:** 퀸 스트리트를 따라 달리며, 정류장에서 입구까지 조금만 걸으면 됩니다.
 - **지하철 2호선(블로어-댄포스선) 브로드뷰역(Broadview Station):** 504번 킹 노면전차로 갈아타 브로드뷰 거리를 따라 남쪽 퀸 스트리트까지 내려온 뒤, 동쪽으로 잠깐 걸으면 됩니다.

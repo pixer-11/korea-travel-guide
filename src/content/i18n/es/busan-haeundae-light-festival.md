@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-haeundae-light-festival
-srcHash: 'e7928e475235'
+srcHash: '2118efa88bf1'
 title: 'Festival de Luces de Haeundae: fechas, entradas y recinto (Busan)'
 description: Del 28 de noviembre de 2026 al 10 de enero de 2027, el Festival de Luces de Haeundae ilumina la playa de Haeundae y la calle Gunam-ro, en el distrito de Haeundae de Busan.
 quickAnswer: Las fechas del Festival de Luces de Haeundae son del 28 de noviembre de 2026 al 10 de enero de 2027, en torno a la playa de Haeundae y la calle Gunam-ro, en el distrito busanés de Haeundae. Se trata de una iluminación invernal al aire libre cuyas instalaciones de luz recorren una calle comercial pública y el paseo marítimo. La mayoría de los visitantes llega a pie desde la estación de Haeundae, en la línea 2 del metro de Busan. Las luces se encienden a diario de 18:00 a 23:00.
@@ -33,7 +33,7 @@ Entre las piezas de esta edición hay un túnel de luz de 30 metros, seis árbol
 
 El festival empieza en el propio metro. La estación de Haeundae, en la **línea 2 del metro de Busan**, desemboca directamente en la parte alta de Gunam-ro. Desde allí, un paseo en línea recta y ligera pendiente de unos cientos de metros lleva hasta la playa.
 
-Desde el centro de Busan, el trayecto en la línea 2 desde Seomyeon dura alrededor de media hora. Quienes vienen del aeropuerto de Gimhae hacen transbordo en Sasang o en Seomyeon. Como el aparcamiento en la zona es escaso y las calles se atascan las noches de fin de semana, la mayoría de los visitantes opta por el metro. Con una tarjeta T-money se pagan todos los trayectos en metro.
+Desde el centro de Busan, el trayecto en la línea 2 desde Seomyeon dura alrededor de media hora. Desde el aeropuerto de Gimhae, tome el tren ligero Busan–Gimhae hasta Sasang y cambie allí a la línea 2 del metro hacia Haeundae. Como el aparcamiento en la zona es escaso y las calles se atascan las noches de fin de semana, la mayoría de los visitantes opta por el metro. Con una tarjeta T-money se pagan todos los trayectos en metro.
 
 ## Recorrer las luces al estilo de Haeundae
 

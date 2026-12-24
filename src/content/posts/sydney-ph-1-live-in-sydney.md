@@ -28,7 +28,7 @@ gallery: []
 tags:
   - sydney
   - event
-quickAnswer: pH-1 Live in Sydney is a single show at Liberty Hall in Moore Park, Sydney, dated January 15, 2027. The venue sits inside the Entertainment Quarter beside Fox Studios, a short walk from the Moore Park light rail stop. The show's ticket listing includes ticket details, door times and age restrictions.
+quickAnswer: pH-1 Live in Sydney is a single show at Liberty Hall in Moore Park, Sydney, dated January 15, 2027. The venue sits inside the Entertainment Quarter beside Disney Studios Australia, a short walk from the Moore Park light rail stop. The show's ticket listing includes ticket details, door times and age restrictions.
 faq:
   - q: When and where is pH-1 Live in Sydney?
     a: The date is January 15, 2027, and the venue is Liberty Hall in the Entertainment Quarter, Moore Park, Sydney.
@@ -44,6 +44,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://moshtix.com.au/v2/event/h1ghr-season-in-australia-2027/202964
+updatedDate: '2026-12-24'
 ---
 
 ## One night in Moore Park
@@ -87,7 +88,7 @@ January is the height of Sydney summer. Evenings are usually warm, so most peopl
 
 ## Before and after the show
 
-The Entertainment Quarter is a small precinct with restaurants and bars, including along Bent Street. That makes eating on site the easiest option. Fox Studios Australia sits right next door, and the Sydney Cricket Ground is across the road.
+The Entertainment Quarter is a small precinct with restaurants and bars, including along Bent Street. That makes eating on site the easiest option. Disney Studios Australia sits right next door, and the Sydney Cricket Ground is across the road.
 
 For more choice, Surry Hills is the obvious detour. Its streets are full of Thai, Japanese and Korean restaurants, cafés and pubs, many within a short walk or one light rail stop. Paddington is close on the other side, with Oxford Street's bars.
 

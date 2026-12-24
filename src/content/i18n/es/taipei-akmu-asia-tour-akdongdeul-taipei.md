@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taipei-akmu-asia-tour-akdongdeul-taipei
-srcHash: '3a9249f73330'
+srcHash: 'fe0cf1fa2fdd'
 title: 'AKMU Asia Tour (Akdongdeul) en Taipéi: fechas, entradas y recinto'
 description: Las fechas de AKMU Asia Tour (Akdongdeul) en Taipéi son el 16 y el 17 de enero de 2027, y ambas funciones corresponden a la Taipei Music Center Performance Hall, en el distrito de Nangang.
-quickAnswer: Las fechas de AKMU Asia Tour (Akdongdeul) en Taipéi son el 16 y el 17 de enero de 2027, y el recinto de las dos funciones es la Taipei Music Center Performance Hall, en el distrito de Nangang. El 16 de enero corresponde al concierto inaugural de AKMU ASIA TOUR 2027 [AKDONGDEUL]; la noche del 17 se añadió más tarde como segunda función. A la sala se llega a pie desde las estaciones de Kunyang o Houshanpi, ambas en la línea Bannan (azul) del metro.
+quickAnswer: Las fechas de AKMU Asia Tour (Akdongdeul) en Taipéi son el 16 y el 17 de enero de 2027, y el recinto de las dos funciones es la Taipei Music Center Performance Hall, en el distrito de Nangang. El 16 de enero corresponde al concierto inaugural de AKMU ASIA TOUR 2027 [AKDONGDEUL]; la noche del 17 se añadió más tarde como segunda función. A la sala se llega a pie desde las estaciones de Kunyang o Nangang, ambas en la línea Bannan (azul) del metro.
 faq:
   - q: ¿Cuáles son las fechas y el recinto de AKMU Akdongdeul en Taipéi?
     a: En Taipéi, las fechas son el 16 y el 17 de enero de 2027, y las dos funciones corresponden a la Taipei Music Center Performance Hall, en Nangang. Con el concierto del 16 de enero arranca AKMU ASIA TOUR 2027 [AKDONGDEUL]; el del 17 se añadió después como segunda función.
   - q: ¿Cómo se llega en metro al Taipei Music Center?
-    a: Hay que tomar la línea Bannan (azul) hasta la estación de Kunyang o la de Houshanpi, desde cualquiera de las cuales la sala queda a un corto paseo. Esta línea sale directamente de la estación principal de Taipéi (Taipei Main Station) y el trayecto dura unos 20 minutos, sin transbordos.
+    a: Tome la línea Bannan (azul) hasta Kunyang, a unos 8 minutos a pie de la sala, o hasta Nangang, a unos 11 minutos. Esta línea sale directamente de la estación principal de Taipéi (Taipei Main Station) y el trayecto dura unos 20 minutos, sin transbordos.
   - q: ¿Cuánto tiempo ocupa la noche del concierto?
-    a: Conviene reservarle casi toda la tarde y la noche. Los fans suelen llegar al menos una hora antes de la apertura de puertas para comprar artículos oficiales, y la salida de la zona se alarga porque miles de personas se dirigen a la vez a las estaciones de Kunyang y Houshanpi.
+    a: Conviene reservarle casi toda la tarde y la noche. Los fans suelen llegar al menos una hora antes de la apertura de puertas para comprar artículos oficiales, y la salida de la zona se alarga porque miles de personas se dirigen a la vez a las estaciones de Kunyang y Nangang.
   - q: ¿Dónde se puede comer cerca del recinto?
     a: Las calles que rodean la sala son tranquilas, así que la mayoría de los fans opta por el mercado nocturno de la calle Raohe (Raohe Street Night Market), junto a la estación de Songshan y a poca distancia en taxi hacia el oeste, o bien por los centros comerciales de los alrededores de la estación de Nangang, una parada de metro al este de Kunyang.
   - q: ¿Qué tiempo hace en Taipéi en enero?
@@ -42,11 +42,11 @@ Su fachada clara y angulosa destaca en el amplio bulevar, y la explanada abierta
 
 La mayoría de los fans llega en metro. A poca distancia a pie de la sala hay dos estaciones de la línea Bannan (azul):
 
-- **Estación de Kunyang**: es la parada más utilizada, a un corto paseo por el bulevar Cívico.
-- **Estación de Houshanpi**: queda una parada al oeste, con un recorrido a pie similar desde el lado opuesto.
+- **Estación de Kunyang**: tome la salida 4 y camine unos 8 minutos hacia el este.
+- **Estación de Nangang**: queda una parada al este de Kunyang, a unos 11 minutos a pie hacia el oeste por el bulevar Cívico hasta la sala.
 - **Desde la estación principal de Taipéi**: la línea azul llega directamente en unos 20 minutos, sin transbordos.
 
-Al terminar el concierto, el público se reparte entre las dos estaciones, y en Houshanpi la salida suele ser más fluida que en Kunyang. A lo largo del bulevar Cívico esperan taxis y coches de VTC, aunque la zona de recogida se congestiona durante la primera media hora tras el bis.
+Al terminar el concierto, puede ir a pie tanto a la estación de Kunyang como a la de Nangang. A lo largo del bulevar Cívico esperan taxis y coches de VTC, aunque la zona de recogida se congestiona durante la primera media hora tras el bis.
 
 ## Puertas, artículos oficiales y el camino hasta el acceso
 

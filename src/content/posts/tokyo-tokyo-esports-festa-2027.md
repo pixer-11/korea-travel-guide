@@ -43,6 +43,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-09'
+updatedDate: '2026-12-24'
 ---
 
 ## Six games, three days, one forum
@@ -71,7 +72,7 @@ A Suica or Pasmo IC card covers every one of these lines.
 
 ## Moving between Hall E and B7
 
-The event uses two separate spaces. Hall E is the Forum's large exhibition hall below ground. B7 is a hall on the seventh floor of Building B. Going between them means using the Forum's escalators and lifts, with a walk across the open courtyard in between.
+The event uses two separate spaces. Hall E is the Forum's large exhibition hall below ground. B7 is a hall on the seventh floor of Building B. From Hall E, follow the signs for Hall B7 along the underground concourse and take the escalators or lifts upstairs.
 
 Most visitors pick a hall based on the game they care about. They tend to settle in for a whole bracket rather than shuttling back and forth. Signage is mostly in Japanese, so the katakana title names are worth recognising: ストリートファイター6 for Street Fighter 6, 太鼓の達人 for Taiko no Tatsujin and ぷよぷよ for Puyo Puyo.
 
@@ -81,6 +82,6 @@ At Japanese esports events, audiences cheer loudly for big plays and stay seated
 
 You don't have to go far to eat. On weekdays, food trucks often park in the Forum's tree-lined courtyard at lunchtime. The Forum also has cafés and restaurants on its ground and basement levels.
 
-Under the elevated JR tracks at Yurakucho, small yakitori and izakaya counters fill the brick arches. It's the classic after-work spot for a skewer and a beer once Friday's matches end. Ginza starts just across the tracks, a short walk south-west, and its department-store food halls are in the basements.
+Under the elevated JR tracks at Yurakucho, small yakitori and izakaya counters fill the brick arches. It's the classic after-work spot for a skewer and a beer once Friday's matches end. Ginza starts just across the tracks, a short walk away, and its department-store food halls are in the basements.
 
-For a quieter walk, head 10 minutes west to the Imperial Palace East Gardens or the moats along Hibiya-dori. Visitors coming from outside Tokyo usually stay around Tokyo Station, Ginza or Yurakucho, which puts both halls within walking distance all three days.
+For a quieter walk, follow the palace moats along Hibiya-dori or head farther on to Ote-mon Gate for the Imperial Palace East Gardens, which are closed on Fridays. Visitors coming from outside Tokyo usually stay around Tokyo Station, Ginza or Yurakucho, which puts both halls within walking distance all three days.

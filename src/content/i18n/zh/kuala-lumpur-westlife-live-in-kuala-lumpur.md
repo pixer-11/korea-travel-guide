@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-westlife-live-in-kuala-lumpur
-srcHash: '84c1bc335b66'
+srcHash: '1d96ace9dd39'
 title: 西城男孩吉隆坡演唱会：日期、门票与场馆（吉隆坡）
 description: '“Westlife 25: The Anniversary World Tour”二十五周年世界巡演吉隆坡站的日程为2027年1月13日和14日，地点为武吉加里尔（Bukit Jalil）的Unifi Arena。门票由主办方授权的票务合作平台发售。'
 quickAnswer: '西城男孩（Westlife）“Westlife 25: The Anniversary World Tour”二十五周年世界巡演吉隆坡站的日程为2027年1月13日和14日，地点为武吉加里尔（Bukit Jalil）的Unifi Arena。门票由主办方授权的票务合作平台发售。1月13日这一场是应歌迷呼声加开的。从轻快铁大城堡线（Sri Petaling Line）的武吉加里尔站步行到场馆，没几分钟就到。大多数歌迷来回都坐这条线。'
@@ -49,7 +49,7 @@ Unifi Arena位于吉隆坡南部，是武吉加里尔国家体育综合场里的
 
 坐火车最省事。轻快铁大城堡线的武吉加里尔站就在体育综合场旁边，出站后经有盖走廊再走一小段，就到了场馆。
 
-从市中心出发，大城堡线途经汉都亚站（Hang Tuah）和陈秀连站（Chan Sow Lin）等站点。汉都亚站可换乘单轨列车，陈秀连站可换乘捷运加影线（Kajang Line）。大多数乘客直接在闸机刷Touch 'n Go卡或银行非接触式卡进站。
+从市中心出发，大城堡线途经汉都亚站（Hang Tuah）和陈秀连站（Chan Sow Lin）等站点。汉都亚站可换乘单轨列车，陈秀连站可换乘捷运布城线（Putrajaya Line）。大多数乘客直接在闸机刷Touch 'n Go卡或银行非接触式卡进站。
 
 去程叫东南亚常用的网约车Grab完全没问题，回程就难了：满场观众同时散场，都挤在那几个落客点等车。自驾的歌迷可以在体育综合场周边找到停车位，但大型演出满座散场后，车辆驶出停车场的速度很慢。
 

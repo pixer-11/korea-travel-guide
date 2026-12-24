@@ -46,6 +46,7 @@ eventOrganizer:
   url: https://www.rhythmandvines.co.nz
 eventOffers:
   url: https://www.moshtix.co.nz/v2/event/rhythm-and-vines-2026/195868
+updatedDate: '2026-12-24'
 ---
 Picture a grassy bowl of land with rows of grapevines running up the slopes. Stages and sound towers stand at the bottom. That is Waiohika Estate, a working vineyard on the edge of Gisborne, and for four days at the end of December it hosts one of New Zealand's biggest New Year's Eve music festivals.
 
@@ -103,7 +104,7 @@ Returning attendees also tend to pick a meeting spot on day one, such as a sign,
 
 Gisborne is worth staying in for a day or two either side.
 
-- **Wainui Beach** is a long surf beach just north of the city and the obvious place to recover in the sea.
+- **Wainui Beach** is a long surf beach east of the city and the obvious place to recover in the sea.
 - **Midway Beach** is closer to town, with gentler water for swimming.
 - **Titirangi (Kaiti Hill)** has a lookout over the port, Poverty Bay and the city.
 - **Tairāwhiti Museum** covers the region's Māori and settler history.

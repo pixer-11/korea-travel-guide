@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-exo-kase-silent-city-in-jakarta
-srcHash: 'df0b8366db16'
+srcHash: '39f6b5d22a1b'
 title: EXO-KASE 'SILENT CITY' 雅加达站：日期、门票与场馆（雅加达）
 description: EXO-KASE 'SILENT CITY' 雅加达站是KAI与世勋在印度尼西亚的首场粉丝演唱会，日期为2027年1月30日，地点为北雅加达安佐（Ancol）的海滩城国际体育馆（Beach City International Stadium）。
 quickAnswer: EXO-KASE 'SILENT CITY' 雅加达站是KAI与世勋在印度尼西亚的首场粉丝演唱会，日期为2027年1月30日，地点为北雅加达安佐（Ancol）的海滩城国际体育馆（Beach City International Stadium）。门票和座位图都发布在主办方的官方票务页面上，现行票价也一并公布在那里。大多数粉丝会用网约车App或搭乘雅加达快速公交（Transjakarta）前往安佐，从安佐园区大门进入后再走到场馆。
@@ -15,7 +15,7 @@ faq:
   - q: 票价和座位图在哪里公布？
     a: 在主办方的官方票务页面上。票面姓名往往须与持票人证件一致；社交媒体上的转售票是最常见的诈骗来源。
   - q: 场馆附近还有什么？
-    a: 安佐园区内还有安佐海滩（Pantai Ancol）海滨步道、梦幻世界（Dunia Fantasi）主题乐园和安佐海洋世界（SeaWorld Ancol）。雅加达老城区（Kota Tua）位于园区以南，开车不远即到。
+    a: 安佐园区内还有安佐海滩（Pantai Ancol）海滨步道、梦幻世界（Dunia Fantasi）主题乐园和安佐海洋世界（SeaWorld Ancol）。雅加达老城区（Kota Tua）位于安佐园区以西，开车不远即到。
 ---
 
 ## 两位成员，海湾边的同一个舞台
@@ -60,4 +60,4 @@ faq:
 
 如果愿意，在安佐可以玩上一整天。安佐海滩（Pantai Ancol）沿岸的步道正对海湾；历史悠久的主题乐园梦幻世界（Dunia Fantasi，简称Dufan）和安佐海洋世界（SeaWorld Ancol）水族馆也都在同一园区内。
 
-外地粉丝常住在安佐园区内的酒店，省去深夜横穿城市回程的麻烦；也有人以雅加达市中心为落脚点，把北上的路程当作当晚行程的一部分。往南开车不远就是老城区（Kota Tua），这片荷兰殖民时期的街区围绕法塔西拉广场（Fatahillah Square）展开，第二天上午顺路逛逛十分方便。
+外地粉丝常住在安佐园区内的酒店，省去深夜横穿城市回程的麻烦；也有人以雅加达市中心为落脚点，把北上的路程当作当晚行程的一部分。安佐以西就是老城区（Kota Tua），这片荷兰殖民时期的街区围绕法塔西拉广场（Fatahillah Square）展开，第二天上午顺路逛逛十分方便。

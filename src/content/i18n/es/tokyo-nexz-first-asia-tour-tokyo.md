@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-nexz-first-asia-tour-tokyo
-srcHash: 'a2f48e9ef914'
+srcHash: 'e96582030647'
 title: 'NEXZ First Asia Tour en Tokio: fechas, entradas y recinto (Tokio)'
 description: Las fechas del NEXZ First Asia Tour en Tokio son el 30 y el 31 de enero de 2027, y el recinto es el Keiō Arena Tokyo, situado en Chōfu, al oeste de la capital.
 quickAnswer: Las fechas del NEXZ First Asia Tour en Tokio son el 30 y el 31 de enero de 2027, y el recinto es el Keiō Arena Tokyo, situado en Chōfu, al oeste de la capital. La estación más cercana es Tobitakyu, en la línea Keio, a poca distancia a pie de las puertas del pabellón. En Japón, las entradas para conciertos de K-pop suelen venderse por sorteo a través del club de fans y de las plataformas de venta, y los enlaces de compra figuran en la web del organizador.
@@ -28,7 +28,7 @@ NEXZ es el grupo masculino de JYP Entertainment surgido de Nizi Project Season 2
 
 El pabellón es la sala principal del Musashino Forest Sport Plaza. Se levanta justo al lado del Estadio Ajinomoto (Ajinomoto Stadium), campo del FC Tokyo, en una zona llana de Chōfu ocupada por instalaciones deportivas y parques.
 
-- **Estación:** Tobitakyu, en la línea Keio; desde allí se llega al pabellón caminando unos minutos hacia el sur.
+- **Estación:** desde la salida norte de Tobitakyu, en la línea Keio, hay unos cinco minutos a pie hasta el pabellón.
 - **Desde Shinjuku:** línea Keio en dirección oeste. Como los expresos limitados no paran en Tobitakyu, los viajeros suelen cambiar a un tren local en Chōfu.
 - **Por el lado de Seibu:** la estación de Tama, en la línea Seibu Tamagawa, queda más lejos a pie.
 - **Al terminar el concierto:** cuente con que el andén de Tobitakyu avance despacio, ya que es una pequeña estación de las afueras pensada para el tráfico diario de pasajeros y no para el público de un pabellón.

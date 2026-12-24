@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: dubai-sikka-art-design-festival
-srcHash: '7cb0981c223e'
+srcHash: '096238eab3a9'
 title: 'Festival de Arte y Diseño Sikka: fechas, entradas y sedes (Dubái)'
 description: Las fechas del Festival de Arte y Diseño Sikka en Dubái son del 15 al 24 de enero de 2027. Sus sedes son el barrio histórico de Al Shindagha y el barrio histórico de Al Fahidi, ambos en la orilla de Bur Dubai de la ría.
-quickAnswer: Las fechas del Festival de Arte y Diseño Sikka en Dubái son del 15 al 24 de enero de 2027. Sus sedes son el barrio histórico de Al Shindagha y el barrio histórico de Al Fahidi, en la orilla de Bur Dubai de la ría. Lo organiza Dubai Culture, que publica la información sobre el acceso y las entradas junto con el programa diario. Desde las estaciones Al Fahidi y Al Ghubaiba, en la línea Verde del metro, se llega a pie a cualquiera de los dos barrios.
+quickAnswer: Las fechas del Festival de Arte y Diseño Sikka en Dubái son del 15 al 24 de enero de 2027. Sus sedes son el barrio histórico de Al Shindagha y el barrio histórico de Al Fahidi, en la orilla de Bur Dubai de la ría. Lo organiza Dubai Culture, que publica la información sobre el acceso y las entradas junto con el programa diario. En la línea Verde del metro, baje en Sharaf DG para ir a Al Fahidi o en Al Ghubaiba para ir a Al Shindagha.
 faq:
   - q: ¿Cuándo y dónde es el Festival de Arte y Diseño Sikka 2027?
     a: Las fechas son del 15 al 24 de enero de 2027. Las sedes son el barrio histórico de Al Shindagha y el barrio histórico de Al Fahidi, situados ambos en la orilla de Bur Dubai de la ría de Dubái. Esta es la 15.ª edición del festival, organizado por Dubai Culture.
   - q: ¿Dónde se publican las entradas y el programa?
     a: Dubai Culture, la entidad organizadora, da a conocer en sus canales oficiales la información sobre el acceso y las entradas, el programa diario y la lista de artistas participantes. Dentro de ese programa, el horario de las proyecciones y de los espectáculos en directo cambia de un día a otro.
   - q: ¿Cómo se llega al festival en transporte público?
-    a: Con la línea Verde del metro de Dubái. La estación Al Fahidi es la parada más próxima a Al Fahidi, mientras que a Al Shindagha se llega por la estación Al Ghubaiba. Desde Deira, una abra cruza la ría hasta Bur Dubai; el billete se paga a bordo y en efectivo.
+    a: Con la línea Verde del metro de Dubái. Baje en la estación Sharaf DG para ir a Al Fahidi y en Al Ghubaiba para ir a Al Shindagha. Desde Deira, una abra cruza la ría hasta Bur Dubai; el billete se paga a bordo y en efectivo.
   - q: ¿Cuánto tiempo conviene dedicar a Sikka?
     a: 'Recorrer bien los dos barrios lleva una tarde entera, y mucha gente prefiere repartir la visita en dos días: uno para Al Fahidi y otro para Al Shindagha. Entre ambos hay unos 20 minutos a pie siguiendo la ría.'
   - q: ¿Qué más hay en los alrededores?
@@ -47,7 +47,7 @@ Mucha gente divide el festival en dos visitas, una por barrio, y los diez días 
 
 A las dos sedes se llega con facilidad sin coche. Las calles del casco antiguo son estrechas, por lo que el transporte público resulta la opción más sencilla.
 
-- **Estación Al Fahidi (línea Verde):** es la parada más próxima a Al Fahidi; desde allí hay un corto paseo hacia el norte, en dirección a la ría.
+- **Estación Sharaf DG (línea Verde):** desde allí, un corto paseo hacia la ría le llevará a Al Fahidi.
 - **Estación Al Ghubaiba (línea Verde):** es la parada de Al Shindagha y se encuentra junto a la estación de autobuses de Al Ghubaiba y al embarcadero de abras.
 - **Abra desde Deira:** estos taxis acuáticos de madera cruzan la ría desde la zona del zoco antiguo de Deira hasta Bur Dubai. El billete se paga a bordo y en efectivo.
 - **Taxi o vehículo con conductor por aplicación:** los conductores conocen por su nombre el Museo Al Shindagha y el barrio histórico de Al Fahidi.

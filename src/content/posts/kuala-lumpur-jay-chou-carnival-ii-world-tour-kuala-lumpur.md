@@ -41,10 +41,11 @@ faq:
   - q: Will rain affect the show?
     a: January falls in the northeast monsoon season, and evening showers are common in Kuala Lumpur. The stadium seating has only partial cover, so regulars bring a light poncho.
   - q: Where can I eat or stay near the stadium?
-    a: Pavilion Bukit Jalil mall is a short walk from the complex and is where many fans eat before the show. Hotels in Bukit Jalil and Sri Petaling are close to the LRT line. Bukit Bintang is the common city-centre base.
+    a: Pavilion Bukit Jalil mall is about a 3 km walk from the stadium and is where many fans eat before the show. Hotels in Bukit Jalil and Sri Petaling are close to the LRT line. Bukit Bintang is the common city-centre base.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-12-19'
+updatedDate: '2026-12-24'
 ---
 
 ## One night, one stadium
@@ -57,7 +58,7 @@ The Taiwanese singer has shaped Mandopop since his 2000 debut. His catalogue run
 
 The stadium is a huge bowl with an open centre under a ring-shaped roof. It was built for the 1998 Commonwealth Games and is one of the largest stadiums in Southeast Asia. Seats in the upper tiers are steep and a long way from the stage. Fans up there spend much of the night watching the screens.
 
-The stadium sits inside the National Sports Complex in Bukit Jalil, in the south of the city. The indoor arena is next door, and the Pavilion Bukit Jalil mall is a short walk across the main road. Concertgoers often eat at the mall before the show, which takes pressure off the food stalls inside the venue.
+The stadium sits inside the National Sports Complex in Bukit Jalil, in the south of the city. The indoor arena is next door, and Pavilion Bukit Jalil mall is about 3 km away on foot. Concertgoers often eat at the mall before the show, which takes pressure off the food stalls inside the venue.
 
 ## Getting to the LRT and back
 

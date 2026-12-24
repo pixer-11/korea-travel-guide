@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-andy-lau-hong-kong-coliseum-concert
-srcHash: 'd6b2b4f4e89e'
+srcHash: 'b2ad52be96ba'
 title: 'Concierto de Andy Lau en el Hong Kong Coliseum: fechas, entradas y recinto (Hong Kong)'
 description: 'El concierto de Andy Lau en el Hong Kong Coliseum es la etapa hongkonesa de su gira «About Life»: 20 funciones en el Hong Kong Coliseum de Hung Hom entre el 18 de diciembre de 2026 y el 10 de enero de 2027.'
 quickAnswer: El concierto de Andy Lau en el Hong Kong Coliseum es la etapa hongkonesa de su gira «About Life», con 20 funciones en el Hong Kong Coliseum de Hung Hom entre el 18 de diciembre de 2026 y el 10 de enero de 2027. Por lo general, las funciones empiezan a las 8:15 PM, salvo la de Nochevieja, el 31 de diciembre, que comienza a las 9:30 PM. El recinto está pegado a la estación de Hung Hom del MTR, por lo que la mayoría del público va y vuelve en tren.
@@ -50,7 +50,7 @@ El Coliseum está construido justo al lado de la **estación de Hung Hom**, en l
 Hay otras formas de llegar:
 
 - **Autobuses que cruzan el puerto**, con parada en la plaza de peaje del túnel de Hung Hom, a pocos minutos a pie
-- **Barcos del Star Ferry**, que en algunas rutas llegan al muelle de Hung Hom desde Central y Wan Chai
+- **Barcos de Fortune Ferry**, que salen de Central y llegan al muelle sur de Hung Hom
 - **A pie** desde Tsim Sha Tsui East, por el paseo marítimo, en unos 20 minutos
 
 A finales de diciembre, el tiempo en Hong Kong suele ser fresco y seco, y para el paseo basta con una chaqueta ligera.

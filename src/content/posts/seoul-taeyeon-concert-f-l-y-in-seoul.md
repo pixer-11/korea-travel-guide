@@ -45,6 +45,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
+updatedDate: '2026-12-24'
 ---
 
 ## Three January nights at KSPO Dome
@@ -79,6 +80,6 @@ Mid-January in Seoul is usually below freezing after dark. The plaza queues are 
 
 Olympic Park is good for walking in the hours before doors open. The Mongchontoseong earthen walls, built in the Baekje era, run through the grounds. The Seoul Olympic Museum and SOMA Museum of Art are close to the dome.
 
-For food, fans usually head to the restaurants and cafés around Bangi-dong's Mokwon-ro and the streets near Olympic Park Station. Visitors staying several nights usually pick Jamsil, one stop from the park by taxi. It has Lotte World Tower and Seokchon Lake, plus quick Line 2 and Line 8 connections to the rest of the city.
+For food, fans usually head to Bangi-dong's food alleys or the restaurants and cafés near Olympic Park Station. Visitors staying several nights usually pick Jamsil, one stop from the park by taxi. It has Lotte World Tower and Seokchon Lake, plus quick Line 2 and Line 8 connections to the rest of the city.
 
 SM Entertainment publishes the dates, venue and ticket links on its official channels. The Seoul dates are 15, 16 and 17 January, and KSPO Dome hosts all three nights.

@@ -28,7 +28,7 @@ faq:
   - q: Can I still enter the 2026 race?
     a: Probably not. On December 18 the organiser said only 500 of 14,500 bibs were left, and by December 24 the registration page had gone from the official site. Spectators can still line the course.
   - q: Where does the race start and how do I get there?
-    a: The 2026 10K starts on Carrer Selva de Mar. Recent editions have been held in Sant Martí, around the Fòrum and Diagonal Mar at the eastern end of Avinguda Diagonal. Metro L4 to El Maresme | Fòrum or the T4 tram are the usual ways in, because roads near the course close. The exact course for this edition is on the official race site.
+    a: The 2026 10K starts on Carrer de la Selva de Mar near the waterfront in Sant Martí, where recent editions have also finished. With roads near the course closed, take Metro L4 or tram T4 to Selva de Mar. The exact course for this edition is on the official race site.
   - q: Why is it called the Race of the Noses?
     a: It is named after l'home dels nassos, a Catalan folk figure with as many noses as there are days left in the year. On December 31 he has only one, so many runners wear fake noses or full costumes.
   - q: Is the course hard?
@@ -64,7 +64,7 @@ December in Barcelona is usually mild and dry by northern European standards. Mo
 
 ## The seafront course in Sant Martí
 
-Recent editions have been staged in the Sant Martí district, at the eastern end of Avinguda Diagonal. That is the Fòrum and Diagonal Mar area, with wide boulevards, modern towers and the Mediterranean a few blocks away. The course map for this edition sits on the official race site.
+Recent editions have started and finished on Carrer de la Selva de Mar in Sant Martí, with wide boulevards, modern towers and the Mediterranean a few blocks away. The course map for this edition sits on the official race site.
 
 The terrain suits a fast 10K. This side of the city is flat, much flatter than the uphill grid toward Gràcia and Tibidabo. The avenues are broad enough to carry a big field without constant bottlenecks.
 
@@ -72,10 +72,10 @@ Spectators tend to gather near the start and finish and along the straight stret
 
 ## Getting to the start line
 
-Public transport is the normal way in, since roads around the course close on race day. For the Fòrum area, the usual options are:
+Public transport is the normal way in, since roads around the course close on race day. For the start on Carrer de la Selva de Mar, the usual options are:
 
-- **Metro L4 (yellow line):** El Maresme | Fòrum station, with Selva de Mar one stop closer to Poblenou.
-- **Tram T4:** runs along the Diagonal toward the Fòrum from Ciutadella and Glòries.
+- **Metro L4 (yellow line):** get off at Selva de Mar and take the exit onto Carrer de la Selva de Mar.
+- **Tram T4:** runs from Verdaguer through Glòries along the Diagonal to Selva de Mar and on toward the Fòrum.
 - **On foot:** the seafront promenade from Barceloneta and the Port Olímpic is a flat walk of about an hour, and many runners use it as their warm-up.
 
 Trains on L4 fill with runners in costume heading the same way. Locals usually reach the start area with plenty of time to spare, because bag drop and the pens get crowded. Leaving the hire car or taxi plan aside saves a lot of grief.

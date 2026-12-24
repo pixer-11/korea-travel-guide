@@ -37,7 +37,7 @@ faq:
   - q: When is Cavalcade of Lights 2026?
     a: The 2026–27 season runs from November 28, 2026 to January 7, 2027. It opens with the official tree lighting and fireworks. After that, the square has nightly skating and live performances until early January.
   - q: Where is Cavalcade of Lights held and how do I get there?
-    a: It is held at Nathan Phillips Square, in front of Toronto City Hall at 100 Queen Street West. Osgoode Station and Queen Station on subway Line 1 are each a block away, and the 501 Queen streetcar stops beside the square.
+    a: It is held at Nathan Phillips Square, in front of Toronto City Hall at 100 Queen Street West. Osgoode Station and Queen Station on subway Line 1 are each a block away, and the 501 Queen streetcar stops at Osgoode Station.
   - q: Do I need tickets for Cavalcade of Lights?
     a: No. The square is an open public space and the event has traditionally been free to attend. Skate rentals are separate, with prices posted at the rink. The City of Toronto publishes the schedule on toronto.ca.
   - q: Can I skate during Cavalcade of Lights?
@@ -47,6 +47,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Two curved towers and a lit tree
@@ -76,10 +77,10 @@ The City of Toronto runs the event. It publishes the opening-night programme, th
 
 ## Getting to Nathan Phillips Square
 
-The square sits at 100 Queen Street West, bounded by Queen, Bay and Hagerman streets and University Avenue's eastern edge near Osgoode Hall. Getting there by transit is simpler than driving, especially on opening night.
+The square sits at 100 Queen Street West, bounded by Queen, Bay and Hagerman streets and the grounds of Osgoode Hall. Getting there by transit is simpler than driving, especially on opening night.
 
 - **Subway:** Osgoode Station (Line 1) is one block west at Queen and University. Queen Station (Line 1) is one block east at Queen and Yonge, beside the Eaton Centre.
-- **Streetcar:** the 501 Queen runs right along the square's southern edge.
+- **Streetcar:** get off the 501 Queen at Osgoode Station and walk along Queen Street towards City Hall.
 - **Underground:** the PATH network links City Hall to the Sheraton Centre and the surrounding towers, which helps on bitter nights.
 - **Parking:** an underground garage sits beneath the square. On opening night, though, most attendees use transit, because roads around Queen and Bay slow to a crawl.
 

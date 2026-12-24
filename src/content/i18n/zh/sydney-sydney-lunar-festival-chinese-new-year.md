@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: sydney-sydney-lunar-festival-chinese-new-year
-srcHash: '54e3f1c8b148'
+srcHash: 'd36b2892f010'
 title: 悉尼农历新年节（春节）：日期、门票与场地指南（悉尼）
 description: 悉尼农历新年节（春节）日程为2027年2月6日至20日，活动在悉尼市中心的唐人街、禧市（Haymarket）和达令港举行，有龙舟赛、花灯展和舞狮表演。
 quickAnswer: 悉尼农历新年节（春节）日程为2027年2月6日至20日，活动在悉尼市中心的唐人街、禧市（Haymarket）和达令港举行，有龙舟赛、花灯展和舞狮表演。主办方悉尼市政府（City of Sydney）在官网公布活动节目单和购票链接。按照惯例，街头舞狮和公共场所的花灯路人都能随意观赏，所以多数游客会先在德信街（Dixon Street）吃顿饭，晚上再去达令港逛逛。
@@ -13,7 +13,7 @@ faq:
   - q: 需要买票吗？
     a: 按照惯例，街头舞狮和露天公共场所的花灯都能免费观看。哪些活动需要门票，主办方悉尼市政府会在节庆官网上公布，并附有购票链接。
   - q: 怎样乘坐公共交通前往？
-    a: 从市政厅站（Town Hall Station）步行到唐人街只需几分钟，中央车站（Central Station）在南边，步行约十分钟。L1轻轨在唐人街站、帕迪市场站（Paddy's Markets）和会展中心站（Exhibition Centre）停靠，离达令港都不远。
+    a: 从市政厅站（Town Hall Station）步行到唐人街只需几分钟，中央车站（Central Station）在南边，步行约十分钟。轻轨L1线停靠帕迪市场站（Paddy's Markets）和会展中心站（Exhibition Centre），L2线和L3线停靠唐人街站。
   - q: 附近还有什么可以去？
     a: 谊园（Chinese Garden of Friendship）就在达令港南端。帕迪市场楼上的市场城（Market City）有美食广场，也有不少餐厅。唐巴隆公园（Tumbalong Park）和科克尔湾（Cockle Bay）滨水步道走几分钟就到。
 ---
@@ -78,7 +78,7 @@ faq:
 这一带不开车也很容易到达，而且节庆期间禧市的停车位非常紧张。
 
 - **火车：** 市政厅站（Town Hall Station）在唐人街以北，步行几分钟即到。中央车站（Central Station）在南边，沿乔治街（George Street）步行约十分钟。
-- **轻轨：** L1达利奇山线（Dulwich Hill Line）在唐人街站、帕迪市场站（Paddy's Markets）和会展中心站（Exhibition Centre）停靠，禧市和达令港一带都能覆盖到。
+- **轻轨：** 前往帕迪市场站（Paddy's Markets）或会展中心站（Exhibition Centre）可乘L1达利奇山线（Dulwich Hill Line），前往唐人街站可乘L2线或L3线。
 - **渡轮：** 从环形码头（Circular Quay）出发的渡轮可到巴兰加鲁（Barangaroo），从那里沿海滨步行往南就是科克尔湾。
 
 游客一般会安排一个晚上赏灯、逛街，如果待上一整天，还能顺便看龙舟赛。白天在港边，步道沿线遮阴的地方不多，帽子、防晒霜和饮用水都少不了。

@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: '01311f252ab1'
+srcHash: '5da11ffd0f6a'
 title: ソンバー「You Are the Reason Tour」メキシコシティ公演：日程・チケット・会場ガイド
 description: ソンバー（Sombr）の「You Are the Reason Tour」メキシコシティ公演は、2027年1月29日、コロニア・ナポレスのペプシ・センターWTCが会場です。
 quickAnswer: ソンバー（Sombr）の「You Are the Reason Tour」メキシコシティ公演は、2027年1月29日、コロニア・ナポレス（Colonia Nápoles）にあるペプシ・センターWTC（Pepsi Center WTC）が会場です。インスルヘンテス・スル通り（Avenida Insurgentes Sur）沿いに建つワールド・トレード・センターの複合施設内の屋内アリーナで、メトロブス1号線のポリフォルム（Poliforum）停留所から少し歩けば着きます。
@@ -42,7 +42,7 @@ faq:
 - **配車アプリ**：市内ではUberもDiDiも広く利用されています。ただし開演が近づくと、インスルヘンテス通り沿いでの降車は混み合います。
 - **徒歩**：コンデサ南部やデル・バジェからなら、緑豊かな脇道を通る平坦な道のりです。
 
-この界隈には巨大な闘牛場プラサ・メヒコ（Plaza México）もあり、数ブロック西にはエスタディオ・シウダ・デ・ロス・デポルテス（Estadio Ciudad de los Deportes）があります。インスルヘンテス通りをさらに南へ進むと、古木が茂る窪地の公園パルケ・ウンディド（Parque Hundido）があります。
+WTCの南にあるシウダ・デ・ロス・デポルテス地区には、巨大な闘牛場プラサ・メヒコ（Plaza México）とエスタディオ・シウダ・デ・ロス・デポルテス（Estadio Ciudad de los Deportes）があります。インスルヘンテス通りをさらに南へ進むと、古木が茂る窪地の公園パルケ・ウンディド（Parque Hundido）があります。
 
 ## アンコールのあと、ナポレスからの帰り方
 

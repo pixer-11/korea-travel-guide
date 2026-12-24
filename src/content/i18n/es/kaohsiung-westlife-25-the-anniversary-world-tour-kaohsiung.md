@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: kaohsiung-westlife-25-the-anniversary-world-tour-kaohsiung
-srcHash: '16bf606941d7'
+srcHash: 'b642e1b78941'
 title: 'Westlife 25: The Anniversary World Tour en Kaohsiung: fecha, entradas y recinto'
 description: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, en el Kaohsiung Arena del distrito de Zuoying.'
-quickAnswer: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, y el escenario es el Kaohsiung Arena, en el distrito de Zuoying. Justo debajo del recinto se encuentra la estación Kaohsiung Arena (R14), en la línea Roja del MRT, la misma que da servicio al aeropuerto y a la estación del tren de alta velocidad. En Taiwán, las entradas para los grandes conciertos en pabellones suelen venderse a través de las principales plataformas locales.'
+quickAnswer: 'La fecha de Westlife 25: The Anniversary World Tour en Kaohsiung es el sábado 30 de enero de 2027, y el escenario es el Kaohsiung Arena, en el distrito de Zuoying. El recinto está a un corto paseo de la salida 5 de la estación Kaohsiung Arena (R14), en la línea Roja del MRT, la misma que da servicio al aeropuerto y a la estación del tren de alta velocidad. En Taiwán, las entradas para los grandes conciertos en pabellones suelen venderse a través de las principales plataformas locales.'
 faq:
   - q: ¿Cuándo y dónde actúa Westlife en Kaohsiung?
     a: La fecha es el sábado 30 de enero de 2027, y el recinto es el Kaohsiung Arena (高雄巨蛋), en la avenida Bo'ai del distrito de Zuoying. El concierto forma parte de la gira mundial del 25.º aniversario de Westlife.
   - q: ¿Cómo se llega al Kaohsiung Arena en transporte público?
-    a: Con la línea Roja del MRT hasta la estación Kaohsiung Arena (R14), situada junto al recinto. La misma línea ofrece trayectos directos desde el Aeropuerto Internacional de Kaohsiung (R4) y desde Zuoying (R16), donde para el tren de alta velocidad procedente de Taipéi.
+    a: Tome la línea Roja del MRT hasta la estación Kaohsiung Arena (R14) y camine hasta el recinto desde la salida 5. La misma línea ofrece trayectos directos desde el Aeropuerto Internacional de Kaohsiung (R4) y desde Zuoying (R16), donde para el tren de alta velocidad procedente de Taipéi.
   - q: ¿Dónde se venden las entradas para los conciertos del Kaohsiung Arena?
     a: En Taiwán, los grandes conciertos suelen venderse a través de plataformas locales como tixCraft, KKTIX o ibon. El promotor elige la plataforma de cada espectáculo, y en la página de ese vendedor figuran el plano de asientos y los precios. Por lo general, el público evita la reventa no oficial.
   - q: ¿Dónde se puede comer cerca del Kaohsiung Arena antes del concierto?
-    a: A pocos minutos a pie hacia el sur está el mercado nocturno de Ruifeng, muy concurrido los sábados por la noche. Allí abundan el calamar a la brasa, la tortilla de ostras y el té de burbujas. Enfrente, el centro comercial Hanshin Arena cuenta con una zona de restauración cubierta.
+    a: A un corto paseo está el mercado nocturno de Ruifeng, muy concurrido los sábados por la noche. Allí abundan el calamar a la brasa, la tortilla de ostras y el té de burbujas. El centro comercial Hanshin Arena, contiguo al pabellón, cuenta con una zona de restauración cubierta.
   - q: ¿Qué tiempo hace en Kaohsiung a finales de enero?
     a: 'Es la estación seca: los días son templados y a menudo soleados, y las noches más frescas, así que basta con una chaqueta ligera. El concierto cae una semana antes del Año Nuevo lunar, cuando aumenta la ocupación de trenes y hoteles en todo Taiwán.'
 ---
@@ -46,7 +46,7 @@ En los conciertos en pabellones de Taiwán, las zonas de pista suelen tener asie
 
 ## En la línea Roja hasta R14
 
-La forma más cómoda de llegar es el MRT. La estación Kaohsiung Arena (R14, 巨蛋站), de la línea Roja, está a las puertas del recinto, y sus salidas están señalizadas hacia la cúpula y hacia el centro comercial Hanshin Arena, situado al otro lado de la calle.
+La forma más cómoda de llegar es el MRT. Desde la salida 5 de la estación Kaohsiung Arena (R14, 巨蛋站), de la línea Roja, hay un corto paseo hasta el pabellón y el centro comercial contiguo, Hanshin Arena.
 
 La misma línea Roja conecta la mayoría de los puntos de llegada:
 
@@ -58,7 +58,7 @@ La mayoría de los visitantes que llegan desde Taipéi toman el tren de alta vel
 
 ## El mercado nocturno de Ruifeng antes de abrir puertas
 
-El mejor vecino del pabellón es un aparcamiento lleno de puestos de comida. A pocos minutos a pie al sur de la cúpula se encuentra el mercado nocturno de Ruifeng (瑞豐夜市), uno de los más conocidos de Kaohsiung. El sábado es una de sus noches de mayor afluencia.
+El mejor vecino del pabellón es un aparcamiento lleno de puestos de comida. Cerca de la salida 1 de la estación Kaohsiung Arena se encuentra el mercado nocturno de Ruifeng (瑞豐夜市), uno de los más conocidos de Kaohsiung. El sábado es una de sus noches de mayor afluencia.
 
 Los puestos se apiñan a lo largo de los pasillos, así que conviene llegar con las ideas claras. Merece la pena buscar:
 
@@ -67,7 +67,7 @@ Los puestos se apiñan a lo largo de los pasillos, así que conviene llegar con 
 - **Té de burbujas**, que se vende en más puestos de los que se pueden contar
 - **Tofu fermentado**, que se localiza solo con el olfato
 
-Las noches de concierto, muchos aficionados cenan aquí antes del espectáculo, y bastantes regresan después de los bises, cuando los puestos aún siguen iluminados. Al otro lado de la calle, la zona de restauración del Hanshin Arena ofrece una alternativa con mesas y aire acondicionado.
+Las noches de concierto, muchos aficionados cenan aquí antes del espectáculo, y bastantes regresan después de los bises, cuando los puestos aún siguen iluminados. Junto al pabellón, la zona de restauración del Hanshin Arena ofrece una alternativa con mesas y aire acondicionado.
 
 ## Entrar y salir como el público habitual
 
@@ -87,4 +87,4 @@ A finales de enero, Kaohsiung está en plena estación seca. Los días son templ
 
 La fecha cae además una semana antes del Año Nuevo lunar, que es el 6 de febrero de 2027. En esos días aumenta la ocupación de trenes y hoteles en todo Taiwán, porque muchas familias viajan a sus lugares de origen. Los visitantes suelen alojarse en Zuoying o cerca de Central Park y Formosa Boulevard, zonas que quedan a pocas paradas del pabellón por la línea Roja.
 
-Un día libre se llena fácilmente sin alejarse demasiado. A una parada al norte está el estanque del Loto (蓮池潭), sobre cuyas aguas se alzan las pagodas del Dragón y del Tigre. Más al sur se encuentran el Centro de Arte Pier-2 y el ferri a la isla de Cijin. Ambos merecen una mañana de sábado sin prisas antes de una noche de canciones que lo acompañan a uno desde hace media vida.
+Un día libre se llena fácilmente sin alejarse demasiado. Para visitar las pagodas del Dragón y del Tigre en el estanque del Loto (蓮池潭), tome la línea Roja una parada hacia el norte hasta Ecological District (R15) y allí cambie al autobús. Más al sur se encuentran el Centro de Arte Pier-2 y el ferri a la isla de Cijin. Ambos merecen una mañana de sábado sin prisas antes de una noche de canciones que lo acompañan a uno desde hace media vida.

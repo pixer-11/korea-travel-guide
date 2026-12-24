@@ -44,6 +44,7 @@ faq:
     a: It's summer, so afternoons are usually hot. The evening sea breeze, known as the Fremantle Doctor, often cools things down. Fans typically bring sun protection for the support sets and a light layer for later.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights, one of them Valentine's
@@ -69,7 +70,7 @@ Ticketmaster's event page lists the set times and running order.
 
 The stadium sits on its own peninsula, and everyone arrives the same few ways. Perth Stadium Station is right next to the ground. On event nights Transperth runs extra trains through it, mostly shuttling to and from Perth Station in the city.
 
-Walking is the other good option. From East Perth, the Matagarup Bridge crosses the Swan River to the stadium's doorstep. It's a pedestrian bridge whose white arches light up after dark, and the crossing takes about ten minutes from the Claisebrook side.
+Walking is the other good option. From East Perth, the Matagarup Bridge crosses the Swan River to the stadium's doorstep. The bridge carries walkers and cyclists, and its white arches light up after dark.
 
 Buses use dedicated stands near the ground. Rideshare drivers drop at set zones away from the gates. Parking right by the stadium is very limited, so most concertgoers leave the car at home.
 
@@ -77,11 +78,11 @@ Buses use dedicated stands near the ground. Rideshare drivers drop at set zones 
 
 February is peak summer in Perth. Afternoons are often hot and dry, and the sea breeze locals call the Fremantle Doctor usually cools things down later in the day. Stadium shows start in daylight and finish under the lights, so most fans bring a hat and sunscreen for the early support sets and a layer for the walk home.
 
-The open bowl means the upper tiers catch the evening breeze. Seats on the western side face the setting sun during the opening acts.
+The open bowl means the upper tiers catch the evening breeze. Seats on the eastern side can face the setting sun during the opening acts.
 
 ## Doing a stadium night the Perth way
 
-Perth concertgoers tend to make an evening of it before the gates open. The Chevron Parkland around the stadium has lawns and riverside paths. East Perth's Claisebrook Cove, at the far end of the Matagarup Bridge, has bars and restaurants for a pre-show meal.
+Perth concertgoers tend to make an evening of it before the gates open. The Chevron Parkland around the stadium has lawns and riverside paths. East Perth's Claisebrook Cove, a walk along the river from the Matagarup Bridge, has bars and restaurants for a pre-show meal.
 
 At the venue itself:
 
@@ -94,4 +95,4 @@ At the venue itself:
 
 Two shows across a weekend give visiting fans a free day either side. Kings Park overlooks the city and the river from the west, and the ferry from Elizabeth Quay crosses to South Perth.
 
-A train ride south takes you to Fremantle's markets and harbour. Rottnest Island, reached by ferry, is the classic summer day trip, and the island's quokkas are its main draw.
+A train ride south-west takes you to Fremantle's markets and harbour. Rottnest Island, reached by ferry, is the classic summer day trip, and the island's quokkas are its main draw.

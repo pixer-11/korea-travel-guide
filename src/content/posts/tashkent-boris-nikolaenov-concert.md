@@ -39,6 +39,7 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 January 15, 2027 is a Friday. In Tashkent that means a winter evening near freezing and an indoor arena in the north of the city. Russian-language singer Boris Nikolaenov plays the Yunusabad Sports Complex that night. It is one of the larger halls the city uses when a touring act needs more seats than a theatre has.
@@ -65,7 +66,7 @@ Touring acts from that world book the city's sports halls regularly. Expect a mi
 
 Yunusobod is a large residential district north of the centre. It is mostly built of wide avenues and Soviet-era and newer apartment blocks. It is not a walk from the old-city sights. Plan on a ride.
 
-- **Metro:** The Yunusobod line (shown in blue on the network map) runs north into the district. You can change onto it from Amir Temur Xiyoboni station in the centre. Tashkent's stations are famous in their own right, with chandeliers and carved stone, so the trip is part of the evening.
+- **Metro:** The Yunusobod line (shown in green on the network map) runs north into the district. You can change onto it from Amir Temur Xiyoboni station in the centre. Tashkent's stations are famous in their own right, with chandeliers and carved stone, so the trip is part of the evening.
 - **Taxi:** Yandex Go is the ride app most people use in Tashkent. It shows the fare before you confirm, which avoids haggling with street cabs.
 - **From the centre:** By car the trip runs along the broad avenues heading north from Amir Temur Square. Traffic gets heavier in the Friday evening rush.
 

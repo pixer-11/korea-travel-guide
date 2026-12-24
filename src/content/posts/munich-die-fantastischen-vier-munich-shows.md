@@ -39,7 +39,7 @@ faq:
   - q: Will I enjoy the show if I don't speak German?
     a: Yes. The raps and the banter between songs are in German, but the energy comes from a full arena singing hits like "Die da!?!", "Sie ist weg" and "MfG". You don't need to follow every word to feel it.
   - q: What else is near the venue?
-    a: Olympiahalle sits inside Olympiapark, beside the Olympiaturm tower, the Olympiaberg hill and the Olympiastadion. BMW Welt and the BMW Museum are just across Lerchenauer Straße.
+    a: Olympiahalle sits inside Olympiapark, beside the Olympiaturm tower, the Olympiaberg hill and the Olympiastadion. BMW Welt is on the edge of the park, with the BMW Museum across Lerchenauer Straße.
 aiGenerated: true
 draft: false
 eventOrganizer:
@@ -73,7 +73,7 @@ The hall sits under one of the most photographed roofs in Europe. Olympiahalle w
 
 Inside, it is a big indoor arena with a standing floor in front of the stage and tiered seating rising around it. That layout suits a rap show. The floor turns into a single bouncing mass, and the upper tiers get a clean view down onto the lights.
 
-The hall is inside Olympiapark, in the north of the city, about 4 km from Marienplatz. The Olympiaturm TV tower stands nearby. Across Lerchenauer Straße are BMW Welt and the BMW Museum.
+The hall is inside Olympiapark, in the north of the city, about 4 km from Marienplatz. The Olympiaturm TV tower stands nearby. BMW Welt is at the edge of the park, and the BMW Museum is across Lerchenauer Straße.
 
 ## Riding the U3 to Olympiazentrum
 
@@ -101,7 +101,7 @@ Fans who reach the park in daylight often fit in a little Olympiapark too:
 
 - **Olympiaturm**: the tower and its observation platform have been closed for renovation since 1 June 2024. The park's operator expects them to reopen from October 2027.
 - **Olympiaberg**: the grassy hill built from wartime rubble. In winter it is a short, often slippery climb with a view straight across the roof, over the city and, on clear days, to the Alps.
-- **BMW Welt**: the glass-and-steel showroom across Lerchenauer Straße, free to walk through during its opening hours.
+- **BMW Welt**: the glass-and-steel showroom at the edge of Olympiapark, free to walk through during its opening hours.
 
 After the show the crowd mostly scatters back toward Schwabing and the centre on the U3. Münchner Freiheit, a few stops south, is where many fans get off for a late beer or a bite on the way home.
 

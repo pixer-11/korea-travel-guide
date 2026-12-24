@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-50-aniversario-jose-alberto-el-canario
-srcHash: '555148f2d050'
+srcHash: '0c027862adae'
 title: '50 Aniversario José Alberto ''El Canario'': fechas, entradas y recinto (Lima)'
 description: El 50 Aniversario de José Alberto 'El Canario' es un concierto de salsa de una sola noche en Lima. Su fecha es el sábado 16 de enero de 2027, en la Explanada del Parque de la Exposición, en el Cercado de Lima.
 quickAnswer: El 50 Aniversario de José Alberto 'El Canario' es un concierto de salsa de una sola noche en Lima. Su fecha es el sábado 16 de enero de 2027, en la Explanada del Parque de la Exposición, en el Cercado de Lima. Las entradas y el horario del evento están publicados en Teleticket (compra.teleticket.com.pe). La mayoría del público llega al parque en taxi por aplicación o en el Metropolitano, que tiene la estación Estadio Nacional justo al lado.
@@ -79,7 +79,7 @@ Los seguidores que quieren un buen lugar en las zonas de pie suelen llegar al pa
 
 Los grandes conciertos al aire libre en Lima suelen empezar por la noche, de modo que la tarde queda libre para recorrer la zona. En el mismo parque, el MALI reúne una de las colecciones más amplias del Perú, con textiles y cerámica precolombinos, pintura colonial y arte moderno.
 
-Desde el parque, el Paseo Colón conduce hacia el norte, en dirección a la Plaza San Martín. Un poco más allá, a un breve trayecto en taxi, se encuentra el centro histórico, declarado Patrimonio de la Humanidad por la UNESCO, con la Plaza de Armas, la catedral y el Monasterio de San Francisco y sus catacumbas.
+Desde el parque, diríjase a la Plaza San Martín por el Jirón de la Unión. Un poco más allá, a un breve trayecto en taxi, se encuentra el centro histórico, declarado Patrimonio de la Humanidad por la UNESCO, con la Plaza de Armas, la catedral y el Monasterio de San Francisco y sus catacumbas.
 
 Para cenar antes del concierto, los chifas del centro antiguo, como se llama a los restaurantes chino-peruanos, son una elección clásica en Lima. Los más conocidos están en el Barrio Chino, en torno al jirón Ucayali y el jirón Paruro.
 

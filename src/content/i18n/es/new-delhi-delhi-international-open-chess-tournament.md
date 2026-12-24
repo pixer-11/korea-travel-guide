@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-delhi-international-open-chess-tournament
-srcHash: 'a04b3f228230'
+srcHash: '728a5d70f3d9'
 title: 'Abierto Internacional de Ajedrez de Delhi: fechas, entradas y sede (Nueva Delhi)'
 description: Las fechas de la 22.ª edición del Abierto Internacional de Ajedrez de Delhi son del 21 al 28 de enero de 2027. La sede es el Complejo Deportivo Indira Gandhi, situado en Inder Prastha Estate, cerca de ITO, en Nueva Delhi.
 quickAnswer: 'Las fechas de la 22.ª edición del Abierto Internacional de Ajedrez de Delhi (Delhi International Open Chess Tournament) son del 21 al 28 de enero de 2027. Todas las partidas se juegan en el Complejo Deportivo Indira Gandhi (Indira Gandhi Sports Complex), en Inder Prastha Estate, cerca de ITO, en Nueva Delhi. Se trata de un abierto válido para el rating, dividido en las categorías A, B y C, cuya bolsa de premios lo sitúa entre los abiertos mejor dotados del calendario indio. Los jugadores no compran una entrada en la puerta: para participar, se inscriben con los organizadores.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas del Abierto Internacional de Ajedrez de Delhi 2027?
     a: Las fechas de la 22.ª edición son del 21 al 28 de enero de 2027. Las tres categorías se juegan en el Complejo Deportivo Indira Gandhi, en Nueva Delhi.
   - q: ¿Dónde está exactamente la sede y cómo se llega?
-    a: El Complejo Deportivo Indira Gandhi (IG Stadium) se encuentra en Inder Prastha Estate, cerca de ITO y junto a Raj Ghat. La parada más próxima es la estación de Indraprastha, en la línea Azul (Blue Line) del metro de Delhi, a unos 10–15 minutos a pie. Otra opción es la estación de ITO, en la línea Violeta (Violet Line).
+    a: El Complejo Deportivo Indira Gandhi (IG Stadium) se encuentra en Inder Prastha Estate, cerca de ITO y junto a Raj Ghat. La estación de Indraprastha, en la línea Azul (Blue Line) del metro de Delhi, está a unos 1,6 km del complejo deportivo. Otra opción es la estación de ITO, en la línea Violeta (Violet Line).
   - q: ¿Hace falta entrada?
     a: Es un torneo de competición, no un espectáculo con venta de entradas. Los jugadores se inscriben con los organizadores en la categoría A, B o C. Las cuotas, los límites de rating y los plazos figuran en el reglamento del torneo de la Asociación de Ajedrez de Delhi.
   - q: ¿Cuál es la bolsa de premios?
@@ -34,7 +34,7 @@ Gracias a la suma de sus premios, el torneo figura entre los abiertos mejor dota
 
 La sede es el Complejo Deportivo Indira Gandhi (Indira Gandhi Sports Complex), en Inder Prastha Estate, al que casi todo el mundo llama simplemente IG Stadium. Se construyó para los Juegos Asiáticos de 1982 y volvió a acoger competiciones durante los Juegos de la Mancomunidad de 2010. Su pabellón cubierto es uno de los mayores del país.
 
-- **Metro**: la estación más cercana es Indraprastha, en la línea Azul (Blue Line), ramal de Noida/Vaishali; desde allí hay unos 10–15 minutos a pie.
+- **Metro**: la estación de Indraprastha, en la línea Azul (Blue Line), ramal de Noida/Vaishali, está a unos 1,6 km del complejo deportivo.
 - **Alternativa**: algo más al oeste queda la estación de ITO, en la línea Violeta (Violet Line).
 - **Por carretera**: el complejo da al tramo de la Ring Road que bordea Raj Ghat. En hora punta, el cruce de ITO es célebre por sus atascos.
 

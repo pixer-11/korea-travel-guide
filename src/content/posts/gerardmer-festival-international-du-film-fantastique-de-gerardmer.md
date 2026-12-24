@@ -39,6 +39,7 @@ faq:
     a: Foreign films are generally screened in their original language with French subtitles (VOSTFR). That makes English-language titles easy to follow, while films in other languages may only have French subtitles.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Horror films in a ski town
@@ -71,11 +72,11 @@ Rooms in Gérardmer itself are scarce during festival week. Visitors usually spr
 
 ## Getting there and between screenings
 
-Gérardmer has no train station. The nearest rail stops are Remiremont and Saint-Dié-des-Vosges, with buses running up to the town. Épinal is about an hour away by road. Strasbourg and Nancy are the nearest large cities. Most festivalgoers from abroad come by car, and winter tyres or chains matter on the passes.
+Gérardmer has no train station. The nearest rail stops are Remiremont and Saint-Dié-des-Vosges, with buses running up to the town. Épinal is about an hour away by road. Épinal and Colmar are both closer to Gérardmer than Strasbourg or Nancy. Most festivalgoers from abroad come by car, and winter tyres or chains matter on the passes.
 
 Gaps in the programme are easy to fill:
 
-- **Lakeside path**: a loop of roughly 6.5 km around Lac de Gérardmer, flat and walkable in snow.
+- **Lakeside path**: the 5.5 km loop around Lac de Gérardmer includes a narrow, rocky stretch.
 - **La Mauselaine**: the ski area just above town.
 - **Lac de Longemer**: the quieter lake a few kilometres east.
 - **Saut des Cuves**: a waterfall on the road towards Col de la Schlucht, often iced over in January.

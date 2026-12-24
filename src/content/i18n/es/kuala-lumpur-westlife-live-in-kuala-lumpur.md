@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-westlife-live-in-kuala-lumpur
-srcHash: '84c1bc335b66'
+srcHash: '1d96ace9dd39'
 title: 'Westlife Live in Kuala Lumpur: fechas, entradas y recinto (Kuala Lumpur)'
 description: 'Las fechas de Westlife Live in Kuala Lumpur, dentro de la gira Westlife 25: The Anniversary World Tour, son el 13 y el 14 de enero de 2027 en el Unifi Arena de Bukit Jalil. Las entradas se venden a través de la plataforma oficial autorizada por el promotor.'
 quickAnswer: 'Las fechas de Westlife Live in Kuala Lumpur, dentro de la gira Westlife 25: The Anniversary World Tour, son el 13 y el 14 de enero de 2027 en el Unifi Arena de Bukit Jalil. Las entradas se venden a través de la plataforma oficial autorizada por el promotor. El concierto del 13 de enero se añadió debido a la gran demanda. A pocos minutos a pie del recinto se encuentra la estación de Bukit Jalil, en la línea Sri Petaling del LRT, que es el medio que utiliza la mayoría del público para ir y volver.'
@@ -49,7 +49,7 @@ El aire acondicionado funciona con tanta intensidad que conviene llevar una pren
 
 El tren es la opción más cómoda. La estación de Bukit Jalil del LRT, en la línea Sri Petaling, está junto al complejo deportivo, y desde ella se llega al recinto por una pasarela cubierta tras un breve paseo.
 
-Desde el centro, la línea Sri Petaling pasa por estaciones como Hang Tuah, con enlace al monorraíl, y Chan Sow Lin, donde conecta con la línea Kajang del MRT. La mayoría de los viajeros paga en los tornos con la tarjeta Touch 'n Go o con una tarjeta bancaria sin contacto.
+Desde el centro, la línea Sri Petaling pasa por estaciones como Hang Tuah, con enlace al monorraíl, y Chan Sow Lin, donde conecta con la línea Putrajaya del MRT. La mayoría de los viajeros paga en los tornos con la tarjeta Touch 'n Go o con una tarjeta bancaria sin contacto.
 
 Para la ida, Grab, la aplicación de vehículos con conductor más extendida en la región, funciona sin problemas. A la vuelta, en cambio, el servicio se resiente, porque todo un pabellón lleno pide coche a la vez en los mismos pocos puntos de recogida. Quien va en coche encuentra aparcamiento en los alrededores del complejo, aunque salir de los aparcamientos tras un evento con las entradas agotadas lleva su tiempo.
 

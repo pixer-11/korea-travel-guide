@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-evnne-concert
-srcHash: 'a93299b0a9aa'
+srcHash: '16ed77d5d0a1'
 title: EVNNE多伦多演唱会：日期、门票与场馆
 description: EVNNE「ONE TAKE」粉丝演唱会巡演多伦多站的演出时间为2027年1月15日（星期五）晚上6:30，地点为位于735 Queen Street East的The Opera House。
 quickAnswer: EVNNE「ONE TAKE」粉丝演唱会巡演多伦多站的演出时间为2027年1月15日（星期五）晚上6:30，地点为位于735 Queen Street East的The Opera House。演出日期和购票链接由Live Nation在livenation.com上公布。乘501路Queen有轨电车在附近下车，步行不远即可到达场馆门口。
@@ -32,7 +32,7 @@ EVNNE是Jellyfish Entertainment旗下的男子组合，成员来自Mnet选秀节
 
 ## 如何前往735 Queen Street East
 
-场馆位于Leslieville和Riverside两个街区之间，就在唐河（Don River）东边。大多数观众乘坐TTC公共交通前往：
+场馆位于Riverside街区，就在唐河（Don River）东边。大多数观众乘坐TTC公共交通前往：
 
 - **501路Queen有轨电车**：沿Queen Street行驶，下车后步行不远即到入口。
 - **地铁Line 2（Bloor–Danforth线）至Broadview站**：换乘504路King有轨电车，沿Broadview向南行驶至Queen Street，下车后向东步行片刻即到。

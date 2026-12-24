@@ -31,7 +31,7 @@ tags:
 quickAnswer: The Skryptonite (Scriptonite) Almaty Concert date is February 21, 2027, and the venue is Almaty Arena in the city's Alatau district. It is part of the rapper's comeback shows in Kazakhstan after a long hiatus. Tickets and event details are published on kino.kz.
 faq:
   - q: When and where is the Skryptonite concert in Almaty?
-    a: The date is February 21, 2027, a Sunday. The venue is Almaty Arena, near Momyshuly Street and Raiymbek Avenue in the city's Alatau district.
+    a: The date is February 21, 2027, a Sunday. The venue is Almaty Arena at 7 Nurkent microdistrict in Alatau district.
   - q: Where are tickets sold?
     a: Tickets and the event details are published on kino.kz, the Kazakh ticketing site for cinema and events. Seating categories and current prices are listed on that page.
   - q: How do people get to Almaty Arena?
@@ -42,6 +42,7 @@ faq:
     a: Popular winter options are skating at Medeu, skiing at Shymbulak, the cable car up Kok-Tobe, the Green Bazaar, and Ascension Cathedral in Panfilov Park.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 A rapper from Pavlodar, a steppe city on the Irtysh, became one of the most recognisable voices in Russian-language hip-hop. Now there is a February night in Almaty with his name on an arena. For fans across Kazakhstan, that is the whole story in one sentence.
@@ -72,11 +73,11 @@ From the upper rows, the bowl's shape works in a rap show's favour. Bass carries
 
 ## Getting out to Alatau district
 
-The arena is a long way from the green, leafy centre around Panfilov Park and Abay Avenue. It sits near the junction of Momyshuly Street and Raiymbek Avenue in Alatau district. The metro line doesn't run out this far.
+The arena is a long way from the green, leafy centre around Panfilov Park and Abay Avenue. Its address is 7 Nurkent microdistrict in Alatau district. The metro line doesn't run out this far.
 
 Most concertgoers come by taxi, and in Almaty that usually means a ride-hailing app. Yandex Go is the one most locals have on their phones. Fares rise sharply when thousands of people leave a building at once.
 
-Some fans walk a few blocks away from the main entrance before they request a car. Others wait out the first surge with friends inside the lobby. City buses run along Raiymbek Avenue, but very few people use them after an arena show.
+Some fans walk a few blocks away from the main entrance before they request a car. Others wait out the first surge with friends inside the lobby. For the city bus, use the Alatau Theatre stop (Театр Алатау).
 
 ## The February factor
 

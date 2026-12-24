@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: paris-hyper-weekend-festival
-srcHash: 'e77c8c18b397'
+srcHash: '860228be7ad3'
 title: 'Hyper Weekend Festival en París: fechas, entradas y sede'
 description: El Hyper Weekend Festival es el fin de semana de música contemporánea de Radio France en París. Las fechas de su sexta edición son del 22 al 24 de enero de 2027, en la Maison de la Radio et de la Musique del distrito XVI.
-quickAnswer: El Hyper Weekend Festival es el fin de semana que Radio France dedica en París a la música contemporánea. Las fechas de su sexta edición son del 22 al 24 de enero de 2027, y la sede es la Maison de la Radio et de la Musique, en el distrito XVI. Los conciertos se reparten entre las salas y los estudios del edificio, y en la web de Radio France figuran el programa y los enlaces para comprar entradas. Las estaciones más cercanas son Avenue du Président Kennedy, de la línea C del RER, y Passy, de la línea 6 del metro.
+quickAnswer: El Hyper Weekend Festival es el fin de semana que Radio France dedica en París a la música contemporánea. Las fechas de su sexta edición son del 22 al 24 de enero de 2027, y la sede es la Maison de la Radio et de la Musique, en el distrito XVI. Los conciertos se reparten entre las salas y los estudios del edificio, y en la web de Radio France figuran el programa y los enlaces para comprar entradas. La estación más cercana es Avenue du Président Kennedy, de la línea C del RER, y Ranelagh, de la línea 9 del metro, también queda cerca.
 faq:
   - q: ¿Cuándo y dónde es el Hyper Weekend Festival en 2027?
     a: 'Las fechas de la sexta edición son del 22 al 24 de enero de 2027. Los tres días tienen la misma sede: la Maison de la Radio et de la Musique de Radio France, en el 116 de la avenue du Président Kennedy, distrito XVI de París.'
   - q: ¿Cómo se llega a la Maison de la Radio et de la Musique?
-    a: La parada más cercana es Avenue du Président Kennedy, de la línea C del RER. La estación de Passy, en la línea 6 del metro, está a un corto paseo cuesta abajo, y la de Ranelagh, en la línea 9, también queda próxima. Desde la orilla izquierda, la estación de Bir-Hakeim, de la línea 6, está al otro lado del puente de Bir-Hakeim.
+    a: La parada más cercana es Avenue du Président Kennedy, de la línea C del RER. Ranelagh, en la línea 9, queda cerca y desde Passy, en la línea 6, hay que caminar algo más. Desde la orilla izquierda, la estación de Bir-Hakeim, de la línea 6, está al otro lado del puente de Bir-Hakeim.
   - q: ¿Dónde se consultan el programa y las entradas?
     a: El festival lo organiza Radio France, y en su web figuran el programa y los enlaces de venta de entradas de cada concierto. La taquilla situada en el interior de la Maison de la Radio et de la Musique vende las entradas de los conciertos de Radio France. Los precios aparecen en la página de venta de cada concierto.
   - q: ¿Qué parte del fin de semana conviene reservarse para el festival?
@@ -43,11 +43,11 @@ Los precios de cada concierto aparecen en las páginas de venta. Radio France su
 Como el edificio se alza junto al río, el Sena es la referencia más sencilla para orientarse. Estas son las principales opciones:
 
 - **RER C, Avenue du Président Kennedy**: la parada más próxima, a un breve paseo por la ribera.
-- **Línea 6 del metro, Passy**: en lo alto de la colina que hay detrás del edificio; basta con bajar a pie unos minutos.
+- **Línea 6 del metro, Passy**: reserve más tiempo para caminar que desde Avenue du Président Kennedy, en la línea C del RER.
 - **Línea 9 del metro, Ranelagh**: el trayecto a pie atraviesa un tranquilo barrio residencial del distrito XVI.
 - **Línea 6 del metro, Bir-Hakeim**: en la otra orilla; hay que cruzar a pie el puente de Bir-Hakeim. Casi todo el mundo llega hasta aquí en el tramo elevado de la línea para disfrutar de las vistas.
 
-Desde la orilla izquierda, el puente de Grenelle desemboca también casi enfrente del edificio. A finales de enero, París suele estar fría y a menudo húmeda. El paseo desde Passy es corto, aunque queda expuesto al viento que sopla desde el río.
+Desde la orilla izquierda, el puente de Grenelle desemboca también casi enfrente del edificio. A finales de enero, París suele estar fría y a menudo húmeda. Al caminar desde Passy, sentirá el viento que sopla desde el río.
 
 ## Cómo moverse por la casa redonda
 

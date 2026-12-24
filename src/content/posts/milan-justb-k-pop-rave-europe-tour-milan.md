@@ -1,6 +1,6 @@
 ---
 title: 'JUSTB K-POP RAVE Europe Tour Milan: Dates, Tickets & Venue (Milan)'
-description: JUSTB K-POP RAVE Europe Tour Milan has one date, March 7, 2027, at Magazzini Generali, a concert venue on Via Pietrasanta in Milan's Porta Romana area.
+description: JUSTB K-POP RAVE Europe Tour Milan has one date, March 7, 2027, at Magazzini Generali, a concert venue on Via Pietrasanta in Milan's Ripamonti area.
 country: Italy
 region: Milan
 category: event
@@ -28,20 +28,21 @@ gallery: []
 tags:
   - milan
   - event
-quickAnswer: JUSTB K-POP RAVE Europe Tour Milan has one date, March 7, 2027, at Magazzini Generali, a concert venue on Via Pietrasanta in Milan's Porta Romana area. The organiser publishes tickets and the full tour schedule at modone2025.com. The nearest metro stop is Lodi T.I.B.B. on the yellow M3 line, a short walk from the venue.
+quickAnswer: JUSTB K-POP RAVE Europe Tour Milan has one date, March 7, 2027, at Magazzini Generali, a concert venue on Via Pietrasanta in Milan's Ripamonti area. The organiser publishes tickets and the full tour schedule at modone2025.com. Take the yellow M3 line to Lodi T.I.B.B. and allow time to walk to the venue.
 faq:
   - q: When and where is the JUSTB K-POP RAVE show in Milan?
-    a: The Milan date is Sunday, March 7, 2027, and the venue is Magazzini Generali, Via Pietrasanta 16, in the Porta Romana area south of the city centre.
+    a: The Milan date is Sunday, March 7, 2027, and the venue is Magazzini Generali, Via Pietrasanta 16, in the Ripamonti area south of the city centre.
   - q: Where are tickets for the Milan date sold?
     a: The organiser publishes tickets and the full European schedule at modone2025.com, on its JUSTB tour page (modone2025.com/tour?category=JUSTB). Prices and ticket categories are posted there.
   - q: How do I get to Magazzini Generali by public transport?
-    a: Take the yellow M3 metro to Lodi T.I.B.B. and walk about ten minutes west to Via Pietrasanta. Porta Romana, also on M3, is a slightly longer walk. The M3 runs directly from Milano Centrale, and the gates accept contactless card payments.
+    a: Take the yellow M3 to Lodi T.I.B.B. or Porta Romana and allow time to walk to Via Pietrasanta 16. The M3 runs directly from Milano Centrale, and the gates accept contactless card payments.
   - q: Is the show seated or standing?
     a: Magazzini Generali is a converted warehouse with a single standing floor in front of the stage, so the show is general admission. Fans wanting the front usually queue for hours before doors open.
   - q: What is near the venue for food or sightseeing?
-    a: Corso Lodi and Piazzale Lodi have pizzerias, trattorie and aperitivo bars within walking distance. Fondazione Prada's art complex is beside Lodi T.I.B.B. station, and the Duomo is a few M3 stops north.
+    a: Corso Lodi and Piazzale Lodi have pizzerias, trattorie and aperitivo bars within walking distance. Fondazione Prada's art complex is at Largo Isarco 2, and the Duomo is a few M3 stops from Lodi T.I.B.B.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## One night, one warehouse
@@ -69,15 +70,15 @@ The name means "general warehouses", and the building is just that. It is a form
 
 Inside, it is one standing room. There is a stage at one end, a flat floor and a bar, and it has none of an arena's tiers or numbered seats. That suits a show billed as a "rave". The whole crowd sits within a few metres of the stage, and the front rows fill with people who came in when the doors opened.
 
-The address is Via Pietrasanta 16. It's a quiet residential and light-industrial street between Via Ripamonti and Corso Lodi.
+The address is Via Pietrasanta 16, on a quiet residential and light-industrial street off Via Ripamonti.
 
 ## Getting to Via Pietrasanta
 
-The metro is the simplest way in. Take the yellow M3 line to **Lodi T.I.B.B.**, then walk west for about ten minutes through flat streets to Via Pietrasanta. **Porta Romana**, one stop north on the same line, works too and puts you near the bars and restaurants of Corso Lodi.
+The metro is the simplest way in. Take the yellow M3 line to **Lodi T.I.B.B.**, then allow plenty of time to walk to Via Pietrasanta 16. **Porta Romana**, one stop north on the same line, works too and puts you near the bars and restaurants of Corso Lodi.
 
 Trams on Via Ripamonti stop a block or two from the venue. That route is handy if you're staying south of the centre. Coming from Milano Centrale, the M3 runs directly to Lodi T.I.B.B. with no change. Most visitors staying near the Duomo also take the M3 south.
 
-Milan's metro gates accept a contactless bank card or phone tap, so you don't need a paper ticket. You tap in, and on some lines you tap out too. It saves a queue at the machines when everyone leaves at once.
+Milan's metro gates accept a contactless bank card or phone tap, so you don't need a paper ticket. Tap in and out with the same card or device. It saves a queue at the machines when everyone leaves at once.
 
 ## The Sunday-night timing
 
@@ -104,6 +105,6 @@ Security staff generally speak Italian first. "Dov'è il guardaroba?" (where's t
 
 You don't need to cross the city to eat. Corso Lodi and the streets around Piazzale Lodi have pizzerias, trattorie and bars that stay busy on weekends. Closer to Porta Romana, Corso di Porta Romana leads north towards the centre. The old Roman road becomes a street of cafés and bakeries.
 
-Fondazione Prada sits near Lodi T.I.B.B. station, in a former distillery complex with a gold-leafed tower building. If you arrive in Milan earlier on show day, it's an easy art stop right beside the venue. Its opening hours change, so the foundation's own site has the current schedule.
+Fondazione Prada occupies a former distillery at Largo Isarco 2, where you can see its gold-leafed building before the show if you arrive early. Its opening hours change, so the foundation's own site has the current schedule.
 
-A twenty-minute walk or a few M3 stops north brings you to the Duomo and the Galleria Vittorio Emanuele II. That fills a morning if you're staying an extra night before heading on to the next city on the tour.
+From Lodi T.I.B.B., take the M3 to Duomo for the cathedral and the Galleria Vittorio Emanuele II. That fills a morning if you're staying an extra night before heading on to the next city on the tour.

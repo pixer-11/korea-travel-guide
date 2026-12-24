@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: seoul-seoulcon
-srcHash: 'aa3e963a55ff'
+srcHash: '2cd7376a9344'
 title: 'SEOULCon: fechas, entradas y sede (Seúl)'
-description: Las fechas de SEOULCon van del 29 de diciembre de 2026 al 1 de enero de 2027. Su sede es el Dongdaemun Design Plaza (DDP), en el distrito seulense de Dongdaemun, y la noche de la cuenta atrás de Nochevieja es su gran momento.
-quickAnswer: Las fechas de SEOULCon van del 29 de diciembre de 2026 al 1 de enero de 2027. Su sede es el Dongdaemun Design Plaza (DDP), en el distrito seulense de Dongdaemun, y su gran momento es la noche de la cuenta atrás de Nochevieja. El recinto se alza justo encima de la estación Parque de Historia y Cultura de Dongdaemun (Dongdaemun History & Culture Park), por donde pasan las líneas 2, 4 y 5. De las entradas, el programa y los horarios se ocupa el organizador a través de los canales oficiales de SEOULCon.
+description: Las fechas de SEOULCon van del 29 de diciembre de 2026 al 1 de enero de 2027. Su sede es el Dongdaemun Design Plaza (DDP), en el distrito seulense de Jung-gu, y la noche de la cuenta atrás de Nochevieja es su gran momento.
+quickAnswer: Las fechas de SEOULCon van del 29 de diciembre de 2026 al 1 de enero de 2027. Su sede es el Dongdaemun Design Plaza (DDP), en el distrito seulense de Jung-gu, y su gran momento es la noche de la cuenta atrás de Nochevieja. El recinto se alza justo encima de la estación Parque de Historia y Cultura de Dongdaemun (Dongdaemun History & Culture Park), por donde pasan las líneas 2, 4 y 5. De las entradas, el programa y los horarios se ocupa el organizador a través de los canales oficiales de SEOULCon.
 faq:
   - q: ¿Cuándo y dónde es SEOULCon?
     a: Las fechas de SEOULCon van del 29 de diciembre de 2026 al 1 de enero de 2027, con sede en el Dongdaemun Design Plaza (DDP), en Jung-gu (Seúl). El plato fuerte es la noche de la cuenta atrás, el 31 de diciembre.
@@ -69,7 +69,7 @@ En Corea, el público hace filas ordenadas ante los tornos y las escaleras mecá
 
 El DDP está en uno de los pocos distritos de Seúl pensados para no dormir nunca. Los centros comerciales de moda que lo rodean, como Doota o los edificios mayoristas del otro lado de Cheonggyecheon-ro, son famosos por su horario hasta muy tarde. En las plantas mayoristas, el comercio con compradores minoristas dura toda la noche. Durante las fiestas de Año Nuevo los horarios pueden variar respecto a lo habitual, así que conviene no dar por hecho que una tienda concreta esté abierta.
 
-Del lado de la estación de Dongdaemun, en los callejones que salen de Heunginjimun, se agrupan restaurantes y tiendas de Asia Central y Rusia, con rótulos tan a menudo en cirílico como en hangul. Es un buen sitio para tomar una comida caliente que no sea pollo frito.
+En los callejones de Gwanghui-dong, cerca de la salida 5 de la estación Parque de Historia y Cultura de Dongdaemun, se agrupan restaurantes y tiendas de Asia Central y Rusia, con rótulos tan a menudo en cirílico como en hangul. Es un buen sitio para tomar una comida caliente que no sea pollo frito.
 
 ## Alrededor del DDP entre sesiones
 

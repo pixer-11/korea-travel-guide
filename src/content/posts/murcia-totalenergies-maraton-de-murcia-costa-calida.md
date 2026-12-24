@@ -39,6 +39,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://inscripciones.chiplevante.com/es/evento/totalenergies-maraton-murcia-costa-calida-2027/
+updatedDate: '2026-12-24'
 ---
 
 ## A start line on the riverbank
@@ -65,7 +66,7 @@ The start is in the old centre, so most runners walk to it. Hotels around the Ca
 Coming from further away, your options are:
 
 - **By train:** Murcia del Carmen station sits in the El Carmen district south of the river. From there you walk north through El Carmen and cross the Puente Viejo, and the start is on the far bank.
-- **By air:** Región de Murcia International Airport at Corvera is the closest. Alicante–Elche airport is the other common choice, and buses and trains link it to Murcia.
+- **By air:** Región de Murcia International Airport at Corvera is the closest. Alicante–Elche airport is the other common choice, with a direct bus to Murcia.
 - **By car:** central streets close for the race, so drivers usually park in a garage outside the course area and finish the trip on foot.
 
 ## Watching without a bib

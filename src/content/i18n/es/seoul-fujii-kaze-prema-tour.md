@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-fujii-kaze-prema-tour
-srcHash: '99242bdf1c91'
+srcHash: '322c1899074e'
 title: 'Gira Prema de Fujii Kaze en Seúl: fecha, entradas y recinto'
 description: La gira Prema de Fujii Kaze llega el 9 de enero de 2027 al Gocheok Sky Dome, en el distrito seulense de Guro-gu. Los enlaces de venta de entradas y el calendario completo de la gira figuran en la web oficial de Fujii Kaze.
 quickAnswer: La gira Prema de Fujii Kaze tiene parada en el Gocheok Sky Dome, en el distrito seulense de Guro-gu, el 9 de enero de 2027. Los enlaces de venta de entradas y el calendario de la gira figuran en la web oficial de Fujii Kaze. El estadio queda a pocos minutos a pie de la estación de Guil (Guil Station), en la línea 1 del metro de Seúl. Como el concierto es bajo techo, el frío de enero solo se nota en las colas del exterior.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se publican las entradas para el concierto de Seúl?
     a: En la web oficial de Fujii Kaze se encuentran los enlaces de venta y el calendario de la gira Prema. En Corea es habitual que la entrada vaya vinculada a la identidad del comprador, por lo que los aficionados extranjeros suelen llevar el pasaporte al recinto.
   - q: ¿Cuál es la estación de metro más cercana al Gocheok Sky Dome?
-    a: La más próxima es la estación de Guil (Guil Station), de la línea 1 del metro de Seúl. Desde allí se llega en unos diez minutos a pie cruzando la pasarela sobre el arroyo Anyangcheon. La estación de Gaebong, de la misma línea, también permite llegar caminando.
+    a: La más próxima es la estación de Guil (Guil Station), de la línea 1 del metro de Seúl. Desde la salida 2, siga recto unos tres minutos a pie hasta el estadio. La estación de Gaebong, de la misma línea, también permite llegar caminando.
   - q: ¿Puede afectar al concierto el tiempo de enero?
     a: 'Al espectáculo en sí, no: el Gocheok Sky Dome tiene cubierta fija, así que el concierto sigue adelante haga el tiempo que haga. Aun así, en enero las temperaturas en Seúl bajan a menudo de cero grados, y quienes esperan al aire libre en las colas de entrada o de artículos oficiales van bien abrigados.'
   - q: ¿Qué significa Prema?
@@ -45,9 +45,9 @@ En cuanto a las localidades:
 
 ## Cómo llegar a Guro-gu
 
-La línea 1 del metro es la vía de acceso principal. La mayoría del público baja en la **estación de Guil (Guil Station)**, sale por el lado del arroyo y cruza a pie la pasarela sobre el Anyangcheon. El paseo dura unos diez minutos y, en noche de concierto, se convierte en un largo río de gente.
+La línea 1 del metro es la vía de acceso principal. En la **estación de Guil (Guil Station)**, tome la salida 2 y siga recto unos tres minutos a pie hasta el estadio.
 
-Otra opción para llegar caminando, desde el sur, es la **estación de Gaebong**, también en la línea 1. Ir en coche no es buena idea: el aparcamiento alrededor del estadio es escaso y, tras los grandes eventos, las calles próximas al arroyo se atascan.
+Desde la salida 2 de la **estación de Gaebong**, también en la línea 1, se tarda unos 15 minutos a pie. Ir en coche no es buena idea: el aparcamiento alrededor del estadio es escaso y, tras los grandes eventos, las calles próximas al arroyo se atascan.
 
 Desde Hongdae, Myeong-dong o Yeouido, los visitantes suelen llegar a la línea 1 con un solo transbordo. Con la tarjeta T-money se paga cualquier trayecto, autobuses incluidos.
 
@@ -65,8 +65,8 @@ Algunas costumbres que conviene conocer:
 
 ## Después del bis
 
-La salida es el momento más lento de la noche. Miles de personas cruzan a la vez la pasarela de vuelta hacia Guil, y el personal de la estación suele regular el acceso a los andenes.
+La salida es el momento más lento de la noche. Miles de personas vuelven a la vez a la salida 2 de Guil y el personal suele regular el acceso a los andenes.
 
 Muchos asistentes prefieren esperar 20 minutos en alguna cafetería o tienda de conveniencia cercana y luego dirigirse a un andén más tranquilo. Otros siguen caminando hasta Gaebong o toman un taxi a unas calles del estadio.
 
-Quienes vienen de fuera de Seúl suelen alojarse a lo largo de la línea 1 o cerca de Yeouido. Así, la vuelta se reduce a un trayecto corto y no a una carrera para alcanzar el último tren.
+Quienes vienen de fuera de Seúl suelen alojarse a lo largo de la línea 1 o cerca de Yeouido. Para ir a la estación de Yeouido, cambie de la línea 1 a la 5 en Singil.

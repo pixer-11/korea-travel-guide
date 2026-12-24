@@ -40,6 +40,7 @@ faq:
     a: Wukesong Station is very crowded for a while after a big arena show. Many fans eat in the complex first, or walk a few blocks away from the plaza and call a ride-hailing car from there.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Saturday, January 9, at seven
 
@@ -68,7 +69,7 @@ The metro is the easiest way in. Wukesong Station on Line 1 sits right beside th
 - **From the airports:** both Capital and Daxing are a long ride away, and most visitors go to their hotel first.
 - **By taxi or DiDi:** type 五棵松 (Wǔkēsōng) as well as the venue name. It is the area name every driver recognises.
 
-Fans from other cities usually stay along Line 1. Gongzhufen and Military Museum stations are only a few stops east, and the hotels around them are close enough to walk back from or take a short metro ride.
+Fans from other cities usually stay along Line 1. If you're staying near Gongzhufen or Military Museum station, take Line 1 a few stops east from Wukesong after the show.
 
 ## Damai, ID cards and the door
 

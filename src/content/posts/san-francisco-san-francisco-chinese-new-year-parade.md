@@ -50,6 +50,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## A parade that happens after dark
@@ -75,7 +76,7 @@ People who leave before the dragon miss the main event. The crowd is at its thic
 The route traditionally starts near Market Street and heads up through the Union Square area, then turns onto Kearny Street toward Chinatown. Street closures make driving downtown slow on parade night, so most attendees take transit.
 
 - **BART and Muni Metro:** Montgomery Street and Powell Street stations both put you a few blocks from the Union Square stretch.
-- **Muni T line:** Union Square/Market Street and Chinatown–Rose Pak stations serve the Stockton Street corridor, one block from Kearny.
+- **Muni T line:** Union Square/Market Street and Chinatown–Rose Pak stations serve the Stockton Street corridor, two blocks from Kearny.
 - **Cable cars:** the Powell lines pass close to Union Square but fill up quickly on parade night.
 
 The organiser publishes the official route map, along with grandstand ticket links, on its parade website.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-katseye-the-wildworld-tour
-srcHash: 'a33b7e7cfb76'
+srcHash: 'e85ca52ded96'
 title: KATSEYE「The Wildworld Tour」奥克兰站：日期、门票与场馆
 description: KATSEYE「The Wildworld Tour」奥克兰站共两场，日期为2027年3月5日和6日。两场均在Mahuhu Crescent上的Spark Arena举行，从布里托玛特（Britomart）往东步行不远即到。
 quickAnswer: KATSEYE「The Wildworld Tour」奥克兰站共两场，日期为2027年3月5日和6日。两场均在Mahuhu Crescent上的Spark Arena举行，从布里托玛特（Britomart）往东步行不远即到。主办方为Live Nation New Zealand，门票和演出日程统一在ticketmaster.co.nz发售和公布。
@@ -11,7 +11,7 @@ faq:
   - q: 门票在哪里卖？
     a: 官方售票平台是ticketmaster.co.nz，主办方为Live Nation New Zealand。每晚的票价、座位分区和演出时间都在Ticketmaster上公布。
   - q: 怎么去Spark Arena？
-    a: 大多数人选择公共交通。布里托玛特（Britomart）是奥克兰火车、公交和渡轮的主要枢纽，沿Quay Street和Beach Road往西步行约10分钟即到。演出当晚，Quay Park一带的停车位很快就会停满。
+    a: 大多数人选择公共交通。从布里托玛特（Britomart）的怀特马塔站（Waitematā Station）出发，沿Britomart Place和Beach Road步行至Mahuhu Crescent。演出当晚，Quay Park一带的停车位很快就会停满。
   - q: 内场是站票还是坐票？
     a: Spark Arena举办流行音乐演出时，内场通常为不对号站席，四周环绕阶梯式看台座位。每晚的场地布局以Ticketmaster演出页面上的示意为准。
   - q: 演出前后附近哪里能吃饭？
@@ -36,7 +36,7 @@ Spark Arena是奥克兰最主要的室内场馆，位于市中心东缘的Quay P
 
 大多数观众乘公共交通前往：
 
-- **火车或公交：** 城市铁路和公交的主要枢纽布里托玛特（Britomart）位于场馆以西，沿Quay Street和Beach Road步行约10分钟。
+- **火车或公交：** 从布里托玛特（Britomart）的怀特马塔站（Waitematā Station）出发，沿Britomart Place和Beach Road步行至Mahuhu Crescent。
 - **渡轮：** 市中心渡轮码头（Downtown Ferry Terminal）就在布里托玛特旁边，从德文波特（Devonport）或怀希基岛（Waiheke）过来的观众步行路线相同。
 - **从市中心步行：** 皇后街（Queen Street）一带的酒店步行过去需15–20分钟。
 - **自驾：** 演出当晚Quay Park周边的停车位很快就会停满，散场时道路也会严重拥堵。

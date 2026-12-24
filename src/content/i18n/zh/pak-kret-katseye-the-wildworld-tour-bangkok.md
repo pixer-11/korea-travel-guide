@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: pak-kret-katseye-the-wildworld-tour-bangkok
-srcHash: '4caad93a4ccb'
+srcHash: 'a9cb0fa7aa97'
 title: KATSEYE The Wildworld Tour曼谷站：日期、门票与场馆（北革）
 description: KATSEYE The Wildworld Tour曼谷站的日期为2027年2月12日，场馆是Impact Arena。场馆位于曼谷以北暖武里府北革县（Pak Kret）的蒙通他尼（Muang Thong Thani）。
 quickAnswer: KATSEYE The Wildworld Tour曼谷站的日期为2027年2月12日，场馆是Impact Arena。场馆位于曼谷以北暖武里府北革县（Pak Kret）的蒙通他尼（Muang Thong Thani）。门票由巡演授权的泰国票务方发售，通过其他渠道购买转售票仍有常见风险。大多数歌迷乘坐MRT粉线或用网约车软件前往，散场后离开会很慢。
@@ -9,7 +9,7 @@ faq:
   - q: KATSEYE The Wildworld Tour曼谷站的时间和地点是什么？
     a: 演出日期为2027年2月12日，场馆是Impact Arena，位于曼谷以北暖武里府北革县的蒙通他尼。
   - q: 乘公共交通怎么去Impact Arena？
-    a: MRT粉线设有蒙通他尼站（Muang Thong Thani），直通Impact园区。粉线在Wat Phra Sri Mahathat站与BTS素坤逸线换乘，在Lak Si站与SRT红线换乘，在Nonthaburi Civic Center站与MRT紫线换乘。也有不少游客改用Grab或Bolt打车。
+    a: 乘MRT粉线到蒙通他尼站（Muang Thong Thani，PK10），换乘支线到IMPACT蒙通他尼站（MT01）下车。粉线在Wat Phra Sri Mahathat站与BTS素坤逸线换乘，在Lak Si站与SRT红线换乘，在Nonthaburi Civic Center站与MRT紫线换乘。也有不少游客改用Grab或Bolt打车。
   - q: 门票在哪里购买？
     a: 门票由巡演授权的泰国票务合作方发售，座位图、分区和演出时间等信息也都在该平台上公布。通过其他渠道购买转售票仍有常见风险，而且门票往往实名登记在购票人名下。
   - q: 演唱会结束后离开Impact Arena难吗？
@@ -34,7 +34,7 @@ KATSEYE是由HYBE与格芬唱片（Geffen Records）联合打造的全球女团�
 
 ## 粉线与北上之路
 
-蒙通他尼不在早期BTS和MRT线网的覆盖范围内，怎么去会直接影响当晚的安排。轨道交通的主要选择是MRT粉线，这是一条沿Chaeng Watthana路架设的高架单轨，其中的蒙通他尼站直通Impact园区。
+蒙通他尼不在早期BTS和MRT线网的覆盖范围内，怎么去会直接影响当晚的安排。轨道交通的主要选择是沿Chaeng Watthana路架设的高架单轨MRT粉线，在蒙通他尼站（PK10）换乘支线，到IMPACT蒙通他尼站（MT01）下车即可。
 
 粉线与其他线路的换乘站如下：
 

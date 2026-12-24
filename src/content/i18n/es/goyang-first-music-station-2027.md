@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: goyang-first-music-station-2027
-srcHash: '47b31408e7ef'
+srcHash: 'b63a6a08e976'
 title: 'First Music Station 2027: fechas, entradas y recinto (Goyang)'
 description: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027, y el recinto es el KINTEX, situado en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl.
-quickAnswer: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027. El recinto es el KINTEX, en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl. Según diversos medios, AxMxP figura entre los artistas de esas fechas. En su web oficial, la organización publica los enlaces de venta de entradas y el cartel completo. La mayoría de los fans llega en la línea 3 del metro de Seúl hasta la estación de Daehwa.
+quickAnswer: Las fechas de First Music Station 2027 son el 30 y el 31 de enero de 2027. El recinto es el KINTEX, en el distrito de Ilsan (Goyang), en el extremo noroeste de Seúl. Según diversos medios, AxMxP figura entre los artistas de esas fechas. En su web oficial, la organización publica los enlaces de venta de entradas y el cartel completo. La estación más cercana al recinto es KINTEX, de la línea GTX-A.
 faq:
   - q: ¿Cuándo y dónde es First Music Station 2027?
     a: Las fechas son el 30 y el 31 de enero de 2027. El recinto es el KINTEX (Korea International Exhibition Center), en el distrito de Ilsan, en Goyang, justo al noroeste de Seúl.
   - q: ¿Cuál es la estación de metro más cercana al KINTEX?
-    a: La estación de Daehwa, final de trayecto occidental de la línea 3 del metro de Seúl. Desde allí hasta los pabellones hay unos 15–20 minutos a pie o un breve trayecto en taxi. Desde el centro de Seúl, el viaje en la línea 3 dura aproximadamente una hora.
+    a: La estación más cercana a los pabellones es KINTEX, de la línea GTX-A, aunque también puede caminar desde Daehwa, en la línea 3 del metro de Seúl. Desde el centro de Seúl, el viaje en la línea 3 dura aproximadamente una hora.
   - q: ¿Qué artistas hay en el cartel?
     a: Según diversos medios, AxMxP forma parte del cartel de estas fechas. En su web oficial, la organización publica la programación completa y el reparto de artistas por días.
   - q: ¿Hace falta documentación para entrar?
@@ -34,15 +34,15 @@ Esa escala condiciona cualquier concierto que se celebre aquí. Cabe esperar una
 
 Durante una larga jornada de festival, los alrededores resultan muy prácticos:
 
-- **Hyundai Motor Studio Goyang**: está junto al Centro de Exposiciones 1 y dispone de cafeterías y espacios interiores.
+- **Hyundai Motorstudio Goyang**: está cerca de la salida 1 de la estación de KINTEX y dispone de cafeterías y espacios interiores.
 - **One Mount**: este complejo comercial y de ocio queda a pocos minutos.
 - **Parque del Lago de Ilsan (Ilsan Lake Park)**: al este del recinto se extiende este gran lago artificial, rodeado de senderos para pasear.
 
 ## Cómo llegar al KINTEX desde Seúl y los aeropuertos
 
-La línea 3 es la gran aliada. La parada más cercana es la **estación de Daehwa**, final de trayecto occidental de la línea 3 del metro de Seúl. Desde allí hasta los pabellones hay unos 15–20 minutos a pie o un breve trayecto en taxi.
+La parada más cercana es la **estación de KINTEX**, en la línea GTX-A, aunque también puede tomar la línea 3 del metro de Seúl hasta Daehwa. Desde allí hasta los pabellones hay unos 15–20 minutos a pie o un breve trayecto en taxi.
 
-Desde las estaciones céntricas de Seúl situadas en esa misma línea, como Gyeongbokgung o Jongno 3-ga, el viaje dura cerca de una hora y no requiere transbordos. El aeropuerto más próximo es el de Gimpo. Desde el Aeropuerto Internacional de Incheon, varias líneas de autobús limusina llegan hasta Ilsan.
+Desde Gyeongbokgung o Jongno 3-ga, en el centro de Seúl, la línea 3 le lleva a Daehwa en cerca de una hora sin transbordos. El aeropuerto más próximo es el de Gimpo. Desde el Aeropuerto Internacional de Incheon, varias líneas de autobús limusina llegan hasta Ilsan.
 
 Al terminar un concierto, la parada de taxis situada frente al KINTEX se llena enseguida. En lugar de esperar, muchos asistentes suelen volver a pie hasta Daehwa, formando un flujo constante de gente.
 

@@ -65,18 +65,19 @@ tags:
   - "park"
 quickAnswer: "Cornwall Park in Epsom, Auckland is a large grassy park and working farm wrapped around the volcanic cone of Maungakiekie / One Tree Hill, with a café and creamery for runners, cyclists and picnickers. It is calmest from 7am–9am and 6pm–8pm on weekdays, and from 7am–8am and 6pm–8pm at weekends. Avoid weekends between 8am and 5pm, when it is at its busiest."
 faq:
-  - q: "When is the quietest time to visit Cornwall Park?"
-    a: "On weekdays it is quietest from 7am to 9am and from 6pm to 8pm. At weekends the calm windows are 7am–8am and 6pm–8pm. Avoid weekends between 8am and 5pm, which is the busiest stretch."
-  - q: "How do I get to Cornwall Park by public transport?"
-    a: "Take the Southern Line train to Greenlane Station, then walk about 15–20 minutes west along Green Lane to the park. Buses on Manukau Road stop near the western side."
-  - q: "How long should I spend at Cornwall Park?"
-    a: "Allow two to three hours for the climb up Maungakiekie / One Tree Hill, a look at Acacia Cottage and Huia Lodge, and a stop at the café. A walk or run around the roads alone takes much less."
-  - q: "Is there still a tree on One Tree Hill?"
-    a: "The lone Monterey pine was removed in 2000 after it was attacked. Native trees were planted on the summit in 2016. The obelisk and Sir John Logan Campbell's grave remain at the top."
-  - q: "What are the opening hours?"
-    a: "Currently the park opens 7am to 8pm every day of the week. Hours change through the year, so check the official Cornwall Park website before an early or late visit."
+  - q: When is the quietest time to visit Cornwall Park?
+    a: On weekdays it is quietest from 7am to 9am and from 6pm to 8pm. At weekends the calm windows are 7am–8am and 6pm–8pm. Avoid weekends between 8am and 5pm, which is the busiest stretch.
+  - q: How do I get to Cornwall Park by public transport?
+    a: Take the South City Line to Greenlane Station, then walk about 15 minutes along Green Lane West to the park. Buses on Manukau Road stop near the western side.
+  - q: How long should I spend at Cornwall Park?
+    a: Allow two to three hours for the climb up Maungakiekie / One Tree Hill, a look at Acacia Cottage and Huia Lodge, and a stop at the café. A walk or run around the roads alone takes much less.
+  - q: Is there still a tree on One Tree Hill?
+    a: The lone Monterey pine was removed in 2000 after it was attacked. Native trees were planted on the summit in 2016. The obelisk and Sir John Logan Campbell's grave remain at the top.
+  - q: What are the opening hours?
+    a: Currently the park opens 7am to 8pm every day of the week. Hours change through the year, so check the official Cornwall Park website before an early or late visit.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 ## Sheep, a summit and a city all around
 
@@ -124,6 +125,6 @@ At the moment the park is open 7am to 8pm daily. Park hours shift through the ye
 
 The park sits on Green Lane West in Epsom, about 5km south of the CBD. Driving in from Green Lane West or Manukau Road is the easiest way, and there are parking bays along the internal roads.
 
-By train, take the Southern Line to Greenlane Station. From there it is roughly a 15–20 minute walk west along Green Lane to the park gates. Buses along Manukau Road stop near the western entrance.
+By train, take the South City Line to Greenlane Station. From there it is roughly a 15-minute walk along Green Lane West to the park gates. Buses along Manukau Road stop near the western entrance.
 
 The Stardome Observatory is in the adjoining One Tree Hill Domain, so you can pair the park with an evening show. Ellerslie Racecourse is just across Green Lane.

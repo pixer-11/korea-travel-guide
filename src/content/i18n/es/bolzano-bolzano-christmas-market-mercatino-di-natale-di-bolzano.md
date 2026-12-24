@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bolzano-bolzano-christmas-market-mercatino-di-natale-di-bolzano
-srcHash: '31464dae706b'
+srcHash: 'c53309f56ca4'
 title: 'Mercado navideño de Bolzano (Mercatino di Natale di Bolzano): fechas, entradas y ubicación (Bolzano)'
 description: Las fechas del Mercado navideño de Bolzano (Mercatino di Natale di Bolzano) son del 27 de noviembre de 2026 al 6 de enero de 2027. Se instala en Piazza Walther, la plaza principal del casco antiguo de Bolzano, en el Tirol del Sur.
 quickAnswer: Las fechas del Mercado navideño de Bolzano (Mercatino di Natale di Bolzano) son del 27 de noviembre de 2026 al 6 de enero de 2027. Las casetas ocupan Piazza Walther, la plaza principal del casco antiguo de Bolzano, en el Tirol del Sur. Al tratarse de una plaza al aire libre, no hace falta entrada. La mayoría de los visitantes llega en tren, ya que la estación de Bolzano queda a pocos minutos a pie de los puestos.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hace falta entrada para el Mercado navideño de Bolzano?
     a: No. El mercado ocupa Piazza Walther, una plaza pública, y el acceso es gratuito. Solo se paga la comida, la bebida y lo que se compre en los puestos.
   - q: ¿Cómo se llega al mercado desde la estación de tren de Bolzano?
-    a: Hay que caminar hacia el norte por Viale della Stazione hasta Piazza Walther, un paseo llano de unos cinco minutos. La estación de Bolzano/Bozen se encuentra en la línea del Brennero, entre Verona e Innsbruck.
+    a: Siga Viale della Stazione hasta Piazza Walther, un paseo corto y llano. La estación de Bolzano/Bozen se encuentra en la línea del Brennero, entre Verona e Innsbruck.
   - q: ¿Cuánto tiempo suele dedicarse a la visita?
     a: La mayoría de los visitantes pasa entre una y dos horas recorriendo los puestos. Muchos lo convierten en una excursión de día completo al añadir los soportales de Via dei Portici, a Ötzi en el Museo Arqueológico del Tirol del Sur o el teleférico del Renon.
   - q: ¿Cómo funciona la fianza de las tazas?
@@ -41,7 +41,7 @@ La música en directo contribuye al ambiente de la plaza, y las luces lucen en t
 
 ## Cómo llegar a Piazza Walther
 
-Bolzano se encuentra en la línea ferroviaria del Brennero, que une Verona con Innsbruck. Tanto los trenes regionales como los de alta velocidad paran en la estación de Bolzano/Bozen. Desde allí hasta Piazza Walther hay unos cinco minutos a pie hacia el norte por Viale della Stazione, en un recorrido completamente llano.
+Bolzano se encuentra en la línea ferroviaria del Brennero, que une Verona con Innsbruck. Tanto los trenes regionales como los de alta velocidad paran en la estación de Bolzano/Bozen. Desde allí hasta Piazza Walther hay un corto paseo por Viale della Stazione, en un recorrido completamente llano.
 
 Como el casco antiguo es en su mayor parte peatonal, quienes llegan en coche suelen dejarlo en alguno de los aparcamientos que rodean el centro y continuar andando. Los fines de semana de diciembre, los autocares de grupos procedentes de todo el norte de Italia aumentan el tráfico, y esa es una de las principales razones por las que tantos visitantes prefieren el tren.
 

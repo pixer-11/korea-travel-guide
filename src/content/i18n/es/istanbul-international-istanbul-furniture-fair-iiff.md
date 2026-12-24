@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-international-istanbul-furniture-fair-iiff
-srcHash: '10041e131e2d'
+srcHash: 'e8b20ae5cffa'
 title: 'Feria Internacional del Mueble de Estambul (IIFF): fechas, entradas y recintos (Estambul)'
 description: 'Las fechas de la Feria Internacional del Mueble de Estambul (IIFF) 2027 son del 19 al 23 de enero de 2027. La feria se reparte entre dos recintos de Estambul: el Centro de Ferias y Congresos Tüyap, en Büyükçekmece, y el Centro de Exposiciones de Estambul (İFM), en Yeşilköy.'
 quickAnswer: 'Las fechas de la Feria Internacional del Mueble de Estambul (IIFF) 2027 son del 19 al 23 de enero de 2027. La feria ocupa dos recintos de la ciudad: el Centro de Ferias y Congresos Tüyap (Tüyap Fair and Congress Center), en Büyükçekmece, y el Centro de Exposiciones de Estambul (Istanbul Expo Center, İFM), en Yeşilköy. En la web oficial de la IIFF, la entidad organizadora, TOBB, publica la información sobre entradas y acreditación de visitantes. La mayoría de los profesionales le dedican como mínimo dos días, uno para cada recinto.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo suelen dedicar los visitantes a la feria?
     a: La mayoría de los profesionales le dedican como mínimo dos días, uno para cada recinto. Los pabellones están a unos 30 km de distancia, y desplazarse de uno a otro consume buena parte de la jornada.
   - q: ¿Dónde suelen alojarse los visitantes?
-    a: Beylikdüzü es la zona más próxima a Tüyap. Yeşilköy y Bakırköy quedan cerca del İFM y en la misma línea de metro que lleva de vuelta al centro histórico.
+    a: Beylikdüzü es la zona más próxima a Tüyap. Yeşilköy y Bakırköy quedan cerca del İFM y desde ambos barrios puede tomar el Marmaray hasta Sirkeci, en el centro histórico.
 ---
 
 ## Dos recintos para una sola feria
@@ -44,7 +44,7 @@ La mayoría de los visitantes organizan cada jornada en torno a un único recint
 - **Idiomas**: el personal de ventas de los estands orientados a la exportación suele hablar inglés, y muchos también árabe o ruso. Aun así, un «Merhaba» (hola) y un «Teşekkürler» (gracias) siempre ayudan.
 - **Negociación**: las listas de precios son solo un punto de partida. Los precios por volumen, acabado y condiciones de entrega suelen cerrarse en reuniones posteriores, que a menudo se conciertan allí mismo, en el estand.
 
-Los profesionales suelen alojarse cerca de los recintos y no en el centro. Los hoteles de Beylikdüzü resultan prácticos para Tüyap. Yeşilköy y Bakırköy, próximos al İFM, ofrecen además la conexión de metro más cómoda para volver por la tarde a la ciudad antigua.
+Los profesionales suelen alojarse cerca de los recintos y no en el centro. Los hoteles de Beylikdüzü resultan prácticos para Tüyap. Desde Yeşilköy y Bakırköy, próximos al İFM, puede volver por la tarde en Marmaray hasta Sirkeci, en la ciudad antigua.
 
 ## Entradas y acreditación
 

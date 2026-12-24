@@ -1,6 +1,6 @@
 ---
 title: 'Dinosaur Jr. Auckland: Dates, Tickets & Venue (Auckland)'
-description: Dinosaur Jr. Auckland is a headline show by the American alt-rock trio on Saturday, January 16, 2027, in the Great Hall of Auckland Town Hall on upper Queen Street, beside Aotea Square.
+description: Dinosaur Jr. Auckland is a headline show by the American alt-rock trio on Saturday, January 16, 2027, in the Great Hall of Auckland Town Hall on Queen Street, beside Aotea Square.
 country: New Zealand
 region: Auckland
 category: event
@@ -34,14 +34,14 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: Dinosaur Jr. Auckland is a headline show by the American alt-rock trio on Saturday, January 16, 2027, in the Great Hall of Auckland Town Hall on upper Queen Street, beside Aotea Square. Tickets and the event listing are published on ticketmaster.co.nz. This band is famously loud, so most regulars bring earplugs.
+quickAnswer: Dinosaur Jr. Auckland is a headline show by the American alt-rock trio on Saturday, January 16, 2027, in the Great Hall of Auckland Town Hall on Queen Street, beside Aotea Square. Tickets and the event listing are published on ticketmaster.co.nz. This band is famously loud, so most regulars bring earplugs.
 faq:
   - q: When and where is Dinosaur Jr. playing in Auckland?
-    a: The Auckland date is Saturday, January 16, 2027. The venue is the Great Hall of Auckland Town Hall on upper Queen Street, beside Aotea Square.
+    a: The Auckland date is Saturday, January 16, 2027. The venue is the Great Hall of Auckland Town Hall at 301–317 Queen Street, beside Aotea Square.
   - q: Where are tickets sold?
     a: Tickets are sold through Ticketmaster New Zealand at ticketmaster.co.nz. The event listing there shows the ticket categories, current prices and door times.
   - q: How do I get to Auckland Town Hall by public transport?
-    a: Britomart station, at the bottom of Queen Street, is the main train and ferry hub, and the hall is an uphill walk up Queen Street from there. Many buses also stop on Queen Street and Wellesley Street, a few minutes from the entrance.
+    a: For the Town Hall, take the train to Te Waihorotiu and use the Wellesley Street West exit. Many buses also stop on Queen Street and Wellesley Street, a few minutes from the entrance.
   - q: Do I need earplugs for a Dinosaur Jr. show?
     a: Most regular fans think so. The band is famous for playing at very high volume, and the Great Hall's tall shoebox shape carries sound strongly. Filtered musicians' earplugs cut the volume without muffling the guitars.
   - q: Where can I eat or drink before or after the show?
@@ -51,10 +51,11 @@ draft: false
 eventOrganizer:
   name: Frontier Touring
   url: https://www.frontiertouring.com
+updatedDate: '2026-12-24'
 ---
 ## Saturday night under the clock tower
 
-Three people make this much noise. The Auckland date is Saturday, January 16, 2027, and the venue is the Great Hall inside Auckland Town Hall. That's the Edwardian building with the clock tower on upper Queen Street.
+Three people make this much noise. The Auckland date is Saturday, January 16, 2027, and the venue is the Great Hall inside Auckland Town Hall. That's the Edwardian building with the clock tower on Queen Street.
 
 It's a headline show, so the night belongs to Dinosaur Jr. Mid-January is high summer in Auckland. The evening is usually still light when people gather on the steps, and the city centre is busy with the school-holiday crowd.
 
@@ -84,11 +85,11 @@ Tickets for Dinosaur Jr. Auckland are sold through Ticketmaster New Zealand at t
 
 Resale through unofficial sites is common for shows in a hall this size. Ticketmaster's own listing is the source that matches what staff scan at the door. Fans coming from overseas or from outside Auckland usually keep the mobile ticket downloaded, because phone signal inside a packed stone building can be patchy.
 
-## Getting to upper Queen Street
+## Getting to Queen Street
 
 The Town Hall is on Queen Street next to Aotea Square. Auckland's main shopping street climbs uphill from the harbour to the building.
 
-- **Train:** Britomart station, at the bottom of Queen Street, is the main rail hub. The walk up Queen Street to the hall is steady and uphill.
+- **Train:** Get off at Te Waihorotiu and take the Wellesley Street West exit for Aotea Square and the Town Hall.
 - **Bus:** Many city-centre routes run along Queen Street, Wellesley Street and Symonds Street, all within a few minutes' walk.
 - **Car:** The Civic car park sits beneath the Aotea Square area. On a Saturday night it shares demand with the Aotea Centre and the Civic Theatre.
 - **Ferry:** Visitors staying on the North Shore or Waiheke usually come in through the Downtown Ferry Terminal near Britomart.
@@ -103,7 +104,7 @@ People usually gather in Aotea Square and on the Town Hall steps before doors op
 
 Payment at the bars inside is almost entirely by card or phone, as it is across most of New Zealand. Tipping isn't expected at the bar. Kiwi gig crowds are generally relaxed: people chat between songs, and many drift toward the bar during the quieter newer material, then push forward for the big songs.
 
-The crowd leaves fast once the lights come up. Upper Queen Street and the bus stops on Wellesley Street fill within minutes. Visitors heading back to the waterfront usually walk downhill to Britomart rather than wait.
+The crowd leaves fast once the lights come up. Queen Street outside the Town Hall and the bus stops on Wellesley Street fill within minutes. Visitors heading back to the waterfront usually walk downhill to Britomart rather than wait.
 
 ## Before and after: K Road to the waterfront
 

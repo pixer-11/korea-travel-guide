@@ -36,13 +36,14 @@ faq:
   - q: Do I need a ticket for the Fa Hui Park fair?
     a: No. Entry is free and open to the public, with no tickets or booking. The Food and Environmental Hygiene Department organises the fair and publishes its arrangements on its official website.
   - q: How do I get to Fa Hui Park by MTR?
-    a: Take the Tsuen Wan or Kwun Tong Line to Prince Edward Station, then walk north for about ten minutes along Prince Edward Road West and through the Flower Market Road area to Boundary Street. Mong Kok East on the East Rail Line is also within walking distance.
+    a: Take the Tsuen Wan or Kwun Tong Line to Prince Edward Station, walk east along Prince Edward Road West towards the flower market, then turn north towards Boundary Street and Fa Hui Park. Mong Kok East on the East Rail Line is also within walking distance.
   - q: When is the quietest time to go?
     a: There's no published crowd forecast. Going by how the holiday works, though, weekday daytime early in the week is usually the calmest, before most people finish work for the holiday. Evenings, the closing weekend and especially New Year's Eve are much busier.
   - q: What else is nearby?
     a: The Mong Kok Flower Market on Flower Market Road and the Yuen Po Street Bird Garden are both right next to the park. Mong Kok's Ladies' Market and Sham Shui Po's fabric streets and Apliu Street electronics stalls are a short walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Seven days of flowers on Boundary Street
@@ -55,11 +56,11 @@ February 6, 2027 is the first day of the Year of the Goat. That means the fair's
 
 ## Reaching the park from Prince Edward
 
-Prince Edward MTR Station is the easiest way in. It's on both the Tsuen Wan Line (red) and the Kwun Tong Line (green). From there you walk north along Prince Edward Road West and through the Flower Market Road area, which takes around ten minutes.
+Prince Edward MTR Station is the easiest way in. It's on both the Tsuen Wan Line (red) and the Kwun Tong Line (green). From there, walk east along Prince Edward Road West towards the flower market, then north towards Boundary Street and Fa Hui Park.
 
 That walk is part of the trip. The permanent flower shops along Flower Market Road put out their own new year stock, and the Yuen Po Street Bird Garden is at the far end, right before Boundary Street. Many visitors cover all three in one loop.
 
-- **MTR:** Prince Edward (Tsuen Wan or Kwun Tong Line), then walk north
+- **MTR:** Prince Edward (Tsuen Wan or Kwun Tong Line), then walk northeast towards Fa Hui Park
 - **Alternative:** Mong Kok East (East Rail Line) is also within walking distance
 - **Driving:** street parking in Mong Kok is very limited during the fair; the MTR is the normal choice
 

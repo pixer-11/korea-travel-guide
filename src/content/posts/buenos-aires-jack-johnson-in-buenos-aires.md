@@ -49,6 +49,7 @@ draft: false
 eventOrganizer:
   name: Move Concerts
   url: https://moveconcerts.com/es-ar/agenda-2/
+updatedDate: '2026-12-24'
 ---
 
 ## A Hawaiian songbook in a porteño summer
@@ -97,6 +98,6 @@ At the venue, people usually bring only what they can hold. Arenas in Buenos Air
 
 The arena puts you in one of the city's better eating neighbourhoods. Villa Crespo was long the heart of Buenos Aires's Jewish community and its textile trade. Outlet clothing shops still line streets such as Aguirre and Gurruchaga near Avenida Córdoba.
 
-These days the blocks between Corrientes and Palermo Soho hold neighbourhood parrillas, cafés and bars. Plaza Serrano and the Palermo Soho grid are a walk or a short taxi ride north-east. To the west, Chacarita and its huge cemetery sit at the end of Line B.
+These days the blocks between Corrientes and Palermo Soho hold neighbourhood parrillas, cafés and bars. Plaza Serrano and the Palermo Soho grid are a walk or a short taxi ride north-east. To the west, Chacarita's huge cemetery is beside Federico Lacroze station on Line B.
 
 People staying for a few days usually base themselves in Palermo. From there the arena is a short ride, and the city's parks and the Rosedal rose garden are close for a slow afternoon before an evening of acoustic songs.

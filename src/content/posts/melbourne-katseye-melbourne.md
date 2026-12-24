@@ -33,13 +33,13 @@ faq:
   - q: When and where are the KATSEYE Melbourne shows?
     a: The dates are 23, 24 and 25 February 2027, and Rod Laver Arena in Melbourne Park is the venue for all three nights. The shows are part of KATSEYE's world tour.
   - q: How do I get to Rod Laver Arena?
-    a: Walk about 15 minutes from Flinders Street Station through Birrarung Marr and over the William Barak Bridge. Tram Route 70 stops right at the arena, and Richmond and Jolimont stations are short walks away. Parking in the precinct is limited on concert nights.
+    a: From Flinders Street Station, walk through Birrarung Marr and cross Tanderrum Bridge into Melbourne Park. Tram Route 70 stops right at the arena, and Richmond and Jolimont stations are short walks away. Parking in the precinct is limited on concert nights.
   - q: Where are tickets and show details listed?
     a: The Melbourne & Olympic Parks website lists Rod Laver Arena's events, with ticket links and venue rules such as the bag policy.
   - q: What's the weather like in Melbourne in late February?
     a: 'It''s late summer, warm to hot, and changeable: a cool southerly can arrive by evening. The arena has a roof, so the weather only matters for queues and the walk to and from the venue. Most locals bring a light layer.'
   - q: Where can I eat near Rod Laver Arena?
-    a: Swan Street in Richmond, just south of the precinct, has pubs and restaurants within walking distance. Victoria Street in Richmond is known for Vietnamese food, and the CBD laneways around Flinders Lane and Degraves Street are a short walk west.
+    a: Swan Street in Richmond, east of the precinct, has pubs and restaurants within walking distance. Victoria Street in Richmond is known for Vietnamese food, and the CBD laneways around Flinders Lane and Degraves Street are a short walk west.
 aiGenerated: true
 draft: false
 eventOffers:
@@ -47,6 +47,7 @@ eventOffers:
 eventOrganizer:
   name: Live Nation Australia
   url: https://www.livenation.com.au/katseye-tickets-adp1609340
+updatedDate: '2026-12-24'
 ---
 
 ## Three nights under the Australian Open roof
@@ -67,9 +68,9 @@ The arena sits in Melbourne Park, part of the Melbourne & Olympic Parks sports p
 
 Most concertgoers arrive one of three ways:
 
-- **Walk from Flinders Street Station.** Head east through Birrarung Marr park and cross the William Barak Bridge over the rail yards. The walk takes roughly 15 minutes on flat paths.
+- **Walk from Flinders Street Station.** Walk through Birrarung Marr and cross Tanderrum Bridge into Melbourne Park.
 - **Tram.** Route 70 runs along Flinders Street and Batman Avenue and stops right at Rod Laver Arena.
-- **Train to Richmond or Jolimont.** Richmond Station is south-east of the precinct, a walk of 10 minutes or so across the footbridge.
+- **Train to Richmond or Jolimont.** From Richmond Station, you can walk or take tram 70 to stop 7B.
 
 Driving is possible, but precinct parking is limited on concert nights and the roads around Olympic Boulevard slow to a crawl at the end of a show. Public transport is the easier way back.
 
@@ -93,12 +94,12 @@ At K-pop shows in Australia, fans often swap small freebies outside the arena: p
 
 ## Before and after the show
 
-The precinct sits between the CBD and Richmond, so you can eat in either direction. Swan Street in Richmond, south of the arena, is lined with pubs, Vietnamese and Greek restaurants and late-opening bars, and it's an easy walk back after the encore. Victoria Street, further north in Richmond, has been Melbourne's main strip for phở and Vietnamese bakeries for decades.
+The precinct sits between the CBD and Richmond, so you can eat in either direction. Swan Street in Richmond, east of the arena, is lined with pubs, Vietnamese and Greek restaurants and late-opening bars, and it's an easy walk back after the encore. Victoria Street, further north in Richmond, has been Melbourne's main strip for phở and Vietnamese bakeries for decades.
 
 Heading west instead puts you in the CBD laneways around Flinders Lane and Degraves Street. Federation Square and the Ian Potter Centre are right on the Birrarung Marr walking route. Visitors usually stay in the CBD or Southbank, where most hotels are within walking distance or one tram ride of the arena.
 
 ## When the lights come up
 
-At the end of a sold-out Rod Laver Arena show, everyone leaves at the same moment. The crowd splits three ways: west over the William Barak Bridge to Flinders Street, south to Richmond Station, and onto the Route 70 trams waiting on Batman Avenue. Extra services usually run on big event nights, but the platforms still pack out for the first twenty minutes.
+At the end of a sold-out Rod Laver Arena show, everyone leaves at the same moment. The crowd splits three ways: over Tanderrum Bridge toward Flinders Street Station, east to Richmond Station or onto the Route 70 tram at stop 7B. Extra services usually run on big event nights, but the platforms still pack out for the first twenty minutes.
 
 Fans in no hurry often wander down to the river or into Richmond for a late bite until the crush thins out. With three nights in a row, plenty of people do exactly the same thing the next evening.

@@ -36,11 +36,12 @@ faq:
   - q: How long do visitors usually spend at the fair?
     a: Most trade visitors give it at least two days, one for each venue. The halls are about 30 km apart, and moving between them eats much of a day.
   - q: Where do visitors usually stay?
-    a: Beylikdüzü is closest to Tüyap. Yeşilköy and Bakırköy are near İFM and on the metro line back into the historic centre.
+    a: Beylikdüzü is closest to Tüyap. Yeşilköy and Bakırköy are near İFM, and both have Marmaray trains to Sirkeci in the historic centre.
 aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.istanbulfurniturefair.com/en/visitor-registration-form
+updatedDate: '2026-12-24'
 ---
 
 ## Two halls, one fair
@@ -69,7 +70,7 @@ Most visitors plan each day around one venue. Trying both halls in one day waste
 - **Language**: sales staff on export stands usually speak English, and many speak Arabic or Russian too. A "Merhaba" (hello) and "Teşekkürler" (thank you) still help.
 - **Negotiation**: price lists are a starting point. Prices for volume, finish and delivery terms are usually settled over follow-up meetings, often booked right there at the stand.
 
-Trade visitors usually stay near the halls rather than downtown. Beylikdüzü hotels suit Tüyap. Yeşilköy and Bakırköy, close to İFM, also give the easiest metro run back into the old city in the evening.
+Trade visitors usually stay near the halls rather than downtown. Beylikdüzü hotels suit Tüyap. From Yeşilköy and Bakırköy, both close to İFM, you can take Marmaray back to Sirkeci in the old city in the evening.
 
 ## Tickets and registration
 

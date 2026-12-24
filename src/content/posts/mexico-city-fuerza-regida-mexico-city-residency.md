@@ -35,18 +35,19 @@ faq:
   - q: What are the Fuerza Regida Mexico City residency dates?
     a: The ten dates are January 28, 29, 30 and 31, and February 1, 3, 4, 5, 6 and 7, 2027. February 2 is the only night off. Every show is at Palacio de los Deportes.
   - q: How do I get to Palacio de los Deportes?
-    a: Take Metro Line 9 to Velódromo or Ciudad Deportiva station. Both are next to the arena, which is inside the Magdalena Mixhuca sports complex in Iztacalco. Puebla station, also on Line 9, is a slightly longer walk and is usually calmer after a show.
+    a: Take Metro Line 9 to Velódromo or Ciudad Deportiva station. Velódromo is closer to the arena, which is inside the Magdalena Mixhuca sports complex in Iztacalco. Puebla station, also on Line 9, is a considerably longer walk from the arena than Velódromo.
   - q: Where are tickets sold?
     a: Concerts at Palacio de los Deportes are normally sold through Ticketmaster México, which shows the section maps and face-value prices on its event listing. Resale outside the official channel is a common risk at big Mexico City shows.
   - q: What should I wear to the show?
     a: Mexico City is at high altitude, and late January and early February evenings get cold. Most fans bring a hoodie or light jacket for the walk to and from the Metro, even if they take it off inside the arena.
   - q: What is near the venue for a day out?
-    a: The Autódromo Hermanos Rodríguez racetrack shares the sports complex. The Mercado de Jamaica flower and food market is a few stops north on Line 9. The Centro Histórico, with the Zócalo and Templo Mayor, is reachable by changing to Line 2 at Chabacano.
+    a: The Autódromo Hermanos Rodríguez racetrack shares the sports complex. For the Mercado de Jamaica flower and food market, take Line 9 from Velódromo two stops towards Tacubaya to Jamaica. The Centro Histórico, with the Zócalo and Templo Mayor, is reachable by changing to Line 2 at Chabacano.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-12-19'
 eventOffers:
   url: https://www.ticketmaster.com.mx/fuerza-regida-boletos/artist/2499958
+updatedDate: '2026-12-24'
 ---
 
 ## Ten nights under a copper roof
@@ -82,11 +83,11 @@ Ten nights means a lot of inventory. Fans hunting for particular seats often loo
 
 ## Getting in and out of the Domo
 
-Most fans arrive on the Metro. The Palacio sits between two Line 9 stations:
+Most fans arrive on the Metro. Here's how the three Line 9 stops compare:
 
 - **Velódromo** is the closest stop to the arena's main approach
-- **Ciudad Deportiva** works for the southern side of the complex
-- **Puebla**, also Line 9, is a short walk further and usually less crowded after a show
+- **Ciudad Deportiva** is handy for the racetrack on the northern side of the complex
+- **Puebla**, also on Line 9, is a much longer walk from the arena than Velódromo
 
 When the lights come up, tens of thousands of people leave at once. Ride-hailing pickups around Avenida Río Churubusco and Viaducto get gridlocked, and surge pricing is common. Many locals walk one station along the line before getting on, or wait twenty minutes for the platforms to clear.
 
@@ -98,4 +99,4 @@ Group chants are part of the night. Big sections of the crowd sing back whole ve
 
 Many visitors stay in Roma Norte, Condesa or the Centro Histórico and take the Metro or a cab east on show night. From the Centro, Line 9 connects at Chabacano with Line 2 toward the Zócalo. That makes a daytime walk around the Templo Mayor and Palacio Nacional an easy pairing with an evening at the Domo.
 
-Fans attending more than one night often spend the days in between at the Mercado de Jamaica, Mexico City's big flower and food market. It is a few Metro stops north of the arena on Line 9, at Jamaica station. Anyone travelling for the February 2 break can find tamales and atole at markets and street stands all over the city for Candelaria.
+Fans attending more than one night often spend the days in between at the Mercado de Jamaica, Mexico City's big flower and food market. From Velódromo, take Line 9 towards Tacubaya for two stops to Jamaica. Anyone travelling for the February 2 break can find tamales and atole at markets and street stands all over the city for Candelaria.

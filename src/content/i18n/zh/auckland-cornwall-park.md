@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: auckland-cornwall-park
-srcHash: 'e0ffcf31a315'
+srcHash: '429d6bde711e'
 title: 康沃尔公园：奥克兰旅行指南（4.8★）
 description: 康沃尔公园位于奥克兰爱普森（Epsom），是一片环抱芒格基基山/一树山火山锥的开阔草地公园，也是一座仍在运营的农场。园内设有咖啡馆和冰淇淋坊，跑步、骑行和野餐的人都爱来这里。4.8★（11,491条评价），本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 康沃尔公园位于奥克兰爱普森（Epsom），是一片开阔的草地公园，也是一座仍在运营的农场，环抱着芒格基基山/一树山（Maungakiekie / One Tree Hill）的火山锥。园内设有咖啡馆和冰淇淋坊，跑步、骑行和野餐的人都爱来。工作日上午7点至9点、晚上6点至8点最清静；周末则是上午7点至8点和晚上6点至8点。周末上午8点到下午5点人最多，最好避开。
@@ -9,7 +9,7 @@ faq:
   - q: 什么时候去康沃尔公园人最少？
     a: 工作日上午7点至9点、晚上6点至8点人最少。周末的清静时段是上午7点至8点和晚上6点至8点。周末上午8点至下午5点人最多，最好避开。
   - q: 乘公共交通怎么去康沃尔公园？
-    a: 可乘南线火车到格林莱恩站（Greenlane Station），再沿Green Lane向西步行约15至20分钟即可到达。马努考路（Manukau Road）沿线的公交车在公园西侧附近设有站点。
+    a: 可乘南城线（South City Line）火车到格林莱恩站（Greenlane Station），再沿Green Lane West步行约15分钟即可到达。马努考路（Manukau Road）沿线的公交车在公园西侧附近设有站点。
   - q: 游览康沃尔公园需要多长时间？
     a: 如果要登上芒格基基山/一树山，参观阿卡西亚小屋和惠亚小屋，再去咖啡馆坐坐，建议预留两到三个小时。只沿园内道路散步或跑一圈，用时会短得多。
   - q: 一树山上现在还有树吗？
@@ -64,6 +64,6 @@ faq:
 
 公园位于爱普森的Green Lane West，距市中心约5公里。自驾最方便，可从Green Lane West或马努考路（Manukau Road）驶入，园内道路两旁设有停车位。
 
-搭火车可乘南线（Southern Line）至格林莱恩站（Greenlane Station），出站后沿Green Lane向西步行约15至20分钟即到公园大门。马努考路沿线的公交车在西门附近设有站点。
+搭火车可乘南城线（South City Line）至格林莱恩站（Greenlane Station），出站后沿Green Lane West步行约15分钟即到公园大门。马努考路沿线的公交车在西门附近设有站点。
 
 星穹天文台（Stardome Observatory）就在毗邻的一树山公园（One Tree Hill Domain）内，游完公园还能顺道看一场晚间节目。埃勒斯利赛马场（Ellerslie Racecourse）则在Green Lane对面。

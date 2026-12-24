@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: singapore-doh-kyung-soo-day-off-tour
-srcHash: 'b8127beefce1'
+srcHash: 'bc6456fae9d6'
 title: 'Gira [DAY OFF] de Doh Kyung Soo: fechas, entradas y recinto (Singapur)'
 description: La fecha en Singapur de la gira [DAY OFF] de Doh Kyung Soo es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, situado en Kallang junto al Estadio Nacional.
 quickAnswer: La fecha en Singapur de la gira [DAY OFF] de Doh Kyung Soo es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, situado en Kallang junto al Estadio Nacional (National Stadium). La estación más cercana es Stadium, de la línea Circle del MRT. Las entradas se venden únicamente a través del vendedor autorizado por el promotor y nunca mediante publicaciones de reventa entre fans.
 faq:
   - q: ¿Cuándo y dónde es el concierto [DAY OFF] de Doh Kyung Soo en Singapur?
-    a: La fecha en Singapur es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, dentro del complejo Singapore Sports Hub, en Kallang.
+    a: La fecha en Singapur es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, en The Kallang.
   - q: ¿Cuál es la estación de MRT más cercana al Singapore Indoor Stadium?
-    a: La estación Stadium (CC6), de la línea Circle, desde la que se llega con un breve paseo por la explanada del Sports Hub. Desde Kallang (EW10), en la línea Este-Oeste (East-West Line), hay entre 10 y 15 minutos a pie. Muchos fans la utilizan a la salida del concierto para evitar las colas de Stadium.
+    a: La estación Stadium (CC6), de la línea Circle, desde la que se llega con un breve paseo por la explanada de The Kallang. Desde Kallang (EW10), en la línea Este-Oeste (East-West Line), hay entre 10 y 15 minutos a pie. Muchos fans la utilizan a la salida del concierto para evitar las colas de Stadium.
   - q: ¿Dónde se venden las entradas?
     a: Solo en la plataforma de venta autorizada que figura en el anuncio oficial del promotor, donde también se publican los planos de asientos y los precios. Las entradas falsas suelen aparecer en la reventa a través de redes sociales y portales de compraventa.
   - q: ¿Con qué está relacionada la gira [DAY OFF]?
     a: Es la gira de conciertos en solitario que D.O. emprende tras su álbum 'Dopamine'. Aunque es el vocalista principal de EXO, el repertorio se centra en su trabajo en solitario.
   - q: ¿Dónde se puede comer cerca del recinto?
-    a: Kallang Wave Mall, conectado con el Sports Hub, ofrece opciones rápidas. Al otro lado de la calle está Leisure Park Kallang. El Old Airport Road Food Centre, un conocido centro de puestos de comida, queda a un corto trayecto en taxi y resulta más adecuado para cenar antes del concierto.
+    a: Kallang Wave Mall, junto al recinto, ofrece opciones rápidas. Al otro lado de la calle está Leisure Park Kallang. El Old Airport Road Food Centre, un conocido centro de puestos de comida, queda a un corto trayecto en taxi y resulta más adecuado para cenar antes del concierto.
 ---
 
 ## Una noche en solitario para el vocalista principal de EXO
@@ -28,7 +28,7 @@ A continuación encontrará una guía práctica de la parada en Singapur: dónde
 
 ## Fecha, recinto y la cuestión de las entradas
 
-La fecha en Singapur es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, el pabellón abovedado del complejo Singapore Sports Hub, en Kallang.
+La fecha en Singapur es el 9 de enero de 2027. El recinto es el Singapore Indoor Stadium, el pabellón abovedado de The Kallang, el complejo que hasta 2025 se llamaba Singapore Sports Hub.
 
 Del promotor del concierto proceden tanto los planos de asientos y las categorías de precios como el nombre del vendedor autorizado. La plataforma figura en el anuncio oficial y es el único sitio seguro para comprar. En los conciertos de K-pop, las entradas falsas suelen circular por grupos de Telegram, respuestas en X y anuncios de Carousell. Quien paga a un desconocido por transferencia bancaria tiene muy poco que reclamar cuando el código QR no funciona en el acceso.
 
@@ -36,13 +36,13 @@ Los precios de las entradas aparecen en la página de venta del promotor, no en 
 
 ## La estación Stadium y el paseo por Kallang
 
-Esta sección trata de cómo llegar y cómo marcharse. La parada más próxima es la estación Stadium (CC6), de la línea Circle del MRT. Al salir se encuentra la amplia explanada del Sports Hub. El Indoor Stadium es el edificio bajo de tejado plateado que mira hacia la bahía de Kallang (Kallang Basin), con la cúpula del Estadio Nacional elevándose a su espalda.
+Esta sección trata de cómo llegar y cómo marcharse. La parada más próxima es la estación Stadium (CC6), de la línea Circle del MRT. Al salir se encuentra una amplia explanada. El Indoor Stadium es el edificio bajo de tejado plateado que mira hacia la bahía de Kallang (Kallang Basin), con la cúpula del Estadio Nacional elevándose a su espalda.
 
 Hay otras alternativas:
 
-- **Kallang (EW10)**, en la línea Este-Oeste (East-West Line). Desde allí se tarda entre 10 y 15 minutos a pie, cruzando el río Kallang.
+- **Kallang (EW10)**, en la línea Este-Oeste (East-West Line), desde donde puede llegar a The Kallang por un paso peatonal cubierto.
 - **Mountbatten (CC7)**, una parada más allá en la línea Circle. El paseo es largo, pero tras el concierto suele haber menos aglomeración.
-- **Taxi o Grab**, que dejan a los pasajeros cerca del Sports Hub. Conseguir uno después del bis lleva su tiempo, porque todas las aplicaciones de Kallang reciben solicitudes a la vez.
+- **Taxi o Grab**: la parada de taxis es la I28 y la zona de recogida de Grab, la B1. Conseguir uno después del bis lleva su tiempo, porque todas las aplicaciones de Kallang reciben solicitudes a la vez.
 
 Los tornos del MRT de Singapur aceptan directamente tarjetas bancarias sin contacto y monederos del móvil, así que los visitantes no necesitan comprar un billete aparte. Enero coincide con el monzón del noreste, la temporada más lluviosa de Singapur. Por eso los fans suelen llevar un paraguas plegable para los tramos al aire libre entre la estación y las puertas.
 
@@ -58,7 +58,7 @@ El aire acondicionado del recinto está muy frío. Tras el calor del exterior, m
 
 **Que brille la sala.** La barra de luz oficial de EXO abunda en todo el graderío, y los fans suelen sincronizarla con el sistema del recinto cuando el espectáculo lo permite. Los asientos se llenan de pancartas hechas a mano con su nombre y de los pingüinos que el fandom asocia con él.
 
-**Intercambio de regalos.** En los conciertos de K-pop en Singapur, antes del espectáculo, la explanada del Sports Hub se llena de fans que reparten gratis fotocartas, pegatinas y llaveros. La mayoría los preparan cuentas de fans que los anuncian previamente en X. Lo cortés es tomar un solo objeto por mesa, dar las gracias y dejar sitio a la siguiente persona.
+**Intercambio de regalos.** En los conciertos de K-pop en Singapur, antes del espectáculo, la explanada se llena de fans que reparten gratis fotocartas, pegatinas y llaveros. La mayoría los preparan cuentas de fans que los anuncian previamente en X. Lo cortés es tomar un solo objeto por mesa, dar las gracias y dejar sitio a la siguiente persona.
 
 **Colas de mercancía oficial.** Los puestos de mercancía oficial suelen abrir varias horas antes del concierto. Mucho antes de la apertura de puertas, la cola ya serpentea por la explanada, y las tallas y los artículos más populares suelen agotarse primero. En los puestos se acepta habitualmente el pago con tarjeta y sin contacto.
 
@@ -70,8 +70,8 @@ El aire acondicionado del recinto está muy frío. Tras el calor del exterior, m
 
 Salir del recinto lleva tiempo, así que la mayoría no se dirige directamente al tren. Hay comida muy cerca.
 
-- **Kallang Wave Mall**, conectado con el Sports Hub, reúne restaurantes de cadena, comida rápida y un supermercado, todo a pocos minutos de las puertas del pabellón.
-- **Old Airport Road Food Centre** es uno de los centros de puestos de comida más conocidos de Singapur. Se encuentra al norte, a un corto trayecto en taxi o a un largo paseo. Muchos puestos cierran a última hora de la tarde, por lo que conviene más para comer antes del concierto que a medianoche.
+- **Kallang Wave Mall**, junto al pabellón, tiene restaurantes de cadena y comida rápida a pocos minutos de las puertas. Está en obras hasta 2028, así que algunos locales están cerrados.
+- **Old Airport Road Food Centre** es uno de los centros de puestos de comida más conocidos de Singapur, a un corto trayecto en taxi o a cinco minutos a pie de la estación de metro Dakota. Muchos puestos cierran a última hora de la tarde, por lo que conviene más para comer antes del concierto que a medianoche.
 - **Leisure Park Kallang**, al otro lado de la calle, ofrece más restaurantes informales y una bolera.
 
 En los puestos de comida se paga sobre todo en efectivo o con códigos QR del tipo PayNow. Algunos ya aceptan tarjeta, aunque no todos. En Singapur no se espera propina en ningún sitio; en su lugar, los restaurantes añaden un recargo por servicio a la cuenta.

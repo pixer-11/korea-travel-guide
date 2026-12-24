@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: singapore-qwer-rockation-tour
-srcHash: '4c6ea188c8d4'
+srcHash: '7920a60ff845'
 title: 'Gira Rockation de QWER en Singapur: fechas, entradas y recinto'
 description: La gira Rockation de QWER tiene dos fechas en Singapur, el 8 y el 9 de enero de 2027. Ambas funciones son en The Theatre at Mediacorp, en el distrito de one-north.
-quickAnswer: La gira Rockation de QWER tiene dos fechas en Singapur, el 8 y el 9 de enero de 2027. Ambas funciones son en The Theatre at Mediacorp, en el distrito de one-north. Las entradas y el horario se publican en ticketmaster.sg. Desde las estaciones de metro (MRT) de Buona Vista, en las líneas Este-Oeste y Circular, y de one-north, en la línea Circular, se llega al teatro tras un breve paseo.
+quickAnswer: La gira Rockation de QWER tiene dos fechas en Singapur, el 8 y el 9 de enero de 2027. Ambas funciones son en The Theatre at Mediacorp, en el distrito de one-north. Las entradas y el horario se publican en ticketmaster.sg. Para ir a pie al teatro, tome la salida A de la estación de one-north, en la línea Circular.
 faq:
   - q: ¿Cuándo y dónde actúa QWER en Singapur con la gira Rockation?
     a: Las fechas en Singapur son el 8 y el 9 de enero de 2027. Las dos noches tienen como escenario The Theatre at Mediacorp, situado en el 1 Stars Avenue, dentro del distrito de one-north.
   - q: ¿Dónde se venden las entradas?
     a: La venta oficial corresponde a Ticketmaster Singapur. En la página del evento en ticketmaster.sg figuran el plano de asientos, las categorías de entrada y los precios vigentes.
   - q: ¿Cuál es la estación de metro más cercana a The Theatre at Mediacorp?
-    a: La más cómoda es Buona Vista (EW21/CC22), desde donde se llega a pie atravesando el centro comercial The Star Vista. También queda cerca la estación de one-north (CC23), en la línea Circular.
+    a: Baje en one-north (CC23), en la línea Circular, y camine desde la salida A hasta 1 Stars Avenue.
   - q: ¿El concierto es de pie o con asientos?
     a: The Theatre at Mediacorp es un teatro con asientos escalonados, repartidos entre platea y anfiteatros, todos orientados hacia un escenario a la italiana. Al no existir una pista para el público de pie como en los grandes recintos, la entrada determina el sitio que cada espectador ocupa durante toda la noche.
   - q: ¿Dónde se puede comer antes del concierto?
-    a: Justo al lado, The Star Vista cuenta con un patio de comidas y varios restaurantes. Hay más opciones en Holland Village, a dos paradas por la línea Circular, y en Rochester Commons, cerca de Buona Vista.
+    a: The Star Vista, junto a la estación de Buona Vista, cuenta con un patio de comidas y varios restaurantes. Hay más opciones en Holland Village, a dos paradas de one-north por la línea Circular, y en Rochester Commons, cerca de Buona Vista.
 ---
 
 Para ser un grupo nacido en YouTube, QWER suena con una contundencia sorprendente. Sus cuatro integrantes se reparten batería, bajo, guitarra y voz, y buena parte del público se sabe el estribillo antes de que suene el primer compás. En su paso por Singapur, la gira «Rockation: Rocket Launch!!» las lleva a un teatro con asientos escalonados, donde, a diferencia de lo que ocurre en un gran pabellón, incluso desde la última fila se distinguen las baquetas de la batería.
@@ -44,14 +44,14 @@ El vestíbulo, con fachada de cristal, se llena enseguida antes de la apertura d
 
 ## Cómo llegar a Stars Avenue
 
-El campus está en one-north, el distrito empresarial y mediático situado al oeste del centro de la ciudad. Lo atienden dos estaciones de metro:
+El campus está en one-north, el distrito empresarial y mediático situado al oeste del centro de la ciudad. Para llegar en metro, siga estos pasos:
 
-- **Buona Vista** (EW21/CC22): estación de correspondencia entre las líneas Este-Oeste y Circular, comunicada a pie con el campus a través del centro comercial The Star Vista.
-- **one-north** (CC23): una parada más allá en la línea Circular, a un breve paseo por las calles del campus.
+- **Buona Vista** (EW21/CC22): cambie de la línea Este-Oeste a la Circular para ir a one-north.
+- **one-north** (CC23): avance una parada en la línea Circular y continúe a pie desde la salida A.
 
-Desde Orchard o el distrito financiero, la mayoría del público toma la línea Este-Oeste hasta Buona Vista y sigue a la multitud a través de The Star Vista. El trayecto a pie es corto y está cubierto en buena parte, algo de agradecer con los chaparrones de enero, en plena temporada de lluvias.
+Desde Orchard o el distrito financiero, haga transbordo a la línea Circular y baje en one-north. Desde la salida A, camine hasta 1 Stars Avenue y lleve paraguas por si llueve.
 
-Tras el bis, una avalancha de seguidores llega a la vez a ambas estaciones. Quienes viven en el extremo este o norte de la isla suelen optar por un taxi o un coche de Grab. Como las zonas de recogida de vehículos de alquiler con conductor en Stars Avenue también se saturan pronto, hay seguidores que caminan hasta Buona Vista antes de pedir el coche.
+Tras el bis, la estación de one-north se llena enseguida de seguidores. Quienes viven en el extremo este o norte de la isla suelen optar por un taxi o un coche de Grab. Las zonas de recogida de vehículos de alquiler con conductor en Stars Avenue también se saturan pronto.
 
 ## Barras luminosas, cánticos y la cola de productos oficiales
 
@@ -76,8 +76,8 @@ La reventa fuera de los canales oficiales entraña un riesgo real en Singapur, d
 
 ## Antes de que se abran las puertas y después del bis
 
-El centro comercial The Star Vista es el punto de encuentro natural antes del concierto. Tiene un patio de comidas y una variedad de restaurantes con servicio de mesa, y queda entre el metro y el teatro. Las noches de concierto, sus locales se llenan de seguidores con camisetas de la gira.
+El centro comercial The Star Vista es el punto de encuentro natural antes del concierto. El centro comercial, junto a la estación de Buona Vista, tiene un patio de comidas y varios restaurantes con servicio de mesa. Las noches de concierto, sus locales se llenan de seguidores con camisetas de la gira.
 
-Para tener más donde elegir, Holland Village queda dos paradas atrás en la línea Circular, en CC21. Su hilera de bares, cafeterías y puestos de comida callejera es un lugar habitual para cenar antes del concierto o reunirse después. A poca distancia a pie de Buona Vista, Rochester Commons reúne varios restaurantes instalados en casas blancas y negras de la época colonial.
+Para tener más donde elegir, Holland Village (CC21) queda a dos paradas de one-north en la línea Circular. Su hilera de bares, cafeterías y puestos de comida callejera es un lugar habitual para cenar antes del concierto o reunirse después. A poca distancia a pie de Buona Vista, Rochester Commons reúne varios restaurantes instalados en casas blancas y negras de la época colonial.
 
-Quienes llegan del extranjero suelen alojarse en el centro de la ciudad y no en one-north, porque cerca del campus hay pocos hoteles de negocios. Por la línea Este-Oeste, el metro une Orchard, City Hall y Raffles Place con Buona Vista sin necesidad de transbordo.
+Quienes llegan del extranjero suelen alojarse en el centro de la ciudad y no en one-north, porque cerca del campus hay pocos hoteles de negocios. Desde City Hall y Raffles Place puede ir directo a Buona Vista por la línea Este-Oeste, pero desde Orchard tendrá que hacer transbordo.

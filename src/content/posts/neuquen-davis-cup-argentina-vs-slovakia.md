@@ -40,6 +40,7 @@ faq:
     a: The Paseo Costero along the Limay River and the Isla 132 park are close to town. Villa El Chocón's dinosaur museum is about an hour away, and wineries line San Patricio del Chañar to the north.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Clay under a roof in Patagonia
@@ -83,7 +84,7 @@ Evenings run late here. Neuquén's restaurants fill from about 9pm, so dinner af
 
 Neuquén is the capital of Neuquén Province, at the point where the Limay and Neuquén rivers meet. Most visitors fly into Presidente Perón International Airport (NQN), a short drive from the city centre. Direct flights from Buenos Aires take roughly two hours.
 
-Long-distance buses also reach the city's main terminal from Buenos Aires, Bariloche and Mendoza. Overnight services are the norm on those routes. Across the Limay sits Cipolletti, in Río Negro Province, and some visitors stay there when Neuquén's hotels fill up.
+Long-distance buses also reach the city's main terminal from Buenos Aires, Bariloche and Mendoza. Overnight services are the norm on those routes. Across the Neuquén River sits Cipolletti, in Río Negro Province, and some visitors stay there when Neuquén's hotels fill up.
 
 February is high summer in northern Patagonia: hot, dry and often windy. The arena keeps the weather off the court, but the walk between hotel and stadium happens under a strong sun.
 

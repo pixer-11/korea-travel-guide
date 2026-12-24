@@ -40,7 +40,7 @@ faq:
   - q: When and where is Pasifika Festival 2027?
     a: It takes place on March 13-14, 2027, at Western Springs Park on Great North Road in Auckland, next to Auckland Zoo and MOTAT.
   - q: How do I get to Western Springs Park for the festival?
-    a: Buses along Great North Road stop near the park. Kingsland Station on the Western Line is the closest train stop but involves a longer walk. Parking nearby is tight, so most people come by bus or rideshare.
+    a: Buses along Great North Road stop near the park. If you take the East West Line to Morningside Station, expect a longer walk to the park. Parking nearby is tight, so most people come by bus or rideshare.
   - q: What food is served at Pasifika Festival?
     a: Each island village has its own stalls. Expect ika mata (raw fish in coconut cream), sapasui (Samoan chop suey), palusami, umu-cooked meats, keke pua'a, panikeke, otai and fresh coconuts.
   - q: How long should I spend at the festival?
@@ -50,6 +50,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Two days, one park, a dozen islands
@@ -80,7 +81,7 @@ Between meals, the stages run siva, tau'olunga, meke and Cook Islands drumming, 
 
 Western Springs Park sits off Great North Road, between Grey Lynn and Point Chevalier. Auckland Zoo and MOTAT (the Museum of Transport and Technology) are its immediate neighbours, so the area is easy to name to any driver.
 
-Buses along Great North Road stop within a short walk of the park entrances. Kingsland Station on the Western Line is the closest rail stop, though it leaves a longer walk. Parking near the park is tight on festival days, and most attendees use public transport or rideshare drop-offs along the main road.
+Buses along Great North Road stop within a short walk of the park entrances. Take the East West Line to Morningside Station and allow time for a fairly long walk to the park. Parking near the park is tight on festival days, and most attendees use public transport or rideshare drop-offs along the main road.
 
 Plan on a full afternoon at least. Many families treat it as an all-day outing, moving between villages and settling on the grass for the evening sets.
 

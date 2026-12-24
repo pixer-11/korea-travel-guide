@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-katseye-melbourne
-srcHash: '6c3edf719aad'
+srcHash: '39fb55f9156d'
 title: 'KATSEYE en Melbourne: fechas, entradas y recinto (Melbourne)'
 description: Las fechas de KATSEYE en Melbourne son el 23, 24 y 25 de febrero de 2027. Los tres conciertos son en el Rod Laver Arena, dentro de Melbourne Park, a poca distancia a pie al este del centro y de la estación de Flinders Street.
 quickAnswer: Las fechas de KATSEYE en Melbourne son el 23, 24 y 25 de febrero de 2027. Los tres conciertos son en el Rod Laver Arena, dentro de Melbourne Park, a un corto paseo al este del centro y de la estación de Flinders Street. En la página de eventos del sitio de Melbourne & Olympic Parks figuran los espectáculos del Rod Laver Arena con sus enlaces de venta de entradas. La mayoría del público llega en tranvía o en tren, ya que en las noches de evento los aparcamientos del recinto se llenan.
@@ -9,13 +9,13 @@ faq:
   - q: ¿Cuándo y dónde son los conciertos de KATSEYE en Melbourne?
     a: Las fechas son el 23, 24 y 25 de febrero de 2027, y las tres noches tienen como escenario el Rod Laver Arena de Melbourne Park. Estos conciertos forman parte de la gira mundial de KATSEYE.
   - q: ¿Cómo se llega al Rod Laver Arena?
-    a: Desde la estación de Flinders Street hay unos 15 minutos a pie atravesando Birrarung Marr y cruzando el puente William Barak. La línea 70 del tranvía para justo delante del recinto, y las estaciones de Richmond y Jolimont quedan a poca distancia a pie. En las noches de concierto, las plazas de aparcamiento del recinto son escasas.
+    a: Desde la estación de Flinders Street, atraviese Birrarung Marr y cruce el puente Tanderrum para entrar en Melbourne Park. La línea 70 del tranvía para justo delante del recinto, y las estaciones de Richmond y Jolimont quedan a poca distancia a pie. En las noches de concierto, las plazas de aparcamiento del recinto son escasas.
   - q: ¿Dónde se publican las entradas y la información de los conciertos?
     a: En el sitio web de Melbourne & Olympic Parks figuran los eventos del Rod Laver Arena, junto con los enlaces de venta y las normas del recinto, como la política de bolsos.
   - q: ¿Qué tiempo hace en Melbourne a finales de febrero?
     a: 'Es el final del verano: hace calor, a veces mucho, y el tiempo es muy cambiante, ya que al anochecer puede entrar un viento fresco del sur. Como el recinto está cubierto, el tiempo solo influye en las colas y en el trayecto a pie de ida y vuelta. La mayoría de los habitantes de la ciudad lleva una prenda ligera de abrigo.'
   - q: ¿Dónde se puede comer cerca del Rod Laver Arena?
-    a: Justo al sur del recinto, Swan Street, en Richmond, reúne pubs y restaurantes a los que se llega caminando. Victoria Street, también en Richmond, es conocida por su cocina vietnamita, y los callejones del centro en torno a Flinders Lane y Degraves Street quedan a un corto paseo hacia el oeste.
+    a: Al este del recinto, Swan Street, en Richmond, reúne pubs y restaurantes a los que se llega caminando. Victoria Street, también en Richmond, es conocida por su cocina vietnamita, y los callejones del centro en torno a Flinders Lane y Degraves Street quedan a un corto paseo hacia el oeste.
 ---
 
 ## Tres noches bajo el techo del Open de Australia
@@ -36,9 +36,9 @@ El recinto se encuentra en Melbourne Park, dentro del complejo deportivo de Melb
 
 La mayoría del público llega de una de estas tres maneras:
 
-- **A pie desde la estación de Flinders Street.** Hay que ir hacia el este por el parque Birrarung Marr y cruzar las playas de vías por el puente William Barak. Son unos 15 minutos de paseo por caminos llanos.
+- **A pie desde la estación de Flinders Street.** Atraviese el parque Birrarung Marr y cruce el puente Tanderrum para entrar en Melbourne Park.
 - **En tranvía.** La línea 70 recorre Flinders Street y Batman Avenue y tiene parada justo delante del Rod Laver Arena.
-- **En tren hasta Richmond o Jolimont.** La estación de Richmond queda al sureste del recinto; desde allí, cruzando la pasarela peatonal, se tarda unos 10 minutos a pie.
+- **En tren hasta Richmond o Jolimont.** Desde la estación de Richmond, puede ir a pie o tomar el tranvía 70 hasta la parada 7B.
 
 También se puede ir en coche, pero en las noches de concierto el aparcamiento del recinto es escaso y, al terminar el espectáculo, el tráfico en torno a Olympic Boulevard avanza a paso de tortuga. Para volver, el transporte público resulta mucho más cómodo.
 
@@ -62,12 +62,12 @@ En los conciertos de K-pop en Australia es frecuente que los seguidores intercam
 
 ## Antes y después del concierto
 
-El recinto queda entre el centro y Richmond, así que hay dónde comer en ambas direcciones. Al sur del estadio, Swan Street, en Richmond, está repleta de pubs, restaurantes vietnamitas y griegos y bares que cierran tarde, y tras los bises se vuelve a ella dando un agradable paseo. Más al norte, también en Richmond, Victoria Street lleva décadas siendo la calle de referencia en Melbourne para tomar phở y visitar panaderías vietnamitas.
+El recinto queda entre el centro y Richmond, así que hay dónde comer en ambas direcciones. Al este del estadio, Swan Street, en Richmond, está repleta de pubs, restaurantes vietnamitas y griegos y bares que cierran tarde, y tras los bises se vuelve a ella dando un agradable paseo. Más al norte, también en Richmond, Victoria Street lleva décadas siendo la calle de referencia en Melbourne para tomar phở y visitar panaderías vietnamitas.
 
 Hacia el oeste, en cambio, se llega a los callejones del centro en torno a Flinders Lane y Degraves Street. Federation Square y el Ian Potter Centre quedan justo en el camino a pie por Birrarung Marr. Los visitantes suelen alojarse en el centro o en Southbank, donde la mayoría de los hoteles está a una distancia que se recorre a pie o con un solo trayecto en tranvía.
 
 ## Cuando se encienden las luces
 
-Al acabar un concierto con el Rod Laver Arena lleno, todo el mundo sale a la vez. La multitud se reparte en tres direcciones: hacia el oeste por el puente William Barak hasta Flinders Street, hacia el sur hasta la estación de Richmond y hacia los tranvías de la línea 70 que esperan en Batman Avenue. En las noches de grandes eventos suele haber servicios adicionales, pero aun así los andenes se abarrotan durante los primeros veinte minutos.
+Al acabar un concierto con el Rod Laver Arena lleno, todo el mundo sale a la vez. El público se reparte entre el puente Tanderrum hacia la estación de Flinders Street, el camino hacia el este hasta la estación de Richmond y el tranvía 70 en la parada 7B. En las noches de grandes eventos suele haber servicios adicionales, pero aun así los andenes se abarrotan durante los primeros veinte minutos.
 
 Quienes no tienen prisa suelen bajar hasta el río o acercarse a Richmond para tomar algo tarde mientras la aglomeración se disipa. Con tres noches seguidas, muchos repiten exactamente lo mismo al día siguiente.

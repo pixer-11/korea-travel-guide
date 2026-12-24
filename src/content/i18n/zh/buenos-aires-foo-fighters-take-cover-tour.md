@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: buenos-aires-foo-fighters-take-cover-tour
-srcHash: '2f41b9d8cbbf'
+srcHash: 'a5a9645aa75b'
 title: 喷火战机乐队Take Cover巡演布宜诺斯艾利斯站：日期、门票与场馆
-description: 喷火战机乐队（Foo Fighters）Take Cover巡演布宜诺斯艾利斯站只有一场，演出日期为2027年2月25日，地点是努涅斯区（Núñez）的河床纪念碑球场（Estadio Monumental de River Plate）。
-quickAnswer: 喷火战机乐队（Foo Fighters）Take Cover巡演布宜诺斯艾利斯站只有一场，演出日期为2027年2月25日，地点是努涅斯区（Núñez）的河床纪念碑球场（Estadio Monumental de River Plate）。门票通过主办方授权的平台发售。大多数乐迷乘米特雷线火车（Tren Mitre）到Belgrano C站或Núñez站，或者乘地铁D线，下车后步行最后一段路前往球场。
+description: 喷火战机乐队（Foo Fighters）Take Cover巡演布宜诺斯艾利斯站只有一场，演出日期为2027年2月25日，地点是贝尔格拉诺区（Belgrano）的河床纪念碑球场（Estadio Monumental de River Plate）。
+quickAnswer: 喷火战机乐队（Foo Fighters）Take Cover巡演布宜诺斯艾利斯站只有一场，演出日期为2027年2月25日，地点是贝尔格拉诺区（Belgrano）的河床纪念碑球场（Estadio Monumental de River Plate）。门票通过主办方授权的平台发售。大多数乐迷乘米特雷线火车（Tren Mitre）到Belgrano C站或Núñez站，或者乘地铁D线，下车后步行最后一段路前往球场。
 faq:
   - q: 喷火战机乐队Take Cover巡演布宜诺斯艾利斯站的演出时间和地点是什么？
-    a: 演出日期为2027年2月25日，场馆是位于努涅斯区Avenida Figueroa Alcorta大道上的河床纪念碑球场。
+    a: 演出日期为2027年2月25日，场馆是位于贝尔格拉诺区Avenida Figueroa Alcorta大道上的河床纪念碑球场。
   - q: 乘哪种公共交通去纪念碑球场最方便？
-    a: 可以乘米特雷线火车到Belgrano C站或Núñez站，也可以乘地铁D线到Congreso de Tucumán站或Juramento站。无论从哪一站出来，步行到球场都需要大约15–20分钟。
+    a: 可以乘米特雷线火车到Belgrano C站或Núñez站，也可以乘地铁D线到Congreso de Tucumán站。如果坐地铁，请多留些步行时间。
   - q: 来纪念碑球场看演唱会，游客一般住在哪里？
     a: 多数人选择贝尔格拉诺、巴勒莫或雷科莱塔。这几个街区酒店多，乘火车或打车到球场都不远。
   - q: 入场时会遇到什么情况？
@@ -22,17 +22,17 @@ faq:
 
 布宜诺斯艾利斯站的演出日期为2027年2月25日，场馆是河床竞技俱乐部（Club Atlético River Plate）的主场——河床纪念碑球场（Estadio Monumental de River Plate）。这场演出属于喷火战机乐队（Foo Fighters）的Take Cover巡演。
 
-纪念碑球场于1938年启用，曾承办1978年世界杯决赛。这座陡峭的混凝土碗形球场坐落在努涅斯区（Núñez）的Avenida Figueroa Alcorta大道上，离拉普拉塔河不远。喷火战机是一支体育场级别的摇滚乐队，作品可以一路追溯到戴夫·格罗尔1995年的首张专辑。由这样一支乐队来撑满如此规模的足球场，再合适不过。
+纪念碑球场于1938年启用，曾承办1978年世界杯决赛。这座陡峭的混凝土碗形球场坐落在贝尔格拉诺区（Belgrano）的Avenida Figueroa Alcorta大道上，离拉普拉塔河不远。喷火战机是一支体育场级别的摇滚乐队，作品可以一路追溯到戴夫·格罗尔1995年的首张专辑。由这样一支乐队来撑满如此规模的足球场，再合适不过。
 
-## 如何前往努涅斯区
+## 如何前往球场
 
-开车并不明智。演出当晚，警方会在球场周围拉起警戒线，附近街道一封就是几个小时。大多数乐迷都选择轨道交通：
+开车并不明智。演出当晚，警方会在球场周围拉起警戒线，附近街道一封就是几个小时。大多数乐迷都选择公共交通：
 
-- **米特雷线火车（Tren Mitre，蒂格雷支线）**：在Belgrano C站或Núñez站下车，从任一站步行到球场都要15–20分钟左右。
-- **地铁D线**：在Congreso de Tucumán站、Juramento站或José Hernández站下车，再沿Monroe街或Juramento街向东步行。
-- **公交**：Avenida del Libertador大道和Avenida Cabildo大道上有许多线路经过，两条大道离入口都只有几步路。
+- **米特雷线火车（Tren Mitre，蒂格雷支线）**：在Belgrano C站或Núñez站下车，再步行前往球场。
+- **地铁D线**：在Congreso de Tucumán站下车，到球场还要走一大段路。
+- **公交**：Avenida del Libertador大道和Avenida Cabildo大道上都有多条公交线路，从前者步行到入口更近。
 
-游客通常住在贝尔格拉诺、巴勒莫或雷科莱塔。从这三个街区到努涅斯区，乘火车或打车都很快。
+游客通常住在贝尔格拉诺、巴勒莫或雷科莱塔。从这三个街区到球场，乘火车或打车都很快。
 
 ## 门票、分区与暑热
 

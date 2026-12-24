@@ -32,10 +32,11 @@ faq:
   - q: What is the weather like on race day?
     a: January is the dry season. Mornings are typically cold, often near freezing at dawn, and the sun is strong by midday. Moroleón also sits at high altitude, so runners from sea level often feel it on the longer distances.
   - q: What else is there to do nearby?
-    a: Moroleón and neighbouring Uriangato are well-known clothing and knitwear shopping towns. Yuriria's 16th-century Augustinian convent and lake are close by, and Lake Cuitzeo and colonial Morelia are on the way to the Morelia airport.
+    a: Moroleón and neighbouring Uriangato are well-known clothing and knitwear shopping towns. Yuriria's 16th-century Augustinian convent and lake are close by, and Lake Cuitzeo and colonial Morelia are worth separate trips.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2026-12-24'
 ---
 
 ## Race morning in a sweater town
@@ -98,7 +99,7 @@ January is a sensible time to shop for knitwear, since the cold mornings make it
 
 Two worthwhile side trips sit within a short drive.
 
-- **Yuriria**, just to the east, is known for its 16th-century Augustinian convent, a fortress-like stone church and cloister. The town is also home to the Laguna de Yuriria, a large lake with a colonial-era crater lagoon nearby.
+- **Yuriria**, northeast of Moroleón, is known for its 16th-century Augustinian convent, a fortress-like stone church and cloister. The town is also home to the Laguna de Yuriria, a large lake with a colonial-era crater lagoon nearby.
 - **Lake Cuitzeo**, across the border in Michoacán, is one of the largest lakes in Mexico. The highway to Morelia crosses it on a long causeway.
 
 Visitors flying via Morelia often add a night in Morelia itself, whose pink-stone colonial centre is a UNESCO World Heritage Site. It's a gentle recovery stop on the way home.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-txt-tomorrow-x-together-world-tour-steal-the-wind
-srcHash: 'a4556ae458df'
+srcHash: '32d9ba098b0d'
 title: 'Gira mundial ''Steal the Wind'' de TXT (Tomorrow X Together) en Kuala Lumpur: fecha, entradas y recinto'
 description: El sábado 13 de marzo de 2027 es la fecha de Kuala Lumpur en la gira mundial 'Steal the Wind' de TXT (Tomorrow X Together). El recinto, las entradas y el calendario de 2027 figuran en la información oficial del organizador.
 quickAnswer: El sábado 13 de marzo de 2027 es la fecha de Kuala Lumpur en la gira mundial 'Steal the Wind' de TXT (Tomorrow X Together). El recinto, las entradas y el calendario de 2027 figuran en la información oficial del organizador. Esta noche en la capital malasia forma parte de la quinta gira mundial del grupo, que pasa también por Kaohsiung y Yakarta.
@@ -40,7 +40,7 @@ Cada categoría de asiento aparece con su precio en la plataforma de venta.
 
 Buena parte de los conciertos de K-pop en estadios y grandes pabellones de la ciudad han tenido como escenario el Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex), al sur del centro. En él se encuentran tanto el Estadio Nacional como un gran pabellón cubierto. Justo al lado está la estación de Bukit Jalil del LRT, en la línea Sri Petaling.
 
-El recinto de este concierto es el que figura en la información del organizador; esta guía no da nada por supuesto. Si finalmente la cita es en Bukit Jalil, el complejo queda a unos 30 minutos en LRT desde KL Sentral o desde la zona de Bukit Bintang. Al otro lado de la calle se alza Pavilion Bukit Jalil, un gran centro comercial donde los fans suelen comer y resguardarse antes de la apertura de puertas.
+El recinto de este concierto es el que figura en la información del organizador; esta guía no da nada por supuesto. Si finalmente la cita es en Bukit Jalil, el complejo queda a unos 30 minutos en LRT desde KL Sentral o desde la zona de Bukit Bintang. Para comer y resguardarse antes de la apertura de puertas, puede tomar el autobús lanzadera desde la estación de LRT de Awan Besar hasta Pavilion Bukit Jalil.
 
 ## Tormentas de tarde y el calendario de Hari Raya
 

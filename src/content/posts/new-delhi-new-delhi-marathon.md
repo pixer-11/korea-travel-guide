@@ -40,7 +40,7 @@ heroImage:
     'y': 50
 eventOffers:
   url: https://www.newdelhimarathon.com/
-updatedDate: '2026-12-22'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-22'
 ---
 ## A national marathon based at a stadium bowl
@@ -53,7 +53,7 @@ This is more than a city fun run. The organiser, NEB Sports, calls it "The Natio
 
 The Metro stops right at the stadium. JLN Stadium station is on the Violet Line. It links to the Yellow Line at Central Secretariat and runs north to Kashmere Gate.
 
-- **From Connaught Place or the airport side:** the Yellow Line goes to Central Secretariat, where the Violet Line heads south.
+- **From Connaught Place or the airport side:** take the Yellow Line to Central Secretariat for the Violet Line, changing from the Airport Express at New Delhi if coming from the airport.
 - **From South Delhi:** the Violet Line runs straight through Jangpura and Lajpat Nagar to the stadium.
 - **By car:** Uber and Ola both cover the area. Big Delhi road races usually close the roads around the venue, so drop-offs tend to happen a few blocks out.
 
@@ -70,6 +70,6 @@ Most runners treat the stadium like a base camp. Here is what they typically do:
 - **Stay close:** Lodhi Colony, Jangpura, Nizamuddin and the hotels around Khan Market are all one or two Violet Line stops away, or a short auto-rickshaw ride.
 - **Pay by phone:** UPI dominates Delhi payments, from Metro top-ups to chai stalls. Visitors without an Indian bank account usually carry a Delhi Metro smart card and some small notes for autos.
 - **Name the stadium in full:** auto drivers know it as "JLN Stadium" or "Nehru Stadium". Pragati Vihar, the neighbouring residential area, is a handy landmark.
-- **Recover nearby:** Lodhi Garden is just north across Lodhi Road, with flat paths between Mughal-era tombs that suit a cool-down walk. Humayun's Tomb is a short ride east, and Khan Market has sit-down breakfast cafés.
+- **Recover nearby:** Head west along Lodhi Road to Lodhi Garden for a cool-down walk among the historic tombs. Humayun's Tomb is a short ride east, and Khan Market has sit-down breakfast cafés.
 
 The race has four categories: marathon, half marathon, 10K and 5K. The minimum age for the marathon and half marathon is 18. The full marathon has a six-hour cut-off, and the first of its loops has to be finished within three hours. The half marathon cut-off is three and a half hours.

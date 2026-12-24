@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: '01311f252ab1'
+srcHash: '5da11ffd0f6a'
 title: Sombr「You Are the Reason」巡演墨西哥城站：日期、门票与场馆
 description: Sombr「You Are the Reason」巡演墨西哥城站的日期为2027年1月29日，场馆是位于那不勒斯区（Colonia Nápoles）的Pepsi Center WTC。
 quickAnswer: Sombr「You Are the Reason」巡演墨西哥城站的日期为2027年1月29日，地点是那不勒斯区（Colonia Nápoles）的Pepsi Center WTC。这座室内场馆坐落在起义者南大道（Avenida Insurgentes Sur）旁的世界贸易中心综合体内，从Metrobús 1号线Poliforum站步行过去只要几分钟。
@@ -42,7 +42,7 @@ Pepsi Center WTC是嵌在墨西哥世界贸易中心（World Trade Center Mexico
 - **网约车**：Uber和滴滴（DiDi）在全城都很普及，不过临近开场时，起义者南大道上的下车点会堵成一团。
 - **步行**：从孔德萨区南部或德尔巴耶区（Del Valle）过来，沿着绿树成荫的小街走，一路都是平路。
 
-这一带还有巨大的墨西哥斗牛场（Plaza México），往西几个街区则是体育城体育场（Estadio Ciudad de los Deportes）。沿起义者南大道再往南，是长满老树的下沉公园（Parque Hundido）。
+WTC以南的体育城街区（Colonia Ciudad de los Deportes）有巨大的墨西哥斗牛场（Plaza México）和体育城体育场（Estadio Ciudad de los Deportes）。沿起义者南大道再往南，是长满老树的下沉公园（Parque Hundido）。
 
 ## 散场后如何离开
 

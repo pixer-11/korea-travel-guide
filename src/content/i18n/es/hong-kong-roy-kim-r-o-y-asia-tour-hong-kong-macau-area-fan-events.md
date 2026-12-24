@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-roy-kim-r-o-y-asia-tour-hong-kong-macau-area-fan-events
-srcHash: ba2acae6aa9e
+srcHash: '28253673d1a9'
 title: 'Roy Kim Live Tour [R:O:Y] en Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: El primer concierto de Roy Kim en Hong Kong es el sábado 9 de enero de 2027 a las 18:00, en el MacPherson Stadium de Mong Kok. Entradas en Cityline y Damai.
 quickAnswer: El primer concierto de Roy Kim en Hong Kong es el sábado 9 de enero de 2027 a las 18:00, en el MacPherson Stadium (麥花臣場館), en Nelson Street, Mong Kok. Todas las localidades son de asiento. La venta general empezó el 21 de octubre de 2026 en Cityline y en la aplicación de Damai. Se llega a pie desde las estaciones de MTR Mong Kok y Mong Kok East.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Dónde se venden las entradas?
     a: En Cityline (cityline.com) y en la aplicación de Damai. La venta general empezó el 21 de octubre de 2026. Todas las entradas son de asiento; no hay zona de pie.
   - q: ¿Cómo se llega en MTR?
-    a: Por la salida E2 de la estación Mong Kok y unos diez minutos a pie, o desde Mong Kok East, en la East Rail Line, a unos cinco minutos. A Mong Kok East llegan trenes directos desde Lo Wu y Lok Ma Chau.
+    a: El trayecto a pie es más corto desde la salida E2 de Mong Kok, aunque también puede caminar desde Mong Kok East, en la East Rail Line. A Mong Kok East llegan trenes directos desde Lo Wu y Lok Ma Chau.
   - q: ¿Qué otras ciudades tiene la gira asiática?
     a: Bangkok el 16 de enero (Phenix Grand Ballroom), Taipéi el 30 de enero (Zepp New Taipei) y Tokio el 6 de febrero (Toyosu PIT).
 ---
@@ -37,13 +37,13 @@ La venta general empezó el 21 de octubre de 2026, así que conviene mirar qué 
 
 El concierto es en el **MacPherson Stadium** (麥花臣場館), una sala cubierta en el 38 de Nelson Street que gestiona la Hong Kong Playground Association. El Mong Kok Stadium (旺角大球場) es un campo de fútbol al aire libre, más al norte, junto al Mercado de las Flores. Si toma un taxi, enséñele al conductor el nombre en chino.
 
-Desde la estación Mong Kok, la salida E2 deja a unos diez minutos a pie. La estación Mong Kok East, de la East Rail Line, está más cerca: unos cinco minutos.
+Salga por la salida E2 de Mong Kok y siga a pie por Nelson Street hasta el recinto.
 
 ## Cómo llegar desde Macao o Shenzhen
 
 - **Desde Macao en ferri:** TurboJET une la Terminal del Puerto Exterior con Sheung Wan en aproximadamente una hora. Tome la Island Line hasta Central y cambie a la Tsuen Wan Line para llegar a Mong Kok.
-- **Desde Macao por el puente:** el autobús lanzadera termina en Hong Kong Port. Desde la estación de Tung Chung, vaya hasta Lai King y cambie a la Tsuen Wan Line.
-- **Desde Shenzhen:** la East Rail Line va directa desde Lo Wu y Lok Ma Chau hasta Mong Kok East, la estación más cercana a la sala.
+- **Desde Macao por el puente:** en Hong Kong Port, baje del autobús lanzadera y tome el B6 hasta la estación de Tung Chung. Desde la estación de Tung Chung, vaya hasta Lai King y cambie a la Tsuen Wan Line.
+- **Desde Shenzhen:** la East Rail Line va directa desde Lo Wu y Lok Ma Chau hasta Mong Kok East, aunque desde Mong Kok se camina menos hasta la sala.
 
 En todos los casos se pasa el control de inmigración, así que hace falta pasaporte o permiso de viaje. Como empieza a las 18:00, es posible volver la misma noche. Los trenes hacia la frontera y los últimos ferris terminan antes que las líneas urbanas: consulte el último antes del concierto o busque habitación en Mong Kok o Jordan.
 

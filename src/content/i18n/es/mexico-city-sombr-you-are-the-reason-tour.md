@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-sombr-you-are-the-reason-tour
-srcHash: '01311f252ab1'
+srcHash: '5da11ffd0f6a'
 title: 'Sombr: You Are the Reason Tour: fechas, entradas y recinto (Ciudad de México)'
 description: La gira You Are the Reason Tour de Sombr llega el 29 de enero de 2027 al Pepsi Center WTC, en la colonia Nápoles de la Ciudad de México.
 quickAnswer: La gira You Are the Reason Tour de Sombr llega el 29 de enero de 2027 al Pepsi Center WTC, en la colonia Nápoles de la Ciudad de México. Esta arena cubierta forma parte del complejo World Trade Center, sobre la avenida Insurgentes Sur. La estación Poliforum de la Línea 1 del Metrobús queda a pocos pasos.
@@ -42,7 +42,7 @@ El público también recurre a otras opciones:
 - **Viajes por aplicación**: Uber y DiDi tienen mucha presencia en toda la ciudad. Eso sí, cerca de la hora del concierto los descensos sobre la propia avenida Insurgentes se complican.
 - **A pie**: desde el sur de la Condesa o desde Del Valle, el paseo es llano y transcurre por calles laterales arboladas.
 
-En la misma zona se encuentran la Plaza México, la enorme plaza de toros, y el Estadio Ciudad de los Deportes, ambos a pocas cuadras hacia el oeste. Algo más al sur por Insurgentes queda el Parque Hundido, un parque a desnivel poblado de árboles centenarios.
+Al sur del WTC, en la colonia Ciudad de los Deportes, se encuentran la Plaza México, la enorme plaza de toros, y el Estadio Ciudad de los Deportes. Algo más al sur por Insurgentes queda el Parque Hundido, un parque a desnivel poblado de árboles centenarios.
 
 ## Cómo salir de Nápoles después del bis
 

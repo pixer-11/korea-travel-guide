@@ -43,6 +43,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: Sports Donga and WSM (co-hosts), with WSM and StoryPeak Global as co-organizers
   url: https://d-awards.world
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights, three fandoms, one roof
@@ -105,7 +106,7 @@ Contactless card is the normal way to pay around La Défense and Nanterre. A "bo
 
 Visitors coming from abroad usually stay either at La Défense itself or in neighbouring Courbevoie and Puteaux. Both are walkable to the arena. Staying central along Metro Line 1 also works, since the line runs straight back into Paris.
 
-After the encore, the La Défense platforms fill fast. Many fans walk the extra distance to Nanterre-Préfecture, or wait 20 minutes in the mall for the first rush to clear. Fans on the second night with an early flight usually plan the RER A link toward Châtelet–Les Halles, where the RER B to Charles de Gaulle airport begins.
+After the encore, the La Défense platforms fill fast. Many fans walk the extra distance to Nanterre-Préfecture, or wait 20 minutes in the mall for the first rush to clear. Fans on the second night with an early flight can take the RER A to Châtelet–Les Halles and change there for an RER B train marked Aéroport Charles de Gaulle 2 TGV.
 
 ## Dates and tickets
 

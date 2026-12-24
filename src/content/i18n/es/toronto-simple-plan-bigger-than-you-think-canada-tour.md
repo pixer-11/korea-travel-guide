@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-simple-plan-bigger-than-you-think-canada-tour
-srcHash: '0976d58068fe'
+srcHash: '69cddd04a857'
 title: 'Simple Plan en Toronto con la gira canadiense Bigger Than You Think: fecha, entradas y recinto'
 description: La gira canadiense Bigger Than You Think de Simple Plan llega a Toronto el 5 de febrero de 2027, con concierto en el Scotiabank Arena. Las entradas y el calendario están en livenation.com.
 quickAnswer: La gira canadiense Bigger Than You Think de Simple Plan pasa por Toronto el 5 de febrero de 2027, con concierto en el Scotiabank Arena. Tanto las entradas como el calendario están en livenation.com. Como teloneros figuran Yellowcard y Bowling For Soup, de modo que el cartel reúne a tres grupos emblemáticos del pop-punk de principios de los 2000. Desde Union Station se llega al recinto con un breve paseo bajo techo, y a la estación se puede ir en TTC, en GO Transit o en el UP Express desde el aeropuerto Pearson.
@@ -68,7 +68,7 @@ A menos de diez minutos a pie del pabellón hay opciones de sobra, lo que viene 
 
 - **El St. Lawrence Market**, hacia el este por Front Street, es la parada diurna por excelencia. Su plato estrella es el sándwich de peameal bacon.
 - **El Salón de la Fama del Hockey (Hockey Hall of Fame)**, en Brookfield Place, en la esquina de Front con Yonge, encaja de maravilla si ya se tiene en mente la casa de los Leafs.
-- **La CN Tower y el Ripley's Aquarium of Canada** se alzan uno junto al otro, a un corto paseo hacia el oeste pasado el Rogers Centre.
+- **La CN Tower y el Ripley's Aquarium of Canada** se alzan uno junto al otro, a un corto paseo hacia el oeste, justo antes de llegar al Rogers Centre.
 - **El Real Sports Bar & Grill**, en Maple Leaf Square, es el punto de encuentro clásico antes de los partidos y se llena en las noches de evento.
 
 Quienes pasan la noche en la ciudad suelen alojarse cerca de Union Station para volver a pie después del concierto. El Fairmont Royal York está justo enfrente de la estación, al otro lado de Front Street, y unas manzanas más al sur hay varios hoteles junto al puerto.

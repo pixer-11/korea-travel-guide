@@ -24,14 +24,14 @@ gallery: []
 tags:
   - auckland
   - event
-quickAnswer: The 8th Continent Marathon & Half Marathon Auckland takes place on January 17, 2027, at Auckland Domain, the city's oldest park, just east of the CBD between Grafton and Parnell. Grafton and Parnell train stations sit at the park's edges, so most runners and supporters come by rail rather than looking for parking. Race entries and event details are on the organiser's official site.
+quickAnswer: The 8th Continent Marathon & Half Marathon Auckland takes place on January 17, 2027, at Auckland Domain, the city's oldest park, just east of the CBD between Grafton and Parnell. Grafton and Parnell are the closest train stations to the park, so runners and supporters can come by rail without having to find parking. Race entries and event details are on the organiser's official site.
 faq:
   - q: When is the 8th Continent Marathon & Half Marathon Auckland?
     a: It takes place on Sunday, January 17, 2027.
   - q: Where does the race take place?
     a: It's based at Auckland Domain, the large park on the Pukekawa volcanic cone between Grafton and Parnell, just east of central Auckland.
   - q: How do I get to Auckland Domain on race day?
-    a: Take the train to Grafton Station or Parnell Station, which both sit at the edge of the park. You can also walk from the CBD in about 20–30 minutes. Parking inside the Domain is limited.
+    a: Take the train to Grafton Station or Parnell Station, the two closest stations to the park. You can also walk from the CBD in about 20–30 minutes. Parking inside the Domain is limited.
   - q: Where do I enter or find race details?
     a: The Y Marathon Club sells entries for the marathon and the half marathon on its own site, ymarathon.club. Late entry closes at midnight on Friday, January 15, 2027.
   - q: What is the weather usually like in Auckland in mid-January?
@@ -53,7 +53,7 @@ The Domain is not flat. Its lawns sit in the old crater bowl, and its roads clim
 
 ## Getting to Auckland Domain
 
-Rail is the easiest way in. Grafton Station is on the Domain's southwestern side and Parnell Station is on its eastern edge. From both, the walk into the park takes a few minutes.
+Rail is the easiest way in. Allow about 11 minutes to walk to the Domain from Grafton Station or 12 minutes from Parnell Station.
 
 - **From the CBD:** you can walk up from Britomart or Queen Street through Grafton Gully or Parnell in about 20–30 minutes.
 - **Driving:** there are car parks inside the Domain, but spaces are limited, and road closures around a race usually cut access further.

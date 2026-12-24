@@ -40,13 +40,14 @@ faq:
   - q: Where are tickets sold?
     a: The official ticketing page is ticketmaster.co.nz, and Live Nation New Zealand is the promoter. Ticketmaster lists prices, seating sections and set times for each night.
   - q: How do I get to Spark Arena?
-    a: Most people go by public transport. Britomart, the main train, bus and ferry hub, is about a 10-minute walk west along Quay Street and Beach Road. Parking around Quay Park fills up quickly on show nights.
+    a: Most people go by public transport. From Waitematā Station in Britomart, walk via Britomart Place and Beach Road to Mahuhu Crescent. Parking around Quay Park fills up quickly on show nights.
   - q: Is the floor standing or seated?
     a: For pop shows at Spark Arena the floor is usually general-admission standing, with tiered seats around it. Each night's layout is shown on the Ticketmaster event listing.
   - q: Where can I eat nearby before or after?
     a: Britomart's laneways and the Viaduct Harbour waterfront are a 10–15 minute walk from the arena. Both are full of restaurants and bars.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Two nights on Mahuhu Crescent
@@ -67,7 +68,7 @@ Spark Arena is Auckland's main indoor arena. It sits in Quay Park on the eastern
 
 Most people come by public transport:
 
-- **Train or bus:** Britomart, the city's main rail and bus hub, is roughly a 10-minute walk west along Quay Street and Beach Road.
+- **Train or bus:** from Waitematā Station in Britomart, follow Britomart Place and Beach Road to Mahuhu Crescent.
 - **Ferry:** the Downtown Ferry Terminal is beside Britomart, so the walk is the same for anyone coming from Devonport or Waiheke.
 - **Walking from the CBD:** Queen Street hotels are 15–20 minutes away on foot.
 - **Driving:** parking around Quay Park fills quickly on show nights, and the roads clog at the end.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: pasay-home-credit-takbo-para-sa-life-2027-manila-leg
-srcHash: '7a1f79adc05b'
+srcHash: 'f65630df40a9'
 title: 2027 Home Credit Takbo Para sa Life马尼拉站：日期、报名与场地（帕赛）
 description: 2027 Home Credit Takbo Para sa Life马尼拉站将于2027年1月17日在帕赛的SM亚洲商城综合区开跑，设16K、10K、5K和3K四个组别。
 quickAnswer: 2027 Home Credit Takbo Para sa Life马尼拉站定于2027年1月17日举行，起终点位于帕赛（Pasay）的SM亚洲商城综合区（SM MOA Complex），设16K、10K、5K和3K四个组别。报名链接和赛事详情以主办方官方渠道发布的为准。综合区紧挨着海湾，大多数跑者会打Grab或乘EDSA Carousel快速公交前往。
@@ -34,7 +34,7 @@ faq:
 综合区位于EDSA大道西端，紧邻马尼拉湾。SM亚洲商城（SM Mall of Asia）、MOA体育馆（MOA Arena）、SMX会展中心（SMX Convention Center）和海滨大道（Seaside Boulevard）步道都是这里的地标，约人碰头很方便。
 
 - **EDSA Carousel快速公交**：这条专用道线路开往PITX，途中设有Mall of Asia站。
-- **LRT-1轻轨**：离得最近的是EDSA站和Baclaran站，出站后沿EDSA大道延长线往西，换乘吉普尼或打Grab很快就到。
+- **LRT-1轻轨**：在EDSA站换乘前往Mall of Asia的吉普尼或公交车。
 - **Grab和出租车**：比赛在天亮前开跑，那时公共交通班次稀少，大家通常选择打车。由于道路封闭，下车点往往被安排在综合区外围。
 - **自驾**：MOA停车场会接待参赛车辆，但各组别同时完赛时出口容易堵车。
 

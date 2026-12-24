@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: tashkent-rayhonshow
-srcHash: 'a181a67828d8'
+srcHash: '7e7f02a7fba5'
 title: 'Rayhonshow en Taskent: fechas, entradas y recinto'
 description: Rayhonshow llega a Taskent el 18, el 19 y el 20 de enero de 2027. Las tres noches tienen lugar en el Palacio de la Amistad de los Pueblos.
-quickAnswer: Las fechas de Rayhonshow en Taskent son el 18, el 19 y el 20 de enero de 2027, y el Palacio de la Amistad de los Pueblos (Peoples' Friendship Palace) acoge las tres noches. Las entradas de «Rayhon Show 2027» se venden en iticket.uz. La parada de metro más cercana es Bunyodkor, en la línea Chilonzor, a poca distancia a pie de la sala.
+quickAnswer: Las fechas de Rayhonshow en Taskent son el 18, el 19 y el 20 de enero de 2027, y el Palacio de la Amistad de los Pueblos (Peoples' Friendship Palace) acoge las tres noches. Las entradas de «Rayhon Show 2027» se venden en iticket.uz. La parada de metro más cercana es Xalqlar Do'stligi, en la línea Chilonzor, a poca distancia a pie de la sala.
 faq:
   - q: ¿Cuáles son las fechas de Rayhonshow 2027 en Taskent?
     a: Las fechas son el 18, el 19 y el 20 de enero de 2027. Las tres noches tienen lugar en el Palacio de la Amistad de los Pueblos.
   - q: ¿Dónde se venden las entradas de Rayhonshow?
     a: Las entradas se venden en iticket.uz, la principal taquilla en línea de Uzbekistán. El sitio cuenta con una versión en inglés, y la ficha de cada noche muestra el plano de asientos y los precios.
   - q: ¿Cómo se llega en metro al Palacio de la Amistad de los Pueblos?
-    a: Hay que tomar la línea Chilonzor (la línea roja) hasta la estación Bunyodkor, a pocos minutos a pie de la sala, que se encuentra en la avenida Bunyodkor. La alternativa habitual son los taxis de Yandex Go.
+    a: Tome la línea Chilonzor (la línea roja) hasta la estación Xalqlar Do'stligi, a poca distancia a pie de la sala, en la avenida Bunyodkor. La alternativa habitual son los taxis de Yandex Go.
   - q: ¿Qué ropa conviene llevar en enero?
     a: En enero, las noches de Taskent suelen rondar los cero grados, por lo que la mayoría de la gente lleva un abrigo grueso y lo deja en el guardarropa. Los asistentes a los conciertos suelen vestir de forma arreglada más que informal.
   - q: ¿Qué hay cerca del recinto?
-    a: Junto al palacio se encuentran el Parque Nacional Alisher Navoi y el edificio del Oliy Majlis, sede del parlamento. Desde la estación Bunyodkor, la línea Chilonzor llega hasta la plaza Amir Temur, en el centro de la ciudad.
+    a: Junto al palacio se encuentran el Parque Nacional Alisher Navoi y el edificio del Oliy Majlis, sede del parlamento. Desde Xalqlar Do'stligi, la línea Chilonzor lleva directamente a la estación Amir Temur Xiyoboni, en la plaza Amir Temur del centro de la ciudad.
 ---
 
 ## Tres noches de enero con una misma cantante
@@ -37,7 +37,7 @@ La venta de entradas se concentra en una sola plataforma: **iticket.uz**, la pri
 
 Esta sala de conciertos, ejemplo del modernismo soviético, abrió sus puertas en 1981. En la ciudad se la conoce como *Xalqlar Do'stligi saroyi*. Se levanta en la avenida Bunyodkor, un amplio bulevar situado al oeste del centro, y delante tiene una gran explanada.
 
-- **Metro:** la parada más cercana es la estación Bunyodkor, en la línea Chilonzor (la línea roja), a pocos minutos a pie. Las estaciones del metro de Taskent son famosas por la decoración de sus vestíbulos, y esta línea lleva directamente a la plaza Amir Temur, en el centro.
+- **Metro:** la parada más cercana es la estación Xalqlar Do'stligi, en la línea Chilonzor (la línea roja), a poca distancia a pie. Las estaciones del metro de Taskent son famosas por la decoración de sus vestíbulos, y esta línea lleva directamente a la plaza Amir Temur, en el centro.
 - **Taxi:** en Taskent, la aplicación de transporte por excelencia es Yandex Go. Los conductores conocen el edificio por su nombre uzbeko o por el ruso (*Dvorets Druzhby Narodov*).
 - **Alrededores:** junto al palacio se extiende el Parque Nacional Alisher Navoi, donde se encuentra el edificio del Oliy Majlis, el parlamento. En el extremo opuesto del parque está la estación de metro Milliy Bog.
 

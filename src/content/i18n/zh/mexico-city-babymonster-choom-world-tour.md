@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: mexico-city-babymonster-choom-world-tour
-srcHash: '3597eb829e26'
+srcHash: 'a5ab34b24ae9'
 title: BABYMONSTER CHOOM世界巡演墨西哥城站：日期、门票与场馆
-description: BABYMONSTER CHOOM世界巡演墨西哥城站的日期为2027年3月11日（星期四），场馆是墨西哥城体育宫（Palacio de los Deportes）。这座铜色穹顶的体育馆紧邻地铁9号线Ciudad Deportiva站。
-quickAnswer: BABYMONSTER CHOOM世界巡演墨西哥城站的日期为2027年3月11日（星期四），场馆是墨西哥城体育宫（Palacio de los Deportes）。这座铜色穹顶的体育馆就在地铁9号线Ciudad Deportiva站旁边。门票信息和座位图在ticketmaster.com.mx上公布，主办方为YG娱乐（YG Entertainment）。
+description: BABYMONSTER CHOOM世界巡演墨西哥城站的日期为2027年3月11日（星期四），场馆是墨西哥城体育宫（Palacio de los Deportes）。从地铁9号线Velódromo站步行不远就能到达这座铜色穹顶的体育馆。
+quickAnswer: BABYMONSTER CHOOM世界巡演墨西哥城站的日期为2027年3月11日（星期四），场馆是墨西哥城体育宫（Palacio de los Deportes）。从地铁9号线Velódromo站步行不远就能到达这座铜色穹顶的体育馆。门票信息和座位图在ticketmaster.com.mx上公布，主办方为YG娱乐（YG Entertainment）。
 faq:
   - q: BABYMONSTER的CHOOM世界巡演墨西哥城站在哪天举行？地点在哪里？
     a: 墨西哥城站的日期为2027年3月11日（星期四），场馆是体育宫（Palacio de los Deportes），位于伊斯塔卡尔科区（Iztacalco）的马格达莱纳·米斯乌卡体育城（Ciudad Deportiva Magdalena Mixhuca）内。
   - q: 门票在哪里出售？
     a: 官方售票页面是墨西哥Ticketmaster（ticketmaster.com.mx）。本场演出的票档、座位图、票价和入场时间都公布在该页面上。
   - q: 去体育宫怎么走最方便？
-    a: 乘坐地铁9号线（棕色线）到Ciudad Deportiva站，出站就是场馆。从Velódromo站步行过去也不远。9号线在Chabacano站可换乘2号线，在Pantitlán站可换乘1号线。
+    a: 乘坐地铁9号线（棕色线）到Velódromo站，出站后步行不远就到场馆。9号线在Chabacano站可换乘2号线，在Pantitlán站可换乘1号线。
   - q: 散场后观众一般怎么回去？
     a: 体育馆散场时网约车价格会上涨，所以不少歌迷先步行到Velódromo地铁站或高架快速路（Viaducto）一带再叫车。地铁大约午夜停运，晚走的观众通常提前安排好回程车辆。
   - q: 开演前场馆外面有什么活动？
@@ -69,7 +69,7 @@ BABYMONSTER是YG娱乐旗下的女子组合，2023年凭《Batter Up》出道，
 
 2027年3月11日是星期四，前往场馆的路上正赶上晚高峰。
 
-最直接的方式是坐地铁。**9号线（棕色线）Ciudad Deportiva站**紧挨着体育园区；同一条线的上一站**Velódromo**，步行过去也不远。9号线在Chabacano站与2号线换乘，在Pantitlán站与1号线换乘，从历史中心区（Centro Histórico）、罗马区（Roma）或孔德萨区（Condesa）过来都很方便。
+最直接的方式是坐地铁。乘坐**9号线（棕色线）**到**Velódromo**站，出站后步行不远就到体育宫。9号线在Chabacano站与2号线换乘，在Pantitlán站与1号线换乘，从历史中心区（Centro Histórico）、罗马区（Roma）或孔德萨区（Condesa）过来都很方便。
 
 演出当晚，高架快速路和马格达莱纳·米斯乌卡周边交通十分拥堵。开车或打网约车来的观众，大多在几个街区外下车，再步行前往。
 

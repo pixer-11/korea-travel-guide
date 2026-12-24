@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-tokyo-esports-festa-2027
-srcHash: '65663de1d82c'
+srcHash: 'a794f3ec8fb3'
 title: 'Tokyo eSports Festa 2027: fechas, entradas y sede (Tokio)'
 description: Las fechas del Tokyo eSports Festa 2027 son del viernes 22 al domingo 24 de enero de 2027. La sede es el Foro Internacional de Tokio (Tokyo International Forum), en sus salas E y B7, en el barrio de Marunouchi.
 quickAnswer: Las fechas del Tokyo eSports Festa 2027 son del viernes 22 al domingo 24 de enero de 2027, y su sede es el Foro Internacional de Tokio (Tokyo International Forum), en las salas E y B7, en el barrio tokiota de Marunouchi. Entre los torneos del programa figuran Street Fighter 6, eFootball, Gran Turismo 7, Puyo Puyo eSports, Taiko no Tatsujin y Puzzle & Dragons. En su web oficial, el comité organizador del Tokyo eSports Festa publica el calendario y las condiciones de acceso.
@@ -44,7 +44,7 @@ Con una tarjeta Suica o Pasmo se puede viajar en todas estas líneas.
 
 ## Cómo moverse entre las salas E y B7
 
-El evento ocupa dos espacios independientes. La sala E es el gran pabellón de exposiciones subterráneo del Foro, mientras que la B7 se encuentra en la séptima planta del edificio B. Para pasar de una a otra hay que usar las escaleras mecánicas y los ascensores del Foro y cruzar a pie el patio abierto que las separa.
+El evento ocupa dos espacios independientes. La sala E es el gran pabellón de exposiciones subterráneo del Foro, mientras que la B7 se encuentra en la séptima planta del edificio B. Desde la sala E, siga las indicaciones hacia la sala B7 por el vestíbulo subterráneo y suba por las escaleras mecánicas o en ascensor.
 
 Casi todos los visitantes eligen sala según el juego que les interesa y, en lugar de ir y venir, suelen quedarse durante todo un cuadro eliminatorio. Como la señalización está mayoritariamente en japonés, conviene saber reconocer los títulos escritos en caracteres japoneses: ストリートファイター6 es Street Fighter 6; 太鼓の達人, Taiko no Tatsujin, y ぷよぷよ, Puyo Puyo.
 
@@ -54,6 +54,6 @@ En los eventos de deportes electrónicos japoneses, el público aclama con fuerz
 
 Para comer no hace falta alejarse mucho. Entre semana, al mediodía, es habitual que se instalen furgonetas de comida en el patio arbolado del Foro, que además cuenta con cafeterías y restaurantes en la planta baja y en el sótano.
 
-Bajo las vías elevadas de JR en Yurakucho, los arcos de ladrillo están llenos de pequeñas barras de brochetas de pollo (yakitori) y de tabernas japonesas (izakaya). Es el lugar clásico para tomar una brocheta y una cerveza a la salida del trabajo, ideal cuando terminan las partidas del viernes. Al otro lado de las vías, a un corto paseo hacia el suroeste, empieza Ginza, cuyos grandes almacenes esconden en el sótano sus zonas gastronómicas.
+Bajo las vías elevadas de JR en Yurakucho, los arcos de ladrillo están llenos de pequeñas barras de brochetas de pollo (yakitori) y de tabernas japonesas (izakaya). Es el lugar clásico para tomar una brocheta y una cerveza a la salida del trabajo, ideal cuando terminan las partidas del viernes. Al otro lado de las vías, a un corto paseo, empieza Ginza, cuyos grandes almacenes esconden en el sótano sus zonas gastronómicas.
 
-Si prefiere un paseo más tranquilo, a 10 minutos hacia el oeste están los Jardines Orientales del Palacio Imperial y los fosos que bordean la avenida Hibiya-dori. Quienes vienen de fuera de Tokio suelen alojarse cerca de la estación de Tokio, en Ginza o en Yurakucho, y así tienen ambas salas a un paseo durante las tres jornadas.
+Si prefiere un paseo más tranquilo, recorra los fosos de Hibiya-dori o siga hasta la puerta Ote-mon para visitar los Jardines Orientales del Palacio Imperial, que cierran los viernes. Quienes vienen de fuera de Tokio suelen alojarse cerca de la estación de Tokio, en Ginza o en Yurakucho, y así tienen ambas salas a un paseo durante las tres jornadas.

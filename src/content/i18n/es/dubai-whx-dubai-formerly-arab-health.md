@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: dubai-whx-dubai-formerly-arab-health
-srcHash: '4011d939852d'
+srcHash: '9d009ef57571'
 title: 'WHX Dubai (antes Arab Health): fechas, entradas y sedes en Dubái'
 description: 'Las fechas de WHX Dubai (antes Arab Health) son del 25 al 28 de enero de 2027, de lunes a jueves. La feria se reparte entre dos sedes de Dubái: el Dubai Exhibition Centre, en Expo City, y el Dubai World Trade Centre.'
-quickAnswer: 'Las fechas de WHX Dubai (antes Arab Health) son del 25 al 28 de enero de 2027, de lunes a jueves. La feria se reparte entre dos sedes de Dubái: el Dubai Exhibition Centre, en Expo City, y el Dubai World Trade Centre. En la web del organizador, worldhealthexpo.com, figuran la inscripción, las entradas y el programa. Como cada recinto queda en un extremo de la Línea Roja del metro, la mayoría de los asistentes organiza sus jornadas por sedes.'
+quickAnswer: 'Las fechas de WHX Dubai (antes Arab Health) son del 25 al 28 de enero de 2027, de lunes a jueves. La feria se reparte entre dos sedes de Dubái: el Dubai Exhibition Centre, en Expo City, y el Dubai World Trade Centre. En la web del organizador, worldhealthexpo.com, figuran la inscripción, las entradas y el programa. Como los dos recintos quedan bastante separados en la Línea Roja del metro, la mayoría de los asistentes organiza sus jornadas por sedes.'
 faq:
   - q: ¿Cuándo es WHX Dubai 2027?
     a: Las fechas son del 25 al 28 de enero de 2027, de lunes a jueves. El organizador publica el horario de cada jornada y el programa de conferencias en worldhealthexpo.com.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se consiguen entradas para WHX Dubai?
     a: Para acceder hay que inscribirse y obtener una acreditación en la web del organizador, worldhealthexpo.com. Allí aparecen todas las modalidades, tanto para visitantes como para congresistas y expositores, y también se publican las tarifas de las conferencias.
   - q: ¿Qué estaciones de metro dan servicio a los recintos?
-    a: Al Dubai World Trade Centre se llega por la estación World Trade Centre, en la Línea Roja. Al Dubai Exhibition Centre le corresponde la estación Expo 2020, final del ramal Expo de esa misma línea. Para ir de un recinto a otro hay que hacer transbordo en Jabal Ali.
+    a: Al Dubai World Trade Centre se llega por la estación World Trade Centre, en la Línea Roja. Al Dubai Exhibition Centre le corresponde la estación Expo 2020, final del ramal Expo de esa misma línea. Puede ir de un recinto a otro en la Línea Roja sin hacer transbordo.
   - q: ¿WHX Dubai es el mismo evento que Arab Health?
     a: Sí. WHX Dubai es la feria profesional del sector sanitario que antes se llamaba Arab Health y que ahora lleva el nombre de World Health Expo.
 ---
@@ -47,7 +47,7 @@ La Línea Roja (Red Line) del metro de Dubái comunica ambos recintos. La mayor�
 
 - **Al Dubai World Trade Centre:** desde la estación World Trade Centre, en la Línea Roja, un pasaje cubierto lleva hacia los pabellones de exposición.
 - **A Expo City:** la estación Expo 2020, final del ramal Expo de la Línea Roja, está junto al mismo recinto.
-- **De un recinto a otro:** en la Línea Roja, los trenes con destino Expo 2020 se desvían en la estación Jabal Ali. Quienes viajan en dirección a UAE Exchange cambian allí de tren.
+- **De un recinto a otro:** en World Trade Centre, tome un tren de la Línea Roja con destino Expo 2020 y siga hasta la última parada.
 
 En metro, el trayecto de puerta a puerta entre ambos recintos ronda la hora. Por eso, quienes tienen que estar en las dos sedes suelen dedicar cada jornada a una sola en lugar de ir y venir. A la salida de ambos recintos hay colas de taxis oficiales de la RTA, y por toda la ciudad funcionan además Careem y Uber.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-buena-vista-social-club-legacy-concert
-srcHash: '1e277e1b1127'
+srcHash: '51608e1f2fb7'
 title: 'Concierto de Buena Vista Social Club Legacy en Dubái: fechas, entradas y recinto'
 description: El concierto de Buena Vista Social Club Legacy en Dubái tiene una única fecha, el 24 de enero de 2027, y su escenario es la Dubai Opera, en el centro de Dubái (Downtown Dubai).
 quickAnswer: El concierto de Buena Vista Social Club Legacy en Dubái tiene una única fecha, el 24 de enero de 2027, y su escenario es la Dubai Opera, en el centro de Dubái (Downtown Dubai). Las entradas y la ficha del evento de 2027 figuran en la web oficial del recinto, dubaiopera.com. La mayoría del público llega en taxi o en la Línea Roja (Red Line) del metro hasta la estación Burj Khalifa/Dubai Mall, desde donde continúa a pie por el bulevar.
@@ -40,9 +40,9 @@ Casi todos los cantantes e instrumentistas originales eran veteranos de La Haban
 
 Varios de aquellos fundadores han fallecido desde entonces, y de ahí el apellido «Legacy»: más que reunir de nuevo a los protagonistas de 1996, el proyecto mantiene vivo su repertorio. Entre las canciones más célebres del álbum figuran «Chan Chan», «El Cuarto de Tula», «Candela» y «Dos Gardenias».
 
-## El edificio al final del bulevar
+## El edificio del bulevar
 
-La Dubai Opera se encuentra en el Opera District de Downtown Dubai, en el extremo sur del Sheikh Mohammed bin Rashid Boulevard. Al otro lado del Burj Lake, a un corto paseo, quedan el Dubai Mall y el Burj Khalifa.
+La Dubai Opera se encuentra en Sheikh Mohammed bin Rashid Boulevard, en el Opera District de Downtown Dubai, a un corto paseo del Dubai Mall y el Burj Khalifa.
 
 Toda la arquitectura remite al dau. La fachada acristalada hace las veces de proa. En el interior, la madera de tonos cálidos reviste el auditorio y los anfiteatros se elevan en curva sobre la platea. Se trata de una sala transformable, que puede funcionar como teatro con butacas o abrirse en una planta diáfana. El plano de asientos de este concierto aparece junto a las entradas en dubaiopera.com.
 
@@ -85,7 +85,7 @@ El concierto puede ser el eje de toda una velada en el centro:
 
 - **Dubai Mall:** queda a un corto paseo. Alberga el Dubai Aquarium y numerosas zonas de restauración para una cena rápida antes del concierto.
 - **Souk Al Bahar:** un zoco de estilo árabe al otro lado del lago, con terrazas de restaurantes frente a la fuente.
-- **Burj Khalifa:** los miradores At the Top están en la zona de la base, junto al centro comercial. Su horario varía a lo largo del año y figura en la web oficial.
+- **Burj Khalifa:** entre por la planta baja inferior (LG) del Dubai Mall y tome el ascensor hasta los miradores At the Top de la torre. Su horario varía a lo largo del año y figura en la web oficial.
 - **Burj Park:** una amplia explanada de césped junto al lago donde la gente se sienta a contemplar los espectáculos de luces de la torre.
 
-Quien se aloje en algún hotel del centro puede volver a pie después de los bises. La alternativa más económica suele ser Business Bay, justo al otro lado de Al Khail Road y a un breve trayecto en taxi.
+Quien se aloje en algún hotel del centro puede volver a pie después de los bises. Otra opción habitual es Business Bay, junto a Downtown Dubai y a un breve trayecto en taxi.

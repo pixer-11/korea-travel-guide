@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: mumbai-tata-mumbai-marathon
-srcHash: 'a28a39360b24'
+srcHash: '598049fcca79'
 title: 'Maratón Tata de Bombay: fechas, inscripciones y sede (Bombay)'
-description: El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon). Las pruebas principales salen y llegan al sur de la ciudad, en torno a la estación Chhatrapati Shivaji Maharaj Terminus (CSMT) y al Azad Maidan.
-quickAnswer: 'El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon). Las pruebas principales salen y llegan al sur de la ciudad, en torno a la estación Chhatrapati Shivaji Maharaj Terminus (CSMT) y al Azad Maidan. No se venden entradas: para correr hay que inscribirse en la web oficial de la carrera, gestionada por la organizadora Procam International. Seguir la prueba desde la calle es gratis, y el lugar clásico para hacerlo es Marine Drive.'
+description: El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon). El maratón sale de la estación Chhatrapati Shivaji Maharaj Terminus (CSMT) y el medio maratón suele salir de Mahim Reti Bunder.
+quickAnswer: 'El 17 de enero de 2027 se celebra en Bombay la 22.ª edición del Maratón Tata de Bombay (Tata Mumbai Marathon). El maratón sale de la estación Chhatrapati Shivaji Maharaj Terminus (CSMT) y el medio maratón suele salir de Mahim Reti Bunder. No se venden entradas: para correr hay que inscribirse en la web oficial de la carrera, gestionada por la organizadora Procam International. Seguir la prueba desde la calle es gratis, y el lugar clásico para hacerlo es Marine Drive.'
 faq:
   - q: ¿Cuándo se celebra el Maratón Tata de Bombay 2027?
     a: La 22.ª edición tendrá lugar en Bombay el domingo 17 de enero de 2027. Las salidas se dan a primera hora de la mañana, antes de que aprieten el calor y la humedad.
   - q: ¿Cómo se consigue una entrada o un dorsal?
     a: Los corredores se inscriben en la web oficial del Maratón Tata de Bombay, a cargo de la organizadora Procam International, donde figuran las categorías, las condiciones de inscripción y las cuotas. El público no necesita entrada para ver la carrera desde la calle.
   - q: ¿Dónde están la salida y la meta?
-    a: Las pruebas principales salen y llegan al sur de Bombay, en torno a la CSMT y al Azad Maidan. El recorrido del maratón completo discurre por Marine Drive, pasa junto a Haji Ali y cruza el puente marítimo Bandra-Worli (Bandra-Worli Sea Link).
+    a: El maratón sale de la CSMT, mientras que el medio maratón suele salir de Mahim Reti Bunder y terminar en el sur de Bombay. El recorrido del maratón completo discurre por Marine Drive, pasa junto a Haji Ali y cruza el puente marítimo Bandra-Worli (Bandra-Worli Sea Link).
   - q: ¿Cuál es la mejor manera de llegar al recorrido el día de la carrera?
-    a: Lo más práctico es el tren de cercanías, ya que la carrera obliga a cortar el tráfico en buena parte del sur de Bombay. Para la salida y la meta, conviene bajarse en CSMT; para Marine Drive, en Churchgate o Marine Lines, y para Haji Ali, en Mahalaxmi.
+    a: Lo más práctico es el tren de cercanías, ya que la carrera obliga a cortar el tráfico en buena parte del sur de Bombay. Para la salida del maratón y la zona de meta, bájese en CSMT, para Marine Drive, en Churchgate o Marine Lines, y para Haji Ali, en Mahalaxmi.
   - q: ¿Cuál es el mejor sitio para ver la carrera?
     a: Desde el paseo marítimo de Marine Drive se disfruta de vistas largas y despejadas. La zona de meta, junto al Azad Maidan, es la que reúne más público y más bullicio.
 ---
@@ -42,7 +42,7 @@ El público suele agolparse en Marine Drive, donde el murete del paseo marítimo
 
 La mañana de la carrera hay calles cortadas en buena parte del sur de Bombay, por lo que casi todo el mundo se desplaza en tren de cercanías:
 
-- **CSMT** (líneas Central y Harbour), para la zona de salida y meta
+- **CSMT** (líneas Central y Harbour), para la salida del maratón y la zona de meta
 - **Churchgate** y **Marine Lines** (línea Western), para Marine Drive
 - **Mahalaxmi** (línea Western), para el tramo de Haji Ali
 

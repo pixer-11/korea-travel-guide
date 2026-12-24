@@ -23,16 +23,16 @@ gallery: []
 tags:
   - ras al khaimah
   - event
-quickAnswer: RAKNYE New Year's Eve Festival in Ras Al Khaimah is free, and the date is December 31, 2026, at Jais Festival Ground. The festival opens at 4 PM, and the RAK NYE Sky Show of fireworks and drones is at midnight. Visitors usually treat it as an evening out, and Ras Al Khaimah is roughly an hour's drive north of Dubai.
+quickAnswer: RAKNYE New Year's Eve Festival in Ras Al Khaimah is free, and the date is December 31, 2026, at Jais Festival Ground. The festival opens at 4 PM, and the RAK NYE Sky Show of fireworks and drones is at midnight. Visitors usually make an evening of it, taking the festival shuttle from the Exit 122 car park.
 faq:
   - q: When and where is RAKNYE 2026?
     a: The date is December 31, 2026, and the venue is Jais Festival Ground in Ras Al Khaimah. The festival opens at 4 PM and the RAK NYE Sky Show is at midnight.
   - q: Do I need a ticket for RAKNYE?
-    a: 'No ticket purchase is involved: RAKNYE is a free New Year''s Eve festival. Food and drink on site are paid separately, and prices are shown at the stalls.'
+    a: You don’t need a ticket, but everyone attending must register in advance, including children. Food and drink on site are paid separately, and prices are shown at the stalls.
   - q: What is the RAK NYE Sky Show?
     a: It is the midnight finale, combining fireworks with a drone display. Lit drones fly in formation to make shapes and images while pyrotechnics go off around them.
   - q: How do people get to Ras Al Khaimah from Dubai for New Year's Eve?
-    a: Most drive or take a taxi north along Emirates Road (E311), roughly an hour in normal traffic and much longer on the night. Many visitors stay overnight in Ras Al Khaimah, since January 1 is a UAE public holiday.
+    a: Drive or take a taxi via E311 to the Exit 122 car park, then take the shuttle to the festival. Many visitors stay overnight in Ras Al Khaimah, since January 1 is a UAE public holiday.
   - q: What should I wear to RAKNYE?
     a: Modest clothing, with shoulders and knees covered, suits UAE public events. December evenings cool down after dark, so regulars bring a light jacket for the hours before midnight.
 aiGenerated: true
@@ -40,6 +40,7 @@ draft: false
 eventOrganizer:
   name: Ras Al Khaimah Tourism Development Authority (RAKTDA)
   url: https://raktda.com
+updatedDate: '2026-12-24'
 ---
 
 Eight hours separate the gates from the countdown. RAKNYE opens at 4 PM on December 31, 2026, while the sun is still well above the Hajar foothills. The moment everyone comes for is the RAK NYE Sky Show at midnight, and the festival fills the whole afternoon and evening in between.
@@ -70,11 +71,11 @@ The venue takes its name from Jebel Jais, the UAE's highest mountain, which rise
 
 RAKNYE costs nothing to attend, so there is no ticket price to budget for. That openness also means very large crowds. Ras Al Khaimah's New Year fireworks have drawn visitors from across the Emirates for years, and earlier editions have chased Guinness World Records with their displays.
 
-Because entry is free, the limiting factor is space and traffic, not tickets. Attendees who want a clear sightline for midnight usually settle in during the evening rather than walking in at 11:30pm. Food and drink on site are paid for separately; prices are shown at the individual stalls.
+Everyone needs a registration QR code to enter the car park, board the shuttle and get into the festival. Attendees who want a clear sightline for midnight usually settle in during the evening rather than walking in at 11:30pm. Food and drink on site are paid for separately; prices are shown at the individual stalls.
 
 ## Getting to Ras Al Khaimah on the Last Night of the Year
 
-Ras Al Khaimah has no metro. Most people arrive by car or taxi. From Dubai the drive north runs along Emirates Road (E311) and takes roughly an hour in normal traffic. On New Year's Eve it is not normal traffic.
+Ras Al Khaimah has no metro. Most people arrive by car or taxi. From Dubai, take E311 to Exit 119 and follow Al Shuhada Road towards the Exit 122 car park, where the festival shuttle leaves. Allow extra time for traffic on New Year's Eve.
 
 Common approaches:
 

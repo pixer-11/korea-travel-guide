@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-algs-2027-championship-apex-legends
-srcHash: 'cf7ebf409209'
+srcHash: '2c5919f304df'
 title: 'ALGS 2027 Championship (Apex Legends): fechas, entradas y sede en Sapporo'
 description: Las fechas del ALGS 2027 Championship (Apex Legends) son del 28 al 31 de enero de 2027, y la sede es el Daiwa House PREMIST DOME de Sapporo.
 quickAnswer: Las fechas del ALGS 2027 Championship (Apex Legends) son del 28 al 31 de enero de 2027, y la sede es el Daiwa House PREMIST DOME de Sapporo. Electronic Arts y Respawn Entertainment publican las entradas y el programa diario en los canales oficiales de la ALGS. Para llegar al estadio, la mayoría de los aficionados toma el metro de la línea Toho hasta la estación de Fukuzumi y después camina unos 10 minutos.
@@ -69,7 +69,7 @@ Pagar no supone ningún problema para el visitante extranjero:
 
 ## Ramen de miso tras la última partida
 
-Sapporo es la cuna del ramen de miso, y así suele terminar la noche. Después de cuatro días viendo cómo se cierran los anillos de la zona, la mayoría de los aficionados vuelve a Susukino, el principal barrio de ocio nocturno de la ciudad. Está a dos paradas de Odori en la línea Toho, o a un corto paseo a pie.
+Sapporo es la cuna del ramen de miso, y así suele terminar la noche. Después de cuatro días viendo cómo se cierran los anillos de la zona, la mayoría de los aficionados vuelve a Susukino, el principal barrio de ocio nocturno de la ciudad. Está a una parada de Odori en la línea Namboku, o a un corto paseo a pie.
 
 Cerca del cruce de Susukino se encuentra Ganso Ramen Yokocho, un estrecho callejón repleto de diminutas barras de ramen. Los cuencos llegan con un caldo espeso de miso, a menudo coronado con brotes de soja y maíz dulce y, a veces, con una nuez de mantequilla. Las noches de más ajetreo toca esperar un poco en la calle. Dentro, los taburetes se alinean uno junto a otro y se conversa en voz baja.
 

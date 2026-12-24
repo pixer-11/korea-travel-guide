@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-kenshi-yonezu-world-tour
-srcHash: '68c25fcc39ae'
+srcHash: 'b3c45bbfd5b6'
 title: 'Gira mundial de Kenshi Yonezu: fechas, entradas y recinto (Incheon)'
 description: La gira mundial de Kenshi Yonezu llega al INSPIRE Arena de Incheon los días 14, 16 y 17 de enero de 2027. Las entradas se venden por los canales oficiales de la gira.
 quickAnswer: La gira mundial de Kenshi Yonezu tiene tres fechas en el INSPIRE Arena de Incheon, los días 14, 16 y 17 de enero de 2027, y las entradas se venden por los canales oficiales de la gira. El recinto forma parte del complejo INSPIRE, en la isla de Yeongjong, a poca distancia del Aeropuerto Internacional de Incheon. Por eso la mayoría de los seguidores llega desde Seúl en AREX, el tren del aeropuerto.
@@ -51,7 +51,7 @@ La mayoría del público viene desde Seúl en AREX, el tren del aeropuerto, que 
 Algunos datos prácticos:
 
 - En las terminales del aeropuerto hay taxis esperando a cualquier hora del día y de la noche.
-- La estación de Unseo, una parada antes del aeropuerto en la línea AREX, se encuentra en plena zona hotelera de la isla.
+- La estación de Unseo, dos paradas antes de la terminal 1 y tres antes de la terminal 2 en el servicio de AREX que para en todas las estaciones, se encuentra en plena zona hotelera de la isla.
 - Para llegar en coche desde Seúl hay que cruzar uno de los largos puentes sobre el mar que conducen a Yeongjong, y todos ellos son de peaje.
 
 El verdadero problema es la hora de salida. El AREX no funciona toda la noche y el trayecto de vuelta al centro de Seúl dura alrededor de una hora. Por eso muchos seguidores optan por quedarse en la isla, ya sea en los hoteles de INSPIRE, en los alrededores de Unseo o en Paradise City, el otro gran complejo turístico cercano al aeropuerto.

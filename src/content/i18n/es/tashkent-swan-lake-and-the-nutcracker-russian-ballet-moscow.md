@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-swan-lake-and-the-nutcracker-russian-ballet-moscow
-srcHash: 'a9385a8dbc52'
+srcHash: 'b989315ee7cd'
 title: 'El lago de los cisnes y El cascanueces (Ballet Ruso de Moscú): fechas, entradas y recinto en Taskent'
 description: 'El Ballet Ruso de Moscú lleva El lago de los cisnes y El cascanueces al Palacio de la Amistad de los Pueblos de Taskent el 26 y el 27 de diciembre de 2026: el día 26 se representa El lago de los cisnes y el 27, El cascanueces.'
 quickAnswer: 'Las fechas de El lago de los cisnes y El cascanueces (Ballet Ruso de Moscú) en el Palacio de la Amistad de los Pueblos de Taskent son el 26 y el 27 de diciembre de 2026: el día 26 corresponde a El lago de los cisnes y el 27, a El cascanueces. Ambos ballets corren a cargo del Teatro Académico Estatal de Moscú «Ballet Ruso», y cada función requiere su propia entrada. El palacio, situado en la línea Chilonzor del metro y junto al Parque Nacional Alisher Navoi, suele alcanzarse en metro o en taxi.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Qué días se representan El lago de los cisnes y El cascanueces en Taskent?
     a: El lago de los cisnes corresponde al 26 de diciembre de 2026, y El cascanueces, al 27 de diciembre de 2026. Ambos los baila el Teatro Académico Estatal de Moscú «Ballet Ruso» en el Palacio de la Amistad de los Pueblos. La hora de inicio figura impresa en cada entrada.
   - q: ¿Cómo se llega al Palacio de la Amistad de los Pueblos?
-    a: En la línea Chilonzor (roja) del metro hay que bajarse en la estación contigua a la plaza de la Amistad, a una parada de Paxtakor. En los mapas aparece como Xalqlar Do'stligi o como Bunyodkor. Los taxis de Yandex Go también son una buena opción, aunque al terminar el espectáculo la plaza se llena de gente.
+    a: En la línea Chilonzor (roja) del metro hay que bajarse en la estación contigua a la plaza de la Amistad, a una parada de Paxtakor. Bájese en Xalqlar Do'stligi y tome la salida a la plaza de la Amistad. Los taxis de Yandex Go también son una buena opción, aunque al terminar el espectáculo la plaza se llena de gente.
   - q: ¿Qué función resulta más adecuada para los niños?
     a: 'El cascanueces es más corto y está lleno de escenas ágiles y coloridas: la fiesta de Navidad, la batalla contra el Rey de los Ratones, los copos de nieve y el Hada de Azúcar. Por eso suele ser la elección de las familias. El lago de los cisnes es más largo y más dramático.'
   - q: ¿Cómo conviene vestirse y qué se hace con el abrigo?
@@ -36,7 +36,7 @@ Dado que el palacio acoge habitualmente conciertos de música pop y actos oficia
 
 ## Cómo llegar a la plaza de la Amistad
 
-Lo más sencillo es ir en metro. El palacio se encuentra en la **línea Chilonzor** (la roja), a una parada de Paxtakor. La estación contigua a la plaza ha cambiado de nombre en más de una ocasión, de modo que en los mapas puede aparecer como Xalqlar Do'stligi o como Bunyodkor.
+Lo más sencillo es ir en metro. El palacio se encuentra en la **línea Chilonzor** (la roja), a una parada de Paxtakor. Bájese en Xalqlar Do'stligi y tome la salida a la plaza que hay delante del palacio.
 
 Las estaciones del metro de Taskent, con sus lámparas de araña, sus mármoles y sus mosaicos temáticos, son por sí mismas un atractivo turístico. El trayecto sirve, de paso, como visita.
 

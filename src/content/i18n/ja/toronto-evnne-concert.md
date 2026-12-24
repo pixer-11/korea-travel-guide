@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: toronto-evnne-concert
-srcHash: 'a93299b0a9aa'
+srcHash: '16ed77d5d0a1'
 title: EVNNEトロント公演：日程・チケット・会場ガイド
 description: EVNNEのファンコンサートツアー「ONE TAKE」のトロント公演は、2027年1月15日（金）午後6時30分から、クイーン・ストリート・イースト735番地のジ・オペラハウス（The Opera House）が会場です。
 quickAnswer: EVNNEのファンコンサートツアー「ONE TAKE」のトロント公演は、2027年1月15日（金）午後6時30分から、735 Queen Street Eastのジ・オペラハウス（The Opera House）が会場です。日程とチケットのリンクは、ライブ・ネイション（Live Nation）がlivenation.comに掲載しています。路面電車501番クイーン線の停留所から会場の入口までは歩いてすぐです。
@@ -32,7 +32,7 @@ EVNNEは、Mnetのサバイバル番組『BOYS PLANET』の出演者によって
 
 ## 735 Queen Street Eastへのアクセス
 
-会場は、ドン川（Don River）のすぐ東側、レスリービル（Leslieville）とリバーサイド（Riverside）の間にあります。来場者の多くはTTC（トロント交通局）を利用します。
+会場は、ドン川（Don River）のすぐ東側にあるリバーサイド（Riverside）地区にあります。来場者の多くはTTC（トロント交通局）を利用します。
 
 - **路面電車501番クイーン線：** クイーン・ストリート沿いを走り、入口から歩いてすぐの停留所に停まります。
 - **地下鉄2号線（ブロア・ダンフォース線）でブロードビュー駅（Broadview Station）へ：** 駅からは路面電車504番キング線でブロードビュー・アベニューを南へ下り、クイーン・ストリートで降りたら東へ少し歩きます。

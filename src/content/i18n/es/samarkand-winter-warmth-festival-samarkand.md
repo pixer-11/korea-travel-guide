@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: samarkand-winter-warmth-festival-samarkand
-srcHash: '8d0ea0e8a7a6'
+srcHash: '2c1d9559fa0a'
 title: 'Festival Calor de Invierno de Samarcanda: fechas, entradas y lugar'
 description: La edición de 2026 del Festival Calor de Invierno de Samarcanda corresponde a diciembre de 2026, junto a la plaza de Registán, en el casco antiguo de la ciudad.
 quickAnswer: La edición de 2026 del Festival Calor de Invierno (Winter Warmth Festival) de Samarcanda corresponde a diciembre de 2026, y su escenario son los alrededores de la plaza de Registán, en el casco antiguo de la ciudad. Las fechas concretas varían de un año a otro. Se trata de un festival gastronómico de temporada dedicado a la shurpa, los manty y los kebabs, que se monta cada diciembre haga el tiempo que haga.
@@ -44,7 +44,7 @@ Casi todo llega acompañado de un **non** redondo. La versión de Samarcanda goz
 
 La mayoría de los visitantes llega a Samarcanda desde Taskent en el tren de alta velocidad Afrosiyob, que tarda algo más de dos horas. La estación de ferrocarril de Samarcanda se encuentra en la zona más moderna de la ciudad, al noroeste. Desde allí, el trayecto en taxi hasta el Registán es corto, y Yandex Go funciona en toda la ciudad.
 
-El propio Registán queda junto al bulevar de la Universidad (University Boulevard) y a la calle peatonal de Taskent (Tashkent Street). Quienes se alojan en el casco antiguo suelen ir sin más a pie. Todas las casas de huéspedes de los alrededores de Gur-e-Amir y Bibi-Khanym están a un cómodo paseo.
+La plaza del Registán da a la calle Registán, junto a la calle peatonal Islam Karimov, antes llamada calle de Taskent. Quienes se alojan en el casco antiguo suelen ir sin más a pie. Todas las casas de huéspedes de los alrededores de Gur-e-Amir y Bibi-Khanym están a un cómodo paseo.
 
 ## Comer a la manera de Samarcanda
 
@@ -62,6 +62,6 @@ Casi todo el mundo acude bien abrigado, con abrigo, gorro y guantes. En diciembr
 
 Las tres madrasas enmarcan la plaza. La de Ulugh Beg, en el lado oeste, data de la década de 1420. Frente a ella, la de Sher-Dor es conocida por los mosaicos de tigres y soles que decoran su portada. Entre ambas se alza la de Tilya-Kori, cuya mezquita tiene el interior dorado.
 
-Siguiendo hacia el noreste por la calle de Taskent se llega a la mezquita de Bibi-Khanym, la enorme mezquita aljama de Tamerlán. Justo al lado está el bazar de Siab (Siab Bazaar), donde se venden frutos secos, fruta deshidratada y más non durante todo el año. Gur-e-Amir, el mausoleo de Tamerlán, queda a un corto paseo al suroeste del Registán, y su cúpula azul acanalada lo hace fácil de reconocer.
+Siguiendo hacia el noreste por la calle Islam Karimov se llega a la mezquita de Bibi-Khanym, la enorme mezquita aljama de Tamerlán. Justo al lado está el bazar de Siab (Siab Bazaar), donde se venden frutos secos, fruta deshidratada y más non durante todo el año. Gur-e-Amir, el mausoleo de Tamerlán, queda a un corto paseo al suroeste del Registán, y su cúpula azul acanalada lo hace fácil de reconocer.
 
 Entre el festival y estos tres lugares se completa sin prisas media jornada. La mayoría de los visitantes combina una comida en el festival con un paseo por la ciudad vieja.

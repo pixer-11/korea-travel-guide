@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-york-nba-christmas-day-games
-srcHash: '997504d90536'
+srcHash: 'ea3a7c77efcb'
 title: NBA圣诞大战：日期、门票与场馆全攻略（纽约站）
 description: 2026年NBA圣诞大战定于12月25日（星期五）举行。纽约站比赛在曼哈顿中城的麦迪逊广场花园开打，场馆就在宾夕法尼亚车站正上方。
 quickAnswer: 2026年NBA圣诞大战定于12月25日（星期五）举行。纽约站比赛设在曼哈顿中城的麦迪逊广场花园（Madison Square Garden），场馆正下方就是宾夕法尼亚车站（Penn Station）。揭幕战由圣安东尼奥马刺客场挑战纽约尼克斯，两队正是2026年NBA总决赛的对手，这场比赛也拉开了当天五场大战的序幕。随后的比赛将陆续在波士顿、洛杉矶、明尼阿波利斯和旧金山上演。
@@ -48,7 +48,7 @@ faq:
 
 - **地铁1、2、3号线**：在第七大道上的34 St–Penn Station站下车，紧邻场馆东侧。
 - **地铁A、C、E线**：在第八大道上的34 St–Penn Station站下车，位于场馆西侧。
-- **地铁B、D、F、M、N、Q、R、W线**：在34 St–Herald Square站下车，位于场馆以东两条大道处。
+- **地铁D、F、N、Q、R线**：在第六大道上的34 St–Herald Square站下车，步行不远即可到达场馆。
 - **从新泽西乘PATH列车**：在第六大道的33街站下车。
 - **长岛铁路（LIRR）、新泽西公交（NJ Transit）、美铁（Amtrak）**：停靠场馆地下的宾夕法尼亚车站，第八大道对面还有莫伊尼汉列车大厅（Moynihan Train Hall）。
 

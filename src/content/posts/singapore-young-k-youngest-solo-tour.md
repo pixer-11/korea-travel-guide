@@ -37,13 +37,14 @@ faq:
   - q: Where are tickets sold for Young K YOUNGEST in Singapore?
     a: Tickets are sold through Ticketmaster Singapore at ticketmaster.sg. Seat maps, ticket categories and entry conditions are listed there too.
   - q: What is the nearest MRT station to The Star Theatre?
-    a: Buona Vista MRT, on the East-West Line (EW21) and Circle Line (CC22). From Exit C a covered walkway reaches The Star Vista in about five to seven minutes. one-north MRT (CC23) is also close.
+    a: Buona Vista MRT, on the East-West Line (EW21) and Circle Line (CC22). From Exit C a covered walkway reaches The Star Vista in about five to seven minutes. From one-north MRT (CC23), take the Circle Line one stop to Buona Vista.
   - q: How big is The Star Theatre and what are the seats like?
     a: 'It has around 5,000 seats in a raked horseshoe: a stalls level plus two circle tiers. The upper circles are steep but still fairly close to the stage.'
   - q: Where can I eat near the concert?
     a: The Star Vista mall below the theatre has casual restaurants and cafés. Holland Village, one Circle Line stop away, has a hawker centre and bars. Rochester Commons is a short walk from Buona Vista station.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A bassist steps to the front
@@ -78,7 +79,7 @@ The theatre is on the upper floors of the building. The Star Vista mall fills th
 For most people the train is the easiest way in. The Star sits in Buona Vista, part of the one-north business district in western Singapore.
 
 - **Buona Vista MRT** (East-West Line EW21, Circle Line CC22) is the main station. Exit C puts you on the covered walkway towards The Star Vista, about five to seven minutes on foot.
-- **one-north MRT** (Circle Line CC23) is an alternative and just as close for anyone coming along the Circle Line.
+- **one-north MRT** (Circle Line CC23) is farther away, so take the Circle Line one stop to Buona Vista for the shorter walk.
 - **From the city:** Raffles Place to Buona Vista takes around 20 minutes on the East-West Line, with no changes.
 
 Arriving by car, The Star Vista has a basement car park. Pick-up and drop-off happen at the building's taxi bays. After a sold-out show, cars back up there quickly.
@@ -110,4 +111,4 @@ At a solo show, the last song usually brings everyone out at once. Thousands of 
 
 Most of the crowd walks back to Buona Vista MRT. Ride-hailing through Grab is the other common option, though prices and wait times rise when a full theatre empties. Some fans wait it out with a late drink in Holland Village before going home.
 
-Overseas fans who fly in for the night usually stay along the East-West Line or around Orchard, both with a direct train to Buona Vista. The airport is on the same East-West Line at Changi, which makes an early flight out the next day manageable.
+Overseas fans who fly in for the night usually stay along the East-West Line or around Orchard, where a trip to Buona Vista requires a change of trains. The airport is on the same East-West Line at Changi, which makes an early flight out the next day manageable.

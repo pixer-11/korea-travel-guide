@@ -32,7 +32,7 @@ faq:
   - q: Where are tickets for the Seoul show listed?
     a: Ticket links and tour dates for the Prema tour are on Fujii Kaze's official site. Korean ticketing often ties tickets to the buyer's ID, so international fans usually bring their passport to the venue.
   - q: What is the nearest subway station to Gocheok Sky Dome?
-    a: Guil Station on Seoul Subway Line 1 is closest. From there it is about a ten-minute walk over the footbridge across the Anyangcheon stream. Gaebong Station, also on Line 1, is another walkable option.
+    a: Guil Station on Seoul Subway Line 1 is closest. Walk straight ahead from Exit 2 for about three minutes to reach the dome. Gaebong Station, also on Line 1, is another walkable option.
   - q: Will the January weather affect the concert?
     a: Not the show itself. Gocheok Sky Dome has a fixed roof, so it goes ahead whatever the weather. Seoul is often below freezing in January, though, so fans in the outdoor merch and entry lines dress warmly.
   - q: What does Prema mean?
@@ -43,6 +43,7 @@ eventVerifiedOn: '2026-12-06'
 eventOrganizer:
   name: AEG Presents Asia
   url: https://asia.aegpresents.com/
+updatedDate: '2026-12-24'
 ---
 
 ## One night, one dome, one piano
@@ -72,9 +73,9 @@ For seating:
 
 ## Getting to Guro-gu
 
-Subway Line 1 is the main route in. Most attendees use **Guil Station**, take the exit on the stream side and walk over the footbridge across Anyangcheon. The walk takes roughly ten minutes, and on show nights it is one long stream of people.
+Subway Line 1 is the main route in. At **Guil Station**, take Exit 2 and walk straight ahead for about three minutes to the dome.
 
-**Gaebong Station**, also on Line 1, is another walkable option from the south side. Driving is a poor choice: parking around the dome is limited and the roads near the stream back up after big events.
+From **Gaebong Station**, also on Line 1, it's about a 15-minute walk from Exit 2. Driving is a poor choice: parking around the dome is limited and the roads near the stream back up after big events.
 
 Visitors staying in Hongdae, Myeong-dong or Yeouido usually reach Line 1 with one transfer. A T-money card covers every leg, including buses.
 
@@ -92,8 +93,8 @@ A few habits worth knowing:
 
 ## After the encore
 
-Leaving is the slowest part of the night. Thousands of people head back over the footbridge to Guil at once, and station staff often meter the crowd onto the platforms.
+Leaving is the slowest part of the night. Thousands of people head back to Guil Station's Exit 2 at once, and staff often limit access to the platforms.
 
 Plenty of attendees wait 20 minutes at a café or convenience store nearby instead, then walk to a calmer platform. Others walk on to Gaebong or catch a taxi a few streets away from the stadium.
 
-Anyone travelling from outside Seoul usually books a room along Line 1 or near Yeouido. That way the trip home is one short ride and not a race for the last train.
+Anyone travelling from outside Seoul usually books a room along Line 1 or near Yeouido. For Yeouido Station, change from Line 1 to Line 5 at Singil.

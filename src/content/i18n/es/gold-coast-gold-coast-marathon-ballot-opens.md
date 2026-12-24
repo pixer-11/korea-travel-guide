@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-gold-coast-marathon-ballot-opens
-srcHash: '552fe6f49fe4'
+srcHash: '912719914db3'
 title: 'Apertura del sorteo del Maratón de Gold Coast: fechas, inscripciones y sede (Gold Coast)'
 description: 'Apertura del sorteo del Maratón de Gold Coast: el sorteo gratuito de plazas para 2027, que en esta carrera hace las veces de venta de entradas, está abierto del 8 de diciembre de 2026 al 8 de enero de 2027. Las fechas del fin de semana de carreras son el 3 y el 4 de julio de 2027.'
 quickAnswer: 'Apertura del sorteo del Maratón de Gold Coast: el sorteo gratuito de plazas para 2027, que en esta carrera hace las veces de venta de entradas, está abierto del 8 de diciembre de 2026 al 8 de enero de 2027. Las fechas del fin de semana de carreras son el 3 y el 4 de julio de 2027. La salida y la meta están en Broadwater Parklands, en Southport (Gold Coast). Events Management Queensland publica toda la información del sorteo en goldcoastmarathon.com.au/enter/.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Tiene algún coste participar en el sorteo?
     a: No, la participación en el sorteo es gratuita. Las cuotas de inscripción de cada distancia figuran en goldcoastmarathon.com.au.
   - q: ¿Dónde están la salida y la meta de las carreras?
-    a: En Broadwater Parklands, en Southport, en el norte de Gold Coast. El tranvía G:link para justo al lado del parque, en la parada Broadwater Parklands.
+    a: En Broadwater Parklands, en Southport, en el norte de Gold Coast. Tome el tranvía G:link hasta Southport, Southport South o Broadwater Parklands y continúe a pie hasta la zona de la carrera.
   - q: ¿Cuál es el aeropuerto más cercano para los corredores que llegan en avión?
     a: El más cercano es el aeropuerto de Gold Coast, en Coolangatta, en el extremo sur de la ciudad. El aeropuerto de Brisbane queda a una hora y media aproximadamente hacia el norte, y hay conexiones en tren y en G:link a través de Helensvale.
   - q: ¿Dónde suelen alojarse los corredores?
@@ -59,7 +59,7 @@ Las distancias exactas, los horarios de salida y las normas de edad de 2027 figu
 
 ## Cómo llegar a Southport la mañana de la carrera
 
-El medio de transporte más práctico es el tranvía G:link. Recorre la Gold Coast Highway entre Helensvale, Southport, Surfers Paradise y Broadbeach, y tiene una parada propia, Broadwater Parklands, junto a la sede.
+El medio de transporte más práctico es el tranvía G:link. Conecta Helensvale, Southport, Surfers Paradise y Broadbeach, y desde las paradas de Southport, Southport South o Broadwater Parklands puede llegar a pie a la zona de la carrera.
 
 Quienes vienen de más lejos suelen llegar por una de estas tres vías:
 
@@ -90,7 +90,7 @@ El maratón tiene un gran tirón, de modo que el alojamiento en primera línea d
 
 ## Después de cruzar la meta
 
-El Broadwater es un buen sitio para recuperarse. Justo al norte de la sede se encuentra el Southport Spit, con los espigones de piedra de The Seaway y la playa oceánica de Main Beach. En Tedder Avenue, en Main Beach, hay cafeterías perfectas para un brunch largo después de la carrera.
+El Broadwater es un buen sitio para recuperarse. The Spit está al otro lado del Broadwater y se llega por Seaworld Drive desde Main Beach. En Tedder Avenue, en Main Beach, hay cafeterías perfectas para un brunch largo después de la carrera.
 
 Más abajo, siguiendo el recorrido, hay otros lugares donde reponerse:
 

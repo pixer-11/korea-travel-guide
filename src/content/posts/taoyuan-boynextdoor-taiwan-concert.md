@@ -16,14 +16,14 @@ eventFactsAsked: true
 tags:
   - taoyuan
   - event
-quickAnswer: The BOYNEXTDOOR Taiwan Concert takes place on January 8-10, 2027 at the Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), in Guishan District, Taoyuan. The nearest rail stop is A7 Taoyuan Sports University Station on the Taoyuan Airport MRT, served by the purple commuter trains rather than the express. Ticket sales and seat maps sit with the tour's promoter and its ticketing platform, which also print the prices.
+quickAnswer: The BOYNEXTDOOR Taiwan Concert takes place on January 8-10, 2027 at the Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), in Guishan District, Taoyuan. The nearest rail stop is A7 National Taiwan Sport University Station on the Taoyuan Airport MRT, served by blue commuter trains. Ticket sales and seat maps sit with the tour's promoter and its ticketing platform, which also print the prices.
 faq:
   - q: When and where is the BOYNEXTDOOR Taiwan concert?
     a: It runs on January 8, 9 and 10, 2027 at the Linkou Arena, the Multipurpose Gymnasium of National Taiwan Sport University (NTSU Arena), in Guishan District, Taoyuan.
   - q: What is the nearest MRT station to NTSU Arena?
-    a: A7 Taoyuan Sports University Station on the Taoyuan Airport MRT. Only the purple commuter trains stop there. Express riders change at A8 Chang Gung Memorial Hospital.
+    a: Take a blue commuter train on the Taoyuan Airport MRT to A7 National Taiwan Sport University Station. Express riders change at A8 Chang Gung Memorial Hospital.
   - q: How long does it take from Taipei Main Station?
-    a: The commuter train from A1 Taipei Main Station to A7 takes around 40 minutes. Add the walk from the station across the campus to the arena.
+    a: The commuter train from A1 Taipei Main Station to A7 takes about 24 minutes. Add the walk from the station across the campus to the arena.
   - q: Where do tickets and seat maps come from?
     a: Tickets, seat maps and prices go through the tour promoter and its ticketing platform. Taiwan treats scalping as an offence, so fans resell only through official channels.
   - q: Where do fans usually stay for the shows?
@@ -40,7 +40,7 @@ heroImage:
     'y': 20
     top: 10
     bottom: 30
-updatedDate: '2026-12-01'
+updatedDate: '2026-12-24'
 eventVerifiedOn: '2026-12-23'
 eventOffers:
   url: https://tixify.insidelab.tw/2026/08/boynextdoor-tour-knock-on-vol2-in-taipei.html
@@ -62,11 +62,11 @@ January on the plateau is cool and often damp, and evening fog is common on this
 
 ## Getting to Guishan by Airport MRT
 
-The Taoyuan Airport MRT does most of the work. The closest stop is **A7 Taoyuan Sports University Station**, and from there the arena is a walk along the campus roads that follow the crowd.
+The Taoyuan Airport MRT does most of the work. The closest stop is **A7 National Taiwan Sport University Station**, and from there you can follow the crowd along the campus roads to the arena.
 
-- **From Taipei Main Station (A1):** take the purple commuter train. Express trains skip A7.
+- **From Taipei Main Station (A1):** take the blue commuter train to A7, as purple express trains skip it.
 - **From Taoyuan International Airport (A12/A13):** the commuter line runs straight to A7 in roughly half an hour.
-- **Express riders:** the blue express stops at A8 Chang Gung Memorial Hospital. Changing there to a commuter train for one stop is the usual move.
+- **Express riders:** the purple express stops at A8 Chang Gung Memorial Hospital. Changing there to a commuter train for one stop is the usual move.
 - **Payment:** EasyCard and iPASS both work at the gates, as do contactless bank cards on this line.
 
 After the encore, the platform at A7 fills in waves. Many fans walk to A8 instead, or wait out the first rush over food near the station.
@@ -89,4 +89,4 @@ Linkou is the easiest base for a multi-night run. Hotels sit around A8, which al
 
 Fans flying in for one night often stay near Taipei Main Station instead. A single commuter-train ride links it to the arena, with night markets and late food close by.
 
-Taoyuan city proper and the airport hotels around A12 suit anyone with an early flight the morning after the last show on January 10. In every case, the Airport MRT keeps the trip down to one line.
+For an early flight the morning after the last show on January 10, consider staying near A14a Airport Hotel Station on the Airport MRT.
