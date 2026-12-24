@@ -22,6 +22,7 @@ import { findToolSpill } from './lib/tool-spill.mjs';
 import { latinDrops } from './lib/latin-drop.mjs';
 import { srcHashOfSourceFile, storedHashIn, stampSrcHash } from './lib/src-hash.mjs';
 import { runBatch } from './lib/claude-batch.mjs';
+import { registerRule, wrongRegister } from './lib/register.mjs';
 
 const SRC = fileURLToPath(new URL('../src/content/essentials/', import.meta.url));
 const OUT = fileURLToPath(new URL('../src/content/essentials-i18n/', import.meta.url));
@@ -62,6 +63,7 @@ function prompt(langName, data) {
 
 RULES
 - Natural, fluent ${langName} a local reader would find idiomatic — not word-for-word.
+- ${registerRule(langName)}
 - KEEP EXACTLY AS-IS: numbers, prices, dates, deadlines, phone/emergency numbers, visa day-counts, station/line names, and URLs.
 - This is safety-relevant information (visas, entry rules, emergencies). Do NOT add, remove, soften, or embellish any fact. Translate faithfully.
 - Proper nouns (agencies, portals, place names): use the established local rendering if one exists; otherwise keep the original, adding the original in parentheses on first mention where a reader would need it.
@@ -121,6 +123,9 @@ async function translateOne(langCode, slug, data, hash, reply = null) {
   // refused translation writes nothing, and the next run tries again.
   const drops = latinDrops([out.title, out.description, out.body].filter(Boolean).join('\n'), langCode);
   if (drops.length) throw new Error(`english word left in the translation: ${drops.slice(0, 3).join(' · ')}`);
+  // Two thirds of the Japanese guide to Japan stood in である until 2026-12-25.
+  const tone = wrongRegister(out.body, langCode);
+  if (tone) throw new Error(tone);
 
   const fm = {
     lang: langCode,

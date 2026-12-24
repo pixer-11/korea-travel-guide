@@ -32,6 +32,7 @@ import { fixCjkBold, brokenBoldLine, literalBoldCount } from './lib/cjk-bold.mjs
 import { dashBody, dashFields } from './lib/dash-prose.mjs';
 import { unstarFields } from './lib/stray-asterisks.mjs';
 import { solarEveFields } from './lib/new-years-eve.mjs';
+import { REGISTER } from './lib/register.mjs';
 import { localizeEnglishDates } from './lib/localize-dates.mjs';
 import { localizeClock } from './lib/localize-clock.mjs';
 import { reflow } from '../src/lib/paragraphs.mjs';
@@ -151,28 +152,11 @@ const TOOL = {
   },
 };
 
-// Per-language register guidance, injected ONLY for that language. The
-// first rewrite prompt named Korean's 합니다체 and Japanese's です・ます in
-// every language's prompt as examples — and 93 Chinese rewrites came back
-// entirely in KOREAN (2026-08-15: the model followed the concrete Hangul
-// example over the abstract "Simplified Chinese" instruction; ja/es were
-// unaffected because their own scripts appeared in the same line). A prompt
-// must never show the model a script other than the one it is writing in.
-const REGISTER = {
-  Korean: 'Use the polite 합니다체 throughout (formal-polite endings — never plain 한다체).',
-  Japanese: 'Use です・ます体 throughout (never plain form).',
-  // The punctuation clause is not a style note — it is the tap for a leak that
-  // cost real money. On 2026-08-16, 506 of 1,007 live Chinese pages carried
-  // half-width marks between Han characters (中文,然后 instead of 中文，然后),
-  // 24,002 of them. A repair script cleaned that up, but a repair script run
-  // nightly against a generator that keeps producing the defect is a bill that
-  // never ends. This sentence is what makes the repair converge to zero.
-  'Simplified Chinese': 'Use natural written Simplified Chinese as a mainland travel magazine would — 简体中文, never Traditional characters, never any other language. Punctuation MUST be full-width: use ，。：；！？（） between Chinese characters, never the half-width , . : ; ! ? ( ). Half-width marks stay only inside Latin text and numbers (2,109 / River Valley Road, Singapore).',
-  Spanish: 'Use neutral, polished written Spanish (usted-neutral, no regional slang).',
-};
+// Per-language register guidance (REGISTER) lives in lib/register.mjs: this file had
+// it alone, and the seven other translators guessed (2026-12-25).
 
 // How to say "the schedule was" for a FINISHED event, per language — injected
-// only for that language, for the reason given above REGISTER. Until
+// only for that language, for the reason given in lib/register.mjs. Until
 // 2026-09-29 the ended-event rule showed every language the Korean example
 // "…열릴 예정이었습니다" and told the model to use it for EVERY scheduling
 // statement. It did: 31 Korean, 22 Japanese and 6 Chinese finished events said

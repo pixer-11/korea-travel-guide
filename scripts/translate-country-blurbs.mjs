@@ -18,7 +18,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { completeToolInput } from './lib/tool-spill.mjs';
-import { fixPunctuation } from './lib/cjk-punctuation.mjs';
+import { tidyIntro, introFaults } from './lib/region-intro-prose.mjs';
 
 const COUNTRIES = fileURLToPath(new URL('../data/countries.json', import.meta.url));
 const OUT = fileURLToPath(new URL('../src/i18n/country-blurbs.json', import.meta.url));
@@ -52,7 +52,7 @@ for (const c of countries) {
   const missing = LANGS.filter((l) => !entry[l]);
   if (!FORCE && !staleSource && missing.length === 0) { skipped++; continue; }
 
-  try {
+  for (let attempt = 1; attempt <= 3; attempt++) try {
     const msg = await client.messages.create({
       model: MODEL, ...thinkingOff(MODEL),
       // 700 fit the 105–215-character blurbs of July. Argentina's 399 characters
@@ -65,6 +65,7 @@ for (const c of countries) {
         content: `Translate this one-line description of ${c.name} for a travel guide into ${LANGS.map((l) => LANG_NAME[l]).join(', ')}.
 
 Keep it ONE line, the same length and punchy editorial tone as the English. Translate meaning, not word-for-word. Keep proper nouns readable for that audience (localize place names where a common local form exists). Do not add or drop facts.
+Register: wherever a line is a full sentence, use the polite written form of that language (Korean formal-polite, Japanese desu/masu, neutral Spanish), never the plain style; a caption that ends on a noun is fine. No long dashes.
 
 English: ${en}`,
       }],
@@ -72,10 +73,15 @@ English: ${en}`,
     const input = completeToolInput(msg, LANGS);
     // Half-width commas between Han characters: 10 of 31 blurbs (2026-11-08).
     // The nightly repair walks the post files and never saw this one.
-    table[c.slug] = { ...entry, ...Object.fromEntries(LANGS.map((l) => [l, l === 'zh' ? fixPunctuation(input[l]).text : input[l]])), _en: en };
+    const kept = Object.fromEntries(LANGS.map((l) => [l, tidyIntro(input[l], l)]));
+    const faults = LANGS.flatMap((l) => introFaults(kept[l], l).map((x) => `${l}: ${x}`));
+    if (faults.length) throw new Error(faults[0]);
+    table[c.slug] = { ...entry, ...kept, _en: en };
     done++;
     console.log(`  ✓ ${c.slug}${staleSource ? ' (source changed)' : ''}`);
+    break;
   } catch (e) {
+    if (attempt < 3) { console.log(`  ↻ ${c.slug}: ${String(e.message).slice(0, 90)}`); continue; }
     failed++;
     console.log(`  ⚠️  ${c.slug}: ${String(e.message).slice(0, 110)}`);
   }

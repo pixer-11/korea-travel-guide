@@ -20,7 +20,8 @@ test('the country blurb translator stores only a complete reply, and says when i
   const src = readFileSync(new URL('../translate-country-blurbs.mjs', import.meta.url), 'utf8');
   assert.match(src, /completeToolInput\(msg, LANGS\)/);
   assert.match(src, /process\.exitCode = 1/, 'publish.yml reports a soft failure only on a non-zero exit');
-  assert.match(src, /fixPunctuation\(input\[l\]\)/, 'the Chinese blurb is born with full-width punctuation');
+  assert.match(src, /tidyIntro\(input\[l\], l\)/, 'the Chinese blurb is born with full-width punctuation (lib/region-intro-prose)');
+  assert.match(src, /introFaults\(kept\[l\], l\)/, 'and in the polite style, or it is asked for again');
 });
 
 test('no country blurb carries half-width punctuation between Han characters', () => {

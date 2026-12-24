@@ -30,7 +30,7 @@ const REGION_INFO_EN: Record<string, RegionInfo> = {
   Busan: {
     blurb:
       "Korea's second city is a laid-back coastal sprawl of beaches (Haeundae, Gwangalli), the hillside art village of Gamcheon, and the country's biggest seafood market at Jagalchi. It's warmer than Seoul and built for slow, salty days by the water.",
-    getting: 'Gimhae Airport (PUS) or a ~2.5-hour KTX from Seoul to Busan Station; the metro and buses reach the beaches and markets.',
+    getting: 'Gimhae Airport (PUS) or a 2.5-hour KTX from Seoul to Busan Station; the metro and buses reach the beaches and markets.',
     days: '2–3 days for the beaches, Gamcheon, Jagalchi, and a temple like Haedong Yonggungsa.',
   },
   Jeju: {
@@ -42,7 +42,7 @@ const REGION_INFO_EN: Record<string, RegionInfo> = {
   Gyeongju: {
     blurb:
       'The capital of the Silla kingdom for nearly a thousand years, Gyeongju is often called a "museum without walls": grassy royal tombs, the UNESCO-listed Bulguksa temple and Seokguram grotto, and the night-lit Donggung Palace and Wolji Pond, all in a walkable, low-rise old town.',
-    getting: 'KTX to Singyeongju Station (~2 hours from Seoul), then a bus or taxi into town; easy as a stop between Seoul and Busan.',
+    getting: 'KTX to Singyeongju Station (about 2 hours from Seoul), then a bus or taxi into town; easy as a stop between Seoul and Busan.',
     days: '1–2 days covers the tombs, Bulguksa, and Wolji Pond after dark.',
   },
   Incheon: {
@@ -54,7 +54,7 @@ const REGION_INFO_EN: Record<string, RegionInfo> = {
   Jeonju: {
     blurb:
       'Jeonju is Korea\'s food capital and the birthplace of bibimbap, centred on a 700-house Hanok Village of traditional tiled roofs, tea houses, and makgeolli bars. A UNESCO City of Gastronomy, it\'s all about eating your way slowly through the old town.',
-    getting: 'KTX to Jeonju Station (~1.5–2 hours from Seoul), then a short bus or taxi to the Hanok Village.',
+    getting: 'KTX to Jeonju Station (1.5 to 2 hours from Seoul), then a short bus or taxi to the Hanok Village.',
     days: '1–2 days for the Hanok Village, food alleys, and Nambu Market.',
   },
 };

@@ -32,6 +32,7 @@ import yaml from 'js-yaml';
 import { parseSourceFile, srcHashOfSourceFile, storedHashIn, stampSrcHash, quoteSrcHashLine } from './lib/src-hash.mjs';
 import { isTransientApiError, transientBackoffMs } from './lib/api-transient.mjs';
 import { findToolSpill, missingFields } from './lib/tool-spill.mjs';
+import { registerRule, wrongRegister } from './lib/register.mjs';
 
 const SRC = fileURLToPath(new URL('../src/content/essentials-topics/', import.meta.url));
 const OUT = fileURLToPath(new URL('../src/content/essentials-topics-i18n/', import.meta.url));
@@ -81,6 +82,7 @@ function prompt(langName, fm, body) {
 
 RULES
 - Natural, fluent ${langName} a local reader would find idiomatic — not word-for-word.
+- ${registerRule(langName)}
 - KEEP EXACTLY AS-IS: numbers, emergency/phone numbers (112, 911, 999, 1330…), day-counts, prices, card/app/agency names (T-money, Suica, Oyster, Google Maps, Naver, Grab, K-ETA, ESTA, ETIAS…), and URLs.
 - This includes safety-relevant info (visas, emergencies). Do NOT add, remove, soften, or embellish any fact.
 - Preserve markdown structure exactly: same "##" headings (translated), lists, bold, and links with unchanged URLs.
@@ -160,6 +162,8 @@ async function translateOne(langCode, slug, fm, body, hash, attempt = 1) {
   if (outLen < 0.2 * String(body || '').trim().length) return retry(`translation body is a stub (${outLen} chars against ${body.trim().length})`);
   const faq = Array.isArray(out.faq) ? out.faq.filter((f) => f?.q && f?.a) : [];
   if ((fm.faq?.length ?? 0) > 0 && faq.length < fm.faq.length) return retry(`faq(${faq.length}/${fm.faq.length})`);
+  const tone = wrongRegister([out.quickAnswer, out.body, ...faq.map((f) => f.a)].join('\n'), langCode);
+  if (tone) return retry(tone);
 
   const outFm = {
     lang: langCode,

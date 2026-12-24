@@ -8,12 +8,12 @@
       "SoftBank",
       "Rakuten Mobile"
     ],
-    "intro": "Japan runs on four nationwide networks — NTT Docomo, au (KDDI), SoftBank and the newer Rakuten Mobile. Travel eSIMs almost always ride one of the big three, and for a visitor the practical difference between them is small: all three are fast and dependable in the places tourists actually go.",
-    "coverage": "City coverage is superb, and unusually for the world, that includes the underground — you keep a signal on Tokyo and Osaka metro platforms and inside most trains. Coverage follows the shinkansen lines well. Where it thins out is deep in the mountains: remote onsen valleys, high hiking trails and some stretches of rural Hokkaido can drop to weak or no signal, so download offline maps before a countryside day trip.",
+    "intro": "Japan has four nationwide networks: NTT Docomo, au (KDDI), SoftBank and the newer Rakuten Mobile. Travel eSIMs almost always use one of the big three. Visitors will notice little difference between them because all three are fast and dependable in the places tourists usually go.",
+    "coverage": "City coverage is excellent even underground, which is unusual worldwide. You keep a signal on Tokyo and Osaka metro platforms and inside most trains. Coverage is also good along the shinkansen lines. Deep in the mountains, signal can be weak or disappear altogether in remote onsen valleys and on high hiking trails. The same goes for parts of rural Hokkaido, so download offline maps before a countryside day trip.",
     "tips": [
       "Japan is still surprisingly cash-based, but it is also map-app-dependent: addresses are hard to navigate without data, so a working connection matters more here than in most countries.",
-      "Free WiFi exists in convenience stores, hotels and many stations, but it is patchy and login-walled on the street — plan on mobile data rather than hopping between hotspots.",
-      "Train-planning apps (route search, platform numbers, delays) are the single biggest data use for visitors — make sure your plan has enough data for heavy map and transit use.",
+      "Convenience stores, hotels and many stations offer free WiFi. On the street, coverage is patchy and you need to log in, so plan on using mobile data instead of hopping between hotspots.",
+      "Visitors use more data on train-planning apps than anything else, checking routes, platform numbers and delays. Make sure your plan has enough data for heavy map and transit use.",
       "Airport SIM counters and vending machines exist at the major airports, but after a long-haul landing the queue and the paperwork are exactly what an eSIM installed at home lets you skip."
     ]
   },
@@ -25,12 +25,12 @@
       "NT"
     ],
     "intro": "Thailand's mobile market is dominated by two big networks: AIS, the largest, and True, which absorbed dtac in their 2023 merger. Most travel eSIMs connect through one of these two, and both are strong in every place on a normal tourist route.",
-    "coverage": "Bangkok, Chiang Mai and the coastal cities have fast, dense coverage, and the popular islands — Phuket, Samui, Phangan, Krabi's beaches — are well served in towns and resort areas. Signal gets patchy on remote beaches, in national parks and in the mountainous border regions, so treat a jungle trek or a far-flung island cove as offline time.",
+    "coverage": "Bangkok, Chiang Mai and the coastal cities have fast, dense coverage. Towns and resort areas on Phuket, Samui and Phangan and along Krabi's beaches also have good coverage. Signal gets patchy on remote beaches, in national parks and in the mountainous border regions. Expect to be offline on a jungle trek or in a far-flung island cove.",
     "tips": [
-      "Daily life for a visitor runs on data: Grab for rides, translation apps at street stalls, and QR codes everywhere — Thailand is one of the most QR-payment-heavy countries you will visit.",
-      "Tourist SIM counters at Suvarnabhumi and Don Mueang airports are famous and genuinely fine — but they meet every long-haul arrival wave, so an eSIM installed before departure saves you the one queue you least want after a red-eye.",
+      "Visitors rely on mobile data every day to book rides on Grab and use translation apps at street stalls. QR codes are everywhere, and Thailand is one of the countries you'll visit where people use QR payments most often.",
+      "The tourist SIM counters at Suvarnabhumi and Don Mueang airports are well known and the service is good. Every wave of long-haul arrivals brings a crowd, though. Installing an eSIM before departure saves you the queue you least want after a red-eye.",
       "Island-hopping? Coverage is best in populated areas; boats between islands and quiet stretches of coast can be dead zones, so download tickets and maps before you leave WiFi.",
-      "If your trip includes long bus or train legs (Bangkok–Chiang Mai, the southern lines), coverage along the routes is decent but variable — download entertainment in advance."
+      "Coverage is decent but variable on long bus and train routes, including the trip from Bangkok to Chiang Mai and the southern lines. If you're taking one of these routes, download entertainment in advance."
     ]
   },
   "south-korea": {
@@ -40,12 +40,12 @@
       "KT",
       "LG U+"
     ],
-    "intro": "South Korea's three networks — SK Telecom, KT and LG U+ — run some of the fastest, densest mobile infrastructure anywhere. Travel eSIMs ride one of the three, and for a visitor there is no bad pick: all three are excellent everywhere tourists go.",
-    "coverage": "Coverage is close to total: full signal in the Seoul and Busan subways, in KTX trains at 300 km/h, in mountain national parks and on Jeju's coastal roads. It is genuinely hard to find a dead zone on a normal itinerary — the practical question in Korea is not whether you will have signal, but how much data you will burn.",
+    "intro": "SK Telecom, KT and LG U+ operate South Korea's three mobile networks, which are among the fastest and densest in the world. Travel eSIMs use one of the three. Any of them is a good choice for visitors, with excellent service everywhere tourists go.",
+    "coverage": "Coverage is almost complete. You get full signal in the Seoul and Busan subways, on KTX trains travelling at 300 km/h, in mountain national parks and on Jeju's coastal roads. Dead zones are so hard to find on a typical trip to Korea that the main thing to consider is how much data you'll use.",
     "tips": [
-      "Google Maps barely works for navigation in Korea — locals and visitors alike use Naver Map or Kakao Map, both data-hungry and both essential from day one.",
-      "Taxis run on Kakao T and payments lean on apps and QR — a working connection replaces a lot of pointing and guessing.",
-      "Free WiFi is common in cafés and subways, but juggling logins is friction you don't need in a country this connected — mobile data is the smooth path.",
+      "Google Maps barely works for navigation in Korea, so locals and visitors alike use Naver Map or Kakao Map. Both apps use a lot of data and are essential from day one.",
+      "People use Kakao T for taxis and rely heavily on apps and QR codes for payments. With a working connection, you can get by with a lot less pointing and guessing.",
+      "Free WiFi is common in cafés and subways. With such good mobile coverage, it's easier to use mobile data and skip the hassle of logging in again and again.",
       "Incheon airport's SIM counters are efficient but meet every arrival wave; an eSIM installed before departure means you walk straight past them."
     ]
   },
@@ -56,13 +56,13 @@
       "Vinaphone",
       "MobiFone"
     ],
-    "intro": "Vietnam has three main networks — Viettel, Vinaphone and MobiFone. Viettel, run with military-grade ambition, is the largest and has the strongest rural footprint; the other two are solid in cities and towns. Which network a travel eSIM uses matters more here than in most countries, precisely because of that rural gap.",
+    "intro": "Vietnam's three main networks are Viettel, Vinaphone and MobiFone. Viettel, which belongs to the Ministry of National Defence, is the largest and has the strongest rural coverage. The other two are dependable in cities and towns. That gap in rural coverage makes the network your travel eSIM uses more important here than in most countries.",
     "coverage": "Hanoi, Ho Chi Minh City, Da Nang and every provincial city are well covered with fast data. The differences show up in the mountains and the countryside: the Ha Giang loop, Sapa's valleys and remote stretches of the central highlands are where Viettel keeps a bar or two while others fade. On the classic north–south route the populated corridor is fine on any network.",
     "tips": [
-      "Grab (rides) and a translation app are near-essential in Vietnam, and both are useless without data — get connected before you need your first ride from the airport.",
-      "Doing the Ha Giang loop, Sapa treks or other mountain riding? Prefer a plan on Viettel's network and still expect dead zones on the passes — download offline maps.",
+      "In Vietnam, you'll almost certainly need Grab for rides and a translation app. Neither works without data, so get connected before you need your first ride from the airport.",
+      "Planning to ride the Ha Giang loop, trek in Sapa or ride elsewhere in the mountains? Choose a plan on Viettel's network if you can. Even then, expect dead zones on the passes and download offline maps before you go.",
       "Buying a physical SIM locally means passport registration at the counter; an eSIM bought before the trip skips the paperwork entirely.",
-      "Hotel and café WiFi is everywhere and genuinely fast in cities — your data plan mostly needs to cover the hours in between, so mid-sized plans go further than you might expect."
+      "WiFi is everywhere in hotels and cafés, and it's genuinely fast in cities. You'll mostly need mobile data for the hours between WiFi connections, so a mid-sized plan can go further than you might expect."
     ]
   },
   "united-states": {
@@ -72,13 +72,13 @@
       "T-Mobile",
       "Verizon"
     ],
-    "intro": "The US has three nationwide networks — AT&T, T-Mobile and Verizon. Most travel eSIMs connect through T-Mobile or AT&T; Verizon rarely appears in travel plans. In cities and suburbs all three are fast and dependable.",
+    "intro": "AT&T, T-Mobile and Verizon operate the three nationwide networks in the US. Most travel eSIMs use T-Mobile or AT&T. Verizon rarely features in travel plans. All three are fast and dependable in cities and suburbs.",
     "coverage": "Coverage maps and reality agree in metro areas and along interstates, then diverge in the rural West: national parks, desert stretches and mountain roads can go dark for long spells on any network. If your trip is a road trip, treat connectivity as a city amenity and plan the empty stretches offline.",
     "tips": [
-      "Distances are the trap: a two-week road trip burns far more navigation data than a two-week city trip, and the places you need maps most are the places with the least signal — download offline maps for every park and desert leg.",
+      "It's easy to underestimate the distances. A two-week road trip uses far more navigation data than two weeks in cities, and signal is weakest where you need maps most. Download offline maps for every park and every desert stretch on your route.",
       "Free WiFi is genuinely everywhere in chains, hotels and malls, which takes pressure off your data plan in cities.",
-      "If your route leans rural, check which US network the eSIM uses before buying — the T-Mobile/AT&T difference matters more out there than any price gap.",
-      "Ride-hailing, mobile boarding passes and parking apps make the US surprisingly data-dependent for a country this WiFi-rich — keep data working on travel days especially."
+      "If most of your route is rural, check which US network the eSIM uses before you buy. Out there, the difference between T-Mobile and AT&T matters more than any price gap.",
+      "For a country with so much WiFi, the US relies surprisingly heavily on mobile data for ride-hailing, mobile boarding passes and parking apps. Make sure your data works, especially on travel days."
     ]
   },
   "france": {
@@ -89,13 +89,13 @@
       "Bouygues Telecom",
       "Free Mobile"
     ],
-    "intro": "France has four national networks — Orange, SFR, Bouygues Telecom and Free Mobile — and travel eSIMs ride one of them. Because France is in the EU roaming zone, many eSIMs sold for France actually cover all of Europe, which changes how you should shop.",
-    "coverage": "Paris and every major city are solidly covered, including most of the Paris métro. Coverage stays good along the TGV lines and in towns; it thins in deep countryside — wine-country back roads, Alpine valleys and some village interiors with thick stone walls where indoor signal drops.",
+    "intro": "Travel eSIMs in France use one of four national networks: Orange, SFR, Bouygues Telecom or Free Mobile. France is in the EU roaming zone, so many eSIMs sold for France actually cover all of Europe. Keep that in mind when comparing plans.",
+    "coverage": "Paris and every other major city have good coverage, as does most of the Paris métro. Signal stays strong along the TGV lines and in towns. It gets weaker in the deep countryside, particularly on wine-country back roads and in Alpine valleys. In some villages, thick stone walls weaken the signal indoors.",
     "tips": [
-      "Crossing borders? Buy a Europe-wide eSIM rather than a France-only one — one plan covers a Paris–Rome–Barcelona trip under EU roaming rules.",
-      "Train travel runs on the SNCF Connect app — tickets, platforms and strike updates all want data at exactly the moment station WiFi is weakest.",
+      "Crossing borders? Buy a Europe-wide eSIM instead of a France-only one. Under EU roaming rules, a single plan covers a trip from Paris to Rome and on to Barcelona.",
+      "Train travellers rely on the SNCF Connect app for tickets, platform information and strike updates. You'll need data for all three just when station WiFi is at its weakest.",
       "Download offline maps for villages and wine regions; the prettiest detours are the least covered.",
-      "Café WiFi exists but is nobody's plan A in France — mobile data is the reliable path, and city coverage makes it painless."
+      "Cafés in France offer WiFi, but few people count on it as their first choice. Mobile data is reliable and easy to use thanks to good city coverage."
     ]
   },
   "italy": {
@@ -106,13 +106,13 @@
       "WindTre",
       "Iliad"
     ],
-    "intro": "Italy's four networks — TIM, Vodafone, WindTre and Iliad — all serve travel eSIMs, and Italy sits in the EU roaming zone, so Europe-wide plans cover it too. In the cities and along the coast, any of them will do fine.",
+    "intro": "Travel eSIMs work on all four of Italy's networks: TIM, Vodafone, WindTre and Iliad. Italy is in the EU roaming zone, so Europe-wide plans cover it too. Any of the four networks will serve you well in cities and along the coast.",
     "coverage": "Rome, Milan, Florence and Venice are well covered outdoors; the classic Italian surprise is indoors, where metre-thick historic walls can smother a signal in the very buildings you came to see. Rural Tuscany, the deep south and Alpine valleys are patchier than the tourist cities.",
     "tips": [
       "Doing Italy as part of a wider European trip? A Europe-wide eSIM is usually the smarter buy than an Italy-only plan.",
-      "Train apps (Trenitalia, Italo) handle tickets and platform changes — have data working before you're running for a regionale.",
-      "Hill towns, the Amalfi coast's cliff roads and the Dolomites all have dead spots — download offline maps before day trips.",
-      "If your accommodation is a centro storico building, expect weak indoor signal on any network — it's the walls, not your plan."
+      "You can use the Trenitalia and Italo apps for tickets and platform changes. Make sure your data works before you're running to catch a regionale.",
+      "Download offline maps before day trips to hill towns, the Amalfi coast's cliff roads or the Dolomites. All three have dead spots.",
+      "If you're staying in a centro storico building, expect weak indoor signal on any network. The walls are the reason, whatever plan you choose."
     ]
   },
   "china": {
@@ -122,13 +122,13 @@
       "China Unicom",
       "China Telecom"
     ],
-    "intro": "China's three networks — China Mobile, China Unicom and China Telecom — have vast, fast coverage. The real question for visitors is not signal but access: local networks operate under China's internet rules, so many familiar apps behave differently there. Travel eSIMs that connect as international roaming route data through the provider's home network, which is why many travelers find their usual apps keep working on them — always check what the specific provider says it supports before relying on it.",
+    "intro": "China Mobile, China Unicom and China Telecom all offer fast connections across much of China. For visitors, access is a bigger concern than signal. Local networks follow China's internet rules, so many familiar apps work differently there. Travel eSIMs that use international roaming route data through the provider's home network. That's why many travelers find their usual apps still work on these eSIMs. Before relying on one, always check which apps and services the provider says it supports.",
     "coverage": "City coverage is excellent, including metros and high-speed rail lines. Coverage reaches remarkably far into the countryside by any international standard, though remote mountain and western regions still thin out.",
     "tips": [
-      "Payments are the big one: daily life runs on Alipay and WeChat Pay, both of which accept foreign cards — set them up before you fly, and remember both need a working connection at every checkout.",
+      "Payments are the main thing to plan for. Everyday purchases rely on Alipay and WeChat Pay, both of which accept foreign cards. Set them up before you fly and remember that both need a working connection every time you pay.",
       "Navigation: Amap (Gaode) and Baidu Maps are what actually knows every alley; they want data constantly.",
-      "Confirm with your eSIM provider which apps and services work on their China plans — providers state this explicitly, and it varies. Don't discover the answer at the airport.",
-      "Hotel WiFi follows the same local rules as local networks — a roaming eSIM and hotel WiFi can behave differently on the same phone, which is normal, not a malfunction."
+      "Before you get to the airport, confirm with your eSIM provider which apps and services work on its China plans. Providers spell this out, and the list varies from one to another.",
+      "Hotel WiFi follows the same rules as local mobile networks. If a roaming eSIM and hotel WiFi behave differently on the same phone, that's normal and doesn't mean anything is broken."
     ]
   },
   "spain": {
@@ -138,13 +138,13 @@
       "Vodafone Spain",
       "Orange Spain"
     ],
-    "intro": "Spain's main networks — Movistar, Vodafone and Orange — cover the mainland and both archipelagos well, and Spain is in the EU roaming zone, so Europe-wide eSIMs work here including the Balearics and Canaries.",
-    "coverage": "Madrid, Barcelona and the coastal cities have dense, fast coverage; the islands are well served in populated areas. Signal thins in the emptier interior — rural Extremadura, mountain stretches of Andalucía and the Pyrenees — and, as in Italy, thick old-town walls can weaken indoor reception.",
+    "intro": "Movistar, Vodafone and Orange are Spain's main networks. All three cover the mainland and both archipelagos well. Spain is in the EU roaming zone, so Europe-wide eSIMs work here, including in the Balearics and Canaries.",
+    "coverage": "Madrid, Barcelona and the coastal cities have dense, fast coverage. Populated areas on the islands are also well served. Signal gets weaker in the less populated interior, particularly in rural Extremadura, the mountains of Andalucía and the Pyrenees. As in Italy, thick walls in old towns can weaken indoor reception.",
     "tips": [
-      "Island-bound? Confirm the plan covers Spain's islands — EU-wide and Spain plans do, but it's worth the ten-second check for the Canaries.",
-      "Renfe tickets, metro apps and restaurant bookings all live on your phone here — Spain is more app-driven than its laid-back reputation suggests.",
-      "Multi-country Iberia trips (Portugal, Morocco day-trips aside) fit a Europe-wide plan better than a Spain-only one — note Morocco is NOT in the EU zone.",
-      "Download offline maps for white-village driving routes and the Camino stretches — the gaps are exactly where the scenery peaks."
+      "Heading to the islands? Check that your plan covers Spain's islands. EU-wide and Spain plans include them, but it's worth taking ten seconds to double-check for the Canaries.",
+      "Spain relies on apps more than its laid-back reputation suggests. You'll use your phone for Renfe tickets, metro apps and restaurant bookings.",
+      "If your Iberian trip includes Portugal, a Europe-wide plan is a better fit than a Spain-only one. Treat day trips to Morocco separately because Morocco is outside the EU roaming zone.",
+      "Download offline maps before driving through the white villages or walking stretches of the Camino. Signal drops out just where the scenery is at its best."
     ]
   },
   "united-arab-emirates": {
@@ -153,13 +153,13 @@
       "e& (Etisalat)",
       "du"
     ],
-    "intro": "The UAE has two networks — e& (formerly Etisalat) and du — and both are superb: dense 5G in Dubai and Abu Dhabi, strong signal in malls, metros and even most of the desert highways.",
+    "intro": "The UAE's two networks are e& (formerly Etisalat) and du. Both offer excellent coverage, with dense 5G in Dubai and Abu Dhabi and strong signal in malls, on the metro and even along most desert highways.",
     "coverage": "Coverage is effectively total in the cities and along the intercity corridors. The practical quirk of the UAE is regulatory, not technical: internet calling (WhatsApp, FaceTime and similar voice/video calls) is restricted in the country on any network, so messaging works normally while calls often do not.",
     "tips": [
-      "Plan around the VoIP restriction: WhatsApp texts flow normally, but voice and video calls over the usual apps are blocked on local networks — some travelers find roaming eSIMs behave differently, but never promise a client call from Dubai on WhatsApp.",
+      "Take the VoIP restriction into account when planning calls. WhatsApp texts work normally, but local networks block voice and video calls on the usual apps. Some travelers find that roaming eSIMs behave differently. Even so, never promise a client a WhatsApp call from Dubai.",
       "Careem (the local Uber) and the metro's nol app want data; taxis are card-friendly but hailing by app beats hailing by hand in the heat.",
-      "Coverage is so good that a small-data plan often suffices — malls and hotels shower you with fast WiFi.",
-      "If a working phone number matters for your trip, this is one country where a local physical SIM (sold at the airport with your passport) still has an edge — data-only eSIMs can't receive the SMS codes some UAE services send."
+      "Coverage is excellent, and fast WiFi is widely available in malls and hotels. A plan with a small data allowance is often enough.",
+      "If you need a working phone number on your trip, a local physical SIM still has an advantage in the UAE. You can buy one at the airport with your passport. Data-only eSIMs can't receive the SMS codes that some UAE services send."
     ]
   },
   "taiwan": {
@@ -169,13 +169,13 @@
       "Taiwan Mobile",
       "FarEasTone"
     ],
-    "intro": "Taiwan's three networks — Chunghwa Telecom, Taiwan Mobile and FarEasTone — are all strong, with Chunghwa holding the widest-coverage reputation. Travel eSIMs are plentiful and the island's compact geography makes any of the three a fine choice for the standard loop.",
-    "coverage": "Taipei, the west-coast cities and the high-speed rail corridor are blanketed, metro included. The east coast (Hualien, Taitung) is well covered in towns; the central mountains — Taroko's gorges, alpine highway passes, Yushan trails — are where signal drops on every network.",
+    "intro": "Chunghwa Telecom, Taiwan Mobile and FarEasTone all have strong networks in Taiwan. Chunghwa has a reputation for the widest coverage. There are plenty of travel eSIMs to choose from, and the island is compact enough that any of the three networks works well for the standard loop.",
+    "coverage": "Taipei, the west-coast cities and the high-speed rail corridor have full coverage, including on the metro. Towns on the east coast (Hualien, Taitung) are well covered. All three networks lose signal in the central mountains, including in Taroko's gorges, on alpine highway passes and along Yushan trails.",
     "tips": [
-      "Taoyuan airport's telecom counters are famously quick and tourist-friendly — but they still queue at peak arrival hours, which is the one line an eSIM installed at home deletes from your trip.",
+      "Taoyuan airport's telecom counters are known for quick, tourist-friendly service, but queues still form at peak arrival hours. Install an eSIM at home and you can skip that line.",
       "Night-market hopping and bus routes run on data: Google Maps works well here, and YouBike rental needs a connection to unlock.",
-      "Heading into Taroko or up the alpine roads? Download offline maps — the gorge walls block signal in exactly the most photogenic spots.",
-      "Convenience-store WiFi exists but registration is clunky for visitors — data is the smooth path, and Taiwan's plans are famously generous."
+      "Heading into Taroko or up the alpine roads? Download offline maps before you go. The gorge walls block the signal in some of the most photogenic spots.",
+      "Convenience stores offer WiFi, but visitors often find registration awkward. Using mobile data is easier, and Taiwan's plans are known for their generous allowances."
     ]
   },
   "indonesia": {
@@ -185,13 +185,13 @@
       "XL Axiata",
       "Indosat Ooredoo Hutchison"
     ],
-    "intro": "Indonesia's big three are Telkomsel, XL Axiata and Indosat — and which one your eSIM uses matters more here than almost anywhere, because Telkomsel's coverage lead grows the further you get from Java and Bali.",
-    "coverage": "Jakarta, Bali's south and the main Javanese cities are well covered. Beyond them the archipelago spreads thin: Nusa Penida's cliff sides, Komodo boat routes, rural Lombok and anywhere in eastern Indonesia can drop to nothing — Telkomsel keeps signal longest, which is why locals in remote areas carry it.",
+    "intro": "Indonesia's three main networks are Telkomsel, XL Axiata and Indosat. Which one your eSIM uses matters more here than almost anywhere else. The further you travel from Java and Bali, the greater Telkomsel's lead in coverage.",
+    "coverage": "Jakarta, southern Bali and the main cities of Java are well covered. Elsewhere in the archipelago, coverage is sparse. Signal can disappear entirely along Nusa Penida's cliffs, on Komodo boat routes, in rural Lombok and anywhere in eastern Indonesia. Telkomsel holds a signal the longest, which is why locals in remote areas use it.",
     "tips": [
-      "Going beyond Bali and Java? Prefer a plan that rides Telkomsel's network — on the outer islands the difference is not speed, it's signal versus none.",
-      "Grab and Gojek are how you move and eat — get data working before you leave the airport, because ordering the first ride is when you need it most.",
+      "Going beyond Bali and Java? Look for a plan that uses Telkomsel's network. On the outer islands, your choice of network can determine whether you get any signal at all, regardless of speed.",
+      "You'll use Grab and Gojek to get around and order food. Make sure your data works before you leave the airport because you'll need it most when you book that first ride.",
       "Indonesia registers phone IMEIs for locally bought SIMs on longer stays; a travel eSIM connecting as roaming sidesteps that paperwork entirely for a normal holiday.",
-      "Boat days (island hopping, Komodo, surf trips) are offline days — download maps, tickets and entertainment the night before."
+      "Expect to be offline on boat days, whether you're island hopping, visiting Komodo or heading out on a surf trip. Download maps, tickets and entertainment the night before."
     ]
   },
   "malaysia": {
@@ -201,13 +201,13 @@
       "CelcomDigi",
       "U Mobile"
     ],
-    "intro": "Malaysia's networks — Maxis, CelcomDigi (merged in 2022) and U Mobile — give strong, cheap connectivity across the peninsula. Travel eSIMs typically ride Maxis or CelcomDigi, and in Kuala Lumpur, Penang and Melaka you will not tell them apart.",
-    "coverage": "The west-coast corridor is densely covered; the peninsula's interior (Cameron Highlands' winding roads, Taman Negara's jungle) gets patchy. East Malaysia — Sabah and Sarawak on Borneo — is fine in Kota Kinabalu and Kuching but drops fast in the interior and on dive trips.",
+    "intro": "Maxis, CelcomDigi and U Mobile offer strong coverage at low prices across the Malaysian peninsula. CelcomDigi was formed by a merger in 2022. Travel eSIMs typically use Maxis or CelcomDigi, and in Kuala Lumpur, Penang and Melaka you will not notice a difference between them.",
+    "coverage": "The west-coast corridor has dense coverage, but signal gets patchy in the peninsula's interior, including on the winding roads of the Cameron Highlands and in the jungle of Taman Negara. In East Malaysia (Sabah and Sarawak on Borneo), coverage is good in Kota Kinabalu and Kuching but drops off quickly inland and on dive trips.",
     "tips": [
-      "Grab is the default for rides and food across Malaysia — the airport-to-city Grab is your first data moment.",
-      "Heading to Borneo? Coverage assumptions from KL do not transfer — treat jungle lodges, dive boats and mountain treks as offline and download accordingly.",
-      "KLIA's SIM counters are cheap and competent, but arrivals bunch up — the eSIM-at-home move saves the queue after an overnight flight.",
-      "Malls and cafés hand out WiFi freely in the cities, so your data mostly needs to cover transit and street time — mid-sized plans stretch well here."
+      "Grab is the usual choice for rides and food deliveries across Malaysia. The first time you'll need data is to book a Grab from the airport into the city.",
+      "Heading to Borneo? Don't expect the same coverage as in KL. Download what you'll need in advance and plan to be offline at jungle lodges, on dive boats and on mountain treks.",
+      "KLIA's SIM counters offer low prices and competent service, but queues form when several flights arrive together. Installing an eSIM at home saves you that wait after an overnight flight.",
+      "Free WiFi is easy to find in city malls and cafés. You'll mostly use mobile data in transit and out on the streets, so a mid-sized plan goes a long way here."
     ]
   },
   "india": {
@@ -217,13 +217,13 @@
       "Airtel",
       "Vi (Vodafone Idea)"
     ],
-    "intro": "India runs on three networks — Reliance Jio, Airtel and Vi — with Jio and Airtel far ahead on coverage and speed. Buying a local SIM as a foreigner means passport paperwork and a wait for activation, which is exactly the friction a travel eSIM bought before the trip removes.",
-    "coverage": "Cities and towns are strongly covered by Jio and Airtel, and the rail corridors between them mostly hold signal. Remote Himalayan valleys (Ladakh, Spiti), desert stretches of Rajasthan and tribal-belt interiors thin out on every network — and in a few sensitive border regions, connectivity is restricted for everyone.",
+    "intro": "India has three mobile networks. Of the three, Reliance Jio and Airtel are well ahead of Vi on coverage and speed. Foreign visitors buying a local SIM have to fill out passport paperwork and wait for activation. Buying a travel eSIM before the trip saves you both steps.",
+    "coverage": "Jio and Airtel have strong coverage in cities and towns, and signal holds along most of the rail corridors between them. Coverage thins out on every network in remote Himalayan valleys (Ladakh, Spiti), on desert stretches of Rajasthan and in the interior of the tribal belt. In a few sensitive border regions, connectivity is restricted for everyone.",
     "tips": [
-      "Prefer plans riding Jio or Airtel — Vi's coverage gap is real once you leave the metros.",
-      "Ubers/Olas, train-status apps and QR payments make urban India intensely data-driven — but note most UPI QR payments need an Indian bank account, so carry a card backup and use data for maps and rides.",
+      "Choose a plan that uses Jio or Airtel if you can. Once you leave the major cities, the gap in Vi's coverage becomes clear.",
+      "In urban India, you'll rely heavily on data for Uber and Ola rides, train-status apps and QR payments. Most UPI QR payments require an Indian bank account, so carry a card as a backup and use your data for maps and rides.",
       "Long train journeys are part of the experience: download offline maps and entertainment, and expect signal to come and go with the towns.",
-      "A data-only eSIM cannot receive Indian SMS codes; if a service insists on an Indian number, that is a counter-with-passport errand — for a normal tourist itinerary, WhatsApp on your home number covers everything."
+      "A data-only eSIM cannot receive Indian SMS codes. If a service requires an Indian number, you'll need to take your passport to a SIM counter. For a typical tourist itinerary, WhatsApp on your home number covers everything."
     ]
   },
   "philippines": {
@@ -232,13 +232,13 @@
       "Globe",
       "Smart"
     ],
-    "intro": "The Philippines is a two-network country — Globe and Smart — spread across 7,000 islands. Both are solid in Manila, Cebu and the major tourist hubs; across the archipelago their strongholds alternate, so neither wins everywhere.",
+    "intro": "Globe and Smart are the two mobile networks serving the Philippines' 7,000 islands. Both work well in Manila, Cebu and the major tourist hubs. Elsewhere in the archipelago, the stronger network varies from island to island, so neither is best everywhere.",
     "coverage": "Metro Manila, Cebu City, Boracay, El Nido town and Siargao's main strip are all workable. Between islands and away from town centers, coverage drops quickly: ferry crossings, remote beaches and inland barangays can be dead air, and storms genuinely take towers down for days.",
     "tips": [
-      "Island-hopping days are offline days: boats, sandbars and lagoons have no signal — screenshot bookings and download maps the night before.",
+      "Expect to be offline when island hopping. There's no signal on boats, sandbars or lagoons, so take screenshots of your bookings and download maps the night before.",
       "The Philippines registers local SIM buyers by law; a travel eSIM roaming in sidesteps the registration queue at the airport.",
-      "Grab works in the big cities; elsewhere it's tricycles and habal-habal negotiated in person — data matters most in cities and least on the islands you came for.",
-      "During typhoon season, mobile networks are your storm-warning channel — keep some data in reserve and charge a power bank when weather turns."
+      "Grab works in the big cities. Elsewhere, you'll negotiate fares in person for tricycles and habal-habal. You'll need data most in the cities and least on the islands you came to visit.",
+      "During typhoon season, you'll receive storm warnings over the mobile networks. Keep some data in reserve and charge a power bank when the weather turns."
     ]
   },
   "turkey": {
@@ -248,13 +248,13 @@
       "Vodafone Turkey",
       "Türk Telekom"
     ],
-    "intro": "Turkey's three networks — Turkcell, Vodafone and Türk Telekom — cover the tourist map well, with Turkcell holding the strongest overall reputation. Turkey is not in the EU roaming zone, so a Europe eSIM that carried you through Greece stops paying its way at the border — check for Turkey by name.",
+    "intro": "Turkey's three networks, Turkcell, Vodafone and Türk Telekom, all cover the main tourist destinations well. Turkcell has the strongest overall reputation. Turkey is outside the EU roaming zone, so a Europe eSIM that worked in Greece stops covering you at the border unless Turkey is included. Check for Turkey by name.",
     "coverage": "Istanbul, the Aegean and Mediterranean coasts and Cappadocia's hotel towns are well covered. Central Anatolia's steppe, the east and mountain roads run patchier; underground cisterns, hammams and the Grand Bazaar's vaulted lanes can smother indoor signal.",
     "tips": [
-      "Buying a Europe-wide plan? Confirm it lists Turkey explicitly — many EU-zone plans do not include it, and finding out at Istanbul Airport is the expensive way.",
+      "Buying a Europe-wide plan? Check that it lists Turkey by name. Many EU-zone plans leave it out, and waiting until you reach Istanbul Airport to find out can be expensive.",
       "Turkey registers the IMEI of foreign phones that use local SIMs beyond a grace period; a short-stay roaming eSIM never touches that system.",
-      "Istanbul runs on apps — BiTaksi for cabs, ferry timetables, Istanbulkart top-ups — and the city's scale makes offline improvisation genuinely hard.",
-      "Hot-air-balloon mornings in Cappadocia start with 4 a.m. pickup confirmations by WhatsApp — have data working the night before, not after landing."
+      "In Istanbul, you'll use BiTaksi to call cabs and other apps to check ferry timetables and top up your Istanbulkart. The city is so large that it's genuinely hard to improvise offline.",
+      "On hot-air-balloon mornings in Cappadocia, pickup confirmations come through WhatsApp at 4 a.m. Make sure your data works the night before instead of waiting until after landing."
     ]
   },
   "singapore": {
@@ -264,10 +264,10 @@
       "StarHub",
       "M1"
     ],
-    "intro": "Singapore's three networks — Singtel, StarHub and M1 — blanket one of the world's most connected cities. Every travel eSIM works well here; there is no coverage strategy to think about, only how much data you want.",
-    "coverage": "Coverage is total: full-speed signal in the MRT tunnels, in basements of malls, on Sentosa's beaches and across the entire island. Singapore is the rare destination where the coverage section of this guide has nothing to warn you about.",
+    "intro": "Singapore is one of the world's most connected cities, with full coverage from all three networks, Singtel, StarHub and M1. Every travel eSIM works well here, so you can choose based on how much data you want without worrying about coverage.",
+    "coverage": "Coverage is total: you get a full-speed signal in the MRT tunnels, in mall basements, on Sentosa's beaches and everywhere else on the island. There are no weak spots to plan around.",
     "tips": [
-      "Small plans go far: the city is dense, distances are short, and free WiFi saturates malls, hotels and the airport — you mostly need data in transit.",
+      "A small data plan goes a long way in Singapore. The city is dense, distances are short and free WiFi is everywhere in malls, hotels and the airport. You'll mostly need mobile data in transit.",
       "Grab, MRT maps and hawker-centre queues via Google Maps are the daily data uses; nothing here is data-heavy.",
       "Changi sells SIMs efficiently on arrival, but an eSIM means you exit straight to the Jewel waterfall instead of a counter.",
       "Using Singapore as a hub? Consider a regional Asia eSIM covering Singapore + Malaysia + Indonesia in one plan for multi-stop trips."
@@ -281,11 +281,11 @@
       "SmarTone",
       "China Mobile Hong Kong"
     ],
-    "intro": "Hong Kong runs four dense networks — CSL, 3, SmarTone and China Mobile Hong Kong — across one of the most vertically built cities on earth. Any travel eSIM connects without fuss; the thing worth checking is whether your plan also covers mainland China and Macau, because Hong Kong is a separate telecom market and many regional plans stop at the border.",
-    "coverage": "Signal is complete where you will spend your time: full speed in the MTR tunnels and cross-harbour sections, inside mall basements, up on Victoria Peak and along the harbourfront. It thins only on the outlying hiking trails — parts of Lantau's Big Buddha ridge, the Dragon's Back and the far Sai Kung country parks — so download offline maps before a trail day.",
+    "intro": "Hong Kong is one of the most vertically built cities on earth. Four dense mobile networks cover the city, operated by CSL, 3, SmarTone and China Mobile Hong Kong. Any travel eSIM connects easily. Check whether your plan also covers mainland China and Macau, as Hong Kong is a separate telecom market and many regional plans stop at the border.",
+    "coverage": "You can expect full-speed service wherever you're likely to spend time, including in the MTR tunnels and cross-harbour sections, in mall basements, on Victoria Peak and along the harbourfront. Signal only weakens on outlying hiking trails, including parts of Lantau's Big Buddha ridge, the Dragon's Back and the more remote Sai Kung country parks. Download offline maps before a day on the trails.",
     "tips": [
       "Check the small print for mainland China and Macau: Hong Kong plans often exclude both, and a day trip to Shenzhen or the Macau ferry can leave you offline exactly when you need a QR code.",
-      "The MTR is where you will use data most — live exit maps, Octopus top-up checks and messaging while underground all work, so a modest plan goes a long way.",
+      "You'll use data most on the MTR. Even underground, you can check live exit maps, confirm Octopus top-ups and send messages, so a modest data plan goes a long way.",
       "Google Maps works normally here, unlike across the mainland border; if your itinerary crosses into Shenzhen, save the maps you need while still in Hong Kong.",
       "Free WiFi is everywhere (malls, MTR stations, cafes, the airport), which cuts how much data you actually buy."
     ]
@@ -298,13 +298,13 @@
       "Mobiuz",
       "Uztelecom Mobile"
     ],
-    "intro": "Uzbekistan has four national networks — Beeline, Ucell, Mobiuz and Uztelecom — and travel eSIMs ride on them without the paperwork a local SIM involves: buying a physical SIM here requires passport registration at the counter. An eSIM installed before you land skips that entirely, and it matters more than usual in Uzbekistan because so much daily life — taxis, guides, restaurant menus — runs through Telegram.",
-    "coverage": "The Silk Road corridor is well covered: Tashkent, Samarkand and Bukhara all have solid 4G, and it holds along the Afrosiyob high-speed rail line between them. The gaps are the desert stretches — the long road between Bukhara and Khiva crosses the Kyzylkum with little or no signal for hours — and the Nukus/Karakalpakstan far west and the Chimgan mountains, where coverage is patchy outside towns.",
+    "intro": "Uzbekistan has four national networks, Beeline, Ucell, Mobiuz and Uztelecom. Travel eSIMs use these networks without the paperwork required for a local SIM. Buying a physical SIM means registering your passport at the counter. Install an eSIM before you land and you can skip that step entirely. Getting connected straight away matters more than usual here because people use Telegram for everything from booking taxis and contacting guides to checking restaurant menus.",
+    "coverage": "The Silk Road corridor is well covered. Tashkent, Samarkand and Bukhara all have solid 4G, and the signal holds along the Afrosiyob high-speed rail line connecting them. Coverage falls away in the desert. The long road from Bukhara to Khiva crosses the Kyzylkum, with little or no signal for hours. Coverage is also patchy outside towns in the far west around Nukus and Karakalpakstan and in the Chimgan mountains.",
     "tips": [
       "Download offline maps before the Bukhara–Khiva leg: the Kyzylkum desert crossing can mean hours without any signal, whichever network your eSIM uses.",
-      "Telegram is the operating system of Uzbek daily life — taxi bookings, tour guides and even restaurant menus live on it — so a working data plan is worth more here than in most countries.",
+      "People in Uzbekistan use Telegram every day to book taxis, contact tour guides and even read restaurant menus. That makes a working data plan more valuable here than in most countries.",
       "Ride-hailing (Yandex Go) is the practical way around Tashkent and Samarkand and needs live data; agree on offline fallbacks before desert day-trips.",
-      "The Afrosiyob fast trains have no onboard WiFi — download entertainment and your next city’s maps before boarding.",
+      "There is no onboard WiFi on the Afrosiyob fast trains. Download entertainment and maps of your next city before boarding.",
       "Hotel and cafe WiFi in tourist cities is common but slow; treat it as backup rather than your main connection."
     ]
   },
@@ -315,12 +315,12 @@
       "Cellcard",
       "Metfone"
     ],
-    "intro": "Cambodia runs on three networks — Smart Axiata, Cellcard and Metfone — and travel eSIMs ride on Smart or Cellcard, the two with the strongest tourist-area coverage. Local SIMs are cheap but require passport registration at a counter; an eSIM installed before you land works the moment you clear immigration at Phnom Penh or Siem Reap airport, which matters because ride-hailing (Grab and PassApp) is how you get anywhere from either terminal.",
-    "coverage": "Phnom Penh, Siem Reap and the Angkor temple zone all have solid 4G — you will have signal at Angkor Wat for sunrise. Coastal Kampot, Kep and Sihanoukville are well covered too. It thins out in the countryside: the Cardamom Mountains, stretches of the Mekong north of Kratie, and the Mondulkiri hills can drop to 3G or nothing, and the islands (Koh Rong, Koh Rong Samloem) have patchy signal away from the main beaches.",
+    "intro": "Cambodia has three mobile networks, Smart Axiata, Cellcard and Metfone. Travel eSIMs use Smart or Cellcard, the two networks with the strongest coverage in tourist areas. Local SIMs are cheap but require passport registration at a counter. An eSIM installed before you land works as soon as you clear immigration at Phnom Penh or Siem Reap airport. You'll need that connection to book a ride with Grab or PassApp to get anywhere from either terminal.",
+    "coverage": "Phnom Penh, Siem Reap and the Angkor temple zone all have solid 4G, so you'll have signal at Angkor Wat for sunrise. The coastal towns of Kampot, Kep and Sihanoukville are well covered too. Coverage thins out in the countryside. In the Cardamom Mountains, along stretches of the Mekong north of Kratie and in the Mondulkiri hills, you may get only 3G or no signal at all. On Koh Rong and Koh Rong Samloem, signal is patchy away from the main beaches.",
     "tips": [
       "Download offline maps before island trips: Koh Rong and Koh Rong Samloem lose signal away from the pier beaches, whichever network you are on.",
-      "PassApp and Grab both need data from the moment you land — set the eSIM as your data line before leaving the airport arrivals hall.",
-      "Inside the Angkor Archaeological Park signal is good near the main temples but drops on the remote circuits (Banteay Srei, Beng Mealea) — screenshot your ticket QR beforehand.",
+      "You'll need data to use PassApp and Grab as soon as you land. Set the eSIM as your data line before you leave the airport arrivals hall.",
+      "In the Angkor Archaeological Park, signal is good near the main temples but drops on the more remote circuits (Banteay Srei, Beng Mealea). Take a screenshot of your ticket QR code beforehand.",
       "Power cuts happen in the provinces; a phone that tethers a laptop through the outage is often the only internet a guesthouse has."
     ]
   },

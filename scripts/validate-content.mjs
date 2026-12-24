@@ -39,6 +39,7 @@ import { isWrongEve } from './lib/new-years-eve.mjs';
 import { spellingTwins } from './lib/region-spelling.mjs';
 import { rotationDays, ROTATION_WARN_DAYS } from './lib/refresh-order.mjs';
 import { SHARES as PLACES_SHARES } from './lib/places-budget.mjs';
+import { LEFTOVER } from './lib/region-intro-prose.mjs';
 
 const DIR = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 
@@ -896,7 +897,9 @@ async function main() {
       for (const [lang, fields] of Object.entries(langs || {})) {
         if (!fields || typeof fields !== 'object') continue;
         for (const [field, value] of Object.entries(fields)) {
-          if (typeof value === 'string' && (BAD.test(value.trim()) || !value.trim())) {
+          // Not anchored for the shouting kind: "…3시간 30분 소요됩니다.\n\nGETTING_PLACEHOLDER"
+          // passed this check for months (Hai Phong ko, 2026-12-25).
+          if (typeof value === 'string' && (BAD.test(value.trim()) || !value.trim() || LEFTOVER.test(value))) {
             issues.push(`PLACEHOLDER-TEXT: regions.json ${region}/${lang}.${field} = "${value}"`);
           }
         }

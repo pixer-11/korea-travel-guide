@@ -34,6 +34,7 @@ import yaml from 'js-yaml';
 import { parseSourceFile, srcHashOfSourceFile, storedHashIn, stampSrcHash, quoteSrcHashLine } from './lib/src-hash.mjs';
 import { isTransientApiError, transientBackoffMs } from './lib/api-transient.mjs';
 import { findToolSpill } from './lib/tool-spill.mjs';
+import { registerRule, wrongRegister } from './lib/register.mjs';
 
 const SRC = fileURLToPath(new URL('../src/content/static-pages/', import.meta.url));
 const OUT = fileURLToPath(new URL('../src/content/static-pages-i18n/', import.meta.url));
@@ -73,6 +74,7 @@ function prompt(langName, fm, body) {
 
 RULES
 - Natural, fluent ${langName}. This is a legal/policy page — translate faithfully; do NOT add, remove, or change the meaning of any clause.
+- ${registerRule(langName)}
 - KEEP AS-IS: the brand name "Wander Atlas", email addresses, URLs, "GDPR", "CCPA", "Google Analytics", "Google AdSense", "Google Places", numbers and dates.
 - Preserve markdown exactly: same "##" headings (translated), lists, bold, and links with unchanged URLs.
 - Do not add a translator's note.
@@ -139,6 +141,8 @@ async function translateOne(langCode, slug, fm, body, hash, attempt = 1) {
   // any real translation.
   const outLen = String(out.body).trim().length;
   if (outLen < 0.2 * String(body || '').trim().length) return retry(`translation body is a stub (${outLen} chars against ${body.trim().length})`);
+  const tone = wrongRegister(out.body, langCode);
+  if (tone) return retry(tone);
 
   const outFm = {
     lang: langCode,

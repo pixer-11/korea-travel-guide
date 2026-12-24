@@ -1,12 +1,12 @@
 {
   "japan": {
     "ko": {
-      "intro": "일본은 NTT 도코모, au(KDDI), 소프트뱅크, 그리고 비교적 신생 사업자인 라쿠텐 모바일까지 네 개의 전국망으로 운영됩니다. 여행자용 eSIM은 대부분 이 중 3대 통신사(도코모, au, 소프트뱅크) 망을 그대로 사용하며, 방문객 입장에서는 세 곳의 실질적인 차이가 크지 않습니다 — 관광객이 실제로 다니는 지역에서는 셋 다 빠르고 안정적입니다.",
-      "coverage": "도시 지역의 통신 품질은 매우 뛰어나며, 세계적으로도 드물게 지하까지 커버가 잘 됩니다 — 도쿄와 오사카 지하철 승강장은 물론 대부분의 열차 안에서도 신호가 유지됩니다. 신칸센 노선을 따라서도 커버리지가 잘 이어집니다. 신호가 약해지는 곳은 깊은 산간 지역입니다: 외딴 온천 계곡, 고지대 등산로, 그리고 홋카이도 일부 시골 구간에서는 신호가 약해지거나 아예 끊길 수 있으니, 시골 지역으로 당일치기 여행을 떠나기 전에는 오프라인 지도를 미리 다운로드해 두세요.",
+      "intro": "일본에는 NTT 도코모, au(KDDI), 소프트뱅크, 비교적 최근에 진출한 라쿠텐 모바일까지 네 통신사가 전국망을 갖추고 있습니다. 여행용 eSIM은 대부분 3대 통신사(도코모, au, 소프트뱅크) 중 한 곳의 망을 사용합니다. 주요 관광지에서는 세 통신사 모두 속도가 빠르고 연결이 안정적이어서 여행자가 체감하는 차이는 크지 않습니다.",
+      "coverage": "도시에서는 통신 상태가 매우 좋고, 세계적으로도 드물게 지하에서도 신호가 잘 잡힙니다. 도쿄와 오사카에서는 지하철 승강장은 물론 대부분의 열차 안에서도 연결이 유지됩니다. 신칸센 노선을 따라서도 신호가 잘 잡힙니다. 다만 깊은 산속의 외딴 온천 계곡이나 고지대 등산로, 홋카이도 일부 농촌 구간에서는 신호가 약해지거나 아예 끊길 수 있습니다. 시골로 당일치기 여행을 떠나기 전에 오프라인 지도를 미리 다운로드하세요.",
       "tips": [
         "일본은 여전히 놀라울 정도로 현금 중심 사회이지만, 동시에 지도 앱 의존도가 매우 높은 나라이기도 합니다. 주소만 보고 길을 찾기가 어렵기 때문에, 데이터 연결이 원활한 것이 다른 나라보다 훨씬 중요합니다.",
-        "편의점, 호텔, 그리고 많은 역에서 무료 와이파이를 제공하지만 연결이 불안정하고 거리에서는 로그인 절차가 번거로운 경우가 많습니다 — 핫스팟을 이곳저곳 옮겨 다니기보다는 모바일 데이터를 기본으로 계획하세요.",
-        "경로 검색, 승강장 번호, 지연 정보 등을 확인하는 열차 관련 앱이 여행자들의 데이터 사용에서 가장 큰 비중을 차지합니다 — 지도와 대중교통 이용이 많다는 점을 감안해 충분한 데이터 용량의 요금제를 선택하세요.",
+        "편의점과 호텔, 많은 역에서 무료 와이파이를 이용할 수 있지만, 거리에서는 와이파이가 잡히는 곳이 드문드문 있고 로그인도 필요합니다. 무료 와이파이를 찾아다니기보다는 모바일 데이터를 주로 사용할 계획을 세워 보세요.",
+        "여행자가 데이터를 가장 많이 쓰는 곳은 경로와 승강장 번호, 지연 정보 등을 확인하는 열차 이용 앱입니다. 지도와 대중교통 앱을 자주 써도 데이터가 부족하지 않은 요금제를 선택하세요.",
         "주요 공항에는 공항 SIM 카운터와 자판기가 마련되어 있지만, 장거리 비행 후 도착해서 줄을 서고 서류를 작성하는 번거로움은 바로 미리 집에서 설치해 둔 eSIM으로 피할 수 있는 부분입니다."
       ]
     },
@@ -31,23 +31,23 @@
       ]
     },
     "zh": {
-      "intro": "日本全国有四大移动网络运营商——NTT Docomo、au(KDDI)、SoftBank,以及较新的乐天移动(Rakuten Mobile)。旅行用的eSIM几乎都是接入前三大运营商之一，对游客来说，三者之间的实际差别很小：在游客常去的地方，这三家网络都又快又稳定。",
-      "coverage": "城市信号覆盖非常出色，而且难得的是，这还包括地下——在东京和大阪的地铁站台以及大多数列车车厢内都能保持信号。新干线沿线的覆盖也相当不错。信号变弱的地方主要是深山区域：偏远的温泉山谷、高海拔徒步路线，以及北海道乡村部分路段，信号可能变得很弱甚至完全没有，所以在前往乡村地区一日游之前，最好先下载好离线地图。",
+      "intro": "日本有四家运营商的移动网络覆盖全国，分别是 NTT Docomo、au（KDDI）、SoftBank 和较新的乐天移动（Rakuten Mobile）。旅行 eSIM 几乎都接入前三家之一。对游客来说，选哪家实际差别都很小，因为在游客常去的地方，这三家的网速都很快，信号也很稳定。",
+      "coverage": "日本城市的网络覆盖很好，连地下也不例外，这在世界各地并不多见。在东京和大阪的地铁站台上，以及大多数地铁列车的车厢里，手机都有信号。新干线沿线的覆盖也很好。到了深山里，偏远的温泉山谷和高海拔徒步路线上可能信号很弱，甚至完全没有信号。北海道乡村的部分路段也是如此，去乡村一日游前最好先下载好离线地图。",
       "tips": [
         "日本至今仍是一个出人意料地依赖现金的国家，但同时又高度依赖地图应用：没有网络数据的话，按地址找路会相当困难，因此在这里，一个稳定的网络连接比在大多数国家都更为重要。",
-        "便利店、酒店和许多车站都提供免费WiFi，但信号不稳定，而且街头WiFi常常需要登录验证——建议以移动数据为主，而不是四处寻找热点连接。",
-        "对游客来说，火车出行规划类应用（路线查询、站台号码、误点信息）是耗费流量最多的用途——请确保你的流量套餐足够支撑高强度的地图和交通查询使用。",
+        "便利店、酒店和许多车站都提供免费 WiFi。街头的免费 WiFi 覆盖不均，还得登录才能用，出门时最好以移动数据为主，不要指望一路都能连上热点。",
+        "游客用流量最多的地方是火车出行应用，查路线、站台号和晚点信息都得用到。选套餐时，要确保流量够用，能经常查看地图和查询公共交通信息。",
         "各大机场都设有SIM卡柜台和自助售卖机，但经过长途飞行落地后，排队和办理手续正是提前在国内装好eSIM可以省去的麻烦。"
       ]
     },
-    "_srcHash": "47101d1441dfb07f"
+    "_srcHash": "3d296ffd05224337"
   },
   "thailand": {
     "ko": {
       "intro": "태국의 이동통신 시장은 두 개의 대형 통신사가 장악하고 있습니다. 업계 1위인 AIS와, 2023년 합병으로 dtac을 흡수한 True입니다. 여행자용 eSIM 대부분은 이 두 통신사 중 하나를 통해 연결되며, 일반적인 관광 동선에서는 어디서든 두 곳 모두 신호가 강한 편입니다.",
       "coverage": "방콕, 치앙마이, 그리고 해안 도시들은 빠르고 촘촘한 커버리지를 자랑하며, 푸켓, 사무이, 팡안, 끄라비 해변 같은 인기 섬 지역도 시내와 리조트 구역에서는 신호가 잘 잡힙니다. 다만 외딴 해변, 국립공원, 산악 국경 지역에서는 신호가 끊기기 쉬우니, 정글 트레킹이나 외딴 섬 만(灣)에서는 오프라인 시간이라고 생각하는 편이 좋습니다.",
       "tips": [
-        "여행자의 일상은 데이터 없이는 돌아가지 않습니다. 이동에는 Grab, 노점에서는 번역 앱, 그리고 어디서나 마주치는 QR 코드까지 — 태국은 여러분이 방문할 나라 중에서도 손꼽히게 QR 결제가 보편화된 곳입니다.",
+        "태국 여행 중에는 이동할 때 Grab을 이용하고 노점에서는 번역 앱을 쓰는 등 수시로 데이터가 필요합니다. 어디서나 QR 코드를 볼 수 있을 만큼 태국은 QR 결제가 가장 널리 보급된 나라 중 하나입니다.",
         "수완나품 공항과 돈므앙 공항의 관광객용 SIM 카운터는 유명하고 실제로도 이용하기 괜찮은 편이지만, 장거리 항공편이 도착할 때마다 몰려드는 인파를 감당해야 하는 곳이기도 합니다. 출발 전에 eSIM을 미리 설치해두면, 야간 비행 후 가장 피하고 싶은 그 줄서기를 건너뛸 수 있습니다.",
         "섬 여행을 계획 중이라면, 커버리지는 사람이 많이 사는 지역에서 가장 좋습니다. 섬과 섬 사이를 오가는 배 위나 한적한 해안 구간은 신호가 아예 없을 수 있으니, WiFi를 떠나기 전에 티켓과 지도를 미리 다운로드해두세요.",
         "방콕-치앙마이 구간이나 남부 노선처럼 장거리 버스나 기차 여행이 일정에 포함되어 있다면, 노선을 따라 커버리지가 괜찮은 편이긴 하지만 구간마다 편차가 있으니 오락거리를 미리 다운로드해 두는 것이 좋습니다."
@@ -57,7 +57,7 @@
       "intro": "タイのモバイル市場は、2大ネットワークがシェアを占めています。最大手のAISと、2023年の合併でdtacを吸収したTrueです。旅行者向けeSIMの多くはこの2社のいずれかを通じて接続され、通常の観光ルートであればどちらも十分に強い電波を提供してくれます。",
       "coverage": "バンコク、チェンマイ、そして沿岸都市部では高速で密なカバレッジが得られ、プーケット、サムイ、パンガン、クラビのビーチといった人気の島々でも、町や リゾートエリアであれば十分な通信環境が整っています。一方、人里離れたビーチや国立公園、山岳地帯の国境付近では電波が不安定になりがちなので、ジャングルトレッキングや辺境の島の入り江に出かける際は、オフラインになる時間帯があるものと考えておきましょう。",
       "tips": [
-        "旅行者の日常生活はデータ通信頼みです。移動にはGrab、屋台では翻訳アプリ、そしてどこに行ってもQRコード決済——タイはQR決済がもっとも浸透している国のひとつです。",
+        "タイ旅行では、移動にGrabを使ったり、屋台で翻訳アプリを開いたりと、何かとデータ通信が必要です。どこに行ってもQRコードを見かけるほど、タイはQRコード決済が最も普及している国のひとつです。",
         "スワンナプーム空港やドンムアン空港の観光客向けSIMカウンターは有名で、実際に使い勝手も悪くありません。しかしどのカウンターも長距離便の到着ラッシュが集中するため、出発前にeSIMを入れておけば、深夜便で疲れた後にいちばん避けたい行列に並ばずに済みます。",
         "島巡りをする予定なら、通信環境が良いのは人が集まる場所に限られます。島と島を結ぶ船の上や、静かな海岸沿いは電波が届かないことも多いので、WiFiがある間にチケットや地図をあらかじめダウンロードしておきましょう。",
         "バンコク〜チェンマイ間や南部路線など、長距離バスや鉄道の移動が含まれる旅程では、ルート沿いの通信状況はまずまずですがばらつきがあります。事前に映画や音楽などのエンターテインメントをダウンロードしておくのがおすすめです。"
@@ -65,29 +65,29 @@
     },
     "es": {
       "intro": "El mercado de telefonía móvil de Tailandia está dominado por dos grandes operadoras: AIS, la más grande, y True, que absorbió a dtac tras su fusión en 2023. La mayoría de los eSIM para viajeros se conectan a través de una de estas dos, y ambas tienen buena cobertura en cualquier punto de una ruta turística habitual.",
-      "coverage": "Bangkok, Chiang Mai y las ciudades costeras cuentan con cobertura rápida y densa, y las islas más populares —Phuket, Samui, Phangan, las playas de Krabi— están bien atendidas en los pueblos y zonas de resorts. La señal se vuelve irregular en playas remotas, parques nacionales y las regiones montañosas fronterizas, así que conviene asumir que un trekking en la selva o una cala aislada en alguna isla apartada serán momentos sin conexión.",
+      "coverage": "En Bangkok, Chiang Mai y las ciudades costeras, la cobertura es amplia y la conexión es rápida. También hay buena señal en los pueblos y las zonas turísticas de Phuket, Samui y Phangan y junto a las playas de Krabi. La señal es irregular en las playas remotas, los parques nacionales y las regiones montañosas de la frontera. Si va a caminar por la selva o a visitar una cala apartada de alguna isla, cuente con pasar ese tiempo sin conexión.",
       "tips": [
-        "El día a día de cualquier visitante depende de los datos móviles: Grab para moverse, apps de traducción en los puestos callejeros y códigos QR por todas partes —Tailandia es uno de los países donde más se usa el pago por QR que vas a visitar.",
+        "Durante su viaje necesitará datos móviles a diario para pedir transporte con Grab y usar aplicaciones de traducción en los puestos callejeros. Verá códigos QR por todas partes. Tailandia es uno de los países que visitará donde más se paga con códigos QR.",
         "Los mostradores de SIM para turistas en los aeropuertos de Suvarnabhumi y Don Mueang son famosos y realmente funcionan bien, pero reciben la ola de cada vuelo de larga distancia que llega, así que instalar un eSIM antes de salir te ahorra justo la cola que menos te apetece hacer después de un vuelo nocturno.",
         "¿Vas a recorrer varias islas? La cobertura es mejor en las zonas pobladas; los barcos entre islas y los tramos de costa más tranquilos pueden quedarse sin señal, así que descarga los billetes y los mapas antes de dejar el WiFi.",
-        "Si tu viaje incluye trayectos largos en autobús o tren (Bangkok–Chiang Mai, las líneas del sur), la cobertura a lo largo de la ruta es aceptable pero variable, así que descarga entretenimiento con antelación."
+        "Si su viaje incluye trayectos largos en autobús o tren, como el de Bangkok a Chiang Mai o los de las líneas del sur, tendrá una cobertura aceptable, aunque variable. Descargue con antelación el contenido que quiera ver o escuchar durante el viaje."
       ]
     },
     "zh": {
-      "intro": "泰国的移动通信市场由两大运营商主导:规模最大的AIS,以及在2023年合并了dtac的True。大多数旅行用eSIM都是接入这两家网络之一,而且在任何常规旅游路线上,这两家的信号都相当强劲。",
-      "coverage": "曼谷、清迈以及沿海城市的网络覆盖既快又密集,而热门海岛——普吉、苏梅、帕岸、甲米各处海滩——在市镇和度假区内也都能获得良好的信号。但在偏远海滩、国家公园以及多山的边境地区,信号会变得断断续续,因此如果要去丛林徒步或前往偏僻的海岛湾区,最好把这段时间当作\"离线时间\"来安排。",
+      "intro": "泰国的移动通信市场由两大运营商主导：规模最大的AIS，以及在2023年合并了dtac的True。大多数旅行用eSIM都是接入这两家网络之一，而且在任何常规旅游路线上，这两家的信号都相当强劲。",
+      "coverage": "曼谷、清迈和沿海城市的网络覆盖广，网速也快。普吉、苏梅、帕岸这几座热门岛屿以及甲米海滩一带的市镇和度假区，信号也都不错。偏远海滩、国家公园和边境山区的信号时断时续。如果要去丛林徒步，或是去海岛上偏僻的小海湾，最好按没有网络来安排行程。",
       "tips": [
-        "对游客来说,日常生活几乎全靠流量运转:叫Grab出行、在街边小摊用翻译软件,还有随处可见的二维码——泰国是你会去的国家中,二维码支付普及程度数一数二高的地方。",
-        "素万那普和廊曼两大机场的旅游SIM卡柜台名气不小,服务也确实不错——但它们要应付每一波长途航班抵达的人潮,所以提前在出发前就装好eSIM,能让你避开熬过红眼航班后最不想排的那条队。",
-        "打算跳岛游?人口聚居区的信号覆盖最好,但岛屿之间的船程以及一些安静海岸地带可能完全没有信号,所以在离开WiFi之前,记得先把船票和地图下载好。",
-        "如果行程包含长途大巴或火车(比如曼谷—清迈,或南部线路),沿途信号覆盖尚可但并不稳定——建议提前下载好娱乐内容备用。"
+        "游客每天都离不开移动数据，出门用 Grab 叫车，在街边小摊用翻译软件，随处还能见到二维码。在你会去的国家中，泰国是扫码支付最普遍的国家之一。",
+        "素万那普和廊曼两座机场的旅游 SIM 卡柜台很有名，服务也确实不错。不过，每逢一批长途航班抵达，柜台前就会挤满人。坐完红眼航班，最不想做的就是在这里排队，出发前装好 eSIM 就能省去这个麻烦。",
+        "打算跳岛游？人口聚居区的信号覆盖最好，但岛屿之间的船程以及一些安静海岸地带可能完全没有信号，所以在离开WiFi之前，记得先把船票和地图下载好。",
+        "如果行程中有长途大巴或火车，比如从曼谷到清迈，或是乘坐南部线路的车，沿途网络覆盖还可以，但信号不太稳定。建议提前下载好路上看的或听的内容。"
       ]
     },
-    "_srcHash": "5a6437186500d0ea"
+    "_srcHash": "9e919f6d1bf3e817"
   },
   "vietnam": {
     "ko": {
-      "intro": "베트남에는 비엣텔(Viettel), 빈아폰(Vinaphone), 모비폰(MobiFone) 세 개의 주요 통신사가 있습니다. 군대식 저력으로 운영되는 비엣텔은 규모가 가장 크고 농촌 지역 커버리지가 가장 탄탄하며, 나머지 두 곳은 도시와 소도시에서 안정적인 편입니다. 이런 농촌 지역 격차 때문에 여행용 eSIM이 어떤 통신망을 사용하는지가 다른 나라보다 베트남에서 더 중요하게 작용합니다.",
+      "intro": "베트남에는 비엣텔(Viettel), 빈아폰(Vinaphone), 모비폰(MobiFone) 세 개의 주요 통신사가 있습니다. 베트남 국방부 산하의 비엣텔은 규모가 가장 크고 농촌에서도 신호가 가장 잘 잡힙니다. 나머지 두 곳은 도시와 소도시에서 안정적인 편입니다. 이처럼 농촌에서 차이가 나기 때문에 베트남에서는 여행용 eSIM이 어느 통신망을 쓰는지가 다른 나라보다 더 중요합니다.",
       "coverage": "하노이, 호치민시, 다낭을 비롯한 각 성의 주요 도시는 빠른 데이터로 잘 커버됩니다. 차이가 드러나는 곳은 산간 지역과 농촌인데, 하장 루프(Ha Giang loop), 사파(Sapa)의 계곡, 그리고 중부고원의 외진 구간에서는 다른 통신사의 신호가 끊길 때도 비엣텔은 한두 칸이라도 신호를 유지합니다. 남북을 잇는 대표적인 여행 루트의 경우 인구가 밀집된 구간에서는 어떤 통신사를 쓰든 문제없습니다.",
       "tips": [
         "베트남에서는 그랩(Grab, 차량 호출)과 번역 앱이 거의 필수인데, 둘 다 데이터가 없으면 무용지물입니다. 공항에서 첫 그랩을 부르기 전에 미리 연결해 두세요.",
@@ -97,17 +97,17 @@
       ]
     },
     "ja": {
-      "intro": "ベトナムには主要な通信網が3つある。Viettel、Vinaphone、MobiFoneだ。軍系ならではの本気度で展開するViettelは最大手であり、地方部でのカバー力が最も強い。残る2社は都市部や町なかでは十分な強さを発揮する。トラベルeSIMがどの通信網を使っているかは、他の多くの国以上にここでは重要になる。まさにこの地方部でのカバー力の差があるからだ。",
-      "coverage": "ハノイ、ホーチミン市、ダナン、そして各省都はどこも高速データでしっかりカバーされている。差が出てくるのは山岳部や田舎だ。ハザン・ループ、サパの谷間、中部高原の奥地などでは、他社の電波が途切れがちな中でもViettelはアンテナ1〜2本を保ち続ける。定番の南北縦断ルートでは、人口の多い沿線であればどの通信網でも問題ない。",
+      "intro": "ベトナムの主な通信網はViettel、Vinaphone、MobiFoneの3つです。国防省傘下で最大手のViettelは、地方でのサービスエリアが最も広いです。ほかの2社も都市部や町なかでは安定してつながります。地方でのつながりやすさに差があるため、ベトナムではほかの多くの国以上に、旅行用eSIMがどの回線を使うかが重要です。",
+      "coverage": "ハノイ、ホーチミン市、ダナンをはじめ、各省の都市ではどこでも高速データ通信を利用できます。回線による差が出るのは山間部や農村部です。ハザン・ループやサパの谷間、中部高原の奥地では、他社の電波が届きにくい場所でもViettelならアンテナが1〜2本立ちます。定番の南北縦断ルートでは、人が多く住む区間ならどの回線でも問題なくつながります。",
       "tips": [
-        "Grab(配車サービス)と翻訳アプリはベトナムでほぼ必須だが、どちらもデータ通信がなければ役に立たない。空港から最初のGrabを呼ぶ前に、通信環境を整えておこう。",
-        "ハザン・ループやサパのトレッキング、その他の山岳ルートを走る予定なら、Viettelの通信網を使うプランを選ぶのがおすすめだ。それでも峠道では電波が途切れることを想定し、オフラインマップをダウンロードしておこう。",
-        "現地で物理SIMを購入するには、カウンターでパスポート登録が必要になる。旅行前にeSIMを購入しておけば、こうした手続きは一切不要だ。",
-        "ホテルやカフェのWiFiはどこにでもあり、都市部では実際にかなり高速だ。データプランは主に移動中や合間の時間をカバーできればよいので、思っている以上に中容量プランで十分足りることが多い。"
+        "ベトナム旅行に欠かせないのがGrab（配車サービス）と翻訳アプリですが、どちらもデータ通信がなければ使えません。空港から最初の車を呼ぶ前に、データ通信を使えるようにしてください。",
+        "ハザン・ループを走ったり、サパでトレッキングをしたり、ほかの山岳ルートを走ったりする予定なら、Viettel回線のプランを優先してください。それでも峠道には圏外になる場所があるので、オフラインマップをダウンロードしてください。",
+        "現地で物理SIMを購入する際は、窓口でパスポート情報の登録が必要です。旅行前にeSIMを購入しておけば、こうした手続きは一切不要です。",
+        "ホテルやカフェでは広くWiFiが利用でき、都市部では通信速度もかなり速いです。モバイルデータが必要なのは主に移動中などWiFiを使えない時間なので、中容量のプランでも思いのほか長く使えます。"
       ]
     },
     "es": {
-      "intro": "Vietnam cuenta con tres redes principales: Viettel, Vinaphone y MobiFone. Viettel, gestionada con una ambición casi militar, es la más grande y la que tiene mayor presencia en zonas rurales; las otras dos funcionan bien en ciudades y pueblos. Qué red use una eSIM para viajeros importa aquí más que en la mayoría de los países, precisamente por esa brecha rural.",
+      "intro": "Vietnam cuenta con tres redes principales: Viettel, Vinaphone y MobiFone. Viettel, que pertenece al Ministerio de Defensa, es la más grande y la que mejor cubre las zonas rurales; las otras dos funcionan bien en ciudades y pueblos. Qué red use una eSIM para viajeros importa aquí más que en la mayoría de los países, precisamente por esa brecha rural.",
       "coverage": "Hanói, Ciudad Ho Chi Minh, Da Nang y todas las capitales de provincia tienen buena cobertura con datos rápidos. Las diferencias se notan en las montañas y en el campo: el circuito de Ha Giang, los valles de Sapa y los tramos remotos de las tierras altas centrales son lugares donde Viettel mantiene una o dos barras de señal mientras las otras redes desaparecen. En la clásica ruta norte-sur, el corredor poblado funciona bien con cualquier red.",
       "tips": [
         "Grab (para moverte) y una app de traducción son casi imprescindibles en Vietnam, y ambas son inútiles sin datos: conéctate antes de necesitar tu primer viaje desde el aeropuerto.",
@@ -117,16 +117,16 @@
       ]
     },
     "zh": {
-      "intro": "越南主要有三大运营商——Viettel、Vinaphone 和 MobiFone。Viettel 带着军工背景的雄心运营,是其中规模最大、乡村覆盖最强的一家;另外两家则在城市和城镇表现稳健。旅行用 eSIM 具体接入哪家网络,在越南比在大多数国家都更值得留意,原因正是这种城乡覆盖差距。",
-      "coverage": "河内、胡志明市、岘港以及各省会城市的网络覆盖都很完善,数据速度也快。差异主要体现在山区和乡村地带:无论是河江环线(Ha Giang loop)、沙巴(Sapa)的山谷,还是中部高原的偏远路段,往往只有 Viettel 还能勉强收到一两格信号,其他运营商则已经掉线。而在经典的南北纵贯路线上,人口密集的沿线地区无论用哪家网络都没有问题。",
+      "intro": "越南的三大移动网络分别是 Viettel、Vinaphone 和 MobiFone。Viettel 隶属越南国防部，规模最大，乡村覆盖也最广。另外两家在城市和城镇的表现都很稳定。正因为三家在乡村的覆盖差距明显，在越南选旅行 eSIM 时，比在大多数国家都更需要留意它接入哪家网络。",
+      "coverage": "河内、胡志明市、岘港以及各省会城市的网络覆盖都很完善，数据速度也快。差异主要体现在山区和乡村地带：无论是河江环线（Ha Giang loop）、沙巴（Sapa）的山谷，还是中部高原的偏远路段，往往只有 Viettel 还能勉强收到一两格信号，其他运营商则已经掉线。而在经典的南北纵贯路线上，人口密集的沿线地区无论用哪家网络都没有问题。",
       "tips": [
-        "在越南,Grab(叫车)和翻译软件几乎是必备工具,而这两者一旦没有网络数据都会形同虚设——建议在机场下车叫第一趟车之前就先把网络连接好。",
-        "打算走河江环线、去沙巴徒步或在山区骑行?尽量选择接入 Viettel 网络的套餐,即便如此,在山口路段仍要做好信号中断的心理准备——记得提前下载离线地图。",
-        "在当地购买实体 SIM 卡需要在柜台登记护照信息;而提前在出行前购买 eSIM,则完全可以省去这道手续。",
-        "酒店和咖啡馆的 WiFi 遍地都是,在城市里速度也确实很快——你的数据套餐主要只需覆盖这些WiFi之外的时段,所以中等容量的套餐往往比你想象中更耐用。"
+        "在越南，用来叫车的 Grab 和翻译软件几乎是必备工具。两者都得有流量才能用，所以从机场叫第一趟车之前，就要先确保手机能上网。",
+        "打算走河江环线、去沙巴徒步，或是在其他山区骑行？尽量选接入 Viettel 网络的套餐。即使如此，经过山口时仍可能遇到信号盲区，记得提前下载好离线地图。",
+        "在当地购买实体 SIM 卡需要在柜台登记护照信息；而提前在出行前购买 eSIM，则完全可以省去这道手续。",
+        "酒店和咖啡馆里到处都有 WiFi，城市里的网速也确实很快。你主要在连不上这些 WiFi 的时候才需要用移动数据，所以中等流量的套餐往往比想象中更耐用。"
       ]
     },
-    "_srcHash": "0cc8b23ac91d09b8"
+    "_srcHash": "4a1c8e1fb023c876"
   },
   "south-korea": {
     "ko": {
@@ -140,7 +140,7 @@
       ]
     },
     "ja": {
-      "intro": "韓国の3大キャリア——SKテレコム、KT、LG U+——は、世界でも屈指の高速・高密度なモバイルインフラを誇っています。旅行者向けのeSIMはこの3社のいずれかの回線を利用しますが、どれを選んでも間違いはありません。観光客が訪れる場所であれば、どの回線も申し分のない品質です。",
+      "intro": "韓国の3大キャリア、SKテレコム、KT、LG U+の通信網は、速度と基地局の密度で世界でもトップクラスです。旅行用eSIMはこの3社のいずれかの回線を利用します。観光地ではどの回線も通信状態が良好なので、どれを選んでも問題ありません。",
       "coverage": "通信環境はほぼ完璧と言っていいでしょう。ソウルや釜山の地下鉄内でも、時速300kmで走るKTXの車内でも、山間部の国立公園でも、済州島の海岸道路でも、しっかり電波が入ります。通常の旅程で電波の入らない「圏外」を探す方が難しいほどで、韓国で本当に気にすべきなのは「電波があるかどうか」ではなく「データをどれだけ消費するか」です。",
       "tips": [
         "韓国ではGoogleマップがナビとしてほとんど機能しません。地元の人も旅行者も、データ通信量の多いNaver MapかKakao Mapを使うのが基本で、これらは到着初日から欠かせない存在です。",
@@ -150,7 +150,7 @@
       ]
     },
     "es": {
-      "intro": "Las tres operadoras de Corea del Sur —SK Telecom, KT y LG U+— gestionan una de las infraestructuras móviles más rápidas y densas del mundo. Las eSIM de viaje funcionan sobre una de estas tres redes, y para un visitante no hay mala elección: las tres son excelentes en todos los lugares que suelen visitar los turistas.",
+      "intro": "SK Telecom, KT y LG U+ operan las tres redes móviles de Corea del Sur, que figuran entre las más rápidas y densas del mundo. Las eSIM de viaje se conectan a una de las tres. Puede elegir cualquiera de ellas, ya que todas ofrecen un servicio excelente en los lugares que visitan los turistas.",
       "coverage": "La cobertura es prácticamente total: señal completa en los metros de Seúl y Busan, en los trenes KTX a 300 km/h, en los parques nacionales de montaña y en las carreteras costeras de Jeju. Es realmente difícil encontrar una zona sin cobertura en un itinerario normal; la pregunta práctica en Corea no es si tendrás señal, sino cuántos datos vas a consumir.",
       "tips": [
         "Google Maps apenas sirve para orientarse en Corea: tanto locales como visitantes usan Naver Map o Kakao Map, que consumen bastantes datos y son imprescindibles desde el primer día.",
@@ -160,33 +160,33 @@
       ]
     },
     "zh": {
-      "intro": "韩国的三大运营商——SK Telecom、KT 和 LG U+——运营着全球最快、密度最高的移动网络之一。旅行用的 eSIM 会接入其中一家,而对游客来说,选哪家都不会踩雷:在所有游客常去的地方,这三家的表现都同样出色。",
-      "coverage": "网络覆盖几乎无死角:首尔和釜山的地铁里、时速300公里飞驰的KTX高铁上、山区国家公园内、济州岛的沿海公路上,信号都一直满格。在正常的行程里,想找到一个没有信号的地方其实相当难——在韩国,真正需要考虑的问题不是有没有信号,而是你的流量能用掉多少。",
+      "intro": "韩国的三家移动网络运营商是 SK Telecom、KT 和 LG U+。这三家的移动网络在全球都属于速度最快、密度最高的行列。旅行 eSIM 会接入其中一家。对游客来说，选哪家都可以，游客常去的地方三家的网络表现都很好。",
+      "coverage": "韩国的网络几乎覆盖所有地方。首尔和釜山的地铁里、时速达 300 公里的 KTX 高铁上、山区的国家公园里，以及济州岛的沿海公路上，手机信号都满格。按常规路线游览，很难碰到没有信号的地方，所以在韩国更需要考虑的是自己会用掉多少流量。",
       "tips": [
-        "在韩国,Google 地图几乎无法用来导航——不论本地人还是游客,大家用的都是 Naver Map 或 Kakao Map,这两款软件都很吃流量,但从抵达第一天起就是必备工具。",
-        "打车靠的是 Kakao T,支付也多依赖各种App和二维码——有一个稳定的网络连接,能省去大量连比划带猜都解决不了的麻烦。",
-        "咖啡馆和地铁里的免费WiFi很常见,但在这样一个高度联网的国家,反复登录切换其实是种不必要的麻烦——用移动数据才是更顺畅的选择。",
-        "仁川机场的SIM卡柜台效率很高,但每一波航班抵达时都排满了人;出发前就装好eSIM,你就可以直接绕过这些柜台。"
+        "在韩国，Google 地图几乎没法用来导航，所以当地人和游客都用 Naver Map 或 Kakao Map。这两款应用都很费流量，从抵达的第一天起就少不了。",
+        "在韩国，打车靠 Kakao T，付款也多靠应用和二维码。手机能上网，就能省去不少连比划带猜的麻烦。",
+        "咖啡馆和地铁里经常有免费 WiFi。韩国的移动网络覆盖这么好，直接用移动数据更省事，也不用来回切换热点、反复登录。",
+        "仁川机场的SIM卡柜台效率很高，但每一波航班抵达时都排满了人；出发前就装好eSIM，你就可以直接绕过这些柜台。"
       ]
     },
-    "_srcHash": "65fe547a64a0383b"
+    "_srcHash": "51d030e59b48e336"
   },
   "united-states": {
     "ko": {
       "intro": "미국에는 AT&T, T-Mobile, Verizon이라는 세 개의 전국 단위 통신망이 있습니다. 여행자용 eSIM은 대부분 T-Mobile이나 AT&T를 통해 연결되며, Verizon은 여행용 플랜에서는 거의 찾아볼 수 없습니다. 도시와 교외 지역에서는 세 통신사 모두 빠르고 안정적입니다.",
       "coverage": "대도시와 주간고속도로(interstate) 주변에서는 커버리지 지도와 실제 사정이 대체로 일치하지만, 서부의 시골 지역으로 가면 이야기가 달라집니다. 국립공원, 사막 구간, 산길에서는 어느 통신사를 쓰든 신호가 오랫동안 끊길 수 있습니다. 로드트립 여행이라면 통신 연결을 '도시의 편의시설' 정도로 여기고, 신호 없는 구간은 처음부터 오프라인으로 대비하는 것이 좋습니다.",
       "tips": [
-        "거리가 함정입니다: 2주간의 로드트립은 2주간의 도시 여행보다 훨씬 많은 내비게이션 데이터를 소모하는데, 정작 지도가 가장 필요한 곳이 신호가 가장 약한 곳입니다 — 국립공원과 사막 구간은 미리 오프라인 지도를 받아두세요.",
+        "미국에서는 이동 거리를 잘 따져야 합니다. 같은 2주간의 여행이라도 자동차로 장거리를 이동하면 도시에서 지낼 때보다 길 안내에 데이터가 훨씬 많이 듭니다. 게다가 지도가 가장 필요한 곳일수록 신호가 약합니다. 방문할 공원과 사막을 지나는 모든 구간의 오프라인 지도를 미리 다운로드하세요.",
         "체인점, 호텔, 쇼핑몰 어디서나 무료 와이파이를 정말 쉽게 이용할 수 있어서, 도시에서는 데이터 사용 부담이 훨씬 줄어듭니다.",
-        "여행 경로가 시골 지역 위주라면 구매 전에 eSIM이 어떤 미국 통신사를 쓰는지 꼭 확인하세요 — 그런 지역에서는 가격 차이보다 T-Mobile이냐 AT&T냐가 훨씬 중요합니다.",
-        "차량 호출 서비스, 모바일 탑승권, 주차 앱 등 때문에 와이파이가 이렇게 잘 갖춰진 나라치고는 의외로 데이터 의존도가 높습니다 — 특히 이동하는 날에는 데이터가 끊기지 않도록 신경 쓰세요."
+        "농촌 지역을 주로 여행한다면 구매 전에 eSIM이 미국의 어느 통신망을 사용하는지 확인하세요. 이런 지역에서는 요금 차이보다 T-Mobile과 AT&T 중 어느 망을 쓰는지가 훨씬 중요합니다.",
+        "미국은 와이파이가 잘 갖춰져 있지만 차량 호출 서비스와 모바일 탑승권, 주차 앱 등을 이용하다 보면 의외로 모바일 데이터가 자주 필요합니다. 특히 이동하는 날에는 데이터를 계속 사용할 수 있는지 확인하세요."
       ]
     },
     "ja": {
       "intro": "アメリカには、AT&T、T-Mobile、Verizonという全国規模のネットワークが3社あります。旅行者向けeSIMの多くはT-MobileかAT&Tの回線を利用しており、Verizonが旅行プランに使われることはほとんどありません。都市部や郊外では、この3社とも高速で安定した通信が可能です。",
       "coverage": "カバレッジマップと実際の通信状況は、都市圏やインターステート(州間高速道路)沿いでは一致していますが、西部の田舎に入ると話は変わってきます。国立公園、砂漠地帯、山岳道路では、どのネットワークを使っていても長時間圏外になることが珍しくありません。ロードトリップを計画しているなら、通信環境は「都市部にあるもの」と割り切り、何もない区間についてはオフラインで乗り切る準備をしておきましょう。",
       "tips": [
-        "距離こそが落とし穴です。2週間のロードトリップは、2週間の都市滞在に比べてはるかに多くのナビゲーション用データを消費します。しかも地図が一番必要になる場所ほど電波が弱いもの——公園や砂漠区間ごとに、事前にオフライン地図をダウンロードしておきましょう。",
+        "アメリカ旅行で見落としがちなのが移動距離です。同じ2週間でも、車で各地を巡る旅では都市に滞在する旅に比べて、ナビに使うデータ量がはるかに多くなります。しかも、地図が一番必要な場所ほど電波が弱くなります。訪れる公園や砂漠を通る区間ごとに、事前にオフラインマップをダウンロードしてください。",
         "チェーン店やホテル、ショッピングモールでは無料WiFiが本当にどこにでもあり、都市部ではデータプランへの負担を大きく減らしてくれます。",
         "ルートが田舎寄りになる場合は、購入前にそのeSIMがアメリカのどのネットワークを使っているか必ず確認しましょう。田舎エリアでは、価格差よりもT-MobileかAT&Tかの違いのほうがずっと重要です。",
         "配車サービス、モバイル搭乗券、駐車場アプリなど、WiFi環境が充実している国にしては意外なほどデータ通信に依存する場面が多いのがアメリカです。特に移動日はデータ通信が使える状態を保っておきましょう。"
@@ -196,28 +196,28 @@
       "intro": "Estados Unidos cuenta con tres redes de cobertura nacional: AT&T, T-Mobile y Verizon. La mayoría de las eSIM de viaje se conectan a través de T-Mobile o AT&T; Verizon rara vez aparece en los planes para turistas. En ciudades y zonas suburbanas, las tres son rápidas y fiables.",
       "coverage": "Los mapas de cobertura coinciden con la realidad en las áreas metropolitanas y a lo largo de las interestatales, pero la cosa cambia en el Oeste rural: los parques nacionales, los tramos desérticos y las carreteras de montaña pueden quedarse sin señal durante largos periodos, sea cual sea la red. Si tu viaje es un road trip, considera la conectividad como una comodidad propia de las ciudades y planifica los tramos vacíos para funcionar sin conexión.",
       "tips": [
-        "Las distancias son la trampa: un road trip de dos semanas consume muchísimos más datos de navegación que un viaje de dos semanas por ciudades, y los lugares donde más necesitas el mapa suelen ser justo los que tienen menos señal — descarga mapas offline para cada parque y cada tramo de desierto.",
+        "Es fácil subestimar las distancias. Dos semanas de viaje por carretera consumen muchos más datos de navegación que dos semanas en ciudades, y la señal es más débil justo donde más necesita el mapa. Descargue mapas sin conexión para cada parque y cada tramo de desierto de su ruta.",
         "El WiFi gratuito está realmente en todas partes: cadenas de tiendas, hoteles y centros comerciales, lo que le quita presión a tu plan de datos en las ciudades.",
-        "Si tu ruta se inclina hacia zonas rurales, comprueba qué red estadounidense usa la eSIM antes de comprarla — la diferencia entre T-Mobile y AT&T importa más ahí fuera que cualquier diferencia de precio.",
-        "Los servicios de transporte con app, las tarjetas de embarque móviles y las aplicaciones de aparcamiento hacen que Estados Unidos dependa sorprendentemente de los datos para ser un país tan rico en WiFi — mantén los datos activos, especialmente en los días de viaje."
+        "Si su ruta pasa sobre todo por zonas rurales, compruebe qué red estadounidense usa la eSIM antes de comprarla. En esas zonas, la diferencia entre T-Mobile y AT&T importa más que cualquier diferencia de precio.",
+        "Para un país con tanto WiFi, Estados Unidos depende más de lo esperado de los datos móviles para pedir transporte por aplicación, usar tarjetas de embarque digitales y gestionar el estacionamiento con aplicaciones. Asegúrese de que le funcionen los datos, especialmente los días de viaje."
       ]
     },
     "zh": {
-      "intro": "美国有三大全国性网络——AT&T、T-Mobile 和 Verizon。大多数旅行用 eSIM 是接入 T-Mobile 或 AT&T 的网络,Verizon 则很少出现在旅行套餐中。在城市和郊区,这三家网络的速度都很快、也很稳定。",
-      "coverage": "在大都市区和州际公路沿线,覆盖地图与实际情况基本吻合;但一到西部的乡村地带,情况就不一样了:国家公园、沙漠路段和山路,不管用哪家网络,都可能长时间没有信号。如果你的行程是自驾游,最好把网络连接当作城市里才有的便利设施,提前为那些荒凉路段做好离线准备。",
+      "intro": "美国有三张覆盖全国的移动网络，分别由 AT&T、T-Mobile 和 Verizon 运营。大多数旅行 eSIM 接入 T-Mobile 或 AT&T，旅行套餐很少使用 Verizon。在城市和郊区，这三家的网速都很快，信号也很稳定。",
+      "coverage": "在大都市区和州际公路沿线，覆盖地图与实际情况基本吻合；但一到西部的乡村地带，情况就不一样了：国家公园、沙漠路段和山路，不管用哪家网络，都可能长时间没有信号。如果你的行程是自驾游，最好把网络连接当作城市里才有的便利设施，提前为那些荒凉路段做好离线准备。",
       "tips": [
-        "距离才是真正的陷阱:两周的自驾游消耗的导航流量,远比两周的城市游要多得多,而你最需要地图的地方,往往信号最差——记得提前为每个国家公园和沙漠路段下载离线地图。",
-        "在连锁店、酒店和商场,免费WiFi几乎无处不在,这在城市里能大大减轻你的流量压力。",
-        "如果你的行程偏向乡村,买eSIM前一定要确认它用的是美国哪家网络——在这些地方,T-Mobile和AT&T的差异,比价格差异更重要。",
-        "打车、手机登机牌和停车App,让美国这个WiFi资源如此丰富的国家,反而对流量的依赖程度超乎想象——尤其是在赶路的日子里,一定要保证流量畅通。"
+        "在美国旅行，很容易低估路程有多远。同样是两周，自驾游用来导航的流量远比城市游多，偏偏最需要地图的地方信号最差。记得为沿途每个公园和每段沙漠公路提前下载好离线地图。",
+        "在连锁店、酒店和商场，免费WiFi几乎无处不在，这在城市里能大大减轻你的流量压力。",
+        "如果行程大多在乡村，买 eSIM 前先确认它接入美国哪家网络。在这些地方，T-Mobile 和 AT&T 之间的网络差异比任何套餐价差都重要。",
+        "美国到处都有 WiFi，可用手机叫车、出示电子登机牌和使用停车应用，都让人比想象中更依赖移动数据。尤其是赶路的日子，要确保手机能正常使用移动数据。"
       ]
     },
-    "_srcHash": "1a1986c899ad0e0c"
+    "_srcHash": "f5c0013f1c0ab878"
   },
   "france": {
     "ko": {
       "intro": "프랑스에는 Orange, SFR, Bouygues Telecom, Free Mobile이라는 4개의 전국 통신망이 있으며, 여행자용 eSIM은 이 중 하나를 이용하게 됩니다. 프랑스는 EU 로밍 구역에 속해 있기 때문에 프랑스용으로 판매되는 eSIM 중 상당수가 실제로는 유럽 전역을 커버하는데, 이 점이 eSIM을 고를 때 고려해야 할 중요한 부분입니다.",
-      "coverage": "파리를 비롯한 주요 도시들은 파리 지하철(메트로) 대부분을 포함해 안정적으로 커버됩니다. TGV 노선을 따라, 그리고 소도시 지역에서도 커버리지는 양호한 편입니다. 다만 깊은 시골 지역—와인 산지의 뒷길, 알프스 산간 계곡, 그리고 두꺼운 돌벽으로 둘러싸인 일부 마을 내부—에서는 실내 신호가 약해지며 커버리지가 옅어집니다.",
+      "coverage": "파리를 비롯한 주요 도시에서는 신호가 안정적으로 잡히고, 파리 지하철(메트로)도 대부분의 구간에서 통신 상태가 좋습니다. TGV 노선 주변과 소도시에서도 신호가 잘 잡힙니다. 다만 와인 산지의 외진 길이나 알프스 계곡처럼 인적이 드문 곳에서는 신호가 약해집니다. 일부 마을에서는 건물의 두꺼운 돌벽 때문에 실내에서 신호가 잘 잡히지 않습니다.",
       "tips": [
         "국경을 넘나든다면 프랑스 전용 eSIM 대신 유럽 전역용 eSIM을 구매하세요. EU 로밍 규정 덕분에 요금제 하나로 파리-로마-바르셀로나 여행을 모두 커버할 수 있습니다.",
         "기차 여행은 SNCF Connect 앱을 중심으로 이루어집니다. 티켓, 승강장 정보, 파업 관련 업데이트 모두 데이터가 필요한데, 하필 역 WiFi가 가장 약한 순간에 이를 필요로 하게 됩니다.",
@@ -236,26 +236,26 @@
       ]
     },
     "es": {
-      "intro": "Francia cuenta con cuatro redes nacionales —Orange, SFR, Bouygues Telecom y Free Mobile— y las eSIM de viaje funcionan sobre alguna de ellas. Como Francia forma parte de la zona de roaming de la UE, muchas eSIM vendidas para Francia en realidad cubren toda Europa, algo que debe tenerse en cuenta al elegir un plan.",
+      "intro": "Las eSIM de viaje en Francia se conectan a una de las cuatro redes nacionales: Orange, SFR, Bouygues Telecom o Free Mobile. Como Francia forma parte de la zona de roaming de la UE, muchas eSIM que se venden para Francia cubren en realidad toda Europa. Téngalo en cuenta al comparar planes.",
       "coverage": "París y todas las grandes ciudades tienen una cobertura sólida, incluida la mayor parte del metro parisino. La señal se mantiene buena a lo largo de las líneas del TGV y en los pueblos, pero se debilita en zonas rurales más aisladas: caminos rurales en las regiones vinícolas, valles alpinos y algunos interiores de pueblos con muros de piedra gruesos, donde la señal en interiores baja notablemente.",
       "tips": [
-        "¿Vas a cruzar fronteras? Compra una eSIM válida para toda Europa en lugar de una exclusiva para Francia: un solo plan cubre un recorrido París–Roma–Barcelona gracias a las normas de roaming de la UE.",
-        "Los viajes en tren se gestionan a través de la app SNCF Connect —billetes, andenes y avisos de huelgas— y todo eso requiere datos justo cuando el WiFi de la estación es más débil.",
+        "¿Va a cruzar fronteras? Compre una eSIM válida para toda Europa en lugar de una exclusiva para Francia. Las normas de roaming de la UE permiten que un solo plan cubra un viaje de París a Roma y de allí a Barcelona.",
+        "Para viajar en tren necesitará la aplicación SNCF Connect, donde podrá consultar sus billetes, los andenes y las novedades sobre huelgas. Todo ello requiere datos justo cuando la señal WiFi de la estación es más débil.",
         "Descarga mapas sin conexión para pueblos y regiones vinícolas; los desvíos más bonitos suelen ser los que tienen menos cobertura.",
         "El WiFi de las cafeterías existe, pero en Francia nadie lo considera el plan A: los datos móviles son la vía confiable, y la cobertura en las ciudades lo hace todo mucho más sencillo."
       ]
     },
     "zh": {
-      "intro": "法国有四大全国性运营商——Orange、SFR、Bouygues Telecom 和 Free Mobile,旅行用的 eSIM 都会挂靠在其中一家网络上。由于法国属于欧盟漫游区,很多为法国而售的 eSIM 实际上覆盖整个欧洲,这一点会改变你的选购思路。",
-      "coverage": "巴黎和其他各大城市信号都很稳定,巴黎地铁的大部分区域也有良好覆盖。沿着 TGV 高铁线路和各个城镇,信号同样保持良好;但在深度乡村地区——比如葡萄酒产区的乡间小路、阿尔卑斯山谷,以及一些墙壁厚实的村庄内部——信号会变弱,室内尤其明显。",
+      "intro": "法国有四张全国性移动网络，分别由 Orange、SFR、Bouygues Telecom 和 Free Mobile 运营，旅行 eSIM 会接入其中一张。法国属于欧盟漫游区，因此很多标明适用于法国的 eSIM 实际上覆盖整个欧洲。选购套餐时要把这一点考虑进去。",
+      "coverage": "巴黎和其他各大城市的网络覆盖都很稳定，巴黎地铁大部分区域的信号也很好。TGV 高铁沿线和各个城镇的覆盖同样不错。到了偏远乡村，葡萄酒产区的乡间小路和阿尔卑斯山谷里，信号就会变弱。有些村庄的房屋石墙很厚，也会影响室内信号。",
       "tips": [
-        "如果要跨境旅行,建议购买覆盖全欧洲的 eSIM,而不是仅限法国的套餐——按照欧盟漫游规则,一个套餐就能覆盖巴黎—罗马—巴塞罗那这样的行程。",
-        "法国火车出行依赖 SNCF Connect 这款应用——查票、找站台、看罢工最新消息都需要用到数据流量,而这些时刻往往正是车站 WiFi 最弱的时候。",
-        "提前下载好乡村和葡萄酒产区的离线地图;越是风景优美的小众路线,信号覆盖往往越差。",
-        "咖啡馆虽然也提供 WiFi,但在法国从来都不是首选方案——移动数据才是可靠的选择,而城市里良好的信号覆盖让这一切毫无压力。"
+        "如果要跨境旅行，建议选覆盖全欧洲的 eSIM，别只买法国产的单国套餐。按照欧盟漫游规则，从巴黎到罗马再到巴塞罗那，一个套餐就够了。",
+        "在法国坐火车，查车票、看站台信息、了解罢工的最新消息，都得用 SNCF Connect。这些操作都需要流量，偏偏用得上的时候往往正是车站 WiFi 信号最弱的时候。",
+        "提前下载好乡村和葡萄酒产区的离线地图；越是风景优美的小众路线，信号覆盖往往越差。",
+        "法国的咖啡馆也提供 WiFi，但很少有人把它当作上网的首选。移动数据更可靠，城市里的网络覆盖又好，用起来很方便。"
       ]
     },
-    "_srcHash": "32088053cebd7d1b"
+    "_srcHash": "8d6a50230b8db0d0"
   },
   "italy": {
     "ko": {
@@ -265,11 +265,11 @@
         "이탈리아를 더 넓은 유럽 여행의 일부로 다니시나요? 이탈리아 전용 요금제보다는 유럽 전역 eSIM이 대체로 더 나은 선택입니다.",
         "기차 앱(Trenitalia, Italo)으로 승차권 예매와 승강장 변경을 확인하므로, 레조날레 열차를 놓치지 않으려면 뛰기 전에 미리 데이터가 연결되어 있어야 합니다.",
         "언덕 마을, 아말피 해안의 절벽 도로, 돌로미티 산악 지대에는 신호가 끊기는 구간이 있으니 당일치기 여행 전 오프라인 지도를 미리 다운로드하세요.",
-        "숙소가 구시가지(centro storico) 건물이라면 어떤 통신사를 쓰든 실내 신호가 약할 수 있습니다 — 요금제 문제가 아니라 벽 때문입니다."
+        "구시가지(centro storico)에 있는 건물에 묵는다면 어느 통신사를 이용하든 실내 신호가 약할 수 있습니다. 요금제와는 무관하며 건물 벽 때문입니다."
       ]
     },
     "ja": {
-      "intro": "イタリアの4大キャリア——TIM、Vodafone、WindTre、Iliad——はいずれも旅行者向けeSIMに対応しており、さらにイタリアはEUローミング圏に含まれるため、ヨーロッパ全域をカバーするプランでも問題なく使えます。都市部や海岸沿いであれば、どのキャリアを選んでも快適に利用できるでしょう。",
+      "intro": "イタリアでは、TIM、Vodafone、WindTre、Iliadの4社すべての回線が旅行用eSIMに使われています。イタリアはEUローミング圏内なので、ヨーロッパ全域向けのプランでも利用できます。都市部や海岸沿いでは、どの回線でも問題なくつながります。",
       "coverage": "ローマ、ミラノ、フィレンツェ、ヴェネツィアは屋外でのカバレッジが良好です。ただし、イタリアならではの落とし穴は「屋内」にあります。厚さ1メートルにも及ぶ歴史的建造物の壁が、まさに観光で訪れたその建物の中で電波を遮断してしまうことがあるのです。トスカーナの田園地帯、南部の奥地、アルプスの谷間などは、観光都市に比べると電波状況にムラがあります。",
       "tips": [
         "イタリアだけでなくヨーロッパ周遊を予定しているなら、イタリア専用プランよりもヨーロッパ全域対応のeSIMを選ぶ方が賢い選択です。",
@@ -279,7 +279,7 @@
       ]
     },
     "es": {
-      "intro": "Los cuatro operadores de Italia —TIM, Vodafone, WindTre e Iliad— ofrecen eSIM de viaje sin problema, y además Italia forma parte de la zona de roaming de la UE, así que los planes que cubren toda Europa también funcionan aquí. En las ciudades y a lo largo de la costa, cualquiera de ellos te servirá bien.",
+      "intro": "Las eSIM de viaje funcionan en las cuatro redes de Italia: TIM, Vodafone, WindTre e Iliad. Italia forma parte de la zona de roaming de la UE, por lo que los planes para toda Europa también la cubren. En las ciudades y a lo largo de la costa, cualquiera de las cuatro redes le dará buen servicio.",
       "coverage": "Roma, Milán, Florencia y Venecia tienen buena cobertura al aire libre; la sorpresa clásica de Italia llega en interiores, donde los muros históricos de un metro de espesor pueden ahogar la señal justo en los edificios que has venido a ver. La Toscana rural, el sur profundo y los valles alpinos tienen una cobertura más irregular que las ciudades turísticas.",
       "tips": [
         "¿Vas a recorrer Italia como parte de un viaje más amplio por Europa? Una eSIM que cubra toda Europa suele ser mejor compra que un plan solo para Italia.",
@@ -289,30 +289,30 @@
       ]
     },
     "zh": {
-      "intro": "意大利的四大运营商——TIM、Vodafone、WindTre 和 Iliad——都支持旅行用 eSIM，而且意大利属于欧盟漫游区，所以覆盖全欧洲的套餐同样适用。在各大城市和沿海地区，选择其中任何一家都没问题。",
-      "coverage": "罗马、米兰、佛罗伦萨和威尼斯的户外信号都很好；意大利典型的“惊喜”反而出现在室内——那些厚达一米的历史建筑石墙，恰恰会在你专程前来参观的地方把信号削弱殆尽。托斯卡纳乡村、意大利南部深处以及阿尔卑斯山谷的信号，则比游客云集的城市要差一些。",
+      "intro": "意大利的四家运营商分别是 TIM、Vodafone、WindTre 和 Iliad，四家的网络都支持旅行 eSIM。意大利属于欧盟漫游区，所以覆盖全欧洲的套餐在这里也能用。在城市和沿海地区，选哪家都可以。",
+      "coverage": "罗马、米兰、佛罗伦萨和威尼斯的室外信号都很好。在意大利，常让人意外的是室内信号。你专程来参观的那些历史建筑，墙壁厚达一米，可能把信号挡得几乎一点不剩。托斯卡纳乡村、意大利南部腹地和阿尔卑斯山谷的信号都不如热门旅游城市稳定。",
       "tips": [
         "如果意大利只是你欧洲行程的一部分，那么一张覆盖全欧洲的 eSIM 通常比只覆盖意大利的套餐更划算。",
-        "火车相关的应用（Trenitalia、Italo）用来买票和查看站台变更信息——在你还没为赶乘 regionale 慢车狂奔之前，就先确保数据网络已经可用。",
-        "山顶小镇、阿马尔菲海岸的悬崖公路，以及多洛米蒂山区都存在信号盲区——出发去这些地方之前，先下载好离线地图。",
-        "如果你住的地方位于老城区（centro storico）的建筑里，那么无论用哪家运营商，室内信号都可能偏弱——这是墙壁的问题，不是套餐的问题。"
+        "用 Trenitalia 和 Italo 这两款应用可以买火车票、查看站台变更信息。赶着去坐 regionale 列车之前，先确认手机能用移动数据上网。",
+        "山顶小镇、阿马尔菲海岸的悬崖公路和多洛米蒂山区都有信号盲区。去这些地方一日游，出发前先下载好离线地图。",
+        "如果住在老城区（centro storico）的建筑里，无论用哪家网络，都要有室内信号偏弱的准备。原因在于墙壁，跟选的套餐无关。"
       ]
     },
-    "_srcHash": "866201d5fa82aba8"
+    "_srcHash": "846583a1365350a9"
   },
   "china": {
     "ko": {
-      "intro": "중국의 3대 통신사인 차이나모바일(China Mobile), 차이나유니콤(China Unicom), 차이나텔레콤(China Telecom)은 광범위하고 빠른 커버리지를 자랑합니다. 여행자에게 진짜 문제가 되는 것은 신호 세기가 아니라 접속 가능 여부입니다. 현지 네트워크는 중국의 인터넷 규정을 따르기 때문에, 우리에게 익숙한 많은 앱들이 그곳에서는 다르게 작동합니다. 국제 로밍 방식으로 연결되는 여행용 eSIM은 데이터를 제공업체 본국 네트워크를 통해 우회시키는데, 이 때문에 많은 여행자들이 평소 쓰던 앱을 그대로 사용할 수 있다고 느낍니다 — 하지만 의존하기 전에 반드시 해당 eSIM 제공업체가 공식적으로 무엇을 지원한다고 명시하는지 확인하세요.",
+      "intro": "중국의 3대 통신사인 차이나모바일(China Mobile), 차이나유니콤(China Unicom), 차이나텔레콤(China Telecom)은 넓은 지역에서 고속 데이터 통신을 제공합니다. 여행자에게는 신호 세기보다 평소 쓰는 앱과 서비스에 접속할 수 있는지가 더 중요합니다. 현지 통신망에는 중국의 인터넷 규정이 적용되므로 익숙한 앱도 상당수가 평소와 다르게 작동합니다. 국제 로밍 방식의 여행용 eSIM은 제공업체의 본국 통신망을 거쳐 데이터를 주고받습니다. 이 덕분에 평소 쓰던 앱을 그대로 이용할 수 있다는 여행자가 많습니다. 다만 해당 eSIM에 의존하기 전에 제공업체가 어떤 앱과 서비스를 지원한다고 명시하는지 반드시 확인하세요.",
       "coverage": "도심 지역의 커버리지는 지하철과 고속철도 노선을 포함해 매우 뛰어납니다. 국제적 기준으로 보아도 놀라울 정도로 시골 지역까지 신호가 닿지만, 외진 산간 지역과 서부 지역은 여전히 신호가 약해지는 편입니다.",
       "tips": [
-        "결제는 가장 중요한 부분입니다: 일상생활은 알리페이(Alipay)와 위챗페이(WeChat Pay)로 돌아가며, 둘 다 해외 카드를 등록할 수 있습니다 — 출국 전에 미리 설정해두세요. 그리고 결제할 때마다 두 앱 모두 정상적인 네트워크 연결이 필요하다는 점을 기억하세요.",
+        "중국 여행에서 가장 중요한 것은 결제입니다. 일상적인 결제에 널리 쓰이는 알리페이(Alipay)와 위챗페이(WeChat Pay)는 모두 해외 발급 카드를 등록할 수 있습니다. 출국 전에 두 앱을 미리 설정하세요. 어느 앱을 쓰든 결제할 때마다 인터넷 연결이 필요합니다.",
         "길찾기: 골목길 하나하나까지 실제로 파악하고 있는 것은 아마프(Amap, 가오더地图)와 바이두맵(Baidu Maps)입니다. 이 앱들은 끊임없이 데이터 연결을 필요로 합니다.",
-        "eSIM 제공업체에 중국 요금제에서 어떤 앱과 서비스가 작동하는지 반드시 확인하세요 — 제공업체마다 명시하는 내용이 다르고 편차가 있습니다. 공항에 도착해서야 알게 되는 일은 없어야 합니다.",
-        "호텔 WiFi도 현지 네트워크와 동일한 규정을 따릅니다 — 같은 스마트폰에서 로밍 eSIM과 호텔 WiFi가 서로 다르게 작동할 수 있는데, 이는 고장이 아니라 정상적인 현상입니다."
+        "중국 요금제에서 이용할 수 있는 앱과 서비스는 eSIM 제공업체마다 다르며, 각 업체가 지원 범위를 명시하고 있습니다. 공항에 도착하기 전에 해당 업체에 어떤 앱과 서비스를 이용할 수 있는지 확인하세요.",
+        "호텔 WiFi에도 현지 통신망과 같은 규정이 적용됩니다. 같은 스마트폰이라도 로밍 eSIM을 쓸 때와 호텔 WiFi에 연결할 때 앱이나 서비스가 다르게 작동할 수 있습니다. 이는 정상적인 현상으로 기기 고장이 아닙니다."
       ]
     },
     "ja": {
-      "intro": "中国の3大通信キャリア——中国移动(China Mobile)、中国联通(China Unicom)、中国电信(China Telecom)——は、広大なエリアで高速な通信網を提供しています。旅行者にとって本当に重要なのは電波の強さではなく「アクセスできるかどうか」です。中国国内のネットワークは中国のインターネット規制のもとで運用されているため、普段使っているアプリの多くが現地では通常と異なる挙動をすることがあります。国際ローミングとして接続する旅行用eSIMは、提供事業者本国のネットワークを経由してデータ通信を行うため、多くの旅行者がいつも使っているアプリをそのまま使えると感じるのはこのためです。ただし実際に頼る前には、契約するプロバイダーが具体的にどのアプリ・サービスに対応しているかを必ず確認しましょう。",
+      "intro": "中国の3大通信キャリア、中国移动（China Mobile）、中国联通（China Unicom）、中国电信（China Telecom）は、広い地域で高速通信を提供しています。旅行者にとっては、電波の強さよりも、普段使っているアプリやサービスにアクセスできるかどうかが重要です。現地の通信網には中国のインターネット規制が適用されるため、使い慣れたアプリの多くが普段とは異なる動作をします。国際ローミングで接続する旅行用eSIMは、提供事業者の本国の通信網を経由してデータを送受信します。このため、普段のアプリをそのまま使えるという旅行者が多くいます。ただし、利用を前提にする前に、契約先がどのアプリやサービスに対応すると明記しているかを必ず確認してください。",
       "coverage": "都市部のカバレッジは非常に優れており、地下鉄や高速鉄道の路線内でも問題なく利用できます。国際的な基準で見ても、地方の農村部にまで驚くほど電波が届いていますが、山間部や辺境の西部地域ではまだ電波が弱くなる場所もあります。",
       "tips": [
         "決済面がもっとも重要なポイントです。日常生活はAlipay(支付宝)とWeChat Pay(微信支付)が中心で、どちらも海外発行のカードに対応しています。渡航前に設定を済ませておきましょう。また、どちらの決済も会計のたびに通信接続が必要になる点を忘れないでください。",
@@ -322,7 +322,7 @@
       ]
     },
     "es": {
-      "intro": "Las tres operadoras de China —China Mobile, China Unicom y China Telecom— ofrecen una cobertura extensa y rápida. La verdadera pregunta para los visitantes no es la señal, sino el acceso: las redes locales operan bajo las normas de internet de China, por lo que muchas aplicaciones habituales se comportan de forma distinta allí. Las eSIM de viaje que se conectan como roaming internacional enrutan los datos a través de la red de origen del proveedor, razón por la cual muchos viajeros descubren que sus aplicaciones de siempre siguen funcionando con ellas; conviene siempre comprobar qué indica el proveedor específico antes de confiar en ello.",
+      "intro": "China Mobile, China Unicom y China Telecom ofrecen conexiones rápidas y una amplia cobertura en China. Para los visitantes, el acceso a las aplicaciones importa más que la señal. Las redes locales se rigen por las normas de internet de China, por lo que muchas aplicaciones habituales funcionan de forma distinta. Las eSIM de viaje que usan roaming internacional dirigen los datos a través de la red de origen del proveedor. Por eso, muchos viajeros pueden seguir usando sus aplicaciones de siempre. Antes de contar con una eSIM para ello, compruebe siempre qué aplicaciones y servicios admite según el proveedor.",
       "coverage": "La cobertura en las ciudades es excelente, incluyendo el metro y las líneas de tren de alta velocidad. La señal llega sorprendentemente lejos en zonas rurales para cualquier estándar internacional, aunque en las regiones montañosas remotas y en el oeste del país todavía se vuelve más escasa.",
       "tips": [
         "Los pagos son el punto clave: la vida diaria funciona con Alipay y WeChat Pay, ambos aceptan tarjetas extranjeras. Configúralos antes de volar y ten en cuenta que los dos necesitan una conexión activa en cada pago.",
@@ -332,69 +332,69 @@
       ]
     },
     "zh": {
-      "intro": "中国的三大运营商——中国移动、中国联通和中国电信——覆盖范围广、网速快。对游客来说，真正的问题不在于信号,而在于访问权限：当地网络运行在中国的互联网规则之下,所以许多常用应用在这里的表现会有所不同。以国际漫游方式接入的旅行eSIM,其数据会通过运营商所在国的网络进行路由,这也是为什么许多旅行者发现自己平时用的应用在这些eSIM上依然能正常使用——但在依赖某项功能之前,务必先确认该运营商官方声明支持哪些内容。",
-      "coverage": "城市覆盖非常出色,包括地铁和高铁沿线。按国际标准衡量,信号覆盖延伸到乡村地区的程度相当惊人,不过偏远山区和西部地区的信号仍然会变弱。",
+      "intro": "中国移动、中国联通和中国电信这三家运营商的网络覆盖都很广，网速也很快。对游客来说，比信号更值得关注的是哪些应用能用。当地网络遵循中国的互联网规定，许多常用应用在这里的使用情况会有所不同。通过国际漫游接入的旅行 eSIM 会经由提供商的归属网络传输数据，因此很多游客发现，平时用的应用仍能正常使用。打算靠某款 eSIM 使用这些应用前，务必先看清提供商明确支持哪些应用和服务。",
+      "coverage": "城市覆盖非常出色，包括地铁和高铁沿线。按国际标准衡量，信号覆盖延伸到乡村地区的程度相当惊人，不过偏远山区和西部地区的信号仍然会变弱。",
       "tips": [
-        "支付是重头戏：日常生活离不开支付宝和微信支付,两者都支持外国银行卡——出发前先设置好,并记住结账时两者都需要有效的网络连接。",
-        "导航方面：高德地图和百度地图才是真正熟悉每条小巷的应用,它们需要持续联网。",
-        "务必向你的eSIM提供商确认在中国套餐下哪些应用和服务可以使用——各家提供商都会明确说明,情况也各不相同。不要等到了机场才发现答案。",
-        "酒店WiFi遵循和当地网络一样的规则——同一部手机上,漫游eSIM和酒店WiFi的表现可能不同,这是正常现象,并非故障。"
+        "出发前最要紧的是安排好付款方式。日常支付离不开支付宝和微信支付，两者都支持境外银行卡。登机前先把两者都设置好，记得每次付款时都得能正常上网。",
+        "导航方面：高德地图和百度地图才是真正熟悉每条小巷的应用，它们需要持续联网。",
+        "到机场之前，务必向 eSIM 提供商确认中国套餐支持哪些应用和服务。各家都会明确说明，具体支持的内容也各不相同。",
+        "酒店 WiFi 和当地移动网络遵循相同的规定。同一部手机用漫游 eSIM 和酒店 WiFi 上网时，使用体验可能有所不同。这是正常现象，并非手机出了故障。"
       ]
     },
-    "_srcHash": "330f72e9cfb6db9e"
+    "_srcHash": "c361755271916801"
   },
   "spain": {
     "ko": {
       "intro": "스페인의 주요 통신사인 Movistar, Vodafone, Orange는 본토와 두 군도 모두에서 우수한 커버리지를 제공하며, 스페인은 EU 로밍 지역에 속하기 때문에 발레아레스 제도와 카나리아 제도를 포함해 유럽 전역 eSIM이 이곳에서도 문제없이 작동합니다.",
-      "coverage": "마드리드, 바르셀로나를 비롯한 해안 도시들은 촘촘하고 빠른 커버리지를 자랑하며, 섬 지역도 사람이 많이 사는 곳에서는 신호가 잘 잡힙니다. 다만 인구가 적은 내륙 지역 — 엑스트레마두라의 시골, 안달루시아와 피레네 산맥의 산악 구간 — 에서는 신호가 약해지며, 이탈리아와 마찬가지로 두꺼운 옛 시가지 성벽 때문에 실내 수신이 약해질 수 있습니다.",
+      "coverage": "마드리드와 바르셀로나, 해안 도시에서는 곳곳에서 고속 데이터 통신을 이용할 수 있습니다. 섬에서도 주민이 많이 사는 지역은 신호가 잘 잡힙니다. 엑스트레마두라의 농촌 지역이나 안달루시아의 산악 구간, 피레네 산맥처럼 인구가 적은 내륙 지역에서는 신호가 약해집니다. 이탈리아와 마찬가지로 구시가지에서는 건물의 두꺼운 벽 때문에 실내 신호가 약해질 수 있습니다.",
       "tips": [
         "섬으로 향하시나요? 유럽 전역 플랜과 스페인 플랜 모두 스페인의 섬 지역을 커버하긴 하지만, 카나리아 제도의 경우 10초만 투자해 미리 확인해 보는 것이 좋습니다.",
-        "Renfe 기차표, 지하철 앱, 레스토랑 예약까지 모두 스마트폰으로 처리하는 것이 스페인의 일상입니다 — 여유로운 이미지와 달리 스페인은 앱 의존도가 상당히 높은 나라입니다.",
-        "포르투갈까지 도는 이베리아 반도 다국가 여행이라면(모로코 당일치기는 별개) 스페인 전용 플랜보다 유럽 전역 플랜이 더 적합합니다 — 모로코는 EU 로밍 지역이 아니니 따로 확인하세요.",
-        "하얀 마을(white village)을 잇는 드라이브 코스와 카미노 데 산티아고 구간을 위해 오프라인 지도를 미리 다운로드해 두세요 — 신호가 끊기는 구간이 바로 풍경이 가장 아름다운 곳이니까요."
+        "스페인에서는 Renfe 기차표 확인부터 지하철 앱 이용, 레스토랑 예약까지 모두 스마트폰으로 합니다. 여유로운 이미지에서 짐작하는 것보다 앱을 쓸 일이 훨씬 많습니다.",
+        "포르투갈까지 함께 둘러보는 이베리아반도 여행이라면 스페인 전용 요금제보다 유럽 전역에서 쓸 수 있는 요금제가 더 적합합니다. 다만 모로코는 EU 로밍 지역에 포함되지 않으므로 모로코 당일치기 여행은 별도로 고려하세요.",
+        "하얀 마을(white village)을 잇는 드라이브 코스와 카미노 데 산티아고 구간의 오프라인 지도를 미리 다운로드하세요. 풍경이 가장 아름다운 곳에서 신호가 끊기곤 합니다."
       ]
     },
     "ja": {
       "intro": "スペインの主要キャリアであるMovistar、Vodafone、Orangeは本土と両群島をしっかりカバーしており、スペインはEUローミングゾーンに含まれているため、バレアレス諸島やカナリア諸島を含め、ヨーロッパ全域対応のeSIMがここでも使えます。",
-      "coverage": "マドリード、バルセロナ、沿岸都市部では高速通信が密にカバーされており、島々も人口の多いエリアでは十分な電波が届きます。一方、人の少ない内陸部——エストレマドゥーラの田舎、アンダルシアの山岳地帯、ピレネー山脈——では電波が弱くなりがちです。またイタリアと同様、旧市街の分厚い建物の壁は屋内での受信を弱めることがあります。",
+      "coverage": "マドリード、バルセロナ、沿岸部の都市では、ほぼどこでも高速通信を利用できます。島々でも人が多く住む地域では電波がよく届きます。エストレマドゥーラの農村部やアンダルシアの山間部、ピレネー山脈など、人口の少ない内陸部では電波が弱くなります。また、イタリアと同様に、旧市街では建物の壁が厚いために屋内で電波が弱くなることがあります。",
       "tips": [
         "離島へ行くなら要チェック：EU全域プランやスペイン向けプランはスペインの島々をカバーしていますが、カナリア諸島についてはひと手間かけて確認しておく価値があります。",
-        "Renfeのチケット、地下鉄アプリ、レストランの予約——スペインではこれらすべてがスマホで完結します。のんびりしたイメージとは裏腹に、意外とアプリ依存度の高い国です。",
+        "スペインでは、Renfeのチケットの確認から地下鉄アプリの利用、レストランの予約まで、すべてスマホで済ませます。のんびりしたイメージから想像する以上に、アプリを使う機会が多い国です。",
         "ポルトガルも回るイベリア半島の複数国周遊なら（モロッコへの日帰りは別）、スペイン専用プランよりヨーロッパ全域プランの方が向いています。モロッコはEUゾーンに含まれないので別途確認してください。",
-        "白い村を巡るドライブルートやカミーノ（巡礼路）の区間ではオフラインマップをダウンロードしておきましょう——電波が途切れるのは決まって景色が最も美しい場所だからです。"
+        "白い村を巡るドライブルートやカミーノ（巡礼路）を通る区間のオフラインマップを、事前にダウンロードしてください。景色が最も美しい場所で電波が途切れがちです。"
       ]
     },
     "es": {
-      "intro": "Las principales operadoras de España —Movistar, Vodafone y Orange— cubren muy bien la península y ambos archipiélagos, y como España forma parte de la zona de roaming de la UE, las eSIM válidas para toda Europa funcionan aquí sin problema, incluidas las Baleares y las Canarias.",
-      "coverage": "Madrid, Barcelona y las ciudades de costa tienen una cobertura densa y rápida; en las islas, las zonas pobladas están bien atendidas. La señal se debilita en el interior menos habitado —la Extremadura rural, los tramos montañosos de Andalucía y los Pirineos— y, igual que en Italia, los gruesos muros de los cascos históricos pueden reducir la recepción en interiores.",
+      "intro": "Movistar, Vodafone y Orange son las principales operadoras de España. Las tres ofrecen buena cobertura en la península y en ambos archipiélagos. Como España forma parte de la zona de roaming de la UE, las eSIM para toda Europa también funcionan aquí, incluidas las Baleares y las Canarias.",
+      "coverage": "Madrid, Barcelona y las ciudades costeras tienen una amplia cobertura y conexiones rápidas. En las islas también hay buena señal en las zonas pobladas. La señal se debilita en las zonas menos habitadas del interior, como la Extremadura rural, las montañas de Andalucía y los Pirineos. Al igual que en Italia, los muros gruesos de los cascos históricos pueden debilitar la señal en interiores.",
       "tips": [
-        "¿Vas a las islas? Confirma que tu plan cubre las islas de España —los planes para toda la UE y los de España lo hacen—, pero vale la pena comprobarlo en diez segundos si vas a Canarias.",
-        "Los billetes de Renfe, las apps de metro y las reservas de restaurantes dependen aquí del móvil —España está más volcada en las apps de lo que su fama relajada podría sugerir.",
-        "Si tu viaje por la península ibérica incluye varios países (dejando aparte alguna escapada de un día a Marruecos), un plan válido para toda Europa encaja mejor que uno solo para España —ten en cuenta que Marruecos NO forma parte de la zona de la UE.",
-        "Descarga mapas sin conexión para las rutas en coche por los pueblos blancos y los tramos del Camino —los huecos de cobertura coinciden justo con los paisajes más espectaculares."
+        "¿Va a viajar a las islas? Confirme que su plan cubra las islas españolas. Los planes para toda la UE y los de España las incluyen, pero si va a Canarias vale la pena dedicar diez segundos a comprobarlo.",
+        "En España se usan más aplicaciones de lo que su fama de país relajado podría sugerir. Llevará en el móvil los billetes de Renfe, las aplicaciones de metro y las reservas de restaurantes.",
+        "Si su viaje por la península ibérica incluye Portugal, le conviene más un plan para toda Europa que uno exclusivo para España. Considere aparte las excursiones de un día a Marruecos, ya que el país queda fuera de la zona de roaming de la UE.",
+        "Descargue mapas sin conexión para las rutas en coche por los pueblos blancos y los tramos del Camino. La señal se pierde justo donde los paisajes son más espectaculares."
       ]
     },
     "zh": {
-      "intro": "西班牙的主要运营商——Movistar、Vodafone 和 Orange——在本土及两大群岛都有良好覆盖，而且西班牙属于欧盟漫游区，因此覆盖全欧洲的eSIM在这里同样适用，包括巴利阿里群岛和加那利群岛。",
-      "coverage": "马德里、巴塞罗那及沿海城市信号密集、速度快；各岛屿在人口聚集区也有良好覆盖。信号在人烟稀少的内陆地区会变弱——如埃斯特雷马杜拉的乡村、安达卢西亚的山区以及比利牛斯山脉——而且和意大利一样，老城区厚重的城墙也可能削弱室内信号接收。",
+      "intro": "西班牙的主要运营商有 Movistar、Vodafone 和 Orange，三家在西班牙本土和两大群岛的网络覆盖都很好。西班牙属于欧盟漫游区，所以覆盖全欧洲的 eSIM 在这里也能用，巴利阿里群岛和加那利群岛也包括在内。",
+      "coverage": "马德里、巴塞罗那和沿海城市的网络覆盖密集，网速也快。各岛上人口集中的地方信号也很好。到了人烟稀少的内陆地区，比如埃斯特雷马杜拉的乡村、安达卢西亚的山区和比利牛斯山脉，信号就会变弱。和意大利一样，老城区建筑的厚墙也可能影响室内信号。",
       "tips": [
-        "要去岛屿？请确认套餐覆盖西班牙的岛屿——覆盖全欧洲和西班牙本地的套餐通常都包含在内，但花十秒钟确认一下加那利群岛还是值得的。",
-        "在这里，Renfe火车票、地铁App和餐厅预订都要靠手机搞定——西班牙比其悠闲的印象更依赖App。",
-        "如果是跨国的伊比利亚半岛之旅（不算去摩洛哥的当日往返），选择覆盖全欧洲的套餐会比只覆盖西班牙的套餐更合适——请注意摩洛哥不属于欧盟漫游区。",
-        "为白色小镇的自驾路线和圣地亚哥朝圣之路（Camino）沿途下载离线地图——信号盲区往往正是风景最美的地方。"
+        "打算去西班牙的海岛？先确认套餐是否覆盖这些岛屿。覆盖整个欧盟的套餐和西班牙套餐都包含这些岛屿，不过要去加那利群岛的话，还是值得花十秒钟再确认一下。",
+        "西班牙给人的印象很悠闲，生活中却比想象中更依赖手机应用。Renfe 火车票、地铁应用和餐厅预订都在手机上。",
+        "如果在伊比利亚半岛跨国旅行，行程也包括葡萄牙，选覆盖全欧洲的套餐比只覆盖西班牙的更合适。去摩洛哥一日游要另作考虑，因为摩洛哥不属于欧盟漫游区。",
+        "自驾游览白色小镇，或是走圣地亚哥朝圣之路（Camino）的部分路段，记得提前下载好沿途的离线地图。风景最美的地方恰好也是没有信号的地方。"
       ]
     },
-    "_srcHash": "3f9cbd333dcd36c0"
+    "_srcHash": "8c18aa247a1f6885"
   },
   "united-arab-emirates": {
     "ko": {
-      "intro": "아랍에미리트(UAE)에는 e&(옛 에티살랏)와 du, 두 통신사가 있으며 둘 다 훌륭하다. 두바이와 아부다비에서는 5G가 촘촘하게 깔려 있고, 쇼핑몰과 지하철은 물론 대부분의 사막 고속도로에서도 신호가 강하게 잡힌다.",
-      "coverage": "도시 지역과 도시 간 이동 구간에서는 사실상 어디서나 통신이 가능하다. UAE의 독특한 점은 기술적 문제가 아니라 규제상의 문제인데, 왓츠앱이나 페이스타임 같은 인터넷 전화(음성·영상 통화)가 어느 통신사를 이용하든 국내에서 제한된다는 것이다. 그래서 메시지는 정상적으로 작동하지만 통화는 대체로 되지 않는다.",
+      "intro": "아랍에미리트(UAE)에는 e&(옛 에티살랏)와 du 두 통신사가 있으며, 두 곳 모두 통신 품질이 매우 좋습니다. 두바이와 아부다비에는 5G망이 촘촘히 깔려 있고, 쇼핑몰과 지하철은 물론 대부분의 사막 고속도로에서도 신호가 강하게 잡힙니다.",
+      "coverage": "도시 안과 도시를 잇는 주요 이동 구간에서는 사실상 어디서나 통신이 가능합니다. UAE에서 유의할 점은 인터넷 통화에 관한 규제입니다. 어느 통신사를 이용하든 UAE 내에서는 왓츠앱이나 페이스타임 같은 앱을 통한 인터넷 통화(음성·영상 통화)가 제한됩니다. 그래서 메시지는 정상적으로 주고받을 수 있지만 통화는 되지 않는 경우가 많습니다.",
       "tips": [
-        "VoIP 제한을 염두에 두고 일정을 짜자. 왓츠앱 문자는 문제없이 오가지만, 일반적인 앱을 통한 음성·영상 통화는 현지 통신망에서 차단된다. 로밍 eSIM은 다르게 작동한다는 여행자들도 있지만, 두바이에서 왓츠앱으로 클라이언트에게 전화하겠다고 절대 장담하지 말 것.",
-        "현지판 우버인 카림(Careem)과 지하철 앱 놀(nol)은 데이터가 필요하다. 택시는 카드 결제가 가능하지만, 더운 날씨에는 손을 흔들어 잡는 것보다 앱으로 호출하는 편이 낫다.",
-        "커버리지가 워낙 좋아서 소용량 데이터 요금제로도 충분한 경우가 많다. 쇼핑몰과 호텔에서는 빠른 와이파이를 넉넉히 제공한다.",
-        "여행 중 실제로 사용 가능한 전화번호가 필요하다면, UAE는 여전히 현지 실물 유심(공항에서 여권으로 구매 가능)이 유리한 나라다. 데이터 전용 eSIM으로는 일부 UAE 서비스가 보내는 SMS 인증 코드를 받을 수 없기 때문이다."
+        "VoIP 제한을 고려해 일정을 계획하세요. 왓츠앱 메시지는 정상적으로 주고받을 수 있지만, 현지 통신망에서는 흔히 쓰는 앱을 통한 음성·영상 통화가 차단됩니다. 로밍 eSIM을 쓰면 사정이 다르다는 여행자도 있지만, 두바이에서 고객과 왓츠앱으로 통화하겠다고 약속하는 일은 피하세요.",
+        "현지판 우버인 카림(Careem)과 지하철 앱 놀(nol)을 이용하려면 데이터가 필요합니다. 택시는 카드 결제가 잘 되지만, 더운 날씨에는 길에서 손을 흔들어 잡기보다 앱으로 호출하는 편이 낫습니다.",
+        "통신 상태가 좋아서 데이터 용량이 적은 요금제로도 충분한 경우가 많습니다. 쇼핑몰과 호텔에서도 빠른 와이파이를 쉽게 이용할 수 있습니다.",
+        "여행 중 사용할 전화번호가 필요하다면 UAE에서는 여전히 현지 실물 유심이 유리합니다. 공항에서 여권을 제시하면 구매할 수 있습니다. 데이터 전용 eSIM으로는 일부 UAE 서비스에서 보내는 SMS 인증 코드를 받을 수 없습니다."
       ]
     },
     "ja": {
@@ -408,7 +408,7 @@
       ]
     },
     "es": {
-      "intro": "Los Emiratos Árabes Unidos cuentan con dos operadoras —e& (antes Etisalat) y du— y ambas son excelentes: 5G denso en Dubái y Abu Dabi, y buena señal en centros comerciales, el metro e incluso en la mayoría de las autopistas del desierto.",
+      "intro": "Las dos operadoras de los Emiratos Árabes Unidos son e& (antes Etisalat) y du. Ambas ofrecen una cobertura excelente, con una amplia red 5G en Dubái y Abu Dabi y señal fuerte en los centros comerciales, en el metro e incluso en la mayoría de las autopistas del desierto.",
       "coverage": "La cobertura es prácticamente total en las ciudades y a lo largo de los corredores interurbanos. La particularidad práctica de los EAU es de tipo normativo, no técnico: las llamadas por internet (WhatsApp, FaceTime y servicios similares de voz/video) están restringidas en el país en cualquier red, de modo que la mensajería funciona con normalidad, pero las llamadas muchas veces no.",
       "tips": [
         "Ten en cuenta la restricción de VoIP: los mensajes de texto de WhatsApp funcionan sin problema, pero las llamadas de voz y video a través de las apps habituales están bloqueadas en las redes locales; algunos viajeros notan que las eSIM de roaming se comportan de manera distinta, pero nunca prometas a un cliente una llamada desde Dubái por WhatsApp.",
@@ -418,16 +418,16 @@
       ]
     },
     "zh": {
-      "intro": "阿联酋有两大运营商——e&(前身为 Etisalat)和 du——两者表现都非常出色:迪拜和阿布扎比的5G信号密集,商场、地铁乃至大部分沙漠公路沿线信号都很强。",
-      "coverage": "在各大城市及城际交通干道上,网络覆盖基本可以做到全覆盖。阿联酋真正需要留意的特殊之处并非技术问题,而是监管政策:无论使用哪家运营商的网络,网络通话(如 WhatsApp、FaceTime 等语音/视频通话)在当地都受到限制,因此消息收发一切正常,但通话功能往往无法使用。",
+      "intro": "阿联酋的两家运营商是 e&（前身为 Etisalat）和 du，两家的网络覆盖都很好。迪拜和阿布扎比的 5G 网络覆盖密集，商场、地铁里，甚至大部分沙漠公路沿线，手机信号都很强。",
+      "coverage": "在各大城市及城际交通干道上，网络覆盖基本可以做到全覆盖。阿联酋真正需要留意的特殊之处并非技术问题，而是监管政策：无论使用哪家运营商的网络，网络通话（如 WhatsApp、FaceTime 等语音/视频通话）在当地都受到限制，因此消息收发一切正常，但通话功能往往无法使用。",
       "tips": [
-        "提前规划好应对 VoIP 限制的方案:WhatsApp 文字消息可以正常收发,但通过常见应用进行的语音和视频通话在当地网络上会被屏蔽——部分旅行者反映漫游 eSIM 的表现有所不同,但切勿轻易向客户承诺能在迪拜用 WhatsApp 通话。",
-        "Careem(当地版 Uber)和地铁的 nol 应用都需要用到数据流量;出租车支持刷卡支付,但在酷热天气下,用手机叫车远比路边招手拦车方便。",
-        "网络覆盖好到一个小流量套餐往往就够用了——商场和酒店都会提供高速 WiFi,让你畅享网络。",
-        "如果此行需要一个能正常使用的电话号码,阿联酋是少数几个本地实体 SIM 卡(可凭护照在机场购买)仍更具优势的国家之一——纯流量型 eSIM 无法接收阿联酋部分服务发送的短信验证码。"
+        "安排通话时，要提前考虑 VoIP 限制。WhatsApp 文字消息可以正常收发，但当地网络会屏蔽常用应用的语音和视频通话。部分游客发现，使用漫游 eSIM 时情况有所不同。即便如此，也不要向客户承诺能在迪拜用 WhatsApp 通话。",
+        "Careem（当地版 Uber）和地铁的 nol 应用都需要用到数据流量；出租车支持刷卡支付，但在酷热天气下，用手机叫车远比路边招手拦车方便。",
+        "这里的网络覆盖很好，商场和酒店又普遍提供高速 WiFi，选个小流量套餐往往就够了。",
+        "如果这趟旅行需要一个能正常使用的电话号码，在阿联酋办一张本地实体 SIM 卡仍有优势。你可以凭护照在机场购买。阿联酋部分服务会发送短信验证码，纯流量 eSIM 无法接收这些短信。"
       ]
     },
-    "_srcHash": "5968b308e9af4090"
+    "_srcHash": "e2837cc9ad9e4ed5"
   },
   "taiwan": {
     "ko": {
@@ -441,8 +441,8 @@
       ]
     },
     "ja": {
-      "intro": "台湾の3大キャリア——中華電信(Chunghwa Telecom)、台湾大哥大(Taiwan Mobile)、遠伝電信(FarEasTone)——はいずれも高品質で、中でも中華電信はカバレッジの広さで定評があります。旅行者向けeSIMも豊富に揃っており、島全体がコンパクトなので、定番の周遊ルートであればどのキャリアを選んでも十分快適に使えます。",
-      "coverage": "台北、西海岸の各都市、そして高速鉄道の沿線は地下鉄も含めてほぼ完全にカバーされています。東海岸(花蓮、台東)も町なかであれば良好な電波が入ります。一方、中央山脈エリア——太魯閣(タロコ)の渓谷、山岳道路の峠、玉山の登山道など——はどのキャリアを使っても電波が途切れがちです。",
+      "intro": "台湾の3大キャリア、中華電信（Chunghwa Telecom）、台湾大哥大（Taiwan Mobile）、遠伝電信（FarEasTone）は、いずれも通信状態が良好です。中でも中華電信はサービスエリアが最も広いと評判です。旅行用eSIMの選択肢も多く、島が比較的小さいため、定番の周遊ルートならどの回線でも問題なくつながります。",
+      "coverage": "台北や西海岸の各都市、高速鉄道の沿線では、地下鉄も含めてほぼどこでも電波が入ります。東海岸（花蓮、台東）でも町なかならよくつながります。一方、中央山脈の太魯閣（タロコ）の渓谷や山岳道路の峠、玉山の登山道などでは、どの回線でも電波が途切れがちです。",
       "tips": [
         "桃園空港の通信キャリアカウンターは対応が早く旅行者にも親切と評判ですが、到着ピーク時間帯にはそれでも行列ができます。事前に自宅でeSIMを設定しておけば、この行列だけは旅程からきれいに消せます。",
         "夜市めぐりもバス移動もデータ通信が頼りです。Google Mapsはこの地域でも快適に使え、YouBike(レンタサイクル)の解錠にも通信接続が必要です。",
@@ -451,8 +451,8 @@
       ]
     },
     "es": {
-      "intro": "Las tres operadoras de Taiwán —Chunghwa Telecom, Taiwan Mobile y FarEasTone— son todas sólidas, aunque Chunghwa tiene fama de ofrecer la cobertura más amplia. Las eSIM para viajeros son abundantes, y la geografía compacta de la isla hace que cualquiera de las tres sea una buena opción para el recorrido clásico.",
-      "coverage": "Taipéi, las ciudades de la costa oeste y el corredor del tren de alta velocidad están totalmente cubiertos, metro incluido. La costa este (Hualien, Taitung) tiene buena cobertura en las zonas urbanas; en las montañas centrales —los desfiladeros de Taroko, los pasos de las carreteras alpinas, las rutas de Yushan— es donde la señal falla en las tres redes.",
+      "intro": "Las tres redes de Taiwán, Chunghwa Telecom, Taiwan Mobile y FarEasTone, ofrecen buena señal. Chunghwa tiene fama de ofrecer la cobertura más amplia. Hay muchas eSIM de viaje disponibles y, por el tamaño reducido de la isla, cualquiera de las tres redes funciona bien para el recorrido clásico.",
+      "coverage": "Taipéi, las ciudades de la costa oeste y el corredor del tren de alta velocidad tienen cobertura completa, incluso en el metro. En la costa este (Hualien, Taitung), la cobertura es buena en las localidades. Las tres redes pierden señal en las montañas centrales, incluidos los desfiladeros de Taroko, los pasos de las carreteras alpinas y las rutas de Yushan.",
       "tips": [
         "Los mostradores de telecomunicaciones del aeropuerto de Taoyuan son conocidos por ser rápidos y muy amables con los turistas, pero igual se forman colas en las horas punta de llegada, esa es justo la fila que desaparece de tu viaje si instalas la eSIM antes de salir de casa.",
         "Recorrer los mercados nocturnos y moverse en autobús depende de los datos: Google Maps funciona muy bien aquí, y para desbloquear el alquiler de YouBike también necesitas conexión.",
@@ -461,16 +461,16 @@
       ]
     },
     "zh": {
-      "intro": "台湾的三大电信网络——中华电信、台湾大哥大和远传电信——信号都很强,其中中华电信素以覆盖范围最广著称。当地旅游eSIM选择丰富,加上岛内地形紧凑,三家中任选一家都能轻松应付标准环岛行程。",
-      "coverage": "台北、西海岸各城市以及高铁沿线信号全覆盖,地铁(捷运)也不例外。东海岸(花莲、台东)在市镇范围内信号良好;而中央山脉一带——太鲁阁的峡谷、高山公路的隘口、玉山步道——则是各家网络信号都会中断的地方。",
+      "intro": "台湾的中华电信、台湾大哥大和远传电信三家网络信号都很强，其中中华电信素以覆盖范围最广著称。旅行 eSIM 的选择很多，台湾岛面积不大，走常规环岛路线，选哪家都合适。",
+      "coverage": "台北、西海岸各城市和高铁沿线都有全面的信号覆盖，地铁（捷运）也不例外。东海岸（花莲、台东）的城镇里信号良好。到了中央山脉一带，三家网络都会出现信号中断的情况，太鲁阁峡谷、高山公路的隘口和玉山步道都是如此。",
       "tips": [
-        "桃园机场的电信服务柜台以办理迅速、对游客友好著称——但在入境高峰时段仍然需要排队,而这正是在国内提前装好eSIM就能省去的一道麻烦。",
-        "夜市巡游和公交出行都离不开数据网络:Google地图在这里表现出色,YouBike租借解锁也需要联网。",
-        "打算前往太鲁阁或开车上高山公路？记得提前下载离线地图——峡谷两侧的山壁恰恰会在最上镜的地方挡住信号。",
-        "便利商店虽然提供WiFi,但对游客来说注册流程较为繁琐——用数据流量反而更顺畅,而且台湾的流量套餐向来以大方著称。"
+        "桃园机场的电信服务柜台以办得快、对游客友好著称，但航班抵达高峰时仍要排队。在家提前装好 eSIM，就能省去这次排队。",
+        "夜市巡游和公交出行都离不开数据网络：Google地图在这里表现出色，YouBike租借解锁也需要联网。",
+        "打算去太鲁阁或走高山公路？记得提前下载离线地图。峡谷里最适合拍照的地方，恰好也是两侧山壁会挡住信号的地方。",
+        "便利店有 WiFi，但游客注册起来比较麻烦。直接用移动数据更方便，而且台湾的套餐一向以流量给得多著称。"
       ]
     },
-    "_srcHash": "078ce4c734d92901"
+    "_srcHash": "1ccfac08c1e3b272"
   },
   "indonesia": {
     "ko": {
@@ -504,16 +504,16 @@
       ]
     },
     "zh": {
-      "intro": "印度尼西亚的三大运营商是Telkomsel、XL Axiata和Indosat——而你的eSIM用的是哪一家,在这里比几乎任何地方都更重要,因为Telkomsel的覆盖优势会随着你离爪哇岛和巴厘岛越远而越明显。",
-      "coverage": "雅加达、巴厘岛南部以及爪哇主要城市的信号覆盖良好。但一旦离开这些地方,整个群岛的信号就变得稀薄——努沙贝妮达的悬崖边、科莫多的船行航线、龙目岛的乡村地区,以及印尼东部的任何角落,信号都可能直接消失。Telkomsel在这些地方的信号维持时间最长,这也是为什么偏远地区的当地人都用它。",
+      "intro": "印度尼西亚的三大运营商是 Telkomsel、XL Axiata 和 Indosat。在这里，eSIM 接入哪家网络比在几乎任何其他地方都更重要。离爪哇岛和巴厘岛越远，Telkomsel 的覆盖优势就越明显。",
+      "coverage": "雅加达、巴厘岛南部和爪哇岛的主要城市信号覆盖良好。离开这些地方，群岛各地的网络覆盖就稀疏了。努沙贝妮达的悬崖边、前往科莫多的航线、龙目岛的乡村以及印尼东部各地都可能完全没有信号。Telkomsel 能保持信号的时间最长，所以偏远地区的居民常用它。",
       "tips": [
-        "如果你的行程会超出巴厘岛和爪哇岛范围,最好选择依托Telkomsel网络的套餐——在外岛地区,差别不在于速度快慢,而在于有信号还是完全没信号。",
-        "Grab和Gojek是当地出行和点餐的主要方式——在离开机场之前就把数据网络调试好,因为叫第一趟车的时候,恰恰是你最需要网络的时刻。",
-        "对于停留时间较长、在当地购买SIM卡的游客,印尼会对手机IMEI进行注册登记;而使用以漫游方式连接的旅行eSIM,则可以完全绕开这套繁琐手续,适合正常的假期行程。",
-        "乘船的日子(跳岛游、科莫多之旅、冲浪行程)基本等于断网的日子——记得提前一晚下载好地图、票务信息和娱乐内容。"
+        "还打算去巴厘岛和爪哇岛以外的地方？优先选用 Telkomsel 网络的套餐。在外岛，网速快慢是次要的，选哪家网络可能直接决定你有没有信号。",
+        "在当地出行和点餐都要用到 Grab 和 Gojek。离开机场前先确认移动数据能用，因为叫第一趟车时最需要网络。",
+        "对于停留时间较长、在当地购买SIM卡的游客，印尼会对手机IMEI进行注册登记；而使用以漫游方式连接的旅行eSIM，则可以完全绕开这套繁琐手续，适合正常的假期行程。",
+        "无论是跳岛游、去科莫多还是出海冲浪，乘船那天都要做好断网的准备。前一晚就把地图、船票和娱乐内容下载好。"
       ]
     },
-    "_srcHash": "108ce2fb7b9c5ac6"
+    "_srcHash": "09a284dddf6345d7"
   },
   "malaysia": {
     "ko": {
@@ -527,18 +527,18 @@
       ]
     },
     "ja": {
-      "intro": "マレーシアの通信キャリア——Maxis、CelcomDigi(2022年に合併)、U Mobile——は、半島全域で安定した安価な接続を提供している。旅行者向けeSIMは基本的にMaxisかCelcomDigiの回線を利用しており、クアラルンプール、ペナン、マラッカではその違いを感じることはまずないだろう。",
-      "coverage": "西海岸沿いのエリアは電波が密に整備されているが、半島内陸部——キャメロンハイランドのくねくねした山道やタマンネガラのジャングル——ではつながりが不安定になる。東マレーシア(ボルネオ島のサバ州・サラワク州)では、コタキナバルやクチンなら問題ないが、内陸部やダイビングツアーに出ると急速に圏外になる。",
+      "intro": "マレーシアでは、Maxis、CelcomDigi（2022年に合併）、U Mobileの各社が、マレー半島全域で安定した通信サービスを低料金で提供しています。旅行用eSIMの多くはMaxisかCelcomDigiの回線を利用します。クアラルンプール、ペナン、マラッカでは、両社の違いを感じることはほとんどありません。",
+      "coverage": "西海岸沿いでは広い範囲で電波がよく入りますが、キャメロンハイランドの曲がりくねった山道やタマンネガラのジャングルなど、半島の内陸部では通信が不安定になります。東マレーシア（ボルネオ島のサバ州・サラワク州）では、コタキナバルやクチンなら問題なくつながりますが、内陸部に入ったりダイビングに出かけたりすると、すぐに電波が弱くなります。",
       "tips": [
-        "Grabはマレーシア全土で配車や配達の定番アプリなので、空港から市内へ向かうGrabの利用が、データ通信を使う最初の場面になるはずだ。",
-        "ボルネオ島へ行くなら要注意。クアラルンプールでの電波状況の感覚はそのまま通用しない。ジャングルロッジ、ダイビングボート、山岳トレッキングでは通信が途絶える前提で、事前にダウンロードを済ませておこう。",
-        "KLIA(クアラルンプール国際空港)のSIMカウンターは安くて対応もしっかりしているが、到着時は混雑しやすい。事前にeSIMを自宅で設定しておけば、夜行便到着後の行列を避けられる。",
-        "都市部ではショッピングモールやカフェが無料WiFiを気前よく提供しているため、モバイルデータは主に移動中や街歩きの時間をカバーできれば十分。中容量プランでも十分にやりくりできるはずだ。"
+        "マレーシアでは全国で、配車やフードデリバリーにGrabがよく使われています。旅行中に最初にデータ通信を使うのは、空港から市内へ向かう車をGrabで呼ぶときです。",
+        "ボルネオ島では、クアラルンプールと同じように電波が入るとは限りません。ジャングルのロッジやダイビングボートの上、山でのトレッキング中は通信ができないと考えて、必要なものを事前にダウンロードしてください。",
+        "KLIA（クアラルンプール国際空港）のSIMカウンターは料金が安く、スタッフの対応も的確ですが、到着便が集中する時間帯は混み合います。自宅でeSIMを設定しておけば、夜行便で到着した後に列に並ばずに済みます。",
+        "都市部ではショッピングモールやカフェで無料WiFiを気軽に利用できます。モバイルデータが必要なのは主に移動中や街歩きのときなので、中容量のプランでも十分にやりくりできます。"
       ]
     },
     "es": {
-      "intro": "Las redes de Malasia —Maxis, CelcomDigi (fusionada en 2022) y U Mobile— ofrecen una conectividad sólida y económica en toda la península. Las eSIM de viaje suelen funcionar sobre Maxis o CelcomDigi, y en Kuala Lumpur, Penang y Melaka no notarás la diferencia entre ellas.",
-      "coverage": "El corredor de la costa oeste tiene una cobertura densa; el interior de la península (las carreteras sinuosas de Cameron Highlands, la selva de Taman Negara) presenta zonas irregulares. La Malasia Oriental —Sabah y Sarawak, en Borneo— funciona bien en Kota Kinabalu y Kuching, pero la señal cae rápidamente en el interior y en las excursiones de buceo.",
+      "intro": "Maxis, CelcomDigi y U Mobile ofrecen buena cobertura a precios bajos en toda la península de Malasia. CelcomDigi nació de una fusión en 2022. Las eSIM de viaje suelen usar las redes de Maxis o CelcomDigi, y en Kuala Lumpur, Penang y Melaka no notará la diferencia entre ambas.",
+      "coverage": "El corredor de la costa oeste tiene una cobertura extensa. En el interior de la península, la señal es irregular en las carreteras sinuosas de Cameron Highlands y en la selva de Taman Negara. En Malasia Oriental (Sabah y Sarawak, en Borneo), la cobertura es buena en Kota Kinabalu y Kuching, pero disminuye rápidamente en el interior y en las excursiones de buceo.",
       "tips": [
         "Grab es la opción por defecto para desplazamientos y comida en toda Malasia: el trayecto en Grab del aeropuerto a la ciudad será tu primer momento de uso de datos.",
         "¿Vas a Borneo? Las suposiciones de cobertura basadas en KL no se aplican allí; da por hecho que los alojamientos en la selva, los barcos de buceo y las caminatas de montaña estarán sin conexión, y descarga contenido en consecuencia.",
@@ -547,30 +547,30 @@
       ]
     },
     "zh": {
-      "intro": "马来西亚的三大运营商——Maxis、CelcomDigi(由两家公司于2022年合并而成)以及U Mobile——为整个半岛提供了强劲且实惠的网络连接。旅行用的eSIM通常挂靠在Maxis或CelcomDigi网络上,在吉隆坡、槟城和马六甲,你基本感觉不出两者有什么区别。",
-      "coverage": "西海岸沿线信号覆盖密集,但半岛内陆地区——比如金马仑高原(Cameron Highlands)蜿蜒的山路、以及国家公园(Taman Negara)的丛林深处——信号就会时断时续。东马来西亚(位于婆罗洲的沙巴和砂拉越)在亚庇和古晋市区内表现不错,但一进入内陆或参加潜水行程,信号会迅速减弱甚至消失。",
+      "intro": "在马来西亚，Maxis、CelcomDigi 和 U Mobile 的网络覆盖整个半岛，信号强，资费也低。CelcomDigi 由两家公司于 2022 年合并而成。旅行 eSIM 通常接入 Maxis 或 CelcomDigi 的网络，在吉隆坡、槟城和马六甲，基本感觉不出两者的差别。",
+      "coverage": "西海岸沿线的网络覆盖很密集，半岛内陆的信号则时断时续，金马仑高原（Cameron Highlands）的蜿蜒山路和大汉山国家公园（Taman Negara）的丛林里都是如此。东马来西亚包括婆罗洲上的沙巴和砂拉越。亚庇和古晋的信号不错，但进入内陆或出海潜水时，信号很快就会减弱。",
       "tips": [
-        "在马来西亚,Grab是打车和叫外卖的首选应用——从机场到市区的这趟Grab车程,往往就是你第一次用到数据流量的时刻。",
-        "打算去婆罗洲?别把在吉隆坡的信号预期直接套用过去——丛林旅舍、潜水船和登山徒步路线基本都要当作无网络地带来对待,提前把需要的内容下载好。",
-        "吉隆坡国际机场(KLIA)的SIM卡柜台价格实惠、服务专业,但入境高峰时段常常排起长队——提前在国内办好eSIM,就能省下这段排队时间,尤其是在经历一整夜航班之后。",
-        "城市里的商场和咖啡馆大多免费提供WiFi,所以你的移动数据主要只需应付通勤和在外闲逛的时段——中等容量的流量套餐在这里就足够用了。"
+        "在马来西亚各地，打车和叫外卖一般都用 Grab。第一次用到移动数据，就是在机场叫 Grab 去市区的时候。",
+        "打算去婆罗洲？别指望那里的网络覆盖和吉隆坡一样。住丛林旅舍、乘潜水船或登山徒步时，都要按没有网络来准备，提前下载好需要的内容。",
+        "吉隆坡国际机场（KLIA）的 SIM 卡柜台收费低，工作人员也很专业，但航班集中抵达时容易排队。在家提前装好 eSIM，坐了一夜飞机后就不用再排队了。",
+        "城市里的商场和咖啡馆普遍提供免费 WiFi。你主要在乘车途中和街上活动时才需要用移动数据，所以中等流量的套餐就很耐用。"
       ]
     },
-    "_srcHash": "13f33858aa48cf7e"
+    "_srcHash": "e7331713160252ec"
   },
   "india": {
     "ko": {
       "intro": "인도는 Reliance Jio, Airtel, Vi 세 개 통신사로 돌아가는데, 커버리지와 속도 면에서는 Jio와 Airtel이 압도적으로 앞서 있습니다. 외국인이 현지 유심을 구매하려면 여권 서류 작업과 개통 대기 시간이 필요한데, 여행 전 미리 구매하는 여행용 eSIM이 바로 이런 번거로움을 없애줍니다.",
       "coverage": "도시와 소도시는 Jio와 Airtel의 커버리지가 강력하며, 이들 사이를 잇는 철도 노선도 대체로 신호가 유지됩니다. 라다크, 스피티 같은 히말라야 오지 계곡, 라자스탄의 사막 지대, 부족 벨트 내륙 지역은 어느 통신사든 신호가 약해지며, 몇몇 민감한 국경 지역에서는 모든 사람에게 통신이 제한됩니다.",
       "tips": [
-        "Jio나 Airtel 망을 사용하는 요금제를 우선 선택하세요 — 대도시를 벗어나면 Vi의 커버리지 공백이 실제로 존재합니다.",
-        "우버/올라, 기차 운행 정보 앱, QR 결제 등으로 인도 도시 지역은 데이터 의존도가 매우 높습니다 — 다만 대부분의 UPI QR 결제는 인도 은행 계좌가 필요하므로 카드를 백업으로 챙기고, 데이터는 지도와 차량 호출에 활용하세요.",
+        "Jio나 Airtel 망을 사용하는 요금제를 우선 고려하세요. 대도시를 벗어나면 Vi는 신호가 잡히지 않는 곳이 적지 않습니다.",
+        "인도 도시에서는 우버와 올라 이용, 기차 운행 정보 확인, QR 결제 등으로 모바일 데이터를 자주 씁니다. 다만 대부분의 UPI QR 결제에는 인도 은행 계좌가 필요합니다. 결제에 대비해 카드도 챙기고, 데이터는 지도 이용과 차량 호출에 활용하세요.",
         "장거리 기차 여행은 인도 여행의 묘미 중 하나입니다. 오프라인 지도와 엔터테인먼트 콘텐츠를 미리 다운로드해두세요. 지나가는 마을에 따라 신호가 잡혔다 끊겼다 할 수 있습니다.",
         "데이터 전용 eSIM으로는 인도 SMS 인증코드를 받을 수 없습니다. 서비스에서 굳이 인도 번호를 요구한다면 여권을 들고 창구를 방문해야 하는 일이지만, 일반적인 관광 일정이라면 본국 번호로 사용하는 왓츠앱만으로 충분합니다."
       ]
     },
     "ja": {
-      "intro": "インドの通信は主に3つのキャリアが支えています——Reliance Jio、Airtel、そしてViの3社で、カバレッジと通信速度に関してはJioとAirtelが大きくリードしています。外国人が現地SIMを購入するにはパスポート提出などの手続きが必要で、さらに有効化まで待たされることも珍しくありません。旅行前に購入するトラベルeSIMなら、こうした手間をまるごと省くことができます。",
+      "intro": "インドの主な通信キャリアはReliance Jio、Airtel、Viの3社です。サービスエリアの広さと通信速度では、JioとAirtelが大きくリードしています。外国人が現地でSIMを購入する場合は、パスポートを使った手続きが必要で、開通まで待つ時間もかかります。旅行前に旅行用eSIMを購入しておけば、こうした手間と待ち時間を省けます。",
       "coverage": "都市部ではJioとAirtelがしっかりとカバーしており、都市間を結ぶ鉄道沿線でも概ね電波が入ります。一方、ラダックやスピティといったヒマラヤの奥地、ラジャスタンの砂漠地帯、そして部族地域の内陸部では、どのキャリアも電波が弱くなりがちです。さらに、一部の国境付近のセンシティブな地域では、誰であっても通信そのものが制限されています。",
       "tips": [
         "プランを選ぶ際はJioまたはAirtelの回線を使うものを優先しましょう。Viは大都市を出るとカバレッジが弱まるのが実情です。",
@@ -580,7 +580,7 @@
       ]
     },
     "es": {
-      "intro": "India funciona sobre tres redes —Reliance Jio, Airtel y Vi—, con Jio y Airtel muy por delante en cobertura y velocidad. Comprar una SIM local como extranjero implica trámites con el pasaporte y una espera para la activación, justamente la fricción que una eSIM de viaje comprada antes del viaje elimina.",
+      "intro": "India cuenta con tres redes móviles. De las tres, Reliance Jio y Airtel superan a Vi por mucho en cobertura y velocidad. Si es extranjero y compra una SIM local, tendrá que hacer trámites con el pasaporte y esperar a que la activen. Puede ahorrarse ambos pasos si compra una eSIM de viaje antes de salir.",
       "coverage": "Las ciudades y pueblos cuentan con una fuerte cobertura de Jio y Airtel, y los corredores ferroviarios entre ellos mantienen señal en su mayor parte. Los valles remotos del Himalaya (Ladakh, Spiti), los tramos desérticos de Rajastán y los interiores de las zonas tribales pierden calidad en todas las redes, y en algunas regiones fronterizas sensibles la conectividad está restringida para todos.",
       "tips": [
         "Prioriza planes que funcionen sobre Jio o Airtel: la brecha de cobertura de Vi es real en cuanto sales de las grandes ciudades.",
@@ -590,16 +590,16 @@
       ]
     },
     "zh": {
-      "intro": "印度主要有三大运营商——Reliance Jio、Airtel 和 Vi，其中 Jio 和 Airtel 在覆盖范围和网速上遥遥领先。外国人购买当地实体 SIM 卡需要办理护照相关手续，还得等待激活，而出行前先买好旅行 eSIM，正好能省去这些麻烦。",
-      "coverage": "Jio 和 Airtel 在各大城市和城镇的信号都很强，连接城市之间的铁路沿线也大多能保持信号。不过喜马拉雅山区的偏远山谷（拉达克、斯皮提）、拉贾斯坦邦的沙漠地带以及部落聚居的内陆地区，各家网络信号都会明显减弱——而在少数敏感边境地区，所有人的网络连接都会受到限制。",
+      "intro": "印度有三家移动网络运营商，分别是 Reliance Jio、Airtel 和 Vi。其中，Jio 和 Airtel 在覆盖范围和网速上都遥遥领先。外国游客购买当地 SIM 卡时，需要凭护照办理手续，还得等待激活。出发前买好旅行 eSIM，就能省去这些麻烦。",
+      "coverage": "Jio 和 Airtel 在城市和城镇里的信号都很强，连接这些地方的铁路沿线大多也有信号。在喜马拉雅山区的偏远山谷（拉达克、斯皮提）、拉贾斯坦邦的沙漠地带和部落聚居区的内陆地带，各家网络的信号都会减弱。少数敏感边境地区则对所有人的网络连接都有限制。",
       "tips": [
-        "优先选择搭载 Jio 或 Airtel 网络的套餐——一旦离开大城市，Vi 的覆盖短板会很明显。",
-        "在印度城市里，打车软件 Uber/Ola、火车状态查询应用和 QR 码支付让日常生活高度依赖数据网络——但要注意，大多数 UPI QR 码支付需要印度本地银行账户，所以务必随身携带银行卡作为备用支付方式，数据网络则可用于地图导航和叫车。",
+        "优先选择使用 Jio 或 Airtel 网络的套餐。离开大城市后，Vi 在网络覆盖上的差距就很明显了。",
+        "在印度的城市里，用 Uber 或 Ola 叫车、用应用查询火车运行情况、扫码付款都很依赖移动数据。大多数 UPI 扫码支付需要印度银行账户，所以随身带张银行卡备用，移动数据则用来看地图和叫车。",
         "长途火车旅程是印度旅行体验的一部分：建议提前下载离线地图和娱乐内容，信号会随沿途城镇时有时无。",
-        "纯数据版 eSIM 无法接收印度短信验证码；如果某项服务坚持要求印度本地号码，那就得带上护照去柜台办理——但对于普通游客的行程来说，用自己国内号码登录的 WhatsApp 就完全够用了。"
+        "纯流量 eSIM 无法接收印度的短信验证码。如果某项服务必须使用印度本地号码，就得带上护照去柜台办理。一般游客用自己的原有号码登录 WhatsApp，就能满足旅途中的所有通信需求。"
       ]
     },
-    "_srcHash": "fb58a4514200f005"
+    "_srcHash": "ed519f8fdd112dc5"
   },
   "philippines": {
     "ko": {
@@ -623,7 +623,7 @@
       ]
     },
     "es": {
-      "intro": "Filipinas es un país de dos operadoras —Globe y Smart— repartidas en 7000 islas. Ambas funcionan bien en Manila, Cebú y los principales centros turísticos; a lo largo del archipiélago sus zonas fuertes se alternan, así que ninguna domina en todas partes.",
+      "intro": "Globe y Smart son las dos redes móviles que dan servicio a las 7000 islas de Filipinas. Ambas funcionan bien en Manila, Cebú y los principales centros turísticos. En el resto del archipiélago, la red con mejor señal varía de una isla a otra, así que ninguna es la mejor en todas partes.",
       "coverage": "Metro Manila, la ciudad de Cebú, Boracay, el pueblo de El Nido y la franja principal de Siargao funcionan sin problemas. Entre islas y lejos de los centros urbanos, la cobertura cae rápidamente: los cruces en ferry, las playas remotas y los barangays del interior pueden quedarse sin señal, y las tormentas realmente pueden tumbar las torres durante días.",
       "tips": [
         "Los días de recorrido por las islas son días sin conexión: los barcos, los bancos de arena y las lagunas no tienen señal; haz capturas de pantalla de tus reservas y descarga los mapas la noche anterior.",
@@ -633,64 +633,64 @@
       ]
     },
     "zh": {
-      "intro": "菲律宾是一个由两大运营商——Globe 和 Smart——瓜分市场的国家,信号覆盖分散在7000多个岛屿之间。两家在马尼拉、宿务以及主要旅游中心的信号都很稳定;但在群岛各地,两家的优势区域交替出现,谁也无法做到全境通吃。",
-      "coverage": "大马尼拉地区、宿务市、长滩岛、艾尔尼多镇以及锡亚高主要街区的网络都可以正常使用。但一旦离开岛屿之间或走出市中心,信号就会迅速减弱:轮渡途中、偏远海滩和内陆的barangay(村镇)常常完全没有信号,而台风来袭时,基站甚至会真的瘫痪好几天。",
+      "intro": "菲律宾的 7000 个岛屿由 Globe 和 Smart 两家运营商提供移动网络服务。两家在马尼拉、宿务和主要旅游区的信号都很稳定。群岛各地的情况不同，有些地方 Globe 信号更好，有些地方 Smart 更强，哪家都无法在所有地方占优。",
+      "coverage": "大马尼拉地区、宿务市、长滩岛、艾尔尼多镇以及锡亚高主要街区的网络都可以正常使用。但一旦离开岛屿之间或走出市中心，信号就会迅速减弱：轮渡途中、偏远海滩和内陆的barangay（村镇）常常完全没有信号，而台风来袭时，基站甚至会真的瘫痪好几天。",
       "tips": [
-        "跳岛游当天基本等于断网:船上、沙洲和潟湖都没有信号——提前一晚把预订信息截图保存、地图下载好。",
-        "菲律宾法律规定购买当地实体SIM卡需要实名登记;使用漫游的旅行eSIM可以直接跳过机场的登记排队环节。",
-        "Grab在各大城市可用,其他地方则要靠现场议价的tricycle(三轮摩的)和habal-habal(摩的);流量在城市里最有用,而在你专程去玩的那些岛屿上反倒用处最小。",
-        "台风季节里,手机网络是获取风暴预警的重要渠道——请预留一些流量,天气转坏时记得给充电宝充满电。"
+        "跳岛游当天要做好断网的准备。船上、沙洲和潟湖都没有信号，前一晚就把预订信息截图保存，再下载好地图。",
+        "菲律宾法律规定购买当地实体SIM卡需要实名登记；使用漫游的旅行eSIM可以直接跳过机场的登记排队环节。",
+        "Grab在各大城市可用，其他地方则要靠现场议价的tricycle（三轮摩的）和habal-habal（摩的）；流量在城市里最有用，而在你专程去玩的那些岛屿上反倒用处最小。",
+        "台风季节要靠手机网络接收风暴预警。记得预留一些流量，天气转坏时给充电宝充好电。"
       ]
     },
-    "_srcHash": "c9b076e01d3ba111"
+    "_srcHash": "b323f5937c2b4fff"
   },
   "turkey": {
     "ko": {
-      "intro": "튀르키예의 3대 통신사인 튀르크셀(Turkcell), 보다폰(Vodafone), 튀르크 텔레콤(Türk Telekom)은 주요 관광지를 두루 커버하며, 전반적인 평판에서는 튀르크셀이 가장 앞서 있습니다. 튀르키예는 EU 로밍 구역에 속하지 않기 때문에, 그리스까지는 잘 터지던 유럽용 eSIM도 국경을 넘는 순간 먹통이 될 수 있습니다 — 반드시 '튀르키예'가 명시되어 있는지 확인하세요.",
+      "intro": "튀르키예의 3대 통신사인 튀르크셀(Turkcell), 보다폰(Vodafone), 튀르크 텔레콤(Türk Telekom)은 모두 주요 관광지에서 신호가 잘 잡히며, 전반적인 평가는 튀르크셀이 가장 좋습니다. 튀르키예는 EU 로밍 지역에 포함되지 않아 그리스에서 잘 쓰던 유럽용 eSIM도 국경을 넘으면 기존 요금제가 적용되지 않을 수 있습니다. 지원 국가 목록에 '튀르키예'가 명시되어 있는지 반드시 확인하세요.",
       "coverage": "이스탄불, 에게해와 지중해 해안, 카파도키아의 호텔 밀집 지역은 통신 상태가 좋습니다. 반면 중앙 아나톨리아의 스텝 지역, 동부, 산악 도로 쪽은 신호가 들쑥날쑥하며, 지하 저수조, 하맘(터키식 목욕탕), 그랜드 바자르의 아치형 통로 안에서는 실내 신호가 완전히 끊기기도 합니다.",
       "tips": [
         "유럽 전역 요금제를 구매하신다면, 튀르키예가 명시적으로 포함되어 있는지 꼭 확인하세요. 많은 EU 구역 요금제가 튀르키예를 제외하고 있으며, 이스탄불 공항에 도착해서야 이 사실을 알게 되면 비용 부담이 커집니다.",
         "튀르키예는 외국인 휴대폰이 현지 SIM을 일정 기간 이상 사용할 경우 IMEI를 등록하도록 하고 있습니다. 단기 체류용 로밍 eSIM은 이 등록 시스템과 전혀 관련이 없습니다.",
-        "이스탄불은 앱 없이 다니기 힘든 도시입니다 — 택시는 비택시(BiTaksi), 페리 시간표 확인, 이스탄불카드(Istanbulkart) 충전까지 모두 앱으로 처리하며, 도시 규모가 워낙 커서 오프라인으로 즉흥적으로 움직이기가 정말 어렵습니다.",
+        "이스탄불에서는 비택시(BiTaksi)로 택시를 부르고, 페리 시간표를 확인하거나 이스탄불카드(Istanbulkart)를 충전할 때도 앱을 씁니다. 도시가 워낙 커서 인터넷 연결 없이 그때그때 이동 방법을 찾기가 쉽지 않습니다.",
         "카파도키아의 열기구 투어는 새벽 4시에 왓츠앱(WhatsApp)으로 픽업 확인 메시지를 보내는 것으로 시작됩니다. 도착 후가 아니라 전날 밤부터 데이터가 정상적으로 작동하는지 확인해두세요."
       ]
     },
     "ja": {
-      "intro": "トルコの3大キャリア——Turkcell、Vodafone、Türk Telekom——は観光地図をしっかりカバーしており、中でもTurkcellが総合的に最も高い評価を得ています。トルコはEUローミング圏には含まれていないため、ギリシャまでは問題なく使えていたヨーロッパ向けeSIMも、国境を越えた途端に対応しなくなることがあります。トルコが対象国として明記されているかどうか、必ず確認しましょう。",
+      "intro": "トルコの3大キャリア、Turkcell、Vodafone、Türk Telekomは、いずれも主要な観光地でよくつながります。中でも総合的な評価が最も高いのはTurkcellです。トルコはEUローミング圏外なので、ギリシャで使えていたヨーロッパ向けeSIMも、国境を越えるとプランの対象外になることがあります。対象国にトルコが明記されているか、必ず確認してください。",
       "coverage": "イスタンブール、エーゲ海・地中海沿岸、そしてカッパドキアのホテルが集まるエリアは電波状況が良好です。一方で中央アナトリアのステップ地帯、東部、山岳道路沿いは電波にムラがあり、地下貯水池やハマム、グランドバザールのアーチ状の通路など屋内では電波が届きにくくなることがあります。",
       "tips": [
         "ヨーロッパ全域対応のプランを購入する場合は、トルコが明確に対象国として含まれているか確認してください。EU圏向けプランの多くはトルコを含んでおらず、イスタンブール空港で気づくと高くつきます。",
         "トルコでは、現地SIMを一定の猶予期間を超えて使用する外国人スマートフォンのIMEIが登録される仕組みがありますが、短期滞在向けのローミングeSIMはこのシステムには関与しません。",
-        "イスタンブールはアプリ社会です——タクシーはBiTaksi、フェリーの時刻表確認、Istanbulkartのチャージなど、街の規模の大きさゆえにオフラインでのその場対応は実際のところかなり困難です。",
+        "イスタンブールでは、BiTaksiでタクシーを呼ぶほか、フェリーの時刻表の確認やIstanbulkartへのチャージにもアプリを使います。街が広いため、インターネットにつながらない状態でその場で移動手段を探すのはかなり大変です。",
         "カッパドキアの熱気球ツアーは、朝4時のピックアップ確認がWhatsAppで届くところから始まります。到着後ではなく、前夜のうちにデータ通信を使える状態にしておきましょう。"
       ]
     },
     "es": {
-      "intro": "Las tres operadoras de Turquía —Turkcell, Vodafone y Türk Telekom— cubren bien el mapa turístico, y Turkcell es la que goza de la mejor reputación general. Turquía no forma parte de la zona de roaming de la UE, así que una eSIM de Europa que te haya funcionado sin problemas en Grecia deja de servirte en la frontera: comprueba que Turquía figure explícitamente.",
+      "intro": "Las tres redes de Turquía, Turkcell, Vodafone y Türk Telekom, ofrecen buena cobertura en los destinos turísticos. Turkcell es la que tiene mejor reputación en general. Turquía queda fuera de la zona de roaming de la UE, así que una eSIM europea que le funcionó en Grecia deja de cubrirle al cruzar la frontera si no incluye Turquía. Compruebe que el país figure por su nombre.",
       "coverage": "Estambul, las costas del Egeo y el Mediterráneo, y los pueblos-hotel de Capadocia tienen buena cobertura. La estepa de Anatolia central, el este del país y las carreteras de montaña presentan cobertura más irregular; las cisternas subterráneas, los hammams y los pasillos abovedados del Gran Bazar pueden bloquear por completo la señal en interiores.",
       "tips": [
         "¿Vas a comprar un plan válido para toda Europa? Confirma que incluya Turquía de forma explícita: muchos planes de la zona UE no la contemplan, y descubrirlo en el aeropuerto de Estambul sale caro.",
         "Turquía registra el IMEI de los teléfonos extranjeros que usan SIM locales una vez superado un período de gracia; una eSIM de roaming para estancias cortas nunca pasa por ese sistema.",
-        "Estambul funciona a base de apps —BiTaksi para taxis, horarios de ferris, recargas de la Istanbulkart— y la escala de la ciudad hace que improvisar sin conexión sea realmente complicado.",
+        "En Estambul se usan aplicaciones para pedir taxis con BiTaksi, consultar los horarios de los ferris y recargar la Istanbulkart. La ciudad es tan grande que resulta muy difícil improvisar sin conexión.",
         "Las mañanas de paseo en globo en Capadocia empiezan con confirmaciones de recogida a las 4 de la madrugada por WhatsApp: asegúrate de tener datos funcionando la noche anterior, no después de aterrizar."
       ]
     },
     "zh": {
-      "intro": "土耳其的三大运营商——Turkcell、Vodafone 和 Türk Telekom——对旅游地图的覆盖都相当到位,其中 Turkcell 的整体口碑最为出色。需要注意的是,土耳其并不属于欧盟漫游区,因此一张带你畅游希腊的欧洲 eSIM,一到土耳其边境就可能失效——购买前请务必确认是否明确包含土耳其。",
-      "coverage": "伊斯坦布尔、爱琴海与地中海沿岸,以及卡帕多奇亚的酒店聚集区信号覆盖良好。中安纳托利亚的草原地带、东部地区和山区道路信号则时断时续;地下水宫、土耳其浴室(hammam)以及大巴扎那些拱顶交错的巷道里,室内信号也常常被完全屏蔽。",
+      "intro": "土耳其的三家运营商 Turkcell、Vodafone 和 Türk Telekom 在旅游区的网络覆盖都很好，其中 Turkcell 的整体口碑最好。土耳其不属于欧盟漫游区，在希腊能用的欧洲 eSIM 如果不包含土耳其，过了边境就不能继续用了。记得查看套餐覆盖名单里是否明确列出了土耳其。",
+      "coverage": "伊斯坦布尔、爱琴海与地中海沿岸，以及卡帕多奇亚的酒店聚集区信号覆盖良好。中安纳托利亚的草原地带、东部地区和山区道路信号则时断时续；地下水宫、土耳其浴室（hammam）以及大巴扎那些拱顶交错的巷道里，室内信号也常常被完全屏蔽。",
       "tips": [
-        "打算购买覆盖全欧洲的套餐?务必确认套餐列表中明确写有土耳其——许多欧盟区套餐并不包含土耳其,等到了伊斯坦布尔机场才发现,那可是要多花冤枉钱的教训。",
-        "土耳其会对使用本地 SIM 卡超过宽限期的外国手机登记其 IMEI 码;而短期使用的漫游 eSIM 则完全不会触及这一登记系统。",
-        "伊斯坦布尔的生活离不开各种 App——打车用 BiTaksi、查轮渡时刻表、给 Istanbulkart 交通卡充值都靠手机——这座城市规模庞大,一旦断网,临时应变会非常困难。",
-        "在卡帕多奇亚,热气球之旅的清晨从凌晨4点通过 WhatsApp 确认接送开始——请务必在前一晚就把网络数据调试好,而不是等落地后才处理。"
+        "打算买覆盖全欧洲的套餐？先确认覆盖名单里明确列出了土耳其。许多欧盟区套餐都不包含土耳其，等到了伊斯坦布尔机场才发现，可能就得多花钱了。",
+        "土耳其会对使用本地 SIM 卡超过宽限期的外国手机登记其 IMEI 码；而短期使用的漫游 eSIM 则完全不会触及这一登记系统。",
+        "在伊斯坦布尔，打车要用 BiTaksi，查轮渡时刻表、给 Istanbulkart 交通卡充值也都要用手机应用。城市这么大，没网时很难临时想办法。",
+        "在卡帕多奇亚坐热气球，当天凌晨 4 点就要通过 WhatsApp 确认接送安排。前一晚就要确保移动数据能用，别等落地后再处理。"
       ]
     },
-    "_srcHash": "90e062a578ecd8b5"
+    "_srcHash": "021144a0b07ba97a"
   },
   "singapore": {
     "ko": {
-      "intro": "싱가포르의 3대 통신사 — 싱텔(Singtel), 스타허브(StarHub), M1 — 이 세계에서 손꼽히게 인터넷이 잘 터지는 이 도시 전역을 촘촘히 뒤덮고 있습니다. 어떤 여행용 eSIM을 쓰든 이곳에서는 다 잘 작동하기 때문에, 커버리지 전략을 따로 고민할 필요 없이 데이터를 얼마나 쓸지만 정하면 됩니다.\n\ncoverage: 커버리지는 그야말로 완벽합니다. MRT 터널 안에서도, 쇼핑몰 지하에서도, 센토사(Sentosa)의 해변에서도, 섬 전역 어디서든 풀 속도의 신호가 잡힙니다. 싱가포르는 이 가이드의 커버리지 항목에서 딱히 주의할 점이 없는, 몇 안 되는 여행지입니다.",
-      "coverage": "커버리지는 그야말로 완벽합니다. MRT 터널 안에서도, 쇼핑몰 지하에서도, 센토사(Sentosa)의 해변에서도, 섬 전역 어디서든 풀 속도의 신호가 잡힙니다. 싱가포르는 이 가이드의 커버리지 항목에서 딱히 주의할 점이 없는, 몇 안 되는 여행지입니다.",
+      "intro": "싱가포르는 세계에서도 손꼽힐 만큼 통신 환경이 좋은 도시로, 싱텔(Singtel), 스타허브(StarHub), M1 세 통신사의 망이 도시 전역에 촘촘히 깔려 있습니다. 어떤 여행용 eSIM을 쓰든 잘 연결되므로 지역별 수신 상태를 따로 고민할 필요 없이 데이터 사용량만 정하면 됩니다.",
+      "coverage": "싱가포르에서는 섬 전역에서 속도 저하 없이 데이터를 이용할 수 있습니다. MRT 터널 안과 쇼핑몰 지하, 센토사(Sentosa) 해변에서도 마찬가지입니다. 신호가 약한 곳을 따로 알아 둘 필요가 없습니다.",
       "tips": [
         "소용량 플랜으로도 충분합니다: 도시가 밀집해 있고 이동 거리도 짧은 데다, 쇼핑몰과 호텔, 공항 어디서나 무료 WiFi가 넘쳐나기 때문에 데이터는 주로 이동 중에만 쓰면 됩니다.",
         "그랩(Grab) 이용, MRT 노선 확인, 구글맵으로 호커센터 줄서기 확인 등이 일상적인 데이터 사용의 전부이며, 데이터를 많이 잡아먹는 일은 거의 없습니다.",
@@ -700,7 +700,7 @@
     },
     "ja": {
       "intro": "シンガポールでは、シングテル(Singtel)、スターハブ(StarHub)、M1という3つの通信キャリアが、世界屈指の接続環境を誇るこの都市国家をくまなくカバーしています。旅行用eSIMならどれを選んでも問題なく使えるので、電波の心配は不要です。あとはどれだけのデータ容量が必要かを考えるだけです。",
-      "coverage": "通信環境は文句なしです。MRT(地下鉄)のトンネル内でも、ショッピングモールの地下でも、セントーサ島のビーチでも、島全体どこでも高速通信の電波がしっかり届きます。シンガポールは、このガイドの「通信環境」の項目で特に注意すべき点が何もない、珍しい旅行先と言えるでしょう。",
+      "coverage": "シンガポールでは、MRT（地下鉄）のトンネル内やショッピングモールの地下、セントーサ島のビーチを含め、島内のどこでも速度が落ちずに通信できます。電波の弱い場所を気にする必要はありません。",
       "tips": [
         "都市はコンパクトで移動距離も短く、ショッピングモールやホテル、空港には無料WiFiが行き渡っているため、少ないデータ容量でも十分間に合います。データを使うのは主に移動中です。",
         "Grabの利用、MRTの路線図確認、ホーカーセンターでの行列待ちにGoogleマップを使うくらいが日常的なデータ利用シーンで、いずれも大したデータ消費量ではありません。",
@@ -709,8 +709,8 @@
       ]
     },
     "es": {
-      "intro": "Las tres redes de Singapur —Singtel, StarHub y M1— cubren por completo una de las ciudades más conectadas del mundo. Cualquier eSIM de viaje funciona bien aquí; no hace falta pensar en ninguna estrategia de cobertura, solo en cuántos datos quieres contratar.",
-      "coverage": "La cobertura es total: señal a máxima velocidad en los túneles del MRT, en los sótanos de los centros comerciales, en las playas de Sentosa y en toda la isla. Singapur es uno de esos destinos excepcionales donde la sección de cobertura de esta guía no tiene ninguna advertencia que hacerte.",
+      "intro": "Singapur es una de las ciudades más conectadas del mundo y sus tres redes, Singtel, StarHub y M1, la cubren por completo. Cualquier eSIM de viaje funciona bien aquí, así que solo tiene que decidir cuántos datos quiere contratar sin preocuparse por la cobertura.",
+      "coverage": "La cobertura es total: tendrá señal a máxima velocidad en los túneles del MRT, en los sótanos de los centros comerciales, en las playas de Sentosa y en el resto de la isla. No hay zonas débiles que tener en cuenta.",
       "tips": [
         "Los planes pequeños rinden mucho: la ciudad es compacta, las distancias son cortas y el WiFi gratuito satura los centros comerciales, los hoteles y el aeropuerto, así que los datos los necesitas sobre todo mientras te desplazas.",
         "Grab, los mapas del MRT y las colas de los hawker centres consultadas por Google Maps son los usos diarios de datos; nada aquí consume demasiado.",
@@ -719,16 +719,16 @@
       ]
     },
     "zh": {
-      "intro": "新加坡的三大运营商——Singtel、StarHub 和 M1——为这座全球联网程度最高的城市之一提供了全面覆盖。在这里,任何一款旅行 eSIM 都能出色运作;你完全不需要考虑覆盖策略,唯一要考虑的只是想用多少流量。",
-      "coverage": "这里的信号覆盖堪称全面:无论是地铁(MRT)隧道里、商场地下层、圣淘沙的海滩上,还是全岛任何角落,都能享受满速信号。新加坡是少有的几个目的地之一,在这份指南的“覆盖”部分,我们完全没有什么需要提醒你注意的。",
+      "intro": "新加坡是全球联网程度最高的城市之一，Singtel、StarHub 和 M1 三家网络都覆盖全城。这里用哪款旅行 eSIM 都很顺畅，无需为覆盖范围费心，只要考虑自己需要多少流量。",
+      "coverage": "新加坡的信号覆盖非常完整，地铁（MRT）隧道、商场地下层、圣淘沙的海滩，以及岛上其他地方都能全速上网，不用担心哪里信号弱。",
       "tips": [
-        "小流量套餐就够用:城市紧凑、距离短,商场、酒店和机场里到处都有免费 WiFi——你主要只是在通勤途中需要用到数据流量。",
-        "日常主要的数据消耗来自 Grab 打车、查看地铁(MRT)路线图,以及用 Google 地图找小贩中心排队——这些都算不上耗流量的用途。",
-        "樟宜机场入境时就能高效买到实体 SIM 卡,但选择 eSIM 意味着你可以直接走出机场去看星耀樟宜(Jewel)的瀑布,而不用在柜台前排队。",
-        "把新加坡当作中转枢纽?如果你的行程涉及多个国家,可以考虑选择一份覆盖新加坡+马来西亚+印度尼西亚的东南亚区域 eSIM 套餐,一份套餐搞定多站行程。"
+        "在新加坡，小流量套餐也能用很久。城市布局紧凑，出行距离短，商场、酒店和机场里又到处都有免费 WiFi，主要是路上才需要用移动数据。",
+        "日常用流量主要是用 Grab 叫车、查看地铁（MRT）线路图，以及通过 Google 地图查看小贩中心的排队情况。这些都不怎么费流量。",
+        "樟宜机场入境时就能高效买到实体 SIM 卡，但选择 eSIM 意味着你可以直接走出机场去看星耀樟宜（Jewel）的瀑布，而不用在柜台前排队。",
+        "把新加坡当作中转枢纽？如果你的行程涉及多个国家，可以考虑选择一份覆盖新加坡+马来西亚+印度尼西亚的东南亚区域 eSIM 套餐，一份套餐搞定多站行程。"
       ]
     },
-    "_srcHash": "8da2b4e5947d7e19"
+    "_srcHash": "fa58047c42acd4db"
   },
   "hong-kong": {
     "ko": {
@@ -743,7 +743,7 @@
     },
     "ja": {
       "intro": "香港では、CSL、3、SmarTone、China Mobile Hong Kongという4つの密なネットワークが、地球上でも屈指の高層都市を縦横に走っています。旅行者向けeSIMならどれを選んでも問題なく接続できますが、確認しておきたいのはそのプランが中国本土やマカオもカバーしているかどうかです。香港は独立した通信市場であり、多くの広域プランが香港との境界で通信対象外になってしまうことがあるためです。",
-      "coverage": "旅行者が実際に過ごす場所では通信環境は万全です。MTR(地下鉄)のトンネル内や海底トンネル区間、モールの地下、ヴィクトリア・ピーク、そしてハーバーフロント沿いでもフルスピードで通信できます。電波が弱くなるのは郊外のハイキングコース――ランタオ島の大仏がある山稜の一部、ドラゴンズ・バック、そして西貢(サイクン)の奥にある郊野公園などです。トレッキングに出かける日は事前にオフライン地図をダウンロードしておきましょう。",
+      "coverage": "旅行者が普段訪れる場所では、どこでも電波が入ります。MTR（地下鉄）のトンネル内や海底トンネル区間、ショッピングモールの地下、ヴィクトリア・ピーク、ハーバーフロント沿いでも、速度が落ちずに通信できます。電波が弱くなるのは、ランタオ島の大仏がある尾根の一部やドラゴンズ・バック、西貢（サイクン）の奥にある郊野公園など、郊外のハイキングコースに限られます。ハイキングに出かける前にオフラインマップをダウンロードしてください。",
       "tips": [
         "中国本土やマカオのカバー範囲について、契約前に必ず細則を確認してください。香港向けプランはこれらのエリアを対象外としていることが多く、深圳への日帰り旅行やマカオ行きのフェリーに乗る際、QRコードが必要な瞬間にオフラインになってしまうことがあります。",
         "データ通信を最も利用するのはMTR車内です。リアルタイムの出口案内図の確認、オクトパスカードの残高チェック、地下でのメッセージ送受信などはすべて問題なく機能するので、控えめなプランでも十分役立ちます。",
@@ -752,41 +752,41 @@
       ]
     },
     "es": {
-      "intro": "Hong Kong opera cuatro redes densas —CSL, 3, SmarTone y China Mobile Hong Kong— a lo largo de una de las ciudades más verticales del planeta. Cualquier eSIM de viaje se conecta sin complicaciones; lo que vale la pena revisar es si tu plan también cubre la China continental y Macao, ya que Hong Kong es un mercado de telecomunicaciones independiente y muchos planes regionales se detienen en la frontera.",
-      "coverage": "La señal es completa en las zonas donde pasarás la mayor parte del tiempo: velocidad total en los túneles del MTR y en los tramos que cruzan el puerto, dentro de los sótanos de los centros comerciales, arriba en Victoria Peak y a lo largo del paseo marítimo. Solo se debilita en las rutas de senderismo más alejadas —partes de la cresta del Buda Gigante en Lantau, el Dragon's Back y los parques rurales más remotos de Sai Kung—, así que descarga los mapas sin conexión antes de un día de excursión.",
+      "intro": "Hong Kong es una de las ciudades más verticales del mundo. Las cuatro redes de CSL, 3, SmarTone y China Mobile Hong Kong ofrecen una cobertura densa en toda la ciudad. Cualquier eSIM de viaje se conecta sin problemas. Conviene comprobar si su plan también cubre China continental y Macao, ya que Hong Kong es un mercado de telecomunicaciones independiente y muchos planes regionales dejan de funcionar en la frontera.",
+      "coverage": "En las zonas donde pasará la mayor parte del tiempo tendrá conexión a máxima velocidad, incluso en los túneles del MTR y los tramos que cruzan el puerto, en los sótanos de los centros comerciales, en Victoria Peak y a lo largo del paseo marítimo. La señal solo se debilita en los senderos más alejados, como algunos tramos de la cresta del Buda Gigante en Lantau, el Dragon's Back y los parques rurales más remotos de Sai Kung. Descargue mapas sin conexión antes de salir de excursión.",
       "tips": [
         "Revisa la letra pequeña respecto a la China continental y Macao: los planes de Hong Kong suelen excluir ambos destinos, y una excursión de un día a Shenzhen o el ferry a Macao puede dejarte sin conexión justo cuando necesitas un código QR.",
-        "El MTR es donde más usarás datos —mapas de salidas en tiempo real, verificación de saldo de la Octopus y mensajería mientras viajas bajo tierra funcionan sin problema—, así que un plan modesto rinde bastante.",
+        "En el MTR es donde más datos usará. Incluso bajo tierra podrá consultar mapas de salidas en tiempo real, comprobar las recargas de la Octopus y enviar mensajes. Para eso, un plan con pocos datos rinde bastante.",
         "Google Maps funciona con normalidad aquí, a diferencia de la China continental; si tu itinerario te lleva a Shenzhen, guarda los mapas que necesites mientras aún estés en Hong Kong.",
         "El WiFi gratuito está por todas partes (centros comerciales, estaciones del MTR, cafeterías, el aeropuerto), lo que reduce la cantidad de datos que realmente necesitas comprar."
       ]
     },
     "zh": {
-      "intro": "香港有四大密集网络——CSL、3、SmarTone 和中国移动香港——覆盖着地球上垒得最密集的城市之一。市面上任何一款旅行 eSIM 都能顺畅连接;真正值得留意的是你的套餐是否也覆盖中国内地和澳门,因为香港是一个独立的电信市场,许多区域性套餐一到边境就失效。",
-      "coverage": "在你实际活动的区域,信号是全覆盖的:港铁隧道和过海路段全程满速,商场地下层、太平山顶以及维港海滨都没问题。信号只会在郊野的行山径上变弱——比如大屿山天坛大佛所在山脊的部分路段、龙脊,以及西贡偏远的郊野公园——所以出发行山前记得先下载离线地图。",
+      "intro": "香港是全球高楼最密集的城市之一，CSL、3、SmarTone 和中国移动香港四家运营商的网络密布全城。任何旅行 eSIM 都能顺利联网。值得查清的是套餐是否也覆盖中国内地和澳门，因为香港是独立的电信市场，许多区域套餐一过边境就不能用了。",
+      "coverage": "你平时活动的地方都有信号，港铁隧道和过海路段、商场地下层、太平山顶和维港海滨都能全速上网。只有到了偏远的徒步路线，信号才会变弱，比如大屿山天坛大佛所在山脊的部分路段、龙脊和西贡偏远的郊野公园。出发徒步前记得下载离线地图。",
       "tips": [
-        "仔细看清套餐细则中关于中国内地和澳门的部分:香港套餐往往两者都不包含,如果当天来一趟深圳一日游或搭船去澳门,恰好需要扫二维码时可能就断网了。",
-        "港铁是你用流量最多的地方——实时出口地图、八达通充值查询、地下通讯用消息聊天,全都用得上,所以一个不大的套餐就能撑很久。",
-        "这里 Google Maps 可以正常使用,跟过了内地边境完全不同;如果你的行程会进入深圳,记得还在香港时就把需要的地图先保存好。",
-        "免费 WiFi 到处都有(商场、港铁站、咖啡馆、机场),这能大大减少你实际需要购买的流量。"
+        "仔细看清套餐细则中关于中国内地和澳门的部分：香港套餐往往两者都不包含，如果当天来一趟深圳一日游或搭船去澳门，恰好需要扫二维码时可能就断网了。",
+        "坐港铁时用流量最多。即使在地下，也能查看实时出口地图、查询八达通充值情况和收发消息。流量不多的套餐也能用很久。",
+        "这里 Google Maps 可以正常使用，跟过了内地边境完全不同；如果你的行程会进入深圳，记得还在香港时就把需要的地图先保存好。",
+        "免费 WiFi 到处都有（商场、港铁站、咖啡馆、机场），这能大大减少你实际需要购买的流量。"
       ]
     },
-    "_srcHash": "c47ab846736f29a0"
+    "_srcHash": "f31c2d965321ecb5"
   },
   "uzbekistan": {
     "ko": {
       "intro": "우즈베키스탄에는 Beeline, Ucell, Mobiuz, Uztelecom 등 4개의 국영 통신사가 있는데, 여행자용 eSIM은 이 네트워크들을 그대로 이용하면서도 현지 SIM 구매 시 필요한 복잡한 절차 없이 사용할 수 있습니다. 현지에서 실물 SIM을 구매하려면 카운터에서 여권 등록을 해야 하지만, 도착 전에 미리 설치해두는 eSIM은 이 과정을 완전히 건너뛸 수 있습니다. 우즈베키스탄에서는 이 점이 특히 중요한데, 택시 이용부터 가이드 연락, 심지어 레스토랑 메뉴 확인까지 일상 대부분이 텔레그램(Telegram)을 통해 이루어지기 때문입니다.",
-      "coverage": "실크로드 관광 축은 통신 상태가 양호합니다. 타슈켄트, 사마르칸트, 부하라 모두 안정적인 4G가 잡히며, 이 도시들을 잇는 아프로시욥(Afrosiyob) 고속열차 노선을 따라서도 신호가 유지됩니다. 문제가 되는 곳은 사막 구간입니다 — 부하라와 히바 사이의 장거리 도로는 키질쿰(Kyzylkum) 사막을 가로지르는데, 몇 시간 동안 신호가 거의 또는 전혀 잡히지 않습니다. 또한 서쪽 끝의 누쿠스/카라칼팍스탄 지역과 침간(Chimgan) 산악 지대는 마을을 벗어나면 통신 상태가 불규칙합니다.",
+      "coverage": "실크로드를 따라 주요 도시를 여행할 때는 통신 상태가 좋습니다. 타슈켄트, 사마르칸트, 부하라 모두 4G 신호가 안정적으로 잡히며, 세 도시를 잇는 아프로시욥(Afrosiyob) 고속열차 노선에서도 연결이 유지됩니다. 다만 사막 구간에서는 신호가 끊깁니다. 부하라와 히바를 잇는 긴 도로는 키질쿰(Kyzylkum) 사막을 가로지르는데, 몇 시간씩 신호가 거의 잡히지 않거나 아예 끊깁니다. 서쪽 끝의 누쿠스와 카라칼팍스탄 지역, 침간(Chimgan) 산악 지대에서도 마을을 벗어나면 통신이 불안정합니다.",
       "tips": [
         "부하라-히바 구간을 이동하기 전에 오프라인 지도를 미리 다운로드해두세요. 키질쿰 사막을 가로지르는 동안에는 eSIM이 어떤 네트워크를 쓰든 몇 시간 동안 신호가 전혀 없을 수 있습니다.",
-        "텔레그램은 우즈베키스탄 일상 생활의 운영체제와 같은 존재입니다 — 택시 예약, 투어 가이드 연락, 심지어 레스토랑 메뉴까지 모두 텔레그램에서 이루어지기 때문에, 데이터 연결이 되는 것이 다른 어느 나라보다도 중요합니다.",
+        "우즈베키스탄에서는 텔레그램으로 택시를 예약하고 투어 가이드와 연락하며, 레스토랑 메뉴까지 확인합니다. 일상에서 텔레그램을 워낙 많이 쓰는 만큼 다른 대부분의 나라보다 데이터를 안정적으로 쓸 수 있는 요금제가 더 중요합니다.",
         "타슈켄트와 사마르칸트를 돌아다닐 때는 얀덱스 고(Yandex Go) 같은 차량 호출 서비스가 실용적인 이동 방법이며, 실시간 데이터가 필요합니다. 사막 당일치기 여행 전에는 오프라인 상황에 대비한 대안을 미리 정해두세요.",
         "아프로시욥 고속열차에는 기내 WiFi가 없으므로, 탑승 전에 볼거리와 다음 도시의 지도를 미리 다운로드해두세요.",
         "관광 도시의 호텔이나 카페 WiFi는 흔하지만 속도가 느린 경우가 많으니, 주 연결 수단이 아니라 보조 수단으로 생각하는 것이 좋습니다."
       ]
     },
     "ja": {
-      "intro": "ウズベキスタンには4つの国内通信事業者(Beeline、Ucell、Mobiuz、Uztelecom)があり、旅行者向けのeSIMはこれらのネットワークを利用しながらも、現地でSIMを購入する際に必要な面倒な手続きを省くことができます。現地で物理SIMを買うにはカウンターでパスポート登録が必要になりますが、渡航前にインストールしておくeSIMならその手間は一切不要です。ウズベキスタンでは日常生活の多く——タクシーの利用、ガイドとの連絡、レストランのメニューまで——がTelegramを通じて成り立っているため、通信手段の確保はほかの国よりも重要な意味を持ちます。",
+      "intro": "ウズベキスタンにはBeeline、Ucell、Mobiuz、Uztelecomの4つの全国通信網があり、旅行用eSIMもこれらの回線を利用します。現地で物理SIMを購入する際は窓口でパスポート情報の登録が必要ですが、到着前に旅行用eSIMをインストールしておけば、この手続きは一切不要です。ウズベキスタンでは、タクシーの手配やガイドとの連絡、レストランのメニューの確認まで、日常のさまざまな場面でTelegramを使うため、到着前に通信手段を用意しておくことがほかの国以上に重要です。",
       "coverage": "シルクロード沿いのルートはカバレッジが充実しています。タシケント、サマルカンド、ブハラはいずれも安定した4Gが利用でき、これらの都市を結ぶアフロシヨブ高速鉄道の沿線でも電波は途切れません。一方、電波が届きにくいのは砂漠地帯です。ブハラとヒヴァを結ぶ長距離道路はキジルクム砂漠を横断し、数時間にわたってほとんど、あるいは全く電波が入らない区間があります。また、西部のヌクス/カラカルパクスタン地方や、チムガン山地でも、町の外に出るとカバレッジが不安定になります。",
       "tips": [
         "ブハラ〜ヒヴァ間の移動前には、オフラインマップをダウンロードしておきましょう。キジルクム砂漠の横断中は、どの通信会社のeSIMを使っていても数時間電波が入らないことがあります。",
@@ -797,28 +797,28 @@
       ]
     },
     "es": {
-      "intro": "Uzbekistán tiene cuatro operadoras nacionales —Beeline, Ucell, Mobiuz y Uztelecom— y las eSIM de viaje funcionan sobre estas redes sin el papeleo que implica una SIM local: comprar una SIM física aquí requiere registrar el pasaporte en el mostrador. Una eSIM instalada antes de aterrizar evita todo eso, y en Uzbekistán esto importa más de lo habitual porque gran parte de la vida diaria —taxis, guías, menús de restaurantes— pasa por Telegram.",
-      "coverage": "El corredor de la Ruta de la Seda tiene buena cobertura: Tashkent, Samarcanda y Bujará cuentan con 4G sólido, que se mantiene a lo largo de la línea de tren de alta velocidad Afrosiyob que las conecta. Los puntos débiles son los tramos desérticos —la larga carretera entre Bujará y Jiva cruza el desierto de Kyzylkum con señal escasa o nula durante horas— y el extremo occidental de Nukus/Karakalpakistán, así como las montañas de Chimgán, donde la cobertura es irregular fuera de las ciudades.",
+      "intro": "Uzbekistán tiene cuatro redes nacionales, Beeline, Ucell, Mobiuz y Uztelecom. Las eSIM de viaje usan estas redes sin los trámites que exige una SIM local. Para comprar una SIM física hay que registrar el pasaporte en el mostrador. Si instala una eSIM antes de aterrizar, se ahorrará ese trámite. Aquí importa más de lo habitual tener conexión al llegar, porque Telegram se usa a diario para pedir taxis, contactar con guías y consultar menús de restaurantes.",
+      "coverage": "El corredor de la Ruta de la Seda tiene buena cobertura. Tashkent, Samarcanda y Bujará cuentan con una señal 4G estable que se mantiene en la línea de alta velocidad Afrosiyob que las conecta. La cobertura falla en los tramos desérticos. La larga carretera entre Bujará y Jiva atraviesa el desierto de Kyzylkum y durante horas apenas hay señal o se pierde por completo. En el extremo oeste, en la zona de Nukus y Karakalpakistán, y en las montañas de Chimgán, la cobertura es irregular fuera de las localidades.",
       "tips": [
-        "Descarga mapas sin conexión antes del trayecto Bujará–Jiva: cruzar el desierto de Kyzylkum puede significar horas sin señal, sea cual sea la red que use tu eSIM.",
-        "Telegram es el sistema operativo de la vida cotidiana en Uzbekistán —reservas de taxis, guías turísticos e incluso menús de restaurantes funcionan a través de él—, así que tener datos activos vale más aquí que en la mayoría de los países.",
+        "Descargue mapas sin conexión antes de viajar de Bujará a Jiva. Al cruzar el desierto de Kyzylkum puede pasar horas sin señal, sea cual sea la red que utilice su eSIM.",
+        "En Uzbekistán se usa Telegram a diario para pedir taxis, contactar con guías turísticos e incluso consultar menús de restaurantes. Por eso, disponer de un plan de datos activo resulta más útil aquí que en la mayoría de los países.",
         "Los servicios de transporte con app (Yandex Go) son la forma más práctica de moverse por Tashkent y Samarcanda, y necesitan datos en tiempo real; acuerda alternativas sin conexión antes de las excursiones al desierto.",
         "Los trenes rápidos Afrosiyob no tienen WiFi a bordo: descarga entretenimiento y los mapas de tu próxima ciudad antes de subir.",
         "El WiFi de hoteles y cafeterías en las ciudades turísticas es común pero lento; trátalo como respaldo y no como tu conexión principal."
       ]
     },
     "zh": {
-      "intro": "乌兹别克斯坦有四大全国性网络运营商——Beeline、Ucell、Mobiuz 和 Uztelecom，旅行用的 eSIM 都能接入这些网络，而且无需实体 SIM 卡那一套繁琐手续：在当地购买实体 SIM 卡需要在柜台进行护照登记。提前在国内安装好 eSIM 则可以完全跳过这一步，这在乌兹别克斯坦尤其重要，因为当地日常生活中很多事情——打车、联系向导、查看餐厅菜单——都要靠 Telegram 完成。",
-      "coverage": "丝绸之路沿线的信号覆盖不错：塔什干、撒马尔罕和布哈拉都有稳定的 4G 信号，沿阿夫罗西约布（Afrosiyob）高速铁路线也一样保持良好覆盖。信号盲区主要出现在沙漠地带——布哈拉到希瓦之间的漫长公路穿越克孜勒库姆沙漠，途中可能有数小时几乎没有信号——以及西部偏远的努库斯／卡拉卡尔帕克斯坦地区和奇姆干山区，这些地方除了城镇以外信号时有时无。",
+      "intro": "乌兹别克斯坦有四家全国性网络运营商，分别是 Beeline、Ucell、Mobiuz 和 Uztelecom。旅行 eSIM 可以接入这些网络，省去办理当地 SIM 卡的手续。购买当地实体 SIM 卡需要在柜台用护照登记，落地前装好 eSIM 就能完全省去这一步。在乌兹别克斯坦，落地就能上网格外重要，因为当地人打车、联系向导、查看餐厅菜单等日常事务都要用 Telegram。",
+      "coverage": "丝绸之路沿线的网络覆盖很好。塔什干、撒马尔罕和布哈拉都有稳定的 4G 信号，连接三座城市的阿夫罗西约布（Afrosiyob）高铁沿线也是如此。信号盲区主要在沙漠地带。从布哈拉到希瓦的漫长公路穿过克孜勒库姆沙漠，途中会有好几个小时信号很弱或完全没有信号。在最西部的努库斯和卡拉卡尔帕克斯坦一带以及奇姆干山区，出了城镇，信号就时有时无。",
       "tips": [
-        "在前往布哈拉—希瓦这段路程之前，先下载好离线地图：穿越克孜勒库姆沙漠时，无论你的 eSIM 使用哪家网络，都可能会有数小时完全没有信号。",
-        "Telegram 几乎就是乌兹别克斯坦日常生活的“操作系统”——打车、联系向导，甚至查看餐厅菜单都离不开它，所以在这里，一份能正常使用的流量套餐比在大多数国家都更重要。",
+        "从布哈拉出发前往希瓦之前，先下载好离线地图。穿越克孜勒库姆沙漠时，无论 eSIM 接入哪家网络，都可能连续几个小时完全没有信号。",
+        "乌兹别克斯坦人的日常生活离不开 Telegram。打车、联系导游，甚至查看餐厅菜单都要用它。因此，在这里有个能正常使用的流量套餐，比在大多数国家都更重要。",
         "在塔什干和撒马尔罕，网约车（Yandex Go）是出行的实用方式，需要实时联网数据；前往沙漠一日游之前，最好提前约定好没有网络时的备用方案。",
         "阿夫罗西约布高速列车车厢内没有 WiFi，上车前记得先下载好娱乐内容和下一站城市的地图。",
         "旅游城市里的酒店和咖啡馆 WiFi 虽然常见，但速度较慢，最好把它当作备用连接，而不是主要网络。"
       ]
     },
-    "_srcHash": "b0cebd4a2c5c6b5c"
+    "_srcHash": "66d69e972700d924"
   },
   "cambodia": {
     "ko": {
@@ -842,7 +842,7 @@
       ]
     },
     "es": {
-      "intro": "Camboya funciona con tres operadoras —Smart Axiata, Cellcard y Metfone—, y las eSIM para viajeros funcionan sobre Smart o Cellcard, las dos con mejor cobertura en zonas turísticas. Las SIM locales son baratas, pero exigen registrar el pasaporte en un mostrador; en cambio, una eSIM instalada antes de aterrizar funciona en el instante en que pasas inmigración en el aeropuerto de Phnom Penh o Siem Reap, algo clave porque el transporte con apps (Grab y PassApp) es la forma de moverte desde cualquiera de las dos terminales.",
+      "intro": "Camboya tiene tres redes móviles, Smart Axiata, Cellcard y Metfone. Las eSIM de viaje usan Smart o Cellcard, las dos redes con mejor cobertura en las zonas turísticas. Las SIM locales son baratas, pero hay que registrar el pasaporte en un mostrador. Si instala una eSIM antes de aterrizar, podrá usarla en cuanto pase el control de inmigración en el aeropuerto de Phnom Penh o Siem Reap. Necesitará esa conexión para pedir un vehículo con Grab o PassApp y desplazarse desde cualquiera de las dos terminales.",
       "coverage": "Phnom Penh, Siem Reap y la zona de los templos de Angkor tienen buena cobertura 4G: tendrás señal en Angkor Wat para ver el amanecer. La costa de Kampot, Kep y Sihanoukville también está bien cubierta. La señal se debilita en el campo: las montañas de los Cardamomos, tramos del Mekong al norte de Kratie y las colinas de Mondulkiri pueden bajar a 3G o quedarse sin señal, y en las islas (Koh Rong, Koh Rong Samloem) la cobertura es irregular lejos de las playas principales.",
       "tips": [
         "Descarga mapas offline antes de ir a las islas: en Koh Rong y Koh Rong Samloem se pierde la señal lejos de las playas del muelle, sea cual sea tu operadora.",
@@ -852,16 +852,16 @@
       ]
     },
     "zh": {
-      "intro": "柬埔寨有三大运营商——Smart Axiata、Cellcard 和 Metfone,面向游客的 eSIM 主要接入 Smart 或 Cellcard,这两家在旅游区的信号覆盖最强。当地实体 SIM 卡便宜,但需要在柜台用护照登记办理;而提前在国内装好的 eSIM,一落地就能在金边或暹粒机场入境后立即使用——这一点很关键,因为无论从哪个航站楼出来,叫车(Grab 和 PassApp)都是出行的主要方式,而叫车全靠数据网络。",
-      "coverage": "金边、暹粒以及吴哥窟寺庙群一带的 4G 信号都很稳定——在吴哥窟看日出时也能保持信号。沿海的贡布、白马市(Kep)和西哈努克市信号覆盖也不错。但到了乡村地区信号就会变弱:豆蔻山脉、桔井以北的湄公河沿岸,以及蒙多基里的山地,信号可能降到 3G 甚至完全没有;离岛(戈公岛、戈公桑绿岛)在主要海滩以外的地方信号也时断时续。",
+      "intro": "柬埔寨有三家移动网络运营商，分别是 Smart Axiata、Cellcard 和 Metfone。旅行 eSIM 接入的是 Smart 或 Cellcard 的网络，这两家在旅游区的覆盖最好。当地 SIM 卡价格便宜，但要在柜台用护照登记。落地前装好 eSIM，在金边或暹粒机场办完入境手续就能用。能马上联网很重要，因为从这两个航站楼出发，无论去哪儿都要用 Grab 或 PassApp 叫车。",
+      "coverage": "金边、暹粒和吴哥寺庙群一带的 4G 信号都很稳定，在吴哥窟看日出时也有信号。沿海的贡布、白马市（Kep）和西哈努克市网络覆盖也不错。到了乡村，信号就会变弱。豆蔻山脉、桔井以北的部分湄公河沿岸地带和蒙多基里的山区可能只有 3G，甚至完全没有信号。在高龙岛（Koh Rong）和高龙撒冷岛（Koh Rong Samloem），离开主要海滩后，信号就时断时续。",
       "tips": [
-        "前往离岛前请提前下载离线地图:无论用哪家运营商,戈公岛和戈公桑绿岛在码头海滩以外的区域都会失去信号。",
-        "PassApp 和 Grab 从你一落地就需要用到数据网络——请在离开机场到达大厅之前,先把 eSIM 设为默认数据线路。",
-        "在吴哥考古公园内,主要寺庙附近信号良好,但在偏远路线(如女王宫、崩密列)信号会变弱——建议提前截图保存门票二维码。",
-        "外省地区经常停电,这时手机用热点给笔记本电脑连网,往往是客栈唯一能用的网络。"
+        "前往离岛前请提前下载离线地图：无论用哪家运营商，戈公岛和戈公桑绿岛在码头海滩以外的区域都会失去信号。",
+        "一落地，用 PassApp 和 Grab 叫车就需要移动数据。离开机场到达大厅前，先把 eSIM 设为默认移动数据卡。",
+        "吴哥考古公园内的主要寺庙附近信号良好，但走女王宫、崩密列等偏远路线时，信号会变弱。记得提前把门票二维码截图保存。",
+        "外省地区经常停电，这时手机用热点给笔记本电脑连网，往往是客栈唯一能用的网络。"
       ]
     },
-    "_srcHash": "35c8f0ab84e46d3d"
+    "_srcHash": "12e9a6aceab96ea2"
   },
   "australia": {
     "ko": {
@@ -918,13 +918,13 @@
       ]
     },
     "ja": {
-      "intro": "英国には4つの通信網、EE、Vodafone、O2、Threeがある。カバーエリアの広さでは通常EEが最も広いとされているが、4社ともに主要都市や町はしっかりカバーしている。VodafoneとThreeは2025年に合併して1つの会社となり、両者のネットワーク統合を進めているため、この2社は同じ基地局を共有することがある。旅行用のeSIMを購入する前に、どのネットワークを利用しているか確認しておこう。",
-      "coverage": "都市や町、主要な鉄道路線沿いは電波状況が良好だ。一方でスコットランドのハイランド地方や島々、ウェールズの一部、そしてレイクディストリクトやピークディストリクトといった国立公園では電波が弱くなり、谷間では電波が全く入らないこともある。ロンドンの地下鉄では一部の路線や駅で電波が入るようになったが、多くのトンネル区間ではまだ電波が届かない。",
+      "intro": "英国にはEE、Vodafone、O2、Threeの4つの通信網があります。一般にサービスエリアが最も広いとされるのはEEですが、都市部や主要な町ではどの回線もよくつながります。VodafoneとThreeは2025年に合併して1社となり、現在は通信網の統合を進めているため、両回線で同じ鉄塔を使う場合があります。旅行用eSIMを購入する前に、どの回線を利用するか確認してください。",
+      "coverage": "都市部や町なか、主要な鉄道路線の沿線では電波がよく入ります。スコットランドのハイランド地方や島々、ウェールズの一部、レイクディストリクトやピークディストリクトなどの国立公園では電波が弱くなり、谷間ではまったくつながらないこともあります。ロンドンの地下鉄では一部の路線や駅で電波が入るようになりましたが、今も多くのトンネル区間で圏外になります。",
       "tips": [
-        "英国はEUを離脱しているため、「ヨーロッパ」向けとして販売されているeSIMプランに英国が含まれていない場合がある。購入前に対象国リストに「United Kingdom(英国)」が入っているか確認しよう。",
-        "各通信会社は旧来の3Gサービスを停波済み、または停波を進めているため、通話を安定して発着信するには端末が4G通話(VoLTE)に対応している必要がある。最近の機種であればほとんど対応している。",
-        "ロンドンのバスや地下鉄、首都圏の大半の鉄道では、非接触型のクレジットカードやスマートフォンのウォレットを改札でタッチして利用できるため、移動そのものはデータ通信に依存しない。",
-        "ハイランド地方をドライブする前や国立公園でハイキングをする前には、事前にオフラインマップをダウンロードしておこう。山間部ではスマートフォンのナビに頼りすぎないこと。"
+        "英国はEUを離脱しているため、「ヨーロッパ」向けとして販売されているeSIMでも、英国が対象外の場合があります。購入前に対象国の一覧に「United Kingdom（英国）」があるか確認してください。",
+        "各通信会社は3Gサービスをすでに終了しているか、段階的に終了しています。安定して電話をかけたり受けたりするには、4G通話（VoLTE）に対応した端末が必要です。最近の機種のほとんどが対応しています。",
+        "ロンドンのバスや地下鉄、市内のほとんどの鉄道では、乗車時や改札でタッチ決済対応の銀行カードやスマートフォンのウォレットを使えます。移動にモバイルデータ通信は必要ありません。",
+        "ハイランド地方をドライブしたり、国立公園をハイキングしたりする前に、オフラインマップをダウンロードしてください。山間部では道案内をスマートフォンだけに頼らないようにしてください。"
       ]
     },
     "es": {
@@ -938,27 +938,27 @@
       ]
     },
     "zh": {
-      "intro": "英国有四大运营商:EE、Vodafone、O2 和 Three。EE 通常被认为覆盖范围最广,不过这四家运营商在城市和主要城镇的信号都相当不错。Vodafone 和 Three 已于2025年合并为一家公司,并正在整合双方的网络,因此这两家运营商今后可能会共用基站。购买旅行用 eSIM 前,请先确认它使用的是哪家运营商的网络。",
-      "coverage": "城市、城镇以及主要铁路沿线的信号覆盖都很好。但在苏格兰高地及各岛屿、威尔士部分地区,以及湖区(Lake District)、峰区(Peak District)等国家公园,信号会明显减弱,一些山谷地带甚至完全没有信号。伦敦地铁方面,部分线路和车站如今已经有信号,但仍有不少隧道区段没有信号覆盖。",
+      "intro": "英国有四大运营商：EE、Vodafone、O2 和 Three。EE 通常被认为覆盖范围最广，不过这四家运营商在城市和主要城镇的信号都相当不错。Vodafone 和 Three 已于2025年合并为一家公司，并正在整合双方的网络，因此这两家运营商今后可能会共用基站。购买旅行用 eSIM 前，请先确认它使用的是哪家运营商的网络。",
+      "coverage": "城市、城镇以及主要铁路沿线的信号覆盖都很好。但在苏格兰高地及各岛屿、威尔士部分地区，以及湖区（Lake District）、峰区（Peak District）等国家公园，信号会明显减弱，一些山谷地带甚至完全没有信号。伦敦地铁方面，部分线路和车站如今已经有信号，但仍有不少隧道区段没有信号覆盖。",
       "tips": [
-        "英国已经脱离欧盟,因此标注为“欧洲”套餐的 eSIM 并不一定包含英国。购买前请务必确认国家列表中列有“United Kingdom(英国)”。",
-        "各运营商已经或正在关闭旧有的3G服务,因此你的手机需要支持4G通话(VoLTE)才能稳定地拨打和接听电话。大多数新款手机都支持这一功能。",
-        "伦敦的公交车、地铁以及市内大部分铁路都可以在闸机处直接刷非接触式银行卡或手机钱包进出站,因此出行并不依赖于数据网络。",
-        "在前往高地自驾或去国家公园徒步之前,请提前下载离线地图,山区里不要完全依赖手机进行导航。"
+        "英国已经脱离欧盟，因此标注为“欧洲”套餐的 eSIM 并不一定包含英国。购买前请务必确认国家列表中列有“United Kingdom（英国）”。",
+        "各运营商已经或正在关闭旧有的3G服务，因此你的手机需要支持4G通话（VoLTE）才能稳定地拨打和接听电话。大多数新款手机都支持这一功能。",
+        "伦敦的公交车、地铁以及市内大部分铁路都可以在闸机处直接刷非接触式银行卡或手机钱包进出站，因此出行并不依赖于数据网络。",
+        "在前往高地自驾或去国家公园徒步之前，请提前下载离线地图，山区里不要完全依赖手机进行导航。"
       ]
     },
     "_srcHash": "47b06cb588d3fe91"
   },
   "germany": {
     "ko": {
-      "intro": "독일에는 텔레콤(Telekom), 보다폰(Vodafone), O2 이렇게 전국망을 갖춘 통신사 세 곳이 있다. 일반적으로 텔레콤이 특히 도시 외곽 지역에서 가장 넓은 커버리지를 자랑하며, 세 통신사 모두 도시와 주요 소도시는 무리 없이 커버한다. 제4의 통신사인 1&1은 아직 자체 네트워크를 구축하는 중이라 지역에 따라 파트너 네트워크를 빌려 쓰고 있다. 여행용 eSIM을 구매하기 전에 어떤 네트워크를 사용하는지 꼭 확인하자.",
-      "coverage": "도시와 소도시는 전반적으로 전파가 잘 터진다. 다만 독일은 시골 지역의 전파 음영지대로도 유명한데, 농촌 지역이나 검은 숲(슈바르츠발트), 바이에른 알프스 같은 삼림·구릉 지대, 그리고 도시 간 철로와 고속도로 구간 일부에서는 신호가 약해질 수 있다. 그래서 장거리 기차 여행 중에 통화나 영상 재생이 끊기는 경우도 있다.",
+      "intro": "독일에서 전국망을 갖춘 통신사는 텔레콤(Telekom), 보다폰(Vodafone), O2 세 곳입니다. 일반적으로 텔레콤의 서비스 지역이 가장 넓다는 평가를 받으며, 특히 도시를 벗어나면 차이가 두드러집니다. 도시와 주요 소도시에서는 세 통신사 모두 신호가 잘 잡힙니다. 제4의 통신사인 1&1은 아직 자체 통신망을 구축하는 중이며, 자체 망이 없는 지역에서는 제휴 통신사의 망을 이용합니다. 여행용 eSIM을 구매하기 전에 어느 통신망을 사용하는지 확인하세요.",
+      "coverage": "도시와 소도시에서는 신호가 잘 잡힙니다. 다만 독일은 농촌 지역에 통신이 끊기는 곳이 많은 것으로 알려져 있습니다. 시골이나 검은 숲(슈바르츠발트), 바이에른 알프스 같은 삼림·구릉 지대, 도시를 잇는 철도와 고속도로의 일부 구간에서는 신호가 끊길 수 있습니다. 장거리 열차를 타고 가다가 통화나 동영상 재생이 중간에 끊기기도 합니다.",
       "tips": [
-        "독일은 EU 회원국이므로 '유럽' 플랜으로 판매되는 eSIM이라면 보통 독일도 포함되며, 다른 EU 국가에서 구매한 SIM도 EU 로밍 규정에 따라 독일에서 사용할 수 있다. 그래도 구매 전에 적용 국가 목록은 꼭 확인하자.",
-        "독일 매장에서 구매하는 선불 유심은 법적으로 신분증 확인 절차를 거쳐야만 개통되는데, 여행자 입장에서는 이 과정에 시간이 꽤 걸릴 수 있다. 출국 전에 미리 설정해두는 여행용 eSIM을 이용하면 이 절차를 건너뛸 수 있다.",
-        "독일 통신사들은 2021년에 3G 서비스를 종료했기 때문에, 안정적으로 전화를 걸고 받으려면 휴대폰이 4G 통화(VoLTE) 기능을 지원해야 한다. 최근 출시된 스마트폰 대부분은 이 기능을 지원한다.",
-        "ICE 장거리 열차는 일반석과 1등석 모두 무료 와이파이를 제공하지만, 휴대폰 신호가 끊기는 구간에서는 와이파이도 함께 끊긴다. 탑승 전에 지도, 승차권, 보고 싶은 콘텐츠는 미리 다운로드해두자.",
-        "작은 레스토랑, 베이커리, 시장 가판대 등에서는 여전히 현금을 선호하는 곳이 많으니, 어디서나 휴대폰 결제가 가능할 것이라고 기대하지 않는 것이 좋다."
+        "독일은 EU 회원국이므로 '유럽' 요금제로 판매되는 eSIM에는 보통 독일도 포함됩니다. 다른 EU 국가에서 구매한 SIM도 EU 로밍 규정에 따라 독일에서 사용할 수 있습니다. 그래도 구매 전에 지원 국가 목록을 확인하세요.",
+        "독일 매장에서 구매한 선불 유심은 법에 따라 신분증 확인을 거쳐야 사용할 수 있습니다. 여행자는 이 절차에 시간이 걸릴 수 있습니다. 출국 전에 여행용 eSIM을 설정해 두면 이 절차를 거치지 않아도 됩니다.",
+        "독일 통신사들은 2021년에 3G 서비스를 종료했습니다. 안정적으로 전화를 걸고 받으려면 휴대폰이 4G 통화(VoLTE)를 지원해야 합니다. 최근 출시된 휴대폰은 대부분 이 기능을 지원합니다.",
+        "ICE 장거리 열차에서는 일반석과 1등석 모두 무료 와이파이를 이용할 수 있지만, 휴대폰 신호가 끊기는 구간에서는 와이파이도 끊깁니다. 탑승 전에 지도와 승차권, 이동 중에 볼 콘텐츠를 미리 다운로드하세요.",
+        "작은 음식점이나 빵집, 시장 가판대 중에는 여전히 현금을 선호하는 곳이 많습니다. 어디서나 휴대폰으로 결제할 수 있다고 생각하면 곤란합니다."
       ]
     },
     "ja": {
@@ -984,33 +984,33 @@
       ]
     },
     "zh": {
-      "intro": "德国有三家全国性运营商:Telekom、Vodafone 和 O2。Telekom 通常被认为覆盖范围最广,尤其是在城市以外的地区;三家运营商在城市和主要城镇的覆盖都很好。第四家运营商 1&1 仍在建设自己的网络,在部分地区依赖合作运营商的网络。购买旅行用 eSIM 之前,先确认它使用的是哪家网络。",
-      "coverage": "城市和城镇的信号覆盖良好。德国以农村地区的信号盲区著称:在乡村、黑森林和巴伐利亚阿尔卑斯山等森林和丘陵地带,以及城市之间的部分铁路沿线和高速公路路段,信号可能会减弱,所以在长途火车上通话或看视频有时会中断。",
+      "intro": "德国有三家全国性运营商：Telekom、Vodafone 和 O2。Telekom 通常被认为覆盖范围最广，尤其是在城市以外的地区；三家运营商在城市和主要城镇的覆盖都很好。第四家运营商 1&1 仍在建设自己的网络，在部分地区依赖合作运营商的网络。购买旅行用 eSIM 之前，先确认它使用的是哪家网络。",
+      "coverage": "城市和城镇的信号覆盖良好。德国以农村地区的信号盲区著称：在乡村、黑森林和巴伐利亚阿尔卑斯山等森林和丘陵地带，以及城市之间的部分铁路沿线和高速公路路段，信号可能会减弱，所以在长途火车上通话或看视频有时会中断。",
       "tips": [
-        "德国属于欧盟成员国,因此标注为“欧洲”套餐的 eSIM 通常已包含德国;持有其他欧盟国家 SIM 卡的用户也可按欧盟漫游规则在德国使用。不过购买前还是要核对一下覆盖国家清单。",
-        "根据法律规定,在实体店购买的德国预付费 SIM 卡必须经过身份核验后才能使用,这对游客来说可能比较耗时。出发前先设置好旅行用 eSIM 可以省去这一步。",
-        "各运营商已于 2021 年关闭 3G 网络,因此手机需要支持 4G 通话(VoLTE)才能稳定地拨打和接听电话。大多数新款手机都支持这一功能。",
-        "ICE 城际高铁的两个舱等都提供免费 WiFi,但在手机信号消失的路段,WiFi 也会随之中断。建议上车前先下载好地图、车票以及想看的内容。",
-        "许多小餐馆、面包店和市场摊位仍然更偏好现金支付,不要指望到处都能用手机付款。"
+        "德国属于欧盟成员国，因此标注为“欧洲”套餐的 eSIM 通常已包含德国；持有其他欧盟国家 SIM 卡的用户也可按欧盟漫游规则在德国使用。不过购买前还是要核对一下覆盖国家清单。",
+        "根据法律规定，在实体店购买的德国预付费 SIM 卡必须经过身份核验后才能使用，这对游客来说可能比较耗时。出发前先设置好旅行用 eSIM 可以省去这一步。",
+        "各运营商已于 2021 年关闭 3G 网络，因此手机需要支持 4G 通话（VoLTE）才能稳定地拨打和接听电话。大多数新款手机都支持这一功能。",
+        "ICE 城际高铁的两个舱等都提供免费 WiFi，但在手机信号消失的路段，WiFi 也会随之中断。建议上车前先下载好地图、车票以及想看的内容。",
+        "许多小餐馆、面包店和市场摊位仍然更偏好现金支付，不要指望到处都能用手机付款。"
       ]
     },
     "_srcHash": "6cd0cfa42e3cf9b8"
   },
   "mexico": {
     "ko": {
-      "intro": "멕시코에는 Telcel, AT&T, Movistar 세 개의 주요 이동통신사가 있다. Telcel이 가장 규모가 크고, 특히 대도시 밖에서는 통상 커버리지가 가장 넓다는 평가를 받는다. AT&T가 주된 대안이며, Movistar는 AT&T의 망을 빌려 서비스를 운영한다. 여행용 eSIM을 구매하기 전에 어느 통신망을 사용하는지 확인해두자.",
-      "coverage": "도시 지역과 칸쿤, 리비에라 마야, 로스카보스, 푸에르토바야르타 같은 휴양지, 그리고 주요 고속도로는 전파가 잘 터진다. 반면 산악 지대, 오악사카와 치아파스의 시골 지역, 유카탄의 정글 도로(세노테나 마야 유적지로 가는 길 포함)에서는 신호가 약해지므로, 마을과 마을 사이에서는 접속이 될 것이라 기대하지 않는 편이 좋다.",
+      "intro": "멕시코의 주요 이동통신 브랜드는 Telcel, AT&T, Movistar 세 곳입니다. 규모가 가장 큰 Telcel은 특히 대도시 밖에서 서비스 지역이 가장 넓다는 평가를 받습니다. Telcel 외에 주로 이용하는 통신사는 AT&T이며, Movistar는 AT&T 망을 빌려 서비스를 제공합니다. 여행용 eSIM을 구매하기 전에 어느 통신망을 사용하는지 확인하세요.",
+      "coverage": "도시와 칸쿤, 리비에라 마야, 로스카보스, 푸에르토바야르타 같은 휴양지, 주요 고속도로에서는 신호가 잘 잡힙니다. 산악 지대와 오악사카·치아파스의 농촌 지역, 유카탄의 정글 도로에서는 신호가 약해집니다. 여러 세노테와 마야 유적지로 향하는 길도 마찬가지입니다. 마을과 마을 사이에서는 통신이 끊길 수 있다고 생각하고 이동하세요.",
       "tips": [
-        "2026년 1월부터 멕시코 통신사 유심(SIM)은 신원이 확인된 사람 명의로 등록해야만 정상적으로 작동한다. 여행자는 여권으로 등록하면 되지만 절차가 계속 바뀌고 있으니, 현지에서 SIM을 구매할 계획이라면 시간을 넉넉히 잡아두자. 해외 사업자의 여행용 eSIM은 멕시코 통신망에 로밍으로 접속하는 방식이라 출국 전에 미리 설정해둘 수 있다.",
-        "미국과 캐나다의 많은 휴대폰 요금제에는 멕시코 로밍이 포함되어 있다. 두 나라 중 한 곳에서 출발한다면 먼저 자신의 요금제부터 확인해보자. 별도로 준비할 것이 없을 수도 있다.",
-        "멕시코는 종종 미국·캐나다와 묶여 '북미' eSIM 상품으로 판매되는데, 국경을 넘나드는 여행이라면 이런 상품이 편리하다. 구매 전에 포함된 국가 목록을 꼭 확인하자.",
+        "2026년 1월부터 멕시코 통신사의 회선을 정상적으로 사용하려면 신원이 확인된 사람의 명의로 등록해야 합니다. 여행자는 여권으로 등록하며, 등록 절차가 계속 바뀌고 있으므로 현지에서 SIM을 구매할 계획이라면 시간을 넉넉히 잡으세요. 해외 사업자의 여행용 eSIM은 멕시코 통신망에 로밍으로 접속하며 출국 전에 미리 설정할 수 있습니다.",
+        "미국과 캐나다의 휴대폰 요금제 중에는 멕시코 로밍이 포함된 상품이 많습니다. 두 나라 중 한 곳에서 출발한다면 현재 이용 중인 요금제부터 확인해 보세요. 별도로 준비할 필요가 없을 수도 있습니다.",
+        "미국과 캐나다, 멕시코를 함께 이용할 수 있는 '북미' eSIM이 많이 판매됩니다. 국경을 넘나드는 여행이라면 이런 요금제가 편리합니다. 구매 전에 지원 국가 목록을 확인하세요.",
         "유적지, 세노테, 산간 마을로 떠나는 로드트립 전에는 오프라인 지도를 미리 내려받고, 버스표와 호텔 주소도 휴대폰에 저장해두자.",
-        "칸쿤을 비롯한 킨타나로오주 전역은 연중 멕시코시티보다 1시간 빠른 시간대를 사용한다. 두 지역을 오가며 여행할 때는 투어나 버스 예약의 현지 시간을 꼭 확인하자."
+        "칸쿤을 비롯한 킨타나로오주 전역은 연중 멕시코시티보다 1시간 빠릅니다. 두 지역을 오갈 때는 투어와 버스 예약 내역에 표시된 현지 시간을 꼭 확인하세요."
       ]
     },
     "ja": {
       "intro": "メキシコには主要な携帯キャリアが3社あります。Telcel、AT&T、Movistarです。Telcelは最大手で、特に大都市圏以外ではカバー範囲が最も広いとされています。AT&Tが主な対抗馬で、MovistarはAT&Tのネットワークを借りてサービスを提供しています。旅行用eSIMを購入する前に、それがどのネットワークを使用しているか確認しておきましょう。",
-      "coverage": "都市部や、カンクン、リビエラ・マヤ、ロスカボス、プエルトバジャルタといったリゾートエリア、そして主要幹線道路では電波状況は良好です。一方、山岳地帯、オアハカやチアパスの地方部、そしてユカタン半島のジャングルの道――多くのセノーテやマヤ遺跡へ向かう道も含め――では電波が弱くなるため、町と町の間では接続できるとは考えない方がよいでしょう。",
+      "coverage": "都市部やカンクン、リビエラ・マヤ、ロスカボス、プエルトバジャルタなどのリゾート地、主要幹線道路では電波がよく入ります。一方、山間部やオアハカとチアパスの農村部、ユカタン半島のジャングルを通る道では電波が弱くなります。多くのセノーテやマヤ遺跡へ向かう道も同様です。町から町へ移動する間は、通信ができない場合もあると考えてください。",
       "tips": [
         "2026年1月以降、メキシコのキャリアの回線は、身元を確認できる本人として登録されていないと正常に機能しなくなりました。旅行者はパスポートで登録する必要がありますが、その手続きは変更が続いているため、現地SIMを購入する場合は時間に余裕を持っておきましょう。海外プロバイダーの旅行用eSIMであれば、メキシコの各ネットワークにローミング接続する形で、渡航前に設定を済ませておけます。",
         "アメリカやカナダの携帯プランの多くには、メキシコでのローミングが含まれています。どちらかの国から来る場合は、まず自分のプランを確認してください。追加で何かを用意する必要がないかもしれません。",
@@ -1031,8 +1031,8 @@
       ]
     },
     "zh": {
-      "intro": "墨西哥主要有三大移动运营商:Telcel、AT&T 和 Movistar。Telcel 规模最大，通常也被认为覆盖范围最广，尤其是在大城市以外的地区;AT&T 是主要的替代选择，而 Movistar 则是借用 AT&T 的网络运营业务。在购买旅行用 eSIM 之前，请先确认它使用的是哪一个网络。",
-      "coverage": "城市、坎昆（Cancun）、玛雅海岸（Riviera Maya）、洛斯卡沃斯（Los Cabos）和巴亚尔塔港（Puerto Vallarta）等度假区，以及主要高速公路沿线，信号覆盖良好。而在山区、瓦哈卡（Oaxaca）和恰帕斯（Chiapas）的乡村地带，以及尤卡坦（Yucatan）的丛林道路上——包括前往许多天然井（cenotes）和玛雅遗址的路途——信号会明显减弱，因此不要指望在城镇之间也能保持网络连接。",
+      "intro": "墨西哥主要有三大移动运营商：Telcel、AT&T 和 Movistar。Telcel 规模最大，通常也被认为覆盖范围最广，尤其是在大城市以外的地区；AT&T 是主要的替代选择，而 Movistar 则是借用 AT&T 的网络运营业务。在购买旅行用 eSIM 之前，请先确认它使用的是哪一个网络。",
+      "coverage": "城市和主要高速公路沿线的网络覆盖良好，坎昆（Cancun）、玛雅海岸（Riviera Maya）、洛斯卡沃斯（Los Cabos）和巴亚尔塔港（Puerto Vallarta）等度假区也是如此。山区、瓦哈卡（Oaxaca）和恰帕斯（Chiapas）的乡村以及尤卡坦（Yucatan）的丛林道路上信号较弱。开车前往许多天然井（cenotes）和玛雅遗址时也会遇到这种情况，所以别指望在城镇之间能一直联网。",
       "tips": [
         "自2026年1月起，墨西哥运营商的号码必须实名登记后才能正常使用。游客可凭护照办理登记，但具体流程一直在变化，如果你打算购买当地实体SIM卡，请预留足够的时间办理。而来自境外服务商的旅行 eSIM 可以直接在墨西哥各网络上漫游使用，并且在出发前就能完成设置。",
         "许多美国和加拿大的手机套餐都包含墨西哥境内的漫游服务。如果你是从这两个国家出发，建议先确认自己原有套餐的详情，很可能无需额外购买。",
@@ -1072,12 +1072,12 @@
       ]
     },
     "zh": {
-      "intro": "澳门拥有三家移动网络运营商:澳门电讯(CTM)、澳门三(和记)以及中国电信(澳门)。澳门是一个独立的电信市场,与香港和中国内地均不相同,因此在购买之前要确认区域套餐是否明确包含澳门:许多香港和内地的套餐一过边境就失效了。",
-      "coverage": "澳门整体面积不大:澳门半岛、氹仔、路氹和路环之间搭巴士或打车很快就能往返,三家网络都覆盖这些区域。政府提供的免费公共WiFi以“FreeWiFi.MO”为名运营,因此一般的流量套餐就足以应付典型的旅程。",
+      "intro": "澳门拥有三家移动网络运营商：澳门电讯（CTM）、澳门三（和记）以及中国电信（澳门）。澳门是一个独立的电信市场，与香港和中国内地均不相同，因此在购买之前要确认区域套餐是否明确包含澳门：许多香港和内地的套餐一过边境就失效了。",
+      "coverage": "澳门整体面积不大：澳门半岛、氹仔、路氹和路环之间搭巴士或打车很快就能往返，三家网络都覆盖这些区域。政府提供的免费公共WiFi以“FreeWiFi.MO”为名运营，因此一般的流量套餐就足以应付典型的旅程。",
       "tips": [
-        "如果你是搭渡轮或跨海大桥巴士从香港抵达,请务必确认你的eSIM单独覆盖澳门:仅限香港的套餐会让你一落地就断网。",
-        "如果行程会继续深入中国内地(珠海就在隔壁),需要选择同时覆盖内地的套餐,而且Google相关服务在内地无法使用,记得在澳门时就先保存好需要的地图。",
-        "在景点和公共建筑内寻找“FreeWiFi.MO”网络连接,可以节省流量。"
+        "如果你是搭渡轮或跨海大桥巴士从香港抵达，请务必确认你的eSIM单独覆盖澳门：仅限香港的套餐会让你一落地就断网。",
+        "如果行程会继续深入中国内地（珠海就在隔壁），需要选择同时覆盖内地的套餐，而且Google相关服务在内地无法使用，记得在澳门时就先保存好需要的地图。",
+        "在景点和公共建筑内寻找“FreeWiFi.MO”网络连接，可以节省流量。"
       ]
     },
     "_srcHash": "ca300c8cc221e24c"
@@ -1111,12 +1111,12 @@
       ]
     },
     "zh": {
-      "intro": "蒙古共有四家移动网络运营商:Mobicom、Unitel、Skytel 和 G-Mobile。Mobicom 和 Unitel 都直接在各自官网上出售旅游数据套餐的eSIM(Mobicom称其为“Tourist”,Unitel则称为“Tour SIM”),因此你可以在落地前就提前开通网络。国际卖家提供的旅行eSIM也是接入这几家本地网络,购买前请确认它具体使用的是哪一家。",
-      "coverage": "信号在乌兰巴托及各城镇最强。Mobicom表示其4G网络已覆盖全部21个省及全部330个苏木(区)中心;而在这些聚居点之外,信号会变弱,具体情况因网络而异,因此在横穿草原或戈壁的长途自驾中,要做好一段路程没有信号的准备。",
+      "intro": "蒙古共有四家移动网络运营商：Mobicom、Unitel、Skytel 和 G-Mobile。Mobicom 和 Unitel 都直接在各自官网上出售旅游数据套餐的eSIM（Mobicom称其为“Tourist”，Unitel则称为“Tour SIM”），因此你可以在落地前就提前开通网络。国际卖家提供的旅行eSIM也是接入这几家本地网络，购买前请确认它具体使用的是哪一家。",
+      "coverage": "信号在乌兰巴托及各城镇最强。Mobicom表示其4G网络已覆盖全部21个省及全部330个苏木（区）中心；而在这些聚居点之外，信号会变弱，具体情况因网络而异，因此在横穿草原或戈壁的长途自驾中，要做好一段路程没有信号的准备。",
       "tips": [
-        "Mobicom的Tourist套餐仅支持数据流量:除了Mobicom自家提供英语服务的客服热线2222外,无法拨打或接听电话。如果你需要一个号码联系司机或客栈,请选择包含通话功能的套餐。",
-        "从乌兰巴托出发前往戈壁、哈尔和林(Kharkhorin)或库苏古尔湖(Lake Khuvsgul)之前,请提前下载离线地图并保存好营地和司机的联系方式,以防途中部分路段没有信号。",
-        "位于最西端的乌列盖(Olgii)和科布多(Khovd)比乌兰巴托晚一小时,因此在两地之间往返乘坐航班或安排接送时,请注意核对当地时间。"
+        "Mobicom的Tourist套餐仅支持数据流量：除了Mobicom自家提供英语服务的客服热线2222外，无法拨打或接听电话。如果你需要一个号码联系司机或客栈，请选择包含通话功能的套餐。",
+        "从乌兰巴托出发前往戈壁、哈尔和林（Kharkhorin）或库苏古尔湖（Lake Khuvsgul）之前，请提前下载离线地图并保存好营地和司机的联系方式，以防途中部分路段没有信号。",
+        "位于最西端的乌列盖（Olgii）和科布多（Khovd）比乌兰巴托晚一小时，因此在两地之间往返乘坐航班或安排接送时，请注意核对当地时间。"
       ]
     },
     "_srcHash": "42de8ffca89a71c5"
@@ -1150,12 +1150,12 @@
       ]
     },
     "zh": {
-      "intro": "格鲁吉亚共有三家移动网络运营商:Magti、Silknet 和 Cellfie。Silknet 和 Cellfie 都在各自官网上出售 eSIM,其中 Silknet 还推出了为期 3 到 30 天不等的旅游套餐,可以通过 My Silknet 应用程序或拨打代码 *017# 来激活使用。国际卖家提供的旅行 eSIM 也是接入这几家本地网络的,购买前请先确认具体接入的是哪一家。",
-      "coverage": "信号在第比利斯、巴统、库塔伊西以及主要公路沿线的城镇最为稳定,其中 Magti 宣传其拥有 5G 网络以及全国最广的覆盖范围。而在山区,比如斯瓦涅季的梅斯蒂亚附近,以及通往斯特潘茨明达和古达乌里的公路上,信号好坏要看具体山谷和运营商,长途驾车时要做好一段路程没有信号的心理准备。",
+      "intro": "格鲁吉亚共有三家移动网络运营商：Magti、Silknet 和 Cellfie。Silknet 和 Cellfie 都在各自官网上出售 eSIM，其中 Silknet 还推出了为期 3 到 30 天不等的旅游套餐，可以通过 My Silknet 应用程序或拨打代码 *017# 来激活使用。国际卖家提供的旅行 eSIM 也是接入这几家本地网络的，购买前请先确认具体接入的是哪一家。",
+      "coverage": "信号在第比利斯、巴统、库塔伊西以及主要公路沿线的城镇最为稳定，其中 Magti 宣传其拥有 5G 网络以及全国最广的覆盖范围。而在山区，比如斯瓦涅季的梅斯蒂亚附近，以及通往斯特潘茨明达和古达乌里的公路上，信号好坏要看具体山谷和运营商，长途驾车时要做好一段路程没有信号的心理准备。",
       "tips": [
-        "在前往斯瓦涅季或沿格鲁吉亚军用公路前往卡兹别吉之前,先下载离线地图,并保存好民宿和司机的联系方式,以防途中部分路段没有信号。",
-        "Silknet 的旅游套餐有多种时长可选,建议选择能覆盖你整个行程的套餐,以免在山区行程的最后一天套餐就到期失效。",
-        "如果行程会继续延伸到亚美尼亚、土耳其或阿塞拜疆,就需要一个也能覆盖该国的套餐,过境前请先查看覆盖范围列表。"
+        "在前往斯瓦涅季或沿格鲁吉亚军用公路前往卡兹别吉之前，先下载离线地图，并保存好民宿和司机的联系方式，以防途中部分路段没有信号。",
+        "Silknet 的旅游套餐有多种时长可选，建议选择能覆盖你整个行程的套餐，以免在山区行程的最后一天套餐就到期失效。",
+        "如果行程会继续延伸到亚美尼亚、土耳其或阿塞拜疆，就需要一个也能覆盖该国的套餐，过境前请先查看覆盖范围列表。"
       ]
     },
     "_srcHash": "0cd4d912102b8300"
@@ -1240,12 +1240,12 @@
   },
   "peru": {
     "ko": {
-      "intro": "페루에는 Claro, Movistar, Entel, Bitel 이렇게 네 개의 이동통신사가 있다. 해외 판매자가 제공하는 여행용 eSIM은 이 중 한 통신사의 망을 빌려 쓰므로, 구매 전에 어느 통신사를 사용하는지 반드시 확인해야 한다. 또한 안데스산맥 깊숙한 곳이나 아마존 지역까지 이동할 계획이라면, 실제로 머물게 될 지역을 기준으로 통신사별 커버리지를 비교해보는 것이 좋다. 이때 참고할 만한 것이 통신 규제 기관인 OSIPTEL이 무료로 제공하는 커버리지 지도 Checa tu señal이다.",
-      "coverage": "리마, 쿠스코, 아레키파, 푸노, 이키토스를 비롯한 대도시에서는 신호가 안정적으로 잡힌다. 하지만 도시를 벗어나면 신호가 급격히 약해지는데, 안데스의 높은 고개 지역, 레인보우 마운틴(비니쿤카) 트레킹 구간, 콜카 캐니언 바닥 지대, 잉카 트레일 같은 며칠씩 걸리는 트레킹 코스, 그리고 이키토스 외곽의 아마존 지역에서는 신호가 거의 잡히지 않거나 아예 없을 수 있다.",
+      "intro": "페루에는 Claro, Movistar, Entel, Bitel 네 곳의 이동통신망이 있습니다. 해외에서 판매하는 여행용 eSIM은 이 중 한 곳의 망을 사용하므로 구매 전에 어느 통신사가 명시되어 있는지 확인하세요. 안데스산맥이나 아마존 깊숙한 곳까지 여행할 계획이라면 통신 규제 기관인 OSIPTEL이 무료로 제공하는 통신망 지도 Checa tu señal에서 실제 방문할 지역의 통신사별 서비스 범위를 비교해 보세요.",
+      "coverage": "리마, 쿠스코, 아레키파, 푸노, 이키토스와 그 밖의 규모가 큰 마을에서는 신호가 안정적으로 잡힙니다. 마을을 벗어나면 신호가 빠르게 약해집니다. 안데스산맥의 높은 고갯길, 레인보우 마운틴(비니쿤카) 트레킹 구간, 콜카 캐니언 바닥, 잉카 트레일처럼 며칠씩 걷는 코스, 이키토스 외곽의 아마존 지역에서는 신호가 거의 잡히지 않거나 아예 끊길 수 있습니다.",
       "tips": [
-        "OSIPTEL에 따르면 해외에서 구입한 휴대폰을 페루 현지 통신사 유심과 함께 사용하려면 해당 통신사의 화이트리스트에 등록해야 하며, 그렇지 않으면 휴대폰이 차단될 수 있다. 등록은 통신사 매장에 직접 휴대폰과 신분증을 지참해 방문해야 가능하다. 반면 해외 사업자의 여행용 eSIM은 출국 전에 미리 설정해둘 수 있다.",
+        "OSIPTEL에 따르면 해외에서 구매한 휴대폰으로 페루 현지 회선을 사용하려면 해당 통신사의 화이트리스트에 휴대폰을 등록해야 합니다. 등록하지 않으면 휴대폰 사용이 차단될 수 있습니다. 휴대폰과 신분증을 가지고 해당 통신사의 직영 매장을 방문하면 등록할 수 있습니다. 해외 사업자의 여행용 eSIM은 출국 전에 미리 설정할 수 있습니다.",
         "마추픽추, 레인보우 마운틴, 콜카 캐니언으로 떠나기 전에는 오프라인 지도를 미리 다운로드하고, 기차표와 투어 픽업 정보, 호텔 주소도 미리 저장해두자.",
-        "이키토스는 도로로 갈 수 없는 곳으로, 비행기나 강배로만 접근 가능하다. 따라서 이곳에 들어가기 전에 이후 일정의 예약 내역을 휴대폰에 미리 저장해두는 것이 좋다."
+        "이키토스에는 도로가 연결되어 있지 않아 비행기나 강을 오가는 배로만 갈 수 있습니다. 이키토스행 비행기를 타기 전에 이후 일정의 예약 내역을 휴대폰에 저장하세요."
       ]
     },
     "ja": {
@@ -1267,12 +1267,12 @@
       ]
     },
     "zh": {
-      "intro": "秘鲁有四家移动网络运营商:Claro、Movistar、Entel 和 Bitel。国际卖家提供的旅行用 eSIM 会接入其中一家网络;购买前请确认它具体使用的是哪一家,如果你的行程会深入安第斯山区或亚马逊地区,记得针对你实际会经过的地方比较各网络的覆盖情况——可以使用电信监管机构 OSIPTEL 提供的免费覆盖地图 Checa tu señal 进行查询。",
-      "coverage": "在利马、库斯科、阿雷基帕、普诺、伊基托斯以及其他较大城镇,信号都比较稳定。但离开城镇后信号会迅速减弱:安第斯山区的高海拔山口、前往彩虹山的徒步路线、科尔卡峡谷谷底,以及印加古道等多日徒步路线,还有伊基托斯以外的亚马逊地区,信号可能很弱甚至完全没有。",
+      "intro": "秘鲁有四家移动网络运营商，分别是 Claro、Movistar、Entel 和 Bitel。国际卖家提供的旅行 eSIM 会接入其中一家网络，购买前请确认套餐注明的是哪一家。如果行程深入安第斯山区或亚马逊地区，可以用电信监管机构 OSIPTEL 提供的免费覆盖地图 Checa tu señal，对比各家网络在实际行程所经地点的覆盖情况。",
+      "coverage": "在利马、库斯科、阿雷基帕、普诺、伊基托斯以及其他较大城镇，信号都比较稳定。但离开城镇后信号会迅速减弱：安第斯山区的高海拔山口、前往彩虹山的徒步路线、科尔卡峡谷谷底，以及印加古道等多日徒步路线，还有伊基托斯以外的亚马逊地区，信号可能很弱甚至完全没有。",
       "tips": [
-        "OSIPTEL 规定,在国外购买的手机若要搭配秘鲁本地号码使用,必须在该运营商的白名单中完成登记,否则手机可能会被锁定。登记需要本人携带手机和身份证件前往运营商自营门店办理。而国外服务商提供的旅行用 eSIM 则是在出发前就已设置完成,无需此流程。",
-        "前往马丘比丘、彩虹山或科尔卡峡谷之前,请提前下载离线地图,并保存好火车票、接送团信息和酒店地址。",
-        "伊基托斯没有公路可达,只能乘飞机或船只前往,因此在飞往当地之前,请务必把后续行程的预订信息保存在手机中。"
+        "OSIPTEL 规定，在国外购买的手机若要搭配秘鲁本地号码使用，必须在该运营商的白名单中完成登记，否则手机可能会被锁定。登记需要本人携带手机和身份证件前往运营商自营门店办理。而国外服务商提供的旅行用 eSIM 则是在出发前就已设置完成，无需此流程。",
+        "前往马丘比丘、彩虹山或科尔卡峡谷之前，请提前下载离线地图，并保存好火车票、接送团信息和酒店地址。",
+        "伊基托斯没有公路可达，只能乘飞机或船只前往，因此在飞往当地之前，请务必把后续行程的预订信息保存在手机中。"
       ]
     },
     "_srcHash": "be7aadebaf5a5529"
@@ -1357,12 +1357,12 @@
   },
   "kazakhstan": {
     "ko": {
-      "intro": "카자흐스탄의 이동통신망은 Beeline, Kcell(activ 브랜드도 함께 운영), 그리고 자매 브랜드 Altel을 둔 Tele2 세 곳이 있다. Beeline과 Tele2는 자체 앱을 통해 eSIM 회선을 판매하지만, 현지 회선을 개통하려면 서류 작업이 따라온다. 카자흐 SIM을 사용하는 모든 휴대폰은 등록을 해야 하기 때문이다. Beeline에 따르면 외국 SIM으로 로밍하는 방문객은 휴대폰을 등록할 필요가 없다고 한다. 해외 판매자가 제공하는 여행용 eSIM은 보통 로밍 방식으로 작동하므로, 단기 여행이라면 이 방법이 대체로 더 간편한 선택이다. 다만 구매 전에 실제로 로밍 방식인지 판매자에게 반드시 확인하자.",
-      "coverage": "알마티, 아스타나, 심켄트를 비롯한 대도시에서는 안정적인 신호를 기대할 수 있다. 하지만 초원 지대와 산악 지역으로 갈수록 신호는 빠르게 약해지며, 영국 외무부는 외딴 트레킹 지역의 모바일 커버리지가 매우 제한적이라고 경고한다. 차른 협곡(Charyn Canyon), 콜사이(Kolsai)와 카인디(Kaindy) 호수, 알틴에멜(Altyn-Emel), 망기스타우(Mangystau) 사막으로 가는 길에는 통신이 끊기는 구간이 있을 것을 예상해야 한다.",
+      "intro": "카자흐스탄의 이동통신사는 Beeline, Kcell(activ 브랜드도 운영), 자매 브랜드 Altel을 둔 Tele2입니다. Beeline과 Tele2는 자체 앱에서 eSIM 회선을 판매하지만, 현지 회선을 이용하려면 서류 절차를 거쳐야 합니다. 카자흐스탄 SIM을 사용하는 휴대폰은 모두 등록해야 하기 때문입니다. Beeline에 따르면 해외 SIM으로 로밍하는 여행자는 휴대폰을 등록할 필요가 없습니다. 해외에서 판매하는 여행용 eSIM은 보통 로밍 방식으로 연결되므로 단기 여행에는 이쪽이 더 간편한 경우가 많습니다. 구매 전에 판매자에게 로밍 방식인지 확인하세요.",
+      "coverage": "알마티, 아스타나, 심켄트를 비롯한 대도시에서는 신호가 안정적으로 잡힙니다. 초원 지대와 산악 지역에서는 신호가 빠르게 약해집니다. 영국 외무부는 외딴 트레킹 지역에서 이동통신을 이용할 수 있는 곳이 매우 제한적이라고 경고합니다. 차른 협곡(Charyn Canyon), 콜사이(Kolsai)와 카인디(Kaindy) 호수, 알틴에멜(Altyn-Emel), 망기스타우(Mangystau) 사막으로 가는 길에는 통신이 끊기는 구간에 대비하세요.",
       "tips": [
-        "현지 SIM이나 eSIM을 구매하는 경우, 휴대폰 단말기 자체도 검증받아야 한다. Beeline에 따르면 국가 데이터베이스에 등록되지 않은 휴대폰은 최초 등록 시도일로부터 30일 동안 네트워크를 사용할 수 있지만, 소유자가 합법적으로 반입했음을 당국에 확인받지 않으면 이후 접속이 차단된다. 이를 위해 외국인은 현지 개인식별번호(IIN), 전자서명, 그리고 QazETA 앱에서 발급받는 국경 통과 증명서가 필요하다.",
-        "비행기를 타기 전 Wi-Fi 환경에서 여행용 eSIM을 미리 설치해두고, 착륙 후에 활성화하자. 이렇게 하면 해당 eSIM이 카자흐스탄의 어느 통신망을 사용하는지 판매자에게 미리 확인할 시간을 벌 수 있다.",
-        "알마티를 떠나 차른 협곡, 콜사이 호수, 또는 알틴에멜로 향하기 전에 오프라인 지도를 다운로드하고 예약 내역을 저장해두자. 이 구간들은 가는 길에 마을이 거의 없는 장거리 이동 구간이다."
+        "현지 SIM이나 eSIM을 구매하면 휴대폰 자체도 검증을 받아야 합니다. Beeline에 따르면 국가 데이터베이스에서 확인되지 않는 휴대폰은 처음 등록을 시도한 날부터 30일간 통신망을 이용할 수 있습니다. 그 안에 소유자가 휴대폰을 합법적으로 반입했다는 사실을 입증하지 않으면 이후 접속이 차단됩니다. 외국인이 이를 입증하려면 현지 개인식별번호(IIN), 전자서명, QazETA 앱에서 발급받은 국경 통과 증명서가 필요합니다.",
+        "출국 전에 Wi-Fi에 연결해 여행용 eSIM을 설치하고, 착륙 후에 활성화하세요. 이렇게 하면 카자흐스탄의 어느 통신망을 사용하는지 판매자에게 미리 확인할 여유가 생깁니다.",
+        "알마티에서 차른 협곡, 콜사이 호수, 알틴에멜로 출발하기 전에 오프라인 지도를 다운로드하고 예약 내역을 저장하세요. 모두 차로 장거리를 이동해야 하고 가는 길에 마을이 드뭅니다."
       ]
     },
     "ja": {
@@ -1384,7 +1384,7 @@
       ]
     },
     "zh": {
-      "intro": "哈萨克斯坦的移动网络运营商有Beeline、Kcell（旗下还经营activ品牌）以及Tele2（其姊妹品牌为Altel）。Beeline和Tele2都可以通过各自的App购买eSIM套餐，但办理本地号码需要走一些手续：任何使用哈萨克斯坦SIM卡的手机都必须完成注册。不过Beeline表示，如果游客使用的是境外SIM卡漫游，则无需为手机办理注册。国际eSIM卖家提供的旅行eSIM通常是以漫游方式接入当地网络，因此对短期旅行来说，使用eSIM往往更省心——购买前最好先向卖家确认这一点。",
+      "intro": "哈萨克斯坦的移动网络运营商有 Beeline、Kcell 和 Tele2。Kcell 还经营 activ 品牌，Tele2 的姊妹品牌是 Altel。通过 Beeline 和 Tele2 各自的 App 都能购买 eSIM 号码，但办理本地号码需要一些手续。凡是使用哈萨克斯坦 SIM 卡的手机都必须注册。Beeline 表示，游客使用境外 SIM 卡漫游时，无需为手机办理注册。国际卖家提供的旅行 eSIM 通常以漫游方式接入当地网络，短期旅行选这类 eSIM 一般更省事。购买前请向卖家确认是否采用漫游方式。",
       "coverage": "在阿拉木图、阿斯塔纳、希姆肯特等大城市，信号通常比较稳定。但一进入草原和山区，信号就会迅速减弱，英国外交部也提醒，偏远徒步地区的手机信号非常有限。前往恰伦峡谷、科尔赛（Kolsai）和卡因迪（Kaindy）湖、阿尔滕-埃梅尔（Altyn-Emel）以及曼吉斯套沙漠的路上，要做好信号中断的心理准备。",
       "tips": [
         "如果你确实购买了本地SIM卡或eSIM，手机本身也需要完成核验。Beeline表示，如果手机未被国家数据库识别，自首次注册尝试起可使用网络30天，之后除非机主能证明该手机是合法带入境内，否则将被断网。要证明这一点，外国人需要提供本地身份识别号（IIN）、数字签名，以及通过QazETA App获取的过境证明。",

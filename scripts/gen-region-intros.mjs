@@ -9,7 +9,7 @@
 //  so it also auto-fills NEW cities when run after the daily publish.
 //
 //  ACCURACY RULES (site's #1 priority): airport/station names only when
-//  certain (web-verified); approximate durations with "~"; NEVER invent
+//  certain (web-verified); approximate durations in words; NEVER invent
 //  schedules/prices; generic-but-true beats specific-but-risky.
 //
 //  Env: ANTHROPIC_API_KEY. LIMIT (default all), CONCURRENCY (default 4), DRY=1.
@@ -25,6 +25,9 @@ import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { findToolSpill, stripCitations } from './lib/tool-spill.mjs';
 import { runBatch, batchWaitMin } from './lib/claude-batch.mjs';
+import { registerRule } from './lib/register.mjs';
+import { tidyIntro, introFaults } from './lib/region-intro-prose.mjs';
+import { countTells } from './lib/ai-tells.mjs';
 
 const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY, maxRetries: 6 });
 const MODEL = process.env.WRITER_MODEL || 'claude-sonnet-5';
@@ -73,9 +76,15 @@ const toolArgs = (msg, name) => {
 };
 
 // `pre`: the reply to englishParams(region, country) a batch already fetched.
-async function genEnglish(region, country, pre = null) {
-  const msg = pre || await client.messages.create(englishParams(region, country));
-  return parseEnglish(msg);
+async function genEnglish(region, country) {
+  // A second try: what parseEnglish refuses (a spill, a sentence about "this hub")
+  // is stochastic, and a city without its intro waits a whole day for the next run.
+  try {
+    return parseEnglish(await client.messages.create(englishParams(region, country)));
+  } catch (e) {
+    console.log(`     ↻ ${region}: ${String(e.message).slice(0, 80)}`);
+    return parseEnglish(await client.messages.create(englishParams(region, country)));
+  }
 }
 
 // What the hub's guides are about, so a name several places share is written
@@ -101,8 +110,11 @@ function englishParams(region, country) {
         anchorLine(region) +
         `Use web search to VERIFY transport facts (main airport code / rail line / typical access route). ` +
         `Accuracy rules — this site's #1 rule is factual accuracy: name airports/stations ONLY if verified; ` +
-        `durations approximate with "~"; NEVER invent schedules, prices, or specific bus numbers; ` +
+        // The "~" was asked for here until 2026-12-25, and 890 fields printed "Plan on ~2-3 days".
+        `durations approximate and in words ("about 40 minutes", "two to three days"), never with "~"; NEVER give schedules, prices, or specific bus numbers; ` +
         `if access details are uncertain, describe the generic reliable route (e.g. "buses from the regional hub"). ` +
+        // Nine cities said "This hub covers ~2 days" or "These guides cover…" (2026-12-25).
+        `Write about ${region} itself: never mention this page, a hub, or any guides. ` +
         `When done, call submit_intro with: blurb (2 sentences, what makes ${region} distinct, vivid but factual), ` +
         `getting (1-2 sentences, how travellers actually reach it), days (1 sentence, how many days and what that covers).`,
     }],
@@ -123,7 +135,12 @@ function parseEnglish(msg) {
   // The whole reply written as JSON into one field printed `","getting":"`
   // mid-paragraph on 45 region pages (2026-10-01): refuse it, the caller retries.
   if (findToolSpill(out).length) throw new Error(`tool spill in ${findToolSpill(out).join(', ')}`);
-  return Object.fromEntries(Object.entries(out).filter(([, v]) => v));
+  const kept = Object.fromEntries(Object.entries(out).filter(([, v]) => v).map(([k, v]) => [k, tidyIntro(v, 'en')]));
+  for (const [k, v] of Object.entries(kept)) {
+    const faults = [...introFaults(v, 'en'), ...Object.keys(countTells(v)).map((t) => `stock phrase "${t}"`)];
+    if (faults.length) throw new Error(`${k}: ${faults[0]}`);
+  }
+  return kept;
 }
 
 // `pre`: the reply to translationParams(region, en, lang) a batch already fetched.
@@ -142,7 +159,7 @@ function translationParams(region, en, lang) {
       role: 'user',
       content:
         `Translate this travel-hub intro for ${region} into ${LANG_NAMES[lang]}. ` +
-        `Native-quality (not literal); keep airport codes/proper nouns. ` +
+        `Native-quality (not literal); keep airport codes/proper nouns. ${registerRule(LANG_NAMES[lang])} ` +
         `Put each section in its own field of submit_translation (blurb, getting, days) as plain text.\n\n` +
         // Labelled sections, not JSON.stringify(en): shown JSON, the model wrote
         // JSON back INTO the blurb field — 6 of 9 Korean replies for Leipzig,
@@ -181,6 +198,13 @@ function parseTranslation(msg, en, lang) {
   const drops = want.flatMap((k) => latinDrops(kept[k], lang)); // field by field: a URL ending one field hid the next
   if (drops.length) throw new Error(`${lang}: English left in the text: ${drops.slice(0, 3).join(' · ')}`);
   if (findToolSpill(kept).length) throw new Error(`${lang}: tool spill in ${findToolSpill(kept).join(', ')}`);
+  // Tone, half-width marks, a word like GETTING_PLACEHOLDER at the end of a real
+  // sentence (Hai Phong, live until 2026-12-25): the stub check above is anchored.
+  for (const k of want) {
+    kept[k] = tidyIntro(kept[k], lang);
+    const faults = introFaults(kept[k], lang);
+    if (faults.length) throw new Error(`${lang}: ${k}: ${faults[0]}`);
+  }
   return kept;
 }
 

@@ -19,6 +19,8 @@ import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { findToolSpill } from './lib/tool-spill.mjs';
+import { registerRule } from './lib/register.mjs';
+import { tidyIntro, introFaults } from './lib/region-intro-prose.mjs';
 
 const FACTS = fileURLToPath(new URL('../data/esim-facts.json', import.meta.url));
 const OUT = fileURLToPath(new URL('../src/i18n/esim-i18n.json', import.meta.url));
@@ -57,6 +59,7 @@ const prompt = (langName, country, f) => `Translate this English travel-connecti
 
 RULES
 - Natural, fluent ${langName} that reads like it was written in ${langName} — translate meaning, not word-for-word.
+- ${registerRule(langName)}
 - KEEP AS-IS: carrier/brand names (NTT Docomo, AIS, Viettel, Grab, WiFi, eSIM, QR, SIM…), place names in their common local-audience form.
 - Do NOT add, drop or soften any fact. No prices — the source deliberately has none.
 - tips: translate each item, same order, same count (${f.tips.length}).
@@ -86,7 +89,9 @@ for (const [slug, f] of Object.entries(facts)) {
   }
 
   for (const lang of todo) {
-    try {
+    // Three tries: a reply in the plain style, or with a field missing, is a
+    // stochastic failure, and one try a run left 46 fields in it (2026-12-25).
+    for (let attempt = 1; attempt <= 3; attempt++) try {
       const msg = await client.messages.create({
         model: MODEL,
         max_tokens: 3000,
@@ -103,10 +108,15 @@ for (const [slug, f] of Object.entries(facts)) {
       // the following key is lost. Never keep such a reply.
       const spill = findToolSpill(out);
       if (spill.length) throw new Error(`tool-call spill in ${spill.join(', ')}`);
-      entry[lang] = { intro: out.intro, coverage: out.coverage, tips: out.tips };
+      const kept = { intro: tidyIntro(out.intro, lang), coverage: tidyIntro(out.coverage, lang), tips: out.tips.map((t) => tidyIntro(t, lang)) };
+      const faults = [kept.intro, kept.coverage, ...kept.tips].flatMap((t) => introFaults(t, lang));
+      if (faults.length) throw new Error(faults[0]);
+      entry[lang] = kept;
       done++;
       console.log(`  OK ${slug}/${lang}`);
+      break;
     } catch (e) {
+      if (attempt < 3) { console.log(`  ↻ ${slug}/${lang}: ${String(e.message).slice(0, 80)}`); continue; }
       failed++;
       console.log(`  FAIL ${slug}/${lang} — ${String(e.message).slice(0, 120)}`);
     }

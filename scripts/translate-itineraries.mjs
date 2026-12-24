@@ -36,6 +36,7 @@ import yaml from 'js-yaml';
 import { findToolSpill } from './lib/tool-spill.mjs';
 import { latinDrops } from './lib/latin-drop.mjs';
 import { hasReplacementChar } from './lib/replacement-char.mjs';
+import { registerRule, wrongRegister } from './lib/register.mjs';
 
 const DEFAULT_SOURCE_DIR = fileURLToPath(new URL('../src/content/itineraries/', import.meta.url));
 const DEFAULT_OUT_DIR = fileURLToPath(new URL('../src/content/itineraries-i18n/', import.meta.url));
@@ -215,6 +216,7 @@ function buildPrompt(langName, data) {
 
 RULES
 - Natural, fluent ${langName} a local reader would find idiomatic — not word-for-word.
+- ${registerRule(langName)}
 - This text never contains hard facts to begin with (no clock times, opening hours, or prices) — do not introduce any.
 - KEEP EXACTLY AS-IS: any numbers that do appear (day counts, etc).
 - Proper nouns (venue names): use the established local rendering if one exists; otherwise keep the original. Never substitute a different venue for the one named.
@@ -273,6 +275,8 @@ async function translateOne(langCode, id, data, attempt = 1) {
     // file as written, which is exactly what audit-latin-drops reads.
     const drops = latinDrops(file, langCode);
     if (drops.length) throw new Error(`english word left in the translation: ${drops.slice(0, 3).join(' · ')}`);
+    const tone = wrongRegister([out.quickAnswer, ...(out.faq || []).map((f) => f.a), ...(out.days || []).map((d) => d.intro), ...Object.values(out.whys || {})].join('\n'), langCode);
+    if (tone) throw new Error(tone);
   } catch (e) {
     if (attempt < MAX_ATTEMPTS) {
       console.log(`     ↻ ${langCode}/${id} — ${e.message}, retrying (attempt ${attempt + 1})`);
