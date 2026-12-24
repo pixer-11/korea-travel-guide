@@ -37,16 +37,15 @@ faq:
   - q: Where are tickets sold?
     a: World Table Tennis publishes ticket information on its event page, worldtabletennis.com/eventInfo?eventId=3615. That page is where any price is shown.
   - q: What level of tournament is a WTT Feeder?
-    a: It is the entry tier of the World Table Tennis series. It awards world ranking points, and this edition has a US$30,000 prize purse. Fields usually mix experienced internationals with rising players.
+    a: It is the entry tier of the World Table Tennis series. It awards world ranking points, and it carries a prize purse. Fields usually mix experienced internationals with rising players.
   - q: What else is on in Tashkent at that time?
     a: Navruz, Uzbekistan's biggest holiday, falls on March 21, the day after the final. Chorsu Bazaar, the Khast Imam complex and the decorated Tashkent Metro stations are all easy to see between sessions.
 aiGenerated: true
 draft: false
 ---
-
 ## Five days of table tennis at Olympic Town
 
-The tournament dates are March 16-20, 2027. It is a WTT Feeder event, which is the entry tier of the World Table Tennis series. Feeders hand out world ranking points, and the prize purse for this edition is US$30,000.
+The tournament dates are March 16-20, 2027. It is a WTT Feeder event, which is the entry tier of the World Table Tennis series. Feeders hand out world ranking points, and this edition carries its own prize purse.
 
 That tier shapes what you see. Fields at Feeder events usually mix established international players with young professionals and national-team hopefuls, all chasing points to move up to Contender and Star Contender events. Early days are taken up by qualifying and first-round matches across several tables at once. The final days narrow to fewer tables and the medal matches.
 
@@ -54,7 +53,7 @@ That tier shapes what you see. Fields at Feeder events usually mix established i
 
 Every day of the programme is at Olympic Town Tashkent, the city's multi-sport complex. The organiser, World Table Tennis, lists the event at worldtabletennis.com. The event page with ticket details and the daily order of play is worldtabletennis.com/eventInfo?eventId=3615.
 
-Most visitors reach the complex by taxi. Yandex Go is the ride-hailing app used across Tashkent, and it lets you avoid haggling over the fare. The Tashkent Metro is cheap and fast for getting around the centre, and its Soviet-era stations are worth a look in their own right: chandeliers, marble and themed mosaics.
+Most visitors reach the complex by taxi. Yandex Go is the ride-hailing app used across Tashkent, and it lets you avoid haggling over the fare. The Tashkent Metro is fast for getting around the centre, and its Soviet-era stations are worth a look in their own right: chandeliers, marble and themed mosaics.
 
 ## Watching a match in the hall
 

@@ -10,14 +10,6 @@ eventEndDate: '2026-12-27'
 eventRecurring: true
 eventVenue: Hong Kong Science Park
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Tai_Po_New_Town_1.jpg/3840px-Tai_Po_New_Town_1.jpg
-  credit: 'Photo: Minghong / Wikimedia Commons (CC BY-SA 4.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Tai_Po_New_Town_1.jpg
-  focus:
-    x: 50
-    'y': 50
 gallery: []
 tags:
   - hong kong

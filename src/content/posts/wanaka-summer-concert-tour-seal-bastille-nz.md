@@ -19,16 +19,6 @@ eventPerformer:
   name: Seal and Bastille
   kind: group
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Seal_%28Z%C3%A9nith-2012%29-1.JPG/3840px-Seal_%28Z%C3%A9nith-2012%29-1.JPG
-  credit: 'Photo: Armael / Wikimedia Commons (CC0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Seal_(Z%C3%A9nith-2012)-1.JPG
-  focus:
-    x: 39
-    'y': 21
-    top: 15
-    bottom: 27
 gallery: []
 tags:
   - wanaka

@@ -1996,9 +1996,9 @@
  },
  "astana-wonderland-astana-winter-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Luk%C3%A1%C5%A1_Ciprys_-_Last_Day_in_Wonderland_live.jpg/3840px-Luk%C3%A1%C5%A1_Ciprys_-_Last_Day_in_Wonderland_live.jpg": {
   "slug": "astana-wonderland-astana-winter-festival",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Drummer performing at indoor music event/venue",
-  "at": "2026-12-23T21:30:05.191Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"wonderland\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-24T07:44:43.224Z"
  },
  "astana-wonderland-astana-winter-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Last_Day_in_Wonderland_Group_promo_2025.jpg/3840px-Last_Day_in_Wonderland_Group_promo_2025.jpg": {
   "slug": "astana-wonderland-astana-winter-festival",
@@ -6850,9 +6850,9 @@
  },
  "buenos-aires-levitation-festival-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Levitation_Room_at_Urban_Lounge_2026.jpg/3840px-Levitation_Room_at_Urban_Lounge_2026.jpg": {
   "slug": "buenos-aires-levitation-festival-argentina",
-  "verdict": "MATCH",
-  "reason": "patrol replace: Live band performance at concert venue with professional sta",
-  "at": "2026-12-23T21:30:55.492Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"levitation\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-24T07:44:43.435Z"
  },
  "buenos-aires-levitation-festival-argentina\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Levitation_Z.jpg/3840px-Levitation_Z.jpg": {
   "slug": "buenos-aires-levitation-festival-argentina",
@@ -16823,9 +16823,9 @@
  },
  "hong-kong-tai-po-half-marathon\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Tai_Po_New_Town_1.jpg/3840px-Tai_Po_New_Town_1.jpg": {
   "slug": "hong-kong-tai-po-half-marathon",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Scenic view of Tai Po city, plausible venue area",
-  "at": "2026-11-02T00:06:55.162Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares no word with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-24T07:44:43.650Z"
  },
  "hong-kong-tanaka\u0001https://upload.wikimedia.org/wikipedia/commons/4/46/HK_SKD_TSO_%E5%B0%87%E8%BB%8D%E6%BE%B3_Tseung_Kwan_O_%E5%94%90%E4%BF%8A%E8%A1%97_11_Tong_Chun_Street_%E5%AF%B6%E7%9B%88%E8%8A%B1%E5%9C%92_Bauhinia_Garden_shop_%E7%94%B0%E4%B8%AD%E9%A4%85%E5%BA%97_Tanaka_Bakery_n_%E6%B3%B0%E9%9D%9A%E9%A6%99%E6%B8%AF%E7%87%92%E5%91%B3_Thailand_Hong_Kong_Siu_Mei_October_2022_Px3.jpg": {
   "slug": "hong-kong-tanaka",
@@ -31859,9 +31859,9 @@
  },
  "olavarria-festival-de-doma-y-folclore-de-olavarria\u0001https://upload.wikimedia.org/wikipedia/commons/f/f8/Doma_2.jpg": {
   "slug": "olavarria-festival-de-doma-y-folclore-de-olavarria",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Rider performing doma, matches rodeo festival event type",
-  "at": "2026-12-23T21:03:27.915Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"doma\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-24T07:44:43.860Z"
  },
  "ollantaytambo-chocomuseo-ollantaytambo\u0001https://upload.wikimedia.org/wikipedia/commons/4/47/Ollantaytambo_ChocoMuseo.jpg": {
   "slug": "ollantaytambo-chocomuseo-ollantaytambo",
@@ -47039,9 +47039,9 @@
  },
  "wanaka-summer-concert-tour-seal-bastille-nz\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Seal_%28Z%C3%A9nith-2012%29-1.JPG/3840px-Seal_%28Z%C3%A9nith-2012%29-1.JPG": {
   "slug": "wanaka-summer-concert-tour-seal-bastille-nz",
-  "verdict": "MATCH",
-  "reason": "event publish gate: Performer singing on concert stage, matches event type",
-  "at": "2026-12-23T21:02:42.045Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: filename shares only \"seal\" with the event title (audit-event-hero-identity --reject)",
+  "at": "2026-12-24T07:44:44.076Z"
  },
  "wanaka-wanaka-lavender-farm\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/W%C4%81naka_Lavender_Farm_-_December_2025.jpg/3840px-W%C4%81naka_Lavender_Farm_-_December_2025.jpg": {
   "slug": "wanaka-wanaka-lavender-farm",

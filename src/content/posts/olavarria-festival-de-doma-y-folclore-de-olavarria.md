@@ -13,16 +13,6 @@ eventVenue: Predio Sociedad Rural de Olavarría
 eventOffers:
   url: https://festivalolavarria.com.ar/page/compra
 eventFactsAsked: true
-heroImage:
-  url: https://upload.wikimedia.org/wikipedia/commons/f/f8/Doma_2.jpg
-  credit: 'Photo: tucul_photo / Wikimedia Commons (CC BY-SA 2.0)'
-  license: wikimedia
-  source: https://commons.wikimedia.org/wiki/File:Doma_2.jpg
-  focus:
-    x: 29
-    'y': 14
-    top: 10
-    bottom: 18
 gallery: []
 tags:
   - olavarría
