@@ -3,99 +3,99 @@ city: Hobart
 country: Australia
 days: 3
 title: '3-day Hobart itinerary: Salamanca, Port Arthur and MONA'
-description: A 3-day Hobart itinerary moving from Collins Street and the Salamanca waterfront to Port Arthur and the eastern shore, then on to the botanical gardens, North Hobart and MONA.
-quickAnswer: This is a 3-day Hobart itinerary. Day one covers the CBD and the Salamanca waterfront, day two heads out to Port Arthur and back via Rosny Hill to Battery Point, and day three moves from the botanical gardens through North Hobart to MONA at Berriedale.
+description: Browse the bookshops and market stalls of Hobart, explore the ruins at Port Arthur and spend your last day over brunch in North Hobart, a walk through the botanical gardens and an afternoon at MONA.
+quickAnswer: Spend Saturday in central Hobart, with seafood on Elizabeth Street Pier and an afternoon at Salamanca Market. On day two, head to Port Arthur and return via Rosny Hill to Battery Point. Start day three with brunch in North Hobart, then visit the botanical gardens and MONA in Berriedale.
 pubDate: '2026-11-13T07:53:12.310Z'
-stopsHash: 055df9e0d4548cd9db32449e982b90d727fdbe38
-packedAvailable: false
+stopsHash: 6131f2437645e6b9f11037c23f4e7ee742a92b04
 faq:
-  - q: How should I get around for this 3-day Hobart itinerary?
-    a: Several stops, like the walk from Fullers Bookshop to Fish Frenzy or the trip from Port Arthur to Rosny Hill, are listed as beyond walking distance, so plan on transit or a car between them.
-  - q: Is this itinerary better suited to a particular day of the week?
-    a: Salamanca Market on day one and MONA's calmer days on day three both depend on which days of the week they're open, so check those details before locking in dates.
+  - q: How should I get around Hobart and out to Port Arthur?
+    a: Walk from Fullers Bookshop to Fish Frenzy and on to Salamanca Market. For Port Arthur and the return via Rosny Hill, arrange transport or drive. On day three, take transport between North Hobart, the gardens and MONA.
+  - q: Which day of the week should I start in Hobart?
+    a: Start on Saturday for Salamanca Market, which runs only on Saturdays. That puts you at MONA on Monday, when it's quieter than at the weekend.
   - q: How much time should I set aside for Port Arthur on day two?
-    a: Port Arthur Historic Site alone has a 90 minute dwell built in and sits a good distance from Hobart, so day two is the most travel-heavy of the three.
-  - q: What's the pace like across the three days?
-    a: Day one stays centered around the CBD and Salamanca waterfront, day two ranges furthest out to the Tasman Peninsula and back, and day three moves from the botanical gardens to North Hobart and on to Berriedale.
-  - q: Should I plan for rain on any of these days?
-    a: A rain-day alternative is listed for day one only, so day one has the most flexibility if the weather turns.
+    a: Allow five hours at Port Arthur Historic Site for the main ruins, a harbour cruise and the Isle of the Dead. Leave Hobart early and allow extra time for the journey back via Rosny Hill.
+  - q: Will I have much time to take things slowly in Hobart?
+    a: You can walk around the city centre and Salamanca at your own pace on Saturday. Get an early start on Sunday for the drive out to the Tasman Peninsula and five hours at Port Arthur. On Monday, linger over brunch in North Hobart, stroll through the gardens and spend the afternoon at MONA.
+  - q: What can I do in Hobart if it rains?
+    a: Check the plan for the day. Where there's an indoor alternative, you'll find it listed there. Bring rain gear for the ruins and the gardens.
 itinerary:
-  - label: Collins Street browsing to the Salamanca waterfront
-    intro: The day starts at 131 Collins St in Hobart's CBD before heading down to the waterfront at Elizabeth Street Pier for seafood. From there it wraps up at Salamanca Place, where the evening stop anchors the historic warehouse strip.
+  - label: Books on Collins Street and Salamanca Market
+    intro: Browse the shelves at Fullers Bookshop on Collins Street, then walk down to Elizabeth Street Pier for a seafood lunch. Head straight to Salamanca Place afterwards to spend the afternoon among the Saturday market stalls.
     stops:
       - slug: hobart-fullers-bookshop
         slot: morning
-        why: Fullers Bookshop is a well-rated spot in Hobart's CBD, an easy starting point for a morning browse before the day moves toward the water.
+        why: Spend half an hour browsing the shelves at Fullers Bookshop on Collins Street. It's quieter on Saturday morning than around lunchtime.
         dwellMin: 30
         walkToNext:
           km: 0.8
-          minutes: null
-          transit: true
+          minutes: 10
+          transit: false
       - slug: hobart-fish-frenzy
         slot: lunch
-        why: Fish Frenzy serves fried and grilled seafood right on Elizabeth Street Pier, making it a natural lunch stop overlooking Sullivans Cove.
+        why: For lunch at Fish Frenzy, choose fried or grilled seafood with a cone of chips. From the old warehouse on Elizabeth Street Pier you can look out over Sullivans Cove.
         dwellMin: 53
         walkToNext:
           km: 0.5
-          minutes: null
-          transit: true
+          minutes: 6
+          transit: false
       - slug: hobart-salamanca-market
-        slot: evening
-        why: Salamanca Market fills Salamanca Place with produce and stalls, and the two to three hour dwell leaves room to wander up Kelly's Steps into Battery Point afterward.
+        slot: afternoon
+        why: Go straight from lunch to Salamanca Place for the Saturday market. Give yourself two and a half hours to browse the produce stalls along the old warehouse strip.
         dwellMin: 150
         walkToNext: null
     rainSwapSlug: hobart-mawson-s-huts-replica-museum
-  - label: Port Arthur ruins to the eastern shore and back to Salamanca
-    intro: This day ranges furthest afield, starting with a long visit to Port Arthur on the Tasman Peninsula before crossing back toward Hobart. It continues at Rosny Hill Lookout on the eastern shore for river and mountain views, then finishes at Salamanca Arts Centre in Battery Point.
+  - label: From Port Arthur to Salamanca via Rosny Hill
+    intro: Leave Hobart early so you have five hours to explore Port Arthur on the Tasman Peninsula. On the way back this afternoon, look across the Derwent to kunanyi/Mount Wellington from Rosny Hill Lookout. Then head to Battery Point to see the galleries at Salamanca Arts Centre.
     stops:
       - slug: hobart-port-arthur-historic-site
         slot: morning
-        why: Port Arthur Historic Site is a former convict settlement with enough on site, including a harbour cruise and the Isle of the Dead, to fill the morning and into the afternoon.
-        dwellMin: 90
+        why: Arrive early at Port Arthur to walk among the ruins of the former convict settlement. Allow five hours in all, including a harbour cruise and a visit to the Isle of the Dead.
+        dwellMin: 300
         walkToNext:
           km: 65.5
           minutes: null
           transit: true
       - slug: hobart-rosny-hill-lookout
         slot: afternoon
-        why: Rosny Hill Lookout is a free hilltop stop on the eastern shore with views back across the Derwent River to the city and kunanyi/Mount Wellington.
+        why: On the way back from Port Arthur, pause for half an hour on the eastern shore. From Rosny Hill you can look across the Derwent to Hobart, the Tasman Bridge and kunanyi/Mount Wellington.
         dwellMin: 30
         walkToNext:
           km: 3.7
           minutes: null
           transit: true
       - slug: hobart-salamanca-arts-centre
-        slot: evening
-        why: Salamanca Arts Centre fills a row of sandstone warehouses in Battery Point with galleries and studios, a fitting way to close out time in the Salamanca area.
+        slot: afternoon
+        why: Step inside the 19th-century sandstone warehouses at Salamanca Arts Centre in Battery Point. You have an hour and a half this afternoon to explore the galleries, artists' studios and small shops.
         dwellMin: 90
         walkToNext: null
     rainSwapSlug: null
-  - label: Botanical gardens to North Hobart brunch and MONA
-    intro: Morning begins at the Royal Tasmanian Botanical Gardens on Lower Domain Road, with plenty of time to wander the grounds. The day then moves to North Hobart for a stop at Born In Brunswick, before heading north to Berriedale to close out the evening at MONA.
+  - label: North Hobart brunch, botanical gardens and MONA
+    intro: Take your time over brunch at Born In Brunswick in North Hobart. Spend the rest of the morning walking through the Royal Tasmanian Botanical Gardens, then head north to Berriedale for an afternoon in MONA's underground galleries.
     stops:
-      - slug: hobart-royal-tasmanian-botanical-gardens
+      - slug: hobart-born-in-brunswick
         slot: morning
-        why: The Royal Tasmanian Botanical Gardens on the Queens Domain has enough space and quiet to anchor a long, unhurried morning.
-        dwellMin: 240
+        why: Set aside an hour and a half for brunch at Born In Brunswick on Elizabeth Street. An early start in North Hobart leaves the rest of the morning for the gardens.
+        dwellMin: 90
         walkToNext:
           km: 2
           minutes: null
           transit: true
-      - slug: hobart-born-in-brunswick
-        slot: afternoon
-        why: Born In Brunswick is a well-rated brunch spot in North Hobart, a straightforward stop between the gardens and the trip up to Berriedale.
-        dwellMin: 30
+      - slug: hobart-royal-tasmanian-botanical-gardens
+        slot: morning
+        why: After brunch, stretch your legs in the spacious gardens on Queens Domain. There's time for a leisurely walk before heading north to MONA.
+        dwellMin: 135
         walkToNext:
-          km: 10.4
+          km: 10.6
           minutes: null
           transit: true
       - slug: hobart-mona
-        slot: evening
-        why: MONA's sandstone-cut galleries at Berriedale give the evening its centerpiece, with a long dwell time built for unhurried exploring.
+        slot: afternoon
+        why: Much of MONA lies underground, carved into the sandstone at Berriedale. Keep three and a half hours free this afternoon to explore the galleries at your own pace.
         dwellMin: 210
         walkToNext: null
     rainSwapSlug: null
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24T19:08:23.311Z'
 ---
 

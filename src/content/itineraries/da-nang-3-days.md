@@ -3,62 +3,69 @@ city: Da Nang
 country: Vietnam
 days: 3
 title: 'Da Nang in 3 days: Dragon Bridge, Marble Mountains and Ba Na Hills itinerary'
-description: A 3-day Da Nang itinerary moving from the Dragon Bridge and Son Tra heights to the Marble Mountains and My Son ruins, finishing with Con Market and Ba Na Hills.
-quickAnswer: 'This is a 3-day Da Nang itinerary: day one covers the Dragon Bridge, a Sơn Trà barbecue lunch, a rooftop bar and a Son Tra viewpoint; day two covers the Marble Mountains, the Cham Sculpture Museum and My Son; day three covers the Fine Arts Museum, Con Market and Ba Na Hills.'
+description: Start with coffee above Son Tra and finish the evening at Dragon Bridge. Explore My Son and the Marble Mountains the next day, then ride the cable car to Ba Na Hills on your last morning and return to town for Con Market.
+quickAnswer: On day one, have coffee at Son Tra Viewpoint, a cocktail at The Roof and a barbecue dinner in Sơn Trà before walking to Dragon Bridge. On day two, visit My Son and the Marble Mountains in the morning and the Cham Sculpture Museum in the afternoon. On day three, go up to Ba Na Hills early, then return to Hải Châu for the Fine Arts Museum and Con Market.
 pubDate: '2026-12-05T16:31:25.941Z'
-stopsHash: e748cc0bd434b6f44a5073bd0c3b1eac74540da1
-packedAvailable: false
+stopsHash: 80c968420e1dda6ff491612acf4aaa16e619af68
 faq:
-  - q: How should I get around for this 3-day Da Nang itinerary?
-    a: Most stops within a day are a short walk or quick ride apart, but some, like the trip to My Son or out to Ba Na Hills, are well beyond walking distance and need transit or a booked ride.
+  - q: How should I get around Da Nang?
+    a: Arrange a ride to Son Tra Viewpoint, My Son and Ba Na Hills. You'll also need transport from My Son to the Marble Mountains and back into town. In Hải Châu, you can walk from the Fine Arts Museum to Con Market in nine minutes.
   - q: What's the best time of day to visit the Marble Mountains and My Son?
-    a: Both are best tackled early, before heat and tour-bus crowds build up; My Son also has a quieter window again in the late afternoon.
+    a: Head to My Son early to get ahead of the tour buses. Continue to the Marble Mountains while it's still morning so you can tackle the climb before the heat builds.
   - q: Do I need a full day for Ba Na Hills?
-    a: Yes, its long dwell time and cable car journey mean it's best treated as the single focus of the day, with an early arrival at the station.
-  - q: Is this itinerary heavy on walking?
-    a: Within each day there are some short walks between stops, but longer distances, like reaching My Son or Ba Na Hills, call for transit rather than walking.
+    a: You can spend five hours at Ba Na Hills and still get back to Hải Châu in the afternoon. Reach the cable car station early and allow extra time for the journey each way.
+  - q: How much walking should I expect?
+    a: On the first evening, it's a 26-minute walk from The Roof to dinner and another 14 minutes to Dragon Bridge. Wear shoes with good grip the next day for the uneven ground at My Son and the cave steps in the Marble Mountains.
   - q: When is the quietest time to visit Con Market?
-    a: Right as the day begins or later in the evening tends to be calmer, since it's one of the city's most-visited markets.
+    a: Early morning and late afternoon are usually quieter. After the Fine Arts Museum, leave your market visit until later in the afternoon for more room to browse.
 itinerary:
-  - label: Dragon Bridge to Son Tra heights
-    intro: The day starts in An Hải at Da Nang's Dragon Bridge, then moves into Sơn Trà for a self-grilled barbecue lunch. From there it's a short hop to a rooftop bar, before finishing the evening up at a quiet, little-known viewpoint on Son Tra.
+  - label: From Son Tra heights to Dragon Bridge
+    intro: Have your morning coffee with a view at Son Tra Viewpoint. In the afternoon, head down to The Roof on the beach road in An Hải. Walk to Sơn Trà for a charcoal barbecue dinner, then continue on foot to Dragon Bridge over the Han River.
     stops:
-      - slug: da-nang-dragon-bridge
+      - slug: da-nang-son-tra-viewpoint
         slot: morning
-        why: Dragon Bridge is a free, round-the-clock landmark right on the Han River, an easy way to start the day in An Hải before the crowds build for the weekend fire-and-water show.
-        dwellMin: 30
-        walkToNext:
-          km: 1.1
-          minutes: 14
-          transit: false
-      - slug: da-nang-nhang-nuong
-        slot: lunch
-        why: This Sơn Trà barbecue spot puts a charcoal bucket on your own table, giving the day a hands-on, local-favourite lunch with a wide, cheap menu.
-        dwellMin: 60
-        walkToNext:
-          km: 2
-          minutes: 26
-          transit: false
-      - slug: da-nang-the-roof-da-nang
-        slot: afternoon
-        why: The Roof sits on the beach road in An Hải and is calmest in the afternoon window, making it a relaxed cocktail stop between lunch and the evening viewpoint.
-        dwellMin: 90
+        why: Ease into the morning with a coffee and a view at this little-known spot. Enter 4835+97 in Grab or Google Maps to find it.
+        dwellMin: 53
         walkToNext:
           km: 10
           minutes: null
           transit: true
-      - slug: da-nang-son-tra-viewpoint
+      - slug: da-nang-the-roof-da-nang
+        slot: afternoon
+        why: The Roof on An Hải's beach road is quieter in the afternoon. Take your time over a cocktail before the walk to dinner.
+        dwellMin: 90
+        walkToNext:
+          km: 2
+          minutes: 26
+          transit: false
+      - slug: da-nang-nhang-nuong
         slot: evening
-        why: Son Tra Viewpoint is a quiet, little-known coffee stop with a long dwell time, perfect for settling in for the view as the day winds down.
-        dwellMin: 210
+        why: For dinner in Sơn Trà, grill seafood and meat over a bucket of glowing charcoal at your table. Wear something you don't mind getting smoky.
+        dwellMin: 60
+        walkToNext:
+          km: 1.1
+          minutes: 14
+          transit: false
+      - slug: da-nang-dragon-bridge
+        slot: evening
+        why: Walk down to the Han River after dinner to see Dragon Bridge. On weekend evenings the dragon's head puts on a fire-and-water show that draws a crowd.
+        dwellMin: 30
         walkToNext: null
     rainSwapSlug: null
-  - label: Marble caves to ancient Champa ruins
-    intro: Day two climbs through the cave temples of the Marble Mountains in Hoà Hải before heading north to the Cham Sculpture Museum in the Phường area. The day wraps up far to the south in Duy Xuyên District, among the red-brick ruins of My Son.
+  - label: My Son temples, marble caves and Cham sculpture
+    intro: Get an early start for an hour among the red-brick temples of My Son in Duy Xuyên District. Travel on to the Marble Mountains in Hoà Hải for a morning climb through the cave temples. Spend the afternoon back by the Han River at the Cham Sculpture Museum.
     stops:
+      - slug: da-nang-my-son
+        slot: morning
+        why: An early arrival gives you an hour to explore the red-brick Champa temples before the tour buses crowd in. Watch your footing on the broken stone.
+        dwellMin: 60
+        walkToNext:
+          km: 39.4
+          minutes: null
+          transit: true
       - slug: da-nang-the-marble-mountains
         slot: morning
-        why: The Marble Mountains offer caves, temples and a climbable peak, best tackled early in the morning to beat both heat and tour buses.
+        why: After My Son, make the climb up Thuy Son while the morning is still cool. Allow two and a half hours for the caves, Buddhist temples and pagodas.
         dwellMin: 150
         walkToNext:
           km: 9.9
@@ -66,24 +73,24 @@ itinerary:
           transit: true
       - slug: da-nang-da-nang-museum-of-cham-sculpture
         slot: afternoon
-        why: This compact riverside museum in Hải Châu pairs naturally with the Marble Mountains' Cham-era history and suits an early visit before tour buses arrive.
+        why: Spend part of the afternoon looking closely at the Cham sculptures carved from sandstone. The galleries are small and sit right beside the Han River.
         dwellMin: 68
-        walkToNext:
-          km: 44.5
-          minutes: null
-          transit: true
-      - slug: da-nang-my-son
-        slot: evening
-        why: My Son's crumbling Champa temples reward an early or late-afternoon visit to dodge the tour-bus crush, with a dwell here short enough to pair with the day's long transit.
-        dwellMin: 60
         walkToNext: null
     rainSwapSlug: null
-  - label: Fine art, market stalls and hilltop heights
-    intro: The final day stays close to the centre of Hải Châu first, moving between a fine arts museum and the covered stalls of Con Market, before heading out to Hòa Vang for a full day finishing high above the city at Ba Na Hills.
+  - label: Ba Na Hills, fine art and Con Market
+    intro: Take an early cable car up to Ba Na Hills and allow five hours for the Golden Bridge and hilltop park. Back in Hải Châu in the afternoon, visit the Fine Arts Museum, then walk to the covered stalls of Con Market.
     stops:
-      - slug: da-nang-danang-fine-arts-museum
+      - slug: da-nang-ba-na-hills
         slot: morning
-        why: The Fine Arts Museum in Hải Châu is an easy, central morning stop for paintings, sculpture and ceramics with a calm weekday window.
+        why: Take the cable car up early to get ahead of the crowds at the Golden Bridge, held aloft by giant stone hands. Five hours on the hill leaves the afternoon for Hải Châu.
+        dwellMin: 300
+        walkToNext:
+          km: 32.7
+          minutes: null
+          transit: true
+      - slug: da-nang-danang-fine-arts-museum
+        slot: afternoon
+        why: Back in Hải Châu, spend an hour and a half with the paintings, sculpture and ceramics. The museum café is handy for an afternoon break before you walk to the market.
         dwellMin: 90
         walkToNext:
           km: 0.7
@@ -91,19 +98,12 @@ itinerary:
           transit: false
       - slug: da-nang-con-market
         slot: afternoon
-        why: Con Market is a short walk from the museum and its ground-floor food stalls and upstairs goods make for a lively, local afternoon browse.
-        dwellMin: 45
-        walkToNext:
-          km: 32.1
-          minutes: null
-          transit: true
-      - slug: da-nang-ba-na-hills
-        slot: evening
-        why: Ba Na Hills is a full day on its own, so it closes out the trip with its cable car and hilltop park, best started right at opening.
-        dwellMin: 240
+        why: Walk nine minutes from the museum to Con Market, where the aisles are less crowded in the late afternoon. Look for food stalls and dried seafood on the ground floor, then head upstairs for clothes and housewares.
+        dwellMin: 83
         walkToNext: null
     rainSwapSlug: null
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24T19:08:23.311Z'
 ---
 

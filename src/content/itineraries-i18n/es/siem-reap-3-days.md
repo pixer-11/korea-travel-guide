@@ -1,42 +1,43 @@
 ---
 lang: es
 slug: siem-reap-3-days
-sourceHash: 96279aff6e0e34c87fcb1a082ec7dc65addca2b7
+sourceHash: c5246794ea7d71728f2376c0f80624e959afbe0c
+sourceText: 983e139833e633c4db414808df26d2ad7f6f164e
 title: 'Itinerario de 3 días en Siem Reap: templos de Angkor, museo y el mercado antiguo'
-description: Un itinerario de 3 días en Siem Reap que recorre los templos de Angkor Thom, el Museo Nacional de Angkor y el mercado antiguo junto al río, además de sitios más alejados como Ta Prohm, Pre Rup y Banteay Srei.
-quickAnswer: 'Este es un itinerario de 3 días en Siem Reap: el primer día recorre los templos de Angkor Thom y termina con la puesta de sol en Phnom Bakheng, el segundo día se traslada al centro de Siem Reap para visitar el Museo Nacional de Angkor, los Jardines de la Independencia Real, Wat Bo y el Mercado Antiguo, y el tercer día se adentra más en el Parque Arqueológico de Angkor a través de Preah Khan, Ta Prohm, Pre Rup y Banteay Srei.'
+description: Contemple el amanecer en Srah Srang, recorra Angkor Thom y pase un día en el centro de Siem Reap antes de visitar Ta Prohm, Pre Rup y Banteay Srei.
+quickAnswer: El primer día, vea amanecer en Srah Srang, recorra Angkor Thom y suba a Phnom Bakheng para ver la puesta de sol. El segundo, visite el Museo Nacional de Angkor, los Jardines de la Independencia Real y Wat Bo. Pasee por el Mercado Viejo antes de terminar el día en Pub Street. El tercero, explore Preah Khan, Ta Prohm, Pre Rup y Banteay Srei.
 faq:
-  - q: ¿Cómo debería moverme por Siem Reap durante este itinerario?
-    a: La mayoría de las paradas están a una distancia incómoda para ir a pie entre sí, especialmente entre los templos dentro del Parque Arqueológico de Angkor, así que conviene planear los traslados en tuk-tuk o coche entre parada y parada cada día.
+  - q: ¿Cómo me conviene moverme por Siem Reap y entre los templos?
+    a: El primer y el tercer día, utilice un tuk-tuk o un coche para los trayectos largos entre templos. El segundo puede ir a pie desde el museo hasta Pub Street, pasando por los jardines, Wat Bo y el Mercado Viejo.
   - q: ¿Cuánto tiempo debería destinar a cada templo?
-    a: Cada parada tiene su propio tiempo de visita incorporado, que va desde media hora aproximadamente en sitios más pequeños como la Puerta Sur hasta unas dos horas en el Museo Nacional de Angkor, así que conviene organizar cada día en función de esas franjas individuales.
-  - q: ¿Qué día recorre con más intensidad el Parque Arqueológico de Angkor?
-    a: Los días uno y tres se mantienen dentro del Parque Arqueológico de Angkor y las zonas de templos cercanas a Siem Reap, mientras que el día dos se traslada al centro de Siem Reap para visitar el museo, los jardines, una pagoda y el Mercado Antiguo.
-  - q: ¿Cuál es el mejor momento del día para visitar los templos donde se ve el atardecer?
-    a: Phnom Bakheng el primer día y Pre Rup el tercer día son conocidos como miradores de atardecer, por lo que conviene llegar con suficiente tiempo antes de que se vaya la luz.
-  - q: ¿Este itinerario implica mucho o poco caminar?
-    a: 'Es una mezcla: algunas paradas, como la conexión entre la Puerta Sur y Bayon, están a poca distancia a pie, pero muchas otras requieren traslado, así que no es un itinerario pensado solo para ir caminando.'
+    a: Reserve media hora para la Puerta Sur, algo más de una hora para Bayon y alrededor de una hora para Preah Khan. Dedique casi una hora a cada visita en Ta Prohm, Pre Rup y Banteay Srei, donde conviene detenerse en las tallas.
+  - q: ¿Cuántos días conviene dedicar a los templos de Angkor?
+    a: Dedique dos días a Angkor. Recorra Angkor Thom el primero y visite Preah Khan, Ta Prohm, Pre Rup y Banteay Srei el tercero. Entre ambos, pase un día en Siem Reap para conocer el museo, los jardines, Wat Bo y el Mercado Viejo.
+  - q: ¿Me conviene ver la puesta de sol en Phnom Bakheng o en Pre Rup?
+    a: Reserve la puesta de sol para Phnom Bakheng el primer día y calcule tiempo para la subida. El tercero, suba a la terraza de Pre Rup por la tarde para poder llegar a Banteay Srei y contemplar sus tallas con luz natural.
+  - q: ¿Tendré que caminar mucho?
+    a: Puede caminar de Bayon a Baphuon y de la Puerta Sur a Phnom Bakheng. El segundo día se recorre a pie, pero el tercero necesitará transporte entre los templos.
 days:
   - label: Los rostros y terrazas de Angkor Thom
-    intro: El primer día se centra en la ciudad amurallada de Angkor Thom, pasando de los numerosos rostros de piedra de Bayon a las terrazas más tranquilas de Baphuon antes de llegar a la calzada de la Puerta Sur. La jornada termina con un ascenso al santuario en la colina de Phnom Bakheng, conocido por sus vistas del atardecer.
-  - label: Mañanas de museo, noches junto al río
-    intro: El segundo día comienza tierra adentro, en el Museo Nacional de Angkor, en la avenida Vithei Preah Sihanouk, y luego se traslada a un espacio verde en los Jardines de la Independencia Real, sobre la Airport Road. Desde allí cruza hacia el barrio de Wat Bo para ver los murales de la antigua pagoda, antes de terminar en el Mercado Antiguo, junto al río, en la avenida Pokambor.
-  - label: Ruinas en la selva y un atardecer en el campo
-    intro: El tercer día se adentra más en el Parque Arqueológico de Angkor, comenzando en Preah Khan, con sus corredores, y continuando hacia las ruinas cubiertas de raíces de Ta Prohm. Por la tarde se sube a Pre Rup para disfrutar de su terraza al atardecer, antes de que la jornada termine, ya más lejos, en la arenisca tallada de Banteay Srei.
+    intro: Vea salir el sol sobre el agua desde la terraza de piedra de Srah Srang. En Angkor Thom, contemple los rostros de piedra de Bayon y suba a Baphuon. Deténgase en la calzada de la Puerta Sur antes de caminar hasta Phnom Bakheng para ver la puesta de sol.
+  - label: Del museo a los neones de Pub Street
+    intro: Pase la mañana en el Museo Nacional de Angkor. Pasee por los Jardines de la Independencia Real y siga a pie hasta Wat Bo para ver sus murales. Por la tarde, recorra el Mercado Viejo junto al río. Para la noche, Pub Street queda a un par de minutos a pie.
+  - label: Ruinas en la selva y tallas de arenisca
+    intro: Recorra por la mañana los largos corredores de Preah Khan. Por la tarde, siga el trazado de las raíces entre las ruinas de Ta Prohm y suba la empinada escalinata de Pre Rup. Reserve tiempo para el trayecto a Banteay Srei y para apreciar sus tallas de arenisca.
 whys:
-  siem-reap-bayon-temple: Bayon marca el inicio de la mañana con sus terrazas superiores de rostros de piedra, mejor aprovechadas en las primeras o últimas horas antes de que llegue el gentío del mediodía.
-  siem-reap-baphuon-temple: Justo al norte de Bayon, Baphuon ofrece una terraza en la cima que se mantiene menos concurrida que los sitios más destacados del parque, lo que la convierte en una parada complementaria fácil de sumar.
-  siem-reap-south-gate-angkor-thom: La calzada de la Puerta Sur es un acceso más tranquilo a Angkor Thom, que permite mirar de frente a los enormes rostros de piedra antes de continuar hacia la ciudad amurallada.
-  siem-reap-phnom-bakheng-temple: Phnom Bakheng cierra el día como el principal mirador de atardecer del parque, con una subida a la colina que recompensa la espera con una amplia vista sobre Angkor.
-  siem-reap-srah-srang: Una atracción valorada con 4.4 por los visitantes, incluida como parada en esta ruta.
-  kep-angkor-national-museum: Comenzar aquí aporta contexto sobre los templos de Angkor antes de verlos en persona, y su tranquilo horario de apertura lo convierte en una primera parada sencilla.
-  siem-reap-royal-independence-gardens: Este parque público a lo largo de la Airport Road es una pausa verde y sin prisas entre el museo y el barrio de templos de la tarde.
-  siem-reap-wat-bo: Una de las pagodas más antiguas de la ciudad, Wat Bo se mantiene tranquila incluso en temporada alta y suma murales del siglo XIX a una jornada dedicada principalmente a museos y mercados.
-  siem-reap-old-market: El Mercado Antiguo cierra el día junto al río, con pasillos de productos y textiles que resultan más fáciles de recorrer antes de que lleguen las multitudes de la noche.
-  siem-reap-pub-street: Una atracción valorada con 4.4 por los visitantes, incluida como parada en esta ruta.
-  siem-reap-preah-khan-temple: Los largos corredores de Preah Khan, invadidos por la selva, ofrecen un comienzo tranquilo a una jornada de recorrer templos, sobre todo porque se puede visitar sin problemas en una franja amplia del día.
-  siem-reap-ta-prohm-temple: Los corredores derrumbados y las raíces de árboles de Ta Prohm son la parada más emblemática del día, mejor recorrida en las primeras o últimas horas de la tarde para evitar las multitudes.
-  siem-reap-pre-rup-temple: La terraza superior de Pre Rup es uno de los mejores puntos del parque para ver el atardecer, así que llegar con tiempo para subir los escalones de laterita vale la pena.
-  siem-reap-banteay-srei-temple: Banteay Srei termina el día más lejos, dentro del Parque Arqueológico de Angkor, con tallados detallados que justifican el trayecto y una tranquila ventana entre semana para disfrutarlos.
+  siem-reap-srah-srang: Desde la terraza de piedra, entre las serpientes naga, verá salir el sol justo al otro lado del embalse. Llegue al amanecer para ver la luz suave reflejada en el agua en calma.
+  siem-reap-bayon-temple: Tras el amanecer en el embalse, suba a las terrazas superiores de Bayon. La luz de la mañana realza los rostros de piedra antes de que lleguen las multitudes del mediodía.
+  siem-reap-baphuon-temple: Camine siete minutos hacia el norte desde Bayon hasta Baphuon. La subida es empinada, pero en la terraza de la cima suele haber menos gente que en las terrazas superiores de Bayon.
+  siem-reap-south-gate-angkor-thom: Al salir de Angkor Thom, deténgase en la calzada para mirar de frente a los gigantes de piedra. Desde aquí puede seguir a pie hasta Phnom Bakheng.
+  siem-reap-phnom-bakheng-temple: Suba al santuario de la colina para contemplar la panorámica de Angkor al atardecer. En la cima suele haber bastante gente, sobre todo los fines de semana.
+  kep-angkor-national-museum: Dedique un par de horas a conocer la historia de los templos que vio ayer antes de adentrarse mañana en Angkor. Por la mañana, las salas están más tranquilas antes de que lleguen los autobuses turísticos.
+  siem-reap-royal-independence-gardens: A siete minutos a pie del museo encontrará los jardines de Airport Road. Dé un paseo por el parque antes de que los vecinos salgan a caminar al atardecer, sobre todo los fines de semana.
+  siem-reap-wat-bo: En Wat Bo podrá contemplar con calma los murales del siglo XIX incluso en temporada alta. Vista con discreción, pues los monjes siguen viviendo y rezando aquí.
+  siem-reap-old-market: Recorra por la tarde los puestos de productos frescos y tejidos junto al río, antes de que los pasillos se llenen de gente que sale a cenar.
+  siem-reap-pub-street: Cuando se enciendan los neones, elija una mesa en la acera para tomar algo o comer una pizza. Llegue al caer la tarde si quiere pasear por las calles laterales antes de que se llenen los bares.
+  siem-reap-preah-khan-temple: Hoy no hace falta madrugar para ver amanecer. Venga a media mañana entre semana y dedique una hora a recorrer los largos corredores invadidos por la selva.
+  siem-reap-ta-prohm-temple: Después de recorrer las galerías de Preah Khan, busque las raíces de las ceibas y las higueras estranguladoras entre los corredores derrumbados de Ta Prohm. Reserve casi una hora para pasear y hacer fotos.
+  siem-reap-pre-rup-temple: Suba por los empinados escalones de laterita hasta la terraza superior por la tarde, antes de que llegue la gente a ver la puesta de sol. Aún queda un buen trecho en coche hasta Banteay Srei.
+  siem-reap-banteay-srei-temple: Reserve casi una hora al final de la tarde para apreciar los detalles de las tallas de arenisca. Entre semana suele haber menos visitantes a esas alturas de la tarde.
 rainWhys: {}
 ---

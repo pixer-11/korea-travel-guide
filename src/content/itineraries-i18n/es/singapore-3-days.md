@@ -1,38 +1,39 @@
 ---
 lang: es
 slug: singapore-3-days
-sourceHash: 31a4183033f4a75f4f3020723494ec22b15880f8
+sourceHash: 44eb1a3da6b8ed88a63f66608a6e044952d7680d
+sourceText: 35d6706d0c913309f68873df9a10abba07aea484
 title: 'Itinerario de 3 días por Singapur: Marina Bay, los jardines de Jurong y la costa este'
-description: Un itinerario de 3 días por Singapur que recorre los jardines y calles patrimoniales de Marina Bay, los lagos y jardines de Jurong, y termina en las playas y mercados de la costa este.
-quickAnswer: 'Este es un itinerario de 3 días por Singapur: el primer día abarca los jardines de Marina Bay, una parada para comer en Marina Bay Sands y la calle Bussorah en Kampong Glam; el segundo día se dedica por completo a los jardines y lagos de Jurong; el tercer día avanza por la costa este, desde un parque frente a la playa hasta un mercado húmedo y un parque de barrio en Katong.'
+description: Recorra los jardines de Marina Bay y las calles históricas de Kampong Glam, pasee junto al lago Jurong y visite un templo en Katong y un mercado por la mañana antes de ir a la playa.
+quickAnswer: El primer día, recorra los jardines de Marina Bay, coma en Bussorah Street y vuelva a la bahía para ver el espectáculo de luces de Supertree Grove y tomar algo en Le Noir. El segundo, pasee por Jurong Lake Gardens y Chinese Garden antes de visitar el Singapore Discovery Centre. El tercero, visite el templo Sri Senpaga Vinayagar y Pasar Geylang Serai y pase la tarde en East Coast Park.
 faq:
-  - q: ¿Cómo moverse durante este itinerario de 3 días por Singapur?
-    a: Algunas paradas están lo bastante cerca como para ir caminando, como el tramo entre Jurong Lake Gardens y el Japanese Garden, mientras que otras, como el salto de East Coast Park a Pasar Geylang Serai, quedan fuera del alcance a pie y requieren transporte.
-  - q: ¿Es un itinerario con mucha caminata?
-    a: Hay bastante caminata dentro de las paradas de cada día, sobre todo por los jardines del primer y segundo día, así que vale la pena llevar calzado cómodo.
+  - q: ¿Qué trayectos puedo hacer a pie en Singapur y cuándo me conviene usar el transporte público?
+    a: Vaya a pie de Jurong Lake Gardens a Chinese Garden y tome el transporte público hasta el Singapore Discovery Centre. El último día, camine del templo a Pasar Geylang Serai y siga en transporte público hasta East Coast Park.
+  - q: ¿Tendré que caminar mucho?
+    a: Sí, sobre todo en los jardines de los dos primeros días. Lleve calzado cómodo para recorrer Gardens by the Bay la primera mañana y pasear junto al lago Jurong al día siguiente.
   - q: ¿Cuál es la mejor manera de organizar cada día?
-    a: Cada día está estructurado alrededor de una parada por la mañana, otra por la tarde y otra por la noche (el primer día suma además una parada para el almuerzo), así que conviene tomarlo como una jornada completa pero manejable, sin apresurarse entre una parada y otra.
-  - q: ¿Qué pasa con el plan si llueve?
-    a: Los días 1 y 2 tienen una alternativa indicada para días de lluvia; el otro día no la tiene, así que los planes de esa jornada se mantendrían como estaban previstos.
+    a: Dedique cuatro horas a los jardines de la bahía la primera mañana y reserve la noche para el espectáculo de luces y Le Noir. El segundo día, deje dos horas y media para el Singapore Discovery Centre después de los jardines. El tercero, vaya al mercado por la mañana y reserve cuatro horas para la costa.
+  - q: ¿Adónde puedo ir si llueve?
+    a: Consulte el plan del día. Si hay algún lugar bajo techo al que pueda ir en su lugar, lo encontrará allí indicado.
   - q: ¿Conviene reservar algo para el primer día?
-    a: La parada en Le Noir es conocida y muy popular, así que vale la pena reservar con anticipación si se quiere conseguir mesa.
+    a: Si le apetece tomar una copa y picar algo después del espectáculo de luces, reserve mesa en Le Noir. Es un bar muy concurrido.
 days:
-  - label: Jardines, cielo y calles patrimoniales
-    intro: El primer día comienza en los jardines frente al mar de Marina Bay, seguido de un bocado en Le Noir, dentro de Marina Bay Sands; luego regresa al Supertree Grove para su espectáculo de luces nocturno, y cierra con una cena relajada en Bussorah Street, en Kampong Glam.
+  - label: Jardines de Marina Bay y calles de Kampong Glam
+    intro: Pase la mañana en Gardens by the Bay y, por la tarde, coma en Kampong Glam Cafe, en Bussorah Street. Regrese a Supertree Grove para ver el espectáculo nocturno de luces y siga a pie hasta Le Noir, en Marina Bay Sands, para tomar algo y probar unos platos pequeños.
   - label: Los lagos y jardines de Jurong
-    intro: El segundo día se dirige a Jurong, comenzando con las exhibiciones interactivas del Singapore Discovery Centre, para luego relajarse recorriendo la amplia extensión verde de Jurong Lake Gardens, y terminar con un tranquilo paseo vespertino por el Japanese Garden.
-  - label: De la costa este a Katong
-    intro: El tercer día comienza en la arena y los senderos para bicicleta de East Coast Park, se adentra tierra adentro para recorrer los puestos de Pasar Geylang Serai, y concluye con una tranquila visita vespertina al Katong Park, en Fort Road.
+    intro: Empiece por la pasarela del humedal y los senderos junto al lago de Jurong Lake Gardens. Por la tarde, cruce los puentes de piedra de Chinese Garden y diríjase al Singapore Discovery Centre para disfrutar de sus exposiciones interactivas.
+  - label: Del templo de Katong a la costa este
+    intro: Admire las tallas de la torre de entrada del templo Sri Senpaga Vinayagar, en Katong. Camine después hasta Pasar Geylang Serai para recorrer los puestos en plena actividad matutina. Pase la tarde entre la playa y el carril bici de East Coast Park.
 whys:
-  marina-bay-gardens-by-the-bay: Este parque frente al mar marca el inicio de la mañana con su Supertree Grove, sus invernaderos y sus amplias zonas ajardinadas, y tiene suficiente contenido como para ocupar una buena parte del día.
-  marina-bay-le-noir: Un rincón con ambiente artístico y de atmósfera sugerente dentro de Marina Bay Sands, ideal para una pausa de mediodía con platos pequeños, a solo unos pasos de los jardines.
-  bugis-supertree-grove: Volver aquí por la tarde permite quedarse cerca para disfrutar del espectáculo nocturno gratuito de luces y sonido sin tener que hacer un largo trayecto de regreso más tarde.
-  kampong-glam-kampong-glam-cafe: Una cena rápida e informal en la peatonal Bussorah Street cierra el día con un agradable ambiente para observar a la gente en una de las calles patrimoniales de Singapur.
-  jurong-singapore-discovery-centre: Las exhibiciones interactivas sobre el pasado y el futuro de Singapur ofrecen un comienzo ameno para el día en Jurong.
-  jurong-jurong-lake-gardens: Al ser el parque más grande de Singapur fuera del centro de la ciudad, su pasarela sobre el humedal y sus senderos junto al lago merecen una visita larga y sin prisas.
-  jurong-chinese-garden: Una atracción valorada con 4.4 por los visitantes, incluida como parada en esta ruta.
-  katong-east-coast-park: Un largo tramo frente a la playa, ideal para una mañana relajada en bicicleta, patinando o disfrutando de una comida de mariscos.
-  katong-sri-senpaga-vinayagar-temple: Una atracción valorada con 4.8 por los visitantes, incluida como parada en esta ruta.
-  dempsey-hill-pasar-geylang-serai: Este mercado húmedo y centro de puestos de comida ofrece un cambio de ritmo, y es mejor recorrerlo mientras los puestos y el centro de comida siguen en actividad.
+  marina-bay-gardens-by-the-bay: Dedique cuatro horas de la mañana a pasear bajo los superárboles y recorrer los jardines junto al agua. Cuando quiera refrescarse, entre en los invernaderos climatizados.
+  kampong-glam-kampong-glam-cafe: Busque una mesa al aire libre en Bussorah Street antes de la hora punta de la cena. Mientras come unos fideos o pollo frito, podrá ver pasar a la gente por la calle peatonal.
+  bugis-supertree-grove: Vuelva por la noche para ver Garden Rhapsody, cuando los superárboles se iluminan al ritmo de la música. Busque sitio en el césped antes de que se llene de gente.
+  marina-bay-le-noir: Desde el espectáculo de luces hay 11 minutos a pie hasta este bar de Marina Bay Sands decorado con obras de arte. Reserve mesa para tomar un cóctel y picar algo.
+  jurong-jurong-lake-gardens: Salga temprano para recorrer con tranquilidad la pasarela del humedal. Con dos horas y media tendrá tiempo también para pasear por los senderos junto al lago.
+  jurong-chinese-garden: A un corto paseo del lago encontrará puentes de piedra en arco y pagodas. Por la tarde, complete el circuito entre estanques y patios antes de pasar a las exposiciones bajo techo.
+  jurong-singapore-discovery-centre: Después de los jardines, dedique dos horas y media a las exposiciones interactivas sobre la defensa, la historia y el futuro de Singapur. Entre semana suele haber menos gente a última hora de la tarde.
+  katong-sri-senpaga-vinayagar-temple: Busque a Ganesha y a su ratón entre las figuras de la torre de entrada de cinco pisos. Una mañana entre semana podrá contemplar las tallas y recorrer el patio con más calma.
+  dempsey-hill-pasar-geylang-serai: Vaya a pie desde el templo por la mañana para ver la pesca del día en los puestos de pescado. Pruebe algo en los puestos de comida antes de salir hacia la playa.
+  katong-east-coast-park: Después del mercado tendrá cuatro horas para recorrer la costa en bicicleta o en patines y probar el cangrejo con chile. Las tardes entre semana son más tranquilas que las del fin de semana.
 rainWhys: {}
 ---

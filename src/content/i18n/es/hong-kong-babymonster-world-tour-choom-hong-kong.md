@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-babymonster-world-tour-choom-hong-kong
-srcHash: 'cb164c4b47ea'
+srcHash: '99f185b06310'
 title: 'BABYMONSTER World Tour: CHOOM (Hong Kong): fechas, entradas y recinto (Hong Kong)'
 description: 'Del 8 al 10 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau.'
 quickAnswer: 'Del 8 al 10 de enero de 2027, BABYMONSTER World Tour: CHOOM (Hong Kong) llega al AsiaWorld-Arena, dentro del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Para llegar, lo más cómodo es el Airport Express del MTR hasta la estación AsiaWorld-Expo, que deja al público a las puertas del recinto. La mayoría de los fans se aloja en Tung Chung o en los hoteles del aeropuerto, así el regreso de madrugada es corto.'
@@ -63,7 +63,7 @@ El idioma local es el cantonés, pero toda la señalización del MTR y de los pa
 
 Como el concierto queda lejos de las zonas hoteleras de la ciudad, muchos visitantes pasan la jornada en el oeste. Tung Chung ofrece mucho que hacer y desde la estación puede tomar el autobús S1 hasta AsiaWorld-Expo.
 
-- **Ngong Ping 360**, el teleférico que sube desde Tung Chung hasta el Buda Tian Tan y el monasterio Po Lin. La excursión ocupa medio día.
+- **Ngong Ping 360**, el teleférico que sube desde Tung Chung hasta el Buda Tian Tan y el monasterio Po Lin. La excursión ocupa medio día. Cierra por mantenimiento del 12 al 15 de enero de 2027.
 - **Citygate Outlets**, el centro comercial situado justo encima de la estación de Tung Chung, ideal para comer, ir de compras o sentarse a resguardo del frío.
 - **Tai O**, el pueblo pesquero de casas sobre pilotes en la costa occidental de Lantau, al que se llega en autobús desde Tung Chung.
 

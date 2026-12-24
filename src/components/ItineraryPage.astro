@@ -224,7 +224,8 @@ const dec = (n: string) => (lang === 'es' ? n.replace('.', ',') : n);
 
 function formatDwell(min: number): string {
   // "min"/"h" are words, not symbols — they have to follow the page language.
-  if (min < 60) return `~${min}${t('itin.unitMin')}`;
+  // A stored 53 (guides say "45–60 minutes") read as a machine's answer.
+  if (min < 58) return `~${Math.round(min / 5) * 5}${t('itin.unitMin')}`;
   const hours = Math.round((min / 60) * 2) / 2;
   const hStr = Number.isInteger(hours) ? String(hours) : dec(hours.toFixed(1));
   return `~${hStr}${t('itin.unitHour')}`;
@@ -336,26 +337,23 @@ const [titleA, titleB] = (() => {
   const i = title.search(/[:：]/);
   return i > 0 ? [title.slice(0, i + 1), title.slice(i + 1).trim()] : [title, ''];
 })();
-// Counted over what the page shows by default: the normal pace keeps the first
-// four stops of a day (the filter script hides the rest), so a fifth stop must
-// not add hours, kilometres or a booking the reader cannot see.
-const shownByDefault = (si: number) => !paceCanChangeSomething || si < 4;
-const everyStop = days.flatMap((day: any) => day.stops.filter((_: any, si: number) => shownByDefault(si)));
+// The normal pace shows the whole day (12-25). It used to hide a fifth stop
+// that the day's title, intro and quick answer all speak of, and at Buenos
+// Aires and Florence no pace on offer could bring it back.
+const everyStop = days.flatMap((day: any) => day.stops);
 const dwellHours = Math.round((everyStop.reduce((n: number, s: any) => n + (s.dwellMin || 0), 0) / 60) * 2) / 2;
-const walkKm = Math.round(days.flatMap((day: any) => day.stops.filter((_: any, si: number) => shownByDefault(si + 1)))
+const walkKm = Math.round(everyStop
   .reduce((n: number, s: any) => n + (s.walkToNext && !s.walkToNext.transit ? s.walkToNext.km : 0), 0) * 10) / 10;
 // "Book ahead": the stop's own (vetted) guide recommends booking — read
 // sentence by sentence from the English body (lib/bookAhead.mjs).
 // Every candidate is rendered; the filter script hides the ones whose stop the
-// chosen pace hides (a packed day's fifth stop was never listed — Codex D6,
-// 10-01). The hero number counts the default pace, like the hours above it.
+// relaxed pace hides.
 const bookAll = days.flatMap((day: any, di: number) => day.stops
   .filter((s: any) => recommendsBooking(String(s.post.body ?? '')))
   .map((s: any) => ({ slug: s.post.id, di, label: shortPlaceLabel(postTitleFor(s.post), lang) || s.post.data.place?.name || postTitleFor(s.post) })));
-const bookAhead = days.flatMap((day: any, di: number) => day.stops
-  .filter((s: any, si: number) => shownByDefault(si) && recommendsBooking(String(s.post.body ?? '')))
-  .map((s: any) => ({ slug: s.post.id, di })));
 const bookSet = new Set(bookAll.map((b: any) => b.slug));
+// 22,5 h in Spanish, as the walks further down already have it.
+const num = (n: number) => (lang === 'es' ? String(n).replace('.', ',') : String(n));
 // City pass card (lib/gocity.mjs): only on plans whose paid stops the pass
 // covers, naming them in this plan's order; a stop the plan no longer has is
 // not listed, and fewer than two left drops the card.
@@ -405,10 +403,11 @@ const coverImage = mosaic[0]?.src;
         <h1 class="ith-h1">{titleA}{titleB && <span>{titleB}</span>}</h1>
         {quickAnswer && <p class="ith-dek">{itineraryLead(quickAnswer, lang)}</p>}
         <div class="ith-stats">
-          <div><small>{u('statPlaces')}</small><strong>{u('statN', { n: allStopPosts.length })}</strong></div>
-          {dwellHours > 0 && <div><small>{u('statDwell')}</small><strong>{u('statDwellV', { h: dwellHours })}</strong></div>}
-          {walkKm >= 1 && <div><small>{u('statWalk')}</small><strong>{u('statWalkV', { km: walkKm })}</strong></div>}
-          {bookAhead.length > 0 && <div class="ith-stat--peach"><small>{u('statBook')}</small><strong>{u('statN', { n: bookAhead.length })}</strong></div>}
+          {/* data-stat: the pace filter counts these again from what it leaves on the page. */}
+          <div><small>{u('statPlaces')}</small><strong data-stat="places" data-text={u('statN', { n: '{v}' })}>{u('statN', { n: allStopPosts.length })}</strong></div>
+          {dwellHours > 0 && <div><small>{u('statDwell')}</small><strong data-stat="dwell" data-text={u('statDwellV', { h: '{v}' })}>{u('statDwellV', { h: num(dwellHours) })}</strong></div>}
+          {walkKm >= 1 && <div><small>{u('statWalk')}</small><strong data-stat="walk" data-text={u('statWalkV', { km: '{v}' })}>{u('statWalkV', { km: num(walkKm) })}</strong></div>}
+          {bookAll.length > 0 && <div class="ith-stat--peach"><small>{u('statBook')}</small><strong data-stat="book" data-text={u('statN', { n: '{v}' })}>{u('statN', { n: bookAll.length })}</strong></div>}
         </div>
         <p class="itin-trust">
           ✓ {t('itin.trustStrip').replace('{date}', updated.toLocaleDateString(localeCodes[lang], { year: 'numeric', month: 'long', day: 'numeric' }))}
@@ -458,18 +457,14 @@ const coverImage = mosaic[0]?.src;
         <details class="ith-more" name="itin-filters">
           <summary>{t('itin.filterTitle')}</summary>
           <div class="ith-more-grid">
-            {/* Pace only ever trims a day's trailing stops (relaxed keeps 3, normal
-                keeps 4), so on an itinerary whose busiest day already has 3 stops
-                every option renders the identical plan — shown only when it can
-                actually change something. */}
+            {/* Relaxed keeps the first three stops of a day, normal the whole day,
+                so on an itinerary whose busiest day has three stops both render
+                the identical plan — shown only when it can change something. */}
             {paceCanChangeSomething && (
               <fieldset>
                 <legend>{t('itin.pace')}</legend>
                 <label><input type="radio" name="pace" value="relaxed" /> {t('itin.paceRelaxed')}</label>
                 <label><input type="radio" name="pace" value="normal" checked /> {t('itin.paceNormal')}</label>
-                {d.packedAvailable && (
-                  <label><input type="radio" name="pace" value="packed" /> {t('itin.pacePacked')}</label>
-                )}
               </fieldset>
             )}
             <fieldset>
@@ -562,6 +557,7 @@ const coverImage = mosaic[0]?.src;
                   data-open-on={cal.openOn || undefined}
                   data-closed-on={cal.closedOn || undefined}
                   data-dwell={stop.dwellMin}
+                  data-book={bookSet.has(post.id) ? '1' : undefined}
                 >
                   <div class="itin-stop-thumb">
                     <span class="itin-slot-badge">{t(`itin.slot.${stop.slot}` as any)}</span>
@@ -719,7 +715,7 @@ const coverImage = mosaic[0]?.src;
             ))}
           </ul>
           <a class="ith-btn" href={klookHref('itinerary_side')} target="_blank" rel="sponsored noopener">{u('bookCta')}</a>
-          <p class="ith-book-count" data-book-count-text>{u('bookCount', { d: 0, n: bookAhead.length })}</p>
+          <p class="ith-book-count" data-book-count-text>{u('bookCount', { d: 0, n: bookAll.length })}</p>
         </section>
       )}
       {pass && passStops.length >= 2 && (
@@ -1229,7 +1225,7 @@ const coverImage = mosaic[0]?.src;
     const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
     const locale = form.dataset.locale || 'en';
     const tWalk = form.dataset.tWalkLeg || '~{min} min walk ({km} km)';
-    const tTransit = form.dataset.tTransitLeg || 'Take the subway or a taxi';
+    const tTransit = form.dataset.tTransitLeg || 'Take public transport or a taxi';
     const tClosedWarning = form.dataset.tClosedWarning || '';
     const tClosedWarningNoSwap = form.dataset.tClosedWarningNoSwap || '';
     const tOpenException = form.dataset.tOpenException || '';
@@ -1243,8 +1239,8 @@ const coverImage = mosaic[0]?.src;
     // water-crossing detection here (that reads a post's body text, which
     // isn't available client-side) — a real limitation, but this path only
     // ever runs for a stop pair the pace filter newly made adjacent, which
-    // never happens under today's thresholds (relaxed/normal/packed only ever
-    // truncate a day's trailing stops — see below). Kept correct and defensive
+    // never happens under today's thresholds (relaxed only ever truncates a
+    // day's trailing stops — see below). Kept correct and defensive
     // for future itinerary shapes anyway. ----
     const WALK_KMH = 4.5;
     const DETOUR_FACTOR = 1.3;
@@ -1459,8 +1455,9 @@ const coverImage = mosaic[0]?.src;
       const party = (form!.querySelector('input[name=party]:checked') as HTMLInputElement | null)?.value || '';
       const interests = Array.from(form!.querySelectorAll('input[name=interest]:checked')).map((el) => (el as HTMLInputElement).value);
       const arrivalVal = (form!.querySelector('input[name=arrival]') as HTMLInputElement | null)?.value || '';
-      const paceThreshold = pace === 'relaxed' ? 3 : pace === 'packed' ? Infinity : 4;
+      const paceThreshold = pace === 'relaxed' ? 3 : Infinity;
       const arrivalDate = arrivalVal ? parseLocalDate(arrivalVal) : null;
+      const shown = { places: 0, dwell: 0, walk: 0, book: 0 };
 
       document.querySelectorAll('.itin-day').forEach((daySectionEl, dayIdx) => {
         const daySection = daySectionEl as HTMLElement;
@@ -1471,7 +1468,7 @@ const coverImage = mosaic[0]?.src;
         // walk figure renders no row, so a plain list of rows would misalign.
         const legs = stops.map((s) => (s.nextElementSibling?.classList.contains('itin-leg') ? s.nextElementSibling : undefined)) as HTMLElement[];
 
-        // Pace: relaxed hides priority>3, normal >4, packed shows all.
+        // Pace: relaxed hides priority>3, normal shows the whole day.
         stops.forEach((stopEl) => {
           stopEl.hidden = Number(stopEl.dataset.priority) > paceThreshold;
         });
@@ -1486,6 +1483,12 @@ const coverImage = mosaic[0]?.src;
         });
 
         const effectiveLegs = updateDayLegs(stops, legs);
+        stops.filter((s) => !s.hidden).forEach((s) => {
+          shown.places++;
+          shown.dwell += Number(s.dataset.dwell) || 0;
+          if (s.dataset.book) shown.book++;
+        });
+        effectiveLegs.forEach((leg) => { if (leg && !leg.transit) shown.walk += leg.km; });
 
         // The day's map follows the pace too: it routed through every stop,
         // the hidden ones included (Codex D6, 10-01).
@@ -1577,6 +1580,17 @@ const coverImage = mosaic[0]?.src;
           });
         }
       });
+
+      // The numbers under the title, counted as the server counts them: with the relaxed
+      // pace they went on promising the hours and the bookings of stops no longer listed.
+      const stat = (key: string, value: number) => {
+        const el = document.querySelector<HTMLElement>(`.ith-stats [data-stat="${key}"]`);
+        if (el) el.textContent = (el.dataset.text || '{v}').replace('{v}', locale.startsWith('es') ? String(value).replace('.', ',') : String(value));
+      };
+      stat('places', shown.places);
+      stat('dwell', Math.round((shown.dwell / 60) * 2) / 2);
+      stat('walk', Math.round(shown.walk * 10) / 10);
+      stat('book', shown.book);
     }
 
     form.addEventListener('change', () => {

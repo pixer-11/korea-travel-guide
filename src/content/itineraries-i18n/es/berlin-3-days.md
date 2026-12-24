@@ -1,37 +1,38 @@
 ---
 lang: es
 slug: berlin-3-days
-sourceHash: 4a94e57cfcfc5ad350210e5ab86c2fe54cc0e279
+sourceHash: ae624f43bad0c37a071adfbe8ae2869395bf9bc4
+sourceText: 031a554868ad70f57b549c9a0fb28e1e846d7cb8
 title: 'Berlín en 3 días: itinerario por la Isla de los Museos, el Tiergarten y Teufelsberg'
-description: Un itinerario de 3 días por Berlín que va desde la Isla de los Museos y Alexanderplatz hasta el Tiergarten y el parque en la colina de Kreuzberg, para luego llegar hasta Friedrichstraße, la Puerta de Brandeburgo y las alturas boscosas de Teufelsberg.
-quickAnswer: 'Este es un itinerario de 3 días por Berlín: el primer día recorre la Catedral de Berlín y el Neues Museum en la Isla de los Museos antes de terminar en Alexanderplatz; el segundo día va del Tiergarten a un almuerzo en Kreuzberg y al Viktoria Park; el tercer día transcurre desde una librería en Friedrichstraße hasta la Puerta de Brandeburgo y finaliza en Teufelsberg, en el bosque de Grunewald.'
+description: Dedique tres días en Berlín a explorar la Isla de los Museos, pasear por el Tiergarten y subir a la colina de Kreuzberg. Desde Friedrichstraße y la Puerta de Brandeburgo, adéntrese en el bosque de Grunewald hasta Teufelsberg.
+quickAnswer: El primer día, visite la Catedral de Berlín y el Neues Museum por la mañana y siga a pie hasta Alexanderplatz. El segundo, pasee por el Tiergarten, almuerce un kebab en Kreuzberg y suba por el Viktoria Park por la tarde. Dedique la última mañana a la librería de Friedrichstraße y a la Puerta de Brandeburgo, y la tarde a Teufelsberg, en el bosque de Grunewald.
 faq:
-  - q: ¿Cómo moverme durante este itinerario de 3 días por Berlín?
-    a: La mayoría de las paradas indican acceso cercano a U-Bahn o S-Bahn, y se recomienda usar el transporte público para los trayectos más largos, como el que va desde la Catedral de Berlín en adelante el primer día y del Tiergarten al almuerzo el segundo día, ya que esas distancias superan lo que resulta cómodo caminar.
-  - q: ¿Qué paradas son más tranquilas para evitar las multitudes?
-    a: Varias paradas señalan momentos más tranquilos entre semana por la mañana o temprano los fines de semana, entre ellas la Catedral de Berlín, el Tiergarten, Mustafa's Gemüse Kebap, el Viktoria Park y Dussmann das KulturKaufhaus, así que organizar el día con un inicio temprano ayuda en esos puntos.
-  - q: ¿Hay algún día que deba planificar según el horario del Neues Museum?
-    a: Sí, el Neues Museum no abre los lunes, así que conviene comprobar que el primer día caiga en otro día de la semana antes de confirmar el plan.
+  - q: ¿Qué trayectos puedo hacer a pie en Berlín y cuándo conviene tomar el tren?
+    a: El primer día puede ir a pie. De la Catedral de Berlín al Neues Museum hay cinco minutos y de allí a Alexanderplatz, otros 19. El segundo día, use el transporte público del Tiergarten a Kreuzberg. El tercero, camine hasta la Puerta de Brandeburgo y tome el S-Bahn hasta Heerstraße para subir a pie a Teufelsberg.
+  - q: ¿Cuándo hay menos gente en los lugares que voy a visitar en Berlín?
+    a: La Catedral de Berlín y Dussmann das KulturKaufhaus están más tranquilos por las mañanas entre semana. El fin de semana, llegue temprano al Tiergarten y almuerce en Mustafa's Gemüse Kebap antes de que crezca la cola por la tarde. La cima del Viktoria Park suele llenarse las tardes del fin de semana.
+  - q: ¿Qué día de la semana conviene evitar para visitar el Neues Museum?
+    a: Evite el lunes. Si puede, vaya de martes a viernes, ya que el Neues Museum se llena los fines de semana.
   - q: ¿Cuánto tiempo debería reservar para Teufelsberg?
-    a: Teufelsberg requiere más tiempo que la mayoría de las demás paradas de este itinerario, así que dedícale una buena parte de la tarde-noche y usa calzado resistente para la subida.
+    a: Reserve dos horas y media de la tarde para Teufelsberg. Lleve calzado de suela resistente para subir por el bosque desde la estación de Heerstraße.
   - q: ¿Qué pasa si llueve durante el viaje?
-    a: El primer y el segundo día cuentan cada uno con una alternativa bajo techo para días de lluvia, mientras que las paradas del tercer día en Dussmann das KulturKaufhaus y la Puerta de Brandeburgo ya ofrecen cierta flexibilidad entre espacios interiores y al aire libre.
+    a: Consulte el plan del día. Si hay algún lugar bajo techo que pueda visitar en su lugar, allí lo encontrará. Tenga en cuenta que para subir a Teufelsberg hay que caminar por el bosque.
 days:
   - label: De la Isla de los Museos a Alexanderplatz
-    intro: El primer día se mantiene cerca de Am Lustgarten y Bodestraße antes de terminar en Alexanderplatz, en Mitte. Combina la cúpula y la cripta de la Catedral de Berlín con las amplias colecciones del Neues Museum, para luego cerrar con los emblemas al aire libre de Alexanderplatz.
-  - label: Del verdor del Tiergarten a las alturas de Kreuzberg
-    intro: El segundo día comienza entre los lagos y senderos del Tiergarten, para luego cruzar hacia Kreuzberg y hacer una parada para comer kebab en Mehringdamm, seguida de una subida al atardecer por el Viktoria Park. Es un recorrido que va de amplias zonas verdes a un barrio conocido por sus vistas desde la colina.
-  - label: De Friedrichstraße a las alturas boscosas de Grunewald
-    intro: El tercer día comienza en una librería de varios pisos en Friedrichstraße, continúa hacia la Puerta de Brandeburgo en Pariser Platz y termina, ya lejos del centro, en Teufelsberg, dentro del bosque de Grunewald. Es un día que va del denso centro de Mitte a los bosques tranquilos en las afueras de la ciudad.
+    intro: Por la mañana, suba a la cúpula de la Catedral de Berlín y visite la cripta de los Hohenzollern. A cinco minutos a pie encontrará el Neues Museum, donde podrá ver el busto de Nefertiti. Por la tarde, camine hasta Alexanderplatz y busque el Reloj Mundial.
+  - label: Los lagos del Tiergarten y la subida a Kreuzberg
+    intro: Pase la mañana entre los lagos y praderas del Tiergarten y vaya a Mehringdamm, en Kreuzberg, para almorzar un kebab. Por la tarde, camine hasta el Viktoria Park y suba junto a la cascada hasta el monumento de la cima.
+  - label: De Friedrichstraße a Teufelsberg
+    intro: Dedique una hora a curiosear en la librería de Friedrichstraße y, antes del mediodía, camine hasta Pariser Platz para ver la Puerta de Brandeburgo. Por la tarde, tome el S-Bahn hasta Heerstraße y suba a Teufelsberg por el sendero del bosque de Grunewald.
 whys:
-  berlin-berlin-cathedral: La Catedral de Berlín marca el inicio de la mañana en la Isla de los Museos, con su órgano, su recorrido por la cúpula y su cripta incluidos en una sola entrada.
-  berlin-neues-museum: El Neues Museum alberga el busto de Nefertiti y colecciones egipcias y prehistóricas dentro de una notable reconstrucción de un edificio del siglo XIX, lo que justifica la visita más larga justo al lado.
-  berlin-alexanderplatz: Alexanderplatz cierra el día con su amplia plaza, el Reloj Mundial y las fachadas de la época de la RDA, y queda a poca distancia a pie de otros lugares emblemáticos del centro.
-  berlin-tiergarten: Los lagos, praderas y la Columna de la Victoria del Tiergarten ofrecen un inicio de día amplio y verde en uno de los parques más grandes de la ciudad.
-  berlin-mustafa-s-gemuse-kebap: Mustafa's Gemüse Kebap es un conocido quiosco de kebabs en Kreuzberg, una parada rápida y práctica para almorzar entre la mañana y la tarde.
-  berlin-viktoria-park: El Viktoria Park corona el día con la cima de Kreuzberg, el monumento de hierro fundido de Schinkel y una cascada artificial, además de la opción de bajar a pasear por el Bergmannkiez.
-  berlin-dussmann-das-kulturkaufhaus: Dussmann das KulturKaufhaus es una tienda de varios pisos dedicada a libros, música y cine, ideal para un comienzo de día sencillo y relajado cerca de la estación de Friedrichstraße.
-  berlin-brandenburg-gate: La Puerta de Brandeburgo es un emblema gratuito y al aire libre en Pariser Platz, una parada imprescindible con fácil acceso en transporte público.
-  berlin-teufelsberg: La antigua estación de escucha de Teufelsberg, en lo alto de una colina boscosa de escombros, cierra el día con una visita más larga y llena de ambiente en el Grunewald.
+  berlin-berlin-cathedral: Alce la vista para ver el órgano de 7.269 tubos y suba los 270 escalones hasta la galería de la cúpula. Con la misma entrada puede bajar a la cripta de los Hohenzollern.
+  berlin-neues-museum: A cinco minutos a pie de la catedral, el Neues Museum merece el resto de la mañana. Reserve dos horas y media para el busto de Nefertiti, las salas egipcias y los hallazgos prehistóricos.
+  berlin-alexanderplatz: Después de una mañana bajo techo, estire las piernas de camino a Alexanderplatz. Dedique 45 minutos a recorrer la plaza y observar el Reloj Mundial y las fachadas de la época de la RDA.
+  berlin-tiergarten: Dedique dos horas de la mañana a pasear junto a los lagos y las praderas y a ver la Columna de la Victoria. El fin de semana conviene madrugar, antes de que se llenen los senderos.
+  berlin-mustafa-s-gemuse-kebap: Antes de caminar hasta el Viktoria Park, pruebe el kebab de pollo con abundantes verduras a la parrilla. Reserve 45 minutos para almorzar y evite el viernes, cuando empiezan a servir más tarde.
+  berlin-viktoria-park: Desde el quiosco de kebabs hay 14 minutos a pie hasta el Viktoria Park. Reserve una hora y media de la tarde para subir junto a la cascada artificial hasta el monumento de hierro fundido que diseñó Schinkel en la cima de Kreuzberg.
+  berlin-dussmann-das-kulturkaufhaus: Vaya una mañana entre semana, cuando hay poca gente. Antes de salir a pie hacia la Puerta de Brandeburgo, tiene una hora para recorrer las distintas plantas de libros, música y cine.
+  berlin-brandenburg-gate: Camine desde la librería hasta Pariser Platz por la mañana para tener más posibilidades de fotografiar la Puerta de Brandeburgo sin multitudes. La estación junto a la puerta le vendrá bien para continuar hacia el oeste.
+  berlin-teufelsberg: Tras una mañana en Mitte, suba por el sendero del bosque de Grunewald. Dedique dos horas y media de la tarde a explorar la antigua estación de escucha estadounidense y británica sobre la colina de escombros.
 rainWhys: {}
 ---

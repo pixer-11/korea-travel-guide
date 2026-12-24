@@ -71,7 +71,7 @@ Inside, merch lines form well before doors open, and many fans spend the afterno
 
 January is Hong Kong's cool, dry month, usually mild during the day and cooler at night by the water. That makes it good weather for the outdoor parts of Lantau before an evening show.
 
-- **Ngong Ping 360:** the cable car leaves from a terminal a short walk from Tung Chung MTR Station and climbs to the Tian Tan Buddha and Po Lin Monastery.
+- **Ngong Ping 360:** the cable car leaves from a terminal a short walk from Tung Chung MTR Station and climbs to the Tian Tan Buddha and Po Lin Monastery. It closes for maintenance from 12 to 15 January 2027, so take bus 23 if you go up before the shows.
 - **Tai O:** this stilt-house fishing village on Lantau's western shore is reached by bus from Tung Chung.
 - **Citygate Outlets:** the mall sits above Tung Chung Station and has food courts for an early dinner.
 

@@ -1,53 +1,54 @@
 ---
 lang: es
 slug: macau-5-days
-sourceHash: 4101ea4cf7a229acf6199b43050c5b1b779a5a0b
+sourceHash: 81208b6d582175951f7d0a84d392210db6650358
+sourceText: f13f0eafc0685764c97e6b95ff3f0644f82105fa
 title: 'Macao en 5 días: resorts de Cotai, el patrimonio de Barra, la Colina de Guía y Coloane'
-description: Un itinerario de 5 días por Macao que recorre los resorts de casino de Cotai, la colina de templos de Barra, las vistas desde la fortaleza de la Colina de Guía y las playas, parques y templos de aldea de Coloane.
-quickAnswer: 'Este es un itinerario de 5 días por Macao: un día de resorts en Cotai, un día dedicado a la colina patrimonial de Barra, un día que va del mercado a la fortaleza cerca de la Colina de Guía, un día de playa y senderos costeros en Coloane, y un último día en Coloane con templos, un pabellón de pandas y un parque.'
+description: Dedique cinco días a conocer Macao. Recorra los resorts de Cotai, pasee junto al lago y por las colinas de Barra y suba a la fortaleza de la Colina de Guia. En Coloane, visite las playas, los parques y los templos de la aldea.
+quickAnswer: Dedique el primer día a los canales y las galerías de Cotai. El segundo, contemple Macao desde la torre y recorra Barra a pie. El tercero, camine desde el mercado hasta la Colina de Guia. Reserve los dos últimos días para Coloane, primero para el sendero costero y la playa, y después para los pandas, los templos de la aldea y el Parque de Hac Sa.
 faq:
-  - q: ¿Cuánto hay que caminar en este itinerario de 5 días por Macao?
-    a: 'Varía según el día: algunos, como el de Barra y el de la Aldea de Coloane, enlazan paradas con caminatas cortas de pocos minutos, mientras que otros dependen del transporte entre lugares más alejados entre sí. Vale la pena llevar calzado cómodo durante todo el recorrido.'
-  - q: ¿Es mejor usar transporte público o caminar entre paradas?
-    a: Cuando las paradas están cerca, como de la Plaza de Lilau a la Casa de Mandarín, caminar es fácil y rápido. Para trayectos más largos, como de The Venetian Macao al almuerzo, o para moverse por Coloane, el transporte es la mejor opción.
-  - q: ¿Debería planear este itinerario según el clima?
-    a: Algunos días se apoyan en sitios al aire libre, como la Colina de Guía, la Playa de Hac Sa y el sendero costero, así que un día seco ayuda. Cada uno de esos días tiene incluida una alternativa para días de lluvia, por si el clima no coopera.
-  - q: ¿Se puede hacer este itinerario de 5 días a un ritmo más lento?
-    a: Sí. Algunos días son más ligeros, organizados en torno a solo unas pocas paradas destacadas, mientras que otros son más completos, así que puedes aprovechar los días más ligeros si buscas más tiempo libre.
-  - q: ¿Necesito reservar con antelación para lugares como la Casa de Mandarín o el Pabellón de los Pandas?
-    a: La guía no especifica requisitos de reserva, pero ambos ofrecen experiencias guiadas o con horario fijo que vale la pena consultar localmente antes de ir.
+  - q: ¿Cuánto tendré que caminar en cinco días por Macao?
+    a: Puede recorrer a pie los lugares de interés de Barra y la costa de Coloane. El paseo desde el pabellón de los pandas hasta Coloane Village es algo más largo. Lleve calzado cómodo para subir a la Colina de Guia.
+  - q: ¿Qué trayectos puedo hacer a pie y cuándo conviene usar el transporte público?
+    a: Vaya a pie de The Venetian Macao a Chelsea Garden y de la Plaza de Lilau a la Casa del Mandarín. La última tarde, tome el transporte público desde Coloane Village hasta el Parque de Hac Sa.
+  - q: ¿Qué lugares de Macao conviene visitar un día sin lluvia?
+    a: Reserve la Colina de Guia, el sendero costero y la Playa de Hac Sa para cuando no llueva. Si llueve, consulte las recomendaciones del día. Allí encontrará una alternativa bajo techo cuando la haya.
+  - q: ¿Tendré tiempo para descansar si paso cinco días en Macao?
+    a: Sí. Deje libre el resto de la tarde después de visitar Londoner Galleries el primer día. El cuarto día tendrá dos horas y media para descansar en la Playa de Hac Sa después del paseo costero.
+  - q: ¿Necesito reservar con antelación para lugares como la Casa del Mandarín o el Pabellón del Panda Gigante?
+    a: Consulte con antelación si desea hacer una visita guiada a la Casa del Mandarín. Antes de ir al Pabellón del Panda Gigante, compruebe si necesita una entrada con horario asignado.
 days:
-  - label: Canales de Cotai y galerías de los resorts de casino
-    intro: El primer día permanece en la zona de Cotai de Macao, comenzando por los canales y las tiendas de The Venetian Macao antes de un almuerzo largo y relajado en Chelsea Garden, en el Nivel 1 de Londoner Grand. La tarde cierra con una tranquila parada artística en Londoner Galleries, a poca distancia de los lugares visitados antes.
-  - label: La colina de templos de Barra y las callejuelas coloniales
-    intro: El segundo día se centra en la zona de Barra de Macao y en lo alto de la Colina de Penha, subiendo desde un templo junto al puerto hasta una capilla en la cima, para luego bajar de nuevo hacia pequeñas plazas históricas y una mansión familiar restaurada. Es un recorrido fácil y a pie que combina un templo histórico, un museo marítimo, una capilla en lo alto de la colina y una casa restaurada.
-  - label: Mañanas de mercado hasta las vistas de la fortaleza en la colina
-    intro: El tercer día comienza en un mercado Art Déco en pleno funcionamiento en Macao, para después pasar a un templo de la era Ming y un jardín al pie de la Colina de Guía, cerca de la Estr. do Eng. Trigo. El día asciende hasta culminar entre la fortaleza, la capilla y el faro, en el punto más alto de la península.
+  - label: Los canales y las galerías de arte de Cotai
+    intro: Pase la mañana viendo las góndolas pasar frente a las tiendas de The Venetian Macao. Camine hasta Chelsea Garden, en el nivel 1 de Londoner Grand, y dedique media hora al almuerzo. Por la tarde, visite la cercana Londoner Galleries para ver la exposición.
+  - label: Barra desde la Torre de Macao hasta el Templo de A-Ma
+    intro: Empiece la mañana contemplando el lago Sai Van desde los miradores de la Torre de Macao. Por la tarde, suba a la capilla de la Colina de Penha y baje a la Plaza de Lilau. Recorra con calma la Casa del Mandarín antes de seguir a pie hasta el Templo de A-Ma.
+  - label: Del mercado por la mañana a la fortaleza de Guia
+    intro: Por la mañana, recorra los puestos del mercado art déco y camine hasta el templo de la dinastía Ming para visitar sus tres salas. Por la tarde, pasee por el jardín al pie de la Colina de Guia y suba al parque arbolado. Siga el sendero a la sombra de los árboles y visite la fortaleza, la capilla y el faro.
   - label: La costa de arena negra de Coloane
-    intro: El cuarto día es más pausado en Macao, organizado en torno a las arenas oscuras de la Playa de Hac Sa, un parque de barbacoas junto a un embalse cercano, y un sendero costero hasta el promontorio de Long Chao Kok. Se presta a un ritmo relajado, con tiempo para disfrutar de la arena, los árboles y el aire marino.
+    intro: Por la mañana, siga la costa de granito hasta el promontorio de Long Chao Kok. Después del paseo, descanse por la tarde en la arena oscura de la Playa de Hac Sa. Luego adéntrese en la isla hasta el parque de barbacoas para pasear alrededor del embalse.
   - label: Templos, pandas y parque en Coloane
-    intro: El quinto día comienza cerca de la cima de la Colina de Coloane, en la Estr. do Alto de Coloane, en Macao, y desciende pasando por un pabellón de pandas y varios pequeños templos de aldea. Termina con un paseo largo y tranquilo por el Parque de Hac Sa, detrás de la playa.
+    intro: Visite el complejo de templos cerca de la cima de la Colina de Coloane y baje a pie para ver a los pandas mientras están activos por la mañana. Por la tarde, recorra los templos de la aldea y tome el transporte público hasta el Parque de Hac Sa para descansar dos horas en el césped detrás de la playa.
 whys:
-  cotai-the-venetian-macao: Sus canales interiores y góndolas regalan una mañana llamativa y muy fotogénica en la Franja de Cotai, que se disfruta mejor temprano, antes de que llegue la multitud.
-  cotai-chelsea-garden: Un restaurante con muy buenas valoraciones dentro de Londoner Grand que rara vez se llena, perfecto para un almuerzo largo y sin prisas entre las visitas de la mañana y la tarde por venir.
-  cotai-londoner-galleries: Londoner Galleries es un pequeño espacio artístico muy bien valorado que pasa desapercibido para la mayoría de los visitantes, una forma tranquila de cerrar la tarde.
-  barra-macau-tower-convention-and-entertainment-center: Una atracción valorada con 4.4 por los visitantes, incluida como parada en esta ruta.
-  barra-chapel-of-our-lady-of-penha: Situada en lo alto de la Colina de Penha, ofrece una de las vistas gratuitas más amplias sobre el Lago Nam Van y Taipa, tras la subida desde el Templo de A-Ma.
-  barra-lilau-square: Esta pequeña plaza abierta, vinculada al antiguo manantial de Lilau, es una parada breve y sencilla que enlaza de forma natural con la Casa de Mandarín, justo al lado.
-  barra-mandarin-s-house: Este gran conjunto familiar restaurado completa el día con una mirada más profunda a una residencia de estilo cantonés, a poca distancia a pie de la Plaza de Lilau.
-  macau-a-ma-temple: Al ser el templo más antiguo de Macao, situado justo en Barra, es el punto de partida natural para un día dedicado a explorar la historia de la zona, y su tranquila franja matutina lo convierte en una primera parada apacible.
-  macau-red-market: Este mercado húmedo Art Déco de 1936, aún en funcionamiento, está más animado y a la vez más tranquilo temprano, lo que lo convierte en un buen inicio discreto para el día.
-  nape-templo-de-kun-iam: Un templo de la era Ming con tres salones y la mesa de piedra del Tratado de Wangxia de 1844, que añade profundidad histórica a poca distancia a pie de la parada matutina en el mercado.
-  nape-flora-garden: Este parque gratuito al pie de la Colina de Guía es el punto de partida del teleférico que sube hasta la cima, lo que lo convierte en un puente natural hacia las paradas de la tarde en lo alto.
-  guia-guia-hill-municipal-park: Al ser el punto más alto de la península de Macao, sus senderos sombreados y los terrenos de la fortaleza justifican la estancia más larga del día.
-  guia-guia-fortress-and-lighthouse: Los frescos de la capilla, el faro de 1865 y las vistas del puerto conforman un cierre apropiado y lleno de ambiente para un día dedicado a ascender hacia la Colina de Guía.
-  hac-sa-hac-sa-beach: Esta larga playa de arena oscura es el eje de toda la jornada en Coloane, con parrillas para barbacoa y una comida portuguesa a poca distancia.
-  coloane-village-hac-sa-reservoir-barbecue-park: A poca distancia a pie desde la playa, su sendero junto al embalse y sus parrillas prolongan el ritmo relajado y al aire libre del día.
-  hac-sa-hac-sa-long-chao-kok-coastal-trail: Partiendo justo desde el extremo oriental de la Playa de Hac Sa, esta caminata costera hasta el promontorio de Long Chao Kok ofrece un cierre escénico y activo para el día.
-  coloane-a-ma-cultural-village: Este complejo de templos en la cima de la colina, dedicado a la diosa del mar A-Ma, es tranquilo entre semana y marca un tono sereno para el día en la Colina de Coloane.
-  coloane-macao-giant-panda-pavilion: A un corto trayecto en autobús desde el templo de la mañana, se recomienda visitarlo más temprano, cuando los pandas suelen estar más activos.
-  coloane-kun-iam-temple-coloane: Un santuario pequeño y rápido de visitar que encaja fácilmente en un paseo por la Aldea de Coloane junto a sus otros templos y panaderías.
-  coloane-village-tin-hau-temple-coloane: Este pequeño santuario de la era Qing combina de forma natural con el resto de la Aldea de Coloane, desde el paseo marítimo hasta el cercano Templo de Tam Kong.
-  hac-sa-hac-sa-park: Situado detrás de la Playa de Hac Sa, sus céspedes y espacios abiertos ofrecen un cierre relajado y adecuado para medio día, ideal para la última jornada.
+  cotai-the-venetian-macao: Llegue temprano para fotografiar las góndolas antes de que se llenen los pasillos. Mientras pasea junto a los canales interiores, levante la vista para ver el cielo pintado en el techo.
+  cotai-chelsea-garden: En este restaurante del nivel 1 de Londoner Grand suele ser fácil encontrar mesa, algo que se agradece si dispone de media hora para almorzar después de recorrer los canales.
+  cotai-londoner-galleries: Desde el restaurante solo hay unos minutos a pie hasta esta pequeña galería. Recibe pocas visitas, así que por la tarde podrá ver la exposición con calma.
+  barra-macau-tower-convention-and-entertainment-center: Mire a través de los paneles de cristal del suelo del mirador para ver el lago y los coches que circulan por la calzada. Por la mañana suele haber menos gente en la torre.
+  barra-chapel-of-our-lady-of-penha: Después de subir a pie desde la Torre de Macao, descanse junto a la capilla de la cima y contemple el Lago Nam Van, los puentes y Taipa.
+  barra-lilau-square: Al bajar de la Colina de Penha, descanse un rato en la pequeña plaza que rodea el antiguo manantial de Lilau. La Casa del Mandarín está justo al lado.
+  barra-mandarin-s-house: Junto a la Plaza de Lilau se encuentra esta residencia familiar restaurada. Dedique una hora y media a conocer la arquitectura doméstica tradicional de Guangdong antes de ir al Templo de A-Ma.
+  macau-a-ma-temple: A poca distancia a pie de la Casa del Mandarín encontrará este templo de 1488 dedicado a A-Ma, diosa del mar. Suba sin prisa por los estrechos senderos de la ladera.
+  macau-red-market: Acérquese temprano para recorrer los puestos antes de que llegue la gente. El mercado de productos frescos sigue funcionando en un edificio art déco de 1936.
+  nape-templo-de-kun-iam: A diez minutos a pie del mercado encontrará este templo de la dinastía Ming. Recorra sus tres salas consecutivas y busque la mesa de piedra donde se firmó el Tratado de Wangxia en 1844.
+  nape-flora-garden: Dedique un rato de la tarde a pasear por el jardín al pie de la Colina de Guia. Si prefiere subir en teleférico, aquí encontrará la estación del pequeño funicular aéreo.
+  guia-guia-hill-municipal-park: Una vez arriba, siga el sendero circular a la sombra de los árboles. Por la tarde tendrá tiempo para pasear sin prisa antes de visitar la fortaleza.
+  guia-guia-fortress-and-lighthouse: Entre en la capilla de la fortaleza para ver los frescos. Al salir, busque el faro de 1865 y contemple el puerto desde lo alto.
+  hac-sa-hac-sa-long-chao-kok-coastal-trail: Salga del extremo oriental de la Playa de Hac Sa en una mañana fresca y seca. El sendero sigue la costa de granito hasta el promontorio de Long Chao Kok.
+  hac-sa-hac-sa-beach: Después de la caminata de la mañana, dedique dos horas y media a descansar en la arena oscura. Si le apetece comer algo de cocina portuguesa, encontrará dónde hacerlo cerca de la playa.
+  coloane-village-hac-sa-reservoir-barbecue-park: Camine cinco minutos desde la playa hacia el interior hasta llegar al parque de barbacoas. Por la tarde, dé un paseo por el sendero que rodea el embalse.
+  coloane-a-ma-cultural-village: Cerca de la cima de la Colina de Coloane, recorra los templos dedicados a A-Ma, diosa del mar. Entre semana hay poca gente y los fines de semana conviene llegar temprano por la mañana para evitar las aglomeraciones.
+  coloane-macao-giant-panda-pavilion: Baje a pie desde los templos mientras aún sea de mañana. A esa hora los pandas suelen estar comiendo o moviéndose, mientras que a última hora de la tarde suelen dormir.
+  coloane-kun-iam-temple-coloane: En Coloane Village, entre en el pequeño santuario budista dedicado a la diosa de la misericordia. De camino de un templo a otro, fíjese en las pastelerías que venden tartaletas de huevo.
+  coloane-village-tin-hau-temple-coloane: A pocos pasos del Templo de Kun Iam encontrará este pequeño santuario de la dinastía Qing dedicado a la diosa del mar. Visítelo antes de salir de la aldea hacia el Parque de Hac Sa.
+  hac-sa-hac-sa-park: Después de visitar los templos de la aldea, acérquese al césped que hay justo detrás de la Playa de Hac Sa. Tendrá dos horas para descansar y disfrutar de su última tarde en Coloane.
 rainWhys: {}
 ---

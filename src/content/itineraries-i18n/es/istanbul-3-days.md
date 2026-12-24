@@ -1,39 +1,40 @@
 ---
 lang: es
 slug: istanbul-3-days
-sourceHash: e6239455e3778ad8f669f0710e2862bcca804d84
-title: 'Istanbul en 3 días: Sultanahmet, el Bósforo y Karaköy'
-description: Un itinerario de 3 días por Istanbul que va desde la histórica península de Sultanahmet hasta el arte moderno y las vistas del Bósforo, para luego regresar por el mercado de las especias y los jardines arqueológicos hasta una cena en Karaköy.
-quickAnswer: Este itinerario de 3 días por Istanbul dedica el primer día a Sultanahmet, recorriendo la Mezquita Santa Sofía, el Museo del Palacio de Topkapi, la Plaza de Sultanahmet y el Gran Bazar; el segundo día se traslada al Museo de Arte Moderno de Istanbul en Beyoğlu y al bar de matcha kinu antes de cruzar hacia el Mirador del Bósforo en Kuzguncuk; el tercer día vuelve a la zona de Sultanahmet para visitar el Bazar Egipcio, el Parque Gülhane y los Museos Arqueológicos de Istanbul antes de una noche en Sen'den, en Karaköy.
+sourceHash: 9cb9224cb6aa04f42b2c422af50433e9a8314e98
+sourceText: 6ca62ada2d3b8fb0664be1dae0edc743a97b9ba9
+title: 'Estambul en 3 días: Sultanahmet, el Bósforo y Karaköy'
+description: Dedique tres días a recorrer Sultanahmet, descubrir el arte moderno a orillas del Bósforo y curiosear en el Bazar Egipcio de Estambul. Termine con un paseo por los jardines del palacio y una cena en Karaköy.
+quickAnswer: El primer día, visite la Mezquita Mayor de Santa Sofía y el Museo del Palacio de Topkapi por la mañana, recorra el Gran Bazar por la tarde y pasee por la Plaza de Sultanahmet al anochecer. El segundo día, después del Museo de Arte Moderno de Estambul, tome un matcha en kinu y cruce a Kuzguncuk para disfrutar de la luz del atardecer en el Mirador del Bósforo. El tercer día, dedique la mañana al Bazar Egipcio y al Parque Gülhane, la tarde a los Museos Arqueológicos de Estambul y la noche a cenar en Sen'den, en Karaköy.
 faq:
-  - q: ¿Cuánto se camina en este itinerario por Istanbul?
-    a: Algunos tramos, como del Museo del Palacio de Topkapi a la Plaza de Sultanahmet, o del Parque Gülhane a los Museos Arqueológicos de Istanbul, son distancias cortas a pie, mientras que otros, como el cruce hacia el Mirador del Bósforo o de los Museos Arqueológicos a Karaköy, superan lo que se puede caminar y requieren transporte.
-  - q: ¿Qué día abarca los principales sitios históricos?
-    a: 'El primer día se organiza alrededor de los emblemas de Sultanahmet: la Mezquita Santa Sofía, el Museo del Palacio de Topkapi, la Plaza de Sultanahmet y el Gran Bazar, todos dentro de la misma zona histórica.'
-  - q: ¿Este itinerario tiene muchos museos?
-    a: 'Hay una combinación: el Museo del Palacio de Topkapi y los Museos Arqueológicos de Istanbul requieren ambos un par de horas o más, mientras que paradas como la Plaza de Sultanahmet, el Parque Gülhane y el bar de matcha kinu son pausas más ligeras y breves.'
+  - q: ¿Cuánto tendré que caminar en Estambul?
+    a: El primer y el tercer día puede hacer todo el recorrido a pie. Calcule 22 minutos del Museo del Palacio de Topkapi al Gran Bazar y 24 minutos de los Museos Arqueológicos de Estambul a Sen'den, en Karaköy. El segundo día, utilice el transporte público para cruzar a Kuzguncuk.
+  - q: ¿Cuándo me conviene visitar los principales monumentos históricos de Estambul?
+    a: El primer día. Empiece por la Mezquita Mayor de Santa Sofía y el Museo del Palacio de Topkapi, y siga a pie hasta el Gran Bazar. Al anochecer, vuelva a la Plaza de Sultanahmet.
+  - q: ¿Pasaré mucho tiempo en los museos?
+    a: Reserve tres horas para el Museo del Palacio de Topkapi el primer día. Calcule dos horas y media para el Museo de Arte Moderno de Estambul el segundo día y otras dos y media para los Museos Arqueológicos de Estambul el tercero. También tendrá tiempo para recorrer los bazares, pasear por el Parque Gülhane y tomar un matcha sin prisas en kinu.
   - q: ¿Cuál es el mejor momento para empezar cada día?
-    a: Comenzar temprano funciona bien en general, sobre todo para la Mezquita Santa Sofía y el Bazar Egipcio, ambos con momentos de tranquilidad reconocidos a primera hora antes de que se llenen de gente.
-  - q: ¿El itinerario cruza al lado asiático de Istanbul?
-    a: Sí, en el segundo día el plan cruza desde Beyoğlu hasta Kuzguncuk, en el lado asiático, para visitar el Mirador del Bósforo al anochecer.
+    a: Conviene madrugar para visitar la Mezquita Mayor de Santa Sofía el primer día y el Bazar Egipcio el tercero, antes de que se llenen de gente. El segundo día, visite el Museo de Arte Moderno de Estambul por la mañana para evitar las aglomeraciones de las tardes de fin de semana.
+  - q: ¿Visitaré la parte asiática de Estambul?
+    a: Sí. El segundo día, cruce desde Beyoğlu hasta Kuzguncuk, en la parte asiática, y dedique una hora al Mirador del Bósforo al atardecer.
 days:
   - label: El corazón imperial de Sultanahmet
-    intro: El primer día se mantiene en torno a Sultanahmet, avanzando desde la Mezquita Santa Sofía hasta el Museo del Palacio de Topkapi y el espacio abierto de la Plaza de Sultanahmet, para cerrar por la tarde en el Gran Bazar. Es una jornada construida alrededor de los sitios más emblemáticos de la península, ideal para comenzar temprano antes de que lleguen las multitudes.
-  - label: Del arte moderno a la luz del Bósforo
-    intro: El segundo día comienza en el Museo de Arte Moderno de Istanbul, junto al agua en Beyoğlu, luego se toma un respiro en el cercano bar de matcha kinu, antes de un trayecto en transporte hasta Kuzguncuk, en el lado asiático, para ver el Mirador del Bósforo mientras la luz se desvanece sobre el agua.
+    intro: Llegue temprano a la Mezquita Mayor de Santa Sofía y siga a pie hasta el Museo del Palacio de Topkapi para recorrer los patios y el tesoro durante la mañana. Dedique la tarde a curiosear bajo las bóvedas pintadas del Gran Bazar. Al anochecer quedan menos grupos de turistas en la Plaza de Sultanahmet.
+  - label: Arte moderno, matcha y atardecer en el Bósforo
+    intro: Dedique la mañana al Museo de Arte Moderno de Estambul, a orillas del Bósforo en Beyoğlu. Por la tarde, vaya a pie a kinu para tomar un matcha. Cruce en transporte público a Kuzguncuk, en la parte asiática, y suba al Mirador del Bósforo para ver cómo cae la tarde sobre el agua.
   - label: Bazar, jardines y Karaköy de noche
-    intro: El último día se abre en el Bazar Egipcio, luego continúa hacia el Parque Gülhane y los vecinos Museos Arqueológicos de Istanbul, ambos junto a las murallas exteriores del Palacio de Topkapı, antes de un trayecto en transporte hasta Karaköy para cenar en Sen'den.
+    intro: Madrugue para curiosear entre los puestos de especias del Bazar Egipcio y aproveche el resto de la mañana para recorrer el Parque Gülhane. A pocos pasos están los Museos Arqueológicos de Estambul, a los que puede dedicar la tarde. Después, camine hasta Karaköy para cenar en Sen'den.
 whys:
-  istanbul-hagia-sophia-grand-mosque: Empezar aquí aprovecha la calma de las primeras horas de la mañana antes de las multitudes que colman el sitio desde media mañana en adelante, y sirve de ancla para el resto del día en Sultanahmet, todo a corta distancia.
-  istanbul-topkapi-palace-museum: Como antigua sede de los sultanes otomanos, es el punto central del día, y su larga duración hace que valga la pena abordarlo justo después de Santa Sofía, cuando las energías están altas.
-  istanbul-sultanahmet-square: Esta plaza pública abierta se encuentra justo entre la Mezquita Azul y el Museo de Artes Turcas e Islámicas, lo que la convierte en una parada natural y sin esfuerzo entre el palacio y el bazar.
-  istanbul-grand-bazaar: Con miles de tiendas bajo sus históricos techos abovedados, es un cierre acorde para un día de historia en Sultanahmet, y lo mejor es entrar por la Puerta de Nuruosmaniye.
-  istanbul-istanbul-museum-of-modern-art: Situado junto al Bósforo en Beyoğlu, su larga duración se adapta bien a un comienzo de día tranquilo.
-  istanbul-kinu: Este bar de matcha minimalista es uno de los locales más animados y nuevos de Beyoğlu, y ofrece una pausa vespertina sencilla y relajada dentro de la misma zona que el museo.
-  istanbul-bosphorus-view-point: Un mirador tranquilo y poco concurrido en Kuzguncuk, ideal para una visita a última hora de la tarde por la luz sobre el agua, cerrando el día en el lado asiático.
-  istanbul-egyptian-bazaar: Este mercado cubierto de especias del siglo XVII recompensa una visita temprana, y marca un tono animado y sensorial para el regreso del día a la península histórica.
-  istanbul-gulhane-park: Justo fuera de las murallas exteriores del Palacio de Topkapı, este parque abierto y gratuito es un añadido sencillo y sin prisas entre el bazar y los museos.
-  istanbul-istanbul-archaeological-museums: Su larga duración y su cercanía al Parque Gülhane lo convierten en la siguiente parada natural, con salas construidas alrededor de piezas como el Sarcófago de Alejandro.
-  istanbul-sen-den-restaurant: Ubicado dentro del restaurado Hovagimyan Han del siglo XIX en Karaköy, combina arquitectura histórica con un concepto gastronómico moderno, cerrando el viaje de forma adecuada.
+  istanbul-hagia-sophia-grand-mosque: Si puede, visite la mezquita a primera hora de la mañana entre semana, antes de que llegue el gentío. Consulte antes las horas de oración, ya que durante el rezo se restringen las visitas.
+  istanbul-topkapi-palace-museum: La antigua residencia de los sultanes otomanos queda a un corto paseo de Santa Sofía. Reserve tres horas de la mañana para los patios, el tesoro y el harén, y compre con antelación las entradas con hora asignada para el palacio y el harén por separado.
+  istanbul-grand-bazaar: Entre por la Puerta de Nuruosmaniye y levante la vista para admirar las bóvedas pintadas sobre las tiendas. Dedique dos horas de la tarde a curiosear antes de volver a pie a la Plaza de Sultanahmet.
+  istanbul-sultanahmet-square: Después de recorrer los pasillos cubiertos del bazar, estire las piernas en la plaza que ocupa el antiguo hipódromo. Al anochecer se pasea con más tranquilidad, cuando ya se han marchado los grupos de turistas.
+  istanbul-istanbul-museum-of-modern-art: Dedique dos horas y media al arte moderno a orillas del Bósforo, en Beyoğlu. Si viene por la mañana, evitará las aglomeraciones de las tardes de fin de semana.
+  istanbul-kinu: Desde el museo hay 13 minutos a pie hasta kinu, donde puede tomarse un matcha sin prisas. Entre semana, vaya a primera hora de la tarde para evitar las aglomeraciones.
+  istanbul-bosphorus-view-point: Suba desde la orilla por las callejuelas de Kuzguncuk hasta este pequeño mirador. Dedique una hora a contemplar cómo cambia la luz del atardecer sobre el Bósforo, lejos del gentío.
+  istanbul-egyptian-bazaar: Madrugue para recorrer los puestos de especias de este mercado cubierto del siglo XVII. Tendrá unos 45 minutos para curiosear con calma antes de que llegue el gentío.
+  istanbul-gulhane-park: Siga los senderos junto a las murallas del Palacio de Topkapi, entre los parterres de tulipanes y el jardín de té con vistas al Bósforo. Por la mañana hay más tranquilidad, sobre todo los fines de semana.
+  istanbul-istanbul-archaeological-museums: A tres minutos a pie del Parque Gülhane, los museos ocupan tres edificios en los jardines del palacio. Reserve dos horas y media de la tarde para recorrerlos y deténgase a ver el Sarcófago de Alejandro en las salas de sarcófagos.
+  istanbul-sen-den-restaurant: Para cenar en Karaköy, busque Sen'den dentro de Hovagimyan Han, un edificio otomano restaurado del siglo XIX. Calcule una hora y media para la cena y consulte antes con el restaurante si hace falta reservar.
 rainWhys: {}
 ---

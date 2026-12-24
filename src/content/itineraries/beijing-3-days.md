@@ -3,79 +3,78 @@ city: Beijing
 country: China
 days: 3
 title: 'Beijing in 3 days: Forbidden City, Jingshan Park, Summer Palace and more'
-description: A 3-day Beijing itinerary moving through Dongcheng's imperial sites and old lanes, Xicheng's parks and mansions, and out to the Summer Palace and Lama Temple, with a rain-day swap built in for day one.
-quickAnswer: 'This is a 3-day Beijing itinerary: day one covers the Forbidden City, Wangfujing Bookstore and Liulichang in Dongcheng, day two moves through Jingshan Park, Prince Gong Mansion and the Central Radio & TV Tower around Xicheng and Haidian, and day three spans the Summer Palace, Lama Temple and a return to the Forbidden City.'
+description: Spend three days in Beijing walking through the Forbidden City, browsing Liulichang’s antique shops and exploring the gardens of Prince Gong Mansion and the Summer Palace. Finish among the cypresses and altars of the Temple of Heaven.
+quickAnswer: Spend your first morning in the Forbidden City, then browse Wangfujing Bookstore and the shops of Liulichang. On day two, climb the hill in Jingshan Park and explore Prince Gong Mansion before an afternoon at the Central Radio & TV Tower. On day three, spend the morning at the Summer Palace and the afternoon at Lama Temple and the Temple of Heaven.
 pubDate: '2026-10-24T10:01:34.509Z'
-stopsHash: 66484ffee788f69f4b5cfe30a8e69d5bcf160633
-packedAvailable: false
+stopsHash: c3831d5429b248502a79e8ab69be894525806cf7
 faq:
-  - q: How should I get around for this 3-day Beijing itinerary?
-    a: Most stops are beyond comfortable walking distance from one another, so plan on transit between them; a few pairs, like the Forbidden City and Jingshan Park, or Liulichang's surrounding lanes, are close enough to walk.
-  - q: How much time should I budget at each stop?
-    a: Dwell times vary widely, from about an hour at Wangfujing Bookstore to a full three hours or more at the Forbidden City and Summer Palace, so check each stop's suggested time and pace your day accordingly.
+  - q: When should I walk and when should I take public transport in Beijing?
+    a: Walk from the Forbidden City to Wangfujing Bookstore on day one and from Jingshan Park to Prince Gong Mansion on day two. Each walk takes about 25 minutes. Use public transport for the other journeys, including both legs on day three.
+  - q: How long should I allow for the palaces, the Temple of Heaven and Wangfujing Bookstore?
+    a: Allow three and a half hours each for the Forbidden City and the Summer Palace, and two and a half each for Prince Gong Mansion and the Temple of Heaven. An hour is enough for a browse at Wangfujing Bookstore.
   - q: What's the best time of day to visit the busiest sites?
-    a: Arrive right as the day gets going at major stops like the Forbidden City, Jingshan Park and the Lama Temple, since foot traffic builds steadily through the day and is heaviest on weekends.
-  - q: Is this itinerary flexible if the weather turns bad?
-    a: Day one has a rain-day alternative in case of poor weather, though days two and three don't list a swap, so plan around clear conditions for those, especially for the Central Radio & TV Tower's outdoor deck.
-  - q: Do I need advance tickets for any of these stops?
-    a: Yes, timed-entry tickets are recommended in advance for the Forbidden City, since it caps daily visitors and can sell out.
+    a: Start early at the Forbidden City, Jingshan Park and the Summer Palace on successive mornings. The paths at Jingshan get particularly busy around midday at weekends. Expect company at the Temple of Heaven in the afternoon.
+  - q: What should I do if the weather turns bad?
+    a: Check the plan for the day to see if there’s an indoor visit you can swap in. If you can, save the outdoor deck at the Central Radio & TV Tower for a clear afternoon.
+  - q: Which tickets should I book in advance?
+    a: Book a timed ticket for the Forbidden City online before you go. There’s a daily limit on visitors, so tickets can sell out.
 itinerary:
   - label: Forbidden City to Liulichang's antique lanes
-    intro: Day one opens in Dongcheng with a long, unhurried pass through the Forbidden City, then shifts to the shelves of Wangfujing Bookstore for a change of pace. The evening winds down among the calligraphy and antique shops of Liulichang in Xicheng District.
+    intro: Spend three and a half hours crossing the Forbidden City from south to north. In the afternoon, browse the shelves at Wangfujing Bookstore, then take public transport to Xicheng for the calligraphy and antique shops of Liulichang.
     stops:
       - slug: beijing-the-palace-museum
         slot: morning
-        why: This is Beijing's must-see imperial palace complex, and crossing its full north-south axis makes for a grounding start to the trip.
-        dwellMin: 180
+        why: Enter through Meridian Gate early, before the crowds build. With three and a half hours ahead of you, you can follow the imperial palace’s central axis all the way north.
+        dwellMin: 210
         walkToNext:
           km: 1.9
           minutes: 25
           transit: false
       - slug: beijing-wangfujing-bookstore
         slot: afternoon
-        why: A big general bookshop with a wide range of Chinese titles, it's a quieter, low-key counterpoint to a morning spent in the Forbidden City.
+        why: Walk 25 minutes from the Forbidden City to Wangfujing Bookstore. Spend an hour browsing the Chinese titles and have a look at the smaller English section too.
         dwellMin: 60
         walkToNext:
           km: 3.6
           minutes: null
           transit: true
       - slug: beijing-liulichang
-        slot: evening
-        why: This restored lane of calligraphy, painting and antique shops offers a relaxed, browsable close to the day, best enjoyed on a weekday.
+        slot: afternoon
+        why: After the bookshop, spend an hour and a half browsing Liulichang’s calligraphy, painting and antique shops. Go in daylight on a weekday if you can, as each shop keeps its own hours.
         dwellMin: 90
         walkToNext: null
     rainSwapSlug: beijing-national-museum-of-china
-  - label: Jingshan heights to a revolving city view
-    intro: Day two starts right next to the Forbidden City at Jingshan Park's hilltop lookout, then moves to the courtyards and garden of Prince Gong Mansion near Shichahai Lake. From there it's a transit ride out to Haidian District for sweeping evening views from the Central Radio & TV Tower.
+  - label: From Jingshan Hill to the Central Radio & TV Tower
+    intro: Climb the hill in Jingshan Park in the morning for a look back over the Forbidden City. Walk on to Prince Gong Mansion for its courtyards and garden, then take public transport to Haidian in the afternoon for the view from the Central Radio & TV Tower.
     stops:
       - slug: beijing-jingshan-park
         slot: morning
-        why: Its central hill is the single best vantage point over the Forbidden City's golden roofs, and it's calmest right in the morning hours.
+        why: The paths are quieter in the morning, so head up to the hilltop pavilion early. From here you can trace the golden roofs of the Forbidden City you walked through yesterday.
         dwellMin: 53
         walkToNext:
           km: 1.9
           minutes: 26
           transit: false
       - slug: beijing-prince-gong-mansion
-        slot: afternoon
-        why: The best-preserved Qing-dynasty princely residence open to the public, its courtyards, corridors and walled garden reward a slow two to three hours.
+        slot: morning
+        why: Leave two and a half hours after Jingshan for this Qing prince’s residence. Follow the painted corridors through the courtyards, then take the rockery paths in the walled garden.
         dwellMin: 150
         walkToNext:
           km: 9.2
           minutes: null
           transit: true
       - slug: beijing-central-radio-tv-tower
-        slot: evening
-        why: Its open-air observation deck looks across the whole city, making it a fitting high point to end the day on a clear evening.
-        dwellMin: 105
+        slot: afternoon
+        why: On a clear afternoon, spend an hour taking in Beijing from the outdoor observation deck. After the morning view of the palace roofs, you can see how far the city stretches.
+        dwellMin: 60
         walkToNext: null
     rainSwapSlug: null
-  - label: Summer Palace to Lama Temple and back to the Forbidden City
-    intro: Day three begins with a full morning exploring Longevity Hill and Kunming Lake at the Summer Palace, then crosses the city to the five halls of the Lama Temple in Dongcheng. The day closes back at the Forbidden City, walking its full north-south axis in the evening light.
+  - label: Summer Palace, Lama Temple and Temple of Heaven
+    intro: Give the morning to Longevity Hill and Kunming Lake at the Summer Palace. In the afternoon, cross the city to visit the five main halls of Lama Temple, then head to the Temple of Heaven for the Echo Wall and the circular Hall of Prayer for Good Harvests.
     stops:
       - slug: beijing-summer-palace
         slot: morning
-        why: A very popular, highly rated site, it deserves a full morning to loop the Long Corridor, Longevity Hill and Kunming Lake.
+        why: Go in through the East Gate early and follow the Long Corridor. With three and a half hours this morning, you can climb Longevity Hill to the Tower of Buddhist Incense and walk back along Kunming Lake.
         dwellMin: 210
         walkToNext:
           km: 17.4
@@ -83,20 +82,20 @@ itinerary:
           transit: true
       - slug: beijing-lama-temple
         slot: afternoon
-        why: With five main halls to move through unhurried, this is a calm afternoon stop reachable right from its own subway stop.
+        why: Take the metro across town this afternoon and get off at Yonghegong. The temple is right by the station, so you can head straight in and take your time over the five main halls.
         dwellMin: 105
         walkToNext:
-          km: 5
+          km: 9.5
           minutes: null
           transit: true
-      - slug: beijing-forbidden-city
-        slot: evening
-        why: Closing the trip here lets you walk the complete Meridian Gate to Shenwu Gate axis in the evening, a fitting bookend to the itinerary.
-        dwellMin: 165
+      - slug: beijing-temple-of-heaven
+        slot: afternoon
+        why: After Lama Temple, enter through the South Gate and walk north between the cypresses as the traffic noise fades. Two and a half hours this afternoon gives you time for the Echo Wall and the triple-eaved Hall of Prayer for Good Harvests.
+        dwellMin: 150
         walkToNext: null
     rainSwapSlug: null
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12T08:00:25.702Z'
+updatedDate: '2026-12-24T19:08:23.311Z'
 ---
 

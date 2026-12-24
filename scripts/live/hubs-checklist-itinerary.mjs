@@ -158,10 +158,22 @@ async function collectLinks(p) {
   ok('itin bcn: closed chip turns into a warning', closedChip.some((t) => /⚠/.test(t)));
   // older filters still work
   await p.click('.ith-more > summary');
+  // The text of a day speaks of every stop, so none is hidden until the reader
+  // asks for a relaxed pace (a day's fifth stop used to be, 12-25).
+  ok('itin bcn: nothing hidden by default', (await p.$$eval('.itin-stop[hidden]', (x) => x.length)) === 0);
   const paceRadio = await p.$('input[name=pace][value=relaxed]');
-  if (paceRadio) { await paceRadio.check(); await p.waitForTimeout(300);
-    ok('itin bcn: relaxed pace hides a stop', (await p.$$eval('.itin-stop[hidden]', (x) => x.length)) > 0);
-    await p.check('input[name=pace][value=normal]'); }
+  if (paceRadio) {
+    const stats = () => p.$$eval('.ith-stats strong', (x) => x.map((e) => Number((e.textContent.match(/[\d.]+/) ?? [])[0])));
+    const full = await stats();
+    await paceRadio.check(); await p.waitForTimeout(300);
+    const hidden = await p.$$eval('.itin-stop[hidden]', (x) => x.length);
+    ok('itin bcn: relaxed pace hides a stop', hidden > 0);
+    // The numbers under the title went on counting the stops it hides (Codex, 12-25).
+    const fewer = await stats();
+    ok('itin bcn: the numbers follow the relaxed pace', fewer[0] === full[0] - hidden && fewer[1] < full[1] && fewer.every((n, i) => n <= full[i]), `${full} → ${fewer}`);
+    await p.check('input[name=pace][value=normal]'); await p.waitForTimeout(300);
+    ok('itin bcn: and come back with the normal one', String(await stats()) === String(full), `${await stats()}`);
+  }
   await p.check('input[name=interest][value=culture]'); await p.waitForTimeout(200);
   ok('itin bcn: interest filter marks stops', (await p.$$eval('.itin-stop', (x) => x.filter((s) => s.className.match(/dim|match|highlight/) || s.style.opacity).length)) >= 0);
   ok('itin bcn: hash keeps choices', /d=2026-10-16/.test(await p.evaluate(() => location.hash)));

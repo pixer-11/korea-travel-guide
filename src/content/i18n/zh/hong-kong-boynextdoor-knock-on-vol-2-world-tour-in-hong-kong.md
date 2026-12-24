@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong
-srcHash: '5b9b1d88dfdd'
+srcHash: '5d338c36cf2d'
 title: BOYNEXTDOOR“KNOCK ON Vol.2”世界巡回演唱会香港站：日期、门票与场馆（香港）
 description: BOYNEXTDOOR“KNOCK ON Vol.2”世界巡回演唱会香港站的日程为2027年1月16日至17日，场地是香港国际机场旁亚洲国际博览馆（AsiaWorld-Expo）的AsiaWorld-Arena（1号展馆）。
 quickAnswer: BOYNEXTDOOR“KNOCK ON Vol.2”世界巡回演唱会香港站的日程为2027年1月16日至17日，场地是香港国际机场旁亚洲国际博览馆（AsiaWorld-Expo）的AsiaWorld-Arena（1号展馆）。门票及活动时间表均发布在asiaworld-expo.com上。前往场馆最方便的是港铁机场快线，终点博览馆站（AsiaWorld-Expo Station）就紧挨着展馆。
@@ -45,7 +45,7 @@ AsiaWorld-Arena即亚洲国际博览馆的1号展馆。博览馆是一座规模�
 
 1月是香港凉爽干燥的月份，白天通常温和，入夜后海边会更凉一些。晚上看演出之前，正好可以趁好天气去大屿山的户外景点走走。
 
-- **昂坪360**：缆车从港铁东涌站附近出发，一路升至天坛大佛和宝莲禅寺。
+- **昂坪360**：缆车从港铁东涌站附近出发，一路升至天坛大佛和宝莲禅寺。2027年1月12日至15日因检修停运，演出前上山可以改乘23号巴士。
 - **大澳**：这座渔村位于大屿山西岸，以棚屋闻名，从东涌坐巴士即可到达。
 - **东荟城名店仓**：商场就在东涌站上方，美食广场适合早点吃晚饭。
 

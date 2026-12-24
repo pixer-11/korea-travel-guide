@@ -1,66 +1,66 @@
 ---
 lang: es
 slug: lantau-island-tian-tan-buddha
-srcHash: 'caba3be41ab1'
+srcHash: '5cd9baeca4b0'
 title: 'Buda Tian Tan: guía de viaje de la isla de Lantau (4.6★)'
 description: 'El Buda Tian Tan se alza sobre la meseta de Ngong Ping, en la isla de Lantau (Lantau Island), a la que se llega en teleférico o autobús desde la estación de metro de Tung Chung. 4.6★ (19,986 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Buda Tian Tan se alza sobre la meseta de Ngong Ping, en la isla de Lantau (Lantau Island), a la que se llega en teleférico o autobús desde la estación de metro de Tung Chung. Abre todos los días de 10am a 5:30pm; conviene ir justo a la apertura, entre las 10 y las 11am, a ser posible en día de semana, para ver los más de 260 escalones y la enorme figura de bronce sin las multitudes. Reserva medio día, incluyendo el trayecto en teleférico, la subida y una visita al Monasterio Po Lin, justo al lado.
+quickAnswer: El Buda Tian Tan se alza sobre la meseta de Ngong Ping, en la isla de Lantau (Lantau Island), a la que se llega en teleférico o autobús desde la estación de metro de Tung Chung. Abre todos los días de 10:00 a 17:30. Para evitar las aglomeraciones, procure llegar entre las 10:00 y las 11:00, preferiblemente entre semana. Reserve medio día para el trayecto en teleférico, la subida de los 268 escalones y la visita al cercano Monasterio Po Lin.
 faq:
   - q: ¿Cómo se llega al Buda Tian Tan desde la isla de Hong Kong o Kowloon?
-    a: Toma el metro (MTR) hasta la estación de Tung Chung (línea Tung Chung Line) y desde allí puedes subir en el teleférico Ngong Ping 360 (unos 25 minutos, muy panorámico) o coger el autobús 23, que sube por la carretera de montaña (más económico y sin colas).
+    a: Tome la línea Tung Chung del metro hasta la estación de Tung Chung. Desde allí, el teleférico Ngong Ping 360 tarda unos 25 minutos y el autobús 23, unos 45 minutos. Prevea posibles esperas en ambos casos.
   - q: ¿Cuál es el horario de apertura?
     a: El lugar abre todos los días de 10:00 a 17:30, sin variaciones según el día de la semana. Conviene consultar las fuentes oficiales antes de ir, por si hay cambios en festivos.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
-    a: Entre las 10am y las 11am, tanto en días de semana como en fines de semana. Las multitudes aumentan de forma constante a partir de las 11am y se mantienen densas hasta cerca de las 4pm, especialmente los fines de semana.
+    a: De 10:00 a 11:00, tanto entre semana como los fines de semana. A partir de las 11:00 va llegando más gente y suele haber bastante afluencia hasta las 16:00, sobre todo los fines de semana.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Entre dos y tres horas alcanzan para la subida, el Buda, el museo debajo de la estatua y el Monasterio Po Lin. Añade una hora más si también quieres recorrer el Sendero de la Sabiduría (Wisdom Path).
+    a: Reserve entre dos y tres horas para subir la escalinata y visitar el Buda, el museo del pedestal y el Monasterio Po Lin.
   - q: ¿Vale la pena combinarlo con otros lugares de la isla de Lantau?
-    a: 'Sí: el Monasterio Po Lin está justo al pie de los escalones, y el Sendero de la Sabiduría (Wisdom Path) está a solo 15 minutos a pie desde la aldea de Ngong Ping (Ngong Ping Village), por lo que es fácil ver los tres en una sola salida.'
+    a: Sí. El Monasterio Po Lin está cerca del pie de la escalinata y desde ambos lugares se puede ir a pie a la aldea de Ngong Ping.
 ---
 
 ## Por qué ir
 
-Ves el Buda mucho antes de llegar a él. Desde el teleférico de Ngong Ping, unos hombros de bronce emergen de la ladera verde, visibles a través de la ventanilla de la cabina minutos antes de aterrizar. Es una de las mayores estatuas de Buda sentado en bronce del mundo, y su escala solo se aprecia de verdad cuando estás de pie en su base, mirando hacia arriba.
+Desde la cabina del teleférico de Ngong Ping se distinguen los hombros de bronce del Buda entre las verdes laderas varios minutos antes de llegar a la estación. Es una de las mayores esculturas de bronce del mundo que representan a Buda sentado. Para apreciar su tamaño, basta con mirar hacia arriba desde la base.
 
 ## Cómo llegar
 
-Toma el metro (MTR) hasta la estación de Tung Chung, en la línea Tung Chung Line, en el extremo oeste de la vía.
+Tome la línea Tung Chung del metro (MTR) hasta su terminal occidental, la estación de Tung Chung.
 
-Desde allí tienes dos opciones:
+Desde allí dispone de dos opciones:
 
-- **Teleférico Ngong Ping 360**: un trayecto de 25 minutos deslizándose sobre montañas y agua, la ruta más panorámica, aunque genera colas largas los fines de semana.
-- **Autobús 23**: más económico, sube dando vueltas por la carretera de montaña; no hay colas, pero tampoco vistas.
+- **Teleférico Ngong Ping 360**. El trayecto dura unos 25 minutos. El horario habitual es de 10:00 a 18:00 entre semana y de 9:00 a 18:30 los fines de semana y festivos. Consulte las fechas de mantenimiento antes de viajar. Del 12 al 15 de enero de 2027 no habrá servicio de teleférico, aunque la aldea seguirá abierta.
+- **Autobús 23**. Sale de la terminal de autobuses de Tat Tung Road, en Tung Chung, y sube por una carretera de montaña hasta Ngong Ping. Consulte los horarios y prevea posibles esperas.
 
-Ambas opciones te dejan en la aldea de Ngong Ping (Ngong Ping Village), a poca distancia a pie de la base de la estatua.
+El teleférico llega junto a la aldea de Ngong Ping y el autobús 23, a la terminal de autobuses de Ngong Ping. Desde cualquiera de las dos terminales, siga las indicaciones hacia el Gran Buda.
 
 ## Qué ver y hacer
 
-La subida es el gran protagonista: 268 escalones por una escalinata de piedra, flanqueada por devas de bronce que portan ofrendas. Es empinada pero con tramos con sombra, y hay bancos donde puedes descansar sin perder tu lugar entre el flujo de gente.
+Al subir los 268 escalones de piedra, encontrará en la plataforma seis figuras de bronce que rodean al Buda y le presentan ofrendas. La subida es empinada y está expuesta al sol, así que lleve agua y descanse en los rellanos cuando lo necesite.
 
-En la cima, el propio Buda mide 34 metros de altura, con la mano derecha alzada en un gesto de bendición. Debajo, un pequeño museo y una sala de reliquias cuentan la historia de la construcción de la estatua y albergan objetos budistas: un contraste fresco y silencioso frente a la subida al aire libre.
+En lo alto, el Buda sedente de 34 metros alza la mano derecha en el gesto de la ausencia de miedo, símbolo de protección y serenidad. Debajo, un pequeño museo y una sala de reliquias cuentan la historia de la construcción de la estatua y albergan objetos budistas: un contraste fresco y silencioso frente a la subida al aire libre.
 
-Cerca de allí, no te pierdas:
+Otros lugares de interés en los alrededores:
 
 - **Monasterio Po Lin**: el templo en funcionamiento a los pies de la estatua, con humo de incienso serpenteando entre columnas rojas y altares con pan de oro.
-- **El Sendero de la Sabiduría (Wisdom Path)**: un conjunto de columnas de madera talladas con escrituras budistas dispuesto en la ladera, a 15 minutos a pie desde la aldea.
+- **El Sendero de la Sabiduría (Wisdom Path)** está cerrado por obras. Compruebe si ha reabierto antes de incluirlo en su itinerario. Se encuentra a unos 20 minutos a pie de la aldea de Ngong Ping y sus pilares de madera grabados con textos budistas se ven desde un mirador cercano del sendero de Lantau.
 - **Aldea de Ngong Ping (Ngong Ping Village)**: tiendas y puestos de comida agrupados cerca de la terminal del teleférico, ideales para un descanso antes o después de la subida.
 
-Calcula entre dos y tres horas para la estatua, el monasterio y la aldea juntos; añade otra hora más si también vas a recorrer el Sendero de la Sabiduría.
+Reserve entre dos y tres horas para visitar el Buda, el monasterio y la aldea.
 
 ## Cuándo ir
 
-El lugar funciona de 10am a 5:30pm todos los días de la semana, así que no hay ninguna franja de primera hora de la mañana o de la tarde que se pueda aprovechar especialmente.
+El acceso está abierto todos los días de 10:00 a 17:30. No se puede visitar a primera hora de la mañana ni por la noche.
 
-El momento con menos gente es entre las 10am y las 11am, tanto en días de semana como en fines de semana, justo cuando abren las puertas. Los fines de semana se llenan rápido: las multitudes aumentan de forma constante desde las 11am y se mantienen densas hasta cerca de las 4pm.
+La hora más tranquila suele ser la primera, de 10:00 a 11:00. Los fines de semana, a partir de las 11:00 empieza a llegar más gente y la afluencia se mantiene alta hasta las 16:00.
 
-Si tu horario te da algo de margen, ven un día de semana por la mañana. Podrás disfrutar de los escalones y las vistas desde la cima sin ir arrastrándote detrás de una fila de gente todo el camino.
+Si puede elegir, vaya una mañana entre semana. Podrá subir a su ritmo y disfrutar de las vistas desde lo alto sin tener que avanzar en fila.
 
 ## Cómo visitarlo como un local
 
-Llega a la hora de apertura, no a media mañana. Estar allí a las 10am en día de semana, en lugar de aparecer después de las 11, es la mayor diferencia entre una visita tranquila y una llena de gente.
+Para llegar a la apertura de las 10:00 entre semana, tome un autobús 23 temprano desde Tung Chung. Los fines de semana y festivos, el primer teleférico suele salir a las 9:00, con tiempo suficiente para completar el trayecto y seguir a pie hasta el Buda.
 
-Compra tu billete de teleférico en línea con antelación si vas a usar el Ngong Ping 360: te ahorras hacer cola para el billete además de la cola para subir. El pago en el lugar se hace con tarjeta o con la tarjeta Octopus, la tarjeta de transporte sin contacto de Hong Kong, que los locales usan para casi todo aquí, incluidos los billetes del teleférico y los tentempiés en la aldea.
+Si va a utilizar el teleférico Ngong Ping 360, compre el billete por internet con antelación. Así se ahorrará la cola de la taquilla, aunque quizá tenga que esperar para subir. El pago en el lugar se hace con tarjeta o con la tarjeta Octopus, la tarjeta de transporte sin contacto de Hong Kong, que los locales usan para casi todo aquí, incluidos los billetes del teleférico y los tentempiés en la aldea.
 
-Vístete de forma recatada si piensas entrar en el salón principal del Monasterio Po Lin: llevar los hombros y las rodillas cubiertos es la norma segura, ya que es un lugar de culto activo, no solo un escenario para fotos.
+Si piensa entrar en el salón principal del Monasterio Po Lin, lleve ropa que cubra los hombros y las rodillas por respeto a quienes acuden a rezar.
 
-El error que comete la mayoría de los visitantes es tratar esto como una parada rápida para la foto. Subir los escalones a un ritmo cómodo requiere tiempo de verdad, y si vas con prisa te perderás los detalles de los devas y las vistas hacia la meseta. Dedícale las dos o tres horas que merece, y consulta el horario de apertura actual antes de ir, ya que puede cambiar en festivos.
+No lo deje en una parada rápida para la foto. Suba sin prisa para apreciar los detalles de las figuras de bronce y las vistas de la meseta. Reserve dos o tres horas y compruebe el horario antes de ir, sobre todo en días festivos.

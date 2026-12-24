@@ -342,7 +342,7 @@ export function dashFields(d, lang, note) {
 }
 
 // Names, titles and technical values: a dash there may be part of the name.
-const NOT_PROSE = /^(?:lang|slug|srcHash|sourceHash|title|name|h1|metaTitle|eyebrow|label|countryHeading|breadcrumbName|lastUpdated|source|credit|url|q)$/;
+const NOT_PROSE = /^(?:lang|slug|srcHash|sourceHash|sourceText|title|name|h1|metaTitle|eyebrow|label|countryHeading|breadcrumbName|lastUpdated|source|credit|url|q)$/;
 
 /** Every prose string inside a translation's frontmatter object, names and titles left alone. */
 export function dashDeep(v, lang, key = '') {

@@ -1,37 +1,38 @@
 ---
 lang: es
 slug: bali-3-days
-sourceHash: 632dd1735bb9ac2dca9db8e1fc3b24f9eab42f75
+sourceHash: 5a92c70c79df281bd66091e4d4b810cf1eb1b432
+sourceText: a9f1030ddffedf5569941ba318ca2f3d2e04f5c9
 title: 'Itinerario de 3 días por Bali: Templos, Mercados y Jardines de las Tierras Altas'
-description: Un itinerario de 3 días por Bali que va desde los cafés de Seminyak y los monumentos y mercados de Denpasar hasta el templo de la fuente sagrada de Tampaksiring y los jardines de las tierras altas cerca de Bedugul.
-quickAnswer: 'Este es un itinerario de 3 días por Bali: el primer día abarca Badung y Denpasar con un café, un monumento y una cena; el segundo día recorre la regencia de Gianyar y Denpasar con un templo, un almuerzo de comida callejera y un mercado; el tercer día es una jornada en la regencia de Tabanan con un templo marino, un parque cultural y un jardín botánico.'
+description: Tome el brunch cerca de Seminyak, recorra Denpasar y visite las fuentes sagradas de Tampaksiring. Dedique el último día a las tierras altas de Bedugul antes de bajar a Tanah Lot para ver la puesta de sol.
+quickAnswer: El primer día, después del brunch cerca de Seminyak, pasee por Renon y cene en Bingin. El segundo, visite Tirta Empul temprano, almuerce comida callejera india en Peliatan y recorra el mercado de Badung por la tarde. El tercero, empiece por el jardín botánico, visite Secret Garden Village y vea la puesta de sol en Tanah Lot.
 faq:
   - q: ¿Cuánto hay que caminar cada día?
-    a: Cada día combina visitas cortas con estancias más largas en las atracciones principales, pero las paradas están repartidas por distintas zonas, por lo que se espera trasladarse en transporte más que caminar.
-  - q: ¿Cuál es la mejor forma de moverse entre las paradas?
-    a: Como la mayoría de las paradas están fuera del alcance a pie, conviene planear el traslado en transporte todos los días, especialmente el del tercer día, que sube desde la costa hasta las tierras altas de la regencia de Tabanan.
-  - q: ¿Cuáles son las paradas que suelen tener más gente?
-    a: Tirta Empul, Tanah Lot y Secret Garden Village son sitios populares y muy conocidos, así que reservar tiempo alrededor de sus horarios más tranquilos ayuda a evitar las horas de mayor afluencia.
-  - q: ¿Debo reservar más tiempo para alguna parada en particular?
-    a: Sí, el jardín botánico del tercer día tiene la estancia más larga de todo el viaje, así que dale el mayor margen en tu agenda, sobre todo si añades el circuito de tirolesas entre los árboles.
-  - q: ¿Necesito un sarong para alguna de estas paradas?
-    a: Sí, se recomienda usar sarong en Tirta Empul, aunque se puede alquilar uno en el lugar si es necesario.
+    a: Caminará sobre todo al recorrer el parque, los mercados y los jardines. Las distancias entre ellos son demasiado largas para ir a pie, así que organice el transporte para cada día.
+  - q: ¿Cómo conviene moverse por Bali?
+    a: Organice el transporte para cada día. El tercero, deje tiempo suficiente para bajar desde las tierras altas de Tabanan hasta la costa de Tanah Lot.
+  - q: ¿Cuándo conviene visitar los templos para evitar las aglomeraciones?
+    a: Llegue a Tirta Empul temprano por la mañana, antes que los autobuses turísticos. En Tanah Lot, llegue con bastante antelación a la puesta de sol para pasear por los acantilados antes de que se llenen de gente.
+  - q: ¿Cuánto tiempo necesito para visitar los jardines de los alrededores de Bedugul?
+    a: Reserve dos horas y media para Secret Garden Village el tercer día. Dedique las dos horas de la mañana en el jardín botánico a las colecciones de plantas. Si quiere hacer el circuito de cuerdas entre los árboles, necesitará más tiempo.
+  - q: ¿Me conviene llevar un sarong a Tirta Empul?
+    a: Sí, si tiene uno, llévelo. También puede alquilarlo en el templo.
 days:
-  - label: Brunch en Seminyak, calma en Renon y bocados en Uluwatu
-    intro: El primer día comienza en el corredor de Seminyak-Canggu con un café frondoso y muy popular, y luego se adentra hacia Denpasar para un paseo más tranquilo por un monumento y un parque en Renon. La jornada termina de vuelta cerca de la costa, en Uluwatu, con una animada y nueva propuesta para cenar en Bingin.
-  - label: Fuentes sagradas, chai callejero y pisos de mercado
-    intro: El segundo día se centra en la regencia de Gianyar, comenzando en un famoso templo de purificación en Tampaksiring, seguido de un almuerzo informal de comida callejera india en Peliatan, cerca de Ubud. Desde ahí, un traslado lleva hasta Denpasar para recorrer los múltiples pisos del mercado tradicional más grande de Bali.
-  - label: Del templo marino a los jardines de las tierras altas
-    intro: El tercer día es una jornada completa en la regencia de Tabanan, que comienza en un templo marino sobre un acantilado en la costa y asciende hacia las tierras altas más frescas de Baturiti. Cierra con una visita extendida a un amplio jardín botánico cerca de Bedugul.
+  - label: Brunch cerca de Seminyak, paseo por Renon y cena en Bingin
+    intro: Tome el brunch entre las plantas del café de Jl. Petitenget, cerca de Seminyak. Por la tarde, vaya hacia el interior hasta Renon, en Denpasar. Vea los dioramas del monumento y dé una vuelta por el césped. Después, vuelva hacia la costa para cenar en Bingin, en Uluwatu.
+  - label: Fuentes sagradas, masala chai y mercado de Badung
+    intro: Llegue a Tirta Empul, en Tampaksiring, antes que los autobuses turísticos. Almuerce comida callejera india en Peliatan, cerca de Ubud, y pase la tarde entre los puestos del mercado de Badung, en Denpasar.
+  - label: Jardines de montaña y atardecer en Tanah Lot
+    intro: Pase la mañana en el frescor del jardín botánico cerca de Bedugul. Por la tarde, descubra la artesanía balinesa y los jardines de Secret Garden Village. Después, baje a la costa para recorrer los senderos de los acantilados de Tanah Lot antes de la puesta de sol.
 whys:
-  bali-livingstone: Este café-restaurante repleto de plantas es uno de los lugares más constantemente concurridos durante todo el día en el corredor de Seminyak-Canggu, lo que lo convierte en una forma sencilla y segura de comenzar el día.
-  bali-bajra-sandhi-monument: Este monumento se encuentra dentro de un amplio parque público usado por los locales para correr y volar cometas, ofreciendo un contraste más tranquilo y local frente a las paradas costeras.
-  bali-bingin-uluwatu-pak-gula: Un nuevo restaurante de fusión asiática en Bingin conocido por sus platos para compartir y su sólida carta de cócteles, es un cierre de día lleno de energía muy adecuado.
-  bali-pura-tirta-empul: Como el templo de fuente sagrada más famoso de Bali, aquí los viajeros se adentran en las piscinas de purificación y se colocan bajo los caños de piedra, una parada obligada para el primer día completo en la regencia de Gianyar.
-  bali-chai-of-the-tiger-indian-street-food: Un pequeño local de comida callejera india muy bien valorado en Tebesaya que sirve chaat, kathi rolls y masala chai, es una parada informal y sin complicaciones para el almuerzo entre el templo y el mercado.
-  bali-badung-market: Como el mercado tradicional más grande de Bali, extendido por varios pisos junto al río Badung, es un cierre inmersivo muy adecuado para el día.
-  bali-tanah-lot: Este templo marino del siglo XVI, situado sobre un islote rocoso, es uno de los sitios emblemáticos de la regencia de Tabanan, con senderos junto al acantilado y puestos de mercado para explorar alrededor.
-  bali-secret-garden-village: Un parque cultural muy visitado, construido en torno a la historia balinesa, la artesanía y los jardines, combina de forma natural con un día en las tierras altas camino a Bedugul.
-  bali-bali-botanical-garden: Situado en las frescas tierras altas cerca de Bedugul, este amplio jardín es suficientemente extenso como para dar cuerpo al resto del día, especialmente si se combina con su circuito de tirolesas entre los árboles.
+  bali-livingstone: Disfrute del brunch entre las plantas de este café de Jl. Petitenget. Por la mañana entre semana es más fácil encontrar mesa sin esperar.
+  bali-bajra-sandhi-monument: Reserve una hora para ver las salas de dioramas del monumento y dar una vuelta por el césped. En el parque verá a los vecinos correr y volar cometas.
+  bali-bingin-uluwatu-pak-gula: Reserve mesa para cenar en Bingin, sobre todo si quiere llegar al atardecer. Pida unos baos de cerdo char siu para compartir y eche un vistazo a la carta de cócteles.
+  bali-pura-tirta-empul: Llegue temprano, cuando el patio aún está tranquilo. Entre en las piscinas de purificación y colóquese bajo los chorros de agua que brotan de los caños de piedra.
+  bali-chai-of-the-tiger-indian-street-food: Para almorzar en Tebesaya, pruebe el chaat o un kathi roll con una taza de masala chai. Lleve algo de efectivo por si acaso.
+  bali-badung-market: Después de almorzar, recorra las plantas de este mercado junto al río antes de que los pasillos se llenen al caer la tarde.
+  bali-bali-botanical-garden: Dedique dos horas a recorrer las colecciones de plantas en el frescor de las tierras altas. Si va temprano entre semana, se adelantará a los autobuses turísticos.
+  bali-secret-garden-village: De bajada desde Bedugul, dedique la tarde a pasear por los jardines y conocer la historia y la artesanía balinesas.
+  bali-tanah-lot: Recorra los senderos del acantilado y curiosee entre los puestos antes del atardecer. Después, mire hacia el mar para ver cómo cambia la luz sobre el templo del siglo XVI en su islote rocoso.
 rainWhys: {}
 ---

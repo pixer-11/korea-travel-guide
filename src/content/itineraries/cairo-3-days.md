@@ -3,29 +3,28 @@ city: Cairo
 country: Egypt
 days: 3
 title: 'Cairo in 3 days: Citadel, museums, bazaar and parks itinerary'
-description: A 3-day Cairo itinerary moving from the Citadel and Islamic Cairo's mosques to Old Cairo's museums and the lanes of Khan el-Khalili, ending among the gardens of Al-Azhar Park.
-quickAnswer: 'This is a 3-day Cairo itinerary: day one covers the Saladin Citadel and nearby mosques in El Khalifa before a downtown café in Al Azbakeya, day two moves through museums in Ein as Seirah and Kom Ghorab to the Mosque of Ibn Tulun in El Sayeda Zeinab, and day three explores Khan el-Khalili and Al-Azhar Mosque in El Gamaliya before winding down at Al-Azhar Park in Al-Darb Al-Ahmar.'
+description: Spend three days exploring Cairo, from the Citadel and the mosques of Islamic Cairo to the museums of Old Cairo. Browse the lanes of Khan el-Khalili and finish in the gardens of Al-Azhar Park.
+quickAnswer: Spend the first day at the Saladin Citadel and Sultan Hassan, then head downtown for coffee. On day two, visit the Mosque of Ibn Tulun before the National Museum of Egyptian Civilization and the Coptic Museum. On the last day, browse Khan el-Khalili, cross the street to Al-Azhar Mosque and spend the evening at Al-Azhar Park.
 pubDate: '2026-12-10T07:46:02.755Z'
-stopsHash: cdf41b46e2e3681c3966b2432058e3d41988e46c
-packedAvailable: false
+stopsHash: e1731e6ba971fde9e962fef13f361cedd5a69728
 faq:
-  - q: How much walking is involved in this Cairo itinerary?
-    a: Some stops are a short walk apart, like the Citadel to Sultan Hassan or Khan el-Khalili to Al-Azhar Mosque, while others, such as the museums on day two, are beyond walking distance and better reached by transit.
+  - q: How much walking will I do in Cairo?
+    a: It’s eight minutes downhill from the Citadel to Sultan Hassan and just three minutes on foot from Khan el-Khalili to Al-Azhar Mosque. On day two, take public transport between the museums, which are more than 2 km apart.
   - q: What's the best time of day to visit the busier sites?
-    a: Early morning tends to be calmest at most stops, including the Citadel, the National Museum of Egyptian Civilization and the Coptic Museum, while midday and weekend afternoons tend to draw bigger crowds.
-  - q: Do I need to dress a certain way for this itinerary?
-    a: Since the route includes active mosques like Sultan Hassan and Al-Azhar Mosque, shoulders and knees should be covered and shoes may need to come off at the gate.
-  - q: Is this itinerary heavy or light on pacing?
-    a: Each day mixes a fuller morning or afternoon stop with a shorter one, so there's room to linger at places like Al-Azhar Park or the Citadel without feeling rushed.
+    a: Get to the Citadel early in the morning. At weekends, the National Museum of Egyptian Civilization gets busy after midday, so go straight there from Ibn Tulun. If you can, choose a weekday for your afternoon at the Coptic Museum.
+  - q: What should I wear to visit the mosques?
+    a: Wear clothes that cover your shoulders and knees at Sultan Hassan and Al-Azhar Mosque. At Al-Azhar, be prepared to leave your shoes at the gate.
+  - q: Will I have time to take things slowly?
+    a: Day two takes some stamina, with a morning at Ibn Tulun and the National Museum of Egyptian Civilization followed by an afternoon at the Coptic Museum. On the other days you can linger at the Citadel or in the gardens of Al-Azhar Park.
   - q: What happens if it rains during the trip?
-    a: Day one and day two each have a rain-day alternative built in for swapping out an outdoor stop if needed.
+    a: Check the plan for the day. Where there’s an indoor place you can visit instead, you’ll find it listed there.
 itinerary:
   - label: Citadel heights to downtown cafés
-    intro: The day begins in El Khalifa at the hilltop Saladin Citadel before dropping down to the grand Mosque-Madrasa of Sultan Hassan at its foot. In the evening the itinerary crosses to Al Azbakeya for a relaxed coffee stop in downtown Cairo.
+    intro: Start high above El Khalifa at the Saladin Citadel. Walk down to the Mosque-Madrasa of Sultan Hassan in the afternoon, then head to Al Azbakeya for an evening coffee in downtown Cairo.
     stops:
       - slug: cairo-saladin-citadel
         slot: morning
-        why: It's a major Islamic Cairo landmark above the city with the Muhammad Ali Mosque, older mosques and ramparts to explore, enough to fill a long morning.
+        why: Arrive early, while the Citadel is still quiet. Allow two and a half hours to visit the Muhammad Ali Mosque and the older mosques, then walk along the western ramparts above Islamic Cairo.
         dwellMin: 150
         walkToNext:
           km: 0.6
@@ -33,7 +32,7 @@ itinerary:
           transit: false
       - slug: cairo-mosque-madrasa-of-sultan-hassan
         slot: afternoon
-        why: Standing right below the Citadel and facing Al-Rifa'i Mosque, it's a quick, striking stop to pair with the morning's climb.
+        why: It’s an eight-minute walk downhill from the Citadel. Allow an hour this afternoon to explore the mosque and madrasa facing Al-Rifa'i Mosque.
         dwellMin: 60
         walkToNext:
           km: 3.5
@@ -41,41 +40,41 @@ itinerary:
           transit: true
       - slug: cairo-the-jungle-cafe
         slot: evening
-        why: A budget-friendly downtown coffee shop near Orabi metro station, it's an easy, low-key way to close out the day.
+        why: Walk a few minutes from Orabi metro station for an evening coffee on Emad El-Deen Street. If you’d like a quiet table at the weekend, come early in the evening.
         dwellMin: 45
         walkToNext: null
     rainSwapSlug: cairo-gayer-anderson-museum
-  - label: Fustat collections to Ibn Tulun's courtyard
-    intro: Day two starts in Ein as Seirah at the National Museum of Egyptian Civilization, then moves to the Coptic Museum in nearby Kom Ghorab for a close look at Christian-era Egypt. The evening shifts to El Sayeda Zeinab for the vast brick courtyard of the Mosque of Ibn Tulun.
+  - label: Ibn Tulun’s courtyard and the museums of Old Cairo
+    intro: Begin in the vast brick courtyard of the Mosque of Ibn Tulun in El Sayeda Zeinab. Spend the rest of the morning at the National Museum of Egyptian Civilization in Ein as Seirah. In the afternoon, head to the Coptic Museum in Kom Ghorab for a closer look at Christian-era Egypt.
     stops:
+      - slug: cairo-mosque-of-ibn-tulun
+        slot: morning
+        why: Walk across the ninth-century brick courtyard and climb the spiral minaret by its outside staircase. A morning visit also keeps you clear of Friday midday prayers.
+        dwellMin: 90
+        walkToNext:
+          km: 2.9
+          minutes: null
+          transit: true
       - slug: cairo-the-national-museum-of-egyptian-civilization
         slot: morning
-        why: Home to the Royal Mummies Hall and a gallery spanning prehistory to the modern era, it's a focused morning stop for seeing Egypt's civilization laid out in one place.
-        dwellMin: 60
+        why: Give yourself two and a half hours after Ibn Tulun for the Royal Mummies Hall and the main gallery. You can follow Egypt’s history from prehistory to the modern era before the afternoon crowds build at weekends.
+        dwellMin: 150
         walkToNext:
           km: 2.3
           minutes: null
           transit: true
       - slug: cairo-coptic-museum
         slot: afternoon
-        why: A short walk from Mar Girgis metro station, it holds Egypt's main collection of Christian-era textiles, icons, carved stone and manuscripts.
+        why: After the morning’s sweep through Egyptian history, spend the afternoon looking closely at the textiles, icons, carved stone and manuscripts of Christian Egypt.
         dwellMin: 105
-        walkToNext:
-          km: 4
-          minutes: null
-          transit: true
-      - slug: cairo-mosque-of-ibn-tulun
-        slot: evening
-        why: A vast 9th-century brick courtyard with a spiral minaret you can climb from the outside, it's a striking way to end the day in Sayyida Zeinab.
-        dwellMin: 90
         walkToNext: null
     rainSwapSlug: cairo-duchess
   - label: Bazaar lanes to hilltop gardens
-    intro: The final day stays around El Gamaliya and Al-Darb Al-Ahmar, starting among the stalls of Khan el-Khalili before stepping into Al-Azhar Mosque just across the street. It closes with an evening among the gardens and views of Al-Azhar Park.
+    intro: Spend the morning exploring the lanes of Khan el-Khalili in El Gamaliya. In the afternoon, cross the street to Al-Azhar Mosque. From there it’s a ten-minute walk to Al-Azhar Park in Al-Darb Al-Ahmar, where you can stroll through the gardens in the evening.
     stops:
       - slug: cairo-khan-el-khalili
         slot: morning
-        why: Cairo's great bazaar beside Al-Hussein Mosque, it rewards a long, unhurried browse through its lanes.
+        why: Start beside Al-Hussein Mosque and spend the morning weaving through the bazaar lanes, browsing the stalls as you go. Even at weekends, it’s quieter here in the late morning than in the evening.
         dwellMin: 150
         walkToNext:
           km: 0.3
@@ -83,19 +82,20 @@ itinerary:
           transit: false
       - slug: cairo-al-azhar-mosque
         slot: afternoon
-        why: Just across the street from Khan el-Khalili, it's a significant mosque worth the short stop if the schedule lines up.
-        dwellMin: 90
+        why: Cross Al-Azhar Street after browsing the bazaar and take just under an hour to visit the mosque. On Fridays, wait until the main prayer is over.
+        dwellMin: 53
         walkToNext:
           km: 0.8
           minutes: 10
           transit: false
       - slug: cairo-al-azhar-park
         slot: evening
-        why: Set on a hill with views across the Citadel and the minarets of Islamic Cairo, it's a scenic, relaxed way to close the trip.
+        why: As you walk through the hilltop gardens this evening, look out for the Citadel and the minarets of Islamic Cairo. At weekends, expect plenty of families on the lawns.
         dwellMin: 150
         walkToNext: null
     rainSwapSlug: null
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24T19:08:23.311Z'
 ---
 

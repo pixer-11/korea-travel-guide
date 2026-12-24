@@ -1,38 +1,39 @@
 ---
 lang: es
 slug: da-nang-3-days
-sourceHash: e748cc0bd434b6f44a5073bd0c3b1eac74540da1
+sourceHash: 80c968420e1dda6ff491612acf4aaa16e619af68
+sourceText: 01045da08708505fa70e055dc22e605af9c212ba
 title: 'Da Nang en 3 días: itinerario por el Puente del Dragón, las Montañas de Mármol y las Colinas de Ba Na'
-description: Un itinerario de 3 días por Da Nang que va desde el Puente del Dragón y las alturas de Son Tra hasta las Montañas de Mármol y las ruinas de My Son, para terminar en el Mercado Con y las Colinas de Ba Na.
-quickAnswer: 'Este es un itinerario de 3 días por Da Nang: el primer día recorre el Puente del Dragón, un almuerzo de barbacoa en Sơn Trà, un bar en una azotea y un mirador en Son Tra; el segundo día incluye las Montañas de Mármol, el Museo de Escultura Cham y My Son; el tercer día abarca el Museo de Bellas Artes, el Mercado Con y las Colinas de Ba Na.'
+description: Empiece con un café en las alturas de Sơn Trà y termine la noche en el Puente del Dragón. Al día siguiente, explore My Son y las Montañas de Mármol. La última mañana, suba en teleférico a Ba Na Hills y vuelva a la ciudad para recorrer el Mercado Con.
+quickAnswer: El primer día, tome un café en Son Tra Viewpoint y un cóctel en The Roof. Después de cenar barbacoa en Sơn Trà, camine hasta el Puente del Dragón. El segundo día, visite My Son y las Montañas de Mármol por la mañana y el Museo de Esculturas Cham por la tarde. El tercero, suba temprano a Ba Na Hills y vuelva a Hải Châu para visitar el Museo de Bellas Artes y el Mercado Con.
 faq:
-  - q: ¿Cómo debería moverme durante este itinerario de 3 días por Da Nang?
-    a: La mayoría de las paradas dentro de un mismo día están a poca distancia a pie o a un corto trayecto en vehículo, pero algunas, como la excursión a My Son o la salida a las Colinas de Ba Na, quedan muy lejos para ir caminando y requieren transporte o un traslado reservado.
+  - q: ¿Cómo conviene moverse por Da Nang?
+    a: Organice los traslados a Son Tra Viewpoint, My Son y Ba Na Hills. También necesitará transporte para ir de My Son a las Montañas de Mármol y regresar al centro. En Hải Châu, del Museo de Bellas Artes al Mercado Con hay nueve minutos a pie.
   - q: ¿Cuál es el mejor momento del día para visitar las Montañas de Mármol y My Son?
-    a: Ambos lugares se disfrutan mejor temprano, antes de que suban el calor y las multitudes de los autobuses turísticos; My Son también tiene un momento más tranquilo a última hora de la tarde.
-  - q: ¿Necesito un día completo para las Colinas de Ba Na?
-    a: Sí, dado el largo tiempo de permanencia y el trayecto en teleférico, lo mejor es dedicarle el día entero, llegando temprano a la estación.
-  - q: ¿Este itinerario implica mucho caminar?
-    a: Dentro de cada día hay algunos tramos cortos a pie entre paradas, pero las distancias más largas, como llegar a My Son o a las Colinas de Ba Na, requieren transporte en lugar de caminar.
+    a: Vaya temprano a My Son para adelantarse a los autobuses turísticos. Continúe hacia las Montañas de Mármol durante la mañana para hacer la subida antes de que apriete el calor.
+  - q: ¿Necesito un día completo para Ba Na Hills?
+    a: Puede pasar cinco horas en Ba Na Hills y regresar a Hải Châu por la tarde. Llegue temprano a la estación del teleférico y cuente aparte el tiempo de ida y vuelta.
+  - q: ¿Tendré que caminar mucho?
+    a: La primera tarde caminará 26 minutos desde The Roof hasta el restaurante y otros 14 hasta el Puente del Dragón. Al día siguiente, lleve calzado con buen agarre para el terreno irregular de My Son y los escalones de las cuevas de las Montañas de Mármol.
   - q: ¿Cuál es el momento más tranquilo para visitar el Mercado Con?
-    a: Justo al comenzar el día o más entrada la noche suele ser más tranquilo, ya que es uno de los mercados más visitados de la ciudad.
+    a: Suele haber menos gente a primera hora de la mañana y a última hora de la tarde. Después del Museo de Bellas Artes, deje el mercado para el final de la tarde y podrá recorrerlo con más calma.
 days:
-  - label: Del Puente del Dragón a las alturas de Son Tra
-    intro: El día comienza en An Hải, en el Puente del Dragón de Da Nang, y luego se traslada a Sơn Trà para un almuerzo de barbacoa para asar uno mismo. Desde allí es un breve salto hasta un bar en una azotea, antes de cerrar la tarde en un mirador tranquilo y poco conocido en Son Tra.
-  - label: De las cuevas de mármol a las antiguas ruinas Champa
-    intro: El segundo día asciende por los templos-cueva de las Montañas de Mármol en Hoà Hải antes de dirigirse al norte, hacia el Museo de Escultura Cham en la zona de Phường. El día concluye muy al sur, en el distrito de Duy Xuyên, entre las ruinas de ladrillo rojo de My Son.
-  - label: Bellas artes, puestos de mercado y alturas en la colina
-    intro: El último día se mantiene primero cerca del centro de Hải Châu, alternando entre un museo de bellas artes y los puestos cubiertos del Mercado Con, antes de partir hacia Hòa Vang para un día completo que termina en lo alto, sobre la ciudad, en las Colinas de Ba Na.
+  - label: De las alturas de Sơn Trà al Puente del Dragón
+    intro: Disfrute de las vistas con un café por la mañana en Son Tra Viewpoint. Por la tarde, baje a The Roof, en la avenida costera de An Hải. Camine hasta Sơn Trà para cenar a la brasa y siga a pie hasta el Puente del Dragón, sobre el río Hàn.
+  - label: Templos de My Son, cuevas de mármol y escultura cham
+    intro: Salga temprano para pasar una hora entre los templos de ladrillo rojo de My Son, en el distrito de Duy Xuyên. Continúe hacia las Montañas de Mármol, en Hoà Hải, para subir por la mañana a los templos de las cuevas. Por la tarde, vuelva a la ribera del Hàn para visitar el Museo de Esculturas Cham.
+  - label: Ba Na Hills, bellas artes y Mercado Con
+    intro: Suba temprano en teleférico a Ba Na Hills y reserve cinco horas para el Puente Dorado y el parque de la cima. Por la tarde, de vuelta en Hải Châu, visite el Museo de Bellas Artes y camine hasta los puestos cubiertos del Mercado Con.
 whys:
-  da-nang-dragon-bridge: El Puente del Dragón es un hito gratuito y abierto las 24 horas, justo sobre el río Hàn, una forma sencilla de empezar el día en An Hải antes de que se llene de gente para el espectáculo de fuego y agua del fin de semana.
-  da-nang-nhang-nuong: Este local de barbacoa en Sơn Trà pone un cubo de carbón en tu propia mesa, dando al día un almuerzo práctico, muy querido por los locales, con un menú amplio y económico.
-  da-nang-the-roof-da-nang: The Roof está en la avenida costera de An Hải y es más tranquilo por la tarde, lo que lo convierte en una parada relajada para tomar un cóctel entre el almuerzo y el mirador de la noche.
-  da-nang-son-tra-viewpoint: Son Tra Viewpoint es una cafetería tranquila y poco conocida, ideal para quedarse un buen rato disfrutando de las vistas mientras el día llega a su fin.
-  da-nang-the-marble-mountains: Las Montañas de Mármol ofrecen cuevas, templos y una cima a la que se puede subir, y se disfrutan mejor temprano por la mañana para evitar tanto el calor como los autobuses turísticos.
-  da-nang-da-nang-museum-of-cham-sculpture: Este compacto museo junto al río, en Hải Châu, combina a la perfección con la historia de la época Cham de las Montañas de Mármol y conviene visitarlo temprano, antes de que lleguen los autobuses turísticos.
-  da-nang-my-son: Los templos Champa en ruinas de My Son se disfrutan mejor con una visita temprana o a última hora de la tarde para evitar la avalancha de autobuses turísticos, con una estancia lo bastante breve como para combinarla con el largo trayecto del día.
-  da-nang-danang-fine-arts-museum: El Museo de Bellas Artes en Hải Châu es una parada matutina sencilla y céntrica para ver pintura, escultura y cerámica, con un ambiente tranquilo entre semana.
-  da-nang-con-market: El Mercado Con está a poca distancia a pie del museo, y sus puestos de comida en la planta baja y los productos del piso superior lo convierten en un animado paseo local por la tarde.
-  da-nang-ba-na-hills: Las Colinas de Ba Na suponen un día completo por sí solas, así que cierran el viaje con su teleférico y su parque en lo alto de la colina, lo mejor es empezar justo a la apertura.
+  da-nang-son-tra-viewpoint: Empiece la mañana con un café y las vistas desde este rincón poco conocido. Para encontrarlo, introduzca 4835+97 en Grab o Google Maps.
+  da-nang-the-roof-da-nang: The Roof, en la avenida costera de An Hải, suele estar más tranquilo por la tarde. Tómese un cóctel sin prisas antes de caminar hasta el restaurante.
+  da-nang-nhang-nuong: Para cenar en Sơn Trà, ase marisco y carne sobre el cubo de brasas que le traen a la mesa. Lleve ropa que no le importe que huela a humo.
+  da-nang-dragon-bridge: Después de cenar, baje a pie al río Hàn para ver el Puente del Dragón. Las noches de fin de semana se reúne mucha gente para ver cómo la cabeza del dragón lanza fuego y agua.
+  da-nang-my-son: Llegue temprano para dedicar una hora a los templos cham de ladrillo rojo antes de que se acumulen los autobuses turísticos. Tenga cuidado al pisar las piedras rotas.
+  da-nang-the-marble-mountains: Después de My Son, aproveche el fresco de la mañana para subir a Thuy Son. Reserve dos horas y media para recorrer las cuevas, los templos budistas y las pagodas.
+  da-nang-da-nang-museum-of-cham-sculpture: Dedique parte de la tarde a observar de cerca las esculturas cham talladas en arenisca. Las salas son pequeñas y están junto al río Hàn.
+  da-nang-ba-na-hills: Suba temprano en teleférico para adelantarse a las multitudes en el Puente Dorado, sostenido por enormes manos de piedra. Si dedica cinco horas a la cima, le quedará la tarde para recorrer Hải Châu.
+  da-nang-danang-fine-arts-museum: De vuelta en Hải Châu, dedique una hora y media a la pintura, la escultura y la cerámica. La cafetería del museo viene bien para hacer una pausa por la tarde antes de ir andando al mercado.
+  da-nang-con-market: Desde el museo hay nueve minutos a pie hasta el Mercado Con, donde suele haber menos gente a última hora de la tarde. Busque los puestos de comida y el marisco seco en la planta baja y suba a ver la ropa y los artículos para el hogar.
 rainWhys: {}
 ---

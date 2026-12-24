@@ -1,48 +1,50 @@
 ---
 lang: zh
 slug: bangkok-5-days
-sourceHash: ab1ee6da262e3ccda8431c70cc37f2c52bc48260
+sourceHash: 13e8746593157a0bd31dc6bf0b3a5cd3501a39e0
+sourceText: 9045bad83fd42355cc8f225f624059f3a7d33fa1
 title: 曼谷五日游:寺庙、市场、天台与花园
-description: 这份为期5天的曼谷行程,从河畔寺庙与皇家历史出发,一路游览天台酒吧、唐人街夜生活、周末市集,直至东区花园,每一站都附有具体地点与实用小贴士。
-quickAnswer: 这是一份为期5天的曼谷行程:开篇是河畔寺庙与皇家历史,接着是水族馆、天台餐厅与唐人街的街头生活,随后是柚木老宅博物馆与规模庞大的周末市集,最后以摩天大楼观景台和东区花园收尾。
+description: 游览曼谷大皇宫和河畔寺庙，从玻璃地板观景台俯瞰城市，再沿着耀华力路尝遍街头小吃。留一个周末上午逛恰图恰市场，再找个下午去九世皇公园漫步。
+quickAnswer: 第一天参观大皇宫和卧佛，再渡河去郑王庙。第二天游览水族馆和King Power Mahanakhon，去Saladaeng喝一杯，再到Piscari吃晚餐。第三天一早逛孔堤市场，天黑后去唐人街尝尝街头小吃。第四天上午逛恰图恰市场，下午参观金·汤普森之家博物馆，再去天台泳池酒吧看日落。第五天在Song Wat附近喝咖啡，去九世皇公园散步，晚上到艾卡迈用餐。
 faq:
-  - q: 这份5天曼谷行程该如何安排交通?
-    a: 行程中的各个景点主要依靠渡轮、BTS和MRT串联,不少地方就位于地铁站或码头附近,所以比起全程打车,利用公共交通出行会更轻松,尤其是跨区的长途移动。
-  - q: 这份行程走路多吗?
-    a: 每天内的大部分景点彼此之间都超出步行距离,所以较大的跳转还是需要依靠公共交通;不过也有几段连续的行程是可以步行的,比如第二天从午餐到傍晚这一段。
-  - q: 参观寺庙的部分需要注意着装吗?
-    a: 是的,第一天涉及的寺庙和王宫区域要求遮住肩膀和膝盖,出发前请提前规划好当天的穿着。
-  - q: 如果旅途中遇到下雨怎么办?
-    a: 第一天列有雨天备选方案,可以在天气不佳时替换使用,不过并非这份行程里每一天都配有备选安排。
-  - q: 哪一天的行程安排最满?
-    a: 第三天内容最为丰富,从素坤逸的咖啡馆出发,途经市场,最后在夜幕降临后抵达唐人街,所以这一天最好养精蓄锐、保持充沛的精力再出发。
+  - q: 在曼谷怎么出行方便？
+    a: 第一天从达天码头坐渡轮去郑王庙。市内较远的路段可以坐BTS空铁或MRT地铁。水族馆就在BTS暹罗站旁，出MRT甘烹碧站就能直接进恰图恰市场。
+  - q: 每天需要走多少路？
+    a: 较远的路段建议乘车。第二天从King Power Mahanakhon到Saladaeng，再到Piscari，都可以步行。第三天从Earth House走到Treehouse咖啡馆需要25分钟。
+  - q: 参观大皇宫和寺庙该穿什么？
+    a: 穿能遮住肩膀和膝盖的衣服。到卧佛寺后，进殿看卧佛前要脱鞋。
+  - q: 下雨了怎么办？
+    a: 看看当天的安排。如果下雨时有可以改去的室内场馆，上面会列出来。
+  - q: 哪天需要多留些时间？
+    a: 第三天要多留些时间。一早就要去逛孔堤市场，天黑后还要去唐人街吃小吃。下午可以在素坤逸慢慢吃顿饭、喝杯咖啡，歇歇脚。第四天光是逛恰图恰市场就要留出三个半小时。
 days:
   - label: 河畔寺庙与皇家历史
-    intro: 第一天聚焦曼谷老皇城区,从吞武里一侧的郑王庙(Wat Arun)开始,之后跨河返回拍喜宫区(Khwaeng Phra Borom Maha Ratchawang),参观卧佛,并在国家博物馆深入了解泰国历史。这一天围绕寺庙建筑展开,并以一次较长的博物馆参观收尾,因此请注意节奏,并全程穿着适合参观寺庙的服装。
-  - label: 从商场水族馆到高空天台
-    intro: 第二天从暹罗百丽宫(Siam Paragon)位于巴吞旺区(Khwaeng Pathum Wan)的地下水族馆开始,接着前往安达仕(Andaz)享用天台午餐,最后在是隆区(Si Lom)一家设计感十足的高空社交会所结束夜晚。这一天行程短小精悍,却充满垂直落差——从海底生物一路看到天际线。
-  - label: 丛林咖啡馆到唐人街霓虹
-    intro: 这是内容更丰富的一天,从素坤逸一家藤蔓缠绕的树屋咖啡馆开始喝咖啡,接着前往附近一家以植物为主题的餐厅享用午餐,随后前往廊莫市场(Khlong Toei Market),最后在夜幕降临后,沉浸于曼谷唐人街(耀华力路)的金饰店与街头美食氛围之中。
-  - label: 柚木老宅、天台景观、周末市集
-    intro: 第四天从位于玛哈泰区(Khwaeng Wang Mai)的吉姆·汤普森故居博物馆(Jim Thompson House Museum)开始,接着前往一家低调的天台泳池酒吧享用日落时分的饮品,最后以恰图恰周末市集(Chatuchak Weekend Market)规模庞大的摊位作为当晚的压轴。
-  - label: 摩天楼景观到东区花园
-    intro: 最后一天从是隆区（Si Lom）的King Power Mahanakhon玻璃地板观景台开始,接着前往九世王花园（Suan Luang Rama IX）欣赏植物园与湖泊景致,最后在挽卡弄努区（Khwaeng Phra Khanong Nuea）以一顿极具戏剧感的伊森风味晚餐为整趟旅程画上句点。
+    intro: 一早抵达大皇宫，趁人还不多先参观玉佛寺。下午往南步行去卧佛寺看卧佛，等河面上的光线柔和下来，再乘渡轮去郑王庙。
+  - label: 水族馆、玻璃地板观景台与天台晚餐
+    intro: 上午在暹罗百丽宫地下的水族馆看鲨鱼和鳐鱼，下午登上King Power Mahanakhon，透过玻璃地板俯瞰城市。接着步行到Saladaeng喝一杯，再走到Piscari，在天台享用地中海风味晚餐。
+  - label: 从孔堤市场到唐人街的霓虹夜色
+    intro: 一早去孔堤市场逛逛生鲜摊位。下午在Earth House慢慢享用以蔬菜为主的菜肴，再步行到Treehouse咖啡馆喝咖啡。晚上沿着耀华力路，在霓虹招牌下尝尝街头小吃。
+  - label: 恰图恰市场、柚木老宅与天台日落
+    intro: 把第四天安排在周六或周日，留出上午逛恰图恰周末市场。下午跟着导游参观金·汤普森的柚木老宅。再从博物馆步行到水门区的天台泳池酒吧，边喝饮料边看日落。
+  - label: 唐人街的咖啡与东区花园
+    intro: 清早去Song Wat附近的老店屋街区，在Roast8ry喝杯咖啡。随后向东出发，下午在九世皇公园逛植物园、游湖。晚上到艾卡迈的Somsak吃顿伊森菜。
 whys:
-  bangkok-wat-arun-ratchawararam-ratchawaramahawihan: 郑王庙的中央大佛塔以及瓷片与贝壳镶嵌的装饰,使其成为河畔一处极具辨识度的地标,清晨造访还能趁人潮与暑热尚未涌来之前,安静地欣赏这里。
-  bangkok-the-reclining-buddha: 卧佛坐落于大皇宫以南的卧佛寺(Wat Pho)内,这座巨型佛像及其108个铜钵,与整个上午的寺庙巡礼相得益彰。
-  bangkok-national-museum-bangkok: 作为东南亚规模最大的博物馆,这里收藏着皇家礼器、葬礼马车与佛教艺术品,是结束一天寺庙巡礼后的理想去处。
-  bangkok-sea-life-bangkok-ocean-world: 这座水族馆藏身于暹罗百丽宫地下层,就在BTS暹罗站上方,玻璃隧道与鲨鱼池让这一天的开场轻松又凉爽。
-  bangkok-piscari: 这家位于安达仕One Bangkok的地中海风味天台餐厅提供适合分享的菜式与黄金时段的美景,是上午行程与晚间计划之间一处风景绝佳的午餐地点。
-  bangkok-saladaeng: 这家位于42楼的天台社交会所拥有天际线美景与极具设计感的Fritz Hansen家具,是是隆区第二天夜晚一个颇具设计感的收尾去处。
-  bangkok-treehouse-cafe-bar: 这家位于素坤逸31巷深处的丛林主题咖啡馆,藤蔓缠绕、灯饰点点,为这一天带来悠闲又上镜的开场。
-  bangkok-earth-house-restaurant-wine-bar: 这家位于素坤逸53巷附近、以植物为主题的餐厅兼酒吧,是咖啡馆与市场之间一处快捷轻松的午餐选择。
-  bangkok-khlong-toei-market: 作为曼谷规模最大的生鲜市场,廊莫市场充满真实的市井气息,与这一天的咖啡馆与餐厅行程形成鲜明对比。
-  bangkok-chinatown-bangkok-yaowarat: 沿着耀华力路延展开的唐人街,金饰店、霓虹招牌与街头美食交织,是夜幕降临后这一天活力十足的收尾。
-  bangkok-jim-thompson-house-museum: 这处传统柚木老宅建筑群位于BTS国家体育馆站附近,提供导览讲解泰式建筑与工艺,是这一天的理想开场。
-  bangkok-view-rooftop-bangkok: 这家低调的天台泳池酒吧位于Novotel Platinum Pratunam酒店9楼,少了极致的高度,却换来悠闲的环形天际线美景,时间也恰好契合日落。
-  bangkok-chatuchak-weekend-market: 这座市集拥有数十个分区与成千上万个摊位,是在这一天较为安静的行程之后,度过一个漫长悠闲的闲逛之夜的绝佳选择。
-  bangkok-king-power-mahanakhon: 作为泰国最高的观景台,拥有玻璃地板与露天屋顶酒吧,为最后一天在是隆区的开场增添了戏剧性的高潮。
-  bangkok-suan-luang-rama-ix: 这是曼谷规模最大、景观最为优美的公园之一,拥有花园、湖泊与脚踏船,为上午的摩天楼景观提供了一抹清新的绿意对照。
-  bangkok-somsak: 这家位于Ekkamai的伊森风味餐厅充满戏剧感,菜品热闹奔放,氛围如同酒吧俱乐部一般,为整趟旅程画上一个高能量的句点。
+  bangkok-the-grand-palace: 趁早上天气还凉快、游客还没多起来，慢慢逛大皇宫和玉佛寺。
+  bangkok-the-reclining-buddha: 下午从大皇宫往南步行到卧佛寺。去坐渡轮之前，看看卧佛脚边排列的108个铜钵。
+  bangkok-wat-arun-ratchawararam-ratchawaramahawihan: 下午晚些时候渡河，水面上的光线更柔和。登上中央大佛塔的半腰，还能近看瓷片和贝壳拼成的马赛克。
+  bangkok-sea-life-bangkok-ocean-world: 从BTS暹罗站出来，去暹罗百丽宫地下的水族馆。上午穿过玻璃隧道，慢慢看鲨鱼和鳐鱼游来游去。
+  bangkok-king-power-mahanakhon: 上午在暹罗百丽宫地下看完水族馆，下午换个角度，站上是隆高空的玻璃地板。天气晴朗时，可以先饱览曼谷市景，再步行去Saladaeng。
+  bangkok-saladaeng: 晚饭前先到42楼喝一杯，看看城市天际线。走过不同主题的区域时，还可以留意一下Fritz Hansen的家具。
+  bangkok-piscari: 提前订好天台的晚餐座位，在Saladaeng喝完一杯就可以过来。点几道地中海风味的菜一起分享，比如烤章鱼和腌海鳟鱼。
+  bangkok-khlong-toei-market: 清早来，生鲜摊位已经忙起来了，过道里却还不算挤。MRT地铁站就在市场旁边。
+  bangkok-earth-house-restaurant-wine-bar: 逛完市场，下午坐下来尝尝以蔬菜为主的菜肴。去Treehouse咖啡馆之前，时间足够慢慢吃顿饭。
+  bangkok-treehouse-cafe-bar: 从Earth House走过来，正好坐在藤蔓和串灯下喝杯咖啡歇歇脚。下午来还能避开晚上的客流高峰。
+  bangkok-chinatown-bangkok-yaowarat: 天黑后沿着耀华力路走走，看看沿街的金店和霓虹招牌。路边的小吃每样少点一些，给前面看中的摊位留点肚子。
+  bangkok-chatuchak-weekend-market: 周六或周日上午留出三个半小时逛摊位。先到问讯处拿张分区地图，在纵横交错的小巷里找路会方便些。
+  bangkok-jim-thompson-house-museum: 上午逛完市集，下午放慢脚步，跟着导游参观柚木老宅。留意泰式建筑和手工艺的细节。
+  bangkok-view-rooftop-bangkok: 从博物馆步行到Novotel Platinum Pratunam酒店，赶在日落前上到9楼。在泳池边点杯冷饮，看看水门区上空的晚霞慢慢变换颜色。
+  bangkok-roast8ry-bangkok: 早上往城东出发前，先在Song Wat附近的老店屋街区喝杯意式浓缩或手冲咖啡。要是点了拿铁，喝第一口之前记得欣赏一下拉花。
+  bangkok-suan-luang-rama-ix: 到了城东，留出两个半小时逛花园，在树荫下乘乘凉。晚饭前还有时间租条脚踏船游湖。
+  bangkok-somsak: 想在艾卡迈吃伊森菜，记得提前订位。要是想边吃边聊天，晚餐就早点来，夜深了店里会像夜店一样热闹。
 rainWhys: {}
 ---

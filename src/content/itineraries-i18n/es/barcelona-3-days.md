@@ -1,39 +1,40 @@
 ---
 lang: es
 slug: barcelona-3-days
-sourceHash: a8793608f5014814567946be0fcde316e23c0271
+sourceHash: 1178a0c92999191d973e776aab001975c34c7c5d
+sourceText: ef9710a694bff9c6093e03b485da2ae409a7c141
 title: 'Itinerario de 3 días en Barcelona: Gaudí, Barrio Gótico y Montjuïc'
-description: Un itinerario de 3 días por Barcelona que recorre los emblemas de Gaudí en el Eixample, las callejuelas de Ciutat Vella y los museos y vistas de Montjuïc y Sant Martí. Incluye alternativas para días de lluvia en cada jornada.
-quickAnswer: 'Este es un itinerario de 3 días por Barcelona: el primer día recorre el Eixample, La Rambla y Ciutat Vella; el segundo día se mueve entre el Eixample, Sant Martí y Gràcia para ver los sitios de Gaudí y disfrutar de vistas de la ciudad; el tercer día combina el mercado y el arte contemporáneo de Ciutat Vella con el museo nacional de arte de Montjuïc por la tarde-noche.'
+description: Dedique tres días en Barcelona a descubrir los edificios de Gaudí en el Eixample, recorrer las callejuelas de Ciutat Vella y contemplar la ciudad desde Sant Martí y Montjuïc.
+quickAnswer: El primer día, vaya a pie de la Casa Batlló a La Rambla y pase la tarde en Ciutat Vella. El segundo, empiece en el Park Güell, visite la Sagrada Família y el Mirador Torre Glòries por la tarde y deje La Pedrera para la noche. El tercero, recorra la Boqueria y el MACBA por la mañana y dedique la tarde al Museu Nacional d'Art de Catalunya, en Montjuïc.
 faq:
-  - q: ¿Cuánto se camina en este itinerario?
-    a: La mayoría de las paradas dentro de un mismo día se pueden hacer a pie, pero algunos tramos —como el salto de Plaça Nova al Parque de la Ciutadella el primer día, o entre las paradas de Sant Martí y el Eixample el segundo día— quedan fuera de distancia caminable, así que conviene usar transporte público para esos trayectos.
+  - q: ¿Cuánto tendré que caminar?
+    a: El primer día puede hacerlo todo a pie, incluidos los 16 minutos de Plaça Nova al Parque de la Ciutadella. El segundo, use el transporte público del Park Güell a la Sagrada Família y del Mirador Torre Glòries a La Pedrera. El tercero, camine del mercado al MACBA y tome el transporte público hasta Montjuïc.
   - q: ¿Debo reservar entradas con antelación?
-    a: 'Sí: la Casa Batlló, la Sagrada Família, La Pedrera - Casa Milà y la Zona Monumental del Park Güell son sitios muy visitados y concurridos, por lo que vale la pena reservar entradas con horario antes de viajar.'
+    a: Reserve con antelación entradas con hora asignada para la Casa Batlló, la Zona Monumental del Park Güell, la Sagrada Família y La Pedrera. Para la Sagrada Família, hágalo al menos dos o tres semanas antes y con más margen en verano.
   - q: ¿Cuál es el mejor momento del día para visitar los sitios de Gaudí?
-    a: La mañana temprano es sistemáticamente el momento más tranquilo en la Casa Batlló, la Sagrada Família, La Pedrera y el Park Güell, antes de que lleguen las multitudes y los grupos turísticos a media mañana.
-  - q: ¿Es flexible este itinerario si llueve?
-    a: Cada día incluye una alternativa para días de lluvia que puede reemplazar las paradas más al aire libre si cambia el clima.
-  - q: ¿Debo preocuparme por los días de cierre?
-    a: 'Sí: el Mercat de la Boqueria cierra los domingos y el MACBA cierra los martes, así que conviene revisar el día de la semana antes de seguir el orden del tercer día.'
+    a: Madrugue para visitar la Casa Batlló el primer día y el Park Güell el segundo antes de que se llenen. Reserve la Sagrada Família para la tarde y deje La Pedrera para la noche, cuando baja la afluencia del fin de semana.
+  - q: ¿Qué puedo hacer si llueve?
+    a: Si llueve, consulte el plan del día. Cuando hay una alternativa bajo techo, allí encontrará una sugerencia para sustituir la visita al aire libre.
+  - q: ¿Qué días conviene evitar para visitar el mercado y los museos?
+    a: Organice las visitas del tercer día entre el miércoles y el sábado. Evite el domingo para la Boqueria, el lunes para el Museu Nacional d'Art de Catalunya y el martes para el MACBA.
 days:
   - label: Emblemas de Gaudí y callejuelas góticas
-    intro: El primer día comienza en el Eixample con la fachada ondulante de la Casa Batlló antes de dirigirse hacia La Rambla para un paseo por su corazón. Desde allí, la ruta se adentra en Ciutat Vella, combinando la pequeña plaza de Plaça Nova con un relajado atardecer entre el verdor del Parque de la Ciutadella.
+    intro: Empiece la mañana admirando las curvas de la Casa Batlló en el Eixample y siga a pie hasta La Rambla para pasear bajo los plátanos. Por la tarde, haga una pausa en Plaça Nova antes de acercarse al lago del Parque de la Ciutadella.
   - label: Sagrada Família y vistas desde las alturas
-    intro: El segundo día empieza en la Basílica de la Sagrada Família, en el Eixample, y luego cruza hasta Sant Martí para disfrutar de las vistas del skyline desde el Mirador Torre Glòries. La ruta vuelve al Eixample para ver la ondulante azotea de La Pedrera - Casa Milà, antes de terminar el día en Gràcia entre los mosaicos del Park Güell.
+    intro: Llegue temprano al Park Güell, en Gràcia, para recorrer la terraza de mosaicos. Por la tarde, tome el metro hasta la Sagrada Família y siga a pie hasta el Mirador Torre Glòries para contemplar Barcelona. Por la noche, vuelva al Eixample para recorrer la azotea ondulada de La Pedrera - Casa Milà.
   - label: Mañanas de mercado y arte en Montjuïc
-    intro: El tercer día arranca en Ciutat Vella con los puestos del Mercat de la Boqueria, seguido de las galerías de arte contemporáneo del MACBA, cerca de allí. La jornada concluye al otro lado, en Sants-Montjuïc, terminando en el Museu Nacional d'Art de Catalunya mientras cae la noche sobre la ciudad.
+    intro: Recorra los puestos del Mercat de la Boqueria y vaya a pie al MACBA para pasar allí el resto de la mañana. Por la tarde, suba al Museu Nacional d'Art de Catalunya, en Montjuïc, para ver los murales románicos y disfrutar de las vistas desde la terraza.
 whys:
-  barcelona-casa-batllo: Los sinuosos pasillos de la Casa Batlló son una primera parada sencilla en el Eixample, e ir temprano evita la aglomeración de fin de semana que se acumula durante el día.
-  barcelona-la-rambla: Este bulevar de más de un kilómetro es una de las calles más visitadas de Europa, así que caminarlo de punta a punta (o desviarse hacia el Barrio Gótico) es una continuación natural de la jornada.
-  barcelona-placa-nova: Una pequeña plaza bordeada de palmeras entre la Catedral y la Carrer del Bisbe, es una pausa rápida y tranquila que vale la pena combinar con un paseo hasta la Plaça Sant Jaume.
-  barcelona-ciutadella-park: El espacio verde más grandioso de Barcelona, con la fuente de la Cascada, un lago de remo y el edificio del Parlamento de Cataluña, es una forma relajada de cerrar el día.
-  barcelona-basilica-of-the-sagrada-familia: La obra más famosa de Gaudí marca el inicio de la mañana, con luz suave filtrándose por las vidrieras y acceso directo en metro por la parada de Sagrada Família.
-  barcelona-mirador-torre-glories: El mirador más nuevo de Barcelona, a 125 metros de altura en una torre reluciente con forma de bala, aporta una perspectiva renovada del skyline de la ciudad.
-  barcelona-la-pedrera-casa-mila: El ondulante edificio de piedra de Gaudí en el Passeig de Gràcia merece la visita solo por su terraza en la azotea y su desván.
-  barcelona-park-guell: Esta fantasía en lo alto de la colina, con dragones de mosaico, bancos ondulados y columnatas de piedra, es un cierre atmosférico y muy adecuado para un día cargado de Gaudí.
-  barcelona-mercat-de-la-boqueria: El mercado de alimentos más grande y famoso de Barcelona es una manera animada de empezar el día, con puestos, jamón y barras de tapas para explorar.
-  barcelona-museu-d-art-contemporani-de-barcelona: Este edificio blanco con forma de barco, obra de Richard Meier, alberga arte catalán e internacional desde la década de 1940, un buen contraste vespertino con el mercado de la mañana.
-  barcelona-museu-nacional-d-art-de-catalunya: La colección románica del MNAC de murales de iglesias pirenaicas no se parece a nada más, y la terraza frontal ofrece una de las mejores vistas del skyline de Barcelona para cerrar el viaje.
+  barcelona-casa-batllo: Reserve una entrada a primera hora de la mañana para recorrer los pasillos curvos de la Casa Batlló con poca gente. Los fines de semana empiezan a llenarse hacia el mediodía.
+  barcelona-la-rambla: Después de la Casa Batlló, dedique media hora a pasear bajo los plátanos de La Rambla. Fíjese también en los mosaicos del pavimento.
+  barcelona-placa-nova: Busque las palmeras entre la Catedral y el Carrer del Bisbe. Desde Plaça Nova verá dónde se encuentran las murallas medievales y el Barrio Gótico.
+  barcelona-ciutadella-park: Tras recorrer las callejuelas de Ciutat Vella, reserve una hora y media de la tarde para el parque. Pasee desde la fuente de la Cascada hasta el lago de las barcas.
+  barcelona-park-guell: Por la mañana, vaya directamente a la terraza de mosaicos antes de que lleguen los grupos. Después, deténgase a observar el dragón de azulejos, los bancos ondulados y las columnatas de piedra.
+  barcelona-basilica-of-the-sagrada-familia: Tras una mañana entre los mosaicos de Gaudí, fíjese en cómo usó el color en las vidrieras de la basílica. El metro le deja junto a la entrada para su visita de la tarde.
+  barcelona-mirador-torre-glories: Desde la Sagrada Família llegará a la torre en 22 minutos a pie. Dedique un rato de la tarde a contemplar Barcelona desde 125 metros de altura.
+  barcelona-la-pedrera-casa-mila: Deje para la noche este edificio de viviendas de piedra que diseñó Gaudí en el Passeig de Gràcia. Cuando baja la afluencia del fin de semana, puede recorrer con más calma el desván y la azotea ondulada.
+  barcelona-mercat-de-la-boqueria: Llegue temprano para recorrer los puestos antes de que se llenen los pasillos, sobre todo el fin de semana. Busque el jamón y los batidos de fruta y siga hasta las barras de tapas del fondo.
+  barcelona-museu-d-art-contemporani-de-barcelona: El MACBA está a siete minutos a pie del mercado y sus salas están más tranquilas por las mañanas entre semana. Dedique dos horas al arte catalán e internacional desde la década de 1940.
+  barcelona-museu-nacional-d-art-de-catalunya: Reserve dos horas y media de la tarde y empiece por las salas de arte románico para ver los murales de las iglesias del Pirineo. Termine en la terraza principal con vistas a Barcelona.
 rainWhys: {}
 ---

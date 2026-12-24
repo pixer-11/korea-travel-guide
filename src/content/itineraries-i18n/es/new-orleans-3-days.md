@@ -1,40 +1,41 @@
 ---
 lang: es
 slug: new-orleans-3-days
-sourceHash: 2fdb5f53b1befef01fb3884347ae108154011623
+sourceHash: 2d7de3aee92ea591cf01a94e22fef3014f7513ed
+sourceText: 1000190f0f0b0f6a6642784bbae247e83344bb76
 title: 'Itinerario de 3 días por Nueva Orleans: Barrio Francés, plantaciones y jardines'
-description: Un itinerario de 3 días por Nueva Orleans que va de los beignets y Jackson Square en el Barrio Francés a un día de plantaciones y jardines al oeste de la ciudad, para cerrar con historia de la Segunda Guerra Mundial, carrozas junto al río y una librería en Uptown.
-quickAnswer: Este itinerario de 3 días por Nueva Orleans comienza con una jornada por el Barrio Francés y Frenchmen Street, dedica el segundo día a Oak Alley Plantation antes de volver a los jardines de City Park, y cierra con un día por el Warehouse District y Uptown que abarca historia de la Segunda Guerra Mundial, la construcción de carrozas junto al río y una librería independiente.
+description: En tres días en Nueva Orleans, pruebe la repostería de Frenchmen Street, recorra el Barrio Francés y visite Oak Alley Plantation y los jardines de la ciudad. Termine con la historia de la Segunda Guerra Mundial, un taller de carrozas junto al río y una librería de Uptown.
+quickAnswer: Empiece con un dulce en Frenchmen Street y pase la noche recorriendo el Barrio Francés. El segundo día, vaya en coche a Oak Alley Plantation y regrese para visitar el Jardín Botánico y Longue Vue. Dedique la última mañana al Museo Nacional de la Segunda Guerra Mundial y la tarde a Mardi Gras World y Octavia Books.
 faq:
-  - q: ¿Cómo debería moverme durante este itinerario de 3 días por Nueva Orleans?
-    a: El primer día y buena parte del tercero se recorren a pie dentro de sus respectivos barrios, pero el trayecto en coche a la plantación del segundo día, además de los saltos que requieren transporte entre paradas señalados en los días dos y tres, hacen conveniente contar con coche o servicio de transporte privado para esos tramos.
-  - q: ¿Qué día implica más desplazamiento fuera de la ciudad?
-    a: El segundo día, ya que Oak Alley Plantation está en Vacherie, a aproximadamente una hora de Nueva Orleans, antes de que la jornada regrese a la ciudad para sus paradas de tarde y noche.
-  - q: ¿Cuál es el mejor momento para empezar cada día y evitar las multitudes?
-    a: Varias paradas, entre ellas Cafe Du Monde, Oak Alley Plantation y Longue Vue House and Gardens, están más tranquilas justo a la apertura, así que empezar temprano vale especialmente la pena los días uno y dos.
+  - q: ¿Cómo me conviene moverme por Nueva Orleans durante tres días?
+    a: Vaya en coche de Frenchmen Street a Mother's y después recorra el Barrio Francés a pie. El coche o un servicio de transporte privado le vendrán bien para visitar la plantación y los jardines el segundo día y para ir de la ribera a Uptown el tercero.
+  - q: ¿Qué día tendré que salir de Nueva Orleans en coche?
+    a: El segundo día. Oak Alley Plantation está en Vacherie, a una hora en coche de Nueva Orleans aproximadamente. Por la tarde estará de vuelta en la ciudad para visitar el Jardín Botánico y Longue Vue.
+  - q: ¿Cuánto conviene madrugar para evitar las aglomeraciones?
+    a: Visite Ayu Bakehouse una mañana entre semana. El segundo día, llegue temprano a Oak Alley para adelantarse a los autobuses turísticos. El tercero, madrugue para evitar las aglomeraciones del mediodía en el Museo Nacional de la Segunda Guerra Mundial.
   - q: ¿Necesito reservar algo con antelación?
-    a: El National WWII Museum recibe muchísimas visitas, así que conviene reservar entradas con horario asignado antes del día tres.
-  - q: ¿Este itinerario implica mucho caminar?
-    a: El primer día es el más caminable, centrado en el Barrio Francés y Frenchmen Street, mientras que los días dos y tres combinan caminatas con trayectos más largos en transporte entre paradas más alejadas entre sí.
+    a: Reserve por internet una entrada con horario asignado para el Museo Nacional de la Segunda Guerra Mundial antes de ir. Suele haber mucha gente, sobre todo al mediodía los fines de semana.
+  - q: ¿Tendré que caminar mucho?
+    a: El primer día, después de almorzar en Mother's, puede ir andando a Cafe Du Monde y Jackson Square y pasar la noche recorriendo el Barrio Francés a pie. Los dos días siguientes caminará por los jardines y el museo y hará en coche los trayectos largos entre zonas.
 days:
-  - label: Mañanas en el Barrio Francés, noches en Frenchmen
-    intro: El primer día te sitúa justo en el corazón del Barrio Francés, comenzando con café y beignets antes de cruzar al Distrito Central de Negocios para almorzar. De ahí se vuelve al Barrio para disfrutar de Jackson Square y las calles circundantes, antes de cerrar la noche en Frenchmen Street.
-  - label: Caminos de plantaciones y jardines de City Park
-    intro: El segundo día se dirige a Vacherie para pasar media jornada en Oak Alley Plantation, y luego regresa a Nueva Orleans para una tarde entre fuentes y jardines formales en Longue Vue House. La noche cierra dentro de City Park, en el Jardín Botánico.
-  - label: Historia del Warehouse District a las estanterías de Uptown
-    intro: El tercer día comienza en el Warehouse District con historia de la Segunda Guerra Mundial y un almuerzo de servicio rápido, para después dirigirse al muelle a ver de cerca la construcción de carrozas de Mardi Gras. Cierra bien al fondo de Uptown, en una pequeña librería independiente cerca de la línea del tranvía.
+  - label: De Frenchmen Street al Barrio Francés de noche
+    intro: Pruebe un dulce en Ayu Bakehouse, en Frenchmen Street, y vaya a almorzar a Mother's. Camine hasta Cafe Du Monde para tomar beignets y café con achicoria, y acérquese después a Jackson Square. Reserve la noche para pasear por el Barrio Francés y disfrutar de su cocina y su música.
+  - label: Oak Alley y los jardines de City Park y Longue Vue
+    intro: Por la mañana, conduzca hasta Vacherie y dedique dos horas y media a Oak Alley Plantation. De vuelta en Nueva Orleans, recorra los senderos art déco del Jardín Botánico de City Park. Termine la tarde entre las fuentes y los jardines formales de Longue Vue.
+  - label: Segunda Guerra Mundial, carrozas y libros en Uptown
+    intro: Dedique la mañana al Museo Nacional de la Segunda Guerra Mundial, en el Warehouse District. Camine hasta Cochon Butcher y pida el almuerzo en el mostrador. Por la tarde, vea cómo los artistas construyen las carrozas en Mardi Gras World, junto al río. Después, vaya en coche a Uptown para curiosear entre los libros de Octavia Books.
 whys:
-  new-orleans-cafe-du-monde: Es el puesto original de beignets y café con achicoria en el Barrio Francés, la forma clásica de empezar una mañana en Nueva Orleans.
-  new-orleans-mother-s-restaurant: Esta institución del Distrito Central de Negocios es famosa por su po' boy cargado de "debris", una parada de almuerzo perfecta entre exploraciones del Barrio.
-  new-orleans-jackson-square: Como corazón histórico del Barrio Francés, enmarcado por la Catedral de San Luis y los edificios Pontalba, es la siguiente parada natural después del almuerzo.
-  new-orleans-french-quarter: Caminar por la cuadrícula más amplia del Barrio más allá de Jackson Square completa la tarde con todo el trazado del siglo XVIII del barrio.
-  new-orleans-ayu-bakehouse: Esta panadería de Frenchmen Street, conocida por su repostería laminada vietnamita-francesa, ofrece un cierre de día apropiado y sin prisas.
-  new-orleans-oak-alley-plantation: Su túnel de robles centenarios de un cuarto de milla que conduce a una mansión de estilo Greek Revival es el motivo central para hacer el viaje hasta Vacherie.
-  new-orleans-longue-vue-house-and-gardens: Esta finca poco visitada de los años 1940, cerca de City Park, ofrece fuentes y jardines formales como un contrapunto más tranquilo a la plantación de la mañana.
-  new-orleans-new-orleans-botanical-garden: Sus senderos Art Decó y su invernadero de orquídeas dentro de City Park brindan una manera calmada y verde de terminar el día.
-  new-orleans-the-national-wwii-museum: Como gran museo del Warehouse District que aborda la historia de la Segunda Guerra Mundial a través de varios pabellones, sostiene toda la mañana.
-  new-orleans-cochon-butcher: Este local de sándwiches de servicio en barra, a pocos pasos del museo, es un almuerzo rápido y sencillo para recargar energías de cara a la tarde.
-  new-orleans-mardi-gras-world: Este almacén de construcción de carrozas junto al río te permite caminar entre figuras gigantes de fibra de vidrio y ver a los artistas trabajar.
-  new-orleans-octavia-books: Una pequeña librería independiente y cuidadosamente seleccionada, cerca de la línea del tranvía, ofrece un cierre tranquilo y sin apuros para el viaje.
+  new-orleans-ayu-bakehouse: Pruebe un cruasán de pandán en esta panadería franco-vietnamita de Frenchmen Street. Las mañanas entre semana suelen ser tranquilas y podrá elegir su dulce sin prisa.
+  new-orleans-mother-s-restaurant: Para almorzar, pida el po' boy Ferdi Special, bien relleno de carne asada desmenuzada y jamón. Es una comida sustanciosa antes de caminar hasta el Barrio Francés.
+  new-orleans-cafe-du-monde: Deje sitio después del almuerzo para unos beignets y un café con achicoria en el puesto original. Las tardes entre semana suelen ser más tranquilas, entre el ajetreo del almuerzo y el de la cena.
+  new-orleans-jackson-square: Desde Cafe Du Monde hay un corto paseo hasta la plaza que enmarcan la Catedral de San Luis y los edificios Pontalba. Recórrala por la tarde antes de adentrarse en las calles de alrededor.
+  new-orleans-french-quarter: Desde Jackson Square, recorra las calles trazadas en cuadrícula en el siglo XVIII. Con cinco horas por delante esta noche, podrá detenerse a comer y escuchar música por el camino.
+  new-orleans-oak-alley-plantation: Llegue temprano a Vacherie para adelantarse a los autobuses turísticos. Recorra los 400 metros de la avenida bajo las copas de robles de 300 años hasta la mansión de estilo neogriego.
+  new-orleans-new-orleans-botanical-garden: Después del viaje de vuelta desde Vacherie, estire las piernas por los senderos art déco del jardín de City Park. Deténgase a ver las orquídeas y los cactus antes de seguir hacia Longue Vue.
+  new-orleans-longue-vue-house-and-gardens: Pasee entre las fuentes y los estanques de los jardines formales de esta finca de los años cuarenta, cerca de City Park. Reserve también un rato para ver las artes decorativas del interior de la casa.
+  new-orleans-the-national-wwii-museum: Llegue temprano para evitar las aglomeraciones del mediodía, sobre todo los fines de semana. Calcule cuatro horas y media para recorrer las exposiciones sobre la Segunda Guerra Mundial repartidas por los distintos pabellones.
+  new-orleans-cochon-butcher: Camine desde el museo y pida una muffuletta o un sándwich cubano de panceta en el mostrador. Reserve una hora para almorzar, porque al mediodía puede haber cola.
+  new-orleans-mardi-gras-world: En el taller junto al río, camine entre las enormes figuras de fibra de vidrio y observe cómo los artistas construyen las carrozas de Mardi Gras.
+  new-orleans-octavia-books: Curiosee entre los libros que el personal elige para esta pequeña librería independiente cerca de la línea del tranvía. Si va en fin de semana, espere hasta última hora de la tarde, cuando suele haber menos gente.
 rainWhys: {}
 ---

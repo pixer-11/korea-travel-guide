@@ -3,29 +3,28 @@ city: Bali
 country: Indonesia
 days: 3
 title: '3-Day Bali Itinerary: Temples, Markets, and Highland Gardens'
-description: A 3-day Bali itinerary moving from Seminyak cafés and Denpasar's monuments and markets to Tampaksiring's holy spring temple and the highland gardens near Bedugul.
-quickAnswer: 'This is a 3-day Bali itinerary: day one covers Badung and Denpasar with a café, a monument, and a dinner spot; day two moves through Gianyar Regency and Denpasar with a temple, a street-food lunch, and a market; day three is a Tabanan Regency day with a sea temple, a cultural park, and a botanical garden.'
+description: Have brunch near Seminyak, explore Denpasar and visit the holy springs at Tampaksiring. Spend your last day in the highlands near Bedugul before heading to Tanah Lot for sunset.
+quickAnswer: On day one, follow brunch near Seminyak with a walk in Renon and dinner in Bingin. On day two, visit Tirta Empul early, have Indian street food in Peliatan and browse Badung Market in the afternoon. On day three, start at the botanical garden, explore Secret Garden Village and watch the sun set at Tanah Lot.
 pubDate: '2026-09-21T08:10:39.501Z'
-stopsHash: 632dd1735bb9ac2dca9db8e1fc3b24f9eab42f75
-packedAvailable: false
+stopsHash: 5a92c70c79df281bd66091e4d4b810cf1eb1b432
 faq:
   - q: How much walking is involved each day?
-    a: Each day mixes short visits with longer dwells at the main attractions, but stops are spread across different areas, so transit between them is expected rather than walking.
-  - q: What's the best way to get between stops?
-    a: Since most stops are beyond walking distance from each other, plan on transit for every day, especially day three's move from the coast up into Tabanan Regency's highlands.
-  - q: Which stops tend to be busiest?
-    a: Tirta Empul, Tanah Lot, and Secret Garden Village are all popular, well-known sites, so building in time around their quieter windows helps avoid the heaviest crowds.
-  - q: Should I set aside extra time for any single stop?
-    a: Yes, the botanical garden on day three has the longest dwell time of the trip, so give it the most room in your schedule, especially if you add the treetop ropes course.
-  - q: Do I need a sarong for any of these stops?
-    a: Yes, a sarong is recommended for Tirta Empul, though one can be rented on-site if needed.
+    a: You'll do most of your walking in the park, the markets and the gardens. The distances between them are too long to cover on foot, so arrange transport each day.
+  - q: How should I get around Bali?
+    a: Arrange transport each day. Allow plenty of time on day three for the journey down from the Tabanan highlands to the coast at Tanah Lot.
+  - q: How can I avoid the crowds at the temples?
+    a: Get to Tirta Empul early in the morning, before the tour buses arrive. At Tanah Lot, get there well before sunset so you can walk the cliffs ahead of the crowds.
+  - q: How much time should I allow for the gardens near Bedugul?
+    a: Give Secret Garden Village two and a half hours on day three. The morning's two hours at the botanical garden are for the plant collections. You'll need extra time for the treetop ropes course.
+  - q: Should I bring a sarong to Tirta Empul?
+    a: Yes, bring one if you have it. You can also hire one at the temple.
 itinerary:
-  - label: Seminyak brunch to Renon calm to Uluwatu bites
-    intro: Day one starts in the Seminyak-Canggu corridor with a leafy, popular café, then heads inland to Denpasar for a quieter monument and park walk in Renon. The day wraps up back near the coast in Uluwatu with a lively new dinner spot in Bingin.
+  - label: Brunch near Seminyak, a walk in Renon and dinner in Bingin
+    intro: Have brunch among the plants at the café on Jl. Petitenget near Seminyak. In the afternoon, head inland to Renon in Denpasar to see the dioramas inside the monument and walk around the lawn. Head back towards the coast for dinner in Bingin, Uluwatu.
     stops:
       - slug: bali-livingstone
         slot: morning
-        why: This plant-filled café-restaurant is one of the most consistently packed all-day spots on the Seminyak-Canggu corridor, making it an easy, reliable way to start the day.
+        why: Settle in among the plants for brunch on Jl. Petitenget. A weekday morning gives you a better chance of a table without a wait.
         dwellMin: 90
         walkToNext:
           km: 10.4
@@ -33,7 +32,7 @@ itinerary:
           transit: true
       - slug: bali-bajra-sandhi-monument
         slot: afternoon
-        why: This monument sits inside a wide public park used by locals for jogging and kite-flying, offering a calmer, more local contrast to the coastal stops.
+        why: Allow an hour for the diorama halls inside the monument and a lap of the lawn outside. Look out for the locals jogging and flying kites in the park.
         dwellMin: 60
         walkToNext:
           km: 26
@@ -41,16 +40,16 @@ itinerary:
           transit: true
       - slug: bali-bingin-uluwatu-pak-gula
         slot: evening
-        why: A new Asian-fusion restaurant in Bingin known for shareable plates and a strong cocktail list, it's a fitting high-energy finish to the day.
-        dwellMin: 120
+        why: Book ahead for dinner in Bingin, especially if you want a table at sunset. Order the char siu pork bao to share and have a look at the cocktail list.
+        dwellMin: 90
         walkToNext: null
     rainSwapSlug: bali-cure-bali
-  - label: Holy springs, street chai, and market floors
-    intro: Day two centers on Gianyar Regency, beginning at a famous purification temple in Tampaksiring before a casual Indian street-food lunch in Peliatan, near Ubud. From there it's a transit ride into Denpasar to browse the many floors of Bali's largest traditional market.
+  - label: Holy springs, masala chai and Badung Market
+    intro: Get to Tirta Empul in Tampaksiring before the tour buses arrive. Break for an Indian street-food lunch in Peliatan near Ubud, then head into Denpasar for an afternoon among the stalls of Badung Market.
     stops:
       - slug: bali-pura-tirta-empul
         slot: morning
-        why: As Bali's most famous holy spring temple, this is where travelers wade through purification pools and stand under stone spouts, a must for a first full day in Gianyar Regency.
+        why: Come early, while the courtyard is still quiet. Wade through the purification pools and stand beneath the row of stone spouts.
         dwellMin: 105
         walkToNext:
           km: 15.5
@@ -58,44 +57,45 @@ itinerary:
           transit: true
       - slug: bali-chai-of-the-tiger-indian-street-food
         slot: lunch
-        why: A small, well-rated Indian street-food spot in Tebesaya serving chaat, kathi rolls, and masala chai, it's a casual, unfussy lunch stop between temple and market.
+        why: For lunch in Tebesaya, try the chaat or a kathi roll with a cup of masala chai. Bring some cash as a backup.
         dwellMin: 60
         walkToNext:
           km: 22.3
           minutes: null
           transit: true
       - slug: bali-badung-market
-        slot: evening
-        why: As Bali's largest traditional market spread over several floors along the Badung River, it's a fitting immersive close to the day.
+        slot: afternoon
+        why: After lunch, browse the different floors of this riverside market before the evening crowds fill the aisles.
         dwellMin: 53
         walkToNext: null
     rainSwapSlug: bali-this-is-bali-balinese-food-desserts
-  - label: Sea temple to highland gardens
-    intro: Day three is a full Tabanan Regency day, starting at a cliffside sea temple on the coast and moving up into the cooler highlands of Baturiti. It closes with an extended visit to a spacious botanical garden near Bedugul.
+  - label: Highland gardens and sunset at Tanah Lot
+    intro: Spend the morning in the cool botanical garden near Bedugul. In the afternoon, explore Balinese crafts and gardens at Secret Garden Village, then head down to the coast for a walk along the cliffs at Tanah Lot before sunset.
     stops:
-      - slug: bali-tanah-lot
+      - slug: bali-bali-botanical-garden
         slot: morning
-        why: This 16th-century sea temple perched on a rock islet is one of Tabanan Regency's signature sights, with clifftop paths and market stalls to explore around it.
+        why: Spend two hours exploring the plant collections in the cool highlands. An early weekday visit puts you ahead of the tour buses.
         dwellMin: 120
-        walkToNext:
-          km: 39
-          minutes: null
-          transit: true
-      - slug: bali-secret-garden-village
-        slot: afternoon
-        why: A heavily visited cultural park built around Balinese history, crafts, and gardens, it pairs naturally with a highlands day heading toward Bedugul.
-        dwellMin: 150
         walkToNext:
           km: 15
           minutes: null
           transit: true
-      - slug: bali-bali-botanical-garden
+      - slug: bali-secret-garden-village
+        slot: afternoon
+        why: On the way down from Bedugul, take the afternoon to explore the gardens and learn about Balinese history and crafts.
+        dwellMin: 150
+        walkToNext:
+          km: 39
+          minutes: null
+          transit: true
+      - slug: bali-tanah-lot
         slot: evening
-        why: Sitting in the cool highlands near Bedugul, this spacious garden is substantial enough to anchor the rest of the day, especially if paired with its treetop ropes course.
-        dwellMin: 210
+        why: Walk the clifftop paths and browse the stalls before sunset. Then look out to sea as the light fades around the 16th-century temple on its rocky islet.
+        dwellMin: 120
         walkToNext: null
     rainSwapSlug: bali-museum-pasifika-bali
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24T19:08:23.311Z'
 ---
 

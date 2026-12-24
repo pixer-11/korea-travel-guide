@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong
-srcHash: '5b9b1d88dfdd'
+srcHash: '5d338c36cf2d'
 title: 'BOYNEXTDOOR - KNOCK ON Vol.2 World Tour en Hong Kong: fechas, entradas y recinto (Hong Kong)'
 description: La gira BOYNEXTDOOR - KNOCK ON Vol.2 World Tour llega a Hong Kong los días 16 y 17 de enero de 2027, con dos conciertos en el AsiaWorld-Arena (Hall 1) del AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong.
 quickAnswer: Las fechas de BOYNEXTDOOR - KNOCK ON Vol.2 World Tour en Hong Kong son el 16 y el 17 de enero de 2027, en el AsiaWorld-Arena (Hall 1) del AsiaWorld-Expo, recinto situado junto al Aeropuerto Internacional de Hong Kong. Las entradas y el programa del evento figuran en asiaworld-expo.com. Para llegar, lo más cómodo es el Airport Express del MTR, cuya última parada es la estación AsiaWorld-Expo, a un paso de los pabellones.
@@ -45,7 +45,7 @@ Dentro del recinto, las filas para comprar productos oficiales se forman mucho a
 
 En enero, Hong Kong vive su temporada fresca y seca: los días suelen ser templados y las noches, junto al agua, algo más frías. Es un buen tiempo para recorrer al aire libre los rincones de Lantau antes del concierto de la noche.
 
-- **Ngong Ping 360:** el teleférico sale de una terminal a pocos minutos a pie de la estación Tung Chung del MTR y asciende hasta el Buda de Tian Tan y el monasterio de Po Lin.
+- **Ngong Ping 360:** el teleférico sale de una terminal a pocos minutos a pie de la estación Tung Chung del MTR y asciende hasta el Buda de Tian Tan y el monasterio de Po Lin. Cierra por mantenimiento del 12 al 15 de enero de 2027. Si sube antes de los conciertos, tome el autobús 23.
 - **Tai O:** a este pueblo pesquero de casas sobre pilotes, en la costa occidental de Lantau, se llega en autobús desde Tung Chung.
 - **Citygate Outlets:** este centro comercial, situado sobre la estación de Tung Chung, cuenta con zonas de restauración para cenar temprano.
 

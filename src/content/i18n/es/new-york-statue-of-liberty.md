@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: new-york-statue-of-liberty
-srcHash: '1cdc40ec9b0a'
+srcHash: 'b2bb437e637a'
 title: 'Estatua de la Libertad: Guía de viaje de Nueva York'
 description: Visita la Estatua de la Libertad tomando el ferry oficial de Statue City Cruises desde Battery Park en Manhattan (o Liberty State Park en Nueva Jersey), la única forma legal de llegar a Liberty Island.
-quickAnswer: Visita la Estatua de la Libertad tomando el ferry oficial de Statue City Cruises desde Battery Park en Manhattan (o Liberty State Park en Nueva Jersey), la única forma legal de llegar a Liberty Island. Reserva las entradas con semanas de antelación, especialmente si quieres acceso al pedestal o a la corona, y planifica medio día para recorrer tanto Liberty Island como Ellis Island. Ve temprano en la mañana entre semana para las colas más cortas y la mejor luz para las fotos.
+quickAnswer: Visita la Estatua de la Libertad tomando el ferry oficial de Statue City Cruises desde Battery Park en Manhattan (o Liberty State Park en Nueva Jersey), la única forma legal de llegar a Liberty Island. Reserva las entradas con semanas de antelación, especialmente si quieres acceso al pedestal o a la corona, y dedica casi todo el día a recorrer tanto Liberty Island como Ellis Island. Ve temprano en la mañana entre semana para las colas más cortas y la mejor luz para las fotos.
 faq:
   - q: ¿Cómo llego a la Estatua de la Libertad?
     a: Toma el ferry oficial de Statue City Cruises desde Battery Park en Manhattan (cerca de la estación South Ferry, línea 1) o desde Liberty State Park en Jersey City. Es la única forma legal de desembarcar en Liberty Island.
   - q: ¿Cuánto dura la visita?
-    a: Calcula entre 4 y 5 horas en total si visitas tanto Liberty Island como Ellis Island, incluyendo los trayectos en ferry, el control de seguridad y el tiempo para recorrer cada sitio.
+    a: Solo para Liberty Island calcula unas tres horas y media, desde el control de seguridad hasta el ferry de vuelta. Si con el mismo boleto paras también en Ellis Island, calcula entre cinco y seis horas.
   - q: ¿Necesito reservar el acceso a la corona con antelación?
     a: 'Sí: las entradas para la corona son limitadas, requieren subir unos 162 escalones sin ascensor, y suelen agotarse con semanas o meses de anticipación. Reserva directamente a través de Statue City Cruises o el sitio web del NPS lo antes posible.'
   - q: ¿Cuál es el mejor momento para visitarla y evitar las multitudes?
@@ -40,7 +40,7 @@ Desde la isla, resérvate tiempo simplemente para caminar por el paseo perimetra
 
 ## Cuándo ir
 
-Las salidas tempranas por la mañana (el primer ferry del día) tienen consistentemente las colas de seguridad más cortas y la luz más suave para fotografías, con la pátina verde cobriza de la estatua resplandeciendo contra el cielo matutino. Los días de semana son notablemente más tranquilos que los fines de semana durante todo el año. La primavera (abril–mayo) y el otoño (septiembre–octubre) traen temperaturas suaves y cielos más despejados que el húmedo pico del verano; el invierno es la temporada con menos afluencia, aunque los ferris pueden retrasarse por viento o niebla. Planifica al menos medio día, aproximadamente entre 4 y 5 horas en total, si vas a visitar ambas islas.
+Las salidas tempranas por la mañana (el primer ferry del día) tienen consistentemente las colas de seguridad más cortas y la luz más suave para fotografías, con la pátina verde cobriza de la estatua resplandeciendo contra el cielo matutino. Los días de semana son notablemente más tranquilos que los fines de semana durante todo el año. La primavera (abril–mayo) y el otoño (septiembre–octubre) traen temperaturas suaves y cielos más despejados que el húmedo pico del verano; el invierno es la temporada con menos afluencia, aunque los ferris pueden retrasarse por viento o niebla. Si vas a visitar ambas islas, calcula entre cinco y seis horas desde el control de seguridad hasta el ferry de vuelta.
 
 ## Cerca de allí y consejos
 

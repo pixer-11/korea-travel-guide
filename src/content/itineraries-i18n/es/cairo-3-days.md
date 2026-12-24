@@ -1,37 +1,38 @@
 ---
 lang: es
 slug: cairo-3-days
-sourceHash: cdf41b46e2e3681c3966b2432058e3d41988e46c
+sourceHash: e1731e6ba971fde9e962fef13f361cedd5a69728
+sourceText: 1c7f9ffc0c01bf8a82cfd5ad851db52567435582
 title: 'El Cairo en 3 días: itinerario de la Ciudadela, museos, el bazar y parques'
-description: Un itinerario de 3 días por El Cairo que va desde la Ciudadela y las mezquitas del Cairo islámico hasta los museos del Viejo Cairo y las callejuelas de Khan el-Khalili, para terminar entre los jardines de Al-Azhar Park.
-quickAnswer: 'Este es un itinerario de 3 días por El Cairo: el primer día recorre la Ciudadela de Saladino y las mezquitas cercanas en El Khalifa antes de pasar por un café del centro en Al Azbakeya; el segundo día visita los museos de Ein as Seirah y Kom Ghorab antes de llegar a la Mezquita de Ibn Tulun en El Sayeda Zeinab; y el tercer día explora Khan el-Khalili y la Mezquita de Al-Azhar en El Gamaliya antes de relajarse en Al-Azhar Park, en Al-Darb Al-Ahmar.'
+description: Dedique tres días a conocer la Ciudadela, las mezquitas del Cairo islámico y los museos del Viejo Cairo. Recorra las callejuelas de Khan el-Khalili y termine el viaje en los jardines del Parque Al-Azhar.
+quickAnswer: El primer día visite la Ciudadela de Saladino y la Mezquita del Sultán Hasán y tome un café en el centro. El segundo empiece por la Mezquita de Ibn Tulun y continúe por el Museo Nacional de la Civilización Egipcia y el Museo Copto. El último día recorra Khan el-Khalili, cruce la calle para visitar la Mezquita de Al-Azhar y pase el atardecer en el Parque Al-Azhar.
 faq:
-  - q: ¿Cuánto se camina en este itinerario por El Cairo?
-    a: Algunas paradas están a poca distancia a pie, como la Ciudadela y la Mezquita de Sultán Hassan, o Khan el-Khalili y la Mezquita de Al-Azhar, mientras que otras, como los museos del segundo día, quedan fuera del alcance peatonal y conviene llegar en transporte.
+  - q: ¿Cuánto tendré que caminar en El Cairo?
+    a: Desde la Ciudadela se tarda ocho minutos en bajar a pie a la Mezquita del Sultán Hasán. De Khan el-Khalili a la Mezquita de Al-Azhar son apenas tres minutos andando. El segundo día use el transporte público para ir de un museo a otro, ya que los separan más de 2 km.
   - q: ¿Cuál es el mejor momento del día para visitar los sitios más concurridos?
-    a: Por lo general, la mañana temprano es el momento más tranquilo en la mayoría de las paradas, incluidas la Ciudadela, el Museo Nacional de la Civilización Egipcia y el Museo Copto, mientras que el mediodía y las tardes de fin de semana suelen atraer más multitudes.
-  - q: ¿Es necesario vestir de alguna manera particular para este itinerario?
-    a: Como la ruta incluye mezquitas activas como la de Sultán Hassan y la de Al-Azhar, hay que cubrir hombros y rodillas, y puede que sea necesario quitarse los zapatos en la entrada.
-  - q: ¿Este itinerario tiene un ritmo intenso o relajado?
-    a: Cada día combina una parada más extensa, ya sea por la mañana o por la tarde, con otra más breve, lo que deja espacio para disfrutar con calma lugares como Al-Azhar Park o la Ciudadela sin sentirse apurado.
+    a: Vaya a la Ciudadela a primera hora de la mañana. Los fines de semana, el Museo Nacional de la Civilización Egipcia se llena después del mediodía, así que vaya directamente desde la Mezquita de Ibn Tulun. Si puede, elija una tarde entre semana para visitar el Museo Copto.
+  - q: ¿Cómo debo vestirme para visitar las mezquitas?
+    a: Para visitar las mezquitas del Sultán Hasán y de Al-Azhar, lleve ropa que le cubra los hombros y las rodillas. En Al-Azhar, cuente con dejar los zapatos a la entrada.
+  - q: ¿Tendré tiempo para hacer las visitas con calma?
+    a: El segundo día exige algo de energía. Por la mañana visitará la Mezquita de Ibn Tulun y el Museo Nacional de la Civilización Egipcia, y por la tarde, el Museo Copto. Los otros días podrá tomarse su tiempo en la Ciudadela y en los jardines del Parque Al-Azhar.
   - q: ¿Qué pasa si llueve durante el viaje?
-    a: El primer y el segundo día incluyen cada uno una alternativa para días de lluvia, por si hace falta cambiar alguna parada al aire libre.
+    a: Consulte el plan del día. Si hay algún lugar que pueda visitar bajo techo en lugar de salir al aire libre, lo encontrará allí.
 days:
-  - label: Las alturas de la Ciudadela a los cafés del centro
-    intro: El día comienza en El Khalifa, en la Ciudadela de Saladino, en lo alto de la colina, antes de bajar hacia la imponente Mezquita-Madrasa de Sultán Hassan, a sus pies. Por la tarde, el itinerario cruza hacia Al Azbakeya para una parada relajada en un café del centro de El Cairo.
-  - label: Las colecciones de Fustat al patio de Ibn Tulun
-    intro: El segundo día comienza en Ein as Seirah, en el Museo Nacional de la Civilización Egipcia, y continúa hacia el Museo Copto, muy cerca, en Kom Ghorab, para conocer de cerca el Egipto de la era cristiana. Por la tarde, el recorrido se traslada a El Sayeda Zeinab, al amplio patio de ladrillo de la Mezquita de Ibn Tulun.
+  - label: De la Ciudadela a los cafés del centro
+    intro: Empiece en lo alto de El Khalifa, en la Ciudadela de Saladino. Por la tarde baje a pie hasta la Mezquita-madrasa del Sultán Hasán y, al anochecer, acérquese a Al Azbakeya para tomar un café en el centro de El Cairo.
+  - label: El patio de Ibn Tulun y los museos del Viejo Cairo
+    intro: Empiece en el amplio patio de ladrillo de la Mezquita de Ibn Tulun, en El Sayeda Zeinab. Dedique el resto de la mañana al Museo Nacional de la Civilización Egipcia, en Ein as Seirah. Por la tarde vaya al Museo Copto, en Kom Ghorab, para conocer de cerca el Egipto de la época cristiana.
   - label: De las callejuelas del bazar a los jardines en lo alto
-    intro: El último día se mantiene en la zona de El Gamaliya y Al-Darb Al-Ahmar, comenzando entre los puestos de Khan el-Khalili antes de entrar a la Mezquita de Al-Azhar, justo al otro lado de la calle. Termina con una tarde entre los jardines y las vistas de Al-Azhar Park.
+    intro: Pase la mañana recorriendo las callejuelas de Khan el-Khalili, en El Gamaliya. Por la tarde cruce la calle para visitar la Mezquita de Al-Azhar. Desde allí son diez minutos a pie hasta el Parque Al-Azhar, en Al-Darb Al-Ahmar, donde podrá pasear por los jardines al atardecer.
 whys:
-  cairo-saladin-citadel: Es uno de los grandes hitos del Cairo islámico, asomada sobre la ciudad, con la Mezquita de Muhammad Ali, mezquitas más antiguas y murallas que explorar, suficiente para ocupar una larga mañana.
-  cairo-mosque-madrasa-of-sultan-hassan: Situada justo al pie de la Ciudadela y frente a la Mezquita de Al-Rifa'i, es una parada rápida y llamativa para combinar con la subida matutina.
-  cairo-the-jungle-cafe: Una cafetería económica del centro cerca de la estación de metro Orabi, ideal para cerrar el día de forma sencilla y relajada.
-  cairo-the-national-museum-of-egyptian-civilization: Con la Sala de las Momias Reales y una galería que abarca desde la prehistoria hasta la época moderna, es una parada matutina muy completa para ver la civilización egipcia reunida en un solo lugar.
-  cairo-coptic-museum: A poca distancia de la estación de metro Mar Girgis, alberga la principal colección de Egipto de textiles, iconos, piedra tallada y manuscritos de la era cristiana.
-  cairo-mosque-of-ibn-tulun: Un vasto patio de ladrillo del siglo IX con un alminar en espiral que se puede subir por fuera, es una manera impactante de cerrar el día en Sayyida Zeinab.
-  cairo-khan-el-khalili: El gran bazar de El Cairo, junto a la Mezquita de Al-Hussein, merece un paseo largo y sin prisas por sus callejuelas.
-  cairo-al-azhar-mosque: Justo al otro lado de la calle de Khan el-Khalili, es una mezquita de gran importancia que vale la pena visitar si el horario lo permite.
-  cairo-al-azhar-park: Situado en una colina con vistas a la Ciudadela y a los alminares del Cairo islámico, es una forma pintoresca y relajada de cerrar el viaje.
+  cairo-saladin-citadel: Llegue temprano, cuando todavía hay poca gente en la Ciudadela. Reserve dos horas y media para visitar la Mezquita de Muhammad Ali y las mezquitas más antiguas y pasear por las murallas occidentales con vistas al Cairo islámico.
+  cairo-mosque-madrasa-of-sultan-hassan: Desde la Ciudadela se tarda ocho minutos en bajar a pie. Reserve una hora por la tarde para recorrer la mezquita y la madrasa frente a la Mezquita de Al-Rifa'i.
+  cairo-the-jungle-cafe: A pocos minutos a pie del metro de Orabi puede tomar un café al anochecer en la calle Emad El-Deen. Los fines de semana, vaya a primera hora de la noche si prefiere una mesa tranquila.
+  cairo-mosque-of-ibn-tulun: Cruce el patio de ladrillo del siglo IX y suba al alminar por la escalera exterior en espiral. Si va por la mañana, también evitará la oración del mediodía de los viernes.
+  cairo-the-national-museum-of-egyptian-civilization: Después de Ibn Tulun, reserve dos horas y media para la Sala de las Momias Reales y la galería principal. Podrá seguir la historia de Egipto desde la prehistoria hasta la época moderna antes de que el museo se llene por la tarde los fines de semana.
+  cairo-coptic-museum: Después de recorrer la historia de Egipto por la mañana, dedique la tarde a observar de cerca los tejidos, iconos, piedras talladas y manuscritos del Egipto cristiano.
+  cairo-khan-el-khalili: Empiece junto a la Mezquita de Al-Hussein y pase la mañana curioseando en los puestos de las callejuelas del bazar. Incluso los fines de semana hay menos gente a media mañana que al anochecer.
+  cairo-al-azhar-mosque: Después de recorrer el bazar, cruce la calle Al-Azhar y dedique algo menos de una hora a la mezquita. Los viernes, espere a que termine la oración principal.
+  cairo-al-azhar-park: Al atardecer, pasee por los jardines de la colina y busque en el horizonte la Ciudadela y los alminares del Cairo islámico. Los fines de semana suele haber muchas familias en el césped.
 rainWhys: {}
 ---

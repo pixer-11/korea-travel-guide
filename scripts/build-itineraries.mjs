@@ -7,9 +7,12 @@
 //  "why", FAQ), and that prose is closed-world: the model may reference only the
 //  venues/facts this script hands it, never invent a venue, price, time, or hour.
 //
-//  Idempotent: an unchanged structure (same stopsHash) is skipped. A small
-//  structural change (≤2 stop slugs added/removed) keeps the existing prose and
-//  only updates the numbers; a bigger change re-runs Claude for that variant.
+//  Idempotent: the solver is given the plan the site shows and mends it, so an
+//  unchanged plan (same stopsHash) is skipped. As long as the plan is the same the
+//  text stays and only numbers move; a plan with other stops, or the same stops in
+//  another order or part of the day, gets a new text. (A change of one or two stops
+//  used to keep the old text: a new stop was then "included as a stop on this route"
+//  and the day still opened at a place it no longer had.)
 //
 //  Safety: every generated file is written to a temp path, sanity-checked, and
 //  only then atomically renamed over the target — a bad regeneration can never
@@ -21,10 +24,11 @@
 //
 //  Before that rename, the temp file also runs through the FULL accuracy gate
 //  (scripts/validate-itineraries.mjs — stop resolution, dup/budget/lunch/walk
-//  rules, area/duration/structure-contradiction checks, prose sanity+leak scan,
-//  packedAvailable recount). If every issue reported is PROSE-FIXABLE
-//  (STOP-COUNT-CLAIM, DURATION-CONTRADICTION, AREA-CLAIM-UNSUPPORTED,
-//  UNIVERSAL-AREA-CLAIM, PROSE-LEAK, EMPTY-LABEL/INTRO/WHY), the builder
+//  rules, area/duration/structure-contradiction checks, prose sanity+leak scan).
+//  If every issue reported is PROSE-FIXABLE
+//  (STOP-COUNT-CLAIM, DURATION-CONTRADICTION, WALK-CONTRADICTION,
+//  AREA-CLAIM-UNSUPPORTED, UNIVERSAL-AREA-CLAIM, PROSE-LEAK,
+//  EMPTY-LABEL/INTRO/WHY), the builder
 //  re-prompts Claude ONCE more with each issue quoted verbatim (plus the
 //  current text of the field it refers to) and asks for a full corrected
 //  resubmission — then re-validates. Any STRUCTURAL issue (MISSING-POST,
@@ -59,10 +63,10 @@
 //        # manual run for a brand-new (non-launch) city: bypasses the ≤2-new-
 //        # cities/7-days anti-spam cap, which otherwise applies to --city= too.
 //    node scripts/build-itineraries.mjs --force
-//        # force full prose regeneration even when stopsHash is unchanged or
-//        # the structural diff is ≤2 (which would normally just reuse existing
-//        # prose) — use after a prompt-payload change like this one, so
-//        # already-published files pick up the new facts/instructions.
+//        # force full prose regeneration even when the plan is unchanged (which
+//        # would normally keep the existing prose) — use after a prompt-payload
+//        # change like this one, so already-published files pick up the new
+//        # facts/instructions. The plan itself is kept.
 // ─────────────────────────────────────────────────────────────
 import './lib/env.mjs';
 import Anthropic from '@anthropic-ai/sdk';
@@ -70,16 +74,17 @@ import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cos
 import { readdir, readFile, writeFile, mkdir, rm, rename } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { join } from 'node:path';
+import { join, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { slugify } from './lib/slugify.mjs';
 import { quietWindowSummaryWithinHours } from './lib/quiet-window.mjs';
 import { buildItinerary, qualifyingPosts, gateFor, closedDaysOf } from '../src/lib/itinerary.mjs';
 import { findProseViolations } from '../src/lib/prose-guard.mjs';
-import { validateItineraryFile } from './validate-itineraries.mjs';
+import { validateItineraryData, validateItineraryFile } from './validate-itineraries.mjs';
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
 import { findToolSpill, restoreSpilledFields } from './lib/tool-spill.mjs';
+import { goneReason, itinerarySlugs, NO_GUIDE } from './lib/itinerary-file.mjs';
 
 const POSTS_DIR = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const OUT_DIR = fileURLToPath(new URL('../src/content/itineraries/', import.meta.url));
@@ -97,6 +102,11 @@ const MAX_TOKENS = Number(process.env.ITINERARY_MAX_TOKENS || 4000);
 
 const LAUNCH_CITIES = ['Seoul', 'Tokyo', 'Bangkok'];
 const MAX_NEW_CITIES_PER_WEEK = 2;
+// Which city comes next when more of them have enough guides than the week has room for:
+// those whose guides readers already find in search (Bing, 2026-12-24: Taipei 42 clicks,
+// Ulaanbaatar 25, Xi'an 19, Okinawa and Toronto 8), then the alphabet. Twenty-one stood in
+// line that day, which is ten weeks.
+const FIRST_IN_LINE = ['Taipei', 'Ulaanbaatar', "Xi'an", 'Okinawa', 'Toronto'];
 const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 const DAY_VARIANTS = [3, 5]; // only variants the solver + content gates support
 
@@ -135,18 +145,19 @@ function quietWindowSummary(post) {
   return quietWindowSummaryWithinHours(post.data.place?.busyness, post.data.place?.openingHours);
 }
 
-// "A attraction rated 4.7 by visitors" shipped on every itinerary whose stop
-// fell back to this sentence (8 stops across 6 itineraries, 2026-09-19). The
-// category is interpolated, so the article has to agree with whatever word
-// lands there — attraction, event, esim… — not with the letter 'A'.
-const article = (word) => (/^[aeiou]/i.test(String(word)) ? 'An' : 'A');
-
-function fallbackWhy(post) {
-  const cat = post?.data?.category || 'stop';
-  const rating = post?.data?.place?.rating;
-  return rating
-    ? `${article(cat)} ${cat} rated ${rating} by visitors, included as a stop on this route.`
-    : `A recommended ${cat} stop on this route.`;
+// What the page says about a stop the model left out. It used to be "An attraction rated
+// 4.7 by visitors, included as a stop on this route", and fifteen stops on thirteen pages
+// told the reader nothing else (2026-12-25). The guide's own quick answer opens with what
+// the place is, so its first sentence that quotes no hours or prices goes there instead,
+// or one of its description. Nothing at all is left empty for the validator to refuse: "An
+// attraction rated 4.7 by visitors." is the same filler with its second half cut off.
+export function fallbackWhy(post) {
+  for (const text of [post?.data?.quickAnswer, post?.data?.description]) {
+    const own = (String(text ?? '').match(/[^.!?]+[.!?]+(?=\s|$)/g) ?? []).map((s) => s.trim())
+      .find((s) => s.length >= 40 && s.length <= 320 && !/★|\breviews?\)|^what visitors say\b/i.test(s) && !findProseViolations(s).length);
+    if (own) return own;
+  }
+  return ''; // EMPTY-WHY: the one correction pass writes it, or the page is not replaced
 }
 
 function countryFor(cityPosts) {
@@ -160,6 +171,17 @@ function countryFor(cityPosts) {
   return best;
 }
 
+// What is wrong with the solved plan itself, before a model is asked to write about it. A
+// plan the validator refuses is refused whatever its text says, and that text was paid for
+// first: up to three calls a night for a page that could not be saved.
+export function structuralIssues({ label, city, country, days, result, posts }) {
+  const plan = {
+    city, country, days, title: '', description: '', quickAnswer: '', faq: [],
+    itinerary: result.days.map((d) => ({ label: '', intro: '', rainSwapSlug: d.rainSwapSlug, stops: d.stops.map((s) => ({ ...s, why: '' })) })),
+  };
+  return validateItineraryData(label, plan, new Map(posts.map((p) => [p.id, p])), posts).filter((i) => !isProseFixable([i]));
+}
+
 export function stopSlugSet(daysArr) {
   return new Set(daysArr.flatMap((d) => d.stops.map((s) => s.slug)));
 }
@@ -171,8 +193,11 @@ export function symmetricDiffSize(a, b) {
   return n;
 }
 
+// The plan as its text tells it: which stops, in which order, in which part of the day.
+// The parts used to be left out, so a garden that moved from the evening to the afternoon
+// kept a text that ended the day there at dusk, in five languages.
 export function stopsHashOf(daysArr) {
-  const raw = daysArr.map((d) => d.stops.map((s) => s.slug).join(',')).join('|');
+  const raw = daysArr.map((d) => d.stops.map((s) => `${s.slug}@${s.slot}`).join(',')).join('|');
   return createHash('sha1').update(raw).digest('hex');
 }
 
@@ -356,9 +381,17 @@ const STRUCTURE_AND_DURATION_RULES =
   '(e.g. "3-day itinerary") is fine to state since it is given above and always applies uniformly. ' +
   'Each stop\'s dwell time (in minutes, given above) is the authoritative visit length — any duration ' +
   'wording in prose ("about an hour", "a couple of hours", "the whole afternoon") must be consistent ' +
-  'with that number, never vaguer or larger than it suggests.';
+  'with that number, never vaguer or larger than it suggests. A walk between two stops may be given in ' +
+  'minutes only as the figure listed for it above.';
 
-export function buildPrompt({ city, country, days, daysArr, bySlug, retryIssues }) {
+const WHOLE_ANSWER_RULES =
+  'Every stop listed above needs its own entry in "whys", keyed by its exact slug: what the visitor does or ' +
+  'sees there, and why at that point of the day. Match each stop\'s part of the day as given (morning, lunch, ' +
+  'afternoon, evening): never call a stop the end of the day, the evening or a first stop unless it is. Speak ' +
+  'to the traveller about the city, not about "this itinerary" or what it includes. Do not say which days ' +
+  'have a rain-day alternative: the page shows that itself, and it can change.';
+
+export function buildPrompt({ city, country, days, daysArr, bySlug, retryIssues, title }) {
   const blocks = daysArr.map((d, i) => dayBlock(d, i, bySlug, city)).join('\n\n');
   let prompt = `You are writing connective prose for a ${days}-day travel itinerary in ${city}, ${country}, for a travel website.
 
@@ -372,7 +405,8 @@ ${SAFETY_INSTRUCTION}
 ${EXTRA_GUARDRAILS}
 ${LOCATION_ACCURACY_RULES}
 ${STRUCTURE_AND_DURATION_RULES}
-
+${WHOLE_ANSWER_RULES}
+${title ? `THE PAGE ALREADY HAS A TITLE, and people find it in search by that title: "${title}". Return it word for word, unless this plan has made it untrue.\n` : ''}
 Also write:
 - title: an SEO page title for this ${days}-day ${city} itinerary
 - description: a 1-2 sentence meta description
@@ -548,13 +582,13 @@ export async function withShapeRetry(attempt, { variantId }) {
   }
 }
 
-async function callClaude({ city, country, days, daysArr, bySlug, retryIssues }) {
+async function callClaude({ city, country, days, daysArr, bySlug, retryIssues, title }) {
   const msg = await client.messages.create({
     model: MODEL,
     max_tokens: MAX_TOKENS,
     tools: [TOOL],
     tool_choice: { type: 'tool', name: 'submit_itinerary' },
-    messages: [{ role: 'user', content: buildPrompt({ city, country, days, daysArr, bySlug, retryIssues }) }],
+    messages: [{ role: 'user', content: buildPrompt({ city, country, days, daysArr, bySlug, retryIssues, title }) }],
   });
   return parseModelReply(msg, daysArr);
 }
@@ -656,7 +690,9 @@ export function fixRainFaqIfStale(aiOut, daysArr, droppedDayIdx) {
   if (!droppedDayIdx || !droppedDayIdx.size) return;
   const faq = Array.isArray(aiOut.faq) ? aiOut.faq : null;
   if (!faq) return;
-  const rainQIdx = faq.findIndex((f) => /\brain/i.test(String(f?.q || '')));
+  // An answer that names no day ("where there is an indoor place, you'll find it listed") is
+  // as true without the swap as with it.
+  const rainQIdx = faq.findIndex((f) => /\brain/i.test(String(f?.q || '')) && /\b(?:days?\s+(?:\d|one|two|three|four|five)|(?:first|second|third|fourth|fifth|last|final)\s+day|(?:every|each)\s+day\s+(?:has|have|comes|includes|lists|offers|gives)|(?:all|both)\s+(?:\w+\s+)?days)\b/i.test(String(f?.a || '')));
   if (rainQIdx === -1) return;
 
   const withSwap = daysArr.map((d, i) => (d.rainSwapSlug ? i + 1 : null)).filter(Boolean);
@@ -664,14 +700,12 @@ export function fixRainFaqIfStale(aiOut, daysArr, droppedDayIdx) {
   if (withSwap.length) {
     const dayWord = withSwap.length > 1 ? 'Days' : 'Day';
     const dayList = withSwap.length > 1 ? `${withSwap.slice(0, -1).join(', ')} and ${withSwap[withSwap.length - 1]}` : String(withSwap[0]);
-    const haveWord = withSwap.length > 1 ? 'have' : 'has';
+    const haveWord = withSwap.length > 1 ? 'each have' : 'has';
     const restCount = daysArr.length - withSwap.length;
-    const restClause = restCount > 0
-      ? ` the other ${restCount === 1 ? 'day doesn\'t' : 'days don\'t'}, so plans for ${restCount === 1 ? 'that day' : 'those days'} would stay as scheduled.`
-      : '';
-    answer = `${dayWord} ${dayList} ${haveWord} a listed rain-day alternative to swap in;${restClause}`;
+    const restClause = restCount > 0 ? ` Pack an umbrella for the ${restCount === 1 ? 'other day' : 'other days'}.` : '';
+    answer = `${dayWord} ${dayList} ${haveWord} an alternative for a wet day, shown under the day's stops.${restClause}`;
   } else {
-    answer = 'None of the days in this itinerary have a listed rain-day alternative, so plans would stay as scheduled regardless of weather.';
+    answer = 'Pack an umbrella: the stops stay the same in the rain.';
   }
   faq[rainQIdx] = { ...faq[rainQIdx], a: answer };
 }
@@ -681,8 +715,8 @@ export function fixRainFaqIfStale(aiOut, daysArr, droppedDayIdx) {
 // untouched). A rain-swap leak that survives the retry is downgraded — that
 // day's rainSwapSlug is dropped to null (mutating daysArr in place) rather
 // than shipping the leak, and any stale rain-FAQ answer is fixed to match.
-async function generateProse({ city, country, days, daysArr, bySlug, variantId }) {
-  let out = await callClaudeWithRetry({ city, country, days, daysArr, bySlug, variantId });
+async function generateProse({ city, country, days, daysArr, bySlug, variantId, title }) {
+  let out = await callClaudeWithRetry({ city, country, days, daysArr, bySlug, variantId, title });
   let proseIssues = scanAiOutputProse(out);
   let rainIssues = findRainSwapLeaks(out, daysArr, bySlug, city);
 
@@ -691,7 +725,7 @@ async function generateProse({ city, country, days, daysArr, bySlug, variantId }
     // Which field, and what in it: the count alone left nothing to read when the
     // retry then came back a field short (Tokyo 5d, 2026-11-14).
     for (const v of proseIssues) console.log(`     · ${v.field} — ${v.pattern}: "${String(v.text || '').slice(0, 140)}"`);
-    out = await callClaudeWithRetry({ city, country, days, daysArr, bySlug, variantId, retryIssues: [...proseIssues, ...rainIssues] });
+    out = await callClaudeWithRetry({ city, country, days, daysArr, bySlug, variantId, title, retryIssues: [...proseIssues, ...rainIssues] });
     proseIssues = scanAiOutputProse(out);
     rainIssues = findRainSwapLeaks(out, daysArr, bySlug, city);
   }
@@ -718,12 +752,13 @@ async function generateProse({ city, country, days, daysArr, bySlug, variantId }
 // to rewrite its wording. Everything else (MISSING-POST, DRAFT-POST,
 // MISSING-COORDS, CLOSED-VENUE, DAY-STOP-COUNT, DAY-BUDGET-EXCEEDED,
 // WALK-TOO-FAR, TRANSIT-MINUTES-PRESENT, DUPLICATE-SLUG, SLOT-TIME-CONFLICT,
-// LUNCH-NOT-RESTAURANT, MISSING-SLUG, PACKED-GATE-FAIL, PARSE-ERROR, ...) is a
+// LUNCH-NOT-RESTAURANT, MISSING-SLUG, STOP-MISPLACED, PARSE-ERROR, ...) is a
 // structural/solver-side fact the prose writer has no ability to change —
 // never retried, fails immediately exactly as before.
 const PROSE_FIXABLE_TYPES = new Set([
   'STOP-COUNT-CLAIM',
   'DURATION-CONTRADICTION',
+  'WALK-CONTRADICTION',
   'AREA-CLAIM-UNSUPPORTED',
   'UNIVERSAL-AREA-CLAIM',
   'PROSE-LEAK',
@@ -818,7 +853,7 @@ export const CORRECTION_PROSE_RULES =
 // buildPrompt's base (same closed-world venue data) and appends the
 // validator's exact issues plus each one's current field text, asking for a
 // full corrected resubmission.
-async function callClaudeForCorrection({ city, country, days, daysArr, bySlug, fm, issues }) {
+async function callClaudeForCorrection({ city, country, days, daysArr, bySlug, fm, issues, title }) {
   const contextBlocks = issues
     .map((issue) => {
       const ctx = contextForIssue(fm, issue).filter((c) => c.text != null && c.text !== '');
@@ -827,7 +862,7 @@ async function callClaudeForCorrection({ city, country, days, daysArr, bySlug, f
     })
     .join('\n');
 
-  const prompt = buildPrompt({ city, country, days, daysArr, bySlug }) +
+  const prompt = buildPrompt({ city, country, days, daysArr, bySlug, title }) +
     `\n\nYOUR PREVIOUS ANSWER WAS REJECTED BY THE ACCURACY VALIDATOR (it checks your prose against the venue ` +
     `data above only — never against outside knowledge). Fix EXACTLY these issues and change nothing else:\n${contextBlocks}\n\n` +
     // The rewrite kept tripping the prose guard: each correction removed one
@@ -850,7 +885,7 @@ async function callClaudeForCorrection({ city, country, days, daysArr, bySlug, f
 }
 
 // ── frontmatter assembly ─────────────────────────────────────────────────
-function assembleFrontmatter({ city, country, days, result, aiOut, whysMap, stopsHash, packedAvailable, existingPubDate, existingDraft, existingParked, bySlug }) {
+function assembleFrontmatter({ city, country, days, result, aiOut, whysMap, stopsHash, existingPubDate, existingDraft, existingParked, bySlug }) {
   const now = new Date().toISOString();
   const fm = {
     city,
@@ -861,7 +896,6 @@ function assembleFrontmatter({ city, country, days, result, aiOut, whysMap, stop
     quickAnswer: aiOut.quickAnswer,
     pubDate: existingPubDate || now,
     stopsHash,
-    packedAvailable,
     faq: Array.isArray(aiOut.faq) ? aiOut.faq.filter((f) => f?.q && f?.a) : [],
     itinerary: result.days.map((d, i) => ({
       label: aiOut.days?.[i]?.label || `Day ${i + 1}`,
@@ -948,19 +982,36 @@ async function persistState(state) {
   await writeFile(STATE_FILE, JSON.stringify(state, null, 2) + '\n', 'utf8');
 }
 
+/**
+ * A page that cannot be mended goes off the site when one of its places is unpublished,
+ * deleted or closed. Quarantining wrong-venue photos (2026-08-03) dropped Bangkok and Seoul
+ * under the 3-day gate while their pages still routed readers through the guides taken down,
+ * and the whole site build died on it. `parked` tells this from an editor's own draft, so the
+ * run that can fill the days again publishes it. Returns whether it parked the page.
+ */
+export async function parkIfStopGone(filePath, gone) {
+  if (!existsSync(filePath)) return false;
+  const raw = await readFile(filePath, 'utf8');
+  const cut = raw.indexOf('\n---', 3);
+  const fm = yaml.load(raw.slice(4, cut));
+  if (!fm || fm.draft === true) return false;
+  const lost = itinerarySlugs(fm).filter((s) => gone.has(s));
+  if (!lost.length) return false;
+  fm.draft = true;
+  fm.parked = true;
+  await writeFile(filePath, `---\n${yaml.dump(fm, { lineWidth: -1, noRefs: true, sortKeys: false })}---\n${raw.slice(cut + 4).replace(/^\r?\n/, '')}`, 'utf8');
+  console.log(`  🚫 ${basename(filePath, '.md')} — parked (draft): ${lost.map((s) => `${s} (${gone.get(s)})`).join(', ')}`);
+  return true;
+}
+
 // ── one city × days variant ──────────────────────────────────────────────
-async function processVariant({ city, country, days, cityPosts, packedAvailable }) {
+async function processVariant({ city, country, days, cityPosts, gone = new Map() }) {
   const citySlug = slugify(city);
   const filePath = join(OUT_DIR, `${citySlug}-${days}-days.md`);
   const variantId = `${city} ${days}d`;
   const bySlug = new Map(cityPosts.map((p) => [p.id, p]));
 
-  const result = buildItinerary(cityPosts, { days });
-  if (!result.ok) {
-    console.log(`  · ${variantId} — skipped: ${result.reason}`);
-    return { created: false, isNewFile: false };
-  }
-  const stopsHash = stopsHashOf(result.days);
+  const label = `${citySlug}-${days}-days.md`;
 
   let existing = null;
   if (existsSync(filePath)) {
@@ -968,6 +1019,19 @@ async function processVariant({ city, country, days, cityPosts, packedAvailable 
     const end = raw.indexOf('\n---', 3);
     try { existing = yaml.load(raw.slice(4, end)); } catch { existing = null; }
   }
+  // `days` is a NUMBER in a valid file ("days: 3"); only an array counts, or a damaged
+  // cache with no itinerary crashed here on .flatMap before --force could rebuild it.
+  const published = Array.isArray(existing?.itinerary) ? existing.itinerary
+    : Array.isArray(existing?.days) ? existing.days : [];
+
+  const result = buildItinerary(cityPosts, { days, keep: published });
+  if (!result.ok) {
+    console.log(`  · ${variantId} — skipped: ${result.reason}`);
+    await parkIfStopGone(filePath, gone);
+    return { created: false, isNewFile: false, planned: false };
+  }
+  const stopsHash = stopsHashOf(result.days);
+  const samePlan = existing?.stopsHash === stopsHash;
 
   // A PARKED itinerary has to be reconsidered even when its stops are byte-for-byte
   // identical to the parked version — "the quarantined stop came back" changes
@@ -981,11 +1045,7 @@ async function processVariant({ city, country, days, cityPosts, packedAvailable 
   // file every night while validate-itineraries reported DWELL-STALE every
   // morning with nothing acting on it (busan-3-days, 2026-09-09: 120 stored,
   // 60 computed). A moved dwell is a change; regenerate the same as new stops.
-  // `days` is a NUMBER in a valid file ("days: 3"); only an array counts, or a damaged
-  // cache with no itinerary crashed here on .flatMap before --force could rebuild it.
-  const existingDayList = Array.isArray(existing?.itinerary) ? existing.itinerary
-    : Array.isArray(existing?.days) ? existing.days : [];
-  const existingStops = existingDayList.flatMap((d) => d?.stops ?? []);
+  const existingStops = published.flatMap((d) => d?.stops ?? []);
   const dwellMoved = existingStops.length > 0 && result.days.some((d) =>
     d.stops.some((s) => {
       const prev = existingStops.find((e) => e?.slug === s.slug);
@@ -993,42 +1053,60 @@ async function processVariant({ city, country, days, cityPosts, packedAvailable 
       // every morning, and skipping it here was the same silent loop again.
       return prev && (prev.dwellMin == null || Number(prev.dwellMin) !== Number(s.dwellMin));
     }));
-  if (!FORCE && existing && existing.stopsHash === stopsHash && existing.parked !== true && !dwellMoved) {
+  // The rain-day swap a page names can be taken down or closed like any stop. The other way
+  // round is no change: a day may have been left without one because the text named the venue.
+  const rainGone = published.some((d, i) => d?.rainSwapSlug && d.rainSwapSlug !== result.days[i]?.rainSwapSlug);
+  // The way from one stop to the next: LEG-STALE was reported every morning with nothing
+  // acting on it, the same silent loop as the dwell above.
+  const legOf = (s) => (s?.walkToNext ? `${s.walkToNext.km}/${s.walkToNext.minutes}/${s.walkToNext.transit}` : '');
+  const legMoved = samePlan && published.some((d, i) => d.stops.some((s, j) => legOf(s) !== legOf(result.days[i].stops[j])));
+  if (!FORCE && samePlan && existing.parked !== true && !dwellMoved && !rainGone && !legMoved) {
     console.log(`  = ${variantId} — unchanged, skipping`);
     return { created: false, isNewFile: false };
   }
-  if (dwellMoved && existing?.stopsHash === stopsHash) console.log(`  ↻ ${variantId} — a stop's dwell moved, regenerating`);
+  if (samePlan && dwellMoved) console.log(`  ↻ ${variantId} — a stop's dwell moved, regenerating`);
+  if (samePlan && rainGone) console.log(`  ↻ ${variantId} — a rain-day swap is gone, regenerating`);
+  if (samePlan && legMoved) console.log(`  ↻ ${variantId} — the way between two stops changed, regenerating`);
+
+  const broken = structuralIssues({ label, city, country, days, result, posts: cityPosts });
+  if (broken.length) {
+    console.error(`VALIDATE-FAILED ${label} — the plan itself has ${broken.length} issue(s), nothing written and no text ordered:`);
+    for (const issue of broken) console.error(`  • ${issue}`);
+    process.exitCode = 1;
+    await parkIfStopGone(filePath, gone);
+    return { created: false, isNewFile: false, planned: false };
+  }
 
   let aiOut = null;
   let whysMap = {};
 
-  if (existing && !FORCE) {
-    const oldSlugs = stopSlugSet(existing.itinerary || []);
-    const newSlugs = stopSlugSet(result.days);
-    const diff = symmetricDiffSize(oldSlugs, newSlugs);
-    if (diff > 2) {
-      console.log(`  ~ ${variantId} — structure changed by ${diff} slug(s), regenerating prose`);
-      aiOut = await generateProse({ city, country, days, daysArr: result.days, bySlug, variantId });
-      whysMap = aiOut.whys || {};
-    } else {
-      console.log(`  ~ ${variantId} — minor structure change (${diff} slug diff), keeping existing prose`);
-      for (const d of existing.itinerary || []) for (const s of d.stops || []) whysMap[s.slug] = s.why;
-      aiOut = {
-        title: existing.title,
-        description: existing.description,
-        quickAnswer: existing.quickAnswer,
-        faq: existing.faq,
-        days: (existing.itinerary || []).map((d) => ({ label: d.label, intro: d.intro })),
-      };
-    }
+  if (samePlan && !FORCE) {
+    console.log(`  ~ ${variantId} — same plan, keeping its text`);
+    for (const d of published) for (const s of d.stops || []) whysMap[s.slug] = s.why;
+    aiOut = {
+      title: existing.title,
+      description: existing.description,
+      quickAnswer: existing.quickAnswer,
+      faq: [...(existing.faq ?? [])],
+      days: published.map((d) => ({ label: d.label, intro: d.intro })),
+    };
+    // A day shown without a swap keeps none, and a new swap must not be a venue the text
+    // already talks about.
+    result.days.forEach((d, i) => { if (!published[i]?.rainSwapSlug) d.rainSwapSlug = null; });
+    for (const { dayIndex } of findRainSwapLeaks({ ...aiOut, whys: whysMap }, result.days, bySlug, city)) result.days[dayIndex].rainSwapSlug = null;
+    // The answer about rain may count on a swap that is gone.
+    fixRainFaqIfStale(aiOut, result.days, new Set(result.days.flatMap((d, i) => (published[i]?.rainSwapSlug && !d.rainSwapSlug ? [i] : []))));
   } else {
-    if (existing && FORCE) console.log(`  ~ ${variantId} — --force: regenerating prose against the current payload`);
-    aiOut = await generateProse({ city, country, days, daysArr: result.days, bySlug, variantId });
+    if (existing) {
+      const moved = symmetricDiffSize(stopSlugSet(published), stopSlugSet(result.days));
+      console.log(`  ~ ${variantId} — ${FORCE ? '--force' : moved ? `${moved} stop(s) in or out` : 'the same stops at other times'}, writing its text again`);
+    }
+    aiOut = await generateProse({ city, country, days, daysArr: result.days, bySlug, variantId, title: existing?.title });
     whysMap = aiOut.whys || {};
   }
 
   let fm = assembleFrontmatter({
-    city, country, days, result, aiOut, whysMap, stopsHash, packedAvailable,
+    city, country, days, result, aiOut, whysMap, stopsHash,
     existingPubDate: existing?.pubDate || null,
     existingDraft: existing?.draft,
       existingParked: existing?.parked,
@@ -1036,7 +1114,6 @@ async function processVariant({ city, country, days, cityPosts, packedAvailable 
   });
 
   const isNewFile = !existing;
-  const label = `${citySlug}-${days}-days.md`;
   let tmpPath = await writeItineraryTemp(filePath, fm);
   let ok = await sanityCheckTemp(tmpPath, label);
   if (!ok) {
@@ -1055,7 +1132,7 @@ async function processVariant({ city, country, days, cityPosts, packedAvailable 
     let correctedOut;
     try {
       correctedOut = await withShapeRetry(
-        () => callClaudeForCorrection({ city, country, days, daysArr: result.days, bySlug, fm, issues: preflightIssues }),
+        () => callClaudeForCorrection({ city, country, days, daysArr: result.days, bySlug, fm, issues: preflightIssues, title: existing?.title }),
         { variantId },
       );
     } catch (e) {
@@ -1071,7 +1148,7 @@ async function processVariant({ city, country, days, cityPosts, packedAvailable 
     }
     const correctedWhysMap = keepUnflaggedWhys(whysMap, correctedOut.whys, preflightIssues, fm);
     fm = assembleFrontmatter({
-      city, country, days, result, aiOut: correctedOut, whysMap: correctedWhysMap, stopsHash, packedAvailable,
+      city, country, days, result, aiOut: correctedOut, whysMap: correctedWhysMap, stopsHash,
       existingPubDate: existing?.pubDate || null,
       existingDraft: existing?.draft,
       existingParked: existing?.parked,
@@ -1098,10 +1175,36 @@ async function processVariant({ city, country, days, cityPosts, packedAvailable 
   return { created: true, isNewFile };
 }
 
+/** slug → why it is gone, for every place a published itinerary names. */
+async function goneStops(posts) {
+  const byId = new Map(posts.map((p) => [p.id, p]));
+  const out = new Map();
+  if (!existsSync(OUT_DIR)) return out;
+  for (const f of (await readdir(OUT_DIR)).filter((x) => x.endsWith('.md'))) {
+    const raw = await readFile(join(OUT_DIR, f), 'utf8');
+    let fm = null;
+    try { fm = yaml.load(raw.slice(4, raw.indexOf('\n---', 3))); } catch { continue; }
+    for (const slug of itinerarySlugs(fm)) {
+      const why = goneReason(byId.get(slug));
+      if (why) out.set(slug, why);
+    }
+  }
+  return out;
+}
+
+/**
+ * The places that may have a plan of their own. A district of a city-state is
+ * not one: Cotai and Central had reached twelve guides each, and "3 days in
+ * Cotai" was one solvable plan away from being published beside the Macau pages
+ * that already lead through it (12-25).
+ */
+export function itineraryRegions(posts, cityStates) {
+  return [...new Set(posts.filter((p) => !cityStates.has(p.data.country) || p.data.region === p.data.country).map((p) => p.data.region).filter(Boolean))];
+}
+
 // ── main ──────────────────────────────────────────────────────────────────
 async function main() {
   const allPosts = await loadPosts();
-  const regions = [...new Set(allPosts.map((p) => p.data.region).filter(Boolean))];
 
   // CITY-STATES are one trip, not fifteen. Singapore's 46 guides are spread over
   // "Singapore" plus fourteen neighbourhoods (Marina Bay 4, Little India 5,
@@ -1122,15 +1225,15 @@ async function main() {
     );
     cityStates = new Set(countries.filter((c) => (c.regions || []).includes(c.name)).map((c) => c.name));
   } catch { /* no config → per-region behaviour, which is the old default */ }
+  const regions = itineraryRegions(allPosts, cityStates);
   /** Posts that belong to one itinerary unit: a whole city-state, or one region. */
   const postsOf = (city) =>
     cityStates.has(city)
       ? allPosts.filter((p) => (p.data.country ?? '') === city)
       : allPosts.filter((p) => p.data.region === city);
-  // Which posts are currently unpublished — an itinerary may not route through
-  // one (the page throws rather than render a dead stop), so a city that loses
-  // posts to quarantine needs its stale itinerary parked. See the gate branch.
-  const draftSlugs = new Set(allPosts.filter((p) => p.data.draft === true).map((p) => p.id));
+  // The places the published pages name that are unpublished, closed or deleted: a page
+  // that cannot be mended without one of them is parked (parkIfStopGone).
+  const gone = await goneStops(allPosts);
 
   let state = {};
   try { state = JSON.parse(await readFile(STATE_FILE, 'utf8')); } catch { /* first run */ }
@@ -1146,7 +1249,11 @@ async function main() {
   };
 
   let cities;
-  if (ONLY_CITY) {
+  if (ONLY_CITY && allPosts.some((p) => p.data.region === ONLY_CITY) && !regions.includes(ONLY_CITY)) {
+    console.error(`REFUSED --city=${ONLY_CITY}: a district of a city-state has no plan of its own, its places are in the city's`);
+    process.exitCode = 1;
+    cities = [];
+  } else if (ONLY_CITY) {
     // The weekly new-city cap applies to manual --city= runs too, unless
     // explicitly overridden — otherwise a manual run is a silent bypass.
     const isNewNonLaunch = !LAUNCH_CITIES.includes(ONLY_CITY) && !cityHasAnyFile(ONLY_CITY) && !(citySlugOf(ONLY_CITY) in state);
@@ -1157,21 +1264,30 @@ async function main() {
       cities = [ONLY_CITY];
     }
   } else {
-    const extraCandidates = regions.filter((r) => !LAUNCH_CITIES.includes(r)).sort();
-    const selectedExtra = [];
-    for (const r of extraCandidates) {
-      const q = qualifyingPosts(postsOf(r));
-      if (!gateFor(q.length).threeDay) continue; // must clear the 3-day gate to even be a candidate
-      if (cityHasAnyFile(r)) { selectedExtra.push(r); continue; } // already established — no cap
-      if (newSlotsLeft > 0) { selectedExtra.push(r); newSlotsLeft--; }
-      else console.log(`SKIP new city "${r}" — weekly new-city cap (${MAX_NEW_CITIES_PER_WEEK}/7d) reached`);
-    }
-    cities = [...LAUNCH_CITIES, ...selectedExtra];
+    const place = (r) => (FIRST_IN_LINE.includes(r) ? FIRST_IN_LINE.indexOf(r) : FIRST_IN_LINE.length);
+    const others = regions.filter((r) => !LAUNCH_CITIES.includes(r)).sort();
+    cities = [
+      ...LAUNCH_CITIES,
+      ...others.filter(cityHasAnyFile), // has a page: no cap, and no gate to clear again
+      ...others.filter((r) => !cityHasAnyFile(r) && gateFor(qualifyingPosts(postsOf(r)).length).threeDay).sort((a, b) => place(a) - place(b)),
+    ];
   }
 
   let anyCreated = false;
+  // The cap used to be spent on whoever came first in the alphabet, page or no page: Central
+  // and Cotai, whose days cannot be filled, took both places every night from 12-10 on, and
+  // twenty-one cities behind them waited. A place is spent when a page comes of it. One more
+  // text than there are places may be ordered in a night, so a city whose text is refused
+  // every time does not hold up the line either.
+  let triesLeft = newSlotsLeft + 1;
 
   for (const city of cities) {
+    const isNew = !ONLY_CITY && !LAUNCH_CITIES.includes(city) && !cityHasAnyFile(city);
+    if (isNew && (newSlotsLeft <= 0 || triesLeft <= 0)) {
+      console.log(`SKIP new city "${city}" — ${newSlotsLeft <= 0 ? `weekly new-city cap (${MAX_NEW_CITIES_PER_WEEK}/7d) reached` : 'enough texts ordered for one night'}`);
+      continue;
+    }
+    let ordered = false;
     try {
       const cityPosts = postsOf(city);
       if (!cityPosts.length) { console.log(`  · ${city} — no posts found for this region, skipping`); continue; }
@@ -1180,35 +1296,11 @@ async function main() {
       const country = countryFor(cityPosts);
       const citySlug = citySlugOf(city);
 
-      const variants = (ONLY_DAYS ? [ONLY_DAYS] : DAY_VARIANTS).filter((d) => (d === 5 ? gates.fiveDay : d === 3 ? gates.threeDay : true));
+      // The gates are for a page the site does not have yet; one it has is mended (12-25).
+      const variants = (ONLY_DAYS ? [ONLY_DAYS] : DAY_VARIANTS)
+        .filter((d) => (d === 5 ? gates.fiveDay : d === 3 ? gates.threeDay : true) || existsSync(join(OUT_DIR, `${citySlug}-${d}-days.md`)));
       if (!variants.length) {
         console.log(`  · ${city} — ${q.length} qualifying post(s), no day-variant gate cleared yet`);
-        // A city can FALL BACK below its gate. Quarantining wrong-venue photos
-        // (2026-08-03) dropped Bangkok and Seoul under the 3-day threshold
-        // while their existing itineraries still routed readers through the
-        // now-unpublished stops — and the itinerary page refuses to render a
-        // draft stop, so the entire site build died. An itinerary whose city no
-        // longer qualifies is PARKED (draft) instead of left pointing at
-        // nothing; a later run republishes it once the patrol restores enough
-        // posts, because these files are rebuilt from scratch.
-        for (const d of (ONLY_DAYS ? [ONLY_DAYS] : DAY_VARIANTS)) {
-          const p = join(OUT_DIR, `${citySlug}-${d}-days.md`);
-          if (!existsSync(p)) continue;
-          const raw = await readFile(p, 'utf8');
-          const cut = raw.indexOf('\n---', 3);
-          const fm = yaml.load(raw.slice(4, cut));
-          if (!fm || fm.draft === true) continue;
-          // `days` is the NUMBER of days; the per-day plan lives in `itinerary`.
-          const stops = (fm.itinerary ?? []).flatMap((day) => (day.stops ?? []).map((s) => s.slug));
-          const broken = [...new Set([
-            ...stops.filter((s) => draftSlugs.has(s)),
-            ...(fm.itinerary ?? []).map((d) => d.rainSwapSlug).filter((s) => s && draftSlugs.has(s)),
-          ])];
-          if (!broken.length) continue;
-          fm.draft = true;
-          await writeFile(p, `---\n${yaml.dump(fm, { lineWidth: -1, noRefs: true, sortKeys: false })}---\n${raw.slice(cut + 4)}`, 'utf8');
-          console.log(`  🚫 ${citySlug}-${d}-days — parked (draft): ${broken.length} unpublished stop(s) — ${broken.join(', ')}`);
-        }
         continue;
       }
 
@@ -1217,7 +1309,10 @@ async function main() {
       // or is a launch city) never needs its new-city slot recorded again.
       let recordedNewCity = LAUNCH_CITIES.includes(city) || citySlug in state || cityHasAnyFile(city);
       for (const days of variants) {
-        const { created, isNewFile } = await processVariant({ city, country, days, cityPosts, packedAvailable: gates.packed });
+        ordered = true; // unless the solver finds no plan, and says so
+        const { created, isNewFile, planned = true } = await processVariant({ city, country, days, cityPosts, gone });
+        ordered = planned;
+        if (isNew && created) newSlotsLeft--;
         if (created) anyCreated = true;
         // Persist the new-city timestamp IMMEDIATELY, not at end-of-run — a
         // later city's failure must not lose this one's cap accounting.
@@ -1232,8 +1327,17 @@ async function main() {
       process.exitCode = 1;
       // one city's failure must not abort the sweep
       continue;
+    } finally {
+      if (isNew && ordered) triesLeft--;
     }
   }
+
+  // A page can wait a night for its new text (the model down, a sentence refused): the site
+  // leaves an unpublished stop out by itself. It cannot build a page that names a guide which
+  // no longer exists, so such a page comes off, whatever kept it from being written again.
+  const deleted = new Map([...gone].filter(([, why]) => why === NO_GUIDE));
+  const asked = (f) => (!ONLY_CITY || f.startsWith(`${slugify(ONLY_CITY)}-`)) && (!ONLY_DAYS || f.endsWith(`-${ONLY_DAYS}-days.md`));
+  for (const f of existsSync(OUT_DIR) ? await readdir(OUT_DIR) : []) if (f.endsWith('.md') && asked(f)) await parkIfStopGone(join(OUT_DIR, f), deleted);
 
   // Guarantee the state file exists even on a run that never wrote it above
   // (e.g. launch-cities-only, or zero new-city slots consumed).

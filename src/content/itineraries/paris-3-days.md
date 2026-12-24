@@ -3,37 +3,36 @@ city: Paris
 country: France
 days: 3
 title: 'Paris in 3 days: Louvre, Versailles, Eiffel Tower and more'
-description: A 3-day Paris itinerary linking the Louvre, Notre-Dame and the Panthéon with the Arc de Triomphe, Montmartre, the Eiffel Tower and Versailles, plus a Saint-Germain-des-Prés café finish.
-quickAnswer: This is a 3-day Paris itinerary. Day one covers the Louvre, Sainte-Chapelle, Notre-Dame and the Panthéon around central Paris. Day two moves from the Arc de Triomphe to the Musée de l'Orangerie and across to Montmartre's Sacré-Cœur. Day three heads to the Eiffel Tower, out to the Palace of Versailles, and back for an evening at Les Deux Magots.
+description: Spend three days in Paris exploring the Louvre and the Île de la Cité, heading up to Montmartre and visiting Versailles before an afternoon at the Eiffel Tower and an evening in Saint-Germain-des-Prés.
+quickAnswer: Spend the first morning at the Louvre, then walk to Sainte-Chapelle, Notre-Dame and the Panthéon. On day two, climb the Arc de Triomphe, see Monet’s Water Lilies at the Musée de l’Orangerie and head to Sacré-Cœur in Montmartre. Start day three at the Palace of Versailles, return to Paris for the Eiffel Tower and spend the evening at Les Deux Magots.
 pubDate: '2026-10-05T16:38:29.530Z'
-stopsHash: 23dff63dac9bb91a9f6c55d623229306b587b832
-packedAvailable: false
+stopsHash: 6af8f70240b021b5523618e301accebb5ce921d7
 faq:
-  - q: How should I get around for this itinerary?
-    a: Central Paris sights on days one and three are walkable between stops, but day two's move from the Arc de Triomphe to the Musée de l'Orangerie and on to Montmartre, plus day three's trip out to Versailles, call for transit rather than walking.
+  - q: Where can I walk and when should I take public transport?
+    a: You can walk all the way from the Louvre to the Panthéon on day one. On day two, take public transport from the Arc de Triomphe to the Musée de l’Orangerie and on to Montmartre. On day three, use it to get to Versailles, back to the Eiffel Tower and then to Saint-Germain-des-Prés.
   - q: What's the best time of day to visit the busiest sights?
-    a: Early morning is consistently the calmest window across this itinerary, whether it's the Louvre, Notre-Dame, the Arc de Triomphe or the Eiffel Tower; weekends tend to get busiest from late morning onward.
+    a: Get to the Louvre, the Arc de Triomphe and Versailles early in the morning. For the afternoon visits to Notre-Dame and the Eiffel Tower, choose weekdays if you can. Both draw large weekend crowds.
   - q: How much time should I budget for Versailles?
-    a: The Palace of Versailles alone merits a substantial chunk of the afternoon given its scale between the palace and gardens, so plan for a slower pace that day rather than rushing back into the city.
-  - q: Is there a rain plan for this itinerary?
-    a: Day one has a rain-day alternative built in, swapping the outdoor sights for an indoor stop; days two and three don't list a rain alternative, so plan around their quiet windows instead.
-  - q: Do I need advance tickets for any of these stops?
-    a: Sainte-Chapelle, the Eiffel Tower and the Palace of Versailles all benefit from booking timed tickets online ahead of your visit to avoid long queues.
+    a: Allow five hours, starting early in the morning. Visit the palace and the Hall of Mirrors first, then choose a stretch of the gardens to explore before returning to Paris for the Eiffel Tower.
+  - q: What can I do if it rains?
+    a: Check the plan for the day. Where there’s an indoor alternative, you’ll find it listed there so you can swap it in if it rains.
+  - q: Which tickets should I book in advance?
+    a: To avoid long queues, book timed tickets online for Sainte-Chapelle, the Eiffel Tower and the Palace of Versailles before you go.
 itinerary:
-  - label: 'Islands and icons: Louvre to the Panthéon'
-    intro: Day one covers ground across central Paris, starting at the Louvre before heading to the Île de la Cité to take in Sainte-Chapelle and Notre-Dame. The day wraps up at the Panthéon in the Latin Quarter, where the crypt holds some of France's most celebrated figures.
+  - label: From the Louvre to the Panthéon via the Île de la Cité
+    intro: Spend the morning at the Louvre, then walk to the Île de la Cité. See the stained glass at Sainte-Chapelle and the restored nave of Notre-Dame before walking uphill to the Latin Quarter. At the Panthéon, head down to the crypt to find the tombs of Voltaire, Victor Hugo and Marie Curie.
     stops:
       - slug: paris-louvre-museum
         slot: morning
-        why: One of the most iconic museums in the world, best tackled early to get ahead of the crowds; a focused visit works well for taking in the highlights.
-        dwellMin: 30
+        why: Arrive early and use the underground Carrousel du Louvre entrance to avoid the queue by the Pyramid. With three and a half hours, pick the works you most want to see and give them time.
+        dwellMin: 210
         walkToNext:
           km: 1
           minutes: 14
           transit: false
       - slug: paris-sainte-chapelle
         slot: afternoon
-        why: Famed for its stained glass, which is best appreciated in the quieter morning or early evening windows, and it sits right in the same Île de la Cité complex as the day's other sights.
+        why: Walk over from the Louvre while there’s daylight to catch the sun shining through the stained glass. Book an afternoon ticket ahead, especially at weekends when the chapel gets busy.
         dwellMin: 53
         walkToNext:
           km: 0.6
@@ -41,24 +40,24 @@ itinerary:
           transit: false
       - slug: paris-notre-dame-cathedral-of-paris
         slot: afternoon
-        why: Recently reopened and once again among the most-visited sights in Paris, it rewards an early visit and free entry to the nave makes it an easy add to the day.
+        why: Notre-Dame is an eight-minute walk from Sainte-Chapelle, so stay on the island to see the restored nave. On weekend afternoons, allow for a queue across the square.
         dwellMin: 53
         walkToNext:
           km: 1
           minutes: 14
           transit: false
       - slug: paris-pantheon
-        slot: evening
-        why: A fitting close to the day in the Latin Quarter, with enough time built in to see the nave, Foucault's pendulum and the crypt where Voltaire, Victor Hugo and Marie Curie are buried.
+        slot: afternoon
+        why: From Notre-Dame, walk up to the Latin Quarter for the last visit of the afternoon. Allow an hour and a half for the nave, Foucault’s pendulum and the crypt where Voltaire, Victor Hugo and Marie Curie are buried.
         dwellMin: 90
         walkToNext: null
     rainSwapSlug: paris-shwi
-  - label: 'Arc to basilica: west end to Montmartre'
-    intro: Day two begins at the Arc de Triomphe on Place Charles de Gaulle, then moves to the Jardin des Tuileries for Monet's water lilies at the Musée de l'Orangerie. From there, the day crosses the city to Montmartre to end at the Basilique du Sacré-Cœur.
+  - label: The Arc de Triomphe, Monet and Montmartre
+    intro: Climb the Arc de Triomphe in the morning, before the crowds arrive. In the afternoon, head to the Musée de l’Orangerie in the Jardin des Tuileries to see Monet’s Water Lilies. Come evening, make your way up Montmartre to Sacré-Cœur on foot or by funicular.
     stops:
       - slug: paris-arc-de-triomphe
         slot: morning
-        why: A classic start to the day for skyline views stretching from the Champs-Élysées to the Grande Arche de la Défense, best enjoyed before the crowds build.
+        why: Take the pedestrian underpass at Charles de Gaulle–Étoile and climb the arch before the morning crowds build. From the top, look down the Champs-Élysées in one direction and towards the Grande Arche de la Défense in the other.
         dwellMin: 53
         walkToNext:
           km: 3
@@ -66,44 +65,45 @@ itinerary:
           transit: true
       - slug: paris-musee-de-l-orangerie
         slot: afternoon
-        why: Home to Monet's Water Lilies in two purpose-built oval rooms, it's a calmer, more contemplative stop for the afternoon.
-        dwellMin: 90
+        why: After the view from the Arc de Triomphe, spend the afternoon with Monet’s Water Lilies. Take your time with the eight murals in the two oval rooms designed to his specifications.
+        dwellMin: 105
         walkToNext:
           km: 3.8
           minutes: null
           transit: true
       - slug: paris-basilique-du-sacre-c-ur-de-montmartre
         slot: evening
-        why: A memorable way to end the day in Montmartre, with the basilica itself free to enter and an early or evening visit avoiding the weekend crowds.
+        why: Spend the evening in Montmartre visiting the basilica. After an afternoon in the galleries, you can walk up Rue de Steinkerque or save your legs and take the funicular from Place Saint-Pierre.
         dwellMin: 53
         walkToNext: null
     rainSwapSlug: null
-  - label: Tower, château and café terrace
-    intro: Day three opens at the Eiffel Tower before a transit trip out to the Palace of Versailles for the afternoon. The day closes back in central Paris at Les Deux Magots in Saint-Germain-des-Prés for a relaxed finish.
+  - label: Versailles, the Eiffel Tower and a café terrace
+    intro: Get an early start at the Palace of Versailles and spend five hours exploring the palace and gardens. Take public transport back to Paris for an afternoon up the Eiffel Tower. In the evening, settle in at Les Deux Magots in Saint-Germain-des-Prés.
     stops:
-      - slug: paris-eiffel-tower
+      - slug: paris-palace-of-versailles
         slot: morning
-        why: The essential Paris landmark, worth tackling early with timed tickets to make the most of the morning quiet window before the crowds build.
-        dwellMin: 150
+        why: Book an early morning ticket to see the Hall of Mirrors before the courtyard and palace get busy. Five hours gives you time for the palace and a walk through part of the gardens before heading back to Paris.
+        dwellMin: 300
         walkToNext:
           km: 18.3
           minutes: null
           transit: true
-      - slug: paris-palace-of-versailles
+      - slug: paris-eiffel-tower
         slot: afternoon
-        why: The grandeur of the palace and its gardens makes this the natural centerpiece of the afternoon, with enough time allotted to take in the Hall of Mirrors and grounds.
-        dwellMin: 120
+        why: Leave enough time to get back from Versailles when you choose your afternoon ticket. Allow the full two and a half hours to go to the top, particularly at weekends when the tower is busy.
+        dwellMin: 150
         walkToNext:
-          km: 21.5
+          km: 3.7
           minutes: null
           transit: true
       - slug: paris-les-deux-magots
         slot: evening
-        why: A legendary Saint-Germain-des-Prés café-brasserie, perfect for winding down the trip with coffee or a full meal on the terrace.
+        why: After Versailles and the Eiffel Tower, take a seat on the terrace in Saint-Germain-des-Prés. Watch the evening pass over a coffee or stay for dinner.
         dwellMin: 68
         walkToNext: null
     rainSwapSlug: null
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24T19:08:23.311Z'
 ---
 

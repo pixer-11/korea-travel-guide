@@ -1,37 +1,38 @@
 ---
 lang: es
 slug: hobart-3-days
-sourceHash: 055df9e0d4548cd9db32449e982b90d727fdbe38
+sourceHash: 6131f2437645e6b9f11037c23f4e7ee742a92b04
+sourceText: a07da7802261c3e46fed4a0d696ba04cf82417b3
 title: 'Itinerario de 3 días en Hobart: Salamanca, Port Arthur y MONA'
-description: Un itinerario de 3 días en Hobart que va desde Collins Street y el frente marítimo de Salamanca hasta Port Arthur y la orilla este, para continuar luego hacia los jardines botánicos, North Hobart y MONA.
-quickAnswer: Este es un itinerario de 3 días en Hobart. El primer día recorre el centro (CBD) y el frente marítimo de Salamanca, el segundo día va hasta Port Arthur y regresa pasando por Rosny Hill hacia Battery Point, y el tercer día se traslada desde los jardines botánicos a North Hobart y luego a MONA, en Berriedale.
+description: Curiosee entre libros y puestos de mercado en Hobart y explore las ruinas de Port Arthur. El último día, disfrute de un brunch en North Hobart, pasee por los jardines botánicos y dedique la tarde a MONA.
+quickAnswer: Pase el sábado en el centro de Hobart, con un almuerzo de marisco en Elizabeth Street Pier y una tarde en el mercado de Salamanca. El segundo día, visite Port Arthur y vuelva a Battery Point por Rosny Hill. El tercero, tome el brunch en North Hobart antes de visitar los jardines botánicos y MONA, en Berriedale.
 faq:
-  - q: ¿Cómo debería moverme durante este itinerario de 3 días en Hobart?
-    a: Varios tramos, como la caminata desde Fullers Bookshop hasta Fish Frenzy o el trayecto de Port Arthur a Rosny Hill, se indican como distancias que superan lo caminable, así que conviene planear transporte público o un coche entre esos puntos.
-  - q: ¿Este itinerario se adapta mejor a algún día en particular de la semana?
-    a: Tanto el mercado de Salamanca el primer día como los días más tranquilos de MONA el tercer día dependen de qué días de la semana abren, así que conviene revisar esos detalles antes de confirmar las fechas.
+  - q: ¿Cómo puedo moverme por Hobart y llegar a Port Arthur?
+    a: Puede ir a pie de Fullers Bookshop a Fish Frenzy y seguir hasta el mercado de Salamanca. Para ir a Port Arthur y volver por Rosny Hill, organice el transporte o vaya en coche. El tercer día también necesitará transporte entre North Hobart, los jardines y MONA.
+  - q: ¿Qué día de la semana conviene empezar la visita a Hobart?
+    a: Empiece el sábado, el único día de la semana en que se celebra el mercado de Salamanca. Así podrá visitar MONA el lunes, cuando hay menos gente que el fin de semana.
   - q: ¿Cuánto tiempo debería reservar para Port Arthur el segundo día?
-    a: Solo el Port Arthur Historic Site tiene previsto un tiempo de estancia de 90 minutos y queda a buena distancia de Hobart, por lo que el segundo día es el que implica más desplazamientos de los tres.
-  - q: ¿Cómo es el ritmo a lo largo de los tres días?
-    a: El primer día se mantiene centrado en el CBD y el frente marítimo de Salamanca, el segundo día es el que más se aleja, llegando hasta la península de Tasman y de regreso, y el tercer día avanza desde los jardines botánicos hacia North Hobart y luego hasta Berriedale.
-  - q: ¿Debería prever algún plan alternativo por lluvia en estos días?
-    a: Solo se indica una alternativa para día de lluvia en el primer día, por lo que ese día ofrece la mayor flexibilidad si el clima se complica.
+    a: Reserve cinco horas en el Sitio Histórico de Port Arthur para recorrer las ruinas principales, hacer un crucero por el puerto y visitar la Isla de los Muertos. Salga temprano de Hobart y cuente también con el viaje de vuelta por Rosny Hill.
+  - q: ¿Podré tomarme las cosas con calma en estos tres días en Hobart?
+    a: El sábado puede recorrer a pie el centro y Salamanca sin prisas. El domingo, salga temprano para ir en coche a la península de Tasman y pasar cinco horas en Port Arthur. El lunes, tómese el brunch con calma en North Hobart, pasee por los jardines y dedique la tarde a MONA.
+  - q: ¿Qué puedo hacer en Hobart si llueve?
+    a: Consulte el plan del día. Si hay algún lugar que pueda visitar bajo techo en su lugar, lo encontrará allí. Lleve ropa de lluvia para recorrer las ruinas y los jardines.
 days:
-  - label: De compras por Collins Street al frente marítimo de Salamanca
-    intro: El día comienza en el 131 de Collins St, en el centro (CBD) de Hobart, antes de bajar hacia el frente marítimo en Elizabeth Street Pier para comer mariscos. Desde allí, la jornada cierra en Salamanca Place, donde la parada de la noche se centra en la histórica hilera de almacenes.
-  - label: Las ruinas de Port Arthur a la orilla este y de vuelta a Salamanca
-    intro: Este día es el que más se aleja, comenzando con una visita prolongada a Port Arthur, en la península de Tasman, antes de regresar hacia Hobart. Continúa en Rosny Hill Lookout, en la orilla este, con vistas al río y las montañas, y termina en Salamanca Arts Centre, en Battery Point.
-  - label: De los jardines botánicos al brunch en North Hobart y MONA
-    intro: La mañana comienza en el Royal Tasmanian Botanical Gardens, en Lower Domain Road, con tiempo de sobra para recorrer los terrenos. Después, el día se traslada a North Hobart para una parada en Born In Brunswick, antes de dirigirse al norte, hacia Berriedale, para cerrar la noche en MONA.
+  - label: Libros en Collins Street y mercado de Salamanca
+    intro: Curiosee entre los estantes de Fullers Bookshop, en Collins Street, y baje a pie a Elizabeth Street Pier para almorzar marisco. Después, vaya directo a Salamanca Place para pasar la tarde entre los puestos del mercado del sábado.
+  - label: De Port Arthur a Salamanca por Rosny Hill
+    intro: Salga temprano de Hobart para disponer de cinco horas en Port Arthur, en la península de Tasman. Por la tarde, de regreso, asómese al Mirador de Rosny Hill para ver kunanyi/Mount Wellington al otro lado del río Derwent. Después, vaya a Battery Point y recorra las galerías de Salamanca Arts Centre.
+  - label: Brunch en North Hobart, jardines botánicos y MONA
+    intro: Tómese el brunch con calma en Born In Brunswick, en North Hobart. Pase el resto de la mañana en el Real Jardín Botánico de Tasmania y siga hacia el norte hasta Berriedale para recorrer por la tarde las galerías subterráneas de MONA.
 whys:
-  hobart-fullers-bookshop: Fullers Bookshop es un lugar muy bien valorado en el CBD de Hobart, un punto de partida sencillo para una mañana de ojear libros antes de que el día avance hacia el agua.
-  hobart-fish-frenzy: Fish Frenzy sirve mariscos fritos y a la parrilla justo en Elizabeth Street Pier, lo que lo convierte en una parada natural para el almuerzo con vistas a Sullivans Cove.
-  hobart-salamanca-market: El mercado de Salamanca llena Salamanca Place de productos y puestos, y el tiempo de estancia de dos a tres horas deja margen para subir después por Kelly's Steps hacia Battery Point.
-  hobart-port-arthur-historic-site: Port Arthur Historic Site es un antiguo asentamiento de convictos con suficientes atractivos en el lugar, incluidos un crucero por el puerto y la Isla de los Muertos, como para ocupar la mañana y buena parte de la tarde.
-  hobart-rosny-hill-lookout: Rosny Hill Lookout es una parada gratuita en lo alto de una colina en la orilla este, con vistas que cruzan el río Derwent hacia la ciudad y kunanyi/Mount Wellington.
-  hobart-salamanca-arts-centre: Salamanca Arts Centre ocupa una hilera de almacenes de piedra arenisca en Battery Point con galerías y talleres, una manera apropiada de cerrar el tiempo dedicado a la zona de Salamanca.
-  hobart-royal-tasmanian-botanical-gardens: El Royal Tasmanian Botanical Gardens, en el Queens Domain, cuenta con el espacio y la tranquilidad necesarios para anclar una mañana larga y sin apuros.
-  hobart-born-in-brunswick: Born In Brunswick es un local de brunch muy bien valorado en North Hobart, una parada sencilla entre los jardines y el trayecto hacia Berriedale.
-  hobart-mona: Las galerías talladas en piedra arenisca de MONA, en Berriedale, son el gran protagonista de la noche, con un tiempo de estancia prolongado pensado para explorar con calma.
+  hobart-fullers-bookshop: Dedique media hora a hojear libros en Fullers Bookshop, en Collins Street. Los sábados hay menos gente por la mañana que a mediodía.
+  hobart-fish-frenzy: Para almorzar en Fish Frenzy, pida marisco frito o a la parrilla con un cucurucho de patatas fritas. Desde el antiguo almacén de Elizabeth Street Pier se ve Sullivans Cove.
+  hobart-salamanca-market: Después de comer, vaya directo al mercado del sábado en Salamanca Place. Reserve dos horas y media para recorrer los puestos de productos frescos junto a los antiguos almacenes.
+  hobart-port-arthur-historic-site: Llegue temprano al Sitio Histórico de Port Arthur para recorrer las ruinas de la antigua colonia penal. Calcule cinco horas en total, incluido el crucero por el puerto y la visita a la Isla de los Muertos.
+  hobart-rosny-hill-lookout: De vuelta de Port Arthur, haga una pausa de media hora en la orilla este. Desde Rosny Hill verá Hobart, el puente Tasman y kunanyi/Mount Wellington al otro lado del río Derwent.
+  hobart-salamanca-arts-centre: Entre en los almacenes de arenisca del siglo XIX de Salamanca Arts Centre, en Battery Point. Por la tarde dispone de hora y media para recorrer las galerías, los talleres de artistas y las pequeñas tiendas.
+  hobart-born-in-brunswick: Reserve hora y media para el brunch en Born In Brunswick, en Elizabeth Street. Si empieza temprano en North Hobart, le quedará el resto de la mañana para pasear por los jardines.
+  hobart-royal-tasmanian-botanical-gardens: Después del brunch, estire las piernas en los amplios jardines de Queens Domain. Tendrá tiempo para pasear sin prisa antes de seguir hacia el norte hasta MONA.
+  hobart-mona: Gran parte de MONA está excavada bajo tierra en la arenisca de Berriedale. Reserve tres horas y media por la tarde para recorrer las galerías a su ritmo.
 rainWhys: {}
 ---

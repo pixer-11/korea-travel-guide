@@ -47,18 +47,12 @@ place:
 tags:
   - new york
   - Statue of Liberty
-quickAnswer: >-
-  Visit the Statue of Liberty by taking the official Statue City Cruises ferry
-  from Battery Park in Manhattan (or Liberty State Park in New Jersey), which is
-  the only way to legally reach Liberty Island. Book tickets weeks in advance,
-  especially if you want pedestal or crown access, and plan for a half-day
-  covering both Liberty Island and Ellis Island. Go early morning on a weekday
-  for the shortest lines and best light for photos.
+quickAnswer: Visit the Statue of Liberty by taking the official Statue City Cruises ferry from Battery Park in Manhattan (or Liberty State Park in New Jersey), which is the only way to legally reach Liberty Island. Book tickets weeks in advance, especially if you want pedestal or crown access, and set aside most of a day to cover both Liberty Island and Ellis Island. Go early morning on a weekday for the shortest lines and best light for photos.
 faq:
   - q: How do I get to the Statue of Liberty?
     a: Take the official Statue City Cruises ferry from Battery Park in Manhattan (near South Ferry station, 1 train) or from Liberty State Park in Jersey City. It's the only legal way to land on Liberty Island.
   - q: How long does a visit take?
-    a: Plan for 4–5 hours round trip if you visit both Liberty Island and Ellis Island, including ferry rides, security screening, and time exploring each site.
+    a: Allow about three and a half hours for Liberty Island alone, from the security check to the boat back. Adding Ellis Island on the same ticket makes it five to six hours.
   - q: Do I need to book crown access in advance?
     a: Yes, crown tickets are limited, require climbing about 162 steps with no elevator, and typically sell out weeks or months ahead. Book directly through Statue City Cruises or the NPS website as early as possible.
   - q: What's the best time to visit to avoid crowds?
@@ -67,7 +61,7 @@ faq:
     a: Yes, the same ferry ticket includes a stop at Ellis Island, home to the National Museum of Immigration in the restored Great Hall — worth 45 minutes to an hour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Why go
@@ -92,7 +86,7 @@ From the island, allow time to simply walk the perimeter promenade for photos wi
 
 ## When to go
 
-Early morning departures (the first ferry of the day) consistently have the shortest security lines and the softest light for photography, with the statue's copper-green patina glowing against the morning sky. Weekdays are noticeably quieter than weekends year-round. Spring (April–May), and fall (September–October) bring mild temperatures and clearer skies than the humid peak of summer; winter is the least crowded season but ferries can be delayed by wind or fog. Plan for a half-day minimum, roughly 4 to 5 hours round trip, if you're visiting both islands.
+Early morning departures (the first ferry of the day) consistently have the shortest security lines and the softest light for photography, with the statue's copper-green patina glowing against the morning sky. Weekdays are noticeably quieter than weekends year-round. Spring (April–May), and fall (September–October) bring mild temperatures and clearer skies than the humid peak of summer; winter is the least crowded season but ferries can be delayed by wind or fog. If you're visiting both islands, plan on five to six hours from the security check to the boat back.
 
 ## Nearby & tips
 

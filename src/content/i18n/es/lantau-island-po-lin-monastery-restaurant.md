@@ -1,34 +1,34 @@
 ---
 lang: es
 slug: lantau-island-po-lin-monastery-restaurant
-srcHash: 'f2b893d1dfbc'
+srcHash: "42abd3f348d6"
 title: 'Restaurante del Monasterio Po Lin: dónde comer en la isla de Lantau'
-description: 'El restaurante del Monasterio Po Lin ofrece un almuerzo totalmente vegetariano, principalmente de menú fijo, dentro del recinto del monasterio en Ngong Ping, justo al lado del Buda Tian Tan, todos los días de 11:30 a 17:00. 4.0★ (848 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El restaurante del Monasterio Po Lin ofrece un almuerzo totalmente vegetariano, principalmente de menú fijo, dentro del recinto del monasterio en Ngong Ping, justo al lado del Buda Tian Tan, todos los días de 11:30 a 17:00. Compre su ticket de comida en el mostrador cercano a la entrada, antes o después de visitar al Buda, y si puede, vaya entre semana, ya que los fines de semana llegan multitudes en el teleférico. Calcule un par de horas en total entre el monasterio y la comida.
+description: 'El restaurante del Monasterio Po Lin, junto al Buda Tian Tan en Ngong Ping, sirve almuerzos vegetarianos, principalmente de menú fijo, todos los días de 11:30 a 16:30. 4.0★ (848 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El restaurante del Monasterio Po Lin, junto al Buda Tian Tan en Ngong Ping, sirve almuerzos vegetarianos, principalmente de menú fijo, todos los días de 11:30 a 16:30. Compre su ticket de comida en el mostrador cercano a la entrada, antes o después de visitar al Buda, y si puede, vaya entre semana, ya que los fines de semana llegan multitudes en el teleférico. Calcule un par de horas en total entre el monasterio y la comida.
 faq:
   - q: ¿Cuál es el horario del restaurante del Monasterio Po Lin?
-    a: 'Abre todos los días de 11:30 a 17:00, sin servicio separado de desayuno o cena: el mismo horario se aplica los siete días de la semana.'
+    a: Abre todos los días de 11:30 a 16:30 y solo sirve almuerzos.
   - q: ¿Cómo se llega al restaurante del Monasterio Po Lin?
-    a: Tome el MTR hasta Tung Chung y luego suba en el teleférico Ngong Ping 360 (unos 25 minutos) hasta la aldea de Ngong Ping, o tome un autobús si prefiere evitar el teleférico.
+    a: Tome el MTR hasta Tung Chung y continúe hasta Ngong Ping en teleférico (unos 25 minutos) o en el autobús 23 (unos 45 minutos). Desde la aldea hay unos 10 minutos a pie hasta el monasterio. Consulte las fechas de mantenimiento antes de viajar. Del 12 al 15 de enero de 2027 el teleférico estará fuera de servicio, aunque la aldea seguirá abierta.
   - q: ¿Se come bien y qué se recomienda pedir?
     a: Es una comida vegetariana servida principalmente en menú fijo, con imitaciones de carne, tofu, verduras de temporada, arroz y sopa, para compartir al estilo familiar. Es sencilla, contundente y de precio medio, más que una experiencia gastronómica refinada.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Entre semana hay bastante menos gente que los fines de semana, y llegar a media mañana, justo cuando abre el teleférico, suele permitir esquivar la avalancha de grupos turísticos del mediodía.
+    a: Entre semana hay menos gente. Procure llegar cuando abre el restaurante, a las 11:30, antes de que lleguen los grupos del mediodía.
   - q: ¿Qué más se puede hacer cerca?
-    a: Subir los 268 escalones hasta el Buda Tian Tan, recorrer los pilares de madera con el Sutra del Corazón del Camino de la Sabiduría y curiosear por la aldea de Ngong Ping en busca de tentempiés informales.
+    a: Puede subir los 268 escalones hasta el Buda Tian Tan, recorrer los patios del monasterio y acercarse a la aldea de Ngong Ping para tomar un tentempié.
 ---
 
 ## Por qué comer en un monasterio
 
-Po Lin no es un restaurante al que se llegue por casualidad: se viene por el Buda Tian Tan y el patio impregnado de incienso, y el salón vegetariano es lo que alimenta al visitante después.
+Muchos visitantes llegan a Po Lin para ver el Buda Tian Tan y recorrer el patio perfumado de incienso. Después se quedan a almorzar en el comedor vegetariano del monasterio.
 
-Es tan práctico como espiritual. Aquí arriba hay pocas más opciones para comer, y la cocina lleva décadas alimentando tanto a peregrinos como a excursionistas de un día. La comida en sí sigue la tradición vegetariana budista: sin carne, sin ajo, sin cebolla, y se construye a partir de platos con imitaciones de carne, setas, tofu y arroz.
+Es tan práctico como espiritual. El comedor lleva décadas sirviendo a peregrinos y excursionistas. En la cercana aldea de Ngong Ping también hay varios restaurantes y puestos de comida. Siguiendo la tradición vegetariana budista, la cocina prescinde de la carne, el ajo y la cebolla. Predominan las preparaciones vegetales que imitan la carne, las setas, el tofu y el arroz.
 
 ## Cómo llegar
 
 Ngong Ping se encuentra en lo alto de la isla de Lantau, a la que se llega mediante el teleférico Ngong Ping 360 desde la estación de MTR de Tung Chung, o en autobús si se prefiere prescindir del trayecto sobre las colinas.
 
-Solo el viaje en teleférico dura unos 25 minutos y ofrece vistas del aeropuerto, los embalses y las crestas boscosas antes de llegar a la aldea de Ngong Ping. Desde allí, un breve paseo señalizado entre tiendas de recuerdos conduce hasta las puertas del monasterio y los escalones del Buda.
+El teleférico cruza la bahía de Tung Chung y tarda unos 25 minutos en llegar a la aldea de Ngong Ping. Por el camino se ven el aeropuerto y las laderas boscosas de Lantau. Desde allí, un breve paseo señalizado entre tiendas de recuerdos conduce hasta las puertas del monasterio y los escalones del Buda.
 
 Conviene reservar medio día para la excursión de ida y vuelta desde el centro de Hong Kong, contando las colas, el trayecto y el tiempo en la montaña.
 
@@ -50,13 +50,13 @@ Las raciones se comparten, al estilo familiar, en mesas largas: el ambiente recu
 
 Conviene reservar tiempo, antes o después del almuerzo, para recorrer el propio recinto del monasterio.
 
-El Buda Tian Tan se alza sobre un largo tramo de escalones, y la subida merece la pena por las vistas sobre las colinas de Lantau. Ya de vuelta cerca de la entrada, el Camino de la Sabiduría —una serie de pilares de madera inscritos con el Sutra del Corazón— ofrece un desvío corto y tranquilo entre los árboles.
+El Buda Tian Tan se alza sobre un largo tramo de escalones, y la subida merece la pena por las vistas sobre las colinas de Lantau. El Sendero de la Sabiduría (Wisdom Path), a unos 20 minutos a pie de la aldea de Ngong Ping, está cerrado por obras. Compruebe si ha reabierto antes de incluirlo en su itinerario. Puede ver los pilares de madera grabados con el Sutra del Corazón desde un mirador cercano del sendero de Lantau.
 
 Más abajo, la aldea de Ngong Ping cuenta con opciones de tentempiés más informales, por si el salón del monasterio está lleno o su horario no coincide con el del visitante.
 
 ## Cuándo ir
 
-El restaurante abre en un único tramo horario cada día, de 11:30 a 17:00, los siete días de la semana, por lo que no hay que planear en torno a un servicio de desayuno o de cena.
+El restaurante solo sirve almuerzos, todos los días de 11:30 a 16:30.
 
 Conviene llegar como muy tarde a primera hora de la tarde para asegurarse una mesa y ser atendido antes de que la cocina empiece a cerrar. Quienes suben tarde desde Tung Chung a veces llegan justo por los pelos.
 
@@ -64,10 +64,10 @@ Entre semana el ambiente es notablemente más tranquilo que los fines de semana,
 
 ## Cómo visitarlo como un local
 
-Conviene comprar el ticket de comida en el mostrador cercano a la entrada del restaurante, en lugar de esperar servicio de mesa y carta: así funciona realmente el sistema aquí, y una vez que se entiende, todo va más rápido.
+Compre el vale de comida en el mostrador de la entrada antes de sentarse a la mesa.
 
 Es recomendable visitar primero al Buda y el recinto, y comer después, para no tener que subir con prisa y el estómago lleno. El pago se realiza sin complicaciones, en efectivo o con tarjeta, en el mostrador; no se espera propina en este tipo de establecimiento.
 
-Como este lugar no está especialmente concurrido en comparación con la atracción principal, llegar a media mañana, justo después de que abra el teleférico, suele bastar para evitar lo peor de la avalancha de grupos turísticos. El error más habitual entre los visitantes es tratarlo como una parada rápida para picar algo: en realidad es una comida sentada como es debido, así que conviene reservarle tiempo real en lugar de encajarla entre fotografías.
+Si toma el primer teleférico de las 10:00 entre semana, tendrá tiempo de recorrer el monasterio antes de que abra el comedor a las 11:30. Reserve tiempo para sentarse a comer con calma. El almuerzo es una comida completa y merece algo más que una breve pausa entre fotos.
 
 Conviene vestir con respeto, ya que se sigue dentro del recinto del monasterio incluso durante la comida, y mantener la voz baja cerca de los edificios del templo, justo más allá de las puertas del restaurante.

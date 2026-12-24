@@ -8,6 +8,7 @@ import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { validateI18nEntry, validateItineraryData } from './validate-itineraries.mjs';
+import { itineraryTextHash } from './lib/itinerary-file.mjs';
 
 const SCRIPT = fileURLToPath(new URL('./validate-itineraries.mjs', import.meta.url));
 const fixture = (name) => fileURLToPath(new URL(`./lib/itinerary-fixtures/${name}`, import.meta.url));
@@ -254,6 +255,14 @@ test('live itinerary with matching hash stays silent', () => {
   assert.equal(issues.filter((i) => i.startsWith('STALE-TRANSLATION')).length, 0);
 });
 
+test('the English written again on the same plan makes its translations stale', () => {
+  const source = { slug: 'tokyo-3-days', stopsHash: 'SAME', draft: false, title: 'New title' };
+  const stale = (sourceText) => validateI18nEntry('ko/tokyo-3-days.md', { slug: 'tokyo-3-days', sourceHash: 'SAME', sourceText }, new Map([['tokyo-3-days', source]])).filter((i) => i.startsWith('STALE-TRANSLATION')).length;
+  assert.equal(stale(itineraryTextHash({ ...source, title: 'Old title' })), 1);
+  assert.equal(stale(itineraryTextHash(source)), 0);
+  assert.equal(stale(undefined), 0); // made before 2026-12-25
+});
+
 // ── 왜 하루 제목은 문장형(sentence case)이어야 하는가 ─────────────────
 // AREA-CLAIM-UNSUPPORTED 는 "대문자로 시작하는 단어 2개 이상이 연달아 나오면
 // 그건 지역 이름 주장"이라는 휴리스틱이다. 그 전제는 산문이 문장형일 때만
@@ -291,4 +300,136 @@ test('AREA-CLAIM: a Title-Cased descriptive day label reads as an invented area 
 test('AREA-CLAIM: the same label in sentence case is clean (the house style, now prompted for)', () => {
   const issues = validateItineraryData('seoul-5-days.md', caseFixture('Namsan heights to riverside museums'), museumPosts, []);
   assert.deepEqual(issues.filter((i) => i.startsWith('AREA-CLAIM-UNSUPPORTED')), []);
+});
+
+// ── STOP-MISPLACED: the plan arrives when the door is shut (2026-12-25) ────
+// 43 of 412 stops were labelled with a part of the day in which they are shut, and every
+// check above passed them. The rules are the solver's own (src/lib/itinerary.mjs).
+const WEEK = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const dayPosts = [
+  ['museum', 'attraction', '10:00 AM – 5:00 PM'], ['kitchen', 'restaurant', '11:00 AM – 9:00 PM'],
+  ['tower', 'attraction', '10:00 AM – 10:00 PM'], ['bar', 'hidden-gem', '6:00 PM – 2:00 AM'],
+].map(([id, category, hours]) => ({ id, body: '', data: { title: id, category, draft: false, place: { lat: 1, lng: 1, businessStatus: 'OPERATIONAL', openingHours: WEEK.map((d) => `${d}: ${hours}`) } } }));
+const dayIssues = (stops, { draft = false, why = 'Go up for the view over the harbour.' } = {}) => validateItineraryData('test.md', {
+  city: 'Testcity', country: 'Testland', days: 1, title: 't', description: 'd', quickAnswer: 'q', faq: [],
+  itinerary: [{ label: 'A day', intro: 'Intro.', rainSwapSlug: null, stops: stops.map(([slug, slot]) => ({ slug, slot, why, dwellMin: 90, walkToNext: null })) }],
+  aiGenerated: true, draft,
+}, new Map(dayPosts.map((p) => [p.id, p])), dayPosts);
+const misplaced = (issues) => issues.filter((i) => i.startsWith('STOP-MISPLACED')).map((i) => /stop "([\w-]+)"/.exec(i)[1]);
+
+test('STOP-MISPLACED: a museum in the evening and a bar in the morning', () => {
+  assert.deepEqual(misplaced(dayIssues([['tower', 'morning'], ['kitchen', 'lunch'], ['museum', 'evening']])), ['museum']);
+  assert.deepEqual(misplaced(dayIssues([['bar', 'morning'], ['kitchen', 'lunch'], ['museum', 'afternoon']])), ['bar']);
+});
+
+test('STOP-MISPLACED: a day that works is left alone', () => {
+  assert.deepEqual(misplaced(dayIssues([['museum', 'morning'], ['kitchen', 'lunch'], ['tower', 'afternoon'], ['bar', 'evening']])), []);
+});
+
+test('STOP-MISPLACED: silent where another check speaks, a stop without a guide or a parked page', () => {
+  assert.deepEqual(misplaced(dayIssues([['gone', 'morning'], ['kitchen', 'lunch'], ['museum', 'evening']])), []);
+  assert.deepEqual(misplaced(dayIssues([['tower', 'morning'], ['kitchen', 'lunch'], ['museum', 'evening']], { draft: true })), []);
+});
+
+test('EMPTY-WHY: "included as a stop on this route" is no reason', () => {
+  const empty = (why) => dayIssues([['museum', 'morning'], ['kitchen', 'lunch'], ['tower', 'afternoon']], { why }).filter((i) => i.startsWith('EMPTY-WHY')).length;
+  assert.equal(empty('An attraction rated 4.7 by visitors, included as a stop on this route.'), 3);
+  assert.equal(empty('A recommended hidden-gem stop on this route.'), 3);
+  assert.equal(empty('An attraction rated 4.7 by visitors.'), 3);
+  assert.equal(empty('An attraction on the way.'), 3);
+  assert.equal(empty('Go up for the view over the harbour.'), 0);
+});
+
+// ── WALK-CONTRADICTION: minutes of a walk are not minutes of a visit (2026-12-25) ──
+// "Walk 14 minutes to Yoyogi Park" was refused as a 14-minute visit to a park the plan
+// gives 90 minutes, while a walk of the wrong length would have passed unread.
+const walkDay = (over = {}) => validateItineraryData('test.md', {
+  city: 'Testcity', country: 'Testland', days: 3, title: 't', description: 'd', quickAnswer: 'q', faq: [],
+  itinerary: [{ label: 'A day', intro: over.intro ?? 'Intro.', rainSwapSlug: null, stops: [
+    { slug: 'museum', slot: 'morning', why: over.first ?? 'Go in for the prints.', dwellMin: 90, walkToNext: { km: 1, minutes: 14, transit: false } },
+    { slug: 'kitchen', slot: 'lunch', why: over.lunch ?? 'Order the soup.', dwellMin: 60, walkToNext: { km: 0.7, minutes: 9, transit: false } },
+    { slug: 'tower', slot: 'afternoon', why: over.last ?? 'Go up for the view.', dwellMin: 90, walkToNext: { km: 5, minutes: null, transit: true } },
+    { slug: 'bar', slot: 'evening', why: over.bar ?? 'Have a drink.', dwellMin: 90, walkToNext: null },
+  ] }],
+  aiGenerated: true, draft: false, ...over.top,
+}, new Map(dayPosts.map((p) => [p.id, p])), dayPosts).filter((i) => /^(?:WALK|DURATION)-CONTRADICTION|^STOP-COUNT-CLAIM/.test(i)).map((i) => i.split(':')[0]);
+
+test('WALK-CONTRADICTION: the walk the plan has, before or after the stop, is right', () => {
+  for (const lunch of ['Walk 14 minutes from the museum and order the soup.', 'A 14-minute walk from the museum brings you here.', 'Order the soup, then walk nine minutes to the tower.', 'The museum is fourteen minutes away on foot.', 'It is about a 15-minute walk from the museum.']) assert.deepEqual(walkDay({ lunch }), [], lunch);
+});
+
+test('WALK-CONTRADICTION: a walk of another length, or of another pair of stops, is not', () => {
+  assert.deepEqual(walkDay({ lunch: 'Walk 25 minutes from the museum and order the soup.' }), ['WALK-CONTRADICTION']);
+  assert.deepEqual(walkDay({ first: 'From here it is a nine-minute walk to lunch.' }), ['WALK-CONTRADICTION']);
+  assert.deepEqual(walkDay({ bar: 'A 20-minute walk from the tower brings you to the bar.' }), ['WALK-CONTRADICTION']);
+});
+
+test('WALK-CONTRADICTION: answers and intros may name any walk of the plan, or a day\'s walks together', () => {
+  const faq = (a) => walkDay({ top: { faq: [{ q: 'How much walking is there?', a }] } });
+  assert.deepEqual(faq('It is a 14-minute walk to lunch and nine minutes on foot to the tower.'), []);
+  assert.deepEqual(faq('You walk for 23 minutes in all.'), []);
+  assert.deepEqual(faq('It is a 40-minute walk to lunch.'), ['WALK-CONTRADICTION']);
+  assert.deepEqual(walkDay({ intro: 'Lunch is a 30-minute walk away.' }), ['WALK-CONTRADICTION']);
+});
+
+test('WALK-CONTRADICTION: a sentence that names two stops is held to the way between them', () => {
+  // Nine minutes is a leg of this day, but not this one.
+  assert.deepEqual(walkDay({ lunch: 'Walk nine minutes from the museum and order the soup.' }), ['WALK-CONTRADICTION']);
+  assert.deepEqual(walkDay({ last: 'It is a 14-minute walk from the kitchen.' }), ['WALK-CONTRADICTION']);
+  const faq = (a) => walkDay({ top: { faq: [{ q: 'How far is it?', a }] } });
+  assert.deepEqual(faq('It is nine minutes on foot from the museum to the kitchen.'), ['WALK-CONTRADICTION']);
+  assert.deepEqual(faq('It is 14 minutes on foot from the museum to the kitchen, and nine minutes on foot from there to the tower.'), []);
+  assert.deepEqual(faq('It is 23 minutes on foot from the museum to the tower.'), []);
+  // Two legs together, said as if they were one.
+  assert.deepEqual(faq('Lunch is a 23-minute walk away.'), ['WALK-CONTRADICTION']);
+});
+
+test('WALK-CONTRADICTION: two stops of one day are not judged by the walks of another', () => {
+  // Another day has a five-minute leg; the way from the museum to the kitchen takes fourteen.
+  const other = { label: 'B day', intro: 'Intro.', rainSwapSlug: null, stops: [
+    { slug: 'house', slot: 'morning', why: 'Look at the tiles.', dwellMin: 120, walkToNext: { km: 0.4, minutes: 5, transit: false } },
+    { slug: 'park', slot: 'afternoon', why: 'Sit by the pond.', dwellMin: 120, walkToNext: null },
+  ] };
+  const first = { label: 'A day', intro: 'Intro.', rainSwapSlug: null, stops: [
+    { slug: 'museum', slot: 'morning', why: 'Go in for the prints.', dwellMin: 90, walkToNext: { km: 1, minutes: 14, transit: false } },
+    { slug: 'kitchen', slot: 'lunch', why: 'Order the soup.', dwellMin: 60, walkToNext: null },
+  ] };
+  const quick = (quickAnswer) => walkDay({ top: { quickAnswer, itinerary: [first, other] } });
+  assert.deepEqual(quick('The museum to the kitchen is a 5-minute walk.'), ['WALK-CONTRADICTION']);
+  assert.deepEqual(quick('The museum to the kitchen is a 14-minute walk.'), []);
+  assert.deepEqual(quick('One of the walks is a 5-minute walk.'), []);
+  // "The tiled rooms" is the house, by a name its guide does not use.
+  assert.deepEqual(quick('It is 14 minutes on foot from the museum to the kitchen and five minutes on foot from the tiled rooms to the pond.'), []);
+});
+
+test('a page the nightly run took down is not reported for the place it was taken down for', () => {
+  const closed = dayPosts.map((p) => (p.id === 'tower' ? { ...p, data: { ...p.data, place: { ...p.data.place, businessStatus: 'CLOSED_PERMANENTLY' } } } : p)).filter((p) => p.id !== 'bar');
+  const codes = (top) => validateItineraryData('test.md', { city: 'Testcity', country: 'Testland', days: 3, title: 't', description: 'd', quickAnswer: 'q', faq: [], itinerary: [{ label: 'A day', intro: 'Intro.', stops: ['museum', 'kitchen', 'tower', 'bar'].map((slug) => ({ slug, slot: 'afternoon', why: 'Go.', dwellMin: 90, walkToNext: null })) }], ...top }, new Map(closed.map((p) => [p.id, p])))
+    .map((i) => i.split(':')[0]).filter((c) => /^(?:MISSING-POST|CLOSED-VENUE)$/.test(c));
+  assert.deepEqual(codes({ draft: true, parked: true }), []);
+  assert.deepEqual(codes({ draft: true }), ['CLOSED-VENUE', 'MISSING-POST']); // an editor's draft: worth knowing
+  assert.deepEqual(codes({ draft: false }), ['CLOSED-VENUE', 'MISSING-POST']);
+});
+
+test('WALK-CONTRADICTION: a ride is neither a walk nor the length of the visit', () => {
+  for (const last of ['The tower is 20 minutes away by train.', 'Take the 25-minute cable car ride up.', 'It is ten minutes by taxi.']) assert.deepEqual(walkDay({ last }), [], last);
+  assert.deepEqual(walkDay({ last: 'It is 20 minutes away by foot.' }), ['WALK-CONTRADICTION']);
+});
+
+test('DURATION-CONTRADICTION: still reads the length of the visit beside a walk', () => {
+  assert.deepEqual(walkDay({ last: 'Walk nine minutes from lunch and spend 20 minutes at the top.' }), ['DURATION-CONTRADICTION']);
+  assert.deepEqual(walkDay({ last: 'Walk nine minutes from lunch and spend 90 minutes at the top.' }), []);
+  for (const last of ['Spend 20 minutes in the tower.', 'Twenty minutes on the deck: 20 minutes by the window is enough.']) assert.deepEqual(walkDay({ last }), ['DURATION-CONTRADICTION'], last);
+  for (const last of ['It is 20 minutes on the metro.', 'The tower is 20 minutes away by a local bus.']) assert.deepEqual(walkDay({ last }), [], last);
+});
+
+test('STOP-COUNT-CLAIM: part of the trip is not its length', () => {
+  const quick = (quickAnswer) => walkDay({ top: { quickAnswer } });
+  const faq = (a) => walkDay({ top: { faq: [{ q: 'How many days?', a }] } });
+  assert.deepEqual(quick('Save the last two days for the coast.'), []);
+  assert.deepEqual(faq('Give the temples two days.'), []);
+  assert.deepEqual(faq('Over the next two days, take the train.'), []);
+  assert.deepEqual(quick('This two-day itinerary starts at the museum.'), ['STOP-COUNT-CLAIM']);
+  assert.deepEqual(faq('Two days in Testcity are enough.'), ['STOP-COUNT-CLAIM']);
+  assert.deepEqual(faq('Give the temples four days.'), ['STOP-COUNT-CLAIM']);
 });

@@ -1,38 +1,39 @@
 ---
 lang: es
 slug: paris-3-days
-sourceHash: 23dff63dac9bb91a9f6c55d623229306b587b832
+sourceHash: 6af8f70240b021b5523618e301accebb5ce921d7
+sourceText: b2c69577badae5f50fe2b8568e82618b4c1250a1
 title: 'París en 3 días: el Louvre, Versalles, la Torre Eiffel y más'
-description: Un itinerario de 3 días por París que combina el Louvre, Notre-Dame y el Panteón con el Arco de Triunfo, Montmartre, la Torre Eiffel y Versalles, con un cierre en una cafetería de Saint-Germain-des-Prés.
-quickAnswer: Este es un itinerario de 3 días por París. El primer día recorre el Louvre, la Sainte-Chapelle, Notre-Dame y el Panteón en pleno centro de París. El segundo día va desde el Arco de Triunfo hasta el Museo de la Orangerie y continúa hacia la Sacré-Cœur de Montmartre. El tercer día se dirige a la Torre Eiffel, luego al Palacio de Versalles, y regresa para una velada en Les Deux Magots.
+description: Dedique tres días a conocer París. Recorra el Louvre y la Île de la Cité, suba a Montmartre y visite Versalles antes de pasar la tarde en la Torre Eiffel y la noche en Saint-Germain-des-Prés.
+quickAnswer: Pase la primera mañana en el Louvre y siga a pie hasta la Sainte-Chapelle, Notre-Dame y el Panteón. El segundo día, suba al Arco de Triunfo, admire los Nenúfares de Monet en el Museo de la Orangerie y vaya al Sacré-Cœur de Montmartre. El tercer día, visite primero el Palacio de Versalles, vuelva a París para subir a la Torre Eiffel y pase la velada en Les Deux Magots.
 faq:
-  - q: ¿Cómo debería desplazarme en este itinerario?
-    a: Los lugares del centro de París en los días uno y tres se pueden recorrer a pie entre una parada y otra, pero el trayecto del día dos desde el Arco de Triunfo hasta el Museo de la Orangerie y luego a Montmartre, además de la salida del día tres hacia Versalles, requieren transporte público en lugar de caminar.
+  - q: ¿Qué trayectos puedo hacer a pie y cuándo conviene usar el transporte público?
+    a: El primer día puede ir a pie desde el Louvre hasta el Panteón. El segundo, tome el transporte público del Arco de Triunfo al Museo de la Orangerie y de allí a Montmartre. El tercero, úselo para ir a Versalles, volver a la Torre Eiffel y seguir hasta Saint-Germain-des-Prés.
   - q: ¿Cuál es el mejor momento del día para visitar los lugares más concurridos?
-    a: La mañana temprano es, en general, el momento más tranquilo en todo este itinerario, ya sea en el Louvre, Notre-Dame, el Arco de Triunfo o la Torre Eiffel; los fines de semana suelen llenarse más a partir de media mañana.
+    a: Llegue temprano por la mañana al Louvre, al Arco de Triunfo y a Versalles. Para las visitas de la tarde a Notre-Dame y a la Torre Eiffel, elija días laborables si puede. Ambos lugares se llenan los fines de semana.
   - q: ¿Cuánto tiempo debería reservar para Versalles?
-    a: El Palacio de Versalles por sí solo merece una buena parte de la tarde dada su magnitud entre el palacio y los jardines, así que conviene planear ese día con un ritmo más pausado en lugar de apresurarse para volver a la ciudad.
-  - q: ¿Hay un plan alternativo para días de lluvia en este itinerario?
-    a: El día uno incluye una alternativa para días de lluvia, sustituyendo los lugares al aire libre por una parada bajo techo; los días dos y tres no cuentan con una alternativa de lluvia, así que conviene organizarse en torno a sus franjas más tranquilas.
-  - q: ¿Necesito entradas anticipadas para alguna de estas paradas?
-    a: La Sainte-Chapelle, la Torre Eiffel y el Palacio de Versalles se benefician de reservar entradas con horario fijo por internet antes de la visita para evitar largas colas.
+    a: Reserve cinco horas desde primera hora de la mañana. Recorra primero el palacio y la Galería de los Espejos. Después, elija una zona de los jardines para pasear antes de volver a París y subir a la Torre Eiffel.
+  - q: ¿Qué puedo hacer si llueve?
+    a: Consulte el plan del día. Si hay algún lugar cubierto al que pueda ir en caso de lluvia, lo encontrará allí como alternativa.
+  - q: ¿Qué entradas conviene reservar con antelación?
+    a: Para evitar largas colas en la Sainte-Chapelle, la Torre Eiffel y el Palacio de Versalles, reserve las entradas por internet con antelación y elija la hora de la visita.
 days:
-  - label: 'Islas e íconos: del Louvre al Panteón'
-    intro: El primer día recorre una buena parte del centro de París, comenzando en el Louvre antes de dirigirse a la Île de la Cité para conocer la Sainte-Chapelle y Notre-Dame. La jornada termina en el Panteón, en el Barrio Latino, donde la cripta alberga a algunas de las figuras más célebres de Francia.
-  - label: 'Del Arco a la basílica: del extremo oeste a Montmartre'
-    intro: El segundo día comienza en el Arco de Triunfo, en la Place Charles de Gaulle, y continúa hacia el Jardín de las Tullerías para ver los nenúfares de Monet en el Museo de la Orangerie. Desde allí, la jornada cruza la ciudad hasta Montmartre para terminar en la Basílica del Sacré-Cœur.
-  - label: Torre, castillo y terraza de café
-    intro: El tercer día arranca en la Torre Eiffel antes de un trayecto en transporte público hasta el Palacio de Versalles para pasar la tarde. La jornada se cierra de vuelta en el centro de París, en Les Deux Magots, en Saint-Germain-des-Prés, para un final relajado.
+  - label: Del Louvre al Panteón por la Île de la Cité
+    intro: Pase la mañana en el Louvre y camine hasta la Île de la Cité. Admire las vidrieras de la Sainte-Chapelle y la nave restaurada de Notre-Dame antes de subir a pie al Barrio Latino. En el Panteón, baje a la cripta para ver las tumbas de Voltaire, Victor Hugo y Marie Curie.
+  - label: El Arco de Triunfo, Monet y Montmartre
+    intro: Suba al Arco de Triunfo por la mañana, antes de que se llene de gente. Por la tarde, visite el Museo de la Orangerie, en el Jardín de las Tullerías, para ver los Nenúfares de Monet. Al anochecer, suba a pie o en funicular hasta el Sacré-Cœur de Montmartre.
+  - label: Versalles, la Torre Eiffel y una terraza de café
+    intro: Llegue temprano al Palacio de Versalles y dedique cinco horas al palacio y los jardines. Regrese a París en transporte público para subir a la Torre Eiffel por la tarde. Por la noche, tómese un descanso en Les Deux Magots, en Saint-Germain-des-Prés.
 whys:
-  paris-louvre-museum: Uno de los museos más emblemáticos del mundo, mejor visitarlo temprano para adelantarse a las multitudes; una visita enfocada funciona bien para ver lo más destacado.
-  paris-sainte-chapelle: Famosa por sus vitrales, que se aprecian mejor en los momentos más tranquilos de la mañana o al final de la tarde, y se encuentra dentro del mismo conjunto de la Île de la Cité que las otras paradas del día.
-  paris-notre-dame-cathedral-of-paris: Recientemente reabierta y de nuevo entre los lugares más visitados de París, conviene ir temprano, y la entrada gratuita a la nave la convierte en una parada fácil de sumar al día.
-  paris-pantheon: Un cierre perfecto para la jornada en el Barrio Latino, con tiempo suficiente para ver la nave, el péndulo de Foucault y la cripta donde descansan Voltaire, Victor Hugo y Marie Curie.
-  paris-arc-de-triomphe: Un comienzo clásico para la jornada, con vistas panorámicas que van desde los Campos Elíseos hasta la Grande Arche de la Défense, mejor disfrutadas antes de que lleguen las multitudes.
-  paris-musee-de-l-orangerie: Alberga los Nenúfares de Monet en dos salas ovaladas construidas especialmente para ellos; es una parada más tranquila y contemplativa para la tarde.
-  paris-basilique-du-sacre-c-ur-de-montmartre: Una manera memorable de terminar el día en Montmartre, con entrada gratuita a la basílica y una visita temprana o al atardecer que evita las aglomeraciones del fin de semana.
-  paris-eiffel-tower: El ícono imprescindible de París, vale la pena visitarlo temprano con entradas de horario fijo para aprovechar al máximo la calma de la mañana antes de que lleguen las multitudes.
-  paris-palace-of-versailles: La grandiosidad del palacio y sus jardines lo convierten en el centro natural de la tarde, con tiempo suficiente para recorrer la Galería de los Espejos y los terrenos.
-  paris-les-deux-magots: Una legendaria cafetería-brasserie de Saint-Germain-des-Prés, perfecta para cerrar el viaje con un café o una comida completa en la terraza.
+  paris-louvre-museum: Llegue temprano y entre por el acceso subterráneo del Carrousel du Louvre para evitar la cola de la Pirámide. Dedique las tres horas y media a contemplar con calma las obras que más le interesen.
+  paris-sainte-chapelle: Vaya a pie desde el Louvre mientras aún hay luz para ver cómo el sol atraviesa las vidrieras. Reserve con antelación una entrada para la tarde, sobre todo los fines de semana, cuando hay más gente.
+  paris-notre-dame-cathedral-of-paris: Notre-Dame queda a ocho minutos a pie de la Sainte-Chapelle, así que aproveche para visitar la nave restaurada antes de salir de la isla. Las tardes de fin de semana, la cola puede atravesar la plaza.
+  paris-pantheon: Desde Notre-Dame, suba a pie al Barrio Latino para la última visita de la tarde. Dedique una hora y media a la nave, el péndulo de Foucault y la cripta donde descansan Voltaire, Victor Hugo y Marie Curie.
+  paris-arc-de-triomphe: Tome el paso subterráneo de Charles de Gaulle–Étoile y suba al arco por la mañana, antes de que se llene de gente. Desde arriba verá los Campos Elíseos a un lado y la Grande Arche de la Défense al otro.
+  paris-musee-de-l-orangerie: Después de contemplar París desde el Arco de Triunfo, dedique la tarde a los Nenúfares de Monet. Deténgase ante los ocho murales de las dos salas ovaladas diseñadas según sus indicaciones.
+  paris-basilique-du-sacre-c-ur-de-montmartre: Al caer la tarde, visite la basílica en Montmartre. Después de recorrer las salas del museo, puede subir a pie por la Rue de Steinkerque o descansar las piernas y tomar el funicular en la Place Saint-Pierre.
+  paris-palace-of-versailles: Reserve una entrada para primera hora de la mañana y visite la Galería de los Espejos antes de que se llenen el patio y el palacio. En cinco horas puede recorrer el palacio y pasear por parte de los jardines antes de volver a París.
+  paris-eiffel-tower: Al elegir la entrada de tarde, deje margen para regresar de Versalles. Cuente con las dos horas y media completas para subir hasta la cima, sobre todo los fines de semana, cuando hay mucha gente.
+  paris-les-deux-magots: Después de Versalles y la Torre Eiffel, tome asiento en la terraza de Saint-Germain-des-Prés. Observe el ir y venir de la gente al caer la tarde con un café o quédese a cenar.
 rainWhys: {}
 ---

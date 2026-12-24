@@ -1,37 +1,38 @@
 ---
 lang: es
 slug: beijing-3-days
-sourceHash: 66484ffee788f69f4b5cfe30a8e69d5bcf160633
+sourceHash: c3831d5429b248502a79e8ab69be894525806cf7
+sourceText: 37bc153ba8e661b0693e3ce1eff145b7649c54e4
 title: 'Pekín en 3 días: la Ciudad Prohibida, el parque Jingshan, el Palacio de Verano y más'
-description: Un itinerario de 3 días por Pekín que recorre los sitios imperiales y los antiguos callejones de Dongcheng, los parques y mansiones de Xicheng, y llega hasta el Palacio de Verano y el Templo de los Lamas, con una alternativa prevista para el primer día en caso de lluvia.
-quickAnswer: 'Este es un itinerario de 3 días por Pekín: el primer día recorre la Ciudad Prohibida, la librería Wangfujing y Liulichang en Dongcheng; el segundo día pasa por el parque Jingshan, la Mansión del Príncipe Gong y la Torre Central de Radio y Televisión, entre Xicheng y Haidian; y el tercer día abarca el Palacio de Verano, el Templo de los Lamas y un regreso a la Ciudad Prohibida.'
+description: Dedique tres días en Pekín a recorrer la Ciudad Prohibida, curiosear en los anticuarios de Liulichang y explorar los jardines de la Mansión del Príncipe Gong y del Palacio de Verano. Termine el viaje entre los cipreses y altares del Templo del Cielo.
+quickAnswer: Pase la primera mañana en la Ciudad Prohibida y la tarde en la librería Wangfujing y las tiendas de Liulichang. El segundo día, suba a la colina del parque Jingshan y recorra la Mansión del Príncipe Gong antes de visitar la Torre Central de Radio y Televisión por la tarde. El tercero, dedique la mañana al Palacio de Verano y la tarde al Templo de los Lamas y al Templo del Cielo.
 faq:
-  - q: ¿Cómo moverme durante este itinerario de 3 días por Pekín?
-    a: La mayoría de las paradas están más allá de una distancia cómoda a pie entre sí, así que conviene planear desplazamientos en transporte público; algunos pares, como la Ciudad Prohibida y el parque Jingshan, o los callejones alrededor de Liulichang, están lo bastante cerca como para ir caminando.
-  - q: ¿Cuánto tiempo debo reservar en cada parada?
-    a: Los tiempos de visita varían mucho, desde aproximadamente una hora en la librería Wangfujing hasta tres horas completas o más en la Ciudad Prohibida y el Palacio de Verano, así que conviene revisar el tiempo sugerido para cada parada y organizar el día en consecuencia.
+  - q: ¿Qué trayectos conviene hacer a pie y cuáles en transporte público en Pekín?
+    a: El primer día, camine de la Ciudad Prohibida a la librería Wangfujing y, el segundo, del parque Jingshan a la Mansión del Príncipe Gong. Cada paseo dura unos 25 minutos. Use el transporte público para el resto de los trayectos, incluidos los dos del tercer día.
+  - q: ¿Cuánto tiempo necesito para visitar los palacios, el Templo del Cielo y la librería Wangfujing?
+    a: Reserve tres horas y media para la Ciudad Prohibida y otras tantas para el Palacio de Verano. Dedique dos horas y media a la Mansión del Príncipe Gong y lo mismo al Templo del Cielo. Una hora basta para curiosear en la librería Wangfujing.
   - q: ¿Cuál es el mejor momento del día para visitar los lugares más concurridos?
-    a: Conviene llegar justo cuando arranca el día en las paradas principales, como la Ciudad Prohibida, el parque Jingshan y el Templo de los Lamas, ya que la afluencia de visitantes aumenta de forma constante a lo largo del día y es mayor los fines de semana.
-  - q: ¿Este itinerario es flexible si el clima empeora?
-    a: El primer día cuenta con una alternativa prevista en caso de mal tiempo, aunque los días dos y tres no incluyen un cambio de plan, así que conviene contar con condiciones despejadas para esos días, especialmente para la terraza al aire libre de la Torre Central de Radio y Televisión.
-  - q: ¿Necesito entradas anticipadas para alguna de estas paradas?
-    a: Sí, se recomienda reservar con antelación entradas con horario asignado para la Ciudad Prohibida, ya que limita el número de visitantes diarios y puede agotarse.
+    a: Madrugue para visitar la Ciudad Prohibida el primer día, el parque Jingshan el segundo y el Palacio de Verano el tercero. Los senderos de Jingshan se llenan especialmente al mediodía los fines de semana. También encontrará bastante gente en el Templo del Cielo por la tarde.
+  - q: ¿Qué puedo hacer si empeora el tiempo?
+    a: Consulte el plan del día para ver si puede cambiar alguna visita por otra bajo techo. Si puede, deje el mirador exterior de la Torre Central de Radio y Televisión para una tarde despejada.
+  - q: ¿Qué entradas conviene reservar con antelación?
+    a: Reserve por internet una entrada con hora asignada para la Ciudad Prohibida. El número de visitantes por día es limitado y las entradas pueden agotarse.
 days:
-  - label: De la Ciudad Prohibida a los callejones de anticuarios de Liulichang
-    intro: El primer día comienza en Dongcheng con un recorrido largo y tranquilo por la Ciudad Prohibida, para después pasar a los estantes de la librería Wangfujing y cambiar un poco el ritmo. La tarde se cierra entre los talleres de caligrafía y las tiendas de antigüedades de Liulichang, en el distrito de Xicheng.
-  - label: De las alturas de Jingshan a una vista giratoria de la ciudad
-    intro: El segundo día comienza justo al lado de la Ciudad Prohibida, en el mirador de la colina del parque Jingshan, y continúa hacia los patios y el jardín de la Mansión del Príncipe Gong, cerca del lago Shichahai. Desde allí, un trayecto en transporte público lleva hasta el distrito de Haidian para disfrutar de amplias vistas nocturnas desde la Torre Central de Radio y Televisión.
-  - label: Del Palacio de Verano al Templo de los Lamas y de vuelta a la Ciudad Prohibida
-    intro: El tercer día empieza con una mañana completa explorando la Colina de la Longevidad y el lago Kunming en el Palacio de Verano, para luego cruzar la ciudad hasta los cinco salones del Templo de los Lamas, en Dongcheng. El día se cierra de vuelta en la Ciudad Prohibida, recorriendo todo su eje norte-sur bajo la luz del atardecer.
+  - label: De la Ciudad Prohibida a los anticuarios de Liulichang
+    intro: Dedique tres horas y media de la mañana a recorrer la Ciudad Prohibida de sur a norte. Por la tarde, curiosee en la librería Wangfujing y tome el transporte público hasta Xicheng para visitar las tiendas de caligrafía y antigüedades de Liulichang.
+  - label: De Jingshan a la Torre Central de Radio y Televisión
+    intro: Por la mañana, suba a la colina del parque Jingshan para contemplar desde arriba la Ciudad Prohibida que recorrió el día anterior. Siga a pie hasta los patios y el jardín de la Mansión del Príncipe Gong. Por la tarde, tome el transporte público hasta Haidian para disfrutar de las vistas desde la Torre Central de Radio y Televisión.
+  - label: Del Palacio de Verano al Templo del Cielo
+    intro: Dedique la mañana a la Colina de la Longevidad y al lago Kunming en el Palacio de Verano. Por la tarde, cruce la ciudad para recorrer los cinco salones principales del Templo de los Lamas. Continúe hasta el Templo del Cielo para ver el Muro del Eco y el Salón de Oración por las Buenas Cosechas, de planta circular.
 whys:
-  beijing-the-palace-museum: Es el imprescindible complejo del palacio imperial de Pekín, y recorrer todo su eje norte-sur ofrece un comienzo de viaje que sienta las bases.
-  beijing-wangfujing-bookstore: Una gran librería generalista con una amplia variedad de títulos chinos, es un contrapunto tranquilo y de ritmo pausado tras una mañana dedicada a la Ciudad Prohibida.
-  beijing-liulichang: Este callejón restaurado de tiendas de caligrafía, pintura y antigüedades ofrece un cierre de día relajado y perfecto para pasear, y se disfruta mejor en un día entre semana.
-  beijing-jingshan-park: Su colina central es el mejor mirador para contemplar los tejados dorados de la Ciudad Prohibida, y es más tranquila justo durante las horas de la mañana.
-  beijing-prince-gong-mansion: La residencia principesca de la dinastía Qing mejor conservada abierta al público, cuyos patios, corredores y jardín amurallado merecen entre dos y tres horas con calma.
-  beijing-central-radio-tv-tower: Su terraza de observación al aire libre domina toda la ciudad, lo que la convierte en un punto culminante adecuado para cerrar el día en una tarde despejada.
-  beijing-summer-palace: Un sitio muy popular y muy bien valorado, merece una mañana completa para recorrer el Corredor Largo, la Colina de la Longevidad y el lago Kunming.
-  beijing-lama-temple: Con cinco salones principales para recorrer sin prisa, es una parada vespertina tranquila a la que se llega directamente desde su propia estación de metro.
-  beijing-forbidden-city: Cerrar el viaje aquí permite recorrer todo el eje desde la Puerta del Meridiano hasta la Puerta de Shenwu al atardecer, un broche de oro adecuado para el itinerario.
+  beijing-the-palace-museum: Entre temprano por la Puerta del Meridiano, antes de que llegue el grueso de los visitantes. Con tres horas y media por delante, puede recorrer el eje central del palacio imperial hasta el extremo norte.
+  beijing-wangfujing-bookstore: Desde la Ciudad Prohibida hay 25 minutos a pie hasta la librería Wangfujing. Dedique una hora a curiosear entre los numerosos títulos en chino y eche un vistazo a la pequeña sección de libros en inglés.
+  beijing-liulichang: Después de la librería, dedique una hora y media a las tiendas de caligrafía, pintura y antigüedades de Liulichang. Si puede, vaya de día entre semana, ya que cada tienda tiene su propio horario.
+  beijing-jingshan-park: Suba temprano al pabellón de la cima, cuando los senderos están más tranquilos. Desde allí podrá seguir con la vista los tejados dorados de la Ciudad Prohibida que recorrió ayer.
+  beijing-prince-gong-mansion: Después de Jingshan, reserve dos horas y media para esta residencia de un príncipe de la dinastía Qing. Recorra los patios por las galerías pintadas y siga los senderos entre las rocas del jardín amurallado.
+  beijing-central-radio-tv-tower: Si la tarde está despejada, dedique una hora a contemplar Pekín desde el mirador exterior. Tras ver los tejados del palacio por la mañana, aquí podrá apreciar hasta dónde se extiende la ciudad.
+  beijing-summer-palace: Entre temprano por la Puerta Este y recorra el Corredor Largo. Con tres horas y media por la mañana, podrá subir hasta la Torre del Incienso Budista en la Colina de la Longevidad y volver por la orilla del lago Kunming.
+  beijing-lama-temple: Por la tarde, cruce la ciudad en metro y baje en Yonghegong. El Templo de los Lamas está junto a la estación, así que puede entrar directamente y recorrer con calma los cinco salones principales.
+  beijing-temple-of-heaven: Después del Templo de los Lamas, entre por la Puerta Sur y camine hacia el norte entre cipreses mientras se desvanece el ruido del tráfico. Reserve dos horas y media de la tarde para ver el Muro del Eco y el Salón de Oración por las Buenas Cosechas, con sus tres niveles de aleros.
 rainWhys: {}
 ---

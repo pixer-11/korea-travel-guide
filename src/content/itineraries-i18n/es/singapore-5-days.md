@@ -1,50 +1,51 @@
 ---
 lang: es
 slug: singapore-5-days
-sourceHash: e0131bcce25b323cb7cf8b5d1990662f04b03979
+sourceHash: d1128a1b3c45c3eba63374dc21ceca8a69e9cc46
+sourceText: 6d41755bdae3c9c9ba165598f33e50e382d1f313
 title: 'Itinerario de 5 días en Singapur: Jardines, selva tropical, Sentosa, Jurong y la costa este'
-description: Un itinerario de 5 días en Singapur que recorre los jardines de Marina Bay y las calles patrimoniales de Kampong Glam, la selva tropical de Bukit Timah, el fuerte y la cresta sur de Sentosa, los lagos y jardines de Jurong, y los parques costeros y mercados de Katong.
-quickAnswer: Este itinerario de 5 días en Singapur recorre Marina Bay y Kampong Glam el primer día, las reservas naturales de Bukit Timah el segundo día, Sentosa y los parques de la cresta sur el tercer día, las atracciones y jardines de Jurong el cuarto día, y la costa y los mercados de Katong el quinto día, combinando parques poco conocidos, atracciones famosas y paradas de comida local.
+description: Recorra Marina Bay y Kampong Glam, camine por la selva tropical de Bukit Timah y visite el fuerte costero de Sentosa y la cresta sur. Pase un día en Jurong y diríjase después al este para visitar un templo y un mercado por la mañana y disfrutar de la tarde junto al mar.
+quickAnswer: El primer día, recorra Marina Bay y Kampong Glam y vuelva a la bahía para ver el espectáculo de luces y tomar algo en Le Noir. El segundo, camine por la selva de Bukit Timah. El tercero, visite Fort Siloso y los parques de la cresta sur antes de pasar la velada en Bukit Timah Plaza. El cuarto, explore los jardines de Jurong y el Singapore Discovery Centre. El quinto, visite el templo de Katong y Pasar Geylang Serai antes de ir a East Coast Park.
 faq:
-  - q: ¿Cómo debería moverme durante este itinerario de 5 días en Singapur?
-    a: El transporte público es la principal forma de desplazarse entre las zonas cada día, ya que varias paradas se señalan como demasiado distantes para ir a pie entre sí, como entre Supertree Grove y Kampong Glam, o entre Rifle Range Nature Park y Murugan Hill Temple. Las distancias más cortas, como del centro de visitantes de Bukit Timah hasta la propia reserva, se recorren fácilmente a pie.
-  - q: ¿Este itinerario implica mucha caminata?
-    a: Algunos días se inclinan hacia senderos naturales y caminos de parques, en particular el día de Bukit Timah con su reserva y senderos de montaña, y el día de Sentosa con su cruce por el parque de la cresta, por lo que conviene llevar calzado cómodo. Otros días, como el de Jurong, combinan más tiempo en parques con paradas más cortas y sencillas.
-  - q: ¿Cuál es el mejor momento del día para visitar los parques de este viaje?
-    a: Cada parada en un parque indica sus propias franjas más tranquilas, generalmente temprano por la mañana o entre semana por la tarde, así que revisar los detalles de los momentos de menor afluencia en lugares como Bukit Timah Nature Reserve o Telok Blangah Hill Park puede ayudar a evitar los tramos más concurridos.
-  - q: ¿Debería planificar considerando la lluvia durante este viaje?
-    a: Los días 1, 3 y 4 cuentan con una alternativa indicada para días de lluvia; los demás días no la tienen, por lo que los planes de esos días se mantendrían según lo programado.
+  - q: ¿Cómo me conviene moverme por Singapur?
+    a: Utilice el transporte público para desplazarse entre barrios, por ejemplo para volver de Kampong Glam a Supertree Grove o ir de Rifle Range Nature Park al templo Murugan Hill. Desde el centro de visitantes de Bukit Timah puede acceder a pie a los senderos de la reserva.
+  - q: ¿Qué días tendré que caminar más?
+    a: Lleve calzado cómodo el segundo y el tercer día. Una tarde recorrerá los senderos de la selva de Bukit Timah y la siguiente caminará por la cresta sur hasta HortPark. En Jurong puede pasear junto al lago por la mañana y pasar buena parte de la tarde bajo techo.
+  - q: ¿Cuándo hay menos gente en los parques?
+    a: Llegue temprano a Jurong Lake Gardens para pasear con tranquilidad. En la reserva natural de Bukit Timah, elija una tarde entre semana para recorrer los senderos sin las aglomeraciones del fin de semana.
+  - q: ¿Qué puedo visitar bajo techo si llueve?
+    a: Consulte el plan del día. Si hay una alternativa bajo techo, allí encontrará la sugerencia para cambiar de visita.
   - q: ¿Cuánto tiempo debería reservar cada día?
-    a: Los tiempos de permanencia varían según la parada, desde visitas más cortas como Katong Park hasta otras más largas como Jurong Lake Gardens, por lo que cada día está organizado como una jornada más completa o más ligera según la cantidad de paradas largas que incluya.
+    a: Los tres primeros días, reserve tiempo por la noche para hacer alguna visita o salir a cenar. Las dos últimas noches las tendrá libres. En Jurong, dedique dos horas y media a Jurong Lake Gardens y otras tantas al Singapore Discovery Centre. El último día, reserve cuatro horas para East Coast Park.
 days:
-  - label: De las luces de Marina Bay a los callejones de Kampong Glam
-    intro: El día comienza en Gardens by the Bay, con su imponente Supertree Grove y sus invernaderos, antes de hacer una pausa para almorzar en un bar-restaurante dentro de Marina Bay Sands. Por la tarde se vuelve al aire libre, de regreso a Supertree Grove, para disfrutar del espectáculo de luces gratuito de la noche, y el día concluye en la peatonal y emblemática Bussorah Street, en Kampong Glam.
+  - label: Calles de Kampong Glam y luces de Marina Bay
+    intro: Recorra por la mañana los invernaderos y jardines junto al agua de Gardens by the Bay. Por la tarde, coma en Kampong Glam Cafe, en Bussorah Street, y regrese a Supertree Grove para ver el espectáculo nocturno de luces. Desde allí, siga a pie hasta Le Noir, en Marina Bay Sands, para tomar una copa y picar algo.
   - label: Los senderos de selva tropical de Bukit Timah
-    intro: Este día transcurre por completo en Bukit Timah, comenzando en el centro de visitantes de la reserva natural antes de adentrarse en los senderos y caminos hacia la cumbre de la propia reserva. De ahí se continúa hacia los más tranquilos paseos elevados de Rifle Range Nature Park, con una parada nocturna discreta en el templo de la colina, Murugan Hill Temple.
+    intro: Dedique media hora por la mañana al centro de visitantes de Bukit Timah. Por la tarde, elija un sendero por la selva de la reserva y dé después un paseo corto por las pasarelas de Rifle Range Nature Park. Al caer la tarde, visite el templo Murugan Hill, al pie de la colina.
   - label: Del fuerte de Sentosa a la cresta sur
-    intro: La mañana transcurre en Fort Siloso, en Siloso Road, en Sentosa, explorando el fuerte costero restaurado. Por la tarde se cruza hacia Telok Blangah Hill Park, en la cresta sur, para disfrutar de vistas al horizonte, y la jornada termina en HortPark, en Tiong Bahru, entre sus jardines temáticos de demostración.
-  - label: El centro de descubrimiento y los jardines junto al lago de Jurong
-    intro: El día comienza en el Singapore Discovery Centre, en Jurong, para luego trasladarse al extenso Jurong Lake Gardens, con su paseo elevado por los humedales y sus vistas junto al lago. Termina en el más tranquilo y tradicionalmente diseñado Japanese Garden, cerca de allí.
-  - label: De las arenas de la costa este a los rincones tranquilos de Katong
-    intro: La mañana comienza en la extensa playa de East Coast Park, para luego dirigirse al mercado húmedo y los puestos de comida callejera de Pasar Geylang Serai, una muestra de la vida local. La tarde se cierra con calma en el pequeño y frondoso Katong Park, en Fort Road.
+    intro: Explore por la mañana las baterías y los túneles de Fort Siloso, en Sentosa. Por la tarde, contemple la ciudad desde Telok Blangah Hill Park y camine hasta los jardines temáticos de HortPark. Vaya a Bukit Timah Plaza para cenar y recorrer sus tiendas.
+  - label: El lago de Jurong y el Singapore Discovery Centre
+    intro: Recorra por la mañana la pasarela del humedal y los senderos junto al lago de Jurong Lake Gardens. Por la tarde, dé un breve paseo por Sunken Garden antes de explorar las exposiciones interactivas del Singapore Discovery Centre.
+  - label: Del templo de Katong a la costa este
+    intro: Empiece en el templo Sri Senpaga Vinayagar, en Katong, y camine hasta Pasar Geylang Serai para recorrer el mercado matutino y los puestos de comida. Reserve la tarde para pedalear junto a la playa o disfrutar de una comida de marisco en East Coast Park.
 whys:
-  marina-bay-gardens-by-the-bay: Este parque frente al mar da inicio a la mañana con su Supertree Grove y sus invernaderos climatizados, ofreciendo una combinación de paisajes exteriores gratuitos y atractivos bajo techo antes de que lleguen las multitudes.
-  marina-bay-le-noir: Este bar-restaurante lleno de arte dentro de Marina Bay Sands ofrece una pausa relajada a mediodía con platos pequeños, ideal para descansar entre el turismo matutino y el de la tarde.
-  bugis-supertree-grove: Volver aquí por la noche coincide con el espectáculo gratuito de luces y sonido Garden Rhapsody, la razón por excelencia para visitar la arboleda después del anochecer.
-  kampong-glam-kampong-glam-cafe: Este café en la calle peatonal ofrece un plato rápido e informal de pollo frito, fideos o arroz mientras se observa el ambiente en una de las calles patrimoniales más bonitas de Singapur, una manera sencilla de cerrar el día.
-  bukit-timah-bukit-timah-nature-reserve-visitor-centre: Como puerta de entrada a la mayor extensión de selva tropical primaria de Singapur, este centro de visitantes es el punto de partida natural antes de adentrarse en los senderos de la reserva.
-  bukit-timah-bukit-timah-nature-reserve: La colina más alta de Singapur y un tramo de selva tropical primaria convierten esto en el punto central del día, con opciones que van desde el sendero a la cumbre hasta el circuito más suave de la antigua cantera.
-  bukit-timah-rifle-range-nature-park: Ubicado junto al borde occidental de la reserva, los paseos elevados de este parque son realmente tranquilos para los estándares locales, un seguimiento apacible tras la concurrida reserva.
-  bukit-timah-murugan-hill-temple: Situado al pie de la colina, cerca de la reserva natural, este templo ofrece un cierre discreto y contemplativo a una jornada pasada al aire libre.
-  sentosa-fort-siloso: Este fuerte costero restaurado de la Segunda Guerra Mundial, en el extremo occidental de Siloso Road, marca el centro de la mañana con sus baterías de cañones y túneles, que merecen un par de horas de exploración.
-  kampong-glam-telok-blangah-hill-park: En la cresta sur, cerca de Mount Faber, este parque ofrece vistas de la ciudad y el puerto, además de un cruce a pie hacia Mount Faber Park, un contraste más tranquilo frente a Sentosa.
-  tiong-bahru-hortpark: Este parque de jardinería gratuito en Tiong Bahru cierra el día con jardines temáticos de demostración y un ritmo relajado para desconectar.
-  bukit-timah-bukit-timah-plaza: Una joya poco conocida con una valoración de 4 por parte de los visitantes, incluida como parada en esta ruta.
-  jurong-singapore-discovery-centre: Esta atracción de Jurong abre el día con exhibiciones interactivas sobre la defensa, la historia y el futuro de Singapur, y merece un par de horas antes de continuar.
-  jurong-jurong-lake-gardens: Como el parque más grande de Singapur fuera del centro de la ciudad, este espacio verde junto al lago centra la tarde con su paseo elevado por los humedales, sus zonas de juego y sus vistas al aire libre.
-  jurong-sunken-garden: Una atracción con una valoración de 4.8 por parte de los visitantes, incluida como parada en esta ruta.
-  katong-east-coast-park: Este largo tramo de playa ganada al mar abre el día con espacio para caminar, andar en bicicleta o simplemente disfrutar de la costa.
-  katong-sri-senpaga-vinayagar-temple: Una atracción con una valoración de 4.8 por parte de los visitantes, incluida como parada en esta ruta.
-  dempsey-hill-pasar-geylang-serai: Este mercado húmedo y centro de comida callejera en Geylang Serai ofrece por la tarde una muestra de la vida cotidiana y la gastronomía local, lejos de los sitios más turísticos.
+  marina-bay-gardens-by-the-bay: Pasee bajo los superárboles antes de que llegue la gente y entre después en los invernaderos para refrescarse. Con cuatro horas por la mañana podrá recorrer tanto Flower Dome como Cloud Forest.
+  kampong-glam-kampong-glam-cafe: Antes de la hora punta de la cena, busque una mesa al aire libre en Bussorah Street. Pida pollo frito, fideos o arroz y contemple el ir y venir de la gente por la calle peatonal.
+  bugis-supertree-grove: Vuelva por la noche y busque sitio en el césped antes de que se llene de gente. Durante Garden Rhapsody, los superárboles se iluminan al ritmo de la música.
+  marina-bay-le-noir: Después del espectáculo de luces, camine hasta este bar de Marina Bay Sands decorado con obras de arte. Reserve mesa para disfrutar durante una hora de cócteles y platos pequeños.
+  bukit-timah-bukit-timah-nature-reserve-visitor-centre: Dedique media hora al centro de visitantes antes de adentrarse en la selva. Aquí puede decidir entre el sendero de la cumbre y el circuito más suave de la cantera.
+  bukit-timah-bukit-timah-nature-reserve: Siga el sendero que atraviesa la selva hasta la cumbre o tome el camino más suave que rodea la cantera. Si viene una tarde entre semana, evitará las aglomeraciones del fin de semana.
+  bukit-timah-rifle-range-nature-park: Después de los senderos de la reserva, dé un paseo más corto por las tranquilas pasarelas del extremo occidental de la selva. Con algo más de media hora tendrá margen para el traslado al templo.
+  bukit-timah-murugan-hill-temple: Tome el transporte público desde Rifle Range Nature Park hasta el templo al pie de la colina. Reserve media hora para visitarlo al caer la tarde y cuente con más gente los fines de semana, sobre todo en fechas festivas.
+  sentosa-fort-siloso: Dedique dos horas a recorrer las baterías y los túneles de este fuerte costero restaurado de la Segunda Guerra Mundial. Si viene en fin de semana, llegue temprano por la mañana, cuando aún hay poca gente.
+  kampong-glam-telok-blangah-hill-park: Camine por la cresta sur para contemplar la ciudad y el puerto. Desde el parque hay unos 21 minutos a pie hasta los jardines de HortPark.
+  tiong-bahru-hortpark: Después de caminar por la cresta, recorra sin prisa los jardines temáticos de demostración. Tendrá casi una hora para explorarlos antes de salir hacia Bukit Timah al atardecer.
+  bukit-timah-bukit-timah-plaza: Entre a cenar algo sencillo y eche un vistazo a las tiendas especializadas. Cerca del supermercado y de las academias verá a los vecinos hacer la compra o recoger a sus hijos al salir de clase.
+  jurong-jurong-lake-gardens: Salga temprano para disfrutar de la pasarela del humedal con menos gente. Reserve dos horas y media para recorrer también los senderos que bordean el lago.
+  jurong-sunken-garden: Antes de bajar al jardín, contemple las plantas desde el borde. Tras el paseo junto al lago, basta media hora para recorrerlo y a la hora de comer suele estar tranquilo.
+  jurong-singapore-discovery-centre: Después de los jardines, dedique dos horas y media a las exposiciones interactivas sobre la defensa, la historia y el futuro de Singapur. Entre semana suele haber menos gente a última hora de la tarde.
+  katong-sri-senpaga-vinayagar-temple: Busque a Ganesha y a su ratón entre las figuras de la torre de entrada de cinco pisos. Una mañana entre semana podrá contemplar las tallas y recorrer el patio con más calma.
+  dempsey-hill-pasar-geylang-serai: Vaya a pie desde el templo mientras los puestos de pescado siguen en plena actividad matutina. Eche un vistazo a la pesca del día y pruebe algo en los puestos de comida antes de ir a la playa.
+  katong-east-coast-park: Después del mercado tendrá cuatro horas para recorrer la costa en bicicleta o en patines y probar el cangrejo con chile. Las tardes entre semana son más tranquilas que las del fin de semana.
 rainWhys: {}
 ---

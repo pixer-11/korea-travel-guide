@@ -1,7 +1,26 @@
-// Itinerary solver — PURE functions only. No IO, no AI. Every number shown to a
+// Itinerary solver — PURE functions only. No AI, and no IO but one: what
+// data/itinerary-places.json says about a place. Every number shown to a
 // reader (walk minutes, dwell, closed days) is computed here from verified post
 // data, never model-generated. Shared by scripts/build-itineraries.mjs (assembly),
 // scripts/validate-itineraries.mjs (gate) and the Astro pages (render + filter).
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { openHourSetsByDay } from './hours.mjs';
+import { visitLength } from './visit-length.mjs';
+
+// What a program cannot tell from hours and prose, one line per place, read from its own
+// guide: the parts of the day that suit it best, those that let the visitor down, and,
+// where the guide names several lengths of time, the words that give the visit's (`stay`,
+// quoted from the guide: once the guide drops them they no longer count). `side` is the bank
+// or hilltop it stands on (see walkLeg), `out` why no plan may lead there at all.
+//
+// Read on first use, and never replaced by an empty list when it cannot be read. Without
+// it every day comes out in another order, and the nightly run would pay to rewrite all
+// of them. (The site's pages import this module too, but nothing that needs the file.)
+let placeNotes;
+const noteOf = (post) => (placeNotes ??= JSON.parse(
+  readFileSync(fileURLToPath(new URL('../../data/itinerary-places.json', import.meta.url)), 'utf8'),
+))[post.id];
 
 const DWELL_DEFAULT = { attraction: 120, restaurant: 60, 'hidden-gem': 90, trendy: 90, essentials: 60 };
 const WALK_KMH = 4.5;            // conservative city walking speed
@@ -18,6 +37,7 @@ const MIN_STOPS = 3;             // plan bound: a day is never thinner than thre
 // The number lives here, with the code that has to satisfy it; the validator
 // imports it so the two can no longer disagree.
 export const DAY_MIN_MINUTES = 240;
+const MEND_TO = DAY_MIN_MINUTES + 30;
 const LUNCH_DETOUR_KM = 2.5;     // a lunch stop may not bend the day's route by more than this
 
 export function qualifyingPosts(posts) {
@@ -27,7 +47,7 @@ export function qualifyingPosts(posts) {
     const pl = d.place || {};
     if (typeof pl.lat !== 'number' || typeof pl.lng !== 'number') return false;
     if (String(pl.businessStatus || '').startsWith('CLOSED')) return false;
-    return true;
+    return !neverOpen(p) && !noteOf(p)?.out;
   });
 
   // One venue, one stop. The generator already refuses to publish a place it
@@ -83,185 +103,13 @@ export function closedDaysOf(openingHours) {
   return out;
 }
 
-// Extract dwell time from OUR guides' prose.
-//
-// PRECEDENCE IS THE WHOLE GAME. A guide mentions minutes many times before it ever
-// recommends how long to stay — "a five-minute walk from Exit 5", "10-15 minutes from
-// Bukchon", "15-20 minutes on foot". A flat first-match-wins scan therefore read
-// Gyeongbokgung Palace as a 30-minute stop when its own text says "Plan on 2-3 hours".
-// So durations are read in tiers, strongest first:
-//   1. an explicit recommendation: plan on / allow / budget / spend / set aside / takes
-//      + a number (12, 1.5, "one to two") + hours or minutes
-//   2. idiomatic lengths: "hour-long", "a couple of hours", "several hours", "half-day",
-//      "a 2-hour walk"
-//   3. a bare "N" or "N-M minutes" — but not when the sentence is describing how to get
-//      there (from / away / exit / station / subway / taxi)
-//   4. "a quick stop" → 30, only when nothing above matched
-//   5. the category default
-//
-// Guard words (full, entire, whole, "if you walk the", "rather than") still suppress a
-// duration, but only within their own CLAUSE — Cheonggyecheon's real "…which takes 30–45
-// minutes at an easy pace" sits in the same sentence as "Most visitors don't walk the
-// whole 11 km", and sentence-level guarding threw the good number away with the bad one.
-// "an"/"a" count as one: "Budget an hour" is the most common way a guide states
-// its stay, and without this it was skipped, so the parser fell through to a
-// bare minute figure further down — Busan Tower came out at 30 from "walk about
-// 10 minutes uphill" once the comma split it from its station context
-// (2026-09-09, DWELL-STALE on busan-3-days). 94 posts say "an hour"; 12
-// itinerary stops moved, every one to the hour the post itself recommends.
-const NUM = '(?:\\d+(?:\\.\\d+)?|an?|one|two|three|four|five|six|seven|eight|nine|ten|twelve|fifteen|twenty|thirty|forty-five|forty|sixty|ninety)';
-const SEP = '(?:\\s*(?:-|–|—|to|or)\\s*)';
-// "a minimum of" is a hedge, not "a" + "min": with a/an counted as one, "Allow a
-// minimum of two hours" read as one minute-ish and came out 30 (2026-09-09 review).
-const HEDGE = '(?:(?:about|around|roughly|at least|up to|a minimum of|a maximum of|no more than)\\s+)?';
-// "plan on / allow / budget / spend" is somebody telling you how long to stay.
-// "takes" usually is not — "this walk alone takes 15-20 minutes each way", "a taxi from
-// Roppongi takes about 10-15 minutes" — so it is tried only after the strong verbs, and
-// only in a clause that is not describing the journey.
-const STRONG_VERB = '(?:plan(?:\\s+on)?|allow|budget|spend|set\\s+aside|give\\s+it|reserve|expect\\s+to\\s+spend)';
-const WEAK_VERB = '(?:takes?)';
-const WORD_NUM = { a: 1, an: 1, fifteen: 15, twenty: 20, thirty: 30, 'forty-five': 45, forty: 40, sixty: 60, ninety: 90, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12 };
-const numOf = (s) => (s == null ? null : (Number.isFinite(Number(s)) ? Number(s) : WORD_NUM[String(s).toLowerCase()] ?? null));
-
-const TAIL = '\\s+' + HEDGE + '(' + NUM + ')' + SEP + '?(' + NUM + ')?\\s*';
-const STRONG_VERB_RE = new RegExp(STRONG_VERB, 'i');
-// "an hour and a half" → [1]='half'; "an hour or two (hours)" / "an hour to
-// ninety minutes" → [2]=number, [3]=unit if written. The unit between the
-// numbers is what the N–M shape in TAIL cannot express.
-// Bound to the recommending verb: "Budget 45 minutes for the gallery after an hour
-// or two on the train" is a 45-minute stop, and the free-floating version of this
-// pattern made it 90 because a strong verb sat somewhere in the clause.
-const AN_HOUR_PLUS = new RegExp(
-  STRONG_VERB + '\\s+' + HEDGE + 'an\\s+hour\\s+(?:and\\s+a\\s+(half|quarter)|(?:or|to)\\s+' + HEDGE + '(' + NUM + ')\\s*(hours?|minutes?|min)?)\\b', 'i',
-);
-// A whole minute token — bare 'min' also matched the front of "minimum".
-const MIN_UNIT = 'min(?:ute)?s?\\b';
-// "N minutes to an hour (and a half)" / "N minutes to M hours": a range whose upper
-// bound is written in hours. TAIL cannot express the unit change, so seven guides that
-// say "plan on 45 minutes to an hour and a half" came out at 45 (lower bound only)
-// once the hour-range shape was bound to its verb. [1]=minutes, [2]='half'|'quarter',
-// [3]=hours as a number.
-const MIXED_RANGE = new RegExp(
-  STRONG_VERB + '\\s+' + HEDGE + '(' + NUM + ')\\s*' + MIN_UNIT + '\\s+(?:to|or|-|–|—)\\s+' + HEDGE
-  + '(?:an?\\s+hour(?:\\s+and\\s+a\\s+(half|quarter))?|(' + NUM + ')\\s*hours?)\\b', 'i',
-);
-const TIER1_HOURS = new RegExp(STRONG_VERB + TAIL + 'hours?', 'i');
-const TIER1_MINS = new RegExp(STRONG_VERB + TAIL + MIN_UNIT, 'i');
-const TIER1B_HOURS = new RegExp(WEAK_VERB + TAIL + 'hours?', 'i');
-const TIER1B_MINS = new RegExp(WEAK_VERB + TAIL + MIN_UNIT, 'i');
-const TIER3_MINS = new RegExp('(?:^|\\s)' + HEDGE + '(\\d+)' + SEP + '?(\\d+)?\\s*-?\\s*min(?:ute)?s?\\b', 'i');
-const NHOUR = new RegExp('\\b(?:a\\s+)?(' + NUM + ')\\s*-\\s*hours?\\b', 'i');
-// "a five-minute walk from Exit 5" is how you ARRIVE, not how long you stay.
-const ACCESS = /\bfrom\b|\baway\b|\bexit\b|\bstation\b|\bsubway\b|\bmetro\b|\btaxi\b|\bbus\b|\bto reach\b|\bdrop you\b|\bline \d|\bon foot\b|\bride\b|\beach way\b|\beach\b|\bnearest\b|\bclosest\b/i;
-// A duration after any of these is not this venue's dwell time: "full/entire/whole"
-// and "if you walk the" describe the maximal version of the outing, "rather than"
-// describes the alternative you were told to skip, and the combine/pair family
-// describes a day built from this venue PLUS another one — "close enough to combine
-// into a half-day" was reading a halal lunch counter as a four-hour stop.
-const GUARD_WORDS = [
-  'full', 'entire', 'whole', 'if you walk the', 'rather than',
-  'combine', 'combined', 'combining', 'pair it', 'paired with', 'pairs ', 'pair with',
-  'together with', 'alongside', 'add on', 'along with',
-];
-
-const avg = (a, b) => (b == null ? a : (a + b) / 2);
-
-// Clause, not sentence: split on sentence enders AND semicolons/commas, so one guarded
-// clause cannot suppress a good duration sitting beside it. The (?<!\d) lookbehind keeps
-// "1.5" and the trailing lookahead keeps "₩15,000" intact.
-function clausesOf(body) {
-  return body
-    .split(/(?<!\d)[.!?;,]+(?=\s|$)|\n+/)
-    .map((s) => s.trim())
-    .filter(Boolean)
-    .map((clause) => {
-      let cut = clause.length;
-      const lower = clause.toLowerCase();
-      for (const g of GUARD_WORDS) {
-        const at = lower.indexOf(g);
-        if (at !== -1 && at < cut) cut = at;
-      }
-      return clause.slice(0, cut);
-    })
-    .filter(Boolean);
-}
-
-// Where a visit length may legitimately be stated: the body first (so its recommendation
-// outranks the frontmatter), then description, quickAnswer and FAQ ANSWERS.
-// seoul-myeongdong-shopping-street has no duration in its prose at all — its
-// "Budget 2-3 hours" lives in frontmatter — so a body-only read called it a 30-minute
-// stop. FAQ questions are excluded: they are prompts, not recommendations, and
-// seoul-plant-cafe's "What's nearby if I want to make a half-day of it?" was being read
-// as a four-hour dwell. Title and tags are excluded too — a venue name is not a duration.
-function durationProse(post) {
-  const d = post.data || {};
-  const parts = [String(post.body || ''), String(d.description || ''), String(d.quickAnswer || '')];
-  if (Array.isArray(d.faq)) for (const f of d.faq) parts.push(String(f?.a || ''));
-  return parts.join('\n').toLowerCase();
-}
-
+// How long a stop takes: what our own guide says (lib/visit-length.mjs), or the default of
+// its category when the guide does not say. Never under half an hour, never over five.
 export function dwellMinutes(post) {
-  const clauses = clausesOf(durationProse(post));
-
-  // Tier 1 — an explicit "how long to stay" recommendation. First one in the post wins.
-  for (const c of clauses) {
-    // "an hour or two", "an hour to ninety minutes", "an hour and a half": the
-    // unit sits BETWEEN the two numbers, which the N–M shape below cannot see.
-    // 89 posts phrase it this way. Before 2026-09-09 the parser took the second
-    // number alone ("or two" → 120); with "an" counted as one it took the first
-    // alone (60). Both are wrong; the guide means the middle.
-    if (STRONG_VERB_RE.test(c)) {
-      const p = AN_HOUR_PLUS.exec(c);
-      if (p) {
-        if (p[1]) return clamp(p[1] === 'half' ? 90 : 75);            // "and a half" / "and a quarter"
-        const n = numOf(p[2]);
-        if (n != null) return clamp(avg(60, /min/i.test(p[3] || 'hour') ? n : n * 60));
-      }
-    }
-    const x = MIXED_RANGE.exec(c);
-    if (x && numOf(x[1]) != null) {
-      const upper = x[3] != null ? numOf(x[3]) * 60 : x[2] === 'half' ? 90 : x[2] === 'quarter' ? 75 : 60;
-      if (upper != null) return clamp(avg(numOf(x[1]), upper));
-    }
-    const h = TIER1_HOURS.exec(c);
-    if (h && numOf(h[1]) != null) return clamp(avg(numOf(h[1]), numOf(h[2])) * 60);
-    const m = TIER1_MINS.exec(c);
-    if (m && numOf(m[1]) != null) return clamp(avg(numOf(m[1]), numOf(m[2])));
-  }
-
-  // Tier 1b — "takes N minutes", but only where the clause is not about getting there.
-  for (const c of clauses) {
-    if (ACCESS.test(c)) continue;
-    const h = TIER1B_HOURS.exec(c);
-    if (h && numOf(h[1]) != null) return clamp(avg(numOf(h[1]), numOf(h[2])) * 60);
-    const m = TIER1B_MINS.exec(c);
-    if (m && numOf(m[1]) != null) return clamp(avg(numOf(m[1]), numOf(m[2])));
-  }
-
-  // Tier 2 — idiomatic lengths.
-  for (const c of clauses) {
-    if (/\bhalf(?:\s+a)?[\s-]?day\b/i.test(c)) return clamp(240);
-    if (/\bseveral\s+hours\b/i.test(c)) return clamp(180);
-    if (/\ba\s+few\s+hours\b/i.test(c)) return clamp(150);
-    if (/\ba\s+couple\s+of\s+hours\b/i.test(c)) return clamp(120);
-    if (/\b(?:an?\s+)?hour-long\b/i.test(c)) return clamp(60);
-    const nh = NHOUR.exec(c);
-    if (nh && numOf(nh[1]) != null) return clamp(numOf(nh[1]) * 60);
-  }
-
-  // Tier 3 — a bare minute figure, unless the clause is describing the journey there.
-  for (const c of clauses) {
-    if (ACCESS.test(c)) continue;
-    const m = TIER3_MINS.exec(c);
-    if (m) return clamp(avg(Number(m[1]), m[2] == null ? null : Number(m[2])));
-  }
-
-  // Tier 4 — "a quick stop", only with no real duration anywhere.
-  for (const c of clauses) {
-    if (/\ba\s+quick\s+(?:stop|visit|look)\b/i.test(c)) return clamp(30);
-  }
-
-  return clamp(DWELL_DEFAULT[post.data?.category] ?? 90);
+  const said = visitLength(post, noteOf(post)?.stay);
+  if (said != null) return clamp(said);
+  const text = `${post.body || ''} ${post.data?.quickAnswer || ''}`;
+  return /\ba\s+quick\s+(?:stop|visit|look)\s+(?:for|at|on)\b/i.test(text) ? 30 : clamp(DWELL_DEFAULT[post.data?.category] ?? 90);
 }
 
 function clamp(mins) {
@@ -276,17 +124,26 @@ export function haversineKm(aLat, aLng, bLat, bLng) {
   return 2 * R * Math.asin(Math.sqrt(s));
 }
 
+const BY_WATER = /\b(?:by (?:ferry|boat)|cross[- ](?:the |river )?(?:river|ferry|harbour|harbor)|take (?:a|the) (?:[\w-]+ ){0,3}(?:ferry|boat)|ferry (?:from|across|to))\b/i;
+
 export function walkLeg(a, b) {
   const A = a.data.place, B = b.data.place;
   const km = haversineKm(A.lat, A.lng, B.lat, B.lng) * 1.3; // 1.3 = street-grid detour factor
 
-  // R4: Check if destination is reached by water/ferry (even if <2km walking would suggest walk)
-  // If the destination post mentions ferry/pier/river crossing, it's not a walking route
-  const destText = (String(b.data?.title || '') + ' ' + String(b.body || '')).toLowerCase();
-  const isWaterCrossing = /\bferry\b/.test(destText) || /\bpier\b/.test(destText) ||
-                          /\bcross the river\b/.test(destText) || /\bboat\b/.test(destText);
+  // R4: near is not always walkable. Wat Arun is 400 metres from Wat Pho, across a river
+  // with no bridge; the Peak stands 400 metres above Central. Such places name the side they
+  // are on in data/itinerary-places.json, and a leg from one side to another is not a walk.
+  // This used to go by the words ferry, pier and boat anywhere in the guide of the second
+  // stop, and told readers to take the subway between two temples 100 metres apart in
+  // Coloane, or on Miyajima, which has none (45 of 303 legs, 2026-12-25). Those words count
+  // only for a place nobody has judged yet, and only where they say how you get there. The
+  // answer is the same in both directions: two places you reach by boat are taken to be on
+  // one island.
+  const [na, nb] = [noteOf(a), noteOf(b)];
+  const across = (p, note) => (note ? Boolean(note.side) : BY_WATER.test(`${p.data?.title || ''} ${p.body || ''}`));
+  const apart = na && nb ? na.side !== nb.side : across(a, na) !== across(b, nb);
 
-  const transit = km > TRANSIT_KM || isWaterCrossing;
+  const transit = km > TRANSIT_KM || apart;
   return {
     km: Math.round(km * 10) / 10,
     // Only return minutes for walkable legs. Transit legs use TRANSIT_FLAT_MIN (~30 min) in budget;
@@ -492,7 +349,11 @@ function layoutDay(dayPosts, maxStops) {
   for (const p of afternoonPool.slice(0, Math.max(0, room))) stops.push({ post: p, slot: 'afternoon' });
   if (eveningPost) stops.push({ post: eveningPost, slot: 'evening' });
 
-  // Enforce the 10h budget by dropping stops, never by shrinking a dwell time.
+  return withinBudget(stops);
+}
+
+// Enforce the 10h budget by dropping stops, never by shrinking a dwell time.
+function withinBudget(stops) {
   while (stops.length > 1 && dayTotalMinutes(stops) > DAY_BUDGET_MIN) {
     let idx = -1;
     for (let i = stops.length - 1; i >= 1; i--) { if (stops[i].slot === 'afternoon') { idx = i; break; } }
@@ -502,6 +363,182 @@ function layoutDay(dayPosts, maxStops) {
     stops.splice(idx, 1);
   }
   return stops;
+}
+
+// ── the same stops, in an order that suits them ─────────────
+// Every stop carries a part of the day, and a reader takes it as advice. It used to
+// be nothing but the order of the walk: the last stop was "evening" whatever its
+// hours, so 32 of 412 stops sent people to a locked gate (the Forbidden City, MONA,
+// the Statue of Liberty), Golden Gai was a morning stop, and a restaurant that only
+// serves dinner was lunch (2026-12-24).
+//
+// None of this chooses the places: layoutDay and the repairs above do. It takes the
+// finished day and settles which stop comes when and what each part is called.
+//
+// The hours of the clock each part of the day covers, and how many of them a venue
+// has to be open for. A bakery that shuts at two is not an afternoon stop.
+const SLOT_HOURS = { morning: [8, 12, 1], lunch: [11, 14, 1], afternoon: [13, 17, 2], evening: [18, 21, 1] };
+
+// The open hours of each day the venue opens at all: none when every day of the week says
+// Closed (a garden shut for the winter), null when we do not know the hours.
+function openDays(post) {
+  const lines = post.data?.place?.openingHours;
+  const week = openHourSetsByDay(lines);
+  const open = week ? [...week.values()].filter((h) => h.size) : [];
+  if (open.length) return open;
+  return week && lines.every((l) => /:\s*closed\s*$/i.test(String(l))) ? [] : null;
+}
+/** Every day of the week says Closed: a garden shut for the winter, a hall under repair. */
+export const neverOpen = (post) => openDays(post)?.length === 0;
+const most = (days, test) => days.filter(test).length * 2 > days.length;
+
+/** Is it open in this part of the day, on most of the days it opens? null: hours unknown. */
+export function openInSlot(post, slot) {
+  const days = openDays(post);
+  if (!days) return null;
+  const [from, to, need] = SLOT_HOURS[slot];
+  return most(days, (h) => {
+    let n = 0;
+    for (let x = from; x < to; x++) if (h.has(x)) n++;
+    return n >= need;
+  });
+}
+
+// Which parts of the day suit a place, and which let the visitor down. Hours cannot say
+// it alone: a bar alley is a public street at nine in the morning, and a garden with no
+// gate is dark at six in winter. data/itinerary-places.json has an answer for every place
+// that was a candidate on 2026-12-24. A place nobody has judged yet goes by its hours, its
+// category and its name: nobody is sent to a park, a sea cave or a coastal trail as the
+// evening stop.
+const BY_DAYLIGHT = /\b(?:parks?|gardens?|trail|cave|forest|reserve|mountain|hills?|lake|beach|falls|waterfalls?|zoo|manor|cemetery)\b/i;
+
+function partsOf(post) {
+  const note = noteOf(post);
+  if (note) return { best: note.best ?? [], bad: note.bad ?? [] };
+  const open = (slot) => openInSlot(post, slot);
+  const dinnerOnly = open('evening') && !open('lunch') && (post.data?.category === 'restaurant' || !(open('afternoon') || open('morning')));
+  const lock = dinnerOnly ? 'evening' : open('morning') && !open('afternoon') && !open('evening') ? 'morning' : preferredSlot(post);
+  if (lock) return { best: [lock], bad: ['morning', 'afternoon', 'evening'].filter((p) => p !== lock) };
+  const name = `${String(post.data?.title || '').split(':')[0]} ${post.data?.place?.name || ''}`;
+  return { best: [], bad: BY_DAYLIGHT.test(name) && !openDays(post)?.some((h) => h.size < 24) ? ['evening'] : [] };
+}
+
+const PART = { morning: 'morning', lunch: 'afternoon', afternoon: 'afternoon', evening: 'evening' };
+
+const factsOf = ({ post, slot }, at) => {
+  const { best, bad } = partsOf(post);
+  const suits = (s) => !bad.includes(PART[s]) && openInSlot(post, s) !== false;
+  return { post, at, best, suits, lunch: slot === 'lunch' && suits('lunch'), days: openDays(post), dwell: dwellMinutes(post) };
+};
+
+const EVENING_MAX = 200;
+const EARLY_MIN = 90;
+const EARLY_MAX = 120;
+
+// Lunch stays lunch. The last stop is the evening only where an evening there makes
+// sense, and dinner before a bar makes two of them. With `early`, the second stop still
+// belongs to the morning: half an hour over breakfast leaves room for a garden.
+function slotsFor(facts, early = false) {
+  const slots = facts.map((f, i) => (i === 0 || (early && i === 1) ? 'morning' : f.lunch ? 'lunch' : 'afternoon'));
+  for (let i = facts.length - 1; i > 0; i--) {
+    if (!facts[i].suits('evening') || (i < facts.length - 1 && facts[i].suits('afternoon'))) break;
+    // A stop straight after the morning belongs to the afternoon if it can: nobody waits
+    // from noon to dusk for it. After lunch only a place that is at its best in the evening
+    // is worth the wait. And two evening stops have to fit one evening: dinner and a bar,
+    // not a temple and then four hours on the beach.
+    if (facts[i].suits('afternoon') && (slots[i - 1] === 'morning' || idleAfterLunch(facts[i], slots[i - 1]))) break;
+    if (slots[i + 1] === 'evening' && facts[i].dwell + facts[i + 1].dwell > EVENING_MAX) break;
+    slots[i] = 'evening';
+  }
+  return slots;
+}
+
+// The day by the clock, for one question only: is the door shut when you get there?
+// It is a generous clock. The day starts at nine, or when the first stop opens; an hour
+// and a half is the most a visit has to fit; a door that opens within ninety minutes is a
+// coffee around the corner, not a fault.
+const idleAfterLunch = (f, before) => before === 'lunch' && f.suits('afternoon') && !f.best.includes('evening');
+
+const SLOT_FROM = { morning: 540, lunch: 690, afternoon: 780, evening: 1080 };
+
+function shutOnArrival(f, t) {
+  if (!f.days) return false;
+  const stay = Math.min(f.dwell, 90);
+  const hour = (m) => Math.floor(m / 60) % 24;
+  const inside = (h) => { for (let m = t; m < t + stay; m += 30) if (!h.has(hour(m))) return false; return h.has(hour(t + stay - 1)); };
+  return !most(f.days, inside) && !most(f.days, (h) => h.has(hour(t + 90)));
+}
+
+// Minutes from one stop to the next; the transit figure is the solver's flat one.
+const legMinutes = (a, b) => { const leg = walkLeg(a, b); return leg.transit ? TRANSIT_FLAT_MIN : (leg.minutes ?? 0); };
+
+// The positions of the stops this order of the day reaches at the wrong time: the door is
+// shut, the place has nothing to offer at that hour, or the evening follows straight on the
+// morning although another stop of the day would have filled the afternoon.
+function misplaced(facts, slots) {
+  const out = [];
+  const filler = facts.some((f, i) => i && f.suits('afternoon'));
+  let t = 0;
+  facts.forEach((f, i) => {
+    t = Math.max(t, SLOT_FROM[slots[i]]);
+    if (i === 0 && f.days) for (let h = 9; h < 12 && !most(f.days, (x) => x.has(h)); h++) t = (h + 1) * 60;
+    const idle = slots[i] === 'evening' && ((filler && slots[i - 1] === 'morning') || idleAfterLunch(f, slots[i - 1]));
+    const backwards = i > 0 && SLOT_FROM[slots[i]] < SLOT_FROM[slots[i - 1]];
+    if (!f.suits(slots[i]) || idle || backwards || (slots[i] === 'afternoon' && shutOnArrival(f, t))) out.push(i);
+    t += f.dwell + (i < facts.length - 1 ? legMinutes(f.post, facts[i + 1].post) : 0);
+  });
+  return out;
+}
+
+function* orders(list) {
+  if (list.length < 2) { yield list; return; }
+  for (let i = 0; i < list.length; i++) {
+    for (const rest of orders([...list.slice(0, i), ...list.slice(i + 1)])) yield [list[i], ...rest];
+  }
+}
+
+// The walked order stands whenever it reaches every stop at a good time; at most its last
+// stop turns out to be an afternoon and not an evening. Otherwise the stops are tried in
+// every other order, and the fewest misplaced ones win, then the shortest way round that
+// stays close to the first plan and puts places where they are at their best: Golden Gai
+// moves from the morning to the evening, the ferry to the Statue of Liberty to the start.
+const MOVED_KM = 0.5; // what overtaking one stop counts for, against a kilometre on the road
+const LIKED_KM = 1;   // and what a stop at its best time is worth
+const LATE_KM = 1;    // a second stop still called the morning when it starts after half past ten
+
+function fitToDay(stops, isNew) {
+  const facts = stops.map(factsOf);
+  const asPlanned = stops.map((s, i) => (s.slot === 'evening' && !facts[i].suits('evening') ? 'afternoon' : s.slot));
+  let best = facts, slots = asPlanned;
+  let wrong = isNew ? Infinity : misplaced(facts, asPlanned).length;
+  if (wrong) {
+    const lunch = facts.find((f) => f.lunch);
+    let cost = Infinity;
+    for (const order of orders(facts.filter((f) => f !== lunch))) {
+      const list = lunch && order.length ? [order[0], lunch, ...order.slice(1)] : order;
+      const total = dayTotalMinutes(list);
+      if (total > DAY_BUDGET_MIN || total < DAY_MIN_MINUTES) continue;
+      let km = 0;
+      list.forEach((f, i) => {
+        if (i) km += kmBetween(list[i - 1].post, f.post);
+        for (let k = 0; k < i; k++) if (list[k].at > f.at) km += MOVED_KM;
+      });
+      const second = list[0].dwell + (list[1] ? legMinutes(list[0].post, list[1].post) : 0);
+      const early = list.length > 2 && !list[1].lunch && second <= EARLY_MAX;
+      for (const names of early ? [slotsFor(list), slotsFor(list, true)] : [slotsFor(list)]) {
+        const now = misplaced(list, names).length;
+        const c = km + (names[1] === 'morning' && second > EARLY_MIN ? LATE_KM : 0)
+          - LIKED_KM * list.filter((f, i) => f.best.includes(PART[names[i]])).length;
+        if (now < wrong || (now === wrong && cost < Infinity && c < cost - 1e-9)) { best = list; slots = names; wrong = now; cost = c; }
+      }
+    }
+  }
+  return best.map((f, i) => ({ post: f.post, slot: slots[i] }));
+}
+
+/** The stops of a planned day that the plan reaches at the wrong time, by post id. */
+export function misplacedStops(stops) {
+  return misplaced(stops.map(factsOf), stops.map((s) => s.slot)).map((i) => stops[i].post.id);
 }
 
 // R3: is this post a place you can actually shelter in?
@@ -582,17 +619,240 @@ function repairDay(target, assign, layouts, seeds, maxStops) {
   return false;
 }
 
-export function buildItinerary(posts, { days }) {
+// A day that already holds its four stops cannot take a fifth, however short they are: an
+// hour-long square, two photo stops and a cafe came to 223 minutes in Buenos Aires while
+// the Casa Rosada next door went unused. The shortest stop makes room for a longer sight
+// nobody is using: the one that keeps the walk shortest.
+const walkKm = (stops) => stops.reduce((n, s, i) => n + (i ? kmBetween(stops[i - 1].post, s.post) : 0), 0);
+
+function swapInLonger(stops, unused) {
+  const given = stops.map((s, i) => ({ i, min: dwellMinutes(s.post), lunch: s.slot === 'lunch' }))
+    .filter((x) => !x.lunch).sort((a, b) => a.min - b.min || b.i - a.i);
+  for (const { i, min } of given) {
+    let best = null, km = Infinity;
+    for (const p of unused) {
+      if (dwellMinutes(p) <= min) continue;
+      const next = stops.map((x, j) => (j === i ? { ...x, post: p } : x));
+      const total = dayTotalMinutes(next);
+      if (total >= DAY_MIN_MINUTES && total <= DAY_BUDGET_MIN && walkKm(next) < km) { best = next; km = walkKm(next); }
+    }
+    if (best) return best;
+  }
+  return null;
+}
+
+// Sights no day is using. A meal is planned around, never added to fill an hour; a bar that
+// only comes alive at night cannot fill one either, nor can a market held on Sundays.
+function unusedSights(pool, layouts) {
+  const used = new Set(layouts.flatMap((l) => l.map((s) => s.post.id)));
+  return pool.filter((p) => !used.has(p.id) && p.data.category !== 'restaurant' && preferredSlot(p) === null
+    && (openDays(p)?.length ?? 7) >= 5).sort(byId);
+}
+
+// Two markets that are both over by noon cannot share a day, and a hall may change its hours
+// to none that suit it. Where no order of the stops helps, the one that cannot be reached in
+// time gives way to the unused sight that keeps the walk shortest.
+function inGoodTime(q, layouts, d, isNew) {
+  layouts[d] = fitToDay(layouts[d], isNew);
+  for (let wrong = misplacedStops(layouts[d]); wrong.length;) {
+    let best = null, left = wrong, km = Infinity;
+    for (const id of wrong) {
+      for (const p of unusedSights(q, layouts)) {
+        const list = layouts[d].map((s) => (s.post.id === id ? { post: p, slot: 'afternoon' } : s));
+        const total = dayTotalMinutes(list);
+        if (total < DAY_MIN_MINUTES || total > DAY_BUDGET_MIN) continue;
+        const next = fitToDay(list, true);
+        const still = misplacedStops(next);
+        if (next[0].slot !== 'morning' || still.length > left.length || (still.length === left.length && !best)) continue;
+        if (still.length < left.length || walkKm(next) < km) { best = next; left = still; km = walkKm(next); }
+      }
+    }
+    if (!best) return;
+    layouts[d] = best;
+    wrong = left;
+  }
+}
+
+// ── a plan that is already published ────────────────────────
+// Readers save these pages and come back to them, and a new plan means a new text in five
+// languages. So the places of a published plan stay for as long as they make a day. They
+// used to go through the sorter again every night, and a guide published across town, or
+// an hour more in one museum, came out as another day in another part of the city, as
+// often worse as better: when the visit lengths were put right (2026-12-25) 31 days of 117
+// changed places, and Istanbul lost Topkapi. Only a day that no longer works is touched:
+// a stop has closed or been taken down, or the day has run over ten hours or under four.
+//
+// A day that cannot be mended is laid out again from the places the others do not use; the
+// others stay. Returns the days, or null when even that fails; then the whole plan is made
+// afresh.
+const holdsUp = (stops) => {
+  const total = dayTotalMinutes(stops);
+  return stops.length >= MIN_STOPS && total >= DAY_MIN_MINUTES && total <= DAY_BUDGET_MIN;
+};
+
+// All the stops of a day taken down at once, or a day no single place can save. As close
+// together as the free places come.
+function freshDay(q, layouts, d, maxStops) {
+  const used = new Set(layouts.flatMap((l, i) => (i === d ? [] : l.map((s) => s.post.id))));
+  const free = q.filter((p) => !used.has(p.id)).sort(byId);
+  let best = null, km = Infinity;
+  for (const seed of free) {
+    const near = [...free].sort((a, b) => kmBetween(seed, a) - kmBetween(seed, b) || byId(a, b));
+    for (let n = MIN_STOPS; n <= near.length; n++) {
+      const stops = layoutDay(near.slice(0, n), maxStops);
+      if (!holdsUp(stops)) continue;
+      if (walkKm(stops) < km) { best = stops; km = walkKm(stops); }
+      break;
+    }
+  }
+  return best;
+}
+
+function keepPublished(q, published, maxStops) {
+  // Four short stops can come to three and a half hours. A fifth on the way is a better
+  // mend than taking a sight out, and five is what the page can show.
+  const roomFor = Math.min(maxStops + 1, PACE.packed);
+  const byPost = new Map(q.map((p) => [p.id, p]));
+  const layouts = published.map((day) => withinBudget((day.stops ?? [])
+    .map((s) => ({ post: byPost.get(s.slug), slot: s.slot })).filter((s) => s.post)));
+  for (let d = 0; d < layouts.length; d++) {
+    while (!holdsUp(layouts[d])) {
+      const stops = layouts[d];
+      const unused = unusedSights(q, layouts);
+      let next = null, detour = Infinity;
+      if (stops.length && stops.length < roomFor) {
+        // The sight that bends the walk least, wherever in the day it falls. Of two on the
+        // way, one that makes the day whole, with half an hour to spare, goes before one that
+        // leaves it on the edge: a day that only just holds breaks again at the next edit.
+        for (const p of unused) {
+          for (let i = 1; i <= stops.length; i++) {
+            const before = stops[i - 1].post, after = stops[i]?.post;
+            const list = [...stops.slice(0, i), { post: p, slot: 'afternoon' }, ...stops.slice(i)];
+            const total = dayTotalMinutes(list);
+            if (total > DAY_BUDGET_MIN) continue;
+            const km = kmBetween(before, p) + (after ? kmBetween(p, after) - kmBetween(before, after) : 0) + (total < MEND_TO ? 1 : 0);
+            if (km < detour) { detour = km; next = list; }
+          }
+        }
+      } else {
+        next = swapInLonger(stops, unused);
+      }
+      next ??= freshDay(q, layouts, d, maxStops) ?? freshDay(q, layouts, d, roomFor);
+      if (!next) return null;
+      layouts[d] = next;
+    }
+    // Whatever was taken out or put in, a day opens in the morning.
+    layouts[d][0] = { ...layouts[d][0], slot: 'morning' };
+  }
+  return layouts;
+}
+
+/**
+ * Plan `days` days from a city's posts. `keep` is the plan the site shows now (the
+ * `itinerary` list of its file): it is mended, not made again. Leave it out for a new one.
+ */
+export function buildItinerary(posts, { days, keep }) {
   const q = qualifyingPosts(posts);
   if (q.length < MIN_STOPS * days) {
     return { ok: false, reason: `only ${q.length} qualifying posts for ${days}-day (minimum ${MIN_STOPS * days} needed)`, days: [] };
   }
   const gates = gateFor(q.length);
-  if ((days === 3 && !gates.threeDay) || (days === 5 && !gates.fiveDay)) {
-    return { ok: false, reason: `only ${q.length} qualifying posts for ${days}-day`, days: [] };
-  }
   const maxStops = gates.packed ? PACE.packed : PACE.normal;
 
+  // The gates are for a page the site does not have yet. One it has stays up, mended, for as
+  // long as its days can be filled: ten of the published cities stand at exactly twelve
+  // places, and one guide taken down for its photo used to leave the page with a hole in it.
+  let layouts = Array.isArray(keep) && keep.length === days ? keepPublished(q, keep, maxStops) : null;
+  const published = layouts ? keep : [];
+  if (!layouts) {
+    if ((days === 3 && !gates.threeDay) || (days === 5 && !gates.fiveDay)) {
+      return { ok: false, reason: `only ${q.length} qualifying posts for ${days}-day`, days: [] };
+    }
+    const fresh = planAfresh(q, days, maxStops);
+    if (!fresh.ok) return fresh;
+    layouts = fresh.layouts;
+    famousFirst(q, layouts);
+  }
+
+  // The places are chosen; now put them in an order their doors allow.
+  for (let d = 0; d < days; d++) inGoodTime(q, layouts, d, !published.length);
+
+  // R3: rain swaps last, once every stop on every day is final — so a swap is never
+  // also a stop somewhere, and never repeats across days. Null is honest when the
+  // city has no unused indoor venue left. The one a published day already names stays.
+  const stopIds = new Set(layouts.flatMap((l) => l.map((s) => s.post.id)));
+  const takenSwaps = new Set();
+  const sortedQ = [...q].sort(byId);
+  const canSwap = (p) => p && !stopIds.has(p.id) && !takenSwaps.has(p.id) && isGenuinelyIndoor(p);
+  const swaps = layouts.map((_, d) => {
+    const p = q.find((x) => x.id === published[d]?.rainSwapSlug);
+    if (!canSwap(p)) return null;
+    takenSwaps.add(p.id);
+    return p;
+  });
+  const out = [];
+  for (let d = 0; d < days; d++) {
+    const stops = layouts[d];
+    const centre = centroidOf(stops.map((s) => s.post));
+    let rain = swaps[d];
+    if (!rain) {
+      let bestDist = Infinity;
+      for (const p of sortedQ) {
+        if (!canSwap(p)) continue;
+        const dist = kmFromPoint(centre, p);
+        if (dist < bestDist) { bestDist = dist; rain = p; }
+      }
+      if (rain) takenSwaps.add(rain.id);
+    }
+    out.push({
+      stops: stops.map((s, i) => ({
+        slug: s.post.id,
+        slot: s.slot,
+        dwellMin: dwellMinutes(s.post),
+        walkToNext: i < stops.length - 1 ? walkLeg(s.post, stops[i + 1].post) : null,
+      })),
+      rainSwapSlug: rain?.id ?? null,
+    });
+  }
+  return { ok: true, days: out };
+}
+
+// The sorter goes by neighbourhood, so what it leaves out is whatever lies off the way: with a
+// dozen places to choose from, Rome came out without the Colosseum, Kyoto without Fushimi
+// Inari and Seattle without Pike Place Market (21 cities tried on 2026-12-25). A sight that
+// was left out and has twice the reviews of a stop takes its place, where the day still
+// holds and is reached in good time. The stop to go is the least known one that costs the
+// least way: ten times the reviews are worth about three kilometres. A café that everybody
+// has reviewed is no reason to drop a museum, so what comes in is a sight.
+const FAME_KM = 12;
+const reviews = (p) => p.data.place?.userRatingsTotal || 0;
+
+function famousFirst(q, layouts) {
+  for (let again = true; again;) {
+    again = false;
+    const left = unusedSights(q, layouts).filter((p) => p.data.category !== 'trendy');
+    for (const p of left.sort((a, b) => reviews(b) - reviews(a) || byId(a, b))) {
+      const swaps = layouts.flatMap((stops, d) => stops.flatMap((s, i) => {
+        if (s.slot === 'lunch' || !reviews(s.post) || reviews(s.post) * 2 > reviews(p)) return [];
+        const rest = stops.filter((_, j) => j !== i);
+        const km = Math.min(...stops.map((_, at) => walkKm([...rest.slice(0, at), { post: p }, ...rest.slice(at)]))) - walkKm(stops);
+        return km > FAME_KM ? [] : [{ d, i, cost: km + Math.log2(reviews(s.post) + 1) }];
+      })).sort((a, b) => a.cost - b.cost || a.d - b.d || a.i - b.i);
+      for (const { d, i } of swaps) {
+        const next = fitToDay(layouts[d].map((s, j) => (j === i ? { post: p, slot: 'afternoon' } : s)), true);
+        if (!holdsUp(next) || misplacedStops(next).length > misplacedStops(fitToDay(layouts[d], true)).length) continue;
+        layouts[d] = next;
+        again = true;
+        break;
+      }
+      if (again) break; // the stop that went may be better known than another that is still in
+    }
+  }
+}
+
+// A plan from nothing: the sights in as many parts of town as there are days, each day laid
+// out on its own and the thin ones mended from the others.
+function planAfresh(q, days, maxStops) {
   // Biggest cluster first → Day 1 is the headline area. Index breaks size ties.
   const { clusters, seeds } = clusterByDay(q, days);
   const order = clusters.map((_, i) => i).sort((a, b) => clusters[b].length - clusters[a].length || a - b);
@@ -629,7 +889,10 @@ export function buildItinerary(posts, { days }) {
   for (let iter = 0; iter <= maxStops * days; iter++) {
     const thin = layouts.findIndex((s) => dayTotalMinutes(s) < DAY_MIN_MINUTES);
     if (thin === -1) break;
-    if (!repairDay(thin, assign, layouts, daySeeds, maxStops)) {
+    if (repairDay(thin, assign, layouts, daySeeds, maxStops)) continue;
+    const swapped = swapInLonger(layouts[thin], unusedSights(assign[thin], layouts));
+    if (swapped) layouts[thin] = swapped;
+    else {
       return {
         ok: false,
         days: [],
@@ -663,32 +926,5 @@ export function buildItinerary(posts, { days }) {
     if (release >= 0) layout.splice(release, 1);
   }
 
-  // R3: rain swaps last, once every stop on every day is final — so a swap is never
-  // also a stop somewhere, and never repeats across days. Null is honest when the
-  // city has no unused indoor venue left.
-  const stopIds = new Set(layouts.flatMap((l) => l.map((s) => s.post.id)));
-  const takenSwaps = new Set();
-  const sortedQ = [...q].sort(byId);
-  const out = [];
-  for (let d = 0; d < days; d++) {
-    const stops = layouts[d];
-    const centre = centroidOf(stops.map((s) => s.post));
-    let rain = null, bestDist = Infinity;
-    for (const p of sortedQ) {
-      if (stopIds.has(p.id) || takenSwaps.has(p.id) || !isGenuinelyIndoor(p)) continue;
-      const dist = kmFromPoint(centre, p);
-      if (dist < bestDist) { bestDist = dist; rain = p; }
-    }
-    if (rain) takenSwaps.add(rain.id);
-    out.push({
-      stops: stops.map((s, i) => ({
-        slug: s.post.id,
-        slot: s.slot,
-        dwellMin: dwellMinutes(s.post),
-        walkToNext: i < stops.length - 1 ? walkLeg(s.post, stops[i + 1].post) : null,
-      })),
-      rainSwapSlug: rain?.id ?? null,
-    });
-  }
-  return { ok: true, days: out };
+  return { ok: true, layouts };
 }

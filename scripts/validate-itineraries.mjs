@@ -12,12 +12,13 @@
 //       <dir> must contain posts/, itineraries/, itineraries-i18n/ subfolders,
 //       same layout as src/content/.
 import { readdir, readFile } from 'node:fs/promises';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync } from 'node:fs';
 import { join, resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
-import { qualifyingPosts, gateFor, dwellMinutes, walkLeg, DAY_MIN_MINUTES } from '../src/lib/itinerary.mjs';
+import { dwellMinutes, walkLeg, misplacedStops, DAY_MIN_MINUTES } from '../src/lib/itinerary.mjs';
 import { findProseViolations } from '../src/lib/prose-guard.mjs';
+import { itineraryTextHash } from './lib/itinerary-file.mjs';
 
 // Mirrors the TRANSIT_FLAT_MIN / DAY_BUDGET_MIN constants in src/lib/itinerary.mjs
 // (not exported from there, so kept in sync by hand). src/lib/itinerary.mjs is the
@@ -70,6 +71,13 @@ function parseNumberToken(tok) {
   return NUMBER_WORDS[tok.toLowerCase()] ?? null;
 }
 
+// "The last two days", "over the next two days": part of the trip, not its
+// length (12-25, four hand-read answers were refused for saying it).
+const PART_OF_TRIP = /\b(?:first|last|next|other|final|remaining|following|middle|both|these|those)\s+$/i;
+// "Give Angkor two days", in an answer or a day's intro: an advice about one
+// place. The same count said of the trip is still a claim about the plan.
+const WHOLE_TRIP = /^\s*(?:itinerary|plan|trip|route|course|stay|visit|in\b)/i;
+
 // Scans title/description/quickAnswer/faq[].a/days[].intro for "N stops" or
 // "N days" style claims and checks them against the file's own structure — a
 // stops-claim must hold for EVERY day to count as true (a uniform claim), a
@@ -107,6 +115,10 @@ function checkStopCountClaims(file, d, issues) {
       const numTok = /(?:\d+|[a-z]+)/i.exec(m[0])[0];
       const n = parseNumberToken(numTok);
       if (n == null) continue;
+      if (n < actualDays) {
+        if (PART_OF_TRIP.test(t.slice(0, m.index))) continue;
+        if (/^(?:faq|itinerary)\[/.test(field) && !WHOLE_TRIP.test(t.slice(m.index + m[0].length))) continue;
+      }
       if (n !== actualDays) {
         flagOnce(`days:${field}:${m[0]}`, `STOP-COUNT-CLAIM: ${file} — ${field} claims "${m[0].trim()}" but the itinerary has ${actualDays} day(s)`);
       }
@@ -143,8 +155,87 @@ function relativeDurationDiff(claimedMin, dwellMin) {
   return Math.abs(claimedMin - dwellMin) / lo;
 }
 
+// "An 11-minute walk", "walk 14 minutes to", "ten minutes on foot": the way
+// between two stops, not the visit. It was read as the visit's length, so a
+// right sentence was refused; and nothing asked whether the walk was the one
+// the plan has (12-25).
+const WALK_NUMBERS = { ...NUMBER_WORDS, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20 };
+const WALK_NUM = `(\\d+|${Object.keys(WALK_NUMBERS).join('|')})`;
+const WALK_CLAIMS = [
+  new RegExp(`\\b${WALK_NUM}[- ]minutes?(?:['’]s?)?[- ](?:easy |short |uphill |downhill )?(?:walk|stroll|climb)\\b`, 'gi'),
+  new RegExp(`\\b(?:walk|stroll)(?:s|ed|ing)?\\s+(?:for\\s+|just\\s+|only\\s+|another\\s+|about\\s+|around\\s+|roughly\\s+)*${WALK_NUM}\\s+minutes?\\b`, 'gi'),
+  new RegExp(`\\b${WALK_NUM}\\s+minutes?\\s+(?:away|on foot|by foot|downhill|uphill)\\b(?!\\s+(?:by|on|in)\\s+(?!foot\\b))`, 'gi'),
+];
+// "Twenty minutes away by train", "a 25-minute cable car ride": neither a walk nor the visit.
+// "Twenty minutes in the museum" is the visit, so the vehicle has to be named.
+const VEHICLE = '(?:bus|minibus|coach|train|metro|subway|underground|tube|tram|trolleybus|streetcar|light rail|monorail|funicular|cable car|gondola|taxi|cab|car|ride-?hail|grab|uber|tuk-?tuk|rickshaw|songthaew|motorbike|scooter|bike|bicycle|ferry|boat|water taxi|vaporetto|shuttle|mrt|mtr|bts|lrt|public transport|transit|rail|road)';
+const RIDE_CLAIMS = [
+  new RegExp(`\\b${WALK_NUM}[- ]minutes?(?:['’]s?)?\\s+(?:away\\s+)?(?:by|on|in)\\s+(?:an?\\s+|the\\s+)?(?:[\\w-]+\\s+)?${VEHICLE}\\b`, 'gi'),
+  new RegExp(`\\b${WALK_NUM}[- ]minutes?(?:['’]s?)?[- ](?:[\\w-]+[- ]){0,2}(?:ride|drive|crossing|journey|flight)\\b`, 'gi'),
+];
+export function walkClaims(text) {
+  const t = String(text || '');
+  return WALK_CLAIMS.flatMap((re) => [...t.matchAll(re)]).map((m) => ({
+    phrase: m[0],
+    minutes: /^\d+$/.test(m[1]) ? Number(m[1]) : WALK_NUMBERS[m[1].toLowerCase()],
+    // "About 15 minutes" may stand for 13 or 17.
+    loose: /\b(?:about|around|roughly|nearly|almost|some)\s+(?:an?\s+)?$/i.test(t.slice(0, m.index)) || /\b(?:about|around|roughly)\b/i.test(m[0]),
+  }));
+}
+const withoutWalks = (text) => [...WALK_CLAIMS, ...RIDE_CLAIMS].reduce((t, re) => t.replace(re, ' '), String(text || ''));
+
+/** The minutes on foot from stop i of a day to stop j, or null when part of the way is a ride. */
+function walkBetween(stops, i, j) {
+  let sum = 0;
+  for (let k = i; k < j; k++) {
+    const leg = stops[k]?.walkToNext;
+    if (!leg || leg.transit || leg.minutes == null) return null;
+    sum += Number(leg.minutes);
+  }
+  return sum;
+}
+
+const plainName = (s) => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[’‘]/g, "'").replace(/\s*\([^)]*\)/g, '').replace(/^the\s+/, '').trim();
+/** The names a stop goes by: the start of its guide's title and the venue's own name. */
+const namesOf = (post) => [...new Set([String(post?.data?.title ?? '').split(/[:：]/)[0], post?.data?.place?.name].map(plainName))].filter((n) => n.length >= 5);
+
+/**
+ * Every walk a text states against the legs of its day. `at` is the stop a reason belongs to
+ * (null for a whole day's text): its own walks are the one in and the one out. A sentence that
+ * names two stops speaks of the way between those two, so "five minutes from the cathedral"
+ * may not pass because some other leg takes five. Sums count only for stops further apart, or
+ * where the sentence says it adds up.
+ */
+function checkWalkClaims(file, where, text, days, at, postsById, issues) {
+  for (const sentence of String(text || '').split(/(?<=[.!?])\s+/)) {
+    const claims = walkClaims(sentence);
+    if (!claims.length) continue;
+    const said = plainName(sentence);
+    const together = /\b(?:in total|altogether|all told|combined|in all|together)\b/i.test(sentence);
+    const allowed = new Set();
+    const namedOn = days.map((stops) => stops.flatMap((s, i) => (i === at || namesOf(postsById?.get(s?.slug)).some((n) => said.includes(n)) ? [i] : [])));
+    // An answer about the whole trip that names two stops of one day speaks of that day only,
+    // unless it states more walks than the names we know can account for ("eight minutes from
+    // the Citadel to Sultan Hassan and three from Khan el-Khalili to Al-Azhar Mosque").
+    const theirs = namedOn.reduce((sum, n) => sum + Math.max(0, n.length - 1), 0) >= claims.length;
+    for (const [di, stops] of days.entries()) {
+      const named = namedOn[di];
+      if (theirs && named.length < 2) continue;
+      const pairs = named.length >= 2 ? named.flatMap((i, k) => named.slice(k + 1).map((j) => [i, j]))
+        : stops.flatMap((_, i) => (i ? [[i - 1, i]] : [])).filter(([i, j]) => at == null || i === at || j === at);
+      if (together) stops.forEach((_, i) => { for (let j = i + 1; j < stops.length; j++) pairs.push([i, j]); });
+      for (const [i, j] of pairs) { const m = walkBetween(stops, i, j); if (m != null) allowed.add(m); }
+    }
+    for (const c of claims) {
+      const slack = c.loose ? Math.max(3, c.minutes * 0.2) : 1;
+      if ([...allowed].some((m) => Math.abs(m - c.minutes) <= slack)) continue;
+      issues.push(`WALK-CONTRADICTION: ${file} — ${where} says "${c.phrase}" but the walks there are [${[...allowed].join(', ') || 'none'}] minutes`);
+    }
+  }
+}
+
 function checkDurationContradiction(file, di, s, issues) {
-  const claim = parseDurationClaim(s?.why);
+  const claim = parseDurationClaim(withoutWalks(s?.why));
   if (!claim) return;
   const dwell = Number(s?.dwellMin);
   if (!Number.isFinite(dwell) || dwell <= 0) return;
@@ -384,6 +475,25 @@ function checkSlotTimeConflict(file, di, s, post, issues) {
   }
 }
 
+// --- 5b. STOP-MISPLACED -----------------------------------------------------
+// The part of the day is advice, and the solver's own rules say when it is bad advice: the
+// door is shut when the plan arrives, the place has nothing to offer at that hour, the
+// evening follows straight on lunch, or an earlier part of the day comes after a later one.
+// 43 of 412 stops were labelled with a part of the day in which they are shut (2026-12-24),
+// and every check here passed them. Asked of the solver, so there is one copy of the rules.
+function checkMisplaced(file, di, stops, postsById, issues) {
+  const plan = stops.map((s) => ({ post: postsById?.get(s?.slug), slot: s?.slot }));
+  if (!plan.length || plan.some((s) => !s.post)) return; // MISSING-POST has said it
+  const wrong = new Set(misplacedStops(plan));
+  plan.forEach(({ post, slot }, i) => {
+    if (wrong.has(post.id)) issues.push(`STOP-MISPLACED: ${file} — day ${di + 1} stop "${stops[i].slug}" is planned for the ${slot}, a time that does not suit it or its hours — regenerate`);
+  });
+}
+
+// "An attraction rated 4.7 by visitors, included as a stop on this route" stood where a
+// reason belongs, on fifteen stops, because an empty reason is what the check looked for.
+const EMPTY_REASON = /\bincluded as a stop on this route\b|^A recommended [\w-]+ stop on this route|^An?\s+[\w-]+\s+(?:rated\s+[\d.]+\s+by\s+visitors|on\s+the\s+way)\.?$/i;
+
 // --- 6. TRANSIT-MINUTES-PRESENT --------------------------------------------
 // The solver sets walkToNext.minutes to null for a transit leg (src/lib/
 // itinerary.mjs walkLeg() — "we never estimate actual transit times"). Any
@@ -503,12 +613,13 @@ export async function loadPostsFrom(dir) {
 // frontmatter object against a posts index. This is the single implementation
 // every caller (CLI sweep below, and build-itineraries.mjs pre-rename gate)
 // goes through — there is no second copy of these rules anywhere else.
-// `postsById` maps post id -> {id, data, body}; `postsList` is the same posts
-// as an array (needed for the packedAvailable recount). ──────────────────────
-export function validateItineraryData(file, data, postsById, postsList) {
+// `postsById` maps post id -> {id, data, body}. ──────────────────────────────
+export function validateItineraryData(file, data, postsById) {
   const issues = [];
   const d = data || {};
   const isDraftItinerary = d.draft === true;
+  // Taken down by the nightly run because a place is gone: that place is why, not a fault.
+  const parked = isDraftItinerary && d.parked === true;
 
   scanProseLeak(issues, file, 'title', d.title);
   scanProseLeak(issues, file, 'description', d.description);
@@ -519,6 +630,9 @@ export function validateItineraryData(file, data, postsById, postsList) {
   });
 
   checkStopCountClaims(file, d, issues);
+  const stopsByDay = (Array.isArray(d.itinerary) ? d.itinerary : []).map((day) => (Array.isArray(day?.stops) ? day.stops : []));
+  for (const [field, text] of [['description', d.description], ['quickAnswer', d.quickAnswer], ...(d.faq || []).map((f, i) => [`faq[${i}].a`, f?.a])]) checkWalkClaims(file, field, text, stopsByDay, null, postsById, issues);
+  stopsByDay.forEach((stops, di) => checkWalkClaims(file, `itinerary[${di}].intro`, d.itinerary[di]?.intro, [stops], null, postsById, issues));
 
   const days = Array.isArray(d.itinerary) ? d.itinerary : [];
   const seenSlugs = new Set();
@@ -551,7 +665,7 @@ export function validateItineraryData(file, data, postsById, postsList) {
 
       const post = postsById ? postsById.get(slug) : null;
       if (!post) {
-        issues.push(`MISSING-POST: ${file} — stop slug "${slug}" has no matching post`);
+        if (!parked) issues.push(`MISSING-POST: ${file} — stop slug "${slug}" has no matching post`);
       } else {
         const pd = post.data || {};
         // A PARKED itinerary (draft) is already off the site, so a stop that is
@@ -563,7 +677,7 @@ export function validateItineraryData(file, data, postsById, postsList) {
         if (typeof pl.lat !== 'number' || typeof pl.lng !== 'number') {
           issues.push(`MISSING-COORDS: ${file} — stop slug "${slug}" has no numeric place.lat/lng`);
         }
-        if (String(pl.businessStatus || '').startsWith('CLOSED')) {
+        if (!parked && String(pl.businessStatus || '').startsWith('CLOSED')) {
           issues.push(`CLOSED-VENUE: ${file} — stop slug "${slug}" businessStatus is "${pl.businessStatus}"`);
         }
         if (s.slot === 'lunch' && pd.category !== 'restaurant') {
@@ -576,9 +690,11 @@ export function validateItineraryData(file, data, postsById, postsList) {
         checkLegStale(file, di, s, post, nextPost, issues);
       }
 
-      if (!String(s?.why ?? '').trim()) issues.push(`EMPTY-WHY: ${file} — day ${di + 1} stop "${slug}"`);
+      const why = String(s?.why ?? '').trim();
+      if (!why || EMPTY_REASON.test(why)) issues.push(`EMPTY-WHY: ${file} — day ${di + 1} stop "${slug}"${why ? ' only says that it is a stop' : ''}`);
       scanProseLeak(issues, file, `itinerary[${di}].stops[${si}].why`, s?.why);
       checkDurationContradiction(file, di, s, issues);
+      checkWalkClaims(file, `day ${di + 1} stop "${slug}" why`, s?.why, [stops], si, postsById, issues);
       checkTransitMinutes(file, di, s, issues);
 
       dayTotalMin += Number(s?.dwellMin) || 0;
@@ -591,6 +707,8 @@ export function validateItineraryData(file, data, postsById, postsList) {
       }
     });
 
+    if (!isDraftItinerary) checkMisplaced(file, di, stops, postsById, issues);
+
     if (dayTotalMin > DAY_BUDGET_MIN) {
       issues.push(`DAY-BUDGET-EXCEEDED: ${file} — day ${di + 1} totals ${dayTotalMin} min (budget ${DAY_BUDGET_MIN})`);
     }
@@ -600,32 +718,6 @@ export function validateItineraryData(file, data, postsById, postsList) {
   });
 
   for (const slug of dupSlugs) issues.push(`DUPLICATE-SLUG: ${file} — "${slug}" appears more than once across the itinerary`);
-
-  // packedAvailable is only true if the city's LIVE qualifying count still
-  // clears the gate — recounted from posts, never trusted from the frontmatter.
-  //
-  // The recount must use the SAME pool the builder uses. City-states pool the
-  // whole country (build-itineraries postsOf, 2026-08-12); this recount kept
-  // counting region===city only, so Singapore's first 5-day build — 39
-  // qualifying pooled — was rejected here with "only 7 live qualifying"
-  // (2026-08-13). A gate and its recount that disagree turn every legitimate
-  // build into a validation failure.
-  if (d.packedAvailable && postsList) {
-    let isCityState = false;
-    try {
-      const { countries } = JSON.parse(
-        readFileSync(fileURLToPath(new URL('../data/countries.json', import.meta.url)), 'utf8'),
-      );
-      isCityState = countries.some((c) => c.name === d.city && (c.regions || []).includes(c.name));
-    } catch { /* no config → per-region recount, the old default */ }
-    const cityPosts = isCityState
-      ? postsList.filter((p) => (p.data.country ?? '') === d.city)
-      : postsList.filter((p) => p.data.region === d.city);
-    const q = qualifyingPosts(cityPosts);
-    if (!gateFor(q.length).packed) {
-      issues.push(`PACKED-GATE-FAIL: ${file} — packedAvailable=true but only ${q.length} live qualifying post(s) for "${d.city}" (gate needs 15)`);
-    }
-  }
 
   return issues;
 }
@@ -649,6 +741,8 @@ export function validateI18nEntry(file, data, itById) {
     // meant Seoul and Bangkok sent four identical warnings every single night
     // about pages no reader can reach (2026-08-05).
     issues.push(`STALE-TRANSLATION: ${file}`);
+  } else if (d.sourceText && d.sourceText !== itineraryTextHash(source) && source.draft !== true) {
+    issues.push(`STALE-TRANSLATION: ${file} — the English was written again on the same plan`);
   }
 
   scanProseLeak(issues, file, 'title', d.title);
@@ -687,7 +781,7 @@ export async function validateItineraryFile(filePath, { posts, postsDir, label }
   const parsed = await readPost(filePath);
   const fileLabel = label || basename(filePath);
   if (!parsed) return [`PARSE-ERROR: could not parse frontmatter in ${fileLabel}`];
-  return validateItineraryData(fileLabel, parsed.data, postsById, postsList);
+  return validateItineraryData(fileLabel, parsed.data, postsById);
 }
 
 // ── CLI ──────────────────────────────────────────────────────────────────
@@ -711,7 +805,7 @@ async function main() {
     if (!parsed) { issues.push(`PARSE-ERROR: could not parse frontmatter in itineraries/${rel}`); continue; }
     itineraries.push({ id: rel.replace(/\.md$/, ''), file: `itineraries/${rel}`, data: parsed.data });
   }
-  for (const it of itineraries) issues.push(...validateItineraryData(it.file, it.data, postsById, postsList));
+  for (const it of itineraries) issues.push(...validateItineraryData(it.file, it.data, postsById));
 
   const i18nEntries = [];
   for (const { path, rel } of await walkMd(join(ROOT, 'itineraries-i18n'))) {

@@ -31,6 +31,7 @@ import { dashDeep } from './lib/dash-prose.mjs';
 import { existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { itineraryTextHash } from './lib/itinerary-file.mjs';
 import yaml from 'js-yaml';
 import { findToolSpill } from './lib/tool-spill.mjs';
 import { latinDrops } from './lib/latin-drop.mjs';
@@ -64,11 +65,13 @@ function parseFrontmatter(raw) {
 // ── pure helpers (exported for tests) ───────────────────────────────────────
 
 // Skip/stale decision: no existing translation, or its sourceHash no longer
-// matches the source's current stopsHash -> (re)translate. --force always
+// matches the source's current stopsHash, or the English it was made from has
+// been written again on the same plan -> (re)translate. --force always
 // (re)translates. This is the ONLY place that decision is made.
-export function needsTranslation(existingSourceHash, currentStopsHash, force) {
+export function needsTranslation(existingSourceHash, currentStopsHash, force, existingText, currentText) {
   if (force) return true;
   if (!existingSourceHash) return true;
+  if (existingText && currentText && existingText !== currentText) return true;
   return existingSourceHash !== currentStopsHash;
 }
 
@@ -144,13 +147,14 @@ export function validateTranslationOutput(out, srcDays, stopSlugs, srcFaqCount) 
 // `stopSlugs` (the source's own union), never to whatever the model happened
 // to return, so a stray/missing model key can never desync the file from its
 // source's stop list.
-export function assembleI18nFrontmatter({ lang, slug, sourceHash, out, stopSlugs }) {
+export function assembleI18nFrontmatter({ lang, slug, sourceHash, sourceText, out, stopSlugs }) {
   const whys = {};
   for (const s of stopSlugs) whys[s] = out.whys?.[s] ?? '';
   return {
     lang,
     slug,
     sourceHash,
+    ...(sourceText ? { sourceText } : {}),
     title: out.title,
     description: out.description || out.title,
     quickAnswer: out.quickAnswer || '',
@@ -260,7 +264,7 @@ async function translateOne(langCode, id, data, attempt = 1) {
   let file;
   try {
     validateTranslationOutput(out, data.days, data.stopSlugs, (data.faq || []).length);
-    const fm = dashDeep(assembleI18nFrontmatter({ lang: langCode, slug: id, sourceHash: data.stopsHash, out, stopSlugs: data.stopSlugs }), langCode);
+    const fm = dashDeep(assembleI18nFrontmatter({ lang: langCode, slug: id, sourceHash: data.stopsHash, sourceText: data.sourceText, out, stopSlugs: data.stopSlugs }), langCode);
     file = `---\n${yaml.dump(fm, { lineWidth: -1, noRefs: true, sortKeys: false })}---\n`;
     // The gate translate-posts has had since 09-07 and this writer never got:
     // an English word standing where the translated one belongs. ja/hiroshima-
@@ -294,9 +298,11 @@ async function loadSourceItineraries() {
     if (!fm || fm.draft) continue;
     const id = f.replace(/\.md$/, '');
     const stops = stopWhyPairs(fm.itinerary);
+    const sourceText = itineraryTextHash(fm);
     out.push({
       id,
       stopsHash: fm.stopsHash,
+      sourceText,
       data: {
         title: fm.title,
         description: fm.description,
@@ -306,18 +312,18 @@ async function loadSourceItineraries() {
         stops,
         stopSlugs: new Set(stops.map((s) => s.slug)),
         stopsHash: fm.stopsHash,
+        sourceText,
       },
     });
   }
   return out;
 }
 
-async function existingSourceHash(langCode, id) {
+/** What the translation on disk was made from: { hash, text }, each null when unknown. */
+async function existingSource(langCode, id) {
   const p = join(OUT_DIR, langCode, `${id}.md`);
-  if (!existsSync(p)) return null;
-  const raw = await readFile(p, 'utf8');
-  const fm = parseFrontmatter(raw);
-  return fm?.sourceHash ?? null;
+  const fm = existsSync(p) ? parseFrontmatter(await readFile(p, 'utf8')) : null;
+  return { hash: fm?.sourceHash ?? null, text: fm?.sourceText ?? null };
 }
 
 /** The English words left in an existing translation ([] for es, or no file). */
@@ -345,14 +351,14 @@ async function main() {
     let queuedForThisItem = false;
     for (const lang of langs) {
       if (!LANGS[lang]) continue;
-      const existingHash = await existingSourceHash(lang, it.id);
+      const { hash: existingHash, text: existingText } = await existingSource(lang, it.id);
       // A translation already on disk with an English word left in it is not
       // up to date, whatever its hash says. This is the repair: the publish
       // run's own repair step reads src/content/i18n only, so an itinerary the
       // audit named stayed named until someone came by hand (2026-11-14).
       const dropped = existingHash !== null && (await droppedWords(lang, it.id)).length > 0;
       if (dropped) console.log(`  ↺ ${lang}/${it.id} — an English word was left in it, translating again`);
-      if (!dropped && !needsTranslation(existingHash, it.stopsHash, FORCE)) continue;
+      if (!dropped && !needsTranslation(existingHash, it.stopsHash, FORCE, existingText, it.sourceText)) continue;
       jobs.push({ lang, id: it.id, data: it.data });
       queuedForThisItem = true;
     }

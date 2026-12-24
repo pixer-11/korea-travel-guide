@@ -1,39 +1,39 @@
 ---
 lang: zh
 slug: brighton-3-days
-sourceHash: 549708f3337183c17169e6bd306b5a34a09e6476
+sourceHash: 1b990e50a0e24bf9bf542a458828bcb5918cb0df
+sourceText: bd97aa26add23d75f829275abfbd37101f78ba9f
 title: 布莱顿三日游:海滨、小巷与肯普敦行程
-description: 这份布莱顿三日行程从i360观景塔和The Lanes出发,前往布莱顿码头和肯普敦,再到皇家行宫、North Laine与Preston Park。
-quickAnswer: 这是一份布莱顿三日行程:第一天游览海滨的i360观景塔,在The Lanes附近享用午餐,傍晚漫步穿行于The Lanes;第二天从布莱顿码头出发,前往肯普敦享用早午餐与晚餐;第三天则从皇家行宫出发,穿过North Laine的集市摊位,一路走到Preston Park。
+description: 登上i360观景塔俯瞰布莱顿，穿过老巷区的小巷，再到霍夫逛书店。第二天从英皇阁经肯普敦前往码头，最后一天游览普雷斯顿公园和North Laine。
+quickAnswer: 第一天先从i360观景塔眺望海岸。午餐后逛老巷区，最后去霍夫的City Books。第二天上午参观英皇阁，中午在肯普敦吃早午餐，黄昏时到码头散步。最后一天上午留给普雷斯顿庄园和普雷斯顿公园，午餐吃碗面，下午去North Laine淘旧物。
 faq:
-  - q: 这份布莱顿三日行程需要走多少路?
-    a: 每天都有几个景点被列为步行距离之外,这些较远的路段需要搭乘公共交通,不过也有几处连续的景点,比如从皇家行宫到Noodles Street,距离近到可以步行前往。
-  - q: 没有车的话,这份行程容易安排吗?
-    a: 可以的,每个景点到下一站都配有步行路线或公共交通连接,所以整个行程仅靠步行和公共交通就能完成。
-  - q: 第一天的节奏怎么安排最好?
-    a: 早上从Brighton i360开始,午餐和书店这一站尽量安排得紧凑一些,把一天中最悠闲从容的漫步留到傍晚,去穿行The Lanes。
-  - q: 第三天参观Preston Manor之前需要注意什么吗?
-    a: 需要注意,这座庄园的开放日比周围公园要有限得多,最好提前查询,并为庄园、公园以及对面的The Rookery预留充足的时间。
-  - q: 热门景点有没有比较清静的时段?
-    a: 皇家行宫在平日早上人较少,而Snoopers Paradise在周六较早的时段也比较清静,过了中午人会渐渐多起来。
+  - q: 在布莱顿玩三天要走多少路？
+    a: 这三天各处之间都可以步行。从老巷区到City Books约需22分钟，从普雷斯顿公园到Noodles Street约需24分钟，其他路段都更短。
+  - q: 不开车也能逛遍布莱顿和霍夫吗？
+    a: 可以。三天都能步行游览，第一天下午去霍夫也可以走过去。
+  - q: 第一天怎么安排时间比较合适？
+    a: 上午给i360观景塔留一小时，午餐也安排一小时。饭后花一个半小时逛老巷区，再步行去霍夫，在City Books静静翻翻书。
+  - q: 第三天去普雷斯顿庄园之前，有什么需要提前确认的吗？
+    a: 先到布莱顿与霍夫博物馆官网查查哪几天可以参观宅邸。上午留出四小时，逛逛宅邸、公园和马路对面的The Rookery。
+  - q: 英皇阁和Snoopers Paradise什么时候人少些？
+    a: 英皇阁可以挑工作日上午去。Snoopers Paradise周末下午人多，想吃过午饭再去逛的话，尽量选工作日。
 days:
-  - label: 海滨玻璃塔与黄昏小巷
-    intro: 这一天从Lower Kings Road上的Brighton i360开始,欣赏海岸风光,随后前往Roti King Brighton享用煎烤薄饼午餐。接着前往霍夫的City Books安静地逛逛书店,最后在The Lanes狭窄的小巷中漫步作结。
-  - label: 码头的清晨与肯普敦的夜晚
-    intro: 这一天从Madeira Drive上的Brighton Palace Pier开始,随后前往肯普敦,在Starfish & Coffee享用一顿悠闲从容的早午餐。最后在附近的MEO Brighton收尾,这里距码头向东步行约五分钟。
-  - label: 行宫穹顶,通往公园与集市摊位
-    intro: 这一天从皇家行宫开始,短暂步行至London Road上的Noodles Street享用面食。接着前往North Laine的Snoopers Paradise逛逛复古摊位,最后前往北面的Preston Manor和Preston Park,结束一天行程。
+  - label: 海岸风光、老巷区小巷与霍夫书店
+    intro: 从i360观景塔眺望海岸，再从海边步行去Roti King Brighton吃煎饼配咖喱。下午逛逛老巷区的窄巷，当地人把这些小巷叫作twittens。随后往西走，到霍夫的City Books翻翻书。
+  - label: 行宫穹顶、肯普敦早午餐与码头灯火
+    intro: 上午参观英皇阁的中式厅堂。步行去肯普敦的Starfish & Coffee，花一小时吃顿早午餐。傍晚到皇宫码头看灯火。
+  - label: 从普雷斯顿庄园和公园到North Laine旧货市场
+    intro: 上午留出四小时游览普雷斯顿庄园、普雷斯顿公园和马路对面的The Rookery。步行到London Road上的Noodles Street吃午餐，下午去North Laine的Snoopers Paradise淘旧物。
 whys:
-  brighton-brighton-i360: 这座玻璃观景舱将你高高托起,俯瞰海滨与内陆景色,最适合在一天开始时趁着精神饱满先去体验。
-  brighton-roti-king-brighton: 这家马来西亚餐厅完全围绕煎饼(roti)展开,就位于The Lanes边缘,是便捷的午餐选择。
-  brighton-city-books: 这是霍夫的一家独立书店,距Brunswick Square和海滨草坪仅几分钟路程,适合在两个大景点之间安静地逛上半小时。
-  brighton-the-lanes: 这是老布莱顿中心历史悠久的小巷迷宫,值得花上一两个小时步行游览,作为一天的结尾恰到好处,且离海滨步行可达。
-  brighton-brighton-palace-pier: 这是Madeira Drive上的海滨地标,是整趟旅程自然而轻松的开端,木板栈道最适合在清晨或黄昏时游览。
-  brighton-starfish-coffee: 这是肯普敦一家评价很高、适合久坐的早午餐餐厅,靠近Queen's Park和皇家行宫,是中午时分轻松惬意的一站。
-  brighton-meo-brighton: 这是一家评价很高的早午餐餐厅,从码头向东步行不远即可到达,为这一天在肯普敦画上悠闲的句点。
-  brighton-royal-pavilion: 这座摄政时期的海滨行宫以其穹顶和中式风格房间闻名,平日清晨人最少,是很好的开篇一站。
-  brighton-noodles-street: 这是位于London Road上一家评价很高、价格适中的面馆,很适合作为上午与下午行程之间的快捷午餐。
-  brighton-snoopers-paradise: 这是North Laine一处大型室内复古市场,最好趁中午人潮涌入前前往游览。
-  brighton-preston-manor-and-preston-park: 这座乔治王朝风格的庄园与其公园位于海滨以北,是充实一天行程中从容收尾的合适选择。
+  brighton-brighton-i360: 乘玻璃观景舱升到约138米高，沿着海岸线远眺，再转身看看内陆的南唐斯丘陵。大风可能导致观景舱暂停运行，早上出门前记得查查风力。
+  brighton-roti-king-brighton: 午餐到老巷区巷口的这家马来西亚餐厅点份煎饼。铁板上煎出来的饼层层酥脆，撕成小块蘸着咖喱吃。
+  brighton-the-lanes: 从午餐的餐厅走一分钟，就到了保留着昔日渔村街巷格局的窄巷。去霍夫之前，可以花一个半小时在Brighton Square周围慢慢逛。
+  brighton-city-books: 从老巷区一路走到霍夫，进这家独立书店慢慢翻翻书。再走两分钟就能到海边的草坪。
+  brighton-royal-pavilion: 工作日上午人少些，可以慢慢寻找中式厅堂里的龙纹装饰。留一个半小时，细看洋葱形穹顶下的宫殿内景。
+  brighton-starfish-coffee: 从英皇阁步行约11分钟，就到肯普敦的这家早午餐店了。中午留一小时好好吃顿饭，再往海边走。
+  brighton-brighton-palace-pier: 黄昏时码头的灯陆续亮起，沿着木板路向海上走去。冬天还可以留意成群的椋鸟。
+  brighton-preston-manor-and-preston-park: 上午留出四小时，可以参观乔治王朝时期的宅邸，逛逛公园，再到马路对面的The Rookery散步。出发前记得查好宅邸可供参观的日期。
+  brighton-noodles-street: 从普雷斯顿公园走到London Road，坐下来吃碗面。午餐留一小时，饭后再走八分钟就到旧货市场了。
+  brighton-snoopers-paradise: 下午留出一小时，到North Laine的室内市场逛逛复古用品摊，淘淘旧货。周末下午人会多些。
 rainWhys: {}
 ---

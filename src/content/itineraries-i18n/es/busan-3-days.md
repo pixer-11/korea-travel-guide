@@ -1,38 +1,39 @@
 ---
 lang: es
 slug: busan-3-days
-sourceHash: 1e9434b80c3e0aacae99775e39bc0c9286d72b4f
+sourceHash: e80d25e44719feb98e661173eee40cbe842dae40
+sourceText: 2da61493271b35346e11a833bd98c089e8545695
 title: 'Itinerario de 3 días por Busan: mercados, costa y aldeas de montaña'
-description: Un itinerario de 3 días por Busan que va desde los mercados y miradores de Jung-gu hasta la playa y la costa de Haeundae, y que termina con un templo sobre los acantilados y un atardecer en un pueblo pesquero en Gijang y Haeundae-gu.
-quickAnswer: 'Este es un itinerario de 3 días por Busan: el primer día abarca los mercados y miradores de Jung-gu antes de cruzar hacia una aldea de montaña en Saha-gu; el segundo día avanza desde un mirador costero de vidrio en Nam-gu hasta Haeundae-gu para disfrutar de arte y tiempo de playa; y el tercer día recorre desde un templo sobre los acantilados en Gijang, pasando por un mercado de Haeundae, hasta una tarde-noche en el pueblo pesquero de Cheongsapo.'
+description: Contemple el puerto de Busan, recorra el Mercado Gukje y suba por los callejones de Gamcheon Culture Village. Siga la costa hasta Haeundae y dedique el último día al templo sobre los acantilados, el puerto pesquero de Cheongsapo y el Mercado Tradicional de Haeundae.
+quickAnswer: Empiece en la Torre de Busan y el Parque Yongdusan y pase la tarde en el Mercado Gukje y Gamcheon Culture Village. El segundo día camine sobre el mar en el Mirador Oryukdo Skywalk, vea arte contemporáneo en MUSEUM 1 y pase la tarde-noche en la playa de Haeundae. El tercero visite el Templo Haedong Yonggungsa, recorra Cheongsapo por la tarde y cene en el Mercado Tradicional de Haeundae.
 faq:
-  - q: ¿Cómo debería moverme para este itinerario por Busan?
-    a: Las paradas están repartidas en varios distritos —Jung-gu, Saha-gu, Nam-gu, Haeundae-gu y Gijang—, así que la mayoría de los días se necesita transporte público o taxi entre paradas en lugar de caminar, salvo el corto paseo entre el Parque Yongdusan y la Torre de Busan.
+  - q: ¿Cómo me conviene moverme por Busan?
+    a: Camine desde la Torre de Busan por el Parque Yongdusan hasta el Mercado Gukje. Desde allí, tome transporte público o un taxi hasta Gamcheon Culture Village. Para los trayectos largos del segundo y tercer día, también le conviene usar transporte público o taxi.
   - q: ¿Cuál es el mejor momento del día para visitar los mercados?
-    a: Tanto el Mercado Gukje como el Mercado Tradicional de Haeundae están más tranquilos por la mañana, así que visitarlos temprano en el día ayuda a moverse con más libertad antes de que se llenen de gente.
-  - q: ¿Este itinerario implica mucho caminar?
-    a: Cada día combina exploración a pie —como los puestos del mercado, los senderos del parque y las escalinatas de la aldea— con trayectos más largos en transporte entre distritos, así que vale la pena llevar calzado cómodo, aunque las distancias entre zonas se cubren en transporte.
-  - q: ¿Debería planear en función de fines de semana o días laborables?
-    a: Varias paradas, entre ellas la Torre de Busan, el Parque Yongdusan, el Mirador Oryukdo Skywalk, MUSEUM 1 y el Templo Haedong Yonggungsa, están notablemente más tranquilas entre semana, así que las visitas en días laborables son una buena opción por defecto si el horario lo permite.
-  - q: ¿Cuánto tiempo debería reservar para las paradas de la tarde-noche?
-    a: Las paradas de la tarde-noche de los días uno, dos y tres —la Aldea Cultural de Gamcheon, Haeundae y Cheongsapo— están pensadas como visitas largas y sin prisas, así que conviene aligerar el resto del plan de cada día para dejarles espacio.
+    a: Pasee por el Mercado Gukje por la tarde, cuando los puestos de comida empiezan a animarse. Reserve el Mercado Tradicional de Haeundae para cenar y tenga en cuenta que los fines de semana se llena a esa hora.
+  - q: ¿Tendré que caminar mucho?
+    a: Lleve calzado cómodo, sobre todo para subir y bajar las escaleras de Gamcheon Culture Village. También recorrerá a pie los senderos del Parque Yongdusan y los callejones de los mercados, pero entre barrios puede ir en transporte público o en taxi.
+  - q: ¿Hay menos gente en Busan entre semana?
+    a: Sí. Entre semana hay menos gente en la Torre de Busan, el Parque Yongdusan y MUSEUM 1. Para el Mirador Oryukdo Skywalk y el Templo Haedong Yonggungsa, procure elegir una mañana de lunes a viernes.
+  - q: ¿Cuánto tiempo conviene dedicar a Haeundae al caer la tarde?
+    a: El segundo día, reserve cuatro horas a partir del atardecer para la playa y el paseo marítimo de Haeundae. La tercera noche, dedique una hora al Mercado Tradicional de Haeundae. Para Gamcheon Culture Village y Cheongsapo, calcule dos horas y media por la tarde en cada lugar.
 days:
-  - label: 'Del viejo Busan: mercados a aldeas de montaña'
-    intro: El primer día se queda en Jung-gu para una mañana de mercados y miradores antes de cruzar a Saha-gu para un cierre en la montaña. Comienza con los puestos del Mercado Gukje, sube al Parque Yongdusan y a la Torre de Busan para disfrutar de vistas del puerto, y luego cierra el día entre las casas de tonos pastel de la Aldea Cultural de Gamcheon.
-  - label: Del mirador costero a la costa de Haeundae
-    intro: El segundo día comienza en Nam-gu, en el Mirador Oryukdo Skywalk, luego se dirige a Haeundae-gu para una parada de arte en MUSEUM 1, en Centum City, antes de instalarse para la tarde-noche junto a la playa y el paseo marítimo de Haeundae.
-  - label: Del templo sobre los acantilados al atardecer en un pueblo pesquero
-    intro: El tercer día avanza desde la costa de Gijang hasta Haeundae, comenzando en el Templo Haedong Yonggungsa, sobre los acantilados, continuando con una parada para picar en el Mercado Tradicional de Haeundae, y cerrando con una tarde-noche más pausada en el pueblo pesquero de Cheongsapo.
+  - label: Vistas al puerto, Mercado Gukje y laderas de Gamcheon
+    intro: Contemple el puerto desde la Torre de Busan y pase el resto de la mañana caminando por el Parque Yongdusan. Por la tarde recorra los puestos del Mercado Gukje y siga hasta Gamcheon Culture Village para ver cómo la luz suave ilumina los tejados de la ladera.
+  - label: Del Mirador Oryukdo Skywalk a la playa de Haeundae
+    intro: Por la mañana, camine sobre el mar en el Mirador Oryukdo Skywalk, en Nam-gu. Dedique la tarde al arte y al diseño contemporáneos en MUSEUM 1, en Centum City. Al anochecer, pasee por la playa y el paseo marítimo de Haeundae.
+  - label: Templo en el acantilado, Cheongsapo y cena en el mercado
+    intro: Empiece la mañana sobre las olas en el Templo Haedong Yonggungsa, en Gijang. Pase la tarde entre el puerto pesquero y la pasarela sobre el mar de Cheongsapo. Por la noche, pruebe la comida callejera del Mercado Tradicional de Haeundae.
 whys:
-  busan-gukje-market: Un extenso mercado de la posguerra que se explora mejor a pie, lo que lo convierte en un inicio natural y tranquilo para el día en Jung-gu.
-  busan-busan-tower: Situada en lo alto del Parque Yongdusan, ofrece una vista de 360 grados del puerto y de los tejados con solo un corto trayecto en ascensor, lo que la hace fácil de combinar con el parque de abajo.
-  busan-yongdusan-park: El espacio verde en la colina de Busan alberga la Torre de Busan y las vistas circundantes, y su ubicación céntrica en Jung-gu lo convierte en un enlace natural entre el mercado y la torre.
-  busan-gamcheon-culture-village: Las casas de colores pastel en la ladera, los murales y las galerías en las escalinatas de Saha-gu ofrecen un cierre lleno de ambiente para el día, con una suave luz de última hora de la tarde ideal para fotos.
-  busan-oryukdo-skywalk: Una plataforma gratuita de piso de vidrio que se adentra en el mar hacia la isla Oryukdo, es una forma llamativa y rápida de comenzar el día en la costa de Nam-gu.
-  busan-museum-1: Un espacio de arte y diseño contemporáneo en Centum City que ofrece una fácil combinación bajo techo con el distrito comercial de Haeundae-gu que lo rodea para la tarde.
-  busan-haeundae: La larga franja de arena, el paseo costero de la Isla Dongbaek y el acuario cercano dan a este tramo de Haeundae-gu suficiente para llenar una tarde-noche relajada junto al agua.
-  busan-haedong-yonggungsa-temple: Un templo construido sobre roca volcánica al borde de los acantilados, justo encima del oleaje, es un inicio distintivo y de entrada gratuita para el día en Gijang.
-  busan-haeundae-traditional-market: Un callejón cubierto de puestos de comida callejera y productos frescos, justo detrás de la Playa de Haeundae, es una parada compacta y perfecta para calmar el hambre a media jornada.
-  busan-cheongsapo: Este pequeño pueblo pesquero, con su faro a rayas, los tanques del puerto y su mirador skywalk, ofrece un cierre de viaje pintoresco y pausado al atardecer.
+  busan-busan-tower: Suba en ascensor para disfrutar de una vista de 360 grados del puerto, los tejados de Nampo-dong y las colinas del fondo. Calcule una hora, incluida la subida a pie por el Parque Yongdusan.
+  busan-yongdusan-park: Al bajar de la torre, siga los senderos de la colina para volver a contemplar la ciudad y el puerto. Desde el parque hay siete minutos a pie hasta el Mercado Gukje.
+  busan-gukje-market: Recorra a pie los callejones de este extenso mercado de posguerra por la tarde, cuando los puestos de comida empiezan a animarse. Déjese tiempo para curiosear antes de salir hacia Gamcheon.
+  busan-gamcheon-culture-village: Dedique dos horas y media a recorrer las escalinatas entre murales, galerías y casas de tonos pastel. La luz suave de última hora de la tarde realza los colores de los tejados escalonados.
+  busan-oryukdo-skywalk: Mire el mar a través del suelo de cristal mientras recorre los 11 metros de pasarela que se adentran en el mar hacia Oryukdo. Las mañanas entre semana hay más espacio para pasear.
+  busan-museum-1: Dedique la tarde a descubrir la colección de arte y diseño contemporáneos en Centum City. Entre semana encontrará menos gente en las salas que las tardes de fin de semana.
+  busan-haeundae: Pasee por la playa de 1,5 km y siga el sendero costero de la Isla Dongbaek. En verano, vaya al atardecer para evitar las horas de más calor y las aglomeraciones.
+  busan-haedong-yonggungsa-temple: Desde el templo, en los acantilados de roca volcánica de Gijang, observe cómo rompen las olas contra las rocas. Vaya temprano por la mañana, sobre todo los fines de semana, cuando se llena de gente.
+  busan-cheongsapo: Dedique dos horas y media de la tarde a buscar el faro a rayas, ver los viveros de peces del puerto y caminar sobre el agua por la pasarela Daritdol Skywalk. Después, vuelva a Haeundae para cenar.
+  busan-haeundae-traditional-market: Llegue con hambre y dedique una hora a cenar de puesto en puesto en este callejón cubierto detrás de la playa de Haeundae. Lleve efectivo para los puestos pequeños y cuente con más gente los fines de semana.
 rainWhys: {}
 ---

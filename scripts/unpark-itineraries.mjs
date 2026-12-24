@@ -30,15 +30,18 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import matter from 'gray-matter';
+import { goneReason, itinerarySlugs } from './lib/itinerary-file.mjs';
 
 const ITIN = 'src/content/itineraries';
 const POSTS = 'src/content/posts';
 const DRY = process.argv.includes('--dry-run');
 
-const isDraftPost = async (slug) => {
+// The question the builder parks on, closed places included: with a narrower one here, a page
+// parked for a closed place came back in the very same run.
+const isGone = async (slug) => {
   const p = join(POSTS, `${slug}.md`);
   if (!existsSync(p)) return true; // gone entirely — still a dead link
-  try { return matter(await readFile(p, 'utf8')).data.draft === true; } catch { return true; }
+  try { return goneReason({ data: matter(await readFile(p, 'utf8')).data }) !== null; } catch { return true; }
 };
 
 const files = (await readdir(ITIN)).filter((f) => f.endsWith('.md'));
@@ -50,23 +53,21 @@ for (const f of files) {
   let parsed;
   try { parsed = matter(raw); } catch { continue; }
   const d = parsed.data;
-  if (d.draft !== true && d.parked !== true) continue;
+  // Only what the nightly run took down itself. A page an editor holds as a draft stays held.
+  if (d.parked !== true) continue;
 
   // Every slug the page would link to, including the rain-day swaps.
-  const slugs = [
-    ...(d.itinerary ?? []).flatMap((day) => (day.stops ?? []).map((s) => s.slug)),
-    ...(d.itinerary ?? []).map((day) => day.rainSwapSlug),
-  ].filter(Boolean);
+  const slugs = itinerarySlugs(d);
 
   const broken = [];
-  for (const s of new Set(slugs)) if (await isDraftPost(s)) broken.push(s);
+  for (const s of slugs) if (await isGone(s)) broken.push(s);
 
   if (broken.length) {
     held.push(`${f} — ${broken.length} stop(s) still down: ${broken.slice(0, 4).join(', ')}`);
     continue;
   }
 
-  freed.push(`${f} — ${new Set(slugs).size} stop(s) all live`);
+  freed.push(`${f} — ${slugs.length} stop(s) all live`);
   if (!DRY) {
     parsed.data.draft = false;
     parsed.data.parked = false;

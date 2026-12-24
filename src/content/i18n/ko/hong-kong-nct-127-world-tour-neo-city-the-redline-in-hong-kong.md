@@ -30,7 +30,7 @@ NCT 127의 소속사인 SM엔터테인먼트는 투어 일정과 공연장 이�
 
 홍콩의 대형 K팝 공연은 대개 다음 세 곳 중 한 곳에서 열립니다.
 
-- 공항 바로 옆 란터우섬에 있으며 에어포트 익스프레스 전용 역을 갖춘 **아시아월드엑스포(AsiaWorld-Expo)**
+- 공항 바로 옆 란타우섬에 있으며 에어포트 익스프레스 전용 역을 갖춘 **아시아월드엑스포(AsiaWorld-Expo)**
 - 카오룽시티(Kowloon City)에 있으며 툰마선(Tuen Ma Line) 카이탁(Kai Tak)역과 가까운 **카이탁 스포츠파크(Kai Tak Sports Park)**
 - 홍함(Hung Hom)에 있으며 MTR 홍함역에서 걸어서 금방인 **홍콩 콜리세움(Hong Kong Coliseum)**
 

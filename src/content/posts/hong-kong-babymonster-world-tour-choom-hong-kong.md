@@ -93,7 +93,7 @@ Cantonese is the local language, but English signage covers the whole MTR and th
 
 The concert is far from the city's hotel districts, so many visitors spend the day out west. Tung Chung has plenty to do nearby, and bus S1 runs from the station to AsiaWorld-Expo.
 
-- **Ngong Ping 360**, the cable car from Tung Chung up to the Tian Tan Buddha and Po Lin Monastery. Allow half a day for it.
+- **Ngong Ping 360**, the cable car from Tung Chung up to the Tian Tan Buddha and Po Lin Monastery. Allow half a day for it. It closes for maintenance from 12 to 15 January 2027.
 - **Citygate Outlets**, the mall right above Tung Chung station, for lunch, shopping and a warm place to sit.
 - **Tai O**, the stilt-house fishing village on Lantau's west coast, reached by bus from Tung Chung.
 

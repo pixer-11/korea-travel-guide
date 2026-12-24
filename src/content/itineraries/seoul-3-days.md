@@ -3,29 +3,28 @@ city: Seoul
 country: South Korea
 days: 3
 title: '3-Day Seoul Itinerary: Markets, Palaces, Namsan, and Mullae-dong'
-description: A 3-day Seoul itinerary covering Jongno's markets and hanok lanes, Namsan views and Jung District palaces, and a riverside-to-industrial-art-village day in Yeongdeungpo and Mapo-gu.
-quickAnswer: 'This is a 3-day Seoul itinerary: day one covers Jongno District''s markets and craft alleys with a crossover into Jung District''s newtro bar scene; day two runs from Namsan Mountain in Yongsan District through Jung District''s market and palace, ending with a Gangnam bar; day three is a lighter day pairing Yeongdeungpo District''s riverside park and Mullae-dong art village with a café stop in Mapo-gu.'
+description: Spend three days in Seoul tasting market food in Jongno, exploring the alleys of Euljiro and walking the stone wall path at Deoksugung Palace. Head up Namsan in the evening and save the last day for Yeouido, Yeonnam-dong and Mullae-dong.
+quickAnswer: On day one, try the street food at Gwangjang Market and temple food at Sanchon, then visit Dongdaemun Design Plaza before an evening in Euljiro. On day two, walk from Namdaemun Market to Deoksugung Palace, head up Namsan to N Seoul Tower and finish with cocktails at Zest. Take day three slowly, with Yeouido Park, a café in Yeonnam-dong and dinner in Mullae-dong.
 pubDate: '2026-07-28T01:22:30.950Z'
-stopsHash: 5519ba243ba0a7623f2228b89e27c84c146bb81f
-packedAvailable: true
+stopsHash: f24602a1fb41f129da8ef9251c3ccb10958b385c
 faq:
-  - q: How should I get around for this itinerary?
-    a: The stops span several districts including Jongno, Jung, Yongsan, Yeongdeungpo, and Mapo-gu, so plan on a mix of walking for nearby stops and transit for the longer crossings, especially on days two and three where some stops are noted as beyond walking distance.
+  - q: How should I get around Seoul?
+    a: Walk from Gwangjang Market to Sanchon and from Dongdaemun Design Plaza to Euljiro. On day two, Namdaemun Market and Deoksugung Palace are also an easy walk apart. Take public transport for the longer journeys to Namsan and Gangnam and between neighbourhoods on day three.
   - q: Which day is the most relaxed?
-    a: Day three is the lightest day, built around Yeouido Park, a café pause in Mapo-gu, and dinner in the Mullae-dong art district.
-  - q: Is this itinerary heavy on food?
-    a: Food and market culture feature strongly on day one with Gwangjang Market and Sanchon's temple-food course, and again on day two with Namdaemun Market, but day three shifts focus toward parks and neighbourhood wandering.
+    a: You can take your time on day three. Stroll around Yeouido Park in the morning, spend an hour over coffee in Yeonnam-dong and wander through Mullae-dong before dinner.
+  - q: Will I get to try much local food?
+    a: Try mung bean pancakes at Gwangjang Market and a temple-food lunch at Sanchon on day one. On day two, look for street food in Namdaemun Market. Day three leaves more time for the park and neighbourhood walks.
   - q: Do I need reservations anywhere?
-    a: Zest and Dallas Pizza both benefit from booking ahead given their format, so it's worth planning those in advance rather than treating them as walk-ins.
+    a: Book Dallas Pizza in advance as it takes reservations only. Reserve a table at Zest too, and book ahead at Sanchon if you can.
   - q: What if it rains during the trip?
-    a: Each day has a rain-day alternative venue built in, swapping outdoor or street-based stops for an indoor option that fits the same slot.
+    a: Look at the plan for the day. If there’s an indoor place you can visit instead, you’ll find it listed there.
 itinerary:
-  - label: Markets, temple food, and retro alleys
-    intro: Day one moves through Jongno District's old market and craft streets before crossing to Jung District's newtro bar scene, then circles back to Jongno for a bagel finish. Expect street food, a slow monastic-style lunch, and a shift from daytime hustle to evening alley wandering.
+  - label: Market food, temple cooking and Euljiro’s alleys
+    intro: Start in the food alley at Gwangjang Market, but save room for a leisurely temple-food lunch at Sanchon. Spend the afternoon exploring Dongdaemun Design Plaza, then walk to Euljiro as the bar signs begin to light up above the workshops.
     stops:
       - slug: seoul-gwangjang-market
         slot: morning
-        why: It's Seoul's oldest traditional market and a legendary street food destination, making it a natural start for a day built around Jongno District's food and market culture.
+        why: Head straight for the food alley in the morning, before the lunch crowds arrive. Try a bindaetteok, a mung bean pancake, or a few rolls of mayak gimbap.
         dwellMin: 90
         walkToNext:
           km: 1.6
@@ -33,40 +32,32 @@ itinerary:
           transit: false
       - slug: seoul-sanchon
         slot: lunch
-        why: A fixed-course temple-food meal in an alley off Insadong-gil offers an unhurried, meat-free contrast to the morning's street food, and its location pairs naturally with an afternoon in Insadong's craft shops.
+        why: After the morning’s street food, sit down for a slow lunch in an alley off Insadong-gil. Sanchon serves a meat-free temple menu of small dishes with rice and soup.
         dwellMin: 105
+        walkToNext:
+          km: 2.9
+          minutes: null
+          transit: true
+      - slug: seoul-dongdaemun-design-plaza-ddp
+        slot: afternoon
+        why: Look closely at the curved façade and you’ll see how Zaha Hadid’s design fits together panel by panel. Two and a half hours after lunch leaves time for the exhibitions, Design Market and LED Rose Garden before the walk to Euljiro.
+        dwellMin: 150
         walkToNext:
           km: 1.6
           minutes: 21
           transit: false
       - slug: seoul-euljiro
-        slot: afternoon
-        why: This old printing-and-hardware district turned newtro bar scene is best experienced in early evening as workshops wind down and bar signs light up, making it a fitting afternoon-to-evening pivot.
-        dwellMin: 60
-        walkToNext:
-          km: 1.6
-          minutes: 21
-          transit: false
-      - slug: seoul-dongdaemun-design-plaza-ddp
-        slot: afternoon
-        why: An attraction rated 4.4 by visitors, included as a stop on this route.
+        slot: evening
+        why: By early evening, the workshops are winding down and bar signs light up overhead. Wander the narrow alleys behind the main road and look upstairs for retro bars and cafés above the metalworking shops.
         dwellMin: 150
         walkToNext: null
     rainSwapSlug: seoul-london-bagel-museum
-  - label: Namsan views to a Gangnam nightcap
-    intro: Day two starts on Namsan Mountain in Yongsan District, then settles into Jung District for a long stretch of market browsing and palace walking, before heading out to a Gangnam cocktail bar to close the night. It's a mix of open-air sightseeing and slower indoor pauses.
+  - label: Namdaemun Market, palace walls and Namsan views
+    intro: Browse Namdaemun Market in the morning, then walk to Deoksugung Palace for an afternoon along the stone wall path and around the palace grounds. In the evening, take in the view from N Seoul Tower before heading to Gangnam for cocktails at Zest.
     stops:
-      - slug: seoul-n-seoul-tower
-        slot: morning
-        why: Sitting atop Namsan Mountain, it's a calm, view-driven way to start the day before the city's markets and streets fill in.
-        dwellMin: 75
-        walkToNext:
-          km: 1.7
-          minutes: 22
-          transit: false
       - slug: seoul-namdaemun-market
-        slot: afternoon
-        why: As the city's oldest and largest traditional market, it's a full, immersive afternoon stop for shopping alleys of clothing, kitchenware, and street food.
+        slot: morning
+        why: Arrive early to browse the clothing and kitchenware alleys before the tour groups and lunchtime crowds arrive. With two and a half hours here, there’s time to sample the street food too.
         dwellMin: 150
         walkToNext:
           km: 1
@@ -74,32 +65,40 @@ itinerary:
           transit: false
       - slug: seoul-deoksugung-palace
         slot: afternoon
-        why: Right across from City Hall in Jung District, its stone wall path and guard ceremony make it a natural next stop after the market.
+        why: It’s a 13-minute walk from Namdaemun Market to the palace opposite City Hall. Watch the changing of the guard at Daehanmun Gate, then follow the stone wall along Deoksugung-gil.
         dwellMin: 120
         walkToNext:
-          km: 9.6
+          km: 2.6
+          minutes: null
+          transit: true
+      - slug: seoul-n-seoul-tower
+        slot: evening
+        why: After the palace, ride the cable car or take the trail up Namsan for an evening view over Seoul. Weekday evenings tend to be quieter than weekends.
+        dwellMin: 75
+        walkToNext:
+          km: 7.1
           minutes: null
           transit: true
       - slug: seoul-zest
         slot: evening
-        why: A zero-waste cocktail bar known for house-made spirits and sodas, it's a fitting quiet nightcap to close out the day.
-        dwellMin: 30
+        why: Try a cocktail made with the bar’s own spirits and sodas when you get down from Namsan. Book ahead for a quieter weeknight and give yourself an hour and a half to enjoy it.
+        dwellMin: 90
         walkToNext: null
     rainSwapSlug: seoul-eid-halal-korean-food
-  - label: Riverside park to industrial art village
-    intro: Day three opens in Yeongdeungpo District's riverside park, crosses to Mapo-gu for a plant-filled café pause, then returns to Yeongdeungpo for dinner in the Mullae-dong art district. It's the lightest day of the trip, built around green space and neighbourhood wandering.
+  - label: From Yeouido Park to the alleys of Mullae-dong
+    intro: Spend the morning walking past the ponds in Yeouido Park. In the afternoon, head to Yeonnam-dong for coffee among the plants. Get to Mullae-dong a little before your dinner booking at Dallas Pizza to see the murals on the workshop walls.
     stops:
       - slug: seoul-yeouido-park
         slot: morning
-        why: This car-free, 24-hour green corridor on Yeouido island is an easy, unhurried way to open a lighter day.
-        dwellMin: 120
+        why: Spend an hour and a half walking past the ponds and car-free lawns. A weekday morning gives you a quieter stroll, especially in spring when the cherry blossom promenade draws weekend crowds.
+        dwellMin: 90
         walkToNext:
           km: 4.8
           minutes: null
           transit: true
       - slug: seoul-plant-cafe-seoul-yeonnam
         slot: afternoon
-        why: A greenhouse-style café in Yeonnam-dong, it's a relaxed lingering stop for an afternoon pause between park and dinner.
+        why: Look for a window seat among the plants at this greenhouse-style café in Yeonnam-dong. You’ve got an hour for coffee before heading to Mullae-dong.
         dwellMin: 60
         walkToNext:
           km: 7.4
@@ -107,12 +106,12 @@ itinerary:
           transit: true
       - slug: seoul-dallas-pizza
         slot: evening
-        why: Tucked in the Mullae-dong art district beside an active metal workshop, it makes for a distinctive dinner paired with a wander through the mural-covered art village.
+        why: Book a table for dinner, as Dallas Pizza only takes reservations. Look for the pizzeria beside a working metal shop down a narrow alley, and leave time to see the murals on the workshops in Mullae Art Village.
         dwellMin: 60
         walkToNext: null
     rainSwapSlug: seoul-sema-seoul-museum-of-art
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-22T01:34:42.848Z'
+updatedDate: '2026-12-24T19:08:23.311Z'
 ---
 

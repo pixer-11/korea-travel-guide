@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-day6-hong-kong-concert
-srcHash: 'cb46da7d6b98'
+srcHash: '5a7b53ca3057'
 title: 'Concierto de DAY6 en Hong Kong: fecha, entradas y recinto (Hong Kong)'
 description: El concierto de DAY6 en Hong Kong tiene fecha el 15 de enero de 2027 en el Hall 3 de AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong.
 quickAnswer: La fecha del concierto de DAY6 en Hong Kong es el 15 de enero de 2027, y el escenario es el Hall 3 de AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong. No se trata de un concierto de la banda al completo, sino de un espectáculo en solitario anunciado como «Young K Solo Tour <YOUNGEST> in HONG KONG». El recinto cuenta con su propia estación del Airport Express, AsiaWorld-Expo, que es la última de la línea.
@@ -69,6 +69,6 @@ La señalización del recinto y del MTR está en chino y en inglés. Dentro de l
 
 El recinto ferial queda lejos del centro, así que la elección del hotel tiene su importancia. Quienes viajan en avión para el concierto se alojan a menudo en los hoteles del aeropuerto, como el Hong Kong SkyCity Marriott, contiguo a AsiaWorld-Expo, o el Regal Airport Hotel.
 
-La otra base habitual es Tung Chung, que ofrece más habitaciones de gama media, el centro comercial Citygate Outlets y, para la mañana siguiente, el teleférico Ngong Ping 360, que sube hasta el Gran Buda (Big Buddha).
+La otra base habitual es Tung Chung, que ofrece más habitaciones de gama media, el centro comercial Citygate Outlets y, para la mañana siguiente, el teleférico Ngong Ping 360, que sube hasta el Gran Buda (Big Buddha). El teleférico cierra por mantenimiento del 12 al 15 de enero de 2027. Si sube antes del concierto, tome el autobús 23.
 
 Los fans que quieren disfrutar de las noches de la ciudad suelen elegir un hotel cerca de la estación Kowloon o de la estación Hong Kong. Así, todo el viaje transcurre por una única línea, la del Airport Express.

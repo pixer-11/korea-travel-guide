@@ -1,10 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync } from 'node:fs';
-import { mkdtemp, writeFile, rm } from 'node:fs/promises';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { mkdtemp, readFile, writeFile, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import {
   dayBlock,
@@ -18,6 +19,10 @@ import {
   keepUnflaggedWhys,
   fixRainFaqIfStale,
   stopsHashOf,
+  itineraryRegions,
+  structuralIssues,
+  fallbackWhy,
+  parkIfStopGone,
   symmetricDiffSize,
   stopSlugSet,
   commitOrRejectTemp,
@@ -25,6 +30,7 @@ import {
   CORRECTION_PROSE_RULES,
   withShapeRetry,
 } from './build-itineraries.mjs';
+import { goneReason, itineraryTextHash } from './lib/itinerary-file.mjs';
 
 // findProseViolations tests now live in src/lib/prose-guard.mjs's own test
 // file (src/lib/prose-guard.test.mjs) — build-itineraries.mjs imports the
@@ -186,14 +192,21 @@ test('fixRainFaqIfStale: rewrites the rain FAQ answer to match the day that KEPT
   const aiOut = { faq: [{ q: 'What if it rains?', a: 'Day one has a listed rain-day alternative restaurant to swap in.' }] };
   const daysArr = [{ rainSwapSlug: 'kept-venue' }, { rainSwapSlug: null }];
   fixRainFaqIfStale(aiOut, daysArr, new Set([1])); // day 2 (index 1) was dropped
-  assert.match(aiOut.faq[0].a, /^Day 1 has a listed rain-day alternative/);
+  assert.equal(aiOut.faq[0].a, "Day 1 has an alternative for a wet day, shown under the day's stops. Pack an umbrella for the other day.");
 });
 
 test('fixRainFaqIfStale: rewrites to "none" when every rainSwapSlug ended up null', () => {
   const aiOut = { faq: [{ q: 'What happens if it rains?', a: 'Day one has a rain plan.' }] };
   const daysArr = [{ rainSwapSlug: null }, { rainSwapSlug: null }];
   fixRainFaqIfStale(aiOut, daysArr, new Set([0]));
-  assert.match(aiOut.faq[0].a, /^None of the days/);
+  assert.equal(aiOut.faq[0].a, 'Pack an umbrella: the stops stay the same in the rain.');
+});
+
+test('fixRainFaqIfStale: an answer that names no day is still true, and stays', () => {
+  const own = "Check the plans for each day. Where there's an indoor alternative, you'll see it listed there.";
+  const aiOut = { faq: [{ q: 'What can I do if it rains?', a: own }] };
+  fixRainFaqIfStale(aiOut, [{ rainSwapSlug: null }, { rainSwapSlug: 'x' }], new Set([0]));
+  assert.equal(aiOut.faq[0].a, own);
 });
 
 test('fixRainFaqIfStale: no-op when nothing was dropped', () => {
@@ -402,10 +415,105 @@ test('validateAiOutput: passes for well-formed output', () => {
 
 // ── stopsHashOf / symmetricDiffSize / stopSlugSet (structural helpers) ─────
 
-test('stopsHashOf: matches the spec formula (sha1 of joined slugs, days joined by |)', () => {
-  const daysArr = [{ stops: [{ slug: 'a' }, { slug: 'b' }] }, { stops: [{ slug: 'c' }] }];
-  const expected = createHash('sha1').update('a,b|c').digest('hex');
+test('stopsHashOf: matches the spec formula (sha1 of slug@slot, days joined by |)', () => {
+  const daysArr = [{ stops: [{ slug: 'a', slot: 'morning' }, { slug: 'b', slot: 'lunch' }] }, { stops: [{ slug: 'c', slot: 'evening' }] }];
+  const expected = createHash('sha1').update('a@morning,b@lunch|c@evening').digest('hex');
   assert.equal(stopsHashOf(daysArr), expected);
+});
+
+test('stopsHashOf: the same stops in another order or part of the day are another plan', () => {
+  const day = (...stops) => [{ stops: stops.map(([slug, slot]) => ({ slug, slot })) }];
+  const hash = stopsHashOf(day(['a', 'morning'], ['b', 'afternoon']));
+  assert.notEqual(stopsHashOf(day(['b', 'morning'], ['a', 'afternoon'])), hash);
+  assert.notEqual(stopsHashOf(day(['a', 'morning'], ['b', 'evening'])), hash);
+});
+
+// The nightly job compares the hash in the file with the plan it solves. A hand-edited plan
+// with the old hash would be written again, and translated again, for nothing.
+test('every published itinerary carries the hash of its own plan, and so do its translations', () => {
+  const dir = fileURLToPath(new URL('../src/content/itineraries/', import.meta.url));
+  const read = (path) => { const raw = readFileSync(path, 'utf8'); return yaml.load(raw.slice(4, raw.indexOf('\n---', 3))); };
+  const files = readdirSync(dir).filter((f) => f.endsWith('.md'));
+  assert.ok(files.length > 20);
+  for (const f of files) {
+    const fm = read(join(dir, f));
+    assert.equal(fm.stopsHash, stopsHashOf(fm.itinerary), f);
+    for (const lang of ['ko', 'ja', 'es', 'zh']) {
+      const path = join(dir, '..', 'itineraries-i18n', lang, f);
+      if (!existsSync(path)) continue;
+      const tr = read(path);
+      assert.equal(tr.sourceHash, fm.stopsHash, `${lang}/${f}`);
+      // An answer corrected by hand in English and not in the translation is a stale one.
+      if (tr.sourceText) assert.equal(tr.sourceText, itineraryTextHash(fm), `${lang}/${f}: the English text has moved on`);
+    }
+  }
+});
+
+// ── a page that can no longer be filled goes off the site ───────────────────
+test('parkIfStopGone: parks a page whose stop is gone, and only that', async () => {
+  await withTempDir(async (dir) => {
+    const path = join(dir, 'testcity-3-days.md');
+    const page = { city: 'TestCity', days: 3, title: 'T', draft: false, itinerary: [{ label: 'L', intro: 'I', stops: [{ slug: 'a' }, { slug: 'b' }], rainSwapSlug: 'c' }] };
+    const read = async () => { const raw = await readFile(path, 'utf8'); return yaml.load(raw.slice(4, raw.indexOf('\n---', 3))); };
+    await writeFile(path, fmToMd(page), 'utf8');
+    assert.equal(await parkIfStopGone(path, new Map([['z', 'unpublished']])), false);
+    assert.equal((await read()).draft, false);
+    assert.equal(await parkIfStopGone(path, new Map([['c', 'closed']])), true);
+    const { draft, parked, ...rest } = await read();
+    assert.deepEqual([draft, parked], [true, true]); // parked: the machine's own, not an editor's draft
+    assert.deepEqual(rest.itinerary, page.itinerary);
+    assert.equal(await parkIfStopGone(path, new Map([['c', 'closed']])), false); // already off
+    assert.equal(await parkIfStopGone(join(dir, 'none.md'), new Map([['c', 'closed']])), false);
+  });
+});
+
+test('goneReason: unpublished, closed and deleted guides', () => {
+  assert.equal(goneReason(undefined), 'no such guide');
+  assert.equal(goneReason({ data: { draft: true } }), 'unpublished');
+  assert.equal(goneReason({ data: { place: { businessStatus: 'CLOSED_PERMANENTLY' } } }), 'closed');
+  assert.equal(goneReason({ data: { place: { businessStatus: 'OPERATIONAL' } } }), null);
+});
+
+// ── fallbackWhy: a stop the model left out ─────────────────────────────────
+const guide = (quickAnswer, place = { rating: 4.7 }) => ({ id: 'x', data: { category: 'attraction', quickAnswer, place } });
+
+test('fallbackWhy: says what the place is, in the words of its own guide', () => {
+  assert.equal(fallbackWhy(guide('Wat Pho is the temple of the Reclining Buddha, a short walk south of the Grand Palace. Allow an hour.')),
+    'Wat Pho is the temple of the Reclining Buddha, a short walk south of the Grand Palace.');
+});
+
+test('fallbackWhy: a sentence with a clock time or a price is passed over for the next one', () => {
+  assert.equal(fallbackWhy(guide('The market runs from 9:00 am to 6:00 pm every day of the week. It sells jade, tea and old coins under one long roof.')),
+    'It sells jade, tea and old coins under one long roof.');
+});
+
+test('fallbackWhy: the description when the quick answer has nothing to use, never filler', () => {
+  const g = guide('Open 9am to 5pm.');
+  assert.equal(fallbackWhy(g), '');
+  g.data.description = '4.7★ (1,204 reviews). What visitors say about the hall, its opening hours, and tips for the queue.';
+  assert.equal(fallbackWhy(g), '');
+  g.data.description = 'A tea house in a walled garden, where the matcha comes with a view of raked gravel. Open 9am to 5pm.';
+  assert.equal(fallbackWhy(g), 'A tea house in a walled garden, where the matcha comes with a view of raked gravel.');
+});
+
+// ── structuralIssues: refuse a plan before its text is paid for ────────────
+const solved = (...stops) => ({ days: [{ rainSwapSlug: null, stops: stops.map(([slug, slot, dwellMin], i) => ({ slug, slot, dwellMin, walkToNext: i < stops.length - 1 ? { km: 0, minutes: 0, transit: false } : null })) }] });
+const check = (result) => structuralIssues({ label: 'testcity-1-days.md', city: 'TestCity', country: 'Testland', days: 1, result, posts: TEST_POSTS });
+
+test('structuralIssues: a sound plan has none, although nothing is written yet', () => {
+  assert.deepEqual(check(solved(['a', 'morning', 120], ['b', 'lunch', 60], ['c', 'afternoon', 120])), []);
+});
+
+test('structuralIssues: names what no text can mend', () => {
+  assert.match(check(solved(['a', 'morning', 120], ['b', 'lunch', 60], ['gone', 'afternoon', 120])).join('\n'), /MISSING-POST/);
+  assert.match(check(solved(['b', 'lunch', 60], ['d', 'lunch', 60], ['a', 'morning', 120])).join('\n'), /STOP-MISPLACED/);
+});
+
+// ── the title people find the page by ──────────────────────────────────────
+test('buildPrompt: a page that is written again keeps its title', () => {
+  const ask = (title) => buildPrompt({ city: 'Seoul', country: 'South Korea', days: 1, title, daysArr: [dayFixture([stopFixture('a', 'morning')])], bySlug: new Map([['a', { data: { title: 'A', place: {} } }]]) });
+  assert.match(ask('Seoul in 3 days: palaces and markets'), /"Seoul in 3 days: palaces and markets"\. Return it word for word/);
+  assert.doesNotMatch(ask(undefined), /ALREADY HAS A TITLE|undefined/);
 });
 
 test('symmetricDiffSize: counts slugs present in only one set', () => {
@@ -459,7 +567,7 @@ test('commitOrRejectTemp: a temp file with a duplicate slug is rejected — dele
     const fm = {
       city: 'TestCity', country: 'Testland', days: 2,
       title: 't', description: 'd', quickAnswer: 'q',
-      pubDate: '2026-01-01T00:00:00.000Z', stopsHash: 'h', packedAvailable: false, faq: [],
+      pubDate: '2026-01-01T00:00:00.000Z', stopsHash: 'h', faq: [],
       itinerary: [
         { label: 'Day 1', intro: 'Intro 1.', stops: [stop('a', 'morning', 60), stop('b', 'lunch', 60), stop('c', 'evening', 60)], rainSwapSlug: null },
         // "a" repeats from day 1 -> DUPLICATE-SLUG
@@ -485,7 +593,7 @@ test('commitOrRejectTemp: a temp file with an over-budget day is rejected and an
     const goodFm = {
       city: 'TestCity', country: 'Testland', days: 1,
       title: 'old', description: 'old', quickAnswer: 'old',
-      pubDate: '2026-01-01T00:00:00.000Z', stopsHash: 'old-hash', packedAvailable: false, faq: [],
+      pubDate: '2026-01-01T00:00:00.000Z', stopsHash: 'old-hash', faq: [],
       itinerary: [{ label: 'Day 1', intro: 'Old intro.', stops: [stop('a', 'morning', 60), stop('b', 'lunch', 60), stop('c', 'evening', 60)], rainSwapSlug: null }],
       aiGenerated: true, draft: false,
     };
@@ -521,13 +629,13 @@ test('commitOrRejectTemp: a clean temp file is renamed over the target', async (
     const fm = {
       city: 'TestCity', country: 'Testland', days: 1,
       title: 't', description: 'd', quickAnswer: 'q',
-      pubDate: '2026-01-01T00:00:00.000Z', stopsHash: 'clean-hash', packedAvailable: false, faq: [],
+      pubDate: '2026-01-01T00:00:00.000Z', stopsHash: 'clean-hash', faq: [],
       // dwellMin values here must match what dwellMinutes() actually computes
       // for TEST_POSTS (no body text -> category default: attraction 120,
       // restaurant 60) — validate-itineraries.mjs's round-3 DWELL-STALE check
       // now recomputes and compares, so a "clean" fixture has to be genuinely
       // fresh, not just internally plausible.
-      itinerary: [{ label: 'Day 1', intro: 'Intro.', stops: [stop('a', 'morning', 120), stop('b', 'lunch', 60), stop('c', 'evening', 120)], rainSwapSlug: null }],
+      itinerary: [{ label: 'Day 1', intro: 'Intro.', stops: [stop('a', 'morning', 120), stop('b', 'lunch', 60), stop('c', 'afternoon', 120)], rainSwapSlug: null }],
       aiGenerated: true, draft: false,
     };
     await writeFile(tmpPath, fmToMd(fm), 'utf8');
@@ -610,4 +718,12 @@ test('keepUnflaggedWhys: a correction leaves unflagged stop descriptions as they
 test('keepUnflaggedWhys: an issue pinned to no field takes the whole correction', () => {
   const corrected = { zoo: 'new' };
   assert.deepEqual(keepUnflaggedWhys({ zoo: 'old' }, corrected, ['SOMETHING-ELSE: f'], {}), corrected);
+});
+
+test('itineraryRegions: a district of a city-state has no plan of its own', () => {
+  const post = (region, country) => ({ data: { region, country } });
+  const posts = [post('Cotai', 'Macau'), post('Macau', 'Macau'), post('Central', 'Hong Kong'), post('Hong Kong', 'Hong Kong'), post('Busan', 'South Korea'), post(undefined, 'Japan')];
+  assert.deepEqual(itineraryRegions(posts, new Set(['Macau', 'Hong Kong'])), ['Macau', 'Hong Kong', 'Busan']);
+  // Without the country list every region counts, as it did before.
+  assert.deepEqual(itineraryRegions(posts, new Set()), ['Cotai', 'Macau', 'Central', 'Hong Kong', 'Busan']);
 });

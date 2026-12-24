@@ -1,38 +1,41 @@
 ---
 lang: es
 slug: buenos-aires-3-days
-sourceHash: 4459fd655c606a8854a6248a7ad40401acafaa1d
-title: 'Itinerario de 3 días por Buenos Aires: centro, los parques de Palermo y de San Telmo a La Boca'
-description: Un itinerario de 3 días por Buenos Aires que va del Teatro Colón y el Palacio Barolo en el centro, a los jardines y parques de Palermo, hasta el mercado de San Telmo y el color del Caminito en La Boca.
-quickAnswer: 'Este es un itinerario de 3 días por Buenos Aires: un primer día más intenso por el centro, desde El Ateneo Grand Splendid hasta el Teatro Colón, el Obelisco y el Palacio Barolo; un segundo día en Palermo, que va del jardín botánico al Parque Tres de Febrero y el Museo Nacional de Arte Decorativo; y un tercer día desde el Mercado San Telmo hasta la Casa Rosada y el Caminito en La Boca.'
+sourceHash: ac7f07a2040b992248576f6a7817318e3d9bffd8
+sourceText: 6c1e07a835eaf25baf241752f5aee1b73eec02cc
+title: 'Itinerario de 3 días por Buenos Aires: el centro, los parques de Palermo y de La Boca a Plaza de Mayo'
+description: Recorra a pie el centro de Buenos Aires desde una librería instalada en un antiguo teatro hasta el Palacio Barolo. Explore los jardines y parques de Palermo y dedique el último día a las casas de colores de La Boca, el Mercado San Telmo y la Plaza de Mayo.
+quickAnswer: Empiece en El Ateneo Grand Splendid, visite el Teatro Colón y el Obelisco y haga una pausa en el Café Tortoni antes de la visita guiada al Palacio Barolo al anochecer. Pase la segunda mañana en el jardín botánico de Palermo y el Parque Tres de Febrero y dedique la tarde al arte decorativo. El tercer día recorra Caminito, curiosee en el Mercado San Telmo y siga hasta la Plaza de Mayo y la Casa Rosada.
 faq:
-  - q: ¿Cuánto hay que caminar en este itinerario de 3 días por Buenos Aires?
-    a: El primer día es el más caminable, con trayectos cortos entre El Ateneo Grand Splendid, el Teatro Colón, el Obelisco y el Palacio Barolo. En los días dos y tres, algunos tramos, como el del Jardín Botánico Carlos Thays al Parque Tres de Febrero o el de Casa Rosada a Caminito, quedan fuera de alcance a pie y conviene recorrerlos en transporte público.
-  - q: ¿Qué día conviene hacer si solo tengo un día en Buenos Aires?
-    a: El primer día recorre el centro de forma compacta, desde El Ateneo Grand Splendid pasando por el Teatro Colón y el Obelisco hasta el Palacio Barolo, todo dentro de un tramo bastante caminable.
-  - q: ¿Es mejor hacer este itinerario entre semana o el fin de semana?
-    a: Varias paradas, entre ellas El Ateneo Grand Splendid, el Jardín Botánico Carlos Thays, el Parque Tres de Febrero y el Mercado San Telmo, suelen estar más concurridas los fines de semana, así que las visitas entre semana permiten recorrerlas con más calma.
-  - q: ¿Hay que reservar algo con antelación para este itinerario?
-    a: El Teatro Colón, el Palacio Barolo y la Casa Rosada incluyen visitas guiadas que conviene reservar con anticipación a través de sus canales oficiales.
+  - q: ¿Cuánto tendré que caminar en tres días en Buenos Aires?
+    a: El primer día puede hacerlo todo a pie. El segundo, camine 23 minutos desde el jardín botánico hasta el Parque Tres de Febrero y tome transporte público hasta el museo. El tercero, vaya en transporte público de Caminito al Mercado San Telmo y camine 21 minutos hasta la Plaza de Mayo. La Casa Rosada está al otro lado de la plaza.
+  - q: ¿Qué me recomienda ver si solo tengo un día en Buenos Aires?
+    a: Recorra el centro a pie. Camine desde El Ateneo Grand Splendid hasta el Teatro Colón y el Obelisco, tome un café en el Café Tortoni y apúntese a una visita guiada al Palacio Barolo al anochecer.
+  - q: ¿Me conviene visitar Buenos Aires entre semana o el fin de semana?
+    a: Entre semana hay menos gente en El Ateneo Grand Splendid, los jardines y parques de Palermo y el Mercado San Telmo. Procure visitar el Museo Nacional de Arte Decorativo de miércoles a viernes. Los domingos el mercado se llena.
+  - q: ¿Qué visitas tengo que reservar con antelación?
+    a: Reserve con antelación las visitas guiadas al Teatro Colón y al Palacio Barolo en sus respectivas webs oficiales. Si quiere entrar en la Casa Rosada, reserve también la visita en su web y lleve el pasaporte.
   - q: ¿Qué hacer si llueve durante el viaje?
-    a: El primer día cuenta con una alternativa indicada para días de lluvia, que cambia a una parada en un restaurante bajo techo, mientras que los días dos y tres no tienen una alternativa indicada.
+    a: Consulte el plan del día. Si hay algún lugar bajo techo al que pueda ir en caso de lluvia, lo encontrará indicado allí.
 days:
-  - label: Librerías, un teatro de ópera y un sueño de Dante
-    intro: El primer día recorre el centro de la ciudad, comenzando en un antiguo teatro convertido en librería sobre la Av. Santa Fe, antes de dirigirse al Teatro Colón y al Obelisco, sobre la Av. Corrientes. Cierra en el Palacio Barolo, en la Av. de Mayo, una torre de 1923 construida en torno a la Divina Comedia de Dante.
+  - label: Un teatro convertido en librería, ópera y Dante
+    intro: Mire libros bajo la cúpula pintada de El Ateneo Grand Splendid y camine hasta el Teatro Colón para una visita guiada por la tarde. Desde el Obelisco, siga hasta el Café Tortoni para tomar un café. Al anochecer visite el Palacio Barolo, la torre de 1923 inspirada en la Divina Comedia de Dante.
   - label: Jardines y parques de Palermo, y arte decorativo
-    intro: El segundo día se instala en Palermo, comenzando en el Jardín Botánico Carlos Thays antes de cruzar hacia los amplios prados y lagos del Parque Tres de Febrero. Por la tarde se dirige al Museo Nacional de Arte Decorativo, donde Recoleta se encuentra con Palermo Chico.
-  - label: Del mercado de San Telmo al color de La Boca
-    intro: El último día comienza entre los puestos del Mercado San Telmo, para luego dirigirse a la Plaza de Mayo y ver la fachada rosa de la Casa Rosada. Termina del otro lado, en La Boca, entre los edificios pintados del Caminito.
+    intro: Empiece la mañana en el Jardín Botánico Carlos Thays y camine hasta el Parque Tres de Febrero para recorrer los lagos y el Rosedal. Por la tarde tome transporte público hasta el Museo Nacional de Arte Decorativo, entre Recoleta y Palermo Chico.
+  - label: De La Boca a Plaza de Mayo pasando por San Telmo
+    intro: Pasee entre las casas de colores de Caminito, en La Boca, y vaya en transporte público al Mercado San Telmo antes del mediodía. Por la tarde recorra la Plaza de Mayo. Al anochecer, busque el balcón de Evita en la fachada rosada de la Casa Rosada.
 whys:
-  buenos-aires-el-ateneo-grand-splendid: Este teatro de 1919 convertido en librería sobre la Av. Santa Fe es una primera parada llamativa y fácil de recorrer, con su cúpula pintada y sus antiguos palcos.
-  buenos-aires-teatro-colon: El teatro de ópera de Buenos Aires está a pocos pasos del Obelisco y funciona como un punto de referencia natural para una tarde en San Nicolás.
-  buenos-aires-obelisk: El monumento al aire libre se alza justo donde se cruzan Corrientes y 9 de Julio, lo que lo convierte en una parada rápida y flexible, o en un punto de partida hacia el Teatro Colón.
-  buenos-aires-palacio-barolo: Esta torre de 1923 diseñada según la Divina Comedia cierra el día con una visita guiada a sus pisos superiores y al faro.
-  buenos-aires-jardin-botanico-carlos-thays: Un jardín tranquilo de Palermo, justo junto a la estación Plaza Italia, ideal para una mañana sin apuro antes de que el parque se llene de gente.
-  buenos-aires-tres-de-febrero-park: Los Bosques de Palermo reúnen lagos, el Rosedal y el planetario, ofreciendo una tarde larga y variada.
-  buenos-aires-museo-nacional-de-arte-decorativo: Instalado en el Palacio Errázuriz, de estilo francés, donde Recoleta se encuentra con Palermo Chico, es un cierre de día más tranquilo y bajo techo.
-  buenos-aires-mercado-san-telmo: Este mercado cubierto de 1897 combina puestos de productos frescos, antigüedades y comida, ideal para recorrer sin apuro por la mañana.
-  buenos-aires-casa-rosada: La fachada rosa del palacio presidencial y el balcón de Evita dan a la Plaza de Mayo, y pueden apreciarse desde la plaza antes de una visita más detenida.
-  buenos-aires-caminito: La calle peatonal pintada de La Boca es un cierre lleno de ambiente para el viaje, mejor disfrutado antes de que caiga la noche.
+  buenos-aires-el-ateneo-grand-splendid: Curiosee entre los libros que ocupan la antigua platea y los palcos de este teatro de 1919 en la Av. Santa Fe. Levante la vista para admirar la cúpula pintada.
+  buenos-aires-teatro-colon: Reserve una visita guiada de 50 minutos por la tarde para conocer el interior del Teatro Colón. Al salir, el Obelisco queda a solo seis minutos a pie.
+  buenos-aires-obelisk: Después de la visita al teatro, dedique media hora a ver el Obelisco en el cruce de Corrientes y 9 de Julio. Desde aquí se llega al Café Tortoni en 11 minutos a pie.
+  buenos-aires-cafe-tortoni: Descanse un rato con un café en una mesa de mármol bajo la claraboya de vitrales. Aquí se sirve café desde 1858 y el Palacio Barolo queda a 12 minutos a pie.
+  buenos-aires-palacio-barolo: Reserve una visita al anochecer para subir a los pisos superiores y al faro, a los que solo se puede acceder con guía. La distribución de esta torre de 1923 sigue la estructura de la Divina Comedia de Dante.
+  buenos-aires-jardin-botanico-carlos-thays: Baje del subte en Plaza Italia, en la línea D. El jardín botánico está junto a la estación y, tras una hora y media de paseo por la mañana, puede seguir a pie hasta el Parque Tres de Febrero en 23 minutos.
+  buenos-aires-tres-de-febrero-park: Dedique dos horas a pasear junto a los lagos y entre los rosales del Rosedal. Si va por la mañana, evitará la aglomeración de las tardes de fin de semana.
+  buenos-aires-museo-nacional-de-arte-decorativo: Tras una mañana al aire libre, entre en el Palacio Errázuriz, de estilo francés, para conocer la colección de arte decorativo. Las tardes de miércoles a viernes son más tranquilas que las de fin de semana.
+  buenos-aires-caminito: Dedique una hora por la mañana a esta calle peatonal de colores de La Boca. Podrá recorrer el museo callejero con luz de día y llegar al Mercado San Telmo antes del mediodía.
+  buenos-aires-mercado-san-telmo: Bajo el techo de hierro y vidrio de este mercado de 1897, recorra los puestos de frutas y verduras, los anticuarios y las barras de comida. Si puede, vaya una mañana entre semana, porque los domingos la feria llena la calle Defensa.
+  buenos-aires-plaza-de-mayo: Junto a la Pirámide de Mayo, mire hacia el Cabildo blanco y después hacia la fachada rosada de la Casa Rosada, al otro lado de la plaza. Los jueves por la tarde también puede ver la ronda de las Madres de Plaza de Mayo.
+  buenos-aires-casa-rosada: Desde la plaza, mire hacia el este y busque el balcón de Evita en la fachada rosada del palacio presidencial. Para entrar, reserve una visita guiada con antelación y lleve el pasaporte.
 rainWhys: {}
 ---

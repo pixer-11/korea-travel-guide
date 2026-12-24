@@ -1,48 +1,50 @@
 ---
 lang: es
 slug: bangkok-5-days
-sourceHash: ab1ee6da262e3ccda8431c70cc37f2c52bc48260
+sourceHash: 13e8746593157a0bd31dc6bf0b3a5cd3501a39e0
+sourceText: 9045bad83fd42355cc8f225f624059f3a7d33fa1
 title: 'Bangkok en 5 días: templos, mercados, azoteas y jardines'
-description: Un itinerario de 5 días por Bangkok que va de los templos ribereños y la historia real a las azoteas, las noches de Chinatown, un mercado de fin de semana y jardines al este de la ciudad, con paradas concretas y consejos rápidos para cada una.
-quickAnswer: Este es un itinerario de 5 días por Bangkok que comienza con templos junto al río e historia real, continúa con un acuario, cenas en azoteas y vida callejera en Chinatown, sigue con un museo en una casa de teca y un enorme mercado de fin de semana, y cierra con un mirador en un rascacielos y jardines al este de la ciudad.
+description: Explore el Gran Palacio y los templos junto al río, contemple Bangkok desde un mirador de suelo de cristal y pruebe la comida callejera de Yaowarat Road. Reserve una mañana de fin de semana para Chatuchak y una tarde para los jardines de Suan Luang Rama IX.
+quickAnswer: El primer día, visite el Gran Palacio y el Buda Reclinado y cruce el río hasta Wat Arun. El segundo, visite el acuario y el King Power Mahanakhon antes de tomar algo en Saladaeng y cenar en Piscari. El tercero, vaya temprano al mercado de Khlong Toei y pruebe la comida callejera del barrio chino al anochecer. El cuarto, pase la mañana en Chatuchak, visite el Museo Casa de Jim Thompson y vea la puesta de sol desde un bar con piscina en la azotea. El quinto, tome café cerca de Song Wat, pasee por Suan Luang Rama IX y cene en Ekkamai.
 faq:
-  - q: ¿Cómo moverse durante este itinerario de 5 días por Bangkok?
-    a: Las paradas se apoyan en una combinación de ferris fluviales, BTS y MRT, y varios lugares se describen como muy cerca de una estación o un embarcadero, así que un día basado en transporte público suele ser más sencillo que depender solo de taxis para los trayectos más largos de un lado a otro de la ciudad.
-  - q: ¿Este itinerario implica mucho caminar?
-    a: La mayoría de las paradas dentro de un mismo día se describen como demasiado alejadas entre sí para ir a pie, así que conviene usar transporte público para los trayectos más largos, aunque algunas paradas consecutivas, como el tramo del segundo día entre el almuerzo y la noche, sí se pueden hacer caminando.
-  - q: ¿Hay que vestirse de alguna manera especial para las paradas en los templos?
-    a: Sí, las paradas en templos y en la zona del palacio del primer día requieren cubrir hombros y rodillas, así que conviene planear el atuendo antes de salir.
+  - q: ¿Cómo conviene moverse por Bangkok?
+    a: El primer día, tome el ferry de Tha Tien a Wat Arun. Para los trayectos largos, utilice el BTS o el MRT. La estación de BTS Siam queda junto al acuario y la de MRT Kamphaeng Phet da directamente al mercado de Chatuchak.
+  - q: ¿Cuánto tendré que caminar?
+    a: Use transporte en los trayectos largos. El segundo día puede caminar desde el King Power Mahanakhon hasta Saladaeng y continuar a pie hasta Piscari. El tercero, el paseo de Earth House a Treehouse dura 25 minutos.
+  - q: ¿Qué debo ponerme para visitar el Gran Palacio y los templos?
+    a: Lleve ropa que le cubra los hombros y las rodillas. En Wat Pho, des cálcese antes de entrar a ver al Buda Reclinado.
   - q: ¿Qué pasa si llueve durante el viaje?
-    a: El primer día incluye una alternativa prevista para días de lluvia por si cambia el clima, aunque no todos los días del itinerario cuentan con un plan de respaldo.
+    a: Consulte el plan del día. Si hay algún lugar cubierto que pueda visitar en su lugar, lo encontrará allí.
   - q: ¿Qué día tiene más actividades?
-    a: El tercer día es el más completo, pues va desde una cafetería en Sukhumvit hasta un mercado y luego Chinatown ya de noche, así que conviene empezarlo con energía de sobra.
+    a: Reserve bastante tiempo para el tercer día. Tendrá que madrugar para ir al mercado de Khlong Toei y por la noche saldrá a probar la comida callejera del barrio chino. Por la tarde, descanse en Sukhumvit para comer sin prisas y tomar un café. El cuarto día, calcule tres horas y media solo para Chatuchak.
 days:
   - label: Templos ribereños e historia real
-    intro: El primer día se centra en el antiguo distrito real, comenzando en la orilla de Thonburi en Wat Arun, antes de cruzar de vuelta a Khwaeng Phra Borom Maha Ratchawang para ver el Buda Reclinado y sumergirse en la historia tailandesa en el Museo Nacional. Es un día pensado en torno a la arquitectura de los templos y termina con una visita larga al museo, así que conviene mantener el ritmo y vestir ropa apropiada para los templos durante toda la jornada.
-  - label: Del acuario del centro comercial a una azotea en las alturas
-    intro: El segundo día comienza bajo tierra, en el acuario de Siam Paragon, en Khwaeng Pathum Wan, continúa en Andaz para un almuerzo en una azotea y termina la noche en Si Lom, en un club social con mucho diseño en las alturas. Es un día corto pero muy vertical, que va de las criaturas marinas a las vistas del skyline.
-  - label: Cafeterías entre la vegetación hasta el neón de Chinatown
-    intro: Un día más completo que empieza con café entre enredaderas en una cafetería tipo casa del árbol en Sukhumvit, sigue con un almuerzo de inspiración vegetal cerca de allí, pasa luego por el mercado de Khlong Toei y termina sumergiéndose, ya de noche, en las tiendas de oro y la energía callejera de Chinatown Bangkok (Yaowarat).
-  - label: Casas de teca, vistas desde azoteas y mercado de fin de semana
-    intro: El cuarto día comienza en el Jim Thompson House Museum, en Khwaeng Wang Mai, continúa en un bar con piscina en una azotea de ambiente relajado para tomar algo al atardecer, y cierra la noche entre los innumerables puestos del Chatuchak Weekend Market.
-  - label: De las vistas de un rascacielos a los jardines del este
-    intro: El último día comienza en el mirador de suelo de cristal del King Power Mahanakhon, en Si Lom, continúa hacia los jardines botánicos y el lago de Suan Luang Rama IX, y termina con una cena isaan muy teatral en Khwaeng Phra Khanong Nuea.
+    intro: Llegue temprano al Gran Palacio y visite el Templo del Buda de Esmeralda mientras el recinto todavía está tranquilo. Por la tarde, camine hacia el sur para ver el Buda Reclinado en Wat Pho y cruce en ferry a Wat Arun cuando la luz sobre el río sea más suave.
+  - label: Acuario, mirador de cristal y cena en la azotea
+    intro: Pase la mañana observando tiburones y rayas en el sótano de Siam Paragon. Por la tarde, mire hacia abajo a través del suelo de cristal del King Power Mahanakhon. Desde allí, camine hasta Saladaeng para tomar algo y siga a pie hasta Piscari para cenar cocina mediterránea en la azotea.
+  - label: Del mercado de Khlong Toei al neón del barrio chino
+    intro: Recorra temprano los puestos de productos frescos del mercado de Khlong Toei. Por la tarde, disfrute sin prisas de los platos a base de verduras de Earth House y camine hasta Treehouse para tomar café. Por la noche, pruebe la comida callejera bajo los letreros de neón de Yaowarat Road.
+  - label: Chatuchak, casas de teca y atardecer en la azotea
+    intro: Haga coincidir el cuarto día con un sábado o un domingo y dedique la mañana al mercado de Chatuchak. Por la tarde, visite con un guía las casas de teca de Jim Thompson. Desde el museo, camine hasta el bar de la piscina en una azotea de Pratunam para tomar algo al atardecer.
+  - label: Café en el barrio chino y jardines del este
+    intro: Empiece con un café en Roast8ry, entre las antiguas casas comerciales de los alrededores de Song Wat. Diríjase al este para pasar la tarde en los jardines y el lago de Suan Luang Rama IX. Termine el viaje con una cena de Isaan en Somsak, en Ekkamai.
 whys:
-  bangkok-wat-arun-ratchawararam-ratchawaramahawihan: El prang central de Wat Arun y sus mosaicos de porcelana y conchas marinas lo convierten en un hito imprescindible junto al río, y visitarlo en un momento tranquilo ayuda a evitar las multitudes y el calor antes de que avance el día.
-  bangkok-the-reclining-buddha: Alojado dentro de Wat Pho, justo al sur del Gran Palacio, esta estatua gigante y sus 108 cuencos de bronce combinan a la perfección con una mañana dedicada a recorrer templos.
-  bangkok-national-museum-bangkok: Al ser el museo más grande del sudeste asiático, es el lugar ideal para ver regalia real, carrozas funerarias y arte budista después de un día recorriendo templos.
-  bangkok-sea-life-bangkok-ocean-world: Ubicado en el sótano de Siam Paragon, justo encima de la estación BTS Siam, el túnel de cristal y los tanques de tiburones de este acuario ofrecen un comienzo de día cómodo y con aire acondicionado.
-  bangkok-piscari: Este restaurante mediterráneo en la azotea del Andaz One Bangkok ofrece platos para compartir y vistas de la hora dorada, una parada de almuerzo muy escénica entre los planes de la mañana y los de la noche.
-  bangkok-saladaeng: Un club social en una azotea del piso 42, con vistas al skyline y llamativo mobiliario de Fritz Hansen, es una forma muy enfocada en el diseño de cerrar el segundo día en Si Lom.
-  bangkok-treehouse-cafe-bar: Esta cafetería de temática selvática en Sukhumvit Soi 31 aporta enredaderas y luces de hadas para un comienzo de día relajado y muy fotogénico.
-  bangkok-earth-house-restaurant-wine-bar: Un restaurante y bar de vinos de inspiración vegetal cerca de allí, en Soi Sukhumvit 53, es una parada de almuerzo rápida y sencilla entre la cafetería y el mercado.
-  bangkok-khlong-toei-market: Al ser el mercado de alimentos frescos más grande de Bangkok, Khlong Toei ofrece un contraste genuino y muy vivido frente a las paradas de cafetería y restaurante del día.
-  bangkok-chinatown-bangkok-yaowarat: Repartidas a lo largo de Yaowarat Road, las tiendas de oro, los letreros de neón y la comida callejera de Chinatown hacen de este un final animado para el día, ya entrada la noche.
-  bangkok-jim-thompson-house-museum: Este conjunto de casas tradicionales de teca cerca de la estación BTS National Stadium ofrece una visita guiada a la arquitectura y la artesanía tailandesas para abrir el día.
-  bangkok-view-rooftop-bangkok: Un bar con piscina en una azotea de ambiente relajado, en el piso 9 del Novotel Platinum Pratunam, cambia la altura extrema por una vista panorámica relajada del skyline, perfecta para el atardecer.
-  bangkok-chatuchak-weekend-market: Con decenas de secciones y miles de puestos, este enorme mercado es una manera perfecta de pasar una larga tarde-noche recorriendo tiendas después de las paradas más tranquilas del día.
-  bangkok-king-power-mahanakhon: El mirador más alto de Tailandia, con suelo de cristal y un bar al aire libre en la azotea, ofrece un comienzo espectacular para el último día en Si Lom.
-  bangkok-suan-luang-rama-ix: Uno de los parques más grandes y mejor cuidados de Bangkok, con jardines, un lago y botes de pedales, ofrece un contrapunto verde a las vistas del rascacielos de la mañana.
-  bangkok-somsak: Un restaurante isaan muy teatral en Ekkamai, con platos ruidosos y festivos y ambiente de bar-club, es un cierre lleno de energía muy adecuado para el final del viaje.
+  bangkok-the-grand-palace: Aproveche el fresco de la mañana para recorrer el recinto del palacio y el Templo del Buda de Esmeralda antes de que se llenen de visitantes.
+  bangkok-the-reclining-buddha: Por la tarde, camine desde el palacio hacia el sur hasta Wat Pho. Antes de ir al embarcadero, fíjese en los 108 cuencos de bronce a los pies del Buda Reclinado.
+  bangkok-wat-arun-ratchawararam-ratchawaramahawihan: Cruce el río a última hora de la tarde, cuando la luz sobre el agua es más suave. Suba parte del prang central para apreciar de cerca los mosaicos de porcelana y conchas.
+  bangkok-sea-life-bangkok-ocean-world: Desde la estación de BTS Siam, baje al acuario del sótano de Siam Paragon. Dedique la mañana a recorrer el túnel de cristal y observar los tiburones y las rayas.
+  bangkok-king-power-mahanakhon: Tras una mañana bajo Siam Paragon, pise el suelo de cristal sobre Silom. Si la tarde está despejada, podrá contemplar Bangkok antes de salir a pie hacia Saladaeng.
+  bangkok-saladaeng: Tome algo antes de cenar y contemple la ciudad desde la planta 42. Al recorrer los distintos ambientes, fíjese en los muebles de Fritz Hansen.
+  bangkok-piscari: Reserve mesa en la azotea para cenar después de tomar algo en Saladaeng. Comparta platos mediterráneos como el pulpo a la parrilla y la trucha de mar curada.
+  bangkok-khlong-toei-market: Vaya temprano para ver los puestos de productos frescos en plena actividad cuando aún se puede caminar con holgura. La estación de MRT queda al lado del mercado.
+  bangkok-earth-house-restaurant-wine-bar: Después del mercado, siéntese a comer sin prisas y pruebe los platos a base de verduras. Tendrá tiempo de sobra para disfrutarlos antes de ir a pie a Treehouse.
+  bangkok-treehouse-cafe-bar: Descanse del paseo desde Earth House con un café entre enredaderas y guirnaldas de luces. Por la tarde se adelantará a la clientela de la noche.
+  bangkok-chinatown-bangkok-yaowarat: Recorra Yaowarat Road al anochecer, entre las tiendas de oro y los letreros de neón. Pruebe un poco de cada puesto y deje sitio para lo que le llame la atención más adelante.
+  bangkok-chatuchak-weekend-market: Dedique tres horas y media a recorrer los puestos un sábado o domingo por la mañana. Recoja un plano de las secciones en un puesto de información para orientarse por los pasillos.
+  bangkok-jim-thompson-house-museum: Después del mercado, recorra con calma las casas de teca en una visita guiada por la tarde. Fíjese en los detalles de la arquitectura y la artesanía tailandesas.
+  bangkok-view-rooftop-bangkok: Vaya a pie desde el museo hasta el Novotel Platinum Pratunam y suba a la novena planta a tiempo para ver la puesta de sol. Pida una bebida fría junto a la piscina y observe cómo cambia la luz sobre Pratunam.
+  bangkok-roast8ry-bangkok: Antes de emprender el viaje hacia el este, empiece la mañana con un espresso o un café de filtro entre las antiguas casas comerciales de Song Wat. Si pide un latte, fíjese en el dibujo de la espuma antes del primer sorbo.
+  bangkok-suan-luang-rama-ix: Después del viaje hacia el este, dedique dos horas y media a pasear por los jardines y refrescarse a la sombra de los árboles. Antes de cenar también tendrá tiempo para alquilar un bote de pedales en el lago.
+  bangkok-somsak: Reserve mesa en Ekkamai para probar la cocina de Isaan. Si le apetece conversar durante la cena, vaya temprano, porque a medida que avanza la noche el ambiente se parece al de una discoteca.
 rainWhys: {}
 ---

@@ -46,6 +46,7 @@ faq:
     a: Popular choices are the airport hotels, such as Hong Kong SkyCity Marriott next to the venue, and Tung Chung for mid-range rooms. People wanting city nights stay near Kowloon or Hong Kong Station on the Airport Express line.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## A DAY6 night, with one member on the bill
@@ -99,6 +100,6 @@ Signs around the venue and the MTR are in Chinese and English. Staff instruction
 
 The expo grounds sit far from the city centre, so the hotel question matters. Visitors flying in for the show often stay at the airport hotels, such as Hong Kong SkyCity Marriott, which is next door to AsiaWorld-Expo, or Regal Airport Hotel.
 
-Tung Chung is the other common base. It offers more mid-range rooms, Citygate Outlets for shopping, and the Ngong Ping 360 cable car up to the Big Buddha the next morning.
+Tung Chung is the other common base. It offers more mid-range rooms, Citygate Outlets for shopping, and the Ngong Ping 360 cable car up to the Big Buddha the next morning. The cable car is closed for maintenance from 12 to 15 January 2027, so take bus 23 if you go up before the show.
 
 Fans who want city nights usually pick a hotel near Kowloon or Hong Kong Station. That keeps the whole trip on a single Airport Express line.

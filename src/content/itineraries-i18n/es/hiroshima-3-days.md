@@ -1,38 +1,40 @@
 ---
 lang: es
 slug: hiroshima-3-days
-sourceHash: 699b6ae1a5abe4b3bc479f1b1a0712908ddeaf33
+sourceHash: 2fc63a0651365c03f568c5842bc7a8f980014c93
+sourceText: f00defd9416c681103b6ed34e29c44b5eed07716
 title: 'Itinerario de 3 días por Hiroshima: Parque de la Paz, Miyajima y el Templo Mitaki'
-description: Un itinerario de 3 días por Hiroshima que va desde la Cúpula Genbaku y el Parque Memorial de la Paz en el distrito de Naka, hasta el torii flotante de Miyajima, y luego a las cascadas del Templo Mitaki y el Jardín Botánico de Hiroshima.
-quickAnswer: 'Este es un itinerario de 3 días por Hiroshima: el primer día es un recorrido a pie por la zona de la Cúpula Genbaku y el Parque Memorial de la Paz en el distrito de Naka; el segundo día se dirige a la isla de Miyajima para visitar Itsukushima Jinja antes de regresar para ver el Museo Memorial de la Paz; y el tercer día recorre los distritos de Nishi, Naka y Saeki, desde el Templo Mitaki hasta el Parque Memorial de la Paz y el Jardín Botánico.'
+description: Contemple la Cúpula de la Bomba Atómica desde una azotea del distrito de Naka y luego desde la orilla del río. Visite el Museo Conmemorativo de la Paz antes de tomar el ferry a Miyajima. El último día, pasee entre las orquídeas del Jardín Botánico de Hiroshima y junto a las cascadas del Templo Mitaki antes de volver al Parque Memorial de la Paz.
+quickAnswer: Recorra a pie el distrito de Naka el primer día. Suba a la Torre Orizuru, almuerce okonomiyaki y visite la Cúpula de la Bomba Atómica y el Museo de Arte de Hiroshima. El segundo día, desayune en Hiroshima Breakfast y visite el Museo Conmemorativo de la Paz antes de cruzar a Miyajima para conocer Itsukushima Jinja y pasear al atardecer por la calle Machiya. El tercer día, vaya del Jardín Botánico de Hiroshima al Templo Mitaki y termine la tarde en el Parque Memorial de la Paz.
 faq:
-  - q: ¿Cómo debo desplazarme entre las paradas de este itinerario de 3 días por Hiroshima?
-    a: El primer día se puede recorrer a pie dentro del distrito de Naka, pero el segundo día requiere un ferry de ida y vuelta a la isla de Miyajima, además de una conexión en tranvía hasta el Museo Memorial de la Paz por la tarde. El tercer día se mueve entre los distritos de Nishi, Naka y Saeki, por lo que una combinación de tren y transporte público es la mejor opción.
-  - q: ¿Qué día implica más tiempo de desplazamiento?
-    a: El segundo día cubre la mayor distancia, ya que Itsukushima Jinja se encuentra en la isla de Miyajima y el día termina de vuelta en el distrito de Naka, en el Museo Memorial de la Paz, así que conviene reservar tiempo extra para la travesía en ferry y el trayecto en tranvía.
-  - q: ¿Cuál es el mejor momento para visitar la Cúpula Genbaku y el Parque Memorial de la Paz?
-    a: Ambos lugares están incluidos a lo largo del itinerario, y las franjas de primera hora de la mañana o al atardecer suelen ser más tranquilas, según los periodos de menor afluencia señalados para cada parada.
+  - q: ¿Por dónde puedo moverme a pie en Hiroshima y cuándo necesitaré transporte público?
+    a: El primer día puede recorrer a pie el distrito de Naka. El segundo, camine desde la cafetería hasta el Museo Conmemorativo de la Paz y después vaya en transporte público a Miyajimaguchi para tomar el ferry a Miyajima. El tercero, use el transporte público para ir de Saeki a Nishi y de allí a Naka.
+  - q: ¿Qué día pasaré más tiempo de camino?
+    a: Reserve más tiempo para los desplazamientos del segundo día. Tras pasar la mañana en el Museo Conmemorativo de la Paz, tendrá que llegar a Miyajimaguchi y tomar el ferry para pasar la tarde en Miyajima.
+  - q: ¿Cuál es el mejor momento para visitar la Cúpula de la Bomba Atómica y el Parque Memorial de la Paz?
+    a: Ambos lugares están más tranquilos a primera hora de la mañana. La luz también favorece a la Cúpula de la Bomba Atómica justo antes de la puesta de sol. Si visita el Parque Memorial de la Paz a última hora de la tarde, evitará buena parte de los grupos.
   - q: ¿Necesito consultar los horarios de las mareas para Miyajima?
-    a: Sí, el torii flotante de Itsukushima Jinja luce distinto según la marea, por lo que vale la pena revisar las tablas de mareas antes de tu visita por la mañana.
-  - q: ¿Este itinerario implica mucho caminar?
-    a: El primer día es un recorrido compacto y a pie dentro del distrito de Naka, mientras que los días dos y tres combinan caminatas más cortas, como el paseo por Machiya Street o los senderos del Templo Mitaki, con trayectos en transporte público entre las paradas más alejadas.
+    a: Sí. Consulte las mareas para la tarde de su visita. Con la marea alta, el torii de Itsukushima Jinja parece flotar y, con la marea baja, puede acercarse a pie.
+  - q: ¿Tendré que caminar mucho?
+    a: El primer día podrá recorrer el distrito de Naka a pie. Entre un lugar y otro tardará de tres a nueve minutos. Los dos días siguientes, use el transporte público para los trayectos largos y reserve las caminatas para la calle Machiya y los senderos del Templo Mitaki.
 days:
-  - label: El Parque de la Paz y la Cúpula en el distrito de Naka
-    intro: El primer día transcurre íntegramente en el distrito de Naka, pasando de una vista panorámica de la ciudad desde una azotea a los monumentos junto al río y, por la noche, a una colección de arte. Es un recorrido a pie que combina la Cúpula Genbaku con un okonomiyaki en un local tipo mostrador y un cierre tranquilo en el museo.
-  - label: La isla de Miyajima, y vuelta al Parque Memorial de la Paz
-    intro: 'El segundo día se dirige a Hatsukaichi y al santuario insular de Itsukushima Jinja, con un paseo por los antiguos callejones de madera de Machiya Street, antes de que la tarde te lleve de regreso al distrito de Naka para visitar el Museo Memorial de la Paz. Es un día de desplazamientos: la isla y el museo en tierra firme están bastante alejados entre sí, así que conviene reservar tiempo para el ferry y las conexiones en tranvía.'
-  - label: Cascadas, el parque y un cierre en el jardín
-    intro: 'El tercer día comienza en el barranco boscoso del Templo Mitaki, en el distrito de Nishi, cruza de regreso al distrito de Naka para un paseo más pausado por el Parque Memorial de la Paz, y termina en el distrito de Saeki, entre los invernaderos y campos de flores del Jardín Botánico. Es un día de contrastes: senderos boscosos y tranquilos, extensos terrenos conmemorativos y paseos por jardines cultivados.'
+  - label: Vistas desde la azotea, la Cúpula de la Bomba Atómica y arte
+    intro: Por la mañana, contemple la Cúpula de la Bomba Atómica desde la azotea de la Torre Orizuru. Tras almorzar okonomiyaki en Nagataya, camine hasta el río Motoyasu para ver la Cúpula de cerca. Dedique el resto de la tarde a la pintura francesa y japonesa del Museo de Arte de Hiroshima.
+  - label: Del Museo Conmemorativo de la Paz a Miyajima
+    intro: Desayune en Hiroshima Breakfast y camine hasta el Museo Conmemorativo de la Paz cuando las salas aún están tranquilas. Deje tiempo para llegar a Miyajimaguchi y tomar el ferry a Miyajima. Visite Itsukushima Jinja por la tarde y pasee al atardecer entre las casas de madera de la calle Machiya.
+  - label: Jardín Botánico, Templo Mitaki y Parque de la Paz
+    intro: Pase la mañana entre los invernaderos y los campos de flores del Jardín Botánico de Hiroshima, en Saeki. Por la tarde, siga los senderos cubiertos de musgo junto a las cascadas del Templo Mitaki, en Nishi. Después, vuelva a Naka para dedicar dos horas y media al Parque Memorial de la Paz.
 whys:
-  hiroshima-hiroshima-orizuru-tower: Su terraza al aire libre en la azotea mira directamente hacia la Cúpula Genbaku y el Parque Memorial de la Paz, lo que la convierte en una parada inicial natural para orientarte antes de bajar a nivel de calle.
-  hiroshima-nagataya: Este local tipo mostrador con plancha teppan en Otemachi está a poca distancia a pie del Parque Memorial de la Paz y sirve el clásico okonomiyaki de estilo Hiroshima con soba-iri, un almuerzo local ideal entre las paradas de la mañana y la tarde.
-  hiroshima-atomic-bomb-dome: Situada justo junto al río Motoyasu, a pocos minutos del Parque Memorial de la Paz, la Cúpula es la pieza histórica central del día y basta con una visita breve antes de continuar hacia el parque.
-  hiroshima-hiroshima-museum-of-art: Dentro del Hiroshima Central Park y a poca distancia a pie de la parada de tranvía de Kamiyacho, las colecciones francesa y japonesa del museo ofrecen un cierre de día más tranquilo y bajo techo.
-  hiroshima-itsukushima-jinja: El torii flotante es la imagen emblemática de Miyajima, y llegar temprano en ferry permite adelantarse a las multitudes de excursionistas de un día, además de poder comprobar el estado de la marea.
-  hiroshima-machiya-street: Esta tranquila calle de antiguas casas de madera se encuentra a una manzana de la más concurrida galería de Omotesando, y ofrece una mirada más pausada y serena de Miyajima después del santuario.
-  hiroshima-hiroshima-peace-memorial-museum: De vuelta en el Parque Memorial de la Paz, el museo merece tiempo sin prisas con sus edificios Este y Principal, y combina de forma natural con la cercana Cúpula Genbaku y el Cenotafio.
-  hiroshima-mitaki-temple: A un corto trayecto en tren desde la estación de Hiroshima, este templo boscoso alimentado por cascadas, con sus senderos cubiertos de musgo y sus estatuas de Jizo, ofrece un contrapunto tranquilo antes de las paradas más concurridas del día.
-  hiroshima-peace-memorial-park-hiroshima: Los amplios terrenos del parque, las vistas de la Cúpula Genbaku y la cercanía al Museo Memorial de la Paz hacen que merezca una visita más pausada y dedicada este día.
-  hiroshima-hiroshima-botanical-garden: Este gran jardín de invernaderos, campos de flores y orquídeas en el distrito de Saeki ofrece un cierre relajado y lleno de verde para el viaje de tres días.
+  hiroshima-hiroshima-orizuru-tower: La terraza de la azotea está más tranquila por la mañana. Desde allí verá la Cúpula de la Bomba Atómica junto al río y el Parque Memorial de la Paz en la orilla opuesta.
+  hiroshima-nagataya: A pocos minutos a pie de la torre, siéntese junto a la plancha para almorzar. Pruebe el okonomiyaki soba-iri al estilo de Hiroshima, con cerdo y huevo.
+  hiroshima-atomic-bomb-dome: Después de almorzar, camine hasta la orilla del Motoyasu para ver de cerca la Cúpula que contempló desde arriba por la mañana. Dedique media hora a verla desde el exterior antes de ir al museo de arte.
+  hiroshima-hiroshima-museum-of-art: Desde la Cúpula de la Bomba Atómica, camine nueve minutos hasta Hiroshima Central Park para ver cuadros impresionistas franceses, obras de Picasso y pintura moderna japonesa. Entre semana hay menos gente en las salas a última hora de la tarde.
+  hiroshima-hiroshima-breakfast: Vaya temprano a desayunar a esta pequeña cafetería de Dohashicho, que tiene pocas mesas y rara vez admite reservas. Después, solo tendrá que caminar diez minutos hasta el Museo Conmemorativo de la Paz.
+  hiroshima-hiroshima-peace-memorial-museum: Las exposiciones de los edificios Este y Principal pueden resultar duras. Si va por la mañana, podrá recorrerlas a su ritmo antes de que lleguen los grupos del mediodía.
+  hiroshima-itsukushima-jinja: Consulte la marea de la tarde antes de subir al ferry. El torii bermellón del santuario parece flotar con la marea alta y podrá llegar a pie hasta él con la marea baja.
+  hiroshima-machiya-street: Después de visitar el santuario, adéntrese una manzana desde la galería comercial de Omotesando en dirección al interior de la isla. Al atardecer, cuando quedan menos excursionistas, dedique media hora a pasear entre las antiguas casas de madera.
+  hiroshima-hiroshima-botanical-garden: Si llega temprano, podrá pasear con más tranquilidad entre los campos de flores de temporada, sobre todo en fin de semana. Dedique dos horas a recorrer el jardín, el invernadero tropical y la colección de orquídeas.
+  hiroshima-mitaki-temple: Entre el jardín botánico y el Parque Memorial de la Paz, dedique 45 minutos a recorrer los caminos de piedra cubiertos de musgo del barranco arbolado. Busque las cascadas y las estatuas de Jizo desgastadas por el tiempo.
+  hiroshima-peace-memorial-park-hiroshima: Como ya visitó el museo el día anterior, dispone de dos horas y media para recorrer el parque y contemplar la Cúpula de la Bomba Atómica al otro lado del río. A última hora de la tarde hay menos grupos.
 rainWhys: {}
 ---

@@ -52,21 +52,22 @@ place:
 tags:
   - "lantau island"
   - "viewpoint"
-quickAnswer: "Scenic Hill Pavilion sits on top of Scenic Hill on the Chek Lap Kok airport island off Lantau. A short climb brings you to a lookout over Hong Kong International Airport's runways, Tung Chung and the Lantau mountains. Google currently lists it as open 24 hours, and the quietest weekend slot is usually 7am–8am. Try to avoid 9am–2pm and 5pm–6pm on weekends."
+quickAnswer: Scenic Hill Pavilion sits on top of Scenic Hill on the Chek Lap Kok airport island off Lantau. A short climb brings you to a lookout over Hong Kong International Airport's runways, Tung Chung and the Lantau mountains. The outdoor lookout is accessible around the clock, and weekends are usually quietest from 7am to 8am. Try to avoid 9am–2pm and 5pm–6pm on weekends.
 faq:
-  - q: "When is the quietest time to visit Scenic Hill Pavilion?"
-    a: "On weekends, BestTime's forecast puts the quietest window at 7am–8am. Weekends tend to be busiest between 9am and 2pm and again between 5pm and 6pm. There's no weekday forecast."
-  - q: "How do I get to Scenic Hill Pavilion?"
-    a: "Take the MTR Tung Chung Line to Tung Chung Station, then a short bus or taxi ride across to the airport island in Chek Lap Kok. The Airport Express to Airport Station also works. Check the trailhead on a map app first, because the roads nearby are built for vehicles."
-  - q: "How long does the visit take?"
-    a: "Allow about 1–1.5 hours for the round trip from the base, including time at the top. Plane spotters often stay longer."
-  - q: "Is it a good plane-spotting spot?"
-    a: "Yes. The pavilion looks straight over Hong Kong International Airport's runways. Planes take off and land into the wind, so check which direction they're using and bring a zoom lens if you want close-up shots."
-  - q: "Are there facilities on the hill?"
-    a: "No. There are no shops or water on the trail or at the top, so buy supplies in Tung Chung or at the airport before you start."
+  - q: When is the quietest time to visit Scenic Hill Pavilion?
+    a: On weekends, BestTime's forecast puts the quietest window at 7am–8am. Weekends tend to be busiest between 9am and 2pm and again between 5pm and 6pm. There's no weekday forecast.
+  - q: How do I get to Scenic Hill Pavilion?
+    a: Take the MTR Tung Chung Line to Tung Chung Station and walk about 15 minutes past the cable car terminal along Chek Lap Kok South Road to the foot of Scenic Hill. Alternatively, take airport-bound bus S1 from Tung Chung Station and get off at Aviation Fuel Tank Farm. Check the trailhead on a map app first, because the roads nearby are built for vehicles.
+  - q: How long does the visit take?
+    a: Allow about 1–1.5 hours for the round trip from the base, including time at the top. Plane spotters often stay longer.
+  - q: Is it a good plane-spotting spot?
+    a: Yes. The pavilion looks straight over Hong Kong International Airport's runways. Check which direction aircraft are landing and taking off, and bring a zoom lens for close-ups.
+  - q: Are there facilities on the hill?
+    a: No. There are no shops or water on the trail or at the top, so buy supplies in Tung Chung or at the airport before you start.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
+updatedDate: '2026-12-24'
 ---
 
 ## A hill the airport left standing
@@ -81,17 +82,17 @@ It's a small place, with only a modest number of reviews online, and most of the
 
 The pavilion is a lookout shelter with a roof, so you get a little shade or cover from rain. The view is what you came for, and it reaches in several directions:
 
-- **The runways:** long strips of tarmac running east–west, close enough to watch the gear come down and to hear the engines spool up on take-off.
+- **The runways:** three parallel strips running roughly east to west. You can watch aircraft come in with their wheels down and hear the engines power up for take-off.
 - **Lantau's mountains:** the steep green ridges to the south, which often have cloud on the tops.
 - **Tung Chung:** the new town's apartment blocks across the channel.
 - **The Hong Kong–Zhuhai–Macau Bridge:** the long sea crossing heading west into the Pearl River Delta, easiest to make out on clear days.
 - **Ngong Ping 360:** on good days you can often spot the cable car cabins crossing between Tung Chung and the airport island.
 
-Haze is common in Hong Kong, especially in the cooler months when air drifts down from the mainland. Autumn days after a front has passed usually give the sharpest views.
+Haze is common in Hong Kong, especially in the cooler months when air drifts down from the mainland. Visibility is generally best in summer, although nearby tropical cyclones can bring haze. Check the visibility forecast before setting out.
 
 ## Reading the runways
 
-Plane spotters come up here for a reason, and it pays to know how they read the scene. Aircraft take off and land into the wind. That means the whole airport switches direction depending on the weather, so planes might be arriving over the water from the west one day and from the east the next.
+Plane spotters come up here for a reason, and it pays to know how they read the scene. Aircraft usually take off and land into the wind, so the whole airport can switch direction with the weather. Planes might arrive over the water from the west one day and from the east the next.
 
 Look at the windsock or the direction the departures are climbing before you pick a spot. If you want photos of landings, stand on the side where aircraft are on final approach. A flight-tracking app on your phone will tell you what's coming in and from where.
 
@@ -102,9 +103,9 @@ A zoom lens makes a big difference to photos. With a phone you'll mostly get wid
 The hill is on the airport island in the Chek Lap Kok district, near Cathay City and the airport's office and logistics buildings rather than the passenger terminals. Two ways to reach it:
 
 - **MTR:** take the Tung Chung Line to Tung Chung Station. From there it's a short bus or taxi ride across to the airport island.
-- **Airport Express:** ride to Airport Station if you're already near the terminals or killing time before a flight.
+- **On foot from Tung Chung:** Walk past the cable car terminal and follow Chek Lap Kok South Road to the foot of Scenic Hill. Allow about 15 minutes from the MTR station.
 
-Check the trailhead on a map app before you go, since the roads around the airport are built for vehicles, not people on foot. The path to the summit is short, but it climbs steadily. A sensible plan is 1–1.5 hours for the round trip from the base, including time at the top. Allow more if you're settling in to spot planes.
+Check the trailhead on a map app before you go, since the roads around the airport are built for vehicles, not people on foot. The Cherry Blossom Garden at the foot of the hill is closed for works, so make sure the path up is open too. The path to the summit is short, but it climbs steadily. A sensible plan is 1–1.5 hours for the round trip from the base, including time at the top. Allow more if you're settling in to spot planes.
 
 ## The weekend timing problem
 
@@ -112,7 +113,7 @@ Weekends are when the hill gets busy, at least by its own small standards. BestT
 
 An early start comes with a bonus: the morning light is behind you if you're facing west across the airfield. There's no weekday forecast. Fewer leisure walkers come during the working week, but don't rely on that.
 
-Google currently lists the pavilion as open 24 hours. It's an outdoor lookout, so conditions matter more than the clock. Don't climb in the dark without a torch, and don't go up during typhoon signals or thunderstorm warnings, when an exposed hilltop is the worst place to be.
+For this exposed outdoor lookout, choose a time with good visibility and settled weather. Don't climb in the dark without a torch, and don't go up during typhoon signals or thunderstorm warnings, when an exposed hilltop is the worst place to be.
 
 ## How spotters behave on Scenic Hill
 
@@ -129,7 +130,7 @@ Bring sun protection and insect repellent from spring to autumn. Hong Kong's hum
 
 ## Pairing it with the rest of Lantau
 
-Scenic Hill fits easily into a longer Lantau day. Go up early, then head back to Tung Chung and take Ngong Ping 360 to the Tian Tan Buddha and Po Lin Monastery. You'll be riding the same cable car you watched from the pavilion.
+Scenic Hill fits easily into a longer Lantau day. Go up early, then head back to Tung Chung and take Ngong Ping 360 to the Tian Tan Buddha and Po Lin Monastery. You'll be riding the same cable car you watched from the pavilion. It starts at 10am on weekdays and 9am at weekends and on public holidays. From 12 to 15 January 2027 it closes for maintenance, so take bus 23 on those days.
 
 It also works on a layover, or as somewhere to spend a few hours before an evening flight from Hong Kong International Airport. Leave your bags at the terminal's left-luggage service, climb the hill, and come back down in time to check in.
 

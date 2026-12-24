@@ -1,38 +1,40 @@
 ---
 lang: es
 slug: chicago-3-days
-sourceHash: 912e450ccd220e041911ef71c9ec1a17a3a14725
+sourceHash: e9989f91f955c57a41abe46c97fce0a9d0f7ece4
+sourceText: 294131b4d27c45604eb70b8c1184f9d02c2e385c
 title: 'Chicago en 3 días: Field Museum, Millennium Park y joyas escondidas de West Loop'
-description: Un itinerario de 3 días por Chicago que va desde los íconos del lago y el Loop hasta el diseño del West Side y paradas en un conservatorio, para después subir a River North y Lakeview en busca de vistas de los rascacielos y una librería de barrio.
-quickAnswer: Este itinerario de 3 días por Chicago incluye un primer día repleto de museos y el Loop, un segundo día de café y comedores en West Loop que termina en un conservatorio del West Side, y un último día que va desde una vista panorámica en el piso 94 hasta la arquitectura de River North y una librería en Lakeview.
+description: Recorra Chicago en tres días, desde el Field Museum y el Loop hasta los cafés de West Loop y la vegetación de Garfield Park Conservatory. Termine el viaje con vistas a los rascacielos, un paseo junto al río y una visita a una librería de Lakeview.
+quickAnswer: Pase la primera mañana en el Field Museum y por la tarde camine de Cloud Gate a THE MART. El segundo día tome un café y almuerce en West Loop antes de visitar Garfield Park Conservatory. El último día contemple la ciudad desde el piso 94, vaya a pie al monumento Heald Square y a Medinah Temple y termine en una librería de Lakeview.
 faq:
-  - q: ¿Cómo debería moverme durante este itinerario de 3 días por Chicago?
-    a: Varias paradas están a una distancia que supera lo caminable, así que conviene planear usar transporte público entre zonas como Lake Shore Drive, el Loop, West Loop, el West Side y Lakeview, mientras que los trayectos cortos dentro de una misma zona, como del almuerzo a Cloud Gate el primer día, se pueden hacer a pie.
-  - q: ¿Qué día implica más caminata entre paradas?
-    a: El primer día recorre la mayor distancia a pie dentro del Loop, con una caminata de 15 minutos desde Billy Goat Tavern hasta Cloud Gate y otra de 21 minutos desde Cloud Gate hasta THE MART.
-  - q: ¿Este itinerario se puede adaptar a un ritmo más relajado?
-    a: Sí, cada día está organizado en torno a un puñado de paradas con tiempos de visita generosos, así que cualquier día se puede hacer con más calma recortando la parada de la noche.
+  - q: ¿Cuándo conviene caminar y cuándo usar el transporte público en Chicago?
+    a: Use el transporte público para los trayectos largos entre barrios. La primera tarde puede caminar desde Billy Goat Tavern hasta Cloud Gate y seguir hasta THE MART. El último día vaya a pie desde 360 CHICAGO hasta el monumento Heald Square y Medinah Temple, y después tome el transporte público a Lakeview.
+  - q: ¿Qué día caminaré más?
+    a: La primera tarde caminará 36 minutos en total. Son 15 minutos desde Billy Goat Tavern hasta Cloud Gate y otros 21 desde allí hasta THE MART, al otro lado del río.
+  - q: ¿Puedo tomarme las visitas con más calma?
+    a: Sí. Si quiere dedicar más tiempo al Field Museum, por ejemplo, puede prescindir de THE MART esa tarde y disfrutar con calma de Cloud Gate después de almorzar.
   - q: ¿Cuál es el mejor momento para visitar el Field Museum y evitar las multitudes?
-    a: Las mañanas de los días laborables son el momento más tranquilo, y hay otra ventana más calma a última hora de la tarde, lo cual ayuda si las mañanas no encajan con tu agenda.
-  - q: ¿Este itinerario funciona si dependo del transporte público todo el tiempo?
-    a: Sí, los trayectos más largos entre paradas, como de Field Museum a Billy Goat Tavern el primer día o de Lou Mitchell's a Garfield Park Conservatory el segundo día, están señalados como trayectos en transporte público y no a pie.
+    a: Vaya a primera hora de la mañana entre semana, antes de que lleguen los grupos. Los fines de semana también conviene madrugar, porque las salas se llenan antes del mediodía.
+  - q: ¿Puedo recorrer Chicago sin coche?
+    a: Sí. Tome el transporte público del Field Museum a Billy Goat Tavern el primer día, de Lou Mitchell's a Garfield Park Conservatory el segundo y de Medinah Temple a Lakeview el tercero.
 days:
-  - label: Íconos del lago y el Loop
-    intro: El día comienza en el Field Museum, sobre Lake Shore Drive, y luego sigue hacia un clásico almuerzo de mostrador en Michigan Avenue. De ahí hay una corta caminata hasta Cloud Gate, en el Loop, antes de cruzar el río hacia Merchandise Mart Plaza para una noche en THE MART.
-  - label: Mañanas en West Loop hacia el verdor del West Side
-    intro: El segundo día se instala en West Loop con un comienzo pausado tomando café en Green Street, seguido de una breve caminata hasta un clásico comedor de Jackson Boulevard para almorzar. La noche trae un trayecto más largo hacia el oeste, hasta Garfield Park Conservatory, en Central Park Avenue.
-  - label: Vistas panorámicas y paseo por un barrio
-    intro: El último día comienza 94 pisos arriba, en Michigan Avenue, y luego continúa en transporte público hasta Medinah Temple, en Wabash Avenue, en River North, para apreciar su fachada. La noche cierra bien al norte, en Broadway, en una librería de Lakeview.
+  - label: El Field Museum, Cloud Gate y THE MART
+    intro: Pase la mañana en el Field Museum, en Lake Shore Drive, y almuerce en el mostrador de Billy Goat Tavern, bajo Michigan Avenue. Por la tarde camine hasta Cloud Gate, en Millennium Park, y cruce el río para conocer el interior de THE MART.
+  - label: Café en West Loop y Garfield Park Conservatory
+    intro: Tómese un café con calma en Green Street, en West Loop, y camine hasta Lou Mitchell's, en Jackson Boulevard, para almorzar. Por la tarde tome el transporte público hacia el oeste para visitar Garfield Park Conservatory, en Central Park Avenue.
+  - label: Vistas de Chicago, un paseo junto al río y una librería
+    intro: Empiece la mañana en el piso 94 sobre Michigan Avenue y camine hasta el monumento Heald Square, en la orilla sur del río Chicago. Por la tarde siga a pie hasta las cúpulas de Medinah Temple, en River North. Tome el transporte público a Lakeview y pase el resto de la tarde entre los libros de una librería de Broadway.
 whys:
-  chicago-field-museum: Llegar cuando las salas están más tranquilas significa más tiempo con Sue, el T. rex, y las tumbas egipcias antes de que lleguen los grupos turísticos, y la visita de 180 minutos deja espacio para ver también el DNA Discovery Center.
-  chicago-billy-goat-tavern-the-original: El mostrador subterráneo de cheezborgers es una parada de almuerzo rápida e icónica de Chicago, que encaja perfectamente entre una mañana en el Field Museum y una tarde en el Loop.
-  chicago-cloud-gate: The Bean es una parada gratuita y rápida en Millennium Park, perfecta para una breve pausa fotográfica al cruzar el Loop.
-  chicago-the-mart: El lobby tipo sala de exhibición de THE MART y sus espacios a nivel del río ofrecen un cierre de día sencillo y enfocado en el diseño, después de una mañana y tarde de caminata.
-  chicago-sawada-coffee: Un ingenioso bar de espresso con mesa de ping-pong, es una manera relajada de comenzar una mañana en West Loop antes de que llegue el gentío del almuerzo.
-  chicago-lou-mitchell-s: Un comedor de West Loop que sirve desde 1923, está a poca distancia a pie de Sawada Coffee y es una parada de almuerzo clásica cerca de Union Station.
-  chicago-garfield-park-conservatory: La entrada gratuita y una visita de 75 minutos hacen de este un cierre tranquilo y lleno de plantas para una noche en el West Side.
-  chicago-360-chicago: La vista desde el piso 94 sobre Michigan Avenue es la forma natural de abrir el día, con la plataforma de vidrio TILT disponible para quienes quieran hacer fila por ella.
-  chicago-medinah-temple: Las cúpulas moriscas y la fachada de terracota en Wabash Avenue valen la pena, aunque sea solo para detenerse a verlas desde la vereda.
-  chicago-unabridged-bookstore: Esta librería independiente de Lakeview, conocida por sus secciones de literatura LGBT y libros infantiles, es una manera apropiada y tranquila de terminar el viaje cerca de la parada de Belmont.
+  chicago-field-museum: Llegue temprano para ver a Sue, la T. rex, y las tumbas egipcias antes de que lleguen los grupos. Con tres horas y media por la mañana también podrá recorrer las salas de taxidermia y el DNA Discovery Center.
+  chicago-billy-goat-tavern-the-original: Baje al local bajo Michigan Avenue y pida una «cheezborger», una bolsa de patatas fritas y una Coca-Cola. Aquí se almuerza de pie en el mostrador antes de seguir andando hasta Cloud Gate.
+  chicago-cloud-gate: Durante el paseo por el Loop después de almorzar, dedique media hora a The Bean, en Millennium Park. Pase por debajo para fotografiar la curva cóncava del centro.
+  chicago-the-mart: Una vez al otro lado del río, dedique media hora a contemplar los murales del vestíbulo de los años treinta. Las tardes entre semana son un buen momento para conocer el interior de este edificio art déco.
+  chicago-sawada-coffee: Vaya temprano para probar alguna de las originales bebidas a base de espresso, sobre todo los fines de semana, cuando la cola puede llegar hasta la puerta antes del mediodía. Dentro hay incluso una mesa de ping-pong.
+  chicago-lou-mitchell-s: Desde Sawada Coffee, camine 14 minutos hasta este restaurante de West Loop que sirve almuerzos cerca de Union Station desde 1923. Vaya de miércoles a domingo y tenga en cuenta que los fines de semana suele llenarse.
+  chicago-garfield-park-conservatory: Después de almorzar en West Loop, siga hacia el oeste para pasear entre las plantas del invernadero. Las tardes entre semana suelen ser más tranquilas que los fines de semana.
+  chicago-360-chicago: Dedique 45 minutos a contemplar los rascacielos y Michigan Avenue desde el piso 94. Los fines de semana vaya temprano para evitar las aglomeraciones y, si quiere guardar tiempo para el paseo junto al río, evite la cola de TILT.
+  chicago-heald-square-monument: Durante el paseo de la mañana junto al río, deténgase justo encima del Riverwalk para ver el grupo de bronce en el que George Washington toma de la mano a Robert Morris y Haym Salomon. Ambos ayudaron a financiar la Revolución estadounidense.
+  chicago-medinah-temple: Desde la acera de Wabash Avenue, levante la vista para ver las cúpulas en forma de cebolla de este edificio de 1912. Desde allí también podrá distinguir los arcos de herradura y los dibujos que forman los ladrillos.
+  chicago-unabridged-bookstore: Reserve una hora y media de la tarde para curiosear en las secciones de literatura LGBT y libros infantiles de esta librería independiente de Lakeview. La estación de Belmont queda a pocos minutos a pie.
 rainWhys: {}
 ---

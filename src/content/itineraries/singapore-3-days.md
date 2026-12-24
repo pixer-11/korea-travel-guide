@@ -3,108 +3,107 @@ city: Singapore
 country: Singapore
 days: 3
 title: '3-Day Singapore Itinerary: Marina Bay, Jurong Gardens & East Coast'
-description: A 3-day Singapore itinerary moving from Marina Bay's gardens and heritage streets to Jurong's lakes and gardens, then out to the beaches and markets of the east coast.
-quickAnswer: 'This is a 3-day Singapore itinerary: day one covers Marina Bay''s gardens, a Marina Bay Sands dining stop, and Kampong Glam''s Bussorah Street; day two spends the day in Jurong''s gardens and lakes; day three moves along the east coast from a beachfront park to a wet market and a neighborhood park in Katong.'
+description: Explore Marina Bay's waterfront gardens and Kampong Glam's heritage streets, walk beside Jurong Lake and visit a Katong temple and a morning market before heading to the beach.
+quickAnswer: On day one, explore Marina Bay's gardens, eat on Bussorah Street and return for the Supertree light show and drinks at Le Noir. On day two, walk through Jurong Lake Gardens and Chinese Garden before visiting Singapore Discovery Centre. Start day three at Sri Senpaga Vinayagar Temple, browse Pasar Geylang Serai and spend the afternoon at East Coast Park.
 pubDate: '2026-08-13T00:35:14.044Z'
-stopsHash: 31a4183033f4a75f4f3020723494ec22b15880f8
-packedAvailable: true
+stopsHash: 44eb1a3da6b8ed88a63f66608a6e044952d7680d
 faq:
-  - q: How should I get around for this 3-day Singapore itinerary?
-    a: Some stops sit close enough to walk between, like the Jurong Lake Gardens to Japanese Garden stretch, while others, such as the move from East Coast Park to Pasar Geylang Serai, are beyond walking distance and call for transit.
-  - q: Is this itinerary heavy on walking?
-    a: There's a fair amount of walking within each day's stops, especially through the gardens on days one and two, so comfortable shoes are worth packing.
+  - q: Where can I walk in Singapore and when should I take public transport?
+    a: Walk from Jurong Lake Gardens to Chinese Garden, then take public transport to Singapore Discovery Centre. On the last day, walk from the temple to Pasar Geylang Serai and take public transport to East Coast Park.
+  - q: Will I be walking a lot?
+    a: Yes, especially in the gardens on the first two days. Pack comfortable shoes for the morning at Gardens by the Bay and the walk around Jurong Lake the next day.
   - q: What's the best way to pace each day?
-    a: Each day is built around a morning, afternoon, and evening stop (day one adds a lunch stop too), so treat it as a full but manageable day rather than rushing between everything.
-  - q: What happens to the plan if it rains?
-    a: Days 1 and 2 have a listed rain-day alternative to swap in; the other day doesn't, so plans for that day would stay as scheduled.
+    a: Give the waterfront gardens four hours on the first morning and keep the evening for the light show and Le Noir. On day two, leave two and a half hours for the discovery centre after the gardens. On day three, get to the market in the morning and keep four hours for the coast.
+  - q: Where can I go if it rains?
+    a: Check the plan for the day. Where there's an indoor place you can visit instead, you'll find it listed there.
   - q: Should I book anything ahead for day one?
-    a: The Le Noir stop is well-known and popular, so it's worth reserving ahead if you want a table there.
+    a: Book a table at Le Noir if you'd like a drink and small plates after the light show. It's a popular bar.
 itinerary:
-  - label: Gardens, sky, and heritage streets
-    intro: Day one starts at the waterfront gardens of Marina Bay before a bite at Le Noir inside Marina Bay Sands, then loops back to the Supertree Grove for its evening light show, and closes out with a relaxed dinner on Bussorah Street in Kampong Glam.
+  - label: Marina Bay gardens and the streets of Kampong Glam
+    intro: Spend the morning exploring Gardens by the Bay, then head to Kampong Glam Cafe on Bussorah Street for an afternoon meal. Return to Supertree Grove for the evening light show and walk over to Le Noir at Marina Bay Sands for a drink and small plates.
     stops:
       - slug: marina-bay-gardens-by-the-bay
         slot: morning
-        why: This waterfront park anchors the morning with its Supertree Grove, conservatories, and open garden areas, and it's substantial enough to fill a good chunk of the day.
+        why: Allow four hours this morning to walk beneath the Supertrees and explore the waterfront gardens. When you want to cool down, head into the conservatories.
         dwellMin: 240
         walkToNext:
-          km: 0.8
-          minutes: 11
-          transit: false
-      - slug: marina-bay-le-noir
-        slot: lunch
-        why: A moody, art-filled spot inside Marina Bay Sands makes for an easy midday break of small plates just steps from the gardens.
-        dwellMin: 150
-        walkToNext:
-          km: 0.8
-          minutes: 11
-          transit: false
-      - slug: bugis-supertree-grove
+          km: 2.9
+          minutes: null
+          transit: true
+      - slug: kampong-glam-kampong-glam-cafe
         slot: afternoon
-        why: Returning here in the afternoon sets up staying nearby for the free evening light-and-sound show without a long trek back later.
+        why: Take an outdoor table on Bussorah Street before the dinner rush. Over noodles or fried chicken, you can watch people stroll along the pedestrian street.
         dwellMin: 53
         walkToNext:
           km: 2.8
           minutes: null
           transit: true
-      - slug: kampong-glam-kampong-glam-cafe
+      - slug: bugis-supertree-grove
         slot: evening
-        why: A quick, casual dinner on pedestrianized Bussorah Street rounds out the day with easy people-watching along one of Singapore's heritage streets.
-        dwellMin: 45
+        why: Come back in the evening for Garden Rhapsody, when the Supertrees light up to music. Find a spot on the grass before the crowd gathers.
+        dwellMin: 53
+        walkToNext:
+          km: 0.8
+          minutes: 11
+          transit: false
+      - slug: marina-bay-le-noir
+        slot: evening
+        why: It's an 11-minute walk from the light show to this art-filled bar at Marina Bay Sands. Reserve a table for a cocktail and a few small plates.
+        dwellMin: 60
         walkToNext: null
     rainSwapSlug: clarke-quay-artscience-museum
   - label: Jurong's lakes and gardens
-    intro: Day two heads out to Jurong, starting with the interactive exhibits at Singapore Discovery Centre, then unwinding through the wide green expanse of Jurong Lake Gardens, and finishing with a calm evening stroll through the Japanese Garden.
+    intro: Start with the wetland boardwalk and lakeside paths at Jurong Lake Gardens. In the afternoon, cross the stone bridges of Chinese Garden, then head to Singapore Discovery Centre for its interactive exhibits.
     stops:
-      - slug: jurong-singapore-discovery-centre
-        slot: morning
-        why: Interactive exhibits on Singapore's history and future make for an engaging start to the day in Jurong.
-        dwellMin: 150
-        walkToNext:
-          km: 6.9
-          minutes: null
-          transit: true
       - slug: jurong-jurong-lake-gardens
-        slot: afternoon
-        why: As Singapore's largest park outside the city centre, its wetland boardwalk and lakeside trails are worth a long, unhurried visit.
-        dwellMin: 240
+        slot: morning
+        why: Set out early for a quieter walk along the wetland boardwalk. Two and a half hours gives you time to follow the lakeside paths as well.
+        dwellMin: 150
         walkToNext:
           km: 0.8
+          minutes: 10
+          transit: false
+      - slug: jurong-chinese-garden
+        slot: afternoon
+        why: A short walk from the lakeside paths brings you to arched stone bridges and pagodas. Take the afternoon circuit past the ponds and courtyards before heading indoors.
+        dwellMin: 105
+        walkToNext:
+          km: 7.5
           minutes: null
           transit: true
-      - slug: jurong-chinese-garden
-        slot: evening
-        why: An attraction rated 4.4 by visitors, included as a stop on this route.
-        dwellMin: 120
+      - slug: jurong-singapore-discovery-centre
+        slot: afternoon
+        why: After the gardens, spend two and a half hours trying the interactive exhibits on Singapore's defence, history and future. Weekday afternoons get quieter towards the end of the day.
+        dwellMin: 150
         walkToNext: null
     rainSwapSlug: bukit-timah-former-ford-factory
-  - label: East coast to Katong
-    intro: Day three begins on the sands and bike paths of East Coast Park, moves inland to browse the stalls of Pasar Geylang Serai, and winds down with a quiet evening visit to Katong Park on Fort Road.
+  - label: From Katong's temple to the east coast
+    intro: Look up at the carved gateway of Sri Senpaga Vinayagar Temple in Katong, then walk to Pasar Geylang Serai while the morning stalls are in full swing. Spend the afternoon on the beach and cycle path at East Coast Park.
     stops:
-      - slug: katong-east-coast-park
-        slot: morning
-        why: A long beachfront stretch is ideal for a relaxed morning by bike, on skates, or over a seafood meal.
-        dwellMin: 150
-        walkToNext:
-          km: 1.6
-          minutes: 21
-          transit: false
       - slug: katong-sri-senpaga-vinayagar-temple
-        slot: afternoon
-        why: An attraction rated 4.8 by visitors, included as a stop on this route.
+        slot: morning
+        why: Look for Ganesha and his mouse among the figures on the five-tiered gateway. A weekday morning gives you a quieter look at the carvings and courtyard.
         dwellMin: 38
         walkToNext:
           km: 1.7
           minutes: 23
           transit: false
       - slug: dempsey-hill-pasar-geylang-serai
-        slot: evening
-        why: This wet market and hawker centre offers a change of pace, best browsed while the stalls and food centre are still running.
+        slot: morning
+        why: Walk over from the temple in the morning to see the fresh catch at the fish stalls. Try something from the hawker centre before heading to the beach.
         dwellMin: 90
+        walkToNext:
+          km: 3
+          minutes: null
+          transit: true
+      - slug: katong-east-coast-park
+        slot: afternoon
+        why: With four hours by the sea after the market, you can cycle or skate along the beachfront and still have time for chilli crab. Weekday afternoons are quieter than weekends.
+        dwellMin: 240
         walkToNext: null
     rainSwapSlug: kampong-glam-malay-heritage-centre
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15T07:45:25.630Z'
+updatedDate: '2026-12-24T19:08:23.311Z'
 ---
 

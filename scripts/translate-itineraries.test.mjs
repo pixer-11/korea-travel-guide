@@ -7,6 +7,7 @@ import {
   validateTranslationOutput,
   assembleI18nFrontmatter,
 } from './translate-itineraries.mjs';
+import { itineraryTextHash } from './lib/itinerary-file.mjs';
 
 // ── needsTranslation (skip/stale decision) ──────────────────────────────────
 
@@ -21,6 +22,21 @@ test('needsTranslation: same hash -> skip', () => {
 
 test('needsTranslation: different hash (stale) -> translate', () => {
   assert.equal(needsTranslation('hash-old', 'hash-new', false), true);
+});
+
+test('needsTranslation: the English written again on the same plan -> translate', () => {
+  assert.equal(needsTranslation('hash-a', 'hash-a', false, 'text-old', 'text-new'), true);
+  assert.equal(needsTranslation('hash-a', 'hash-a', false, 'text-a', 'text-a'), false);
+  // Made before the text was fingerprinted: judged by the plan alone, or all of them would be bought again.
+  assert.equal(needsTranslation('hash-a', 'hash-a', false, null, 'text-new'), false);
+});
+
+test('itineraryTextHash: every sentence a translator sees moves it, nothing else does', () => {
+  const page = (over = {}) => ({ title: 't', description: 'd', quickAnswer: 'q', faq: [{ q: 'Q?', a: 'A.' }], stopsHash: 'h', updatedDate: '2026-01-01', itinerary: [{ label: 'L', intro: 'I', rainSwapSlug: null, stops: [{ slug: 'a', why: 'w', dwellMin: 60 }] }], ...over });
+  const day = (over = {}, stop = {}) => [{ label: 'L', intro: 'I', rainSwapSlug: null, stops: [{ slug: 'a', why: 'w', dwellMin: 60, ...stop }], ...over }];
+  const base = itineraryTextHash(page());
+  for (const changed of [{ title: 'x' }, { description: 'x' }, { quickAnswer: 'x' }, { faq: [{ q: 'Q?', a: 'B.' }] }, { itinerary: day({ label: 'x' }) }, { itinerary: day({ intro: 'x' }) }, { itinerary: day({}, { why: 'x' }) }]) assert.notEqual(itineraryTextHash(page(changed)), base, JSON.stringify(changed));
+  for (const same of [{ updatedDate: '2026-02-02' }, { stopsHash: 'z' }, { itinerary: day({ rainSwapSlug: 'z' }) }, { itinerary: day({}, { dwellMin: 90 }) }]) assert.equal(itineraryTextHash(page(same)), base, JSON.stringify(same));
 });
 
 test('needsTranslation: --force -> always translate, even with a matching hash', () => {
@@ -165,6 +181,8 @@ test('assembleI18nFrontmatter: produces exactly the itinerariesI18n schema field
   assert.deepEqual(fm.faq, [{ q: 'Q?', a: 'A.' }]);
   assert.deepEqual(fm.days, [{ label: '라벨', intro: '소개' }]);
   assert.deepEqual(fm.rainWhys, {}, 'rainWhys must always be an empty object — source has no rain prose');
+  const stamped = assembleI18nFrontmatter({ lang: 'ko', slug: 'seoul-1-days', sourceHash: 'hash-1', sourceText: 'text-1', out, stopSlugs: new Set(['a', 'b']) });
+  assert.equal(stamped.sourceText, 'text-1');
 });
 
 test('assembleI18nFrontmatter: whys keys are exactly the union of stop slugs, regardless of what the model returned', () => {

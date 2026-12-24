@@ -1,37 +1,38 @@
 ---
 lang: es
 slug: canberra-3-days
-sourceHash: bc3ee91d6f0f796a797c210531556dba8363f3c2
+sourceHash: b6ff2a006038eccb7236694935990db2969b4039
+sourceText: 485bf921435da11b637323a9662d20d835ee679a
 title: 'Itinerario de 3 días por Canberra: Monumento a la Guerra, miradores y Lanyon Homestead'
-description: Un itinerario de 3 días por Canberra que recorre monumentos nacionales, miradores urbanos, una antigua casa solariega junto al río y el Arboretum Nacional, con una alternativa para días de lluvia incluida para el primer día.
-quickAnswer: Este es un itinerario de 3 días por Canberra que avanza desde el Monumento a la Guerra de Australia y el Mirador de Mount Ainslie, en Campbell, hasta Parkes durante el primer día; sigue hacia Red Hill, Griffith y Tharwa el segundo día; y cruza hacia Acton, el Arboretum y Nicholls el tercer día. Cada día combina una atracción principal con un mirador más tranquilo o un rincón poco conocido, con una alternativa para días de lluvia disponible para el primer día.
+description: Contemple Canberra desde el monte Ainslie y Red Hill, recorra el Memorial de Guerra Australiano y visite una casa solariega junto al río. El último día reserve tiempo para el Arboreto Nacional y el pueblo en miniatura de Cockington Green Gardens.
+quickAnswer: El primer día contemple Anzac Parade desde el monte Ainslie antes de visitar el Memorial de Guerra Australiano y el Antiguo Parlamento. Pase la mañana siguiente en Lanyon Homestead, curiosee en la librería de Manuka y termine en Red Hill. El tercer día vaya del Museo Nacional de Australia al Arboreto Nacional y a Cockington Green Gardens.
 faq:
-  - q: ¿Cómo debería moverme durante este itinerario de 3 días por Canberra?
-    a: Varias paradas están marcadas como fuera de distancia a pie, así que conviene planear desplazamientos en transporte público o en auto entre ellas, especialmente el trayecto más largo de Griffith a Tharwa el segundo día y el que va del museo al Arboretum el tercer día.
+  - q: ¿Cómo me conviene moverme por Canberra?
+    a: Desde el monte Ainslie puede bajar a pie hasta el Memorial de Guerra Australiano en 26 minutos. Use el transporte público o el coche para los trayectos largos, sobre todo de Tharwa a Griffith el segundo día y del Arboreto a Nicholls el tercero.
   - q: ¿Cuál es el mejor momento del día para visitar los miradores?
-    a: El Mirador de Mount Ainslie se disfruta mejor al amanecer o al atardecer, cuando la vista hacia Anzac Parade es más nítida, mientras que el Mirador de Red Hill tiene una ventana más tranquila los fines de semana por la mañana temprano.
-  - q: ¿Es flexible este itinerario si llueve?
-    a: El primer día incluye una alternativa para días de lluvia, así que el tramo de Campbell a Parkes puede ajustarse si cambia el clima.
-  - q: ¿Necesito planear en función de días específicos para visitar Lanyon Homestead?
-    a: Sí, Lanyon Homestead cierra los lunes y martes, así que vale la pena comprobar que la fecha del segundo día no caiga en esos días.
-  - q: ¿Cuánto tiempo debería reservar en cada parada?
-    a: Los tiempos de visita varían desde una breve media hora en el Mirador de Mount Ainslie hasta una tarde completa en Cockington Green Gardens, así que conviene organizar cada día en torno a las paradas principales más largas, como el Monumento a la Guerra, el Museo de la Democracia Australiana y el Museo Nacional de Australia.
+    a: Suba al monte Ainslie al amanecer para ver con claridad cómo se extiende Anzac Parade en línea recta hasta el Parlamento. Para ver el atardecer desde Red Hill, elija un día entre semana si puede. Los fines de semana hay mucha gente hasta bien entrada la noche.
+  - q: ¿Qué puedo visitar bajo techo si llueve?
+    a: Eche un vistazo al plan del día. Cuando hay una alternativa bajo techo a una visita al aire libre, aparece indicada allí.
+  - q: ¿Importa qué día vaya a Lanyon Homestead?
+    a: Sí. Procure que el segundo día del viaje caiga entre miércoles y domingo para poder hacer la visita guiada de Lanyon Homestead por la mañana.
+  - q: ¿Cuánto tiempo debería dedicar a cada visita?
+    a: Reserve media hora para el monte Ainslie, tres horas para el Memorial de Guerra Australiano y dos horas y media para el Antiguo Parlamento. Dedique dos horas a Lanyon Homestead. El último día calcule dos horas y media para el Museo Nacional de Australia, una hora para el Arboreto y algo menos de dos horas para Cockington Green Gardens.
 days:
-  - label: Anzac Parade y la vista desde Mount Ainslie
-    intro: El día comienza en Campbell, en el Monumento a la Guerra de Australia, y continúa hacia el Mirador de Mount Ainslie para disfrutar de la clásica vista que se extiende a lo largo de Anzac Parade. Termina en Parkes, en el Old Parliament House, antigua sede del Parlamento Federal y hoy convertido en museo.
-  - label: Vistas desde lo alto, una librería en Manuka y una casa solariega junto al río
-    intro: El segundo día arranca con la vista panorámica desde Red Hill y luego baja hasta el barrio de Manuka, en Griffith, para curiosear en Paperchain Bookstore. Desde allí, un trayecto más largo hacia el sur lleva a Tharwa para pasar la tarde y la noche en Lanyon Homestead, junto al río Murrumbidgee.
+  - label: Anzac Parade y la vista desde el monte Ainslie
+    intro: Desde el monte Ainslie contemple la línea recta de Anzac Parade y baje a pie al Memorial de Guerra Australiano, en Campbell, para pasar allí el resto de la mañana. Por la tarde diríjase a Parkes para recorrer el Antiguo Parlamento, donde se reunió el Parlamento Federal hasta 1988.
+  - label: La casa junto al río, la librería de Manuka y Red Hill
+    intro: Pase la mañana en Lanyon Homestead, a orillas del río Murrumbidgee, cerca de Tharwa. Regrese a Griffith por la tarde para echar un vistazo a los libros de Paperchain Bookstore, en Manuka. Al atardecer suba al Mirador de Red Hill.
   - label: Historia junto al lago, bosque y un pueblo en miniatura
-    intro: El tercer día comienza en la península de Acton, en el Museo Nacional de Australia, con vistas al lago Burley Griffin. Continúa hacia el Arboretum Nacional, en Forest Drive, y termina en el barrio de Gold Creek, en Nicholls, entre las construcciones en miniatura de Cockington Green Gardens.
+    intro: Pase la mañana en el Museo Nacional de Australia, en la península de Acton, con vistas al lago Burley Griffin. Por la tarde pasee entre los árboles del Arboreto Nacional, en Forest Drive. Después siga hacia el norte hasta Gold Creek, en Nicholls, para recorrer el pueblo en miniatura de Cockington Green Gardens.
 whys:
-  canberra-australian-war-memorial: Es un santuario nacional y uno de los museos más grandes del país, y con tres horas de visita se convierte en el eje de la primera mañana.
-  canberra-mount-ainslie-lookout: Ofrece la vista más emblemática de Canberra, con Anzac Parade extendiéndose directamente hacia el Parlamento, lo que lo convierte en una continuación natural tras el Monumento a la Guerra, justo debajo.
-  canberra-old-parliament-house: Este edificio blanco de 1927 albergó al Parlamento Federal durante 61 años y hoy alberga el Museo de la Democracia Australiana, lo que le da a la tarde suficiente contenido para completar el día.
-  canberra-red-hill-lookout: Un mirador en lo alto, justo al sur del Parlamento, es una forma rápida y tranquila de comenzar el segundo día antes de adentrarse en el sur interior de la ciudad.
-  canberra-paperchain-bookstore: Una librería independiente que funciona desde 1982 en el barrio comercial de Manuka, perfecta para una pausa tranquila y sin prisas por la tarde.
-  canberra-lanyon-homestead: Una casa solariega del siglo XIX con jardines, una cafetería y recorridos por la vivienda junto al río Murrumbidgee, lo suficientemente completa como para llenar el resto del día en Tharwa.
-  canberra-national-museum-of-australia: Ubicado en la península de Acton, junto al lago Burley Griffin, abarca 50.000 años de historia australiana y le da a la mañana una verdadera profundidad.
-  canberra-national-arboretum-canberra: Un paisaje forestal en Forest Drive que ofrece un cambio total de ritmo respecto al museo y mucho espacio para pasear por la tarde.
-  canberra-cockington-green-gardens: Un pueblo en miniatura de larga trayectoria y un parque ajardinado en el barrio de Gold Creek, una manera relajada y extensa de cerrar el viaje.
+  canberra-mount-ainslie-lookout: Al amanecer se distingue con especial claridad el trazado de Anzac Parade hasta el Parlamento. Dedique media hora a las vistas antes de bajar a pie al Memorial de Guerra Australiano.
+  canberra-australian-war-memorial: Cuando llegue al pie del monte Ainslie, dedique tres horas a visitar el recinto nacional de homenaje a los caídos y el museo que se encuentra allí mismo.
+  canberra-old-parliament-house: Dedique la tarde a recorrer el Museo de la Democracia Australiana en el edificio blanco que fue sede del Parlamento Federal durante 61 años. El edificio data de 1927.
+  canberra-lanyon-homestead: Vaya por la mañana para hacer la visita guiada de la casa del siglo XIX. Tendrá tiempo de pasear por los jardines junto al Murrumbidgee antes de regresar a Griffith.
+  canberra-paperchain-bookstore: Eche un vistazo a los estantes de esta librería independiente de Manuka, fundada en 1982. Para curiosear con menos gente, vaya a primera hora de la tarde entre semana o a última hora de la tarde el sábado.
+  canberra-red-hill-lookout: La carretera llega casi hasta la cima de Red Hill, justo al sur del Parlamento. Reserve 45 minutos para contemplar Canberra al atardecer.
+  canberra-national-museum-of-australia: Dedique dos horas y media de la mañana a recorrer 50.000 años de historia australiana a orillas del lago Burley Griffin. Los fines de semana llegue temprano, antes de que el museo se llene a media mañana.
+  canberra-national-arboretum-canberra: Después de una mañana en el museo, dedique una hora a pasear entre los árboles de Forest Drive antes de seguir hacia el norte, rumbo a Nicholls.
+  canberra-cockington-green-gardens: Dedique la última parte de la tarde a observar los detalles de los edificios del pueblo en miniatura. Con algo menos de dos horas también tendrá tiempo de recorrer los jardines.
 rainWhys: {}
 ---

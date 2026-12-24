@@ -249,8 +249,7 @@ const itineraries = defineCollection({
     quickAnswer: z.string(),
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
-    stopsHash: z.string(),     // sha1 of ordered stop slugs — regen/retranslate trigger
-    packedAvailable: z.boolean().default(false), // gate ≥15 (filter option visibility)
+    stopsHash: z.string(),     // sha1 of the plan (slug@slot in order) — regen/retranslate trigger
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     itinerary: z.array(z.object({
       label: z.string(),       // AI: "Palaces & hanok lanes"
@@ -279,6 +278,7 @@ const itinerariesI18n = defineCollection({
     lang: z.enum(['ko', 'ja', 'es', 'zh']),
     slug: z.string(),
     sourceHash: z.string(),    // copy of stopsHash at translation time — staleness check
+    sourceText: z.string().optional(), // itineraryTextHash of the English it was made from
     title: z.string(), description: z.string(), quickAnswer: z.string(),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     days: z.array(z.object({ label: z.string(), intro: z.string() })),
