@@ -16,64 +16,44 @@ test('a show that already took place — the year moved on in the guide — is h
   assert.deepEqual(run(claim, v({ startDate: '2026-01-02', endDate: '2026-01-03', note: 'took place in January 2026' })), { action: 'hold', reason: 'past-event' });
 });
 
-test('a cancelled show is held; a not-found without a cancellation is only reported', () => {
-  const claim = { name: 'Khalid', city: 'Goyang', startDate: '2026-12-05' };
-  assert.deepEqual(run(claim, { status: 'not_found', note: 'Event was cancelled by the official promoter on Nov 23, 2026' }, { country: 'South Korea' }), { action: 'hold', reason: 'cancelled' });
-  assert.equal(run({ name: 'Argentine GP', city: 'Buenos Aires', startDate: '2027-03-01' }, { status: 'not_found', note: 'No Argentine GP exists on the confirmed 2027 F1 calendar' }, { country: 'Argentina' }).action, 'report');
-  // the word without the fact (review, 12-01)
-  for (const note of ['No sign it was cancelled; the act is not playing Manila', 'The show was not cancelled but moved to another city', 'Listed elsewhere rather than postponed']) {
-    assert.equal(run(claim, { status: 'not_found', note }, { country: 'South Korea' }).action, 'report', note);
+// The note is for people. Read as words, "hasn't been cancelled", "cancelled on 3 December
+// 2026" (the day it was announced, or another show's day) and "the January 3 show was
+// cancelled" each took a good guide down in a review of 2026-12-24: the reply names the
+// edition instead.
+test('a show is called off when the reply names this very edition, whatever the note says', () => {
+  const claim = { name: 'Khalid', city: 'Goyang', startDate: '2027-01-20', endDate: '2027-01-24' };
+  const said = (calledOff, more = {}, at = {}) => recheckAction({ claim, country: 'South Korea', today: TODAY, verdict: { status: 'not_found', calledOff, ...more }, applied: { ok: false }, ...at });
+  for (const day of ['2027-01-20', '2027-01']) assert.deepEqual(said(day), { action: 'hold', reason: 'cancelled' }, day);
+  // another night of the run, another show, last year's edition, nothing usable
+  for (const day of ['2027-01-22', '2027-01-03', '2026-12-03', '2026-01-20', '2026-01', '2027-02', '2027', 'yes', true, null, undefined]) assert.equal(said(day).action, 'report', String(day));
+  for (const note of ['The show was cancelled by the promoter.', "The organiser hasn't cancelled the show.", 'Cancellation is possible if it rains.', 'The promoter cancelled the Bangkok concert on 20 November 2026.']) {
+    assert.deepEqual(said(null, { note }), { action: 'report', why: `not found: ${note}` });
   }
-  assert.equal(run(claim, { status: 'not_found', note: 'The concert has been postponed indefinitely by the promoter' }, { country: 'South Korea' }).action, 'hold');
-});
-
-// A date named in the sentence says which edition it is about (review, 12-24).
-test('a cancelled edition of another year, or another night, says nothing about this one', async () => {
-  const claimOn = (startDate, endDate = startDate) => ({ name: 'Festival', city: 'Goyang', startDate, endDate });
-  const said = (startDate, note) => { const r = run(claimOn(startDate), { status: 'not_found', note }, { country: 'South Korea' }); return r.unsure ? 'unsure' : r.action; };
-  const DEC = '2026-12-05', JAN = '2027-01-20';
-  for (const [start, note, what] of [
-    [DEC, 'The 2025 edition was cancelled; no 2026 dates have been announced.', 'report'],
-    [DEC, 'It was cancelled in 2024 and 2025. Nothing is known about this year.', 'report'],
-    [DEC, 'The 2025 edition, which was to draw 5,000 runners, was cancelled.', 'report'],
-    [DEC, 'The concert on 5 December 2025 was cancelled.', 'report'],
-    [DEC, 'The 2024/25 season was called off.', 'report'],
-    [JAN, 'The 2026 edition was cancelled.', 'report'],
-    [JAN, 'The Junior Marathon 2026 was cancelled.', 'report'], // not June, not March
-    [DEC, 'The 2026 edition was cancelled; organisers plan to return in 2027.', 'hold'],
-    [DEC, 'Cancelled: the 2026 race will not take place.', 'hold'],
-    [DEC, 'The 2025 edition was cancelled. The 2026 edition was cancelled too.', 'hold'],
-    [DEC, 'Organisers have cancelled the festival.', 'hold'],
-    [JAN, 'The 2026-27 tour was cancelled.', 'hold'],
-    [JAN, 'The show on 21 January 2027 was cancelled.', 'hold'],
-    [JAN, 'The January 2027 show was cancelled.', 'hold'],
-    // the word "not" about one edition does not cover the other
-    [JAN, 'The 2026 edition was not cancelled. The 2027 edition was cancelled.', 'hold'],
-    [JAN, 'The 2026 edition was cancelled. The 2027 edition was not cancelled.', 'report'],
-    // the day it was announced is not the edition
-    [JAN, 'Cancelled on 24 November 2026 by the promoter.', 'hold'],
-    [JAN, 'The promoter cancelled it on Nov 24, 2026.', 'hold'],
-    [JAN, 'Cancelled (statement of 2026-11-24).', 'hold'],
-    [JAN, 'In November 2026 the show was called off.', 'hold'],
-    [JAN, 'The January 2027 show was cancelled in November 2026.', 'hold'],
-    // two editions in one sentence, another night of the run
-    [DEC, 'The 2025 edition was cancelled and no 2026 dates have been announced.', 'unsure'],
-    [DEC, 'After the 2025 edition, organisers cancelled the 2026 event.', 'unsure'],
-    [JAN, 'The 2026 show went ahead but the promoter cancelled the 2027 show.', 'unsure'],
-    [JAN, 'The concert on 20 November 2026 was cancelled.', 'unsure'],
-    [JAN, 'The promoter cancelled the November 2026 show.', 'unsure'],
-    [JAN, 'The November 2026 show was cancelled. January 2027 tickets are on sale.', 'unsure'],
-    [JAN, 'The January 3, 2027 show was cancelled. The January 20, 2027 show is still on.', 'unsure'],
-  ]) assert.equal(said(start, note), what, note);
-  // unsure: taken down only when the second reply says so too
-  const off = { status: 'not_found', note: 'The November 2026 show was cancelled. January 2027 tickets are on sale.' };
-  const after = async (second, more) => { const r = await road(claimOn(JAN), off, TODAY, { second, ...more }); return [r.asked, r.final.action, r.final.reason ?? !!r.final.again]; };
-  assert.deepEqual(await after(off), [1, 'hold', 'cancelled']);
-  assert.deepEqual(await after({ status: 'not_found', note: 'The promoter cancelled the show.' }), [1, 'hold', 'cancelled']);
-  assert.deepEqual(await after(v({ startDate: JAN, endDate: JAN })), [1, 'report', false], 'on as planned');
-  assert.deepEqual(await after({ status: 'not_found', note: 'Nothing found.' }), [1, 'report', false]);
-  assert.deepEqual(await after(null), [1, 'report', true], 'no answer: the next run asks');
-  assert.deepEqual(await after(off, { budget: { left: 0 } }), [0, 'report', true], 'nobody left to ask');
+  // its days are confirmed, and it is off all the same
+  const both = v({ status: 'confirmed', startDate: '2027-01-20', endDate: '2027-01-24', calledOff: '2027-01-20' });
+  assert.equal(run(claim, both, { country: 'South Korea' }).reason, 'cancelled');
+  // moved to other days: a rewrite, never a hold
+  const moved = v({ startDate: '2027-02-05', endDate: '2027-02-05', calledOff: '2027-01-20' });
+  assert.deepEqual(run(claim, moved, { country: 'South Korea' }), { action: 'rewrite', startDate: '2027-02-05', endDate: '2027-02-05', same: false });
+  // a guide that only knows the month: any day in it
+  const month = { claim: { ...claim, startDate: '2027-01-01', endDate: '2027-01-31' }, placeholder: true };
+  assert.equal(said('2027-01-20', {}, month).action, 'hold');
+  assert.equal(said('2027-02-20', {}, month).action, 'report');
+  // its own month given back as confirmed is no move
+  assert.equal(said('2027-01-16', { ...v({ status: 'confirmed', startDate: '2027-01-01', endDate: '2027-01-31' }) }, { ...month, applied: { ok: true, item: { startDate: '2027-01-01', endDate: '2027-01-31' }, changed: [] } }).action, 'hold');
+  // ... nor is the day it was to be, when that is the day called off
+  assert.equal(said('2027-01-16', { ...v({ startDate: '2027-01-16', endDate: '2027-01-16' }) }, month).action, 'hold');
+  // of a market that comes round, only the guide's very day
+  assert.equal(said('2027-01', { repeats: true }).action, 'report');
+  assert.equal(said('2027-01-16', { repeats: true }, month).action, 'report');
+  assert.equal(said('2027-01-20', { repeats: true }).action, 'hold');
+  // ... and "January" stored as the 1st is not a day; nor need the reply say so in so many words
+  assert.equal(said('2027-01-01', { repeats: true }, month).action, 'report');
+  for (const c of [{ ...claim, name: 'Weekly Market' }, { ...claim, summary: 'Open every Saturday.' }]) {
+    assert.equal(said('2027-01', {}, { claim: c }).action, 'report');
+    assert.equal(said('2027-01-20', {}, { claim: c }).action, 'hold');
+  }
+  assert.equal(said('2027-01-20', {}, { ...month, placeholder: false }).action, 'report');
 });
 
 test('another country is held; another town in the same country is only reported', () => {
@@ -125,6 +105,14 @@ test('an unreadable or source-less verdict changes nothing, and an unreadable on
   for (const [startDate, endDate] of [['2027-02-02', '2027-02-01'], ['2027-01-01', '2026-12-31'], ['2027-01-01', '2027-13-01'], ['2027-02-02', '2027-02-31'], ['2027-02-30', '2027-02-30'], ['2027-02-30', null]]) {
     const broken = run(x, v({ startDate, endDate }));
     assert.deepEqual([broken.action, broken.again], ['report', true], `${startDate}..${endDate}`);
+  }
+});
+
+test('a start day that cannot exist is a slip: asked again, while no day at all is an answer', () => {
+  const claim = { name: 'X', city: 'Singapore', startDate: '2027-01-20' };
+  for (const [startDate, again] of [['2027-13-20', true], ['2027-02-31', true], ['2027-01', undefined], [null, undefined]]) {
+    const r = run(claim, v({ startDate }));
+    assert.deepEqual([r.action, r.again], ['report', again], String(startDate));
   }
 });
 
@@ -280,6 +268,16 @@ test('what a second question is not spent on', async () => {
   for (const [summary, does] of [['Held on the first Friday of each month.', 'report'], ['On the 1st and 3rd Saturdays of the month.', 'report'], ['The last weekend of every month.', 'report'], ['A yearly race on the first Sunday of January.', 'hold']]) {
     assert.equal((await road({ ...weekly, summary }, lastWeek, EVE)).final.action, does, summary);
   }
+  // ... or that the reply says so in its own field
+  assert.equal((await road({ ...weekly, summary: null }, lastWeek, EVE, { second: { ...lastWeek, repeats: true } })).final.action, 'report');
+  assert.equal(await left({ ...weekly, summary: 'A market.' }, { startDate: '2026-12-14', endDate: '2026-12-14', repeats: true }), 'report');
+  // ... nor is a guide to one Saturday stretched to the whole row of them (review, 12-24)
+  const row = { startDate: '2026-12-07', endDate: '2027-01-25', repeats: true };
+  assert.equal(await left({ ...weekly, summary: null }, row), 'report');
+  assert.equal((await road({ ...weekly, summary: null }, v({ ...row, repeats: false }), EVE)).final.action, 'rewrite');
+  const season = v({ startDate: '2026-11-28', endDate: '2027-01-03', repeats: true });
+  assert.equal((await road(fair, season, EVE)).final.action, 'rewrite', 'a season open at weekends has its own first and last day');
+  assert.equal((await road({ ...fair, endDate: '2026-12-01' }, season, EVE, { placeholder: true })).final.action, 'rewrite', 'December stored as the 1st alone is not one day');
   // ... but "open every weekend" says nothing about a season's own first and last day
   assert.equal((await road({ ...fair, summary: 'Open every weekend in December.' }, v({ startDate: '2026-11-28', endDate: '2026-12-27' }), EVE)).final.action, 'rewrite');
 });
@@ -290,18 +288,34 @@ test('a last day a year after the guide\'s own is a misread year, not a longer r
   assert.deepEqual(await to('2028-01-08', '2026-12-04'), [0, 'report']);
   assert.deepEqual(await to('2027-03-31'), [1, 'rewrite 2026-12-05 2027-03-31'], 'a season that runs on to spring');
 });
-test('called off, or held in another country: that stands unless the second reply finds the guide’s own days', async () => {
+test('no guide is taken down on one reply', async () => {
   const claim = { name: 'Khalid', city: 'Goyang', startDate: '2027-01-05', endDate: '2027-01-05' };
-  const off = { status: 'not_found', note: 'The show was cancelled by the promoter.' };
+  const off = { status: 'not_found', calledOff: '2027-01-05', note: 'Called off by the promoter.' };
   const away = v({ startDate: '2027-01-05', endDate: '2027-01-05', city: 'Panama City', country: 'Panama', inClaimedCity: false, inClaimedCountry: false });
   const on = v({ startDate: '2027-01-05', endDate: '2027-01-05' });
-  for (const [said, reason] of [[off, 'cancelled'], [away, 'wrong-country']]) {
-    for (const second of [said, null, { status: 'unconfirmed' }, v({ startDate: '2027-03-05', endDate: '2027-03-05' })]) {
-      const r = await road(claim, said, EVE, { second });
-      assert.deepEqual([r.asked, r.final.action, r.final.reason], [1, 'hold', reason], JSON.stringify(second));
-    }
-    assert.equal((await road(claim, said, EVE, { second: on })).final.action, 'report', 'on as planned after all');
-    assert.equal((await road(claim, said, EVE, { budget: { left: 0 } })).final.action, 'hold', 'nobody left to ask');
+  const elsewhen = v({ startDate: '2027-03-05', endDate: '2027-03-05' });
+  const after = async (said, second, more) => { const r = await road(claim, said, EVE, { second, ...more }); return [r.asked, r.final.action, r.final.reason ?? !!r.final.again]; };
+  // called off: the second reply names this edition too
+  assert.deepEqual(await after(off, off), [1, 'hold', 'cancelled']);
+  for (const second of [on, elsewhen, away, { status: 'unconfirmed' }, { status: 'not_found', note: 'It was cancelled.' }, { ...off, calledOff: '2026-01-05' }]) {
+    assert.deepEqual(await after(off, second), [1, 'report', false], JSON.stringify(second));
+  }
+  // the day in one reply and its month in the other agree; two days of one month do not
+  assert.deepEqual(await after(off, { ...off, calledOff: '2027-01' }), [1, 'hold', 'cancelled']);
+  assert.deepEqual(await after({ ...off, calledOff: '2027-01' }, off), [1, 'hold', 'cancelled']);
+  const month = { name: 'Fair', city: 'C', startDate: '2027-01-01', endDate: '2027-01-31' };
+  for (const [day, does] of [['2027-01-02', 'hold'], ['2027-01-23', 'report']]) {
+    assert.equal((await road(month, { ...off, calledOff: '2027-01-02' }, EVE, { placeholder: true, second: { ...off, calledOff: day } })).final.action, does, day);
+  }
+  // another country: unless the second reply finds the guide's own days
+  for (const second of [away, elsewhen, { status: 'unconfirmed' }]) assert.deepEqual(await after(away, second), [1, 'hold', 'wrong-country'], JSON.stringify(second));
+  assert.deepEqual(await after(away, on), [1, 'report', false], 'on as planned after all');
+  // no second reply, or none that can be read: the next run asks
+  for (const said of [off, away]) {
+    assert.deepEqual(await after(said, null), [1, 'report', true]);
+    for (const status of [null, ['not_found'], 'cancelled']) assert.deepEqual(await after(said, { ...said, status }), [1, 'report', true]);
+    assert.deepEqual(await after(said, v({ startDate: '2027-02-31' })), [1, 'report', true]);
+    assert.deepEqual(await after(said, said, { budget: { left: 0 } }), [0, 'report', true]);
   }
 });
 test('second questions stop at the bound, and what is left over is asked next time', async () => {
@@ -383,6 +397,7 @@ test('a day across New Year is the same edition: the title keeps its year and th
   const src = readFileSync(new URL('../recheck-upcoming-events.mjs', import.meta.url), 'utf8');
   assert.match(src, /const title = same \? g\.data\.title : nextEditionTitle\(/);
   assert.match(src, /const newEdition = !same && \(/);
+  assert.match(src, /if \(newEdition\) \{\s+Object\.assign\(changes, \{ eventOffers: DELETE, eventOrganizer: DELETE, eventPerformer: DELETE \}\);\s+\}/);
 });
 test('a hall is stored only for the very dates of a guide that has none', () => {
   const claim = { startDate: '2027-01-19', endDate: '2027-01-20', venue: null };

@@ -21,6 +21,8 @@ import { normalizeOffer } from '../../src/lib/eventOffers.mjs';
 
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
 const isIso = (s) => ISO.test(String(s ?? '')) && !Number.isNaN(Date.parse(`${s}T00:00:00Z`));
+/** A day that exists: "2027-02-31" reads back as another one. */
+export const isDay = (s) => isIso(s) && new Date(`${s}T00:00:00Z`).toISOString().slice(0, 10) === s;
 const fold = (s) => String(s ?? '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 
 // Any script: `fold` empties "東京ドーム", so a guide without a hall never got it.
@@ -41,19 +43,36 @@ export function verifyPrompt(item, country) {
     `Claim: ${JSON.stringify(claim)}\n\n` +
     `Search the web for THIS edition of the event in THIS city. Trust, in order: the organiser's or artist's official site or official social account, the official ticketing page, then reputable news. ` +
     `A listing aggregator, an old edition's page, a resale site or a "tour dates" fan list is not enough on its own. ` +
+    (claim.startDate ? '' : `The claim leaves the dates out on purpose: find the current or next edition yourself and give its days as "corrected"; "unconfirmed" when you cannot tell which occurrence is meant.\n`) +
     `Decide:\n` +
     `- "confirmed": a source states this edition's dates and city, and they match the claim.\n` +
     `- "corrected": a source states this edition's dates, city or venue and at least one differs from the claim — give the source's values.\n` +
     `- "unconfirmed": the event exists but no source states dates for this edition (e.g. next year's dates are not announced yet, only last year's are).\n` +
     `- "not_found": no source shows this event happening in this city around these dates (the act is not playing there, or it was a different city or year).\n` +
     `Respond with ONLY one JSON object, no prose, no code fence: ` +
-    `{"status":"confirmed|corrected|unconfirmed|not_found","startDate":"YYYY-MM-DD or null","endDate":"YYYY-MM-DD or null (last day; same as startDate if one day)","city":"the city it is held in, or null","country":"the country it is held in, or null","inClaimedCity":true if it is held in the claimed city (any spelling or language of the same city) else false,"inClaimedCountry":true or false,"venue":"the named venue as the source names it, or null","sourceUrl":"the page that states the dates, or null","ticketUrl":"the page where tickets for THIS edition are sold by the organiser, the venue or the ticket seller a source names as the official one, or null; never a resale site, a listing or a news article, and never a guess","summary":"1-2 factual sentences: what, where, when — using the source's facts","note":"one short line: what differed, or why unconfirmed"}. ` +
+    `{"status":"confirmed|corrected|unconfirmed|not_found","startDate":"YYYY-MM-DD or null","endDate":"YYYY-MM-DD or null (last day; same as startDate if one day)","city":"the city it is held in, or null","country":"the country it is held in, or null","inClaimedCity":true if it is held in the claimed city (any spelling or language of the same city) else false,"inClaimedCountry":true or false,"venue":"the named venue as the source names it, or null","sourceUrl":"the page that states the dates, or null","ticketUrl":"the page where tickets for THIS edition are sold by the organiser, the venue or the ticket seller a source names as the official one, or null; never a resale site, a listing or a news article, and never a guess","calledOff":"the first day (YYYY-MM-DD, or YYYY-MM when only the month is stated) of the edition in this city that the organiser, the venue or the official ticket seller has called off altogether, or postponed without a new date; null when none of them says so, when only one night of several is off, or when it was another year's edition","repeats":true if it comes round more than once a year in this city, each time an event of its own (a weekly or monthly market, a club's home games), else false; one run of days or nights is one event,"summary":"1-2 factual sentences: what, where, when — using the source's facts","note":"one short line: what differed, or why unconfirmed"}. ` +
     `For several dates (e.g. concerts on 18, 19 and 22 January) give the first as startDate and the last as endDate and list them in summary. A concert that sells out often gains an extra night weeks after the first announcement, before or after the original ones: look for added shows, and count them. Never guess a date.`
   );
 }
 
 /** The verdict object in a reply (the first JSON object with a "status"), or null. */
 export const parseVerdict = (text) => objectInText(text, 'status');
+
+/**
+ * Has the very edition of this claim been called off? The reply gives the first day
+ * of the edition that was. Reading it out of the note instead ("hasn't been
+ * cancelled", "the January 3 show was", "cancelled on 3 December") took a good guide
+ * down in one way or another in every review of 2026-12-24.
+ * @param {{ startDate?: string, endDate?: string }} claim
+ * @param {boolean} [monthOnly] the claim only knows its month: any day in it counts.
+ */
+export function calledOff(verdict, claim, monthOnly = false) {
+  const day = String(verdict?.calledOff ?? ''), start = String(claim?.startDate ?? '');
+  if (!isIso(start)) return false;
+  const inMonths = (m) => m >= start.slice(0, 7) && m <= String(claim.endDate || start).slice(0, 7);
+  if (/^\d{4}-\d{2}$/.test(day)) return inMonths(day);
+  return isDay(day) && (day === start || (monthOnly && inMonths(day.slice(0, 7))));
+}
 
 const sameCity = (a, b) => {
   const x = fold(a), y = fold(b);
@@ -79,6 +98,9 @@ export function humanDate(start, end) {
  */
 export function applyVerdict(item, verdict, country) {
   if (!verdict) return { ok: false, why: 'no usable verification reply' };
+  // Off on the very days the reply gives. "The January date is off, it is in February
+  // now" is another matter: that is moved.
+  if (calledOff(verdict, verdict)) return { ok: false, why: `called off${verdict.note ? ` — ${String(verdict.note).slice(0, 140)}` : ''}` };
   const status = String(verdict.status || '').toLowerCase();
   if (status !== 'confirmed' && status !== 'corrected') {
     return { ok: false, why: `${status || 'no status'}${verdict.note ? ` — ${String(verdict.note).slice(0, 140)}` : ''}` };
@@ -109,8 +131,9 @@ export function applyVerdict(item, verdict, country) {
   if (changed.length && typeof verdict.summary === 'string' && verdict.summary.trim().length > 20) out.summary = verdict.summary.trim();
   // Where tickets are sold, when the same search saw it (2026-12-22: 6 of 61
   // upcoming competitions had a ticket page, so their button read "official
-  // site" or was missing). normalizeOffer refuses resellers and listings.
-  if (!normalizeOffer({ url: out.ticketUrl })?.url) {
+  // site" or was missing). normalizeOffer refuses resellers and listings. On other
+  // days than claimed, the page seen with the right ones is the one to link.
+  if (start !== item.startDate || !normalizeOffer({ url: out.ticketUrl })?.url) {
     const offer = normalizeOffer({ url: verdict.ticketUrl });
     if (offer?.url) out.ticketUrl = offer.url;
   }

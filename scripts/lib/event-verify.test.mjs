@@ -4,7 +4,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { applyVerdict, parseVerdict, humanDate, verifyPrompt } from './event-verify.mjs';
+import { applyVerdict, calledOff, parseVerdict, humanDate, verifyPrompt } from './event-verify.mjs';
 
 const V = (o) => ({ inClaimedCity: true, inClaimedCountry: true, sourceUrl: 'https://example.org/x', summary: 'The source summary of what, where and when.', ...o });
 
@@ -63,6 +63,37 @@ test('unconfirmed, not found, no source, no date, other city: not written', () =
     V({ status: 'corrected', startDate: '2027-01-07', city: 'Mumbai', inClaimedCity: false }),
     null,
   ]) assert.equal(applyVerdict(item, v, 'India').ok, false, JSON.stringify(v));
+});
+
+test('an event that has been called off is not written, whichever days it was to have', () => {
+  const item = { name: 'X', city: 'Seoul', startDate: '2027-01-07', endDate: '2027-01-09' };
+  const on = (o) => applyVerdict(item, V({ status: 'confirmed', startDate: '2027-01-07', endDate: '2027-01-09', ...o }), 'South Korea');
+  assert.equal(on({ calledOff: '2027-01-07', note: 'The promoter says so.' }).why, 'called off — The promoter says so.');
+  assert.equal(on({ calledOff: '2027-01' }).why, 'called off');
+  assert.equal(on({ status: 'corrected', startDate: '2027-02-05', endDate: '2027-02-05', calledOff: '2027-02-05' }).ok, false, 'the right days, and off');
+  // another year's edition, one night of three, nothing usable
+  for (const day of ['2026-01-07', '2027-01-08', '2027-02', '2027-13-07', 'null', '', null, undefined, false, true]) assert.equal(on({ calledOff: day }).ok, true, String(day));
+  // a claim across two months, one that only knows its month, and one without days
+  assert.equal(calledOff({ calledOff: '2027-01' }, { startDate: '2026-12-30', endDate: '2027-01-02' }), true);
+  assert.equal(calledOff({ calledOff: '2027-01-08' }, item, true), true);
+  assert.equal(calledOff({ calledOff: '2027-01-07' }, { startDate: null }), false);
+  assert.equal(calledOff({ calledOff: '2027-01' }, { startDate: null, endDate: '2027-01-09' }), false);
+  // a day that does not exist names no edition
+  assert.equal(calledOff({ calledOff: '2027-02-31' }, { startDate: '2027-02-01', endDate: '2027-02-28' }, true), false);
+  assert.equal(calledOff({ calledOff: '2027-02-28' }, { startDate: '2027-02-01', endDate: '2027-02-28' }, true), true);
+  // the day claimed is off because it moved: the new days are written
+  assert.equal(on({ status: 'corrected', startDate: '2027-02-05', endDate: '2027-02-05', calledOff: '2027-01-07' }).item.startDate, '2027-02-05');
+  assert.equal(calledOff({ calledOff: '' }, { startDate: '' }), false);
+  // the right days bring their own ticket page; the claimed ones keep theirs
+  const sold = (o) => applyVerdict({ ...item, ticketUrl: 'https://tickets.example.org/7' }, V({ status: 'corrected', startDate: '2027-01-07', endDate: '2027-01-09', ticketUrl: 'https://tickets.example.org/new', ...o }), 'South Korea').item.ticketUrl;
+  assert.equal(sold({ startDate: '2027-02-05', endDate: '2027-02-05', calledOff: '2027-01-07' }), 'https://tickets.example.org/new');
+  assert.equal(sold({ startDate: '2027-02-05', endDate: '2027-02-05', ticketUrl: null }), 'https://tickets.example.org/7');
+  assert.equal(sold({}), 'https://tickets.example.org/7');
+  // the second question has no dates to compare with
+  assert.match(verifyPrompt({ ...item, startDate: null, endDate: null }, 'South Korea'), /leaves the dates out on purpose/);
+  assert.doesNotMatch(verifyPrompt(item, 'South Korea'), /leaves the dates out on purpose/);
+  const asked = verifyPrompt(item, 'South Korea');
+  for (const field of ['"calledOff":"the first day (YYYY-MM-DD', 'when only one night of several is off', '"repeats":true if']) assert.ok(asked.includes(field), field);
 });
 
 test('without the booleans, place names fall back to the strings', () => {

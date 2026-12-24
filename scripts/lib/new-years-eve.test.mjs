@@ -11,6 +11,9 @@ test('31 December is not the last night of the lunar year', () => {
     ['zh', '每年除夕午夜，普信阁都会敲钟。', '每年跨年夜午夜，普信阁都会敲钟。'],
     ['zh', '除夕夜普信阁有什么活动？', '跨年夜普信阁有什么活动？'],
     ['zh', '除夕之夜，维港两岸挤满了人。', '跨年夜，维港两岸挤满了人。'],
+    ['zh', '除夕之际，地铁延长运营。', '跨年夜之际，地铁延长运营。'],
+    ['zh', '除夕之所以拥挤，是因为有烟花。', '跨年夜之所以拥挤，是因为有烟花。'],
+    ['zh', '详情见 https://example.org/。除夕夜地铁延长运营。', '详情见 https://example.org/。跨年夜地铁延长运营。'],
     ['ko', '섣달그믐에는 바로 근처에서 종을 칩니다.', '12월 31일에는 바로 근처에서 종을 칩니다.'],
     ['ko', '섣달 그믐날 밤에는 지하철이 늦게까지 다닙니다.', '12월 31일 밤에는 지하철이 늦게까지 다닙니다.'],
     ['ko', '마지막 날은 12월 31일 섣달그믐입니다.', '마지막 날은 12월 31일입니다.'],
@@ -22,6 +25,10 @@ test('31 December is not the last night of the lunar year', () => {
     // where a link goes stays as it is
     ['ko', '[섣달그믐 안내](https://example.com/섣달그믐)를 보세요.', '[12월 31일 안내](https://example.com/섣달그믐)를 보세요.'],
     ['zh', '[除夕](/zh/除夕/)活动，见 https://example.com/除夕 页面', '[跨年夜](/zh/除夕/)活动，见 https://example.com/除夕 页面'],
+    ['zh', '[除夕](/zh/除夕/ "除夕活动")当晚见', '[跨年夜](/zh/除夕/ "除夕活动")当晚见'],
+    // one sentence means the 31st, the other says it means the lunar one
+    ['ko', '섣달그믐에는 종을 칩니다. 설날 전날인 섣달그믐에는 쉽니다.', '12월 31일에는 종을 칩니다. 설날 전날인 섣달그믐에는 쉽니다.'],
+    ['zh', '除夕敲钟。农历除夕休息。', '跨年夜敲钟。农历除夕休息。'],
     ['ko', '## 섣달그믐 밤\n\n첫날은 섣달그믐입니다.\n끝.', '## 12월 31일 밤\n\n첫날은 12월 31일입니다.\n끝.'],
   ]) {
     assert.equal(isWrongEve(before, lang, EN), true, before);
@@ -32,10 +39,18 @@ test('31 December is not the last night of the lunar year', () => {
 });
 
 test('the lunar eve keeps its name, and so do the languages whose word means the 31st', () => {
-  for (const english of ['The Lunar New Year fair closes after midnight.', 'Chinese New Year in Kuala Lumpur', 'Tết in Saigon', 'The Year of the Goat begins on February 6.', 'Closed on Seollal.', 'The eve of the new lunar year', "Korean New Year's Eve in February", 'CNY Eve in Chinatown']) {
+  for (const english of ['The Lunar New Year fair closes after midnight.', 'Chinese New Year in Kuala Lumpur', 'Tết in Saigon', 'The Year of the Goat begins on February 6.', 'Closed on Seollal.', 'The eve of the new lunar year', 'Closed on the eve of Seol-lal.', "New Year's Eve of the lunisolar calendar", 'By the luni-solar calendar', "Korean New Year's Eve in February", 'CNY Eve in Chinatown']) {
     assert.equal(solarEve('除夕夜', 'zh', english), '除夕夜', english);
     assert.equal(solarEve('섣달그믐 밤', 'ko', english), '섣달그믐 밤', english);
   }
+  // the translation itself says which one it means
+  for (const [lang, text] of [['ko', '설날 전날인 섣달그믐에는 문을 닫습니다.'], ['ko', '음력 섣달그믐'], ['zh', '农历除夕，商店提早关门。'], ['zh', '春节前的除夕夜'], ['zh', '農曆除夕']]) {
+    assert.equal(solarEve(text, lang, EN), text);
+    assert.equal(isWrongEve(text, lang, EN), false);
+  }
+  // a link in the sentence does not hide what it says, and two words are not one
+  for (const [lang, text] of [['ko', '[설날](/holidays/) 전날인 섣달그믐에는 쉽니다.'], ['zh', '[春节期间](/holidays/)的除夕夜，地铁提前收车。'], ['zh', '用偏光镜可以消除夕阳在水面上的反光。'], ['zh', '去除夕照'], ['zh', '除夕陽外']]) assert.equal(solarEve(text, lang, EN), text);
+  assert.equal(solarEve('除夕照常营业。', 'zh', EN), '跨年夜照常营业。');
   assert.equal(solarEve('大晦日の夜', 'ja', EN), '大晦日の夜');
   assert.equal(solarEve('Nochevieja', 'es', EN), 'Nochevieja');
   assert.equal(solarEve(undefined, 'zh', EN), undefined);

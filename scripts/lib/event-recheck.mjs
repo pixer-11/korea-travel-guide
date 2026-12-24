@@ -11,7 +11,7 @@
 //
 // The rules are the ones applied by hand that night, and only where the
 // verdict was reliable:
-//   hold  'cancelled'     — the search says it was cancelled or postponed
+//   hold  'cancelled'     — two replies name this very edition as called off
 //   hold  'wrong-country' — held in another country (not just a nearby town)
 //   hold  'past-event'    — the source's edition already took place
 //   rewrite               — it takes place on other days
@@ -25,11 +25,9 @@
 // Nothing of this is done on one reply: the event is asked about a second time
 // without the guide's dates, and both replies go through these rules (recheck, below).
 import { isMonthPlaceholder } from '../../src/lib/eventDates.mjs';
-import { applyVerdict, sameVenue } from './event-verify.mjs';
+import { applyVerdict, calledOff, isDay, sameVenue } from './event-verify.mjs';
 
 const ISO = /^\d{4}-\d{2}-\d{2}$/;
-/** A day that exists: "2027-02-31" reads back as another one. */
-const isDay = (x) => ISO.test(String(x ?? '')) && !Number.isNaN(Date.parse(`${x}T00:00:00Z`)) && new Date(`${x}T00:00:00Z`).toISOString().slice(0, 10) === x;
 const days = (a, b) => Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 864e5);
 const monthEnd = (iso) => new Date(Date.UTC(Number(iso.slice(0, 4)), Number(iso.slice(5, 7)), 0)).toISOString().slice(0, 10);
 /** The last day a claim covers. "Sometime in December" is stored as the 1st, with or without the 31st. */
@@ -43,57 +41,25 @@ export const sameEdition = (claim, start, end, { recurring = false, placeholder 
   Math.max(days(lastDay(claim, placeholder), start), days(end, claim.startDate)) <= (recurring ? 3 : 7);
 /** The guide or the source says it comes round every week or month: another date is another occurrence. */
 const REPEATS = /\b(?:every|each) (?:week(?:end)?|month|(?:(?:first|second|third|fourth|last|other) )?(?:mon|tues|wednes|thurs|fri|satur|sun)day)s?\b|\b(?:weekly|fortnightly|monthly)\b|\b(?:first|second|third|fourth|fifth|last|[1-5](?:st|nd|rd|th)) (?:(?:mon|tues|wednes|thurs|fri|satur|sun)day|weekend)s? (?:of|in) (?:the|each|every) month\b/i;
-const CANCEL = /\b(cancel{1,2}(?:ed|ation|s)?|postpon(?:ed|ement)|called off|scrapped)\b/i;
-// "no sign it was cancelled", "not cancelled", "rather than postponed": the
-// word is there and the fact is not (review, 12-01). A negation within the
-// few words before it makes the note a report, not a hold.
-const NEGATED_CANCEL = /\b(?:no|not|never|nor|without|rather than|neither)\b(?:\W+\w+){0,4}?\W+(?:cancel|postpon|called off|scrapped)/i;
-/**
- * Called off, and is it this edition? true, false, or 'unsure', which only a second
- * reply settles: "the 2025 edition was cancelled and no 2026 dates are out" speaks of
- * two (review, 12-24), and "the January 3 show was cancelled" may be another night.
- * The day it was announced ("cancelled by the promoter on 23 November 2026", "On 23
- * November 2026 the show was called off") is no edition's date.
- */
-const DATES = /\b(20\d{2}-\d{2}-\d{2})\b|\b(?:(\d{1,2})(?:st|nd|rd|th)?\s+)?(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?(?:\s+(\d{1,2})(?:st|nd|rd|th)?)?,?\s+(20\d{2})\b|\b(20\d{2})(?:[-–/](\d{2}))?\b/gi;
-const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
-function saysCancelled(text, claim, today) {
-  const start = claim?.startDate, end = claim?.endDate || start;
-  const years = [start, end].map((d) => String(d ?? '').slice(0, 4));
-  /** Is the date named in the note the guide's own? null: the day it was announced. */
-  const own = (m, sentence) => {
-    const [, iso, before, month, after, monthYear, year, second] = m;
-    if (year) return years.includes(year) || (!!second && years.includes(`20${second}`));
-    const day = iso ? iso.slice(8) : (before ?? after)?.padStart(2, '0');
-    const named = iso ?? `${monthYear}-${String(MONTHS.indexOf(month.slice(0, 3).toLowerCase()) + 1).padStart(2, '0')}-${day ?? '01'}`;
-    if (day ? isDay(named) && isDay(start) && days(start, named) >= -7 && days(end, named) <= 7 : years.includes(monthYear)) return true;
-    const since = days(named, today), recent = since >= 0 && since < 240, lead = sentence.slice(0, m.index);
-    if (recent && /(?:\b(?:on|in|of|since|dated)\s+|\()$/i.test(lead) && (CANCEL.test(lead) || /^\W*(?:on|in)\s+$/i.test(lead))) return null;
-    return years.includes(named.slice(0, 4)) || recent ? 'unsure' : false;
-  };
-  const said = text.split(/(?<=[.!?;])\s+/).filter((s) => CANCEL.test(s) && !NEGATED_CANCEL.test(s)).map((s) => {
-    const named = [...s.matchAll(DATES)].map((m) => own(m, s)).filter((x) => x !== null);
-    if (named.every((x) => x === true)) return true; // or no date at all
-    return named.every((x) => x === false) ? false : 'unsure';
-  });
-  return said.includes(true) || (said.includes('unsure') && 'unsure');
-}
 
 /**
  * What one reply asks for.
  * @param {{ claim: {startDate:string,endDate?:string,name?:string,summary?:string|null}, country?: string, recurring?: boolean, placeholder?: boolean, verdict: object|null, applied: {ok:boolean, why?:string, item?:object, changed?:string[]}, today: string }} x
  *   placeholder: the guide only knows the month (lib/eventDates isMonthPlaceholder).
- * @returns {{ action: 'hold', reason: string, unsure?: true } | { action: 'rewrite', startDate: string, endDate: string, same: boolean } | { action: 'stamp' } | { action: 'report', why: string, again?: true }}
+ * @returns {{ action: 'hold', reason: string } | { action: 'rewrite', startDate: string, endDate: string, same: boolean } | { action: 'stamp' } | { action: 'report', why: string, again?: true }}
  *   again: not an answer, so it is not noted and the next run asks.
  */
 export function recheckAction({ claim, country = '', recurring = false, placeholder = false, verdict, applied, today }) {
-  if (!verdict) return { action: 'report', why: 'no readable verdict', again: true };
-  const text = `${verdict.note ?? ''} ${verdict.summary ?? ''}`;
-  if (verdict.status === 'not_found') {
-    const off = saysCancelled(text, claim, today);
-    if (off) return { action: 'hold', reason: 'cancelled', ...(off === 'unsure' && { unsure: true }) };
-    return { action: 'report', why: `not found: ${String(verdict.note ?? '').slice(0, 140)}` };
-  }
+  const status = typeof verdict?.status === 'string' ? verdict.status.toLowerCase() : '';
+  if (!/^(confirmed|corrected|unconfirmed|not_found)$/.test(status)) return { action: 'report', why: 'no readable verdict', again: true };
+  const comesRound = verdict.repeats === true || REPEATS.test(`${claim.name ?? ''} ${claim.summary ?? ''} ${verdict.note ?? ''} ${verdict.summary ?? ''}`);
+  // An event whose days are confirmed can still be off. One the reply has other days
+  // for was moved, which is a rewrite.
+  const sourced = status === 'confirmed' || status === 'corrected';
+  const moved = sourced && isDay(verdict.startDate) && verdict.startDate !== claim.startDate && !calledOff(verdict, verdict);
+  // Of a market that comes round, only the guide's very day, and it must know one.
+  if (!moved && calledOff(verdict, claim, placeholder) && (!comesRound || (!placeholder && verdict.calledOff === claim.startDate))) return { action: 'hold', reason: 'cancelled' };
+  if (status === 'not_found') return { action: 'report', why: `not found: ${String(verdict.note ?? '').slice(0, 140)}` };
   if (!applied?.ok) {
     // Only a sourced verdict naming a country that is not the guide's own,
     // under any spelling ("Hong Kong SAR" is Hong Kong, "UAE" is the UAE).
@@ -102,9 +68,10 @@ export function recheckAction({ claim, country = '', recurring = false, placehol
     const named = ALIAS[fold(verdict.country)] || fold(verdict.country);
     const own = fold(country);
     const sameCountry = !!named && !!own && (named.includes(own) || own.includes(named));
-    if (verdict.inClaimedCountry === false && named && !sameCountry && /^(confirmed|corrected)$/.test(String(verdict.status))
+    if (verdict.inClaimedCountry === false && named && !sameCountry && sourced
       && /^https?:\/\//.test(String(verdict.sourceUrl ?? ''))) return { action: 'hold', reason: 'wrong-country' };
-    return { action: 'report', why: applied?.why || 'refused' };
+    // "2027-13-20" is a slip, not an answer.
+    return { action: 'report', why: applied?.why || 'refused', ...(ISO.test(String(verdict.startDate ?? '')) && !isDay(verdict.startDate) && { again: true }) };
   }
   // A day that does not exist, or a last day before the first: applyVerdict reads
   // that as "one day", which may even be the guide's own (review, 12-24).
@@ -129,8 +96,10 @@ export function recheckAction({ claim, country = '', recurring = false, placehol
   // the page or by the reader (review, 12-24).
   const late = days(ownEnd, end);
   if (Math.abs(shift) <= 7 && late >= 330 && late <= 400) return { action: 'report', why: `the last day is a year off: ${other}` };
+  // Days that do not meet the guide's, or a guide to one day told the whole series.
   const apart = days(lastDay(claim, placeholder), start) > 0 || days(end, claim.startDate) > 0;
-  if (apart && REPEATS.test(`${claim.name ?? ''} ${claim.summary ?? ''} ${text}`)) return { action: 'report', why: `it repeats, so another date is another occurrence: ${other}` };
+  const oneDay = !placeholder && claim.startDate === ownEnd;
+  if ((apart || oneDay) && comesRound) return { action: 'report', why: `it repeats, so another date is another occurrence: ${other}` };
   // Fewer days than the guide's own, inside them, are mostly a report on the
   // opening night, and dropping a real night is the worse mistake: left alone.
   // Not when the guide only knows the month, nor when the source gives a run of
@@ -181,15 +150,16 @@ export async function recheck({ claim, country = '', recurring = false, placehol
   const report = (why, more) => ({ ...first, act: { action: 'report', why, ...more } });
   const again = async () => { budget.left -= 1; return judge(await ask({ ...claim, startDate: null, endDate: null, summary: null })); };
 
-  // Called off, or held in another country: that stands unless the second reply
-  // comes up with the guide's own days by itself. A note that may speak of another
-  // edition needs a second reply that says "called off" too.
+  // A held guide is never asked about again, so none is held on one reply. Called
+  // off: both replies name this very edition. Another country: that stands unless
+  // the second reply comes up with the guide's own days by itself.
   if (act.action === 'hold' && act.reason !== 'past-event') {
     const second = budget.left > 0 ? await again() : null;
-    if (act.unsure && second?.act.reason !== act.reason) {
-      return report(`cancelled, but which edition: ${String(verdict.note ?? '').slice(0, 140)}`, (!second?.verdict || second.act.again) && { again: true });
-    }
-    return second?.act.action === 'stamp' ? report(`${act.reason} per one reply, on as planned per the other: ${span(second)}`) : first;
+    if (!second?.verdict || second.act.again) return report(`${act.reason} per one reply, no second one: ${String(verdict.note ?? '').slice(0, 140)}`, { again: true });
+    // The same day, or one of them the month of the other.
+    const [a, b] = [verdict, second.verdict].map((r) => String(r.calledOff ?? ''));
+    const stands = act.reason === 'cancelled' ? second.act.reason === act.reason && (a.startsWith(b) || b.startsWith(a)) : second.act.action !== 'stamp';
+    return stands ? first : report(`${act.reason} per one reply, not per the other (${second.act.why || `${second.act.action} ${span(second)}`}): ${String(verdict.note ?? '').slice(0, 140)}`);
   }
 
   const told = `${span(first)} (the guide has ${claim.startDate}..${claim.endDate || claim.startDate})`;
