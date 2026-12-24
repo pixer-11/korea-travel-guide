@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: cologne-ihf-men-s-handball-world-championship-2027-final
-srcHash: '42fb60eb5960'
+srcHash: 'a233690ba923'
 title: IHF男子ハンドボール世界選手権2027（決勝）：日程・チケット・会場（ケルン）
 description: IHF男子ハンドボール世界選手権2027の決勝は2027年1月31日、会場はケルンのドイツ（Deutz）地区にあるランクセス・アリーナです。ドイツ国内の6都市を舞台とする大会（会期は1月13日〜31日）を締めくくる一戦です。
 quickAnswer: IHF男子ハンドボール世界選手権2027の決勝は2027年1月31日、会場はケルンのドイツ（Deutz）地区にあるランクセス・アリーナ（Lanxess Arena）です。大会の会期は1月13日〜31日で、ドイツ国内の6都市が舞台となり、この一戦が最終日を飾ります。公式チケットはエベンティム（Eventim、eventim.de）で販売されており、日程は国際ハンドボール連盟がihf.infoで公開しています。

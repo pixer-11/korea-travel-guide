@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cologne-ihf-men-s-handball-world-championship-2027-final
-srcHash: '42fb60eb5960'
+srcHash: 'a233690ba923'
 title: 'Final del Campeonato Mundial de Balonmano Masculino IHF 2027: fechas, entradas y sede (Colonia)'
 description: La final del Campeonato Mundial de Balonmano Masculino IHF 2027 es el 31 de enero de 2027 en el Lanxess Arena, en el barrio de Deutz (Colonia). Con ella termina un torneo que abarca del 13 al 31 de enero en seis ciudades alemanas.
 quickAnswer: La final del Campeonato Mundial de Balonmano Masculino IHF 2027 es el 31 de enero de 2027 en el Lanxess Arena, situado en el barrio colonés de Deutz. Pone el broche a un torneo repartido entre seis ciudades alemanas, que abarca del 13 al 31 de enero. Eventim (eventim.de) vende las entradas oficiales, y la Federación Internacional de Balonmano publica el calendario en ihf.info.

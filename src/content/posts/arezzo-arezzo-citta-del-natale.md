@@ -1,6 +1,6 @@
 ---
 title: 'Arezzo Città del Natale: Dates, Tickets & Venue (Arezzo)'
-description: Arezzo Città del Natale runs from November 14, 2026 to January 6, 2027 in Arezzo's old town in Tuscany, spread across Piazza Grande, the Fortezza Medicea and Parco Il Prato.
+description: Arezzo Città del Natale is on from November 14, 2026 to January 6, 2027 in the Tuscan town's old centre. The Tyrolean market in Piazza Grande closes earlier, on December 27.
 country: Italy
 region: Arezzo
 category: event
@@ -25,23 +25,25 @@ gallery: []
 tags:
   - arezzo
   - event
-quickAnswer: Arezzo Città del Natale runs from November 14, 2026 to January 6, 2027 in Arezzo's old town in Tuscany, spread across Piazza Grande, the Fortezza Medicea and Parco Il Prato. Expect a Tyrolean-style Christmas market and light shows. The organiser publishes ticket details for any paid attractions on its official site.
+quickAnswer: Arezzo Città del Natale is on from November 14, 2026 to January 6, 2027 in Arezzo's old town in Tuscany. The Tyrolean market in Piazza Grande closes earlier, on December 27. The big Christmas market in Parco Il Prato and Santa's house in the Fortezza Medicea go on to January 6. The markets are free to walk through, and some attractions have a ticket.
 faq:
   - q: When is Arezzo Città del Natale 2026?
-    a: It runs from November 14, 2026 to January 6, 2027, ending on Epiphany.
+    a: 'From November 14, 2026 to January 6, 2027, ending on Epiphany. The Tyrolean market in Piazza Grande has its own dates, November 14 to December 27: Thursday to Sunday at first, then every day from December 17.'
   - q: Where in Arezzo does the festival take place?
-    a: 'In three venues in the upper old town: Piazza Grande, where the Tyrolean-style market is held, Parco Il Prato, and the Fortezza Medicea at the top of the hill.'
+    a: In three venues in the upper old town. Piazza Grande has the Tyrolean market until December 27. Parco Il Prato has the Grande Mercatino di Natale, a Ferris wheel and an ice rink. The Fortezza Medicea, at the top of the hill, has Santa's house.
   - q: How do I get there from Florence?
     a: Regional trains from Florence Santa Maria Novella reach Arezzo station in roughly an hour. From the station, walk up Corso Italia to the old centre. Drivers often park at the Pietri car park and take the public escalators up to the cathedral area.
   - q: Do I need tickets?
-    a: The market is held in public squares and parkland. For any attractions that charge entry, the organiser publishes ticket details on the festival's official site.
+    a: Not for the markets, and not for the light projections in Piazza Grande. Some attractions have an entry ticket, and the festival's official site lists them one by one.
   - q: How long should I spend there?
-    a: Most visitors spend an afternoon and an evening. They see the market in Piazza Grande in daylight, then walk up through Parco Il Prato to the Fortezza Medicea for the light shows after dark.
+    a: An afternoon and an evening cover it. See Parco Il Prato and the fortress first, then walk down to Piazza Grande, where projections light up the façades from 5pm to 9pm while the Tyrolean market is on.
 aiGenerated: true
 draft: false
 eventOrganizer:
   name: Fondazione Arezzo Intour
-  url: https://www.arezzointour.it/
+  url: https://www.arezzocittadelnatale.it/
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Three venues on one hill
@@ -54,20 +56,20 @@ That layout shapes the visit. Most people do it as one uphill walk, starting amo
 
 Piazza Grande is the centre of the festival. It is a sloping, uneven square, paved in stone and noticeably steeper at one end. Giorgio Vasari's long arcaded Palazzo delle Logge closes off the top side. The stone apse of the Pieve di Santa Maria backs onto the lower corner.
 
-The Tyrolean-style market brings a little South Tyrol into Tuscany. Markets in this style usually mean:
+The Tyrolean market brings a little South Tyrol into Tuscany, with more than forty wooden chalets. It has its own, shorter season: November 14 to December 27, from 10am to 9pm. At first it opens Thursday to Sunday, and from December 17 every day. On December 24 it closes at 6pm, and on December 25 it opens at 11am. Expect:
 
 - wooden chalet stalls set in rows
 - mountain food such as speck, strudel and sausages
 - mulled wine, called *vin brulé* in Italian
 - handmade decorations and gifts
 
-The square's slope means the stalls sit on a tilt, and the view down the rows changes at every step. Visitors also spot the arcades and medieval tower houses from the Oscar-winning film *Life Is Beautiful*, which used this square as a location.
+The square's slope means the stalls sit on a tilt, and the view down the rows changes at every step. Visitors also spot the arcades and medieval tower houses from the Oscar-winning film *Life Is Beautiful*, which used this square as a location. From 5pm to 9pm, light projections with music cover the façades around the square, and they are free to watch.
 
 ## Up to the Fortezza and Il Prato
 
-Parco Il Prato is the open green space on the hilltop. It lies between Arezzo Cathedral and the fortress. In summer it's a lawn for picnics. During the festival it becomes part of the walk from the market up to the Fortezza Medicea, and it adds open ground for light displays.
+Parco Il Prato is the open green space on the hilltop. It lies between Arezzo Cathedral and the fortress. In summer it's a lawn for picnics. During the festival it has its own Grande Mercatino di Natale, open until January 6, plus a Ferris wheel and an ice rink.
 
-The Fortezza Medicea is a 16th-century Medici fortress with angled, star-shaped bastions. Antonio da Sangallo the Younger, one of the leading military architects of his day, was involved in its design. Its ramparts look over the Val di Chiana and the hills of eastern Tuscany. Light shows on its brick walls and arched gateways are the reason many visitors save the climb for after dark.
+The Fortezza Medicea is a 16th-century Medici fortress with angled, star-shaped bastions. Antonio da Sangallo the Younger, one of the leading military architects of his day, was involved in its design. Its ramparts look over the Val di Chiana and the hills of eastern Tuscany. During the festival it turns into the Casa di Babbo Natale, Santa's house: a route through the fortifications with light effects, large installations, elves and workshops for children. It goes on to January 6.
 
 The cathedral is on the way and worth a stop. It holds Piero della Francesca's fresco of Mary Magdalene.
 
@@ -88,10 +90,10 @@ A few habits make it easier:
 - **Cups:** some markets charge a returnable deposit on a souvenir mug. Hand it back at the stall, or keep it as a memento.
 - **Footing:** the stone of Piazza Grande gets slippery when it's wet, especially on the steep upper side.
 
-Weekends in December bring day-trippers from across Tuscany and Umbria. Weekday evenings, in comparison, tend to feel more local. The festival continues after Christmas, and the days up to Epiphany on January 6 have a festive, holiday feel. For dinner, the streets around Piazza Grande have long served Aretine dishes such as *pici* and grilled meats.
+Weekends in December bring day-trippers from across Tuscany and Umbria. Weekday evenings, in comparison, tend to feel more local. The Tyrolean market packs up after December 27, but the rest of the festival goes on to Epiphany on January 6. For dinner, the streets around Piazza Grande have long served Aretine dishes such as *pici* and grilled meats.
 
 ## Dates, tickets and what's free to wander
 
-The 2026–27 edition runs from November 14, 2026 to January 6, 2027. The three venues are Piazza Grande, Parco Il Prato and the Fortezza Medicea. The market spaces are public squares and parkland in the middle of town.
+The 2026–27 dates are November 14 to January 6, with December 27 as the last day of the Tyrolean market in Piazza Grande. The markets are in public squares and parkland in the middle of town, and walking through them is free.
 
-For any attractions that charge entry, the organiser publishes ticket details on the festival's official site. Daily opening times for the market and light shows are listed there too, so this guide doesn't print them. Most visitors give the festival an afternoon and an evening. That allows time for the market in daylight and the fortress after dark.
+Some attractions have an entry ticket, and opening days differ: some are open every day, others only from Thursday to Sunday. The festival's official site lists both. An afternoon and an evening are enough for the fortress and Il Prato in daylight and Piazza Grande after dark.

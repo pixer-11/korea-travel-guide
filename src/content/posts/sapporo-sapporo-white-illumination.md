@@ -29,10 +29,10 @@ gallery:
 tags:
   - sapporo
   - event
-quickAnswer: Sapporo White Illumination runs across central Sapporo from November 20, 2026 to March 14, 2027, with the Odori Park site lit from November 20 to December 25, 2026. The Ekimae-dori and Minami 1-jo street sites stay lit from late November through February. All three sites are public streets and parkland that you walk through, with no ticketed entry. Odori Station sits directly beneath the main site.
+quickAnswer: Sapporo White Illumination runs across central Sapporo from November 20, 2026 to March 14, 2027, with the Odori Park site lit from November 20 to December 25, 2026. The Ekimae-dori avenue stays lit until February 11 and Minami 1-jo until March 14. All three are public streets and parkland that you walk through, with no ticketed entry. Odori Station sits directly beneath the main site.
 faq:
   - q: When is Sapporo White Illumination 2026–2027?
-    a: The festival runs from November 20, 2026 to March 14, 2027. The Odori Park site is lit from November 20 to December 25, 2026. The Ekimae-dori and Minami 1-jo sites stay lit from late November through February.
+    a: The festival runs from November 20, 2026 to March 14, 2027. The Odori Park site is lit from November 20 to December 25, 2026. Ekimae-dori is lit until February 11 and Minami 1-jo until March 14, 2027. The street and park lights are on from 4:30pm to 10pm, and later in the last days before Christmas.
   - q: Do I need tickets for Sapporo White Illumination?
     a: No ticketed entry is involved. The displays are on public streets and in Odori Park, and people simply walk through them.
   - q: How do I get to the illumination?
@@ -45,24 +45,28 @@ aiGenerated: true
 draft: false
 eventOrganizer:
   name: Sapporo White Illumination Executive Committee
-  url: https://white-illumination.jp/
+  url: https://www.sapporo.travel/white-illumination/
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Three sites on one grid
 
-The lights follow Sapporo's street grid. The festival covers three sites in central Sapporo, and you can walk between all of them.
+The lights follow Sapporo's street grid. Three sites in the centre make up the classic walk, and you can cover all of them on foot.
 
 - **Odori Park:** the large displays, lit November 20 to December 25, 2026
-- **Ekimae-dori:** the avenue running south from Sapporo Station to Odori, lit late November through February
-- **Minami 1-jo:** the street one block south of the park, lit on the same schedule as Ekimae-dori
+- **Ekimae-dori:** the avenue running south from Sapporo Station past Odori to Susukino, lit November 20 to February 11, 2027
+- **Minami 1-jo:** the street one block south of the park, lit November 20 to March 14, 2027
 
-The festival's full run ends on March 14, 2027. The event began in 1981 and is often described as Japan's first illumination festival. Darkness falls before 4:30pm in December, so the lights are on for most of a winter evening.
+The lights are on from 4:30pm to 10pm. Smaller sites fill in the map: the square at Sapporo Station's south exit and the ginkgo-lined Kita 3-jo Plaza (Akapla) are lit until March 14, and the Red Brick Government Building until February 28. Nakajima Park, south of Susukino, joins with giant glowing balloon creatures from January 9 to 28.
+
+The event began in 1981 and is often described as Japan's first illumination festival. Darkness falls before 4:30pm in December, so the lights are on for most of a winter evening.
 
 ## Odori Park before Christmas
 
 Odori has the shortest window and the most to see. The park is a long east-west strip of lawns split into numbered blocks, with Sapporo TV Tower at its eastern end. The displays sit block by block, so you see a series of separate light installations as you walk.
 
-Its lights finish on December 25. After that the park is cleared for the Sapporo Snow Festival, held there in February. For most of the Odori run, the park also usually hosts the Munich Christmas Market. Its wooden stalls sell mulled wine, sausages and ornaments, so many visitors do both in one evening.
+Its lights finish on December 25. After that the park is cleared for the Sapporo Snow Festival, held there in February. The Munich Christmas Market fills the two blocks next to the TV Tower on the same dates, November 20 to December 25, from 11am to 9pm. Its wooden stalls sell mulled wine, sausages and ornaments, so many visitors do both in one evening.
 
 ## Moving between the lights
 

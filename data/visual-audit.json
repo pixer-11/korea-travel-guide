@@ -12731,6 +12731,12 @@
   "reason": "patrol reject: Illuminated skyscraper, not Fukuoka Christmas Market venue",
   "at": "2026-11-02T00:47:47.553Z"
  },
+ "fukuoka-fukuoka-christmas-market-christmas-advent\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Christmas_Market_in_front_of_Hakata_Station.jpg/3840px-Christmas_Market_in_front_of_Hakata_Station.jpg": {
+  "slug": "fukuoka-fukuoka-christmas-market-christmas-advent",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the market in front of Hakata Station — Christmas Market stalls and signage shown, correct venue",
+  "at": "2026-12-24T01:12:10.478Z"
+ },
  "fukuoka-fukuoka-christmas-market-christmas-advent\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Hilton_Fukuoka_Seahawk_Christmas_illumination.jpg/3840px-Hilton_Fukuoka_Seahawk_Christmas_illumination.jpg": {
   "slug": "fukuoka-fukuoka-christmas-market-christmas-advent",
   "verdict": "MISMATCH",

@@ -1,12 +1,12 @@
 ---
 title: 'Fukuoka Christmas Market (Christmas Advent): Dates, Tickets & Venue (Fukuoka)'
-description: Fukuoka Christmas Market (Christmas Advent) runs from November 7 to December 25, 2026, spread across the city between Hakata Station and Tenjin, with illuminations, a Christmas market and classical concerts.
+description: Fukuoka Christmas Market (Christmas Advent) spreads across the city, with free entry. The 2026 dates are November 7 to December 25 at Hakata Station and November 14 to December 26 in Tenjin.
 country: Japan
 region: Fukuoka
 category: event
 pubDate: '2026-11-02'
 eventStartDate: '2026-11-07'
-eventEndDate: '2026-12-25'
+eventEndDate: '2026-12-26'
 eventRecurring: true
 eventVenue: Tenjin Central Park / Hakata Station / Momochihama
 eventOffers:
@@ -14,25 +14,25 @@ eventOffers:
   currency: JPY
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Temple_of_Latter-day_Saints_in_Fukuoka%2C_Japan_20170520.jpg/3840px-Temple_of_Latter-day_Saints_in_Fukuoka%2C_Japan_20170520.jpg'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Christmas_Market_in_front_of_Hakata_Station.jpg/3840px-Christmas_Market_in_front_of_Hakata_Station.jpg
   credit: 'Photo: そらみみ / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Temple_of_Latter-day_Saints_in_Fukuoka,_Japan_20170520.jpg'
+  source: https://commons.wikimedia.org/wiki/File:Christmas_Market_in_front_of_Hakata_Station.jpg
   focus:
     x: 50
-    y: 40
+    'y': 40
 gallery: []
 tags:
   - fukuoka
   - event
-quickAnswer: Fukuoka Christmas Market (Christmas Advent) runs from November 7 to December 25, 2026, spread across the city between Hakata Station and Tenjin, with illuminations, a Christmas market and classical concerts. The two hubs sit two stops apart on the Kuko subway line, so most visitors cover both in one evening. Entry terms and concert information are on the organiser's official site.
+quickAnswer: The 2026 dates of the Fukuoka Christmas Market (Christmas Advent) are November 7 to December 25 in front of Hakata Station and November 14 to December 26 beside City Hall in Tenjin. The market at Momochihama, in front of Fukuoka Tower, goes on to January 6, 2027. Entry is free and needs no ticket. Hakata and Tenjin are three stops apart on the Kuko subway line, so most visitors cover both in one evening.
 faq:
   - q: When is the Fukuoka Christmas Market (Christmas Advent) 2026?
-    a: It runs from November 7 to December 25, 2026, with illuminations, a Christmas market and classical concerts throughout the season.
+    a: November 7 to December 25, 2026 in front of Hakata Station, and November 14 to December 26 beside City Hall in Tenjin, with a break on November 28 and 29. The market at Momochihama is the last to close, on January 6, 2027.
   - q: Where is the Fukuoka Christmas market held?
-    a: It spreads across the city from Hakata Station to Tenjin. The two hubs are two stops apart on the Fukuoka City Subway Kuko Line, via Nakasu-Kawabata, so they're easy to combine in one evening.
+    a: At several sites across the city. The biggest are the square in front of Hakata Station and the plaza on the west side of City Hall in Tenjin. There are others in Tenjin Central Park, at Daimyo Garden City and in front of Fukuoka Tower in Momochihama. Hakata and Tenjin are three stops apart on the Fukuoka City Subway Kuko Line, so they're easy to combine in one evening.
   - q: Do I need tickets?
-    a: Entry terms and any ticket details for the classical concerts are on the organiser's official site. This guide doesn't list prices.
+    a: 'Not for the markets: you walk in and pay at the huts. Seats and tickets for the Fukuoka Classical Music Festival, held over the same weeks, are listed on the festival''s own site.'
   - q: How long should I spend there?
     a: 'Most visitors spend two to three hours: roughly an hour at each hub plus the trip between them. Walking the river route through Nakasu, with a stop at the yatai food stalls, makes it a full evening.'
   - q: Which night is the busiest?
@@ -42,12 +42,14 @@ draft: false
 eventOrganizer:
   name: クリスマスアドベント実行委員会 (Christmas Advent Executive Committee)
   url: https://christmas-advent.jp/
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 ## Seven weeks of lights
 
-Fukuoka's winter season is long. Christmas Advent runs from November 7 to December 25, 2026, and it doesn't stay in one park: it stretches across the city from Hakata Station to Tenjin.
+Fukuoka's winter season is long. Christmas Advent has eleven sites around the city, and each keeps its own dates. The first market opens in front of Hakata Station on November 7, the main ones in Hakata and Tenjin close on December 25 and 26, and the one by Fukuoka Tower goes on to January 6, 2027.
 
-Three things make up the programme: illuminations, a Christmas market and a series of classical concerts. You can treat it as one big night out or come back a few times. Because it runs for seven weeks, a free evening on almost any trip to Fukuoka in late autumn will overlap with it.
+Three things make up the programme: illuminations, Christmas markets and a series of classical concerts. You can treat it as one big night out or come back a few times. Because it runs for seven weeks, a free evening on almost any trip to Fukuoka in late autumn will overlap with it.
 
 ## Where the lights are: Hakata to Tenjin
 
@@ -55,11 +57,25 @@ Think of it as two hubs with the city in between. Hakata Station is the JR and s
 
 The Fukuoka City Subway Kuko Line links them:
 
-- **Hakata Station** to **Tenjin Station** takes two stops, via Nakasu-Kawabata
+- **Hakata Station** to **Tenjin Station** is three stops, via Gion and Nakasu-Kawabata
 - The ride takes only a few minutes
 - Tenjin Station connects underground to the Tenjin Chikagai shopping street, which is useful on a cold, wet night
 
 If you'd rather walk, the route from Hakata to Tenjin crosses the Naka River near Nakasu. That's where the riverside yatai food stalls set up in the evenings, and Canal City Hakata sits just off the route. The walk takes most people around half an hour or a bit longer, depending on how often they stop.
+
+## Dates and hours, site by site
+
+Each site keeps its own calendar. For 2026 it looks like this:
+
+- **Hakata Station square:** November 7 to December 25. Weekdays 4pm to 11pm; weekends, holidays and December 24 and 25 from noon to 11pm. About 30 huts stand around a new centrepiece made of 800,000 lights. The lights stay on until January 11.
+- **Tenjin, west side of City Hall:** November 14 to December 26, closed on November 28 and 29. Weekdays 5pm to 11pm; weekends, holidays and December 24 and 25 from noon to 11pm.
+- **Tenjin Central Park:** November 12 to December 25. Weekdays 5pm to 10pm, weekends and holidays noon to 10pm. Its forest of lights stays on until midnight.
+- **Former Public Hall Guest House (Kihinkan):** November 11 to December 25, with the same hours as the park. More than 130 Santa figures from around the world stand in front of it.
+- **Daimyo Garden City:** November 13 to December 25. Weekdays 5pm to 10pm; weekends, holidays and December 24 and 25 from noon to 10pm.
+- **Daimaru, Elgala Passage:** November 13 to December 25. Weekdays 4pm to 9pm, weekends and holidays noon to 9pm.
+- **Momochihama, in front of Fukuoka Tower:** November 20 to January 6, 2027. Weekdays 5pm to 9pm, weekends and holidays noon to 9pm. The outdoor ice rink stays until February 23.
+
+At most sites, last orders are 15 minutes before closing.
 
 ## Inside the market huts
 
@@ -77,7 +93,7 @@ People eat on their feet and move on, so the crowd shifts all the time. Gloves h
 
 The classical concerts set this event apart from a plain light display. Music is a planned part of the season, not background noise from a speaker. It suits the Advent framing: the run builds towards Christmas Day rather than peaking at the opening.
 
-This guide doesn't list performers, venues or concert dates. The concert schedule lives on the organiser's official site, along with any seating or ticket terms for individual performances.
+The Fukuoka Classical Music Festival 2026 is held over the same weeks, from November 20 to December 18. Its stages are Fukuoka Symphony Hall, FFG Hall, the chapel at Hotel Nikko Fukuoka, hotel lobbies around the city and the music stages at the markets themselves. The bigger markets have live music about once an hour. Seats and tickets for the festival are listed on its own site.
 
 ## Christmas Eve is date night here
 
@@ -93,7 +109,7 @@ Most people here pay for the subway by card. A Suica, PASMO or Fukuoka's own Hay
 
 Queues at stalls form in a single orderly line, usually marked on the ground or by staff. Visitors who join the end and keep the walkway clear blend in. Eating while walking through crowded paths is frowned upon, which is why the standing tables fill up.
 
-On timing, it's a matter of reasoning, not a crowd forecast. Weekday evenings after office hours and weekends bring the most people, since Tenjin is a commuter hub. An earlier visit, while it's still light, gives you shorter stall lines. Coming after dark gives you the illuminations at full effect, so many people arrive at dusk and get both.
+Weekday evenings after office hours and weekends bring the most people, since Tenjin is a commuter hub. On weekends the huts open at noon, so an early afternoon visit means shorter lines. Coming after dark gives you the illuminations at full effect, so many people arrive at dusk and get both.
 
 Rubbish bins are scarce in Japanese cities. Stalls often take back their own cups and plates, and visitors who carry a small bag for the rest won't be left holding empty cups.
 
@@ -101,10 +117,10 @@ Rubbish bins are scarce in Japanese cities. Stalls often take back their own cup
 
 The essentials:
 
-- **Dates:** November 7 to December 25, 2026
-- **Area:** across the city from Hakata Station to Tenjin
-- **Programme:** illuminations, Christmas market, classical concerts
-- **Ticket and entry terms:** on the organiser's official site
+- **Dates:** November 7 to December 25, 2026 at Hakata Station, November 14 to December 26 in Tenjin, November 20 to January 6, 2027 at Momochihama
+- **Area:** from Hakata Station to Tenjin, plus Momochihama by the sea
+- **Programme:** illuminations, Christmas markets, classical concerts
+- **Entry:** free, and you pay at the huts
 
 Most visitors spend two to three hours: an hour or so at each hub, plus the trip between them. If you walk the river route, you can make the night longer by stopping at the Nakasu yatai for ramen or oden. You could also detour through Canal City Hakata, which has its own seasonal decorations.
 

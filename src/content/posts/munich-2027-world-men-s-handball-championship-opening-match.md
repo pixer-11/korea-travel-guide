@@ -6,8 +6,8 @@ region: Munich
 category: event
 pubDate: '2026-12-06'
 eventStartDate: '2027-01-13'
-eventEndDate: '2027-01-31'
-eventVerifiedOn: '2026-12-06'
+eventEndDate: '2027-01-13'
+eventVerifiedOn: '2026-12-24'
 eventRecurring: true
 eventVenue: SAP Garden
 eventOrganizer:
@@ -42,6 +42,7 @@ faq:
     a: BMW Welt and the BMW Museum are right by Olympiazentrum station. The Olympic Tower and the lake paths of the Olympiapark are on the same grounds, and the Altstadt beer halls are one U3 ride away.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Germany v Tunisia, night one

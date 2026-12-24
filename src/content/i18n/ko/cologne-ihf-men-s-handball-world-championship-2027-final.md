@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: cologne-ihf-men-s-handball-world-championship-2027-final
-srcHash: '42fb60eb5960'
+srcHash: 'a233690ba923'
 title: '2027 IHF 남자 핸드볼 세계선수권 결승: 일정, 티켓, 경기장 안내 (쾰른)'
 description: 2027 IHF 남자 핸드볼 세계선수권 결승 일정은 2027년 1월 31일, 장소는 쾰른 도이츠(Deutz) 지구의 란세스 아레나(Lanxess Arena)입니다. 독일 6개 개최 도시를 무대로 한 1월 13~31일 일정의 대회를 마무리하는 경기입니다.
 quickAnswer: 2027 IHF 남자 핸드볼 세계선수권 결승 일정은 2027년 1월 31일, 장소는 쾰른 도이츠(Deutz) 지구의 란세스 아레나(Lanxess Arena)입니다. 독일 6개 개최 도시를 무대로 한 1월 13~31일 일정의 대회를 마무리하는 경기입니다. 공식 티켓 판매처는 이벤팀(eventim.de)이며, 경기 일정은 국제핸드볼연맹이 ihf.info에 공개합니다.

@@ -1,14 +1,11 @@
 ---
 title: Christmas in Alsace
-description: >-
-  Strasbourg's Christmas Market (Marché de Noël) runs from late November through
-  December 24-31, spread across a dozen squares in the city center, with Place
-  Kléber's giant tree and Place de la Cathédrale as the anchor points.
+description: The 2026 dates for Strasbourg's Christmas Market (Marché de Noël) are November 27 to December 24, across eight markets in the city center, with Place Kléber's giant tree and Place de la Cathédrale as the anchor points.
 country: France
 region: Strasbourg
 category: event
 eventStartDate: 2026-11-27T00:00:00.000Z
-eventEndDate: 2026-12-27T00:00:00.000Z
+eventEndDate: '2026-12-24'
 pubDate: 2026-07-21T00:00:00.000Z
 heroImage:
   url: >-
@@ -44,65 +41,42 @@ place:
 tags:
   - strasbourg
   - Strasbourg Christmas Market
-quickAnswer: >-
-  Strasbourg's Christmas Market (Marché de Noël) runs from late November through
-  December 24-31, spread across a dozen squares in the city center, with Place
-  Kléber's giant tree and Place de la Cathédrale as the anchor points. Give it a
-  full day, arrive by late afternoon to see the lights come on, and book lodging
-  early since this is one of Europe's oldest and busiest Christmas markets. The
-  shop "Christmas in Alsace" at 10 Rue des Dentelles, near the cathedral, is a
-  good year-round stop for Alsatian ornaments and gifts if you're visiting
-  outside market season.
+quickAnswer: The 2026 dates for Strasbourg's Christmas Market (Marché de Noël) are November 27 to December 24, across eight markets in the city center, with Place Kléber's giant tree and Place de la Cathédrale as the anchor points. Give it a full day, arrive by late afternoon to see the lights come on, and book lodging early since this is one of Europe's oldest and busiest Christmas markets. The shop "Christmas in Alsace" at 10 Rue des Dentelles, near the cathedral, is a good year-round stop for Alsatian ornaments and gifts if you're visiting outside market season.
 faq:
   - q: When exactly does Strasbourg's Christmas market run?
-    a: >-
-      Typically from late November through December 24 or 31, depending on the
-      year — dates shift slightly, so check the official Strasbourg tourism site
-      before booking travel.
+    a: In 2026 the dates are November 27 to December 24, daily from 11:30am to 9pm (until 10pm on December 11, 12, 18 and 19), with a last day that ends at 6pm. The big tree on Place Kléber stays lit until January 3 and the street lights until January 6.
   - q: How do I get to Strasbourg for the Christmas market?
-    a: >-
-      Take the TGV from Paris Gare de l'Est (about 1h50 direct) or a regional
-      train from nearby cities like Frankfurt, Karlsruhe, or Basel. From
-      Strasbourg-Ville station, it's a 15-20 minute walk or a short tram ride
-      (Lines A, C, or D) to the market squares.
+    a: Take the TGV from Paris Gare de l'Est (about 1h50 direct) or a regional train from nearby cities like Frankfurt, Karlsruhe, or Basel. From Strasbourg-Ville station, it's a 15-20 minute walk or a short tram ride (Lines A, C, or D) to the market squares.
   - q: How much time should I budget for the market?
-    a: >-
-      A full day lets you cover the main squares (Cathédrale, Kléber, Broglie,
-      Château) plus Petite France, with time for a sit-down meal; a half-day is
-      enough to hit the highlights if you're short on time.
+    a: A full day lets you cover the main squares (Cathédrale, Kléber, Broglie, Château) plus Petite France, with time for a sit-down meal; a half-day is enough to hit the highlights if you're short on time.
   - q: Is the market open if I visit outside December?
-    a: >-
-      The outdoor chalets are seasonal only, but shops like Christmas in Alsace
-      at 10 Rue des Dentelles sell Alsatian ornaments and Christmas goods
-      year-round near the cathedral.
+    a: The outdoor chalets are seasonal only, but shops like Christmas in Alsace at 10 Rue des Dentelles sell Alsatian ornaments and Christmas goods year-round near the cathedral.
   - q: What food should I try at the market?
-    a: >-
-      Vin chaud (mulled wine), flammekueche, bretzels, roasted chestnuts,
-      manalas brioche, and kougelhopf cake are the regional staples sold
-      throughout the stalls.
+    a: Vin chaud (mulled wine), flammekueche, bretzels, roasted chestnuts, manalas brioche, and kougelhopf cake are the regional staples sold throughout the stalls.
 aiGenerated: true
 draft: false
 eventRecurring: true
 eventOrganizer:
   name: City of Strasbourg
-  url: 'https://www.strasbourg.eu/'
+  url: https://noel.strasbourg.eu/en/
 eventOffers:
   free: true
   currency: EUR
 eventFactsAsked: true
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-24'
+eventVerifiedOn: '2026-12-24'
 ---
 ## Why Strasbourg at Christmas
 
-Strasbourg calls itself the "Capitale de Noël" (Capital of Christmas), and it has the paper trail to prove it, the market traces back to 1570, making it one of the oldest Christmas markets in Europe. The half-timbered houses of the Petite France district, the pink sandstone bulk of Strasbourg Cathedral, and canals threading through the old town give the decorations a backdrop that feels genuinely medieval rather than manufactured.
+Strasbourg calls itself the "Capitale de Noël" (Capital of Christmas), and it has the paper trail to prove it: the market traces back to 1570, making it one of the oldest Christmas markets in Europe. The half-timbered houses of the Petite France district, the pink sandstone bulk of Strasbourg Cathedral, and canals threading through the old town give the decorations a backdrop that feels genuinely medieval rather than manufactured.
 
-Unlike a single-square market, Strasbourg spreads roughly a dozen themed markets across the city center, so the whole historic core becomes one continuous, walkable event.
+Unlike a single-square market, Strasbourg spreads eight markets across the squares of the city center, so the whole historic core becomes one continuous, walkable event.
 
 ## Getting there and getting around
 
 Strasbourg is on the France-Germany border, about 1h50 by direct TGV from Paris Gare de l'Est, or a short train ride from Frankfurt, Karlsruhe, or Basel. Strasbourg-Entzheim Airport handles some European flights, but most visitors arrive by rail into Strasbourg-Ville station, a 15-20 minute walk (or quick tram ride on Lines A, C, or D toward Homme de Fer) from the cathedral and market squares.
 
-The old town itself is compact and pedestrian-heavy in December, trams are useful for reaching the station or outer neighborhoods, but once inside the historic center, walking is the only practical way to move between market squares.
+The old town itself is compact and pedestrian-heavy in December. Trams are useful for reaching the station or outer neighborhoods, but once inside the historic center, walking is the only practical way to move between market squares.
 
 ## What to see
 
@@ -110,7 +84,7 @@ Place de la Cathédrale is the emotional center, with market chalets clustered d
 
 Place Broglie leans toward gourmet and gift stalls, while Place du Château sits in the cathedral's shadow with crafts and children's rides. For something quieter, cross into Petite France, where the canal-side houses are individually lit and reflected in the water. It's less crowded than the central squares, especially after dark on a weeknight.
 
-If you're visiting outside the market weeks (roughly late November through December 31), the shop *Christmas in Alsace* at 10 Rue des Dentelles keeps the spirit alive year-round. It's a dedicated Christmas boutique a few minutes' walk from the cathedral, selling Alsatian-style ornaments, nutcrackers, nativity figures, and regional decorations, reviewers rate it highly (4.4 stars from 538 reviews), and it's a reliable stop if you want a tangible souvenir of Alsatian Christmas craft without needing to time your trip to the market's exact dates.
+If you're visiting outside the market weeks (November 27 to December 24 in 2026), the shop *Christmas in Alsace* at 10 Rue des Dentelles keeps the spirit alive year-round. It's a dedicated Christmas boutique a few minutes' walk from the cathedral, selling Alsatian-style ornaments, nutcrackers, nativity figures, and regional decorations. Reviewers rate it highly (4.4 stars from 538 reviews), and it's a reliable stop if you want a tangible souvenir of Alsatian Christmas craft without needing to time your trip to the market's exact dates.
 
 ## Eating and drinking your way through
 
@@ -118,6 +92,6 @@ Vin chaud (mulled wine) is the default hand-warmer, but Alsace has its own culin
 
 ## When to go and practical tips
 
-Weekday afternoons and evenings are noticeably calmer than weekends, when day-trippers arrive from Germany and beyond. Lights typically come on around dusk (roughly 5-6pm in December), so timing arrival for late afternoon lets you see the squares in daylight and after dark in one visit. December weather runs cold and often damp, layers and waterproof shoes matter more than any single accessory.
+Weekday afternoons and evenings are noticeably calmer than weekends, when day-trippers arrive from Germany and beyond. Lights typically come on around dusk (roughly 5-6pm in December), so timing arrival for late afternoon lets you see the squares in daylight and after dark in one visit. December weather runs cold and often damp, so layers and waterproof shoes matter more than any single accessory.
 
-Christmas Eve (December 24) usually marks the market's closing day, with most chalets closed by December 25, so plan the market portion of your trip before then if that's the goal. Hotel prices in the old town rise sharply through December, so booking well ahead, or staying slightly outside the center near the train station, can save meaningfully on cost.
+Christmas Eve is the market's last day. In 2026 the stalls shut for good at 6pm on December 24, and none open on December 25 or over New Year. The tree on Place Kléber stays lit until January 3 and the street lights until January 6, so a later trip still gets the decorations, just not the stalls. Hotel prices in the old town rise sharply through December, so booking well ahead, or staying slightly outside the center near the train station, can save meaningfully on cost.

@@ -1,12 +1,12 @@
 ---
 title: 'Haeundae Light Festival: Dates, Tickets & Venue (Busan)'
-description: The Haeundae Light Festival runs from November 29, 2026 to January 18, 2027 around Haeundae Beach and Gunam-ro in Busan's Haeundae district.
+description: The Haeundae Light Festival runs from November 28, 2026 to January 10, 2027 around Haeundae Beach and Gunam-ro in Busan's Haeundae district.
 country: South Korea
 region: Busan
 category: event
 pubDate: '2026-11-15'
-eventStartDate: '2026-11-29'
-eventEndDate: '2027-01-18'
+eventStartDate: '2026-11-28'
+eventEndDate: '2027-01-10'
 eventRecurring: true
 eventVenue: Haeundae Beach and Gunam-ro
 eventOrganizer:
@@ -25,30 +25,34 @@ gallery: []
 tags:
   - busan
   - event
-quickAnswer: 'The Haeundae Light Festival runs from November 29, 2026 to January 18, 2027 around Haeundae Beach and Gunam-ro in Busan''s Haeundae district. It is an open-air winter illumination: the light installations line a public shopping street and the beachfront, and most visitors walk in from Haeundae Station on Busan Metro Line 2. The displays look their best after dark, and on winter evenings in Busan that means not long after 5pm.'
+quickAnswer: 'The Haeundae Light Festival runs from November 28, 2026 to January 10, 2027 around Haeundae Beach and Gunam-ro in Busan''s Haeundae district. It is an open-air winter illumination: the light installations line a public shopping street and the beachfront, and most visitors walk in from Haeundae Station on Busan Metro Line 2. The lights are on daily from 6pm to 11pm.'
 faq:
   - q: When is the Haeundae Light Festival 2026?
-    a: The 13th Haeundae Light Festival runs from November 29, 2026 to January 18, 2027, so it covers both Christmas and New Year.
+    a: The dates of the 13th Haeundae Light Festival are November 28, 2026 to January 10, 2027, so it covers both Christmas and New Year. The lights are on daily from 6pm to 11pm.
   - q: Where exactly is it held, and how do I get there?
     a: It is held around Haeundae Beach and Gunam-ro, the main road between Haeundae Station and the sand. Take Busan Metro Line 2 to Haeundae Station, which opens onto the top of Gunam-ro.
   - q: What is the best time of day to go?
-    a: After dark, when the illuminations come into their own. In December and January that is from around sunset, a little after 5pm. Weekday evenings are usually calmer than weekends.
+    a: Between 6pm and 11pm, when the lights are on. Weekday evenings are usually calmer than weekends.
   - q: How long does a visit take?
     a: A walking loop down Gunam-ro, along the beach and back through Haeundae Market takes about 60–90 minutes. Allow longer if you stop to eat.
   - q: What else is nearby?
     a: Nearby you have the Dongbaekseom coastal trail and Nurimaru APEC House, the Marine City skyline, Haeundae Blueline Park at Mipo and the observation deck in the LCT tower. The Haeundae Market food alley runs right beside the festival route.
 aiGenerated: true
 draft: false
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
-## Seven weeks of lights by the sea
+## Six weeks of lights by the sea
 
-This is the festival's 13th edition, and it runs through Christmas and New Year. Dates: **November 29, 2026 to January 18, 2027**. For seven weeks, winter illumination displays light up two connected spaces.
+This is the festival's 13th edition, and it runs through Christmas and New Year. Dates: **November 28, 2026 to January 10, 2027**, with the lights on daily from 6pm to 11pm. The theme is "Deep Dive Haeundae", and the displays fill two connected spaces.
 
 - **Gunam-ro**: the wide pedestrian-friendly road running from Haeundae Station down to the sand, lined with shops, cafés and chain restaurants.
 - **Haeundae Beach**: the long crescent of sand between Dongbaekseom island and the Mipo end, with the towers of Marine City and the LCT complex rising behind it.
 
 The two halves feel different. Gunam-ro is a tunnel of light at street level, packed in with neon shopfronts. At the beach, installations sit against the dark open water and the lit hotel facades.
+
+This edition has a 30-metre light tunnel, six trees up to six metres tall and a 12-metre ship standing on the sand. On Christmas Day there is artificial snow.
 
 ## Getting to Gunam-ro
 

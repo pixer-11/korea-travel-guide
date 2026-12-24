@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sapporo-sapporo-white-illumination
-srcHash: '38899edfc657'
+srcHash: '06c0549970cc'
 title: 'Sapporo White Illumination: fechas, entradas y recinto (Sapporo)'
 description: Las fechas de la Sapporo White Illumination en el centro de Sapporo son del 20 de noviembre de 2026 al 14 de marzo de 2027; el parque Odori permanece iluminado del 20 de noviembre al 25 de diciembre de 2026.
-quickAnswer: Las fechas de esta edición de la Sapporo White Illumination, repartida por el centro de Sapporo, son del 20 de noviembre de 2026 al 14 de marzo de 2027. En el parque Odori, las luces están encendidas del 20 de noviembre al 25 de diciembre de 2026. Las calles Ekimae-dori y Minami 1-jo, en cambio, siguen iluminadas desde finales de noviembre hasta febrero. Los tres espacios son calles y zonas verdes públicas que se recorren a pie, sin entrada de pago. Justo debajo del espacio principal se encuentra la estación de Odori.
+quickAnswer: Las fechas de esta edición de la Sapporo White Illumination, repartida por el centro de Sapporo, son del 20 de noviembre de 2026 al 14 de marzo de 2027. En el parque Odori, las luces están encendidas del 20 de noviembre al 25 de diciembre de 2026. La avenida Ekimae-dori sigue iluminada hasta el 11 de febrero y la calle Minami 1-jo, hasta el 14 de marzo. Los tres espacios son calles y zonas verdes públicas que se recorren a pie, sin entrada de pago. Justo debajo del espacio principal se encuentra la estación de Odori.
 faq:
   - q: ¿Cuáles son las fechas de la Sapporo White Illumination 2026–2027?
-    a: Las fechas del festival son del 20 de noviembre de 2026 al 14 de marzo de 2027. El parque Odori permanece iluminado del 20 de noviembre al 25 de diciembre de 2026, mientras que Ekimae-dori y Minami 1-jo siguen iluminadas desde finales de noviembre hasta febrero.
+    a: Las fechas del festival son del 20 de noviembre de 2026 al 14 de marzo de 2027. El parque Odori permanece iluminado del 20 de noviembre al 25 de diciembre de 2026, Ekimae-dori hasta el 11 de febrero y Minami 1-jo hasta el 14 de marzo de 2027. En las calles y en el parque las luces se encienden de 16:30 a 22:00, y hasta más tarde los últimos días antes de Navidad.
   - q: ¿Hace falta entrada para la Sapporo White Illumination?
     a: No, el acceso es libre y sin entrada. Los montajes se encuentran en calles públicas y en el parque Odori, y basta con pasear entre ellos.
   - q: ¿Cómo se llega a la iluminación?
@@ -20,19 +20,21 @@ faq:
 
 ## Tres espacios en una misma cuadrícula
 
-Las luces siguen el trazado en cuadrícula de las calles de Sapporo. El festival ocupa tres espacios del centro de la ciudad, y todos ellos pueden recorrerse a pie.
+Las luces siguen el trazado en cuadrícula de las calles de Sapporo. El paseo clásico une tres espacios del centro de la ciudad, y todos ellos pueden recorrerse a pie.
 
 - **Parque Odori:** aquí se concentran los grandes montajes, iluminados del 20 de noviembre al 25 de diciembre de 2026
-- **Ekimae-dori:** esta avenida baja hacia el sur desde la estación de Sapporo hasta Odori y permanece iluminada desde finales de noviembre hasta febrero
-- **Minami 1-jo:** la calle situada una manzana al sur del parque sigue el mismo calendario de iluminación que Ekimae-dori
+- **Ekimae-dori:** esta avenida baja hacia el sur desde la estación de Sapporo, pasa por Odori y llega a Susukino; está iluminada del 20 de noviembre al 11 de febrero de 2027
+- **Minami 1-jo:** la calle situada una manzana al sur del parque está iluminada del 20 de noviembre al 14 de marzo de 2027
 
-El festival concluye por completo el 14 de marzo de 2027. Nació en 1981 y a menudo se le considera el primer festival de iluminación de Japón. Como en diciembre anochece antes de las 4:30pm, las luces acompañan casi toda la tarde invernal.
+Las luces se encienden de 16:30 a 22:00. Hay además espacios más pequeños: la plaza de la salida sur de la estación de Sapporo y la plaza Kita 3-jo (Akapla), bordeada de ginkgos, siguen iluminadas hasta el 14 de marzo, y el edificio de ladrillo rojo del antiguo Gobierno, hasta el 28 de febrero. Al sur de Susukino, el parque Nakajima acoge del 9 al 28 de enero unas criaturas hinchables gigantes y luminosas.
+
+El festival nació en 1981 y a menudo se le considera el primer festival de iluminación de Japón. Como en diciembre anochece antes de las 4:30pm, las luces acompañan casi toda la tarde invernal.
 
 ## El parque Odori antes de Navidad
 
 Odori es el espacio con el periodo más corto, pero también el que más ofrece. El parque forma una larga franja de césped en sentido este-oeste, dividida en manzanas numeradas, y en su extremo oriental se alza la Torre de Televisión de Sapporo. Cada manzana acoge sus propios montajes, de modo que al caminar se van sucediendo instalaciones luminosas independientes.
 
-Sus luces se apagan el 25 de diciembre. A partir de entonces se despeja el parque para preparar el Festival de la Nieve de Sapporo, que lo ocupa en febrero. Durante la mayor parte del periodo de iluminación de Odori, el parque suele albergar además el Mercado Navideño de Múnich. En sus puestos de madera se venden vino caliente, salchichas y adornos, por lo que muchos visitantes combinan ambos planes en una misma tarde.
+Sus luces se apagan el 25 de diciembre. A partir de entonces se despeja el parque para preparar el Festival de la Nieve de Sapporo, que lo ocupa en febrero. En las mismas fechas, del 20 de noviembre al 25 de diciembre, el Mercado Navideño de Múnich ocupa las dos manzanas más cercanas a la Torre de Televisión, de 11:00 a 21:00. En sus puestos de madera se venden vino caliente, salchichas y adornos, por lo que muchos visitantes combinan ambos planes en una misma tarde.
 
 ## Cómo desplazarse entre las luces
 

@@ -1,38 +1,41 @@
 ---
 lang: es
 slug: new-taipei-city-taipei-christmasland-2026
-srcHash: '1f5204c1646c'
+srcHash: 'e01de3dbebf8'
 title: 'Taipei Christmasland 2026: fechas, entradas y recintos (Nuevo Taipéi)'
-description: Desde mediados de noviembre hasta finales de diciembre de 2026, Taipei Christmasland ocupa varios recintos de Banqiao, en Nuevo Taipéi. Su epicentro es la plaza que rodea el Ayuntamiento de Nuevo Taipéi, junto a la estación de Banqiao.
-quickAnswer: Desde mediados de noviembre hasta finales de diciembre de 2026, Taipei Christmasland ocupa varios recintos de Banqiao, en Nuevo Taipéi. Su epicentro es la plaza que rodea el Ayuntamiento de Nuevo Taipéi (New Taipei City Hall), junto a la estación de Banqiao. El evento lo organiza el Departamento de Turismo y Viajes de Nuevo Taipéi, que publica en su web oficial las fechas exactas, el plano de los recintos y la información sobre entradas, si las hubiera. Por tradición, las instalaciones al aire libre son de acceso libre para cualquiera que quiera pasear entre ellas.
+description: Las fechas de Taipei Christmasland 2026 son del 13 de noviembre al 27 de diciembre. Ocupa cuatro zonas de Banqiao, en Nuevo Taipéi, con la plaza del Ayuntamiento, junto a la estación de Banqiao, como epicentro.
+quickAnswer: Las fechas de Taipei Christmasland 2026 son del 13 de noviembre al 27 de diciembre. Ocupa cuatro zonas de Banqiao, en Nuevo Taipéi, con la plaza del Ayuntamiento (New Taipei City Hall), junto a la estación de Banqiao, como epicentro. Las luces se encienden a diario de 17:30 a 23:00 y el espectáculo principal se proyecta sobre el Ayuntamiento cada media hora; el último con sonido es el de las 22:00. Por tradición, las instalaciones al aire libre son de acceso libre para cualquiera que quiera pasear entre ellas.
 faq:
   - q: ¿Dónde se celebra Taipei Christmasland 2026?
-    a: En varios recintos de Banqiao, en Nuevo Taipéi. El principal es la plaza que rodea el Ayuntamiento de Nuevo Taipéi, justo al lado de la estación de Banqiao.
+    a: 'En cuatro zonas de Banqiao, en Nuevo Taipéi: la plaza de los Ciudadanos, frente al Ayuntamiento; la explanada de la estación de Banqiao; el parque Wanping y la plaza de Fuzhong. La principal es la del Ayuntamiento, justo al lado de la estación de Banqiao.'
   - q: ¿Cuándo se celebra Taipei Christmasland 2026?
-    a: Desde mediados de noviembre hasta finales de diciembre de 2026, y arranca con un espectáculo de temática circense. El Departamento de Turismo y Viajes de Nuevo Taipéi publica las fechas exactas en su web oficial.
+    a: Las fechas de 2026 son del 13 de noviembre al 27 de diciembre. Las luces se encienden a diario de 17:30 a 23:00; los puestos y las atracciones abren de 11:00 a 22:00.
   - q: ¿Hace falta entrada para Christmasland?
     a: En ediciones anteriores, las instalaciones al aire libre de la plaza eran de acceso libre. En la web oficial de los organizadores encontrará los detalles sobre las partes del programa de 2026 que requieran entrada, si las hubiera.
   - q: ¿Cómo se llega desde el centro de Taipéi?
-    a: Tome la línea azul del metro de Taipéi (línea Bannan) hasta la estación de Banqiao; el trayecto dura unos 20 minutos desde la estación Principal de Taipéi. En Banqiao también paran el tren de alta velocidad, los Ferrocarriles de Taiwán y la Línea Circular.
+    a: Tome la línea azul del metro de Taipéi (línea Bannan) hasta la estación de Banqiao; el trayecto dura unos 20 minutos desde la estación Principal de Taipéi. En Banqiao también paran el tren de alta velocidad, los Ferrocarriles de Taiwán y la Línea Circular. Las salidas 2 y 3A son las más cercanas a la plaza del Ayuntamiento.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre dos y tres horas recorriendo las instalaciones de noche. Algunos aprovechan para visitar antes, durante el día, la Mansión y Jardín de la Familia Lin, cerca de la estación de Fuzhong.
 ---
 
 ## La plaza del ayuntamiento se viste de diciembre
 
-Cada invierno, Banqiao se convierte en un auténtico decorado navideño. Organizado por el Departamento de Turismo y Viajes de Nuevo Taipéi, Taipei Christmasland es uno de los mayores eventos navideños de Taiwán. La edición de 2026 se celebra desde mediados de noviembre hasta finales de diciembre.
+Cada invierno, Banqiao se convierte en un auténtico decorado navideño. Organizado por el Departamento de Turismo y Viajes de Nuevo Taipéi, Taipei Christmasland es uno de los mayores eventos navideños de Taiwán. Las fechas de 2026 son del 13 de noviembre al 27 de diciembre, cuarenta y cinco días en total.
 
-El corazón de la celebración es la explanada abierta que se extiende a los pies del Ayuntamiento de Nuevo Taipéi (New Taipei City Hall). Como la torre se alza justo sobre la estación de Banqiao, quienes salen por los tornos se encuentran directamente con la decoración. Este año, las instalaciones inmersivas se reparten por varios recintos de Banqiao y la temporada arranca con un espectáculo de temática circense.
+El corazón de la celebración es la explanada abierta que se extiende a los pies del Ayuntamiento de Nuevo Taipéi (New Taipei City Hall). Como la torre se alza justo sobre la estación de Banqiao, quienes salen por los tornos se encuentran directamente con la decoración. El tema de 2026 es el viaje, con los personajes japoneses de Kanahei (Piske y el conejo rosa Usagi) como compañeros de ruta, y las instalaciones ocupan cuatro zonas entre las estaciones de Banqiao y Fuzhong.
 
 ## Qué ver en 2026
 
-El circo es el hilo conductor de todo el programa. No espere cuatro farolillos colgados de una valla, sino grandes piezas que se recorren por dentro: Christmasland está pensado para pasear, hacer fotos y meterse de lleno en los montajes.
+Cada zona es una parada del viaje. No espere cuatro farolillos colgados de una valla, sino grandes piezas que se recorren por dentro: Christmasland está pensado para pasear, hacer fotos y meterse de lleno en los montajes.
 
-- **Espectáculo inaugural:** la temporada comienza con una función de temática circense.
-- **Instalaciones inmersivas:** repartidas por varios puntos de Banqiao, no solo en la plaza del ayuntamiento.
-- **El árbol:** en ediciones anteriores, un gigantesco árbol de Navidad presidía el centro de la plaza. Es la foto por la que hace cola casi todo el mundo.
+- **Plaza de los Ciudadanos (frente al ayuntamiento):** la luz principal es un gigantesco globo aerostático, con un espectáculo en 3D sobre la torre que tiene detrás. Salidas 2 y 3A de Banqiao.
+- **Explanada de la estación de Banqiao:** un puerto de color rosa con un crucero de ocho metros. Salida 3.
+- **Parque Wanping:** la fiesta en el bosque. Salida 1.
+- **Plaza de Fuzhong:** un trineo y un espectáculo de luces con nieve cada media hora, de 17:30 a 22:00. Salidas 1 a 3 de Fuzhong.
 
-En la web oficial de los organizadores se puede consultar el programa completo, con los detalles del espectáculo inaugural y el plano de los recintos.
+Lo más cómodo para ver las cuatro es recorrerlas en un solo sentido, empezando en la estación de Banqiao y terminando en la de Fuzhong. A pie se tarda entre dos y tres horas.
+
+Las luces se encienden a diario de 17:30 a 23:00. Los puestos y las atracciones abren de 11:00 a 22:00; el mercadillo de Fuzhong, solo los fines de semana, de 14:00 a 22:00. En la web oficial de los organizadores se puede consultar el programa completo, con el plano de los recintos.
 
 ## Cómo llegar a Banqiao
 
@@ -43,7 +46,7 @@ Llegar es sencillo, y eso explica en parte las enormes multitudes. La estación 
 - **Ferrocarriles de Taiwán:** trenes regionales y exprés.
 - **Línea Circular (línea amarilla):** muy práctica si viene desde Xinzhuang o Zhonghe.
 
-Las salidas del lado del distrito especial de Xinban conducen al ayuntamiento y a la plaza. A una parada al este por la línea azul, la estación de Fuzhong queda cerca de los recintos periféricos del evento y suele estar menos concurrida.
+Las salidas 2 y 3A conducen al ayuntamiento y a la plaza. A una parada por la línea azul en dirección a Dingpu, la estación de Fuzhong queda en el otro extremo del recorrido y suele estar menos concurrida.
 
 ## Cómo moverse entre la multitud
 
@@ -53,7 +56,7 @@ Las instalaciones lucen más de noche, con las luces encendidas. Muchos visitant
 
 ## Christmasland al estilo de Taipéi
 
-Aquí las colas se respetan con seriedad. Para fotografiarse junto al árbol o en las instalaciones más populares, la gente espera en fila india a que el grupo anterior termine su foto. Colarse en el encuadre ajeno sin esperar turno es la forma más rápida de ganarse una mirada de reproche.
+Aquí las colas se respetan con seriedad. Para fotografiarse junto al globo o en las instalaciones más populares, la gente espera en fila india a que el grupo anterior termine su foto. Colarse en el encuadre ajeno sin esperar turno es la forma más rápida de ganarse una mirada de reproche.
 
 - **Pague con la EasyCard:** sirve para el metro, el tren y la mayoría de las tiendas de conveniencia de los alrededores de la estación.
 - **Guárdese la basura:** en Taiwán apenas hay papeleras públicas, así que los vecinos se llevan los vasos a casa o los tiran en un 7-Eleven o un FamilyMart.

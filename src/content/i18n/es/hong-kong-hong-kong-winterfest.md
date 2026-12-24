@@ -1,65 +1,68 @@
 ---
 lang: es
 slug: hong-kong-hong-kong-winterfest
-srcHash: '3ea1cc490e11'
+srcHash: '816ff4ac4ba2'
 title: 'Hong Kong WinterFest: fechas, entradas y ubicación (Hong Kong)'
-description: Desde mediados de noviembre de 2026 hasta principios de enero de 2027, el Hong Kong WinterFest se celebra en el paseo marítimo del puerto Victoria (Victoria Harbour), en Hong Kong.
-quickAnswer: Desde mediados de noviembre de 2026 hasta principios de enero de 2027, el Hong Kong WinterFest se celebra en el paseo marítimo del puerto Victoria (Victoria Harbour), en Hong Kong. El festival ofrece un gigantesco árbol de Navidad, el mercado Christmas Town y espectáculos pirotécnicos sobre la bahía. La ubicación, el programa y los posibles enlaces de venta de entradas los publica la Oficina de Turismo de Hong Kong (Hong Kong Tourism Board) en su web Discover Hong Kong.
+description: Las fechas del Hong Kong WinterFest son del 18 de noviembre de 2026 al 5 de enero de 2027, con el Christmas Town en Statue Square, en Central, y espectáculos de luces en el paseo marítimo de Tsim Sha Tsui.
+quickAnswer: Las fechas del Hong Kong WinterFest son del 18 de noviembre de 2026 al 5 de enero de 2027. El Christmas Town, de acceso gratuito y con un árbol de 22 metros, está en los jardines de Statue Square, en Central (estación Central del MTR, salida K), y cada media hora, de 18:00 a 23:00, un espectáculo de luces recorre los edificios que lo rodean. El paseo marítimo de Tsim Sha Tsui tiene sus propios espectáculos de luces en las mismas fechas, y Causeway Bay se suma del 27 de noviembre al 3 de enero.
 faq:
   - q: ¿Cuándo se celebra el Hong Kong WinterFest 2026?
-    a: Del mes de noviembre de 2026, a partir de mediados, hasta principios de enero de 2027. En su web Discover Hong Kong, la Oficina de Turismo de Hong Kong publica el programa completo, con las noches de pirotecnia incluidas.
-  - q: ¿Cómo se llega al paseo marítimo del WinterFest?
-    a: En el lado de Kowloon, conviene bajarse en la estación de Tsim Sha Tsui (línea Tsuen Wan) o en la de East Tsim Sha Tsui (línea Tuen Ma). En el lado de la isla, las estaciones más prácticas son Central y Hong Kong. Para pasar de una orilla a otra está el Star Ferry, que une el muelle 7 de Central (Central Pier 7) con Tsim Sha Tsui.
+    a: Del 18 de noviembre de 2026 al 5 de enero de 2027. El Christmas Town abre de 16:00 a 23:30 entre semana y de 11:00 a 23:30 los fines de semana. Del 24 al 26 de diciembre y del 31 de diciembre al 2 de enero no cierra hasta la 1:30.
+  - q: ¿Cómo se llega al Hong Kong WinterFest?
+    a: El Christmas Town está junto a la salida K de la estación Central del MTR. Para los espectáculos de Tsim Sha Tsui, las estaciones son Tsim Sha Tsui (línea Tsuen Wan) y East Tsim Sha Tsui (línea Tuen Ma), o bien el Star Ferry desde el muelle 7 de Central. Para Causeway Bay, la salida F2 de la estación del mismo nombre.
   - q: ¿Cuál es el mejor momento para ir al WinterFest?
-    a: Para recorrer el mercado Christmas Town y ver el árbol con calma, lo ideal suelen ser las noches entre semana desde mediados de noviembre hasta mediados de diciembre. Las mayores aglomeraciones se concentran en la semana de Navidad y en las fechas de Año Nuevo.
+    a: A partir de las 18:00, cuando se encienden el árbol y el pueblo navideño. Las noches entre semana desde mediados de noviembre hasta mediados de diciembre suelen ser las más tranquilas; la semana de Navidad y las fechas de Año Nuevo concentran las mayores aglomeraciones.
   - q: ¿Cuánto tiempo conviene dedicar al WinterFest?
-    a: Ver el árbol y el mercado suele llevar entre una y dos horas. Si se añade una travesía en el Star Ferry, un paseo junto al puerto y una cena por la zona, la mayoría de la gente acaba dedicándole la noche entera.
-  - q: ¿Desde dónde se ven los fuegos artificiales sobre el puerto Victoria?
-    a: Tanto el paseo de Tsim Sha Tsui como el frente marítimo de Central están orientados hacia la bahía abierta. En las noches de mayor afluencia, la policía suele imponer recorridos de sentido único, por lo que el público tiende a quedarse en una misma orilla durante todo el espectáculo.
+    a: Recorrer el Christmas Town y ver una sesión del espectáculo de luces suele llevar entre una y dos horas. Con una travesía en el Star Ferry para ver los espectáculos de Tsim Sha Tsui y una cena por la zona, se completa la noche.
+  - q: ¿Hay fuegos artificiales en el Hong Kong WinterFest?
+    a: No en las noches normales del WinterFest. Los fuegos artificiales son los de la cuenta atrás de Año Nuevo, a medianoche del 31 de diciembre sobre el puerto Victoria, y duran 15 minutos. Esa noche, los espectáculos de luces de Tsim Sha Tsui descansan.
 ---
 
-## Un árbol de Navidad con el horizonte de rascacielos de fondo
+## Un pueblo de Navidad entre los bancos
 
-Buena parte de la decoración ya la pone el propio puerto Victoria. Al caer la tarde se iluminan las torres de Central y Wan Chai a lo largo de la orilla de la isla de Hong Kong. Desde el otro lado del agua les responden con su resplandor los hoteles de Tsim Sha Tsui y la imponente mole del Centro Cultural de Hong Kong (Hong Kong Cultural Centre).
+Statue Square es el pequeño jardín público que hay delante de la sede del HSBC, junto al edificio con cúpula del Tribunal de Última Instancia. Durante el WinterFest se convierte en el Christmas Town, con un árbol de 22 metros, una terminal de globos aerostáticos, la estación del Christmas Express y, algunos días, el propio Papá Noel. La entrada es gratuita.
 
-Sobre ese telón de fondo, el WinterFest despliega su propia escenografía. En el paseo marítimo se levanta un gigantesco árbol de Navidad, rodeado por los puestos del mercado Christmas Town. A lo largo de la temporada, los fuegos artificiales estallan sobre el agua, entre ambas orillas. Se trata de la gran celebración invernal de la Oficina de Turismo de Hong Kong, que convierte el puerto en su escenario.
+A partir de las 18:00, cada media hora, los edificios que rodean la plaza se convierten en el escenario. El espectáculo de luces recorre nueve de ellos, entre otros el HSBC, la torre del Banco de China y el Mandarin Oriental. Se trata de la gran celebración invernal de la Oficina de Turismo de Hong Kong, que en 2026 abarca otras dos zonas: el paseo marítimo de Tsim Sha Tsui, que se estrena, y Causeway Bay.
 
-## Fechas y ritmo de la temporada
+## Fechas, horarios y ritmo de la temporada
 
-La edición de 2026 se extiende desde mediados de noviembre de 2026 hasta principios de enero de 2027. En ese periodo se suceden tres ambientes muy distintos.
+Las fechas son del **18 de noviembre de 2026 al 5 de enero de 2027**. Cada zona tiene su propio horario.
 
-- **De mediados de noviembre a mediados de diciembre:** el árbol y el mercado ya están montados, y las noches entre semana resultan bastante tranquilas.
-- **Semana de Navidad:** es el tramo de mayor actividad en el mercado, con el paseo marítimo lleno de familias y de oficinistas.
-- **Año Nuevo:** la temporada se despide con el cambio de año, cuando las celebraciones en el puerto de Hong Kong reúnen a las mayores multitudes del invierno.
+- **Christmas Town, en Central (del 18 de noviembre al 5 de enero):** de 16:00 a 23:30 entre semana; de 11:00 a 23:30 los fines de semana y el 23 de diciembre; de 11:00 a 1:30 del 24 al 26 de diciembre y del 31 de diciembre al 2 de enero. El espectáculo de luces se repite cada media hora de 18:00 a 23:00, y hasta la 1:00 en esas noches largas.
+- **Tsim Sha Tsui (del 18 de noviembre al 5 de enero):** de 18:00 a 23:00, y hasta la 1:00 del 24 al 27 de diciembre y el 1 y 2 de enero. El espectáculo del Centro Cultural descansa del 28 al 30 de diciembre, y el 31 no hay ninguno.
+- **Causeway Bay (del 27 de noviembre al 3 de enero):** el espectáculo de luces de Lan Fong Road y Pak Sha Road se ve de 18:00 a 22:00.
+
+La temporada tiene tres ambientes. De mediados de noviembre a mediados de diciembre, las noches entre semana resultan bastante tranquilas. La semana de Navidad es la de mayor afluencia, con la plaza llena de familias y de oficinistas. En Año Nuevo, la cuenta atrás del 31 de diciembre reúne en el puerto a la mayor multitud del invierno.
 
 El clima acompaña. El invierno hongkonés suele ser seco y templado, aunque junto al agua refresca por la noche. La mayoría de las noches resultará más útil una chaqueta ligera que un paraguas.
 
-## Ubicación, entradas y dónde consultar la información
+## Los mercados y el resto del programa
 
-El festival se instala en el paseo marítimo. En su web oficial Discover Hong Kong, la Oficina de Turismo de Hong Kong da a conocer la ubicación exacta, el horario del mercado y las fechas de los espectáculos pirotécnicos. Allí aparecen también los enlaces de venta de entradas, si los hubiera. En la práctica, la mayoría de los visitantes se limita a acercarse paseando hasta el árbol y a disfrutar de las vistas desde los paseos.
+- **Central:** las casetas navideñas de Hongkong Land abren del 18 de noviembre al 3 de enero los jueves (de 16:00 a 20:00), los viernes (de 16:00 a 21:00) y los fines de semana y festivos (de 12:00 a 22:00).
+- **Causeway Bay:** un pueblo de elfos y, del 28 de noviembre al 3 de enero, una barra al aire libre de 40 metros en Hysan Avenue (de 17:30 a 22:00). El mercado abre del 11 al 13, del 18 al 20 y del 24 al 27 de diciembre, de 12:00 a 21:00.
+- **Tsim Sha Tsui:** los espectáculos se proyectan sobre el Centro Cultural, el Museo de Arte y el Museo del Espacio, y se completan con más de 7.000 esferas de luz. Donde mejor se ven es en el mirador del Centro Cultural y en la explanada que separa los museos.
 
-Como la pirotecnia se ve desde todo el puerto, no hace falta estar en el mercado para contemplarla. Tanto el paseo de Tsim Sha Tsui como el frente marítimo de Central dan a la bahía abierta, y desde cada uno se divisa el perfil urbano de la orilla opuesta.
+En el WinterFest propiamente dicho no hay fuegos artificiales. Son los de la cuenta atrás de Año Nuevo: 15 minutos desde la medianoche del 31 de diciembre, sobre el puerto Victoria.
 
-## Cómo llegar al paseo marítimo
+## Cómo llegar
 
-Entre el metro (MTR) y el Star Ferry se cubren prácticamente todos los accesos.
-
-- **Lado de Tsim Sha Tsui:** desde las estaciones de Tsim Sha Tsui (línea Tsuen Wan) y East Tsim Sha Tsui (línea Tuen Ma), un breve recorrido por pasillos subterráneos lleva hasta el paseo, junto a la Torre del Reloj (Clock Tower) y el Centro Cultural.
-- **Lado de Central:** las estaciones de Central (líneas Island y Tsuen Wan) y Hong Kong (líneas Tung Chung y Airport Express) desembocan en el frente marítimo, cerca de los muelles de Central (Central Piers).
+- **Central:** la salida K de la estación Central da a Statue Square.
+- **Tsim Sha Tsui:** desde las estaciones de Tsim Sha Tsui (línea Tsuen Wan) y East Tsim Sha Tsui (línea Tuen Ma), un breve recorrido por pasillos subterráneos lleva hasta el paseo, junto a la Torre del Reloj (Clock Tower) y el Centro Cultural.
+- **Causeway Bay:** salida F2 de la estación de Causeway Bay.
 - **De una orilla a otra:** el Star Ferry une el muelle 7 de Central con Tsim Sha Tsui. La travesía dura menos de diez minutos y permite contemplar los rascacielos desde el centro de la bahía.
 
 En las noches de gran afluencia, los taxis apenas pueden circular cerca del paseo marítimo, así que la mayoría de la gente opta por el MTR o va a pie.
 
-## Cómo moverse entre la multitud junto al puerto
+## Cómo moverse entre la multitud
 
 Casi todo el mundo paga con la tarjeta Octopus, que sirve en el MTR, en el Star Ferry y en muchas tiendas de conveniencia del camino. Además, cada vez más torniquetes del MTR admiten tarjetas bancarias sin contacto. Los residentes validan sin detenerse, y las colas en los accesos se mantienen cortas si los visitantes llevan la tarjeta preparada.
 
-En las noches de pirotecnia, la policía suele cerrar tramos del paseo e imponer recorridos peatonales de sentido único. A medida que se llenan las zonas de observación, las vallas pueden cambiar de sitio. Quienes conocen bien el evento suelen escoger un punto en una orilla y no moverse de allí, en lugar de cruzar a mitad de la noche, cuando el ferry y el MTR van abarrotados.
+En las noches de mucha gente se limita el acceso a la plaza y se marcan recorridos de sentido único; la última entrada es 30 minutos antes del cierre. El espectáculo de luces también se ve desde las calles de alrededor, así que una plaza llena no significa perdérselo. No se admiten perros, salvo los perros guía.
 
-El mercado se disfruta más entre semana. Quien quiera curiosear por los puestos y fotografiar el árbol sin apreturas suele ir antes de la semana de Navidad. Lo habitual es que los puestos acepten tarjeta y Octopus, pero conviene llevar algo de efectivo para los vendedores más pequeños. Las colas son ordenadas y en fila india, y colarse no pasa desapercibido.
+Para fotografiar el árbol sin apreturas, lo mejor son las noches entre semana anteriores a la semana de Navidad. Lo habitual es que los puestos acepten tarjeta y Octopus, pero conviene llevar algo de efectivo para los vendedores más pequeños. Las colas son ordenadas y en fila india, y colarse no pasa desapercibido.
 
 ## Cómo completar la noche
 
-El WinterFest encaja sin problema en una velada más amplia por el puerto. En el lado de Kowloon, la Avenida de las Estrellas (Avenue of Stars) recorre hacia el este el frente marítimo de Tsim Sha Tsui. Pegados al Centro Cultural se encuentran el Museo de Arte de Hong Kong (Hong Kong Museum of Art) y el Museo del Espacio de Hong Kong (Hong Kong Space Museum). A pocos minutos tierra adentro aguardan las tiendas y los restaurantes de Nathan Road.
+Un buen orden es empezar en Statue Square a las 18:00, cuando se encienden las luces, caminar unos diez minutos hasta el muelle 7 de Central y cruzar en el Star Ferry para ver los espectáculos de Tsim Sha Tsui y cenar. En el lado de Kowloon, la Avenida de las Estrellas (Avenue of Stars) recorre hacia el este el frente marítimo, y a pocos minutos tierra adentro aguardan las tiendas y los restaurantes de Nathan Road.
 
-En el lado de la isla, el frente marítimo de Central conduce hasta la noria de Hong Kong (Hong Kong Observation Wheel). Los bares de Lan Kwai Fong quedan a un paseo cuesta arriba. Una visita normal al árbol y al mercado ocupa entre una y dos horas, pero si se suman una travesía en el Star Ferry y una cena, se llena la noche entera.
+En el lado de la isla, el frente marítimo de Central conduce hasta la noria de Hong Kong (Hong Kong Observation Wheel), y los bares de Lan Kwai Fong quedan a un paseo cuesta arriba. El Christmas Town y una sesión de luces ocupan entre una y dos horas; con la travesía en ferry y una cena, se llena la noche entera.

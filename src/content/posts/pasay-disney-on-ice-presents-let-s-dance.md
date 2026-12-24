@@ -1,12 +1,12 @@
 ---
 title: 'Disney On Ice presents Let''s Dance!: Dates, Tickets & Venue (Pasay)'
-description: Disney On Ice presents Let's Dance! plays SM Mall of Asia Arena in Pasay in November–December 2026, with skated scenes from The Little Mermaid, Moana, The Lion King, Frozen 2 and Wish.
+description: Disney On Ice presents Let's Dance! plays SM Mall of Asia Arena in Pasay from December 18, 2026 to January 3, 2027, with skated scenes from The Little Mermaid, Moana, The Lion King, Frozen 2 and Wish.
 country: Philippines
 region: Pasay
 category: event
 pubDate: '2026-10-25'
-eventStartDate: '2026-12-01'
-eventEndDate: '2026-12-31'
+eventStartDate: '2026-12-18'
+eventEndDate: '2027-01-03'
 eventRecurring: false
 eventVenue: SM Mall of Asia Arena
 eventFactsAsked: true
@@ -22,12 +22,12 @@ gallery: []
 tags:
   - pasay
   - event
-quickAnswer: Disney On Ice presents Let's Dance! plays SM Mall of Asia Arena in Pasay in November–December 2026, with skated scenes from The Little Mermaid, Moana, The Lion King, Frozen 2 and Wish. The arena is in the Mall of Asia complex in Bay City, on Manila Bay. Disney On Ice's official site carries the performance schedule and the ticket links.
+quickAnswer: Disney On Ice presents Let's Dance! plays SM Mall of Asia Arena in Pasay from December 18, 2026 to January 3, 2027, with skated scenes from The Little Mermaid, Moana, The Lion King, Frozen 2 and Wish. The arena is in the Mall of Asia complex in Bay City, on Manila Bay. Most days have two or three shows; there are none on December 21, 24, 28 and 31. Ticketmaster Philippines sells the tickets.
 faq:
   - q: Where is Disney On Ice presents Let's Dance! held in Pasay?
     a: At SM Mall of Asia Arena, part of the Mall of Asia complex in Bay City, Pasay, close to the Manila Bay shoreline.
   - q: When does the show run?
-    a: It runs at SM Mall of Asia Arena in November–December 2026. Disney On Ice's official site lists the individual performance dates.
+    a: The dates at SM Mall of Asia Arena are December 18, 2026 to January 3, 2027, with two or three shows on most days and none on December 21, 24, 28 and 31.
   - q: Which Disney stories are in Let's Dance!?
     a: Scenes from The Little Mermaid, Moana, The Lion King, Frozen 2 and Wish, all staged as dance numbers on ice.
   - q: How do people get to the arena by public transport?
@@ -40,11 +40,15 @@ eventOrganizer:
   name: Feld Entertainment
   url: https://www.feldentertainment.com
 eventCheckedOn: '2026-12-23'
+eventOffers:
+  url: https://ticketmaster.ph/activity/detail/26ph_doimnl
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Five films on one sheet of ice
 
-Picture a full ice rink laid over an arena floor that usually hosts basketball. That is the setting for Disney On Ice presents Let's Dance!, which runs at SM Mall of Asia Arena in Pasay through November and December 2026.
+Picture a full ice rink laid over an arena floor that usually hosts basketball. That is the setting for Disney On Ice presents Let's Dance!, which runs at SM Mall of Asia Arena in Pasay from December 18, 2026 to January 3, 2027.
 
 The show strings together stories from five Disney films:
 
@@ -54,7 +58,7 @@ The show strings together stories from five Disney films:
 - **Frozen 2**, Anna and Elsa beyond Arendelle
 - **Wish**, Asha's story, the newest film in the set
 
-The theme is dance. Each segment works as a production number on skates, so the songs children already know carry the whole evening. Feld Entertainment produces Disney On Ice and tours it worldwide. Manila is a regular stop on its Asian circuits.
+The theme is dance. Each segment works as a production number on skates, so the songs children already know carry the whole evening. Feld Entertainment produces Disney On Ice and tours it worldwide. Manila is a regular stop on its Asian circuits, and this run adds a holiday sing-along with Goofy and Donald that is only for the Philippines.
 
 ## Inside SM Mall of Asia Arena
 
@@ -98,4 +102,11 @@ West of the mall, the seaside promenade faces Manila Bay. This waterfront is kno
 
 ## Where the schedule and tickets live
 
-Disney On Ice's official site lists the Let's Dance! performance dates for Pasay and links to the authorised ticket seller. Seating maps there show the arena's sections for the ice-show layout. The show is booked for November–December 2026, a holiday-season run that lines up with school breaks and Christmas outings in Metro Manila.
+The dates are December 18, 2026 to January 3, 2027, in the middle of the school break. Show times by day:
+
+- **December 18:** 3pm and 7pm
+- **December 19, 20, 25, 26, 27 and 30, January 2 and 3:** 11am, 3pm and 7pm
+- **December 22, 23 and 29, January 1:** 1pm and 5pm
+- **December 21, 24, 28 and 31:** no shows
+
+Ticketmaster Philippines sells the tickets, and Disney On Ice's official site carries the schedule too.

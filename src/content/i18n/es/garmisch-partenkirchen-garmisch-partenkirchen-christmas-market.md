@@ -1,32 +1,32 @@
 ---
 lang: es
 slug: garmisch-partenkirchen-garmisch-partenkirchen-christmas-market
-srcHash: '34b3e49ad4bf'
+srcHash: '02ef3d40e701'
 title: 'Mercado navideño de Garmisch-Partenkirchen: fechas, entradas y ubicación (Garmisch-Partenkirchen)'
-description: El mercado navideño de Garmisch-Partenkirchen ocupa la Richard-Strauss-Platz, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027.
-quickAnswer: El mercado navideño de Garmisch-Partenkirchen ocupa la Richard-Strauss-Platz, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027. La plaza queda a un corto paseo de la estación de Garmisch-Partenkirchen, a la que llegan trenes regionales directos desde la estación central de Múnich (München Hauptbahnhof), de modo que la excursión de un día resulta sencilla. Sus puestos permanecen abiertos mucho después de Navidad, hasta la víspera del Día de Reyes.
+description: El mercado navideño de Garmisch-Partenkirchen ocupa el Michael-Ende-Kurpark, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027.
+quickAnswer: El mercado navideño de Garmisch-Partenkirchen ocupa el Michael-Ende-Kurpark, en Garmisch, la mitad occidental de esta localidad turística bávara. Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027. Abre a diario de 12:00 a 21:00, con una pista de hielo e instalaciones de luz en el mismo parque. El recinto queda a un corto paseo de la estación de Garmisch-Partenkirchen, a la que llegan trenes regionales directos desde la estación central de Múnich (München Hauptbahnhof), de modo que la excursión de un día resulta sencilla. Sus puestos permanecen abiertos mucho después de Navidad, hasta la víspera del Día de Reyes.
 faq:
   - q: ¿Cuáles son las fechas del mercado navideño de Garmisch-Partenkirchen en 2026?
     a: Las fechas de esta edición son del 20 de noviembre de 2026 al 5 de enero de 2027, víspera de la Epifanía, día festivo en Baviera. Así, su temporada es más larga que la de muchos mercados navideños alemanes, que cierran en torno a Navidad.
   - q: ¿Dónde se instala exactamente el mercado?
-    a: En la Richard-Strauss-Platz, la plaza central del lado de Garmisch, rodeada de calles peatonales. Desde la estación de tren de Garmisch-Partenkirchen se llega a pie en unos diez minutos.
+    a: En el Michael-Ende-Kurpark, el parque del centro de Garmisch. Desde la estación de tren de Garmisch-Partenkirchen se llega a pie en unos diez minutos. Antes se instalaba en la Richard-Strauss-Platz; en 2025 se trasladó al parque.
   - q: ¿Cómo se llega desde Múnich?
-    a: Desde la estación central de Múnich (München Hauptbahnhof) salen trenes regionales directos que llegan a Garmisch-Partenkirchen en una hora y media, aproximadamente. En coche, se toma la A95 y después la B2 hasta la localidad; quienes conducen suelen dejar el vehículo en un aparcamiento público y continuar a pie hasta la plaza.
+    a: Desde la estación central de Múnich (München Hauptbahnhof) salen trenes regionales directos que llegan a Garmisch-Partenkirchen en una hora y media, aproximadamente. En coche, se toma la A95 y después la B2 hasta la localidad; quienes conducen suelen dejar el vehículo en un aparcamiento público y continuar a pie hasta el parque.
   - q: ¿Hace falta entrada para acceder?
-    a: Esta guía no recoge ninguna entrada de pago. Por lo general, los mercados bávaros instalados en plazas públicas son espacios al aire libre de acceso libre, y la comida, la bebida y los regalos se pagan en cada puesto. Cada caseta muestra sus precios en el mostrador.
+    a: No. La entrada al mercado y al parque es gratuita, y la comida, la bebida y los regalos se pagan en cada puesto. La pista de hielo se paga aparte. Cada caseta muestra sus precios en el mostrador.
   - q: ¿Qué más hay cerca para completar la visita?
     a: En los alrededores se encuentran las casas pintadas de la Ludwigstraße, en Partenkirchen, el tren de cremallera de la Zugspitze, el estadio olímpico de esquí y la garganta del Partnach (Partnachklamm). Muchos visitantes pasan el día en la montaña o en las pistas y bajan al mercado al anochecer.
 ---
 
-Basta con levantar la vista desde los puestos de la Richard-Strauss-Platz para ver cómo la cordillera de Wetterstein ocupa todo el cielo del sur. Ese telón de fondo es lo que justifica el viaje. Casetas de madera y vino caliente hay en otras plazas bávaras, pero pocas se encuentran a los pies de la montaña más alta de Alemania.
+Basta con levantar la vista desde los puestos del Michael-Ende-Kurpark para ver cómo la cordillera de Wetterstein ocupa todo el cielo del sur. Ese telón de fondo es lo que justifica el viaje. Casetas de madera y vino caliente hay en otras plazas bávaras, pero pocas se encuentran a los pies de la montaña más alta de Alemania.
 
-Las fechas de la edición de 2026 son del **20 de noviembre de 2026 al 5 de enero de 2027**. El mercado ocupa la Richard-Strauss-Platz, la amplia plaza que forma el centro del lado de Garmisch.
+Las fechas de la edición de 2026 son del **20 de noviembre de 2026 al 5 de enero de 2027**. El mercado ocupa el Michael-Ende-Kurpark, el parque del centro de Garmisch, junto con una pista de hielo de 300 metros cuadrados e instalaciones de luz a lo largo de los paseos. El conjunto se llama «Winter im Park» (invierno en el parque).
 
 ## Un mercado a los pies de la Zugspitze
 
-Garmisch-Partenkirchen nació de la unión de dos pueblos. La fusión se produjo en 1935, poco antes de los Juegos Olímpicos de Invierno de 1936, y aún hoy los vecinos hablan de Garmisch y de Partenkirchen como lugares distintos. El mercado pertenece a Garmisch, la mitad occidental y más animada, donde las calles peatonales parten en abanico desde la plaza.
+Garmisch-Partenkirchen nació de la unión de dos pueblos. La fusión se produjo en 1935, poco antes de los Juegos Olímpicos de Invierno de 1936, y aún hoy los vecinos hablan de Garmisch y de Partenkirchen como lugares distintos. El mercado pertenece a Garmisch, la mitad occidental y más animada, con sus calles peatonales.
 
-La plaza debe su nombre a Richard Strauss. El compositor se construyó una villa en Garmisch y vivió allí hasta su muerte, en 1949. Alrededor de los puestos se alzan los edificios alpinos bajos y de aleros profundos que abundan en todo el centro. Detrás de ellos se eleva el macizo de la Zugspitze, de 2.962 metros.
+Antes, los puestos se instalaban en la plaza que lleva el nombre de Richard Strauss. El compositor se construyó una villa en Garmisch y vivió allí hasta su muerte, en 1949. Desde 2025 el mercado está en el parque dedicado a Michael Ende, el escritor nacido en Garmisch. Alrededor se alzan los edificios alpinos bajos y de aleros profundos que abundan en todo el centro. Detrás de ellos se eleva el macizo de la Zugspitze, de 2.962 metros.
 
 ## Qué ofrecen los puestos
 
@@ -44,13 +44,13 @@ En los mercados alemanes, las bebidas se sirven casi siempre en una taza de cer�
 
 Lo singular de este mercado es su calendario. Muchos mercados navideños alemanes desmontan sus casetas en los días previos al 24 de diciembre o justo después. Este, en cambio, sigue abierto hasta el **5 de enero de 2027**, víspera de la Epifanía (Heilige Drei Könige), festivo en Baviera.
 
-Esa prolongación cambia el tipo de público. Entre finales de diciembre y principios de enero, la localidad se llena de esquiadores en sus vacaciones de invierno. Unos vienen por la estación de esquí Garmisch-Classic y otros por el glaciar de la Zugspitze. Tras la jornada en las pistas, la plaza se convierte en su parada nocturna. Para quien quiera combinar unas vacaciones de esquí con el mercado, las semanas posteriores a Navidad son el momento evidente.
+Esa prolongación cambia el tipo de público. Entre finales de diciembre y principios de enero, la localidad se llena de esquiadores en sus vacaciones de invierno. Unos vienen por la estación de esquí Garmisch-Classic y otros por el glaciar de la Zugspitze. Tras la jornada en las pistas, el mercado se convierte en su parada nocturna. Para quien quiera combinar unas vacaciones de esquí con el mercado, las semanas posteriores a Navidad son el momento evidente.
 
-A finales de noviembre, en cambio, la visita tiene más de salida vespertina entre vecinos, antes de que empiece la temporada alta. En Alemania, los mercados suelen reducir su horario o cerrar en torno al 24 y el 25 de diciembre. El horario de cada día lo fija la organización, y esta guía no lo incluye.
+A finales de noviembre, en cambio, la visita tiene más de salida vespertina entre vecinos, antes de que empiece la temporada alta. Los puestos abren a diario de 12:00 a 21:00 y el parque cierra a las 21:30. El 24 de diciembre cierran a las 16:00 y el 31, a las 18:00.
 
-## Cómo llegar a la Richard-Strauss-Platz
+## Cómo llegar al Michael-Ende-Kurpark
 
-La mayoría de los visitantes llega en tren. Desde la estación central de Múnich (**München Hauptbahnhof**) salen trenes regionales directos a la estación de **Garmisch-Partenkirchen**, en un trayecto de una hora y media, aproximadamente, por el valle del Loisach. Desde la estación hasta el centro de Garmisch, en dirección noroeste, hay unos diez minutos a pie. La Richard-Strauss-Platz se encuentra entre las calles peatonales.
+La mayoría de los visitantes llega en tren. Desde la estación central de Múnich (**München Hauptbahnhof**) salen trenes regionales directos a la estación de **Garmisch-Partenkirchen**, en un trayecto de una hora y media, aproximadamente, por el valle del Loisach. Desde la estación hasta el centro de Garmisch y el parque, en dirección noroeste, hay unos diez minutos a pie.
 
 En coche, la A95 que sale de Múnich se convierte en la B2 y llega directamente a la localidad. El centro es pequeño y en parte peatonal, así que quienes vienen en coche suelen dejarlo en alguno de los aparcamientos públicos y recorrer a pie el último tramo, en lugar de dar vueltas por las calles estrechas.
 
@@ -70,7 +70,7 @@ En los mercados alpinos, las noches de más afluencia suelen ser los viernes y l
 
 ## Entradas y precios
 
-Esta guía no recoge ninguna entrada de pago. Por lo general, los mercados navideños bávaros instalados en plazas públicas son espacios al aire libre en los que se entra sin más, y lo que se come, se bebe o se compra se paga en cada puesto. Cada caseta muestra sus propios precios en el mostrador. La organización publica las fechas y los horarios en sus canales oficiales.
+No hay entrada de pago. Se entra al parque sin más, y lo que se come, se bebe o se compra se paga en cada puesto. La pista de hielo se paga aparte. Cada caseta muestra sus propios precios en el mostrador. La organización publica las fechas y los horarios en sus canales oficiales.
 
 ## Cómo aprovechar el día
 

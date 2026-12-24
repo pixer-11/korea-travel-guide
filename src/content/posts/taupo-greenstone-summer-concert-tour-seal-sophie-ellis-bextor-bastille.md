@@ -5,7 +5,7 @@ country: New Zealand
 region: Taupo
 category: event
 pubDate: '2026-11-25'
-eventStartDate: '2027-01-30'
+eventStartDate: '2027-01-31'
 eventEndDate: '2027-01-31'
 eventRecurring: false
 eventVenue: Taupo Amphitheatre
@@ -45,7 +45,8 @@ faq:
     a: Huka Falls is about 10 minutes north of town. Spa Thermal Park's hot stream, the Craters of the Moon geothermal walk and the Lake Taupō swimming beaches are all close by. The Tongariro Alpine Crossing is about an hour south for those staying longer.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-01'
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Sunday Night on the Big Lake

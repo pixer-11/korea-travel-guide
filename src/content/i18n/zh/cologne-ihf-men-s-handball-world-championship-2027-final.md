@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cologne-ihf-men-s-handball-world-championship-2027-final
-srcHash: '42fb60eb5960'
+srcHash: 'a233690ba923'
 title: 2027年男子手球世锦赛决赛：日期、门票与场馆（科隆）
 description: 2027年男子手球世锦赛决赛日期为2027年1月31日，地点为科隆多伊茨区的朗盛体育馆。整届赛事日程为1月13日至31日，在德国六座城市举行，决赛是收官之战。
 quickAnswer: 2027年男子手球世锦赛决赛日期为2027年1月31日，地点为科隆多伊茨区（Deutz）的朗盛体育馆（Lanxess Arena）。整届赛事日程为1月13日至31日，由德国六座城市共同承办，决赛是收官之战。官方门票通过Eventim（eventim.de）发售，国际手球联合会则在ihf.info上公布赛程。

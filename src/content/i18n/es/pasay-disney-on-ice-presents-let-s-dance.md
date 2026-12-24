@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: pasay-disney-on-ice-presents-let-s-dance
-srcHash: 'f9e6a472ccbe'
+srcHash: '371234a8ca7c'
 title: 'Disney On Ice presenta Let''s Dance!: fechas, entradas y recinto (Pasay)'
-description: Entre noviembre y diciembre de 2026, el SM Mall of Asia Arena de Pasay acoge Disney On Ice presenta Let's Dance!, un espectáculo sobre hielo con escenas de La sirenita, Vaiana, El rey león, Frozen 2 y Wish.
-quickAnswer: Entre noviembre y diciembre de 2026, el SM Mall of Asia Arena de Pasay acoge Disney On Ice presenta Let's Dance!, un espectáculo en el que se patinan escenas de La sirenita, Vaiana, El rey león, Frozen 2 y Wish. El pabellón forma parte del complejo Mall of Asia, situado en Bay City, a orillas de la bahía de Manila. En la web oficial de Disney On Ice pueden consultarse el calendario de funciones y los enlaces para comprar entradas.
+description: Del 18 de diciembre de 2026 al 3 de enero de 2027, el SM Mall of Asia Arena de Pasay acoge Disney On Ice presenta Let's Dance!, un espectáculo sobre hielo con escenas de La sirenita, Vaiana, El rey león, Frozen 2 y Wish.
+quickAnswer: Del 18 de diciembre de 2026 al 3 de enero de 2027, el SM Mall of Asia Arena de Pasay acoge Disney On Ice presenta Let's Dance!, un espectáculo en el que se patinan escenas de La sirenita, Vaiana, El rey león, Frozen 2 y Wish. El pabellón forma parte del complejo Mall of Asia, situado en Bay City, a orillas de la bahía de Manila. La mayoría de los días hay dos o tres funciones; el 21, el 24, el 28 y el 31 de diciembre no hay ninguna. Las entradas las vende Ticketmaster Filipinas.
 faq:
   - q: ¿Dónde se celebra Disney On Ice presenta Let's Dance! en Pasay?
     a: En el SM Mall of Asia Arena, que forma parte del complejo Mall of Asia, en Bay City (Pasay), cerca de la orilla de la bahía de Manila.
   - q: ¿Cuándo se representa el espectáculo?
-    a: Se representa en el SM Mall of Asia Arena en noviembre–diciembre de 2026. Las fechas de cada función figuran en la web oficial de Disney On Ice.
+    a: Las fechas en el SM Mall of Asia Arena son del 18 de diciembre de 2026 al 3 de enero de 2027. La mayoría de los días hay dos o tres funciones; el 21, el 24, el 28 y el 31 de diciembre no hay ninguna.
   - q: ¿Qué historias de Disney incluye Let's Dance!?
     a: Escenas de La sirenita, Vaiana, El rey león, Frozen 2 y Wish, todas ellas convertidas en números de baile sobre hielo.
   - q: ¿Cómo se llega al pabellón en transporte público?
@@ -20,7 +20,7 @@ faq:
 
 ## Cinco películas sobre una misma pista de hielo
 
-Imagine una pista de hielo completa instalada sobre el suelo de un pabellón que suele dedicarse al baloncesto. En ese escenario se representa Disney On Ice presenta Let's Dance!, que podrá verse en el SM Mall of Asia Arena de Pasay durante noviembre y diciembre de 2026.
+Imagine una pista de hielo completa instalada sobre el suelo de un pabellón que suele dedicarse al baloncesto. En ese escenario se representa Disney On Ice presenta Let's Dance!, en cartel en el SM Mall of Asia Arena de Pasay del 18 de diciembre de 2026 al 3 de enero de 2027.
 
 El espectáculo hilvana historias de cinco películas de Disney:
 
@@ -30,7 +30,7 @@ El espectáculo hilvana historias de cinco películas de Disney:
 - **Frozen 2**, con Anna y Elsa más allá de Arendelle
 - **Wish**, la película más reciente del conjunto, que narra la historia de Asha
 
-El hilo conductor es el baile. Cada segmento funciona como un gran número musical sobre patines, de modo que son las canciones que los niños ya conocen las que sostienen toda la velada. Disney On Ice es una producción de Feld Entertainment, que la lleva de gira por todo el mundo, y Manila figura habitualmente entre las paradas de sus recorridos asiáticos.
+El hilo conductor es el baile. Cada segmento funciona como un gran número musical sobre patines, de modo que son las canciones que los niños ya conocen las que sostienen toda la velada. Disney On Ice es una producción de Feld Entertainment, que la lleva de gira por todo el mundo, y Manila figura habitualmente entre las paradas de sus recorridos asiáticos. Estas funciones añaden un número navideño para cantar con Goofy y Donald, exclusivo de Filipinas.
 
 ## Así es el SM Mall of Asia Arena
 
@@ -74,4 +74,11 @@ Al oeste del centro comercial, el paseo marítimo se asoma a la bahía de Manila
 
 ## Dónde consultar el calendario y las entradas
 
-La web oficial de Disney On Ice recoge las fechas de las funciones de Let's Dance! en Pasay y enlaza con el vendedor autorizado de entradas. Allí también pueden consultarse los planos de asientos con la distribución de las zonas del pabellón para el espectáculo sobre hielo. Las funciones están programadas para noviembre–diciembre de 2026, una temporada navideña que coincide con las vacaciones escolares y las salidas de Navidad en el área metropolitana de Manila.
+Las fechas son del 18 de diciembre de 2026 al 3 de enero de 2027, en plenas vacaciones escolares. Horarios por día:
+
+- **18 de diciembre:** 15:00 y 19:00
+- **19, 20, 25, 26, 27 y 30 de diciembre, 2 y 3 de enero:** 11:00, 15:00 y 19:00
+- **22, 23 y 29 de diciembre, 1 de enero:** 13:00 y 17:00
+- **21, 24, 28 y 31 de diciembre:** sin funciones
+
+Las entradas las vende Ticketmaster Filipinas, y el calendario figura también en la web oficial de Disney On Ice.

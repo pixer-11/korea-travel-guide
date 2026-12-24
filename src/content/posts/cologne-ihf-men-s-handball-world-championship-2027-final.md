@@ -1,13 +1,13 @@
 ---
 title: 'IHF Men''s Handball World Championship 2027 (Final): Dates, Tickets & Venue (Cologne)'
-description: The IHF Men's Handball World Championship 2027 (Final) is at the Lanxess Arena in Cologne's Deutz district on January 31, 2027, closing a tournament that covers January 13–31 across six German host cities.
+description: The IHF Men's Handball World Championship 2027 (Final) is at the Lanxess Arena in Cologne's Deutz district on January 31, 2027. It closes a tournament that opens on January 13 and has six German host cities.
 country: Germany
 region: Cologne
 category: event
 pubDate: '2026-12-23'
-eventStartDate: '2027-01-13'
+eventStartDate: '2027-01-31'
 eventEndDate: '2027-01-31'
-eventVerifiedOn: '2026-12-23'
+eventVerifiedOn: '2026-12-24'
 eventRecurring: true
 eventVenue: Lanxess Arena
 eventOrganizer:
@@ -28,7 +28,7 @@ gallery: []
 tags:
   - cologne
   - event
-quickAnswer: The IHF Men's Handball World Championship 2027 (Final) is at the Lanxess Arena in Cologne's Deutz district on January 31, 2027, closing a tournament that covers January 13–31 across six German host cities. Official tickets are sold through Eventim (eventim.de), and the International Handball Federation publishes the schedule on ihf.info.
+quickAnswer: The IHF Men's Handball World Championship 2027 (Final) is at the Lanxess Arena in Cologne's Deutz district on January 31, 2027. It closes a tournament that opens on January 13 and has six German host cities. Official tickets are sold through Eventim (eventim.de), and the International Handball Federation publishes the schedule on ihf.info.
 faq:
   - q: When and where is the 2027 Men's Handball World Championship final?
     a: The schedule lists the final for January 31, 2027, at the Lanxess Arena in Cologne's Deutz district. The full tournament covers January 13–31, 2027, across six cities in Germany.
@@ -42,6 +42,7 @@ faq:
     a: Yes. The 2007 World Championship final was played in the same arena, and Germany won it. The venue has also hosted the EHF Champions League FINAL4 every year since 2010.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 ## Cologne gets the last game

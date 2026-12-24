@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: strasbourg-christmas-in-alsace
-srcHash: '933c74022bcb'
+srcHash: 'ef8f357b1a91'
 title: Navidad en Alsacia
-description: El Mercado de Navidad de Estrasburgo (Marché de Noël) se celebra desde finales de noviembre hasta el 24-31 de diciembre, repartido en una decena de plazas del centro de la ciudad, con el gran árbol de Place Kléber y la Place de la Cathédrale como puntos de referencia.
-quickAnswer: El Mercado de Navidad de Estrasburgo (Marché de Noël) se celebra desde finales de noviembre hasta el 24-31 de diciembre, repartido en una decena de plazas del centro de la ciudad, con el gran árbol de Place Kléber y la Place de la Cathédrale como puntos de referencia. Dedícale un día completo, llega a última hora de la tarde para ver cómo se encienden las luces, y reserva alojamiento con antelación, ya que se trata de uno de los mercados navideños más antiguos y concurridos de Europa. La tienda "Christmas in Alsace", en 10 Rue des Dentelles, cerca de la catedral, es una buena parada durante todo el año para adornos y regalos alsacianos si visitas la ciudad fuera de la temporada del mercado.
+description: Las fechas de 2026 del Mercado de Navidad de Estrasburgo (Marché de Noël) van del 27 de noviembre al 24 de diciembre. Se reparte en ocho mercados del centro de la ciudad, con el gran árbol de Place Kléber y la Place de la Cathédrale como puntos de referencia.
+quickAnswer: Las fechas de 2026 del Mercado de Navidad de Estrasburgo (Marché de Noël) van del 27 de noviembre al 24 de diciembre. Se reparte en ocho mercados del centro de la ciudad, con el gran árbol de Place Kléber y la Place de la Cathédrale como puntos de referencia. Dedícale un día completo, llega a última hora de la tarde para ver cómo se encienden las luces, y reserva alojamiento con antelación, ya que se trata de uno de los mercados navideños más antiguos y concurridos de Europa. La tienda "Christmas in Alsace", en 10 Rue des Dentelles, cerca de la catedral, es una buena parada durante todo el año para adornos y regalos alsacianos si visitas la ciudad fuera de la temporada del mercado.
 faq:
   - q: ¿Cuándo se celebra exactamente el mercado de Navidad de Estrasburgo?
-    a: Normalmente desde finales de noviembre hasta el 24 o el 31 de diciembre, según el año; las fechas varían ligeramente, así que conviene consultar el sitio oficial de turismo de Estrasburgo antes de reservar el viaje.
+    a: En 2026, del 27 de noviembre al 24 de diciembre. Los puestos abren a diario de 11:30 a 21:00 (hasta las 22:00 los días 11, 12, 18 y 19 de diciembre) y el último día, el 24, cierran a las 18:00. El gran árbol de Place Kléber sigue iluminado hasta el 3 de enero y las luces de las calles, hasta el 6 de enero.
   - q: ¿Cómo se llega a Estrasburgo para el mercado de Navidad?
     a: Se puede tomar el TGV desde París Gare de l'Est (unas 1h50 en trayecto directo) o un tren regional desde ciudades cercanas como Fráncfort, Karlsruhe o Basilea. Desde la estación de Strasbourg-Ville, hay 15-20 minutos a pie o un breve trayecto en tranvía (líneas A, C o D) hasta las plazas del mercado.
   - q: ¿Cuánto tiempo debería reservar para el mercado?
@@ -22,7 +22,7 @@ faq:
 
 Estrasburgo se autodenomina la "Capitale de Noël" (Capital de la Navidad), y tiene los papeles para demostrarlo: el mercado se remonta a 1570, lo que lo convierte en uno de los mercados navideños más antiguos de Europa. Las casas con entramado de madera del barrio de la Petite France, la mole de piedra arenisca rosa de la Catedral de Estrasburgo y los canales que atraviesan el casco antiguo dan a la decoración un telón de fondo que resulta genuinamente medieval y no artificial.
 
-A diferencia de un mercado concentrado en una sola plaza, Estrasburgo reparte alrededor de una decena de mercados temáticos por todo el centro de la ciudad, de modo que todo el núcleo histórico se convierte en un único evento continuo que se recorre a pie.
+A diferencia de un mercado concentrado en una sola plaza, Estrasburgo reparte ocho mercados por las plazas del centro de la ciudad, de modo que todo el núcleo histórico se convierte en un único evento continuo que se recorre a pie.
 
 ## Cómo llegar y cómo moverse
 
@@ -36,7 +36,7 @@ Place de la Cathédrale es el centro emocional del mercado, con los chalets agru
 
 Place Broglie se inclina hacia los puestos gastronómicos y de regalos, mientras que Place du Château se encuentra a la sombra de la catedral, con artesanía y atracciones infantiles. Para algo más tranquilo, cruza hacia la Petite France, donde las casas junto al canal están iluminadas individualmente y se reflejan en el agua; hay menos aglomeración que en las plazas centrales, especialmente al anochecer entre semana.
 
-Si visitas la ciudad fuera de las semanas del mercado (aproximadamente desde finales de noviembre hasta el 31 de diciembre), la tienda *Christmas in Alsace*, en 10 Rue des Dentelles, mantiene el espíritu navideño durante todo el año. Es una boutique dedicada exclusivamente a la Navidad, a pocos minutos a pie de la catedral, que vende adornos de estilo alsaciano, cascanueces, figuras de nacimiento y decoraciones regionales; los usuarios la valoran muy bien (4,4 estrellas de 538 opiniones), y es una parada fiable si quieres llevarte un recuerdo tangible de la artesanía navideña alsaciana sin tener que ajustar tu viaje a las fechas exactas del mercado.
+Si visitas la ciudad fuera de las semanas del mercado (del 27 de noviembre al 24 de diciembre en 2026), la tienda *Christmas in Alsace*, en 10 Rue des Dentelles, mantiene el espíritu navideño durante todo el año. Es una boutique dedicada exclusivamente a la Navidad, a pocos minutos a pie de la catedral, que vende adornos de estilo alsaciano, cascanueces, figuras de nacimiento y decoraciones regionales; los usuarios la valoran muy bien (4,4 estrellas de 538 opiniones), y es una parada fiable si quieres llevarte un recuerdo tangible de la artesanía navideña alsaciana sin tener que ajustar tu viaje a las fechas exactas del mercado.
 
 ## Comer y beber por el camino
 
@@ -48,6 +48,6 @@ El kougelhopf, el pastel en forma de corona típico de la región, aparece tanto
 
 Las tardes y noches de días de semana son notablemente más tranquilas que los fines de semana, cuando llegan excursionistas de un día desde Alemania y más allá. Las luces suelen encenderse al atardecer (aproximadamente entre las 17:00 y las 18:00 en diciembre), así que planear la llegada para última hora de la tarde permite ver las plazas tanto de día como de noche en una sola visita.
 
-El clima de diciembre es frío y a menudo húmedo: las capas de ropa y el calzado impermeable importan más que cualquier accesorio puntual. La Nochebuena (24 de diciembre) suele marcar el día de cierre del mercado, con la mayoría de los chalets cerrados a partir del 25 de diciembre, así que conviene planificar la parte del viaje dedicada al mercado antes de esa fecha si ese es el objetivo.
+El clima de diciembre es frío y a menudo húmedo: las capas de ropa y el calzado impermeable importan más que cualquier accesorio puntual. La Nochebuena es el último día del mercado. En 2026, los puestos cierran definitivamente el 24 de diciembre a las 18:00 y no abren ni el 25 ni en Año Nuevo. El árbol de Place Kléber sigue encendido hasta el 3 de enero y las luces de las calles, hasta el 6, así que quien llegue más tarde aún podrá disfrutar de la decoración, aunque no de los puestos.
 
 Los precios de los hoteles en el casco antiguo suben considerablemente a lo largo de diciembre, por lo que reservar con mucha antelación, o alojarse un poco fuera del centro cerca de la estación de tren, puede suponer un ahorro significativo.

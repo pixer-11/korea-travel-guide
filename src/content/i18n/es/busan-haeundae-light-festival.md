@@ -1,31 +1,33 @@
 ---
 lang: es
 slug: busan-haeundae-light-festival
-srcHash: 'a50a2b4c6b69'
+srcHash: 'e7928e475235'
 title: 'Festival de Luces de Haeundae: fechas, entradas y recinto (Busan)'
-description: Del 29 de noviembre de 2026 al 18 de enero de 2027, el Festival de Luces de Haeundae ilumina la playa de Haeundae y la calle Gunam-ro, en el distrito de Haeundae de Busan.
-quickAnswer: Las fechas del Festival de Luces de Haeundae son del 29 de noviembre de 2026 al 18 de enero de 2027, en torno a la playa de Haeundae y la calle Gunam-ro, en el distrito busanés de Haeundae. Se trata de una iluminación invernal al aire libre cuyas instalaciones de luz recorren una calle comercial pública y el paseo marítimo. La mayoría de los visitantes llega a pie desde la estación de Haeundae, en la línea 2 del metro de Busan. Los montajes lucen mejor cuando ya ha anochecido, algo que en las tardes de invierno de Busan ocurre poco después de las 5 de la tarde.
+description: Del 28 de noviembre de 2026 al 10 de enero de 2027, el Festival de Luces de Haeundae ilumina la playa de Haeundae y la calle Gunam-ro, en el distrito de Haeundae de Busan.
+quickAnswer: Las fechas del Festival de Luces de Haeundae son del 28 de noviembre de 2026 al 10 de enero de 2027, en torno a la playa de Haeundae y la calle Gunam-ro, en el distrito busanés de Haeundae. Se trata de una iluminación invernal al aire libre cuyas instalaciones de luz recorren una calle comercial pública y el paseo marítimo. La mayoría de los visitantes llega a pie desde la estación de Haeundae, en la línea 2 del metro de Busan. Las luces se encienden a diario de 18:00 a 23:00.
 faq:
   - q: ¿Cuándo es el Festival de Luces de Haeundae 2026?
-    a: Las fechas de la 13.ª edición del Festival de Luces de Haeundae son del 29 de noviembre de 2026 al 18 de enero de 2027, de modo que abarca tanto la Navidad como el Año Nuevo.
+    a: Las fechas de la 13.ª edición del Festival de Luces de Haeundae son del 28 de noviembre de 2026 al 10 de enero de 2027, de modo que abarca tanto la Navidad como el Año Nuevo. Las luces se encienden a diario de 18:00 a 23:00.
   - q: ¿Dónde se encuentra exactamente y cómo se llega?
     a: Las instalaciones ocupan la playa de Haeundae y sus alrededores, además de Gunam-ro, la avenida principal que une la estación de Haeundae con la arena. Para llegar, hay que tomar la línea 2 del metro de Busan hasta la estación de Haeundae, que desemboca en la parte alta de Gunam-ro.
   - q: ¿Cuál es el mejor momento del día para ir?
-    a: Cuando ya ha oscurecido, que es cuando las luces lucen en todo su esplendor. En diciembre y enero, eso significa desde la puesta de sol, poco después de las 5 de la tarde. Entre semana, las tardes suelen ser más tranquilas que los fines de semana.
+    a: Entre las 18:00 y las 23:00, que es cuando las luces están encendidas. Entre semana, las tardes suelen ser más tranquilas que los fines de semana.
   - q: ¿Cuánto tiempo lleva la visita?
     a: El circuito a pie que baja por Gunam-ro, sigue por la playa y regresa por el mercado de Haeundae lleva entre 60 y 90 minutos. Si se detiene a comer, la visita se alarga.
   - q: ¿Qué más hay cerca?
     a: En los alrededores se encuentran el sendero costero de Dongbaekseom y la Nurimaru APEC House, el perfil urbano de Marine City, el Haeundae Blueline Park en Mipo y el mirador de la torre LCT. El callejón gastronómico del mercado de Haeundae discurre justo al lado del recorrido del festival.
 ---
 
-## Siete semanas de luces junto al mar
+## Seis semanas de luces junto al mar
 
-Esta es la 13.ª edición del festival, que abarca la Navidad y el Año Nuevo. Sus fechas son del **29 de noviembre de 2026 al 18 de enero de 2027**. Durante siete semanas, las instalaciones de iluminación invernal dan luz a dos espacios comunicados entre sí.
+Esta es la 13.ª edición del festival, que abarca la Navidad y el Año Nuevo. Sus fechas son del **28 de noviembre de 2026 al 10 de enero de 2027**, con las luces encendidas a diario de 18:00 a 23:00. El lema es «Deep Dive Haeundae» y las instalaciones ocupan dos espacios comunicados entre sí.
 
 - **Gunam-ro**: amplia avenida, muy cómoda para el peatón, que desciende desde la estación de Haeundae hasta la arena. A ambos lados se suceden tiendas, cafeterías y restaurantes de cadena.
 - **Playa de Haeundae**: extensa media luna de arena que va de la isla de Dongbaekseom al extremo de Mipo. Tras ella se alzan las torres de Marine City y del complejo LCT.
 
 Cada una de las dos mitades tiene su propio ambiente. En Gunam-ro, la luz forma un túnel a ras de calle, apretado entre escaparates de neón. En la playa, en cambio, las instalaciones se recortan contra la oscuridad del mar abierto y las fachadas iluminadas de los hoteles.
+
+Entre las piezas de esta edición hay un túnel de luz de 30 metros, seis árboles de hasta seis metros y un barco de 12 metros plantado en la arena. El día de Navidad cae nieve artificial.
 
 ## Cómo llegar a Gunam-ro
 

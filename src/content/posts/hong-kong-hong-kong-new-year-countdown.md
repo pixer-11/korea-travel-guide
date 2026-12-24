@@ -1,6 +1,6 @@
 ---
 title: 'Hong Kong New Year Countdown: Dates, Tickets & Venue (Hong Kong)'
-description: The Hong Kong New Year Countdown takes place on December 31, 2026 at Victoria Harbour, the venue for a fireworks display that welcomes 2027, alongside live entertainment and midnight countdown gatherings.
+description: The Hong Kong New Year Countdown takes place on December 31, 2026 at Victoria Harbour. The fireworks start at midnight and last 15 minutes, and both shores have free public viewing areas.
 country: Hong Kong
 region: Hong Kong
 category: event
@@ -11,7 +11,7 @@ eventRecurring: true
 eventVenue: Victoria Harbour
 eventOrganizer:
   name: Hong Kong Tourism Board
-  url: https://www.discoverhongkong.com
+  url: https://www.discoverhongkong.com/eng/events/new-year-countdown.html
 eventOffers:
   free: true
   currency: HKD
@@ -28,47 +28,52 @@ gallery: []
 tags:
   - hong kong
   - event
-quickAnswer: The Hong Kong New Year Countdown takes place on December 31, 2026 at Victoria Harbour, the venue for a fireworks display that welcomes 2027, alongside live entertainment and midnight countdown gatherings. The Hong Kong Tourism Board publishes the programme, viewing areas and any ticketed elements on discoverhongkong.com. Most people watch from the public promenades in Tsim Sha Tsui and Central, while cruises, hotels and harbour-view restaurants sell their own paid views.
+quickAnswer: The Hong Kong New Year Countdown takes place on December 31, 2026 at Victoria Harbour. The fireworks start at midnight and last 15 minutes, set to music, and a giant clock counts down on the façade of the Convention and Exhibition Centre. Most people watch free from the public waterfront in Tsim Sha Tsui, Wan Chai and Admiralty, while cruises, hotels and harbour-view restaurants sell their own paid views. The stage show is not open to the public and is broadcast live on TV and online.
 faq:
   - q: When is the Hong Kong New Year Countdown?
-    a: It takes place on December 31, 2026, with a midnight fireworks display over Victoria Harbour welcoming 2027. The Hong Kong Tourism Board publishes the full programme on discoverhongkong.com.
+    a: On the night of December 31, 2026. The fireworks over Victoria Harbour run from midnight to 12:15am on January 1, 2027. The Tourism Board calls it Hong Kong's largest and longest New Year fireworks so far.
   - q: Do I need a ticket to watch the fireworks?
-    a: The public promenades in Tsim Sha Tsui, Central and Wan Chai have traditionally needed no ticket. Harbour cruises, hotels and harbour-view restaurants sell their own packages and post their own prices. Any ticketed parts of the official programme appear on discoverhongkong.com.
+    a: No. The public viewing areas on both shores are free and need no ticket. Harbour cruises, hotels and harbour-view restaurants sell their own packages and post their own prices. The stage performances are closed to the public and go out live on TVB Jade, RTHK TV 31 and Discover Hong Kong's own channels.
   - q: Where is the best place to watch?
-    a: The Tsim Sha Tsui promenade, from the Clock Tower past the Avenue of Stars, gives the classic view of the Hong Kong Island skyline. The Central Harbourfront and the Wan Chai waterfront near Golden Bauhinia Square look back toward Kowloon.
+    a: The Tsim Sha Tsui promenade, from the Clock Tower past the Avenue of Stars, gives the classic view of the Hong Kong Island skyline. On the island, Tamar Park in Admiralty and the Wan Chai waterfront look back toward Kowloon. The West Kowloon waterfront is a third option, a little further from the busiest stations.
   - q: How do I get there and back on the MTR?
-    a: The nearest stations are Tsim Sha Tsui and East Tsim Sha Tsui in Kowloon, and Central, Hong Kong and Wan Chai on the island. The MTR has run overnight services on New Year's Eve in past years. Many people walk to Jordan, Admiralty or Sheung Wan afterwards to avoid the busiest waterfront stations.
+    a: Use Tsim Sha Tsui or East Tsim Sha Tsui for the Kowloon promenade, Admiralty (Exit A) for Tamar Park, and Exhibition Centre (Exit A2) for the Wan Chai waterfront. The MTR runs overnight on December 31 on its local lines; the Airport Express, the Disneyland Resort Line and the trains to Lo Wu and Lok Ma Chau are the exceptions. Many people walk to Jordan or Sheung Wan afterwards to avoid the busiest waterfront stations.
   - q: What is it like in the crowds?
     a: Hundreds of thousands of people typically line the harbour. In past years police have divided the waterfront into barriered zones, closed some roads and sealed full areas, and getting out after midnight usually takes longer than the fireworks.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-06'
+eventVerifiedOn: '2026-12-24'
+updatedDate: '2026-12-24'
 ---
 
 ## Midnight over Victoria Harbour
 
-Hong Kong counts down to 2027 over open water. On December 31, 2026, the Hong Kong Tourism Board stages a fireworks display above Victoria Harbour. Live entertainment and countdown gatherings fill both shores.
+Hong Kong counts down to 2027 over open water. On December 31, 2026, the Hong Kong Tourism Board stages a fireworks display above Victoria Harbour, fired from 23 vessels and set to music. It starts at midnight and lasts 15 minutes. A giant clock on the façade of the Convention and Exhibition Centre leads the countdown, and many of the official viewing areas have speakers that play the soundtrack.
 
 Most of the show comes from the setting itself. The harbour is a narrow channel between Kowloon and Hong Kong Island, so every burst lights up two skylines at once. The glass towers of Central and Wan Chai face the long, low waterfront of Tsim Sha Tsui, and the water between them mirrors both.
 
-The Hong Kong Tourism Board publishes the programme, viewing areas and any ticketed elements on discoverhongkong.com. Running times for the entertainment and the length of the fireworks appear there too.
+The stage show that goes with it, with Kelly Chen and Julian Cheung among the singers, is not open to the public. It goes out live on TVB Jade and RTHK TV 31, and on the Discover Hong Kong website, Facebook page and YouTube channel. On the waterfront itself, the evening is about the harbour, the clock and the fireworks.
 
 ## Choosing your side of the water
 
 Kowloon has the classic view. The Tsim Sha Tsui promenade runs from the old Clock Tower by the Star Ferry pier, past the Hong Kong Cultural Centre and along the Avenue of Stars. From here the fireworks frame the full Hong Kong Island skyline.
 
-On the island, crowds line the Central Harbourfront and the Wan Chai waterfront around the Hong Kong Convention and Exhibition Centre and Golden Bauhinia Square. These spots look back toward Kowloon and put the bursts closer overhead.
+On the island, the main public areas are Tamar Park in Admiralty and the Wan Chai waterfront. These spots look back toward Kowloon and put the bursts closer overhead. West Kowloon, on the far side of the Tsim Sha Tsui crowds, faces the harbour from the west.
 
-- **Tsim Sha Tsui promenade:** Tsim Sha Tsui station (Tsuen Wan Line) or East Tsim Sha Tsui station (Tuen Ma Line)
-- **Central Harbourfront:** Central station (Tsuen Wan and Island Lines) or Hong Kong station (Tung Chung Line and Airport Express)
-- **Wan Chai waterfront:** Wan Chai station (Island Line), then a walk north toward the harbour
+- **Tsim Sha Tsui promenade:** Tsim Sha Tsui station Exit E, or East Tsim Sha Tsui station Exit J3 or L6. For the quieter eastern end, Exit P1 and about 15 minutes on foot
+- **West Kowloon waterfront:** Kowloon station Exit C1 or D1, then through the ELEMENTS mall and over the Artist Square Bridge, 10–15 minutes; or Austin station Exit B4 or B5, 15–20 minutes
+- **Tamar Park:** Admiralty station Exit A, about 10 minutes
+- **Wan Chai waterfront:** Exhibition Centre station Exit A2 (about 5 minutes) or B2 (about 7), or Wan Chai station Exit A5, about 15 minutes
+- **Watson Road, North Point:** Fortress Hill station Exit A, about 7 minutes
 - **Elevated views:** harbour-facing hotels, restaurants and rooftop bars on both shores
+
+Some exits may close or turn one-way during the night, so it helps to know a second one.
 
 ## Tickets, cruises and paid views
 
-Standing on the public promenades has traditionally needed no ticket. A guaranteed spot is what costs money: harbour cruises, traditional junk boats, water-facing hotel rooms, and restaurant or bar dinners with a window seat.
+Standing in the public viewing areas needs no ticket. A guaranteed spot is what costs money: harbour cruises, traditional junk boats, water-facing hotel rooms, and restaurant or bar dinners with a window seat.
 
-Each operator sets and posts its own prices and packages. Any ticketed parts of the official programme appear on discoverhongkong.com. Boats give the lowest, widest angle, with towers rising on both sides and the shells bursting almost directly above.
+Each operator sets and posts its own prices and packages. Boats give the lowest, widest angle, with towers rising on both sides and the shells bursting almost directly above.
 
 ## Holding a spot among the crowds
 
@@ -87,7 +92,7 @@ A few habits make the night smoother:
 
 Getting out takes longer than the show. Crowd-control zones usually release people in stages, and the waterfront stations absorb the heaviest flow. In past years some exits have closed or switched to one-way use.
 
-The MTR has run overnight services on New Year's Eve in previous years. Many people walk a stop inland, to Jordan on the Kowloon side or to Admiralty or Sheung Wan on the island, to board a less crowded train. The Star Ferry is the slower, scenic way across, though queues at the piers build fast.
+The MTR runs through the night on December 31 on its local lines, with extra trains after midnight. The Airport Express, the Disneyland Resort Line and the East Rail Line trains to Lo Wu and Lok Ma Chau are not part of the overnight service. Many people walk a stop away from the harbour, to Jordan on the Kowloon side or to Sheung Wan on the island, to board a less crowded train. The Star Ferry is the slower, scenic way across, though queues at the piers build fast.
 
 For those not ready for bed, Lan Kwai Fong in Central turns into a packed street party after midnight. Knutsford Terrace, off Kimberley Road in Tsim Sha Tsui, is the smaller Kowloon equivalent.
 
