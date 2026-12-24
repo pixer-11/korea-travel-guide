@@ -42,11 +42,12 @@ faq:
     a: Weekday late mornings or early evenings are quietest; weekend afternoons get very congested in the narrow alleys, and the bar scene picks up after 7pm on weekend nights.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
 
-Ikseon-dong is one of the last surviving hanok clusters this close to downtown Seoul, and unlike the more famous Bukchon Hanok Village, these low tiled-roof houses aren't just for photos. They've been converted into working cafes, bars, tea houses, and restaurants. The neighborhood dates back to the 1920s, when it was one of Seoul's first planned hanok developments. Over the past decade it's become one of the city's most photographed "hidden alley" districts, drawing comparisons to a miniature, walkable Insadong with better food and fewer souvenir shops.
+Ikseon-dong is one of the last surviving hanok clusters this close to downtown Seoul, and its low, tiled-roof houses are more than just a picturesque backdrop. They've been converted into working cafes, bars, tea houses, and restaurants. The neighborhood dates back to the 1920s, when it was one of Seoul's first planned hanok developments. Over the past decade it's become one of the city's most photographed "hidden alley" districts, drawing comparisons to a miniature, walkable Insadong with better food and fewer souvenir shops.
 
 ## Getting there
 

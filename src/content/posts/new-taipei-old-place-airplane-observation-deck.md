@@ -62,29 +62,18 @@ place:
 tags:
   - taipei
   - viewpoint
-quickAnswer: The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, 20–30 minutes on foot up stone steps. It's open 24 hours, but the payoff (planes descending toward Songshan Airport with Taipei 101 glowing behind them) is best at golden hour or after dark. Weekends get packed from 7am to 6pm, so aim for a weekday evening climb instead.
+quickAnswer: The Old Place Airplane Observation Deck (老地方看飛機觀景台) sits above Jiantan on the Jiantanshan Hiking Trail in Taipei's Zhongshan District, 40–60 minutes on foot from the trailhead near Jiantan Station. It's open 24 hours, but the payoff (planes descending toward Songshan Airport with Taipei 101 glowing behind them) is best at golden hour or after dark. Weekends get packed from 7am to 6pm, so aim for a weekday evening climb instead.
 faq:
   - q: How do I get to the Old Place Airplane Observation Deck?
-    a: >-
-      Take the MRT Red Line to Jiantan Station, then walk to the Jiantanshan
-      Hiking Trail trailhead near Lane 165, Tongbei Street. The hike up takes
-      20–30 minutes on stone steps.
+    a: Take the MRT Red Line to Jiantan Station, leave by Exit 2 and walk 5–10 minutes to the Jiantanshan trailhead beside Fuzheng Temple (福正宮), at the Yuanshan Scenic Area gate. From there it's 40–60 minutes along the ridge. The shortest climb, about 20 minutes, starts at Lane 165, Tongbei Street, but that entrance is a long way from the MRT.
   - q: Is there an entrance fee?
-    a: >-
-      No, the deck is free and open 24 hours a day, with no gate or ticket booth
-      on the trail.
+    a: No, the deck is free and open 24 hours a day, with no gate or ticket booth on the trail.
   - q: When is the best time to visit for photos?
-    a: >-
-      Late afternoon into blue hour, when planes are still landing at Songshan
-      Airport and Taipei 101 lights up against the skyline.
+    a: Late afternoon into blue hour, when planes are still landing at Songshan Airport and Taipei 101 lights up against the skyline.
   - q: When should I avoid going to skip the crowds?
-    a: >-
-      Weekends from 7am to 6pm are the busiest window. A weekday visit or an
-      after-dark climb gets you far more space at the railing.
+    a: Weekends from 7am to 6pm are the busiest window. A weekday visit or an after-dark climb gets you far more space at the railing.
   - q: How long should I plan for the visit?
-    a: >-
-      Budget about 1.5 to 2 hours total: 20–30 minutes up, time at the deck to
-      watch a few flights, and the descent back to Jiantan Station.
+    a: 'Allow 2 to 2.5 hours in all: 40–60 minutes up, time at the deck to watch a few flights, and the walk back down to Jiantan Station.'
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
@@ -92,7 +81,7 @@ updatedDate: '2026-12-25'
 
 You smell the deck before you see it: damp earth, crushed leaves, the mineral tang of a hillside forest that never quite dries out. The Jiantanshan trail climbs through it in switchbacks, cicadas droning overhead, until the trees suddenly break and the whole Taipei basin drops open in front of you.
 
-That gap in the canopy is the Old Place Airplane Observation Deck, a simple platform of railings and worn concrete that has become one of the city's most photographed unofficial viewpoints. Below, the runway lights of Songshan Airport line up like a landing strip drawn in a comic book. Beyond them, Taipei 101 stands lit against the ridgeline, and on a clear evening the whole skyline shimmers under a haze of orange streetlight.
+That gap in the canopy is the Old Place Airplane Observation Deck, a purpose-built lookout inspired by the shape of an aircraft, with a pavilion where hikers can rest. Below, the runway lights of Songshan Airport line up like a landing strip drawn in a comic book. Beyond them, Taipei 101 stands lit against the ridgeline, and on a clear evening the whole skyline shimmers under a haze of orange streetlight.
 
 ## Why people climb up here
 
@@ -102,13 +91,13 @@ It's not a secret. Expect other hikers, other tripods, other people waiting for 
 
 ## Getting there
 
-The deck sits above Jiantan MRT Station (Red Line), a five-minute walk from the Shilin Night Market area. From the station, follow signs for the Jiantanshan Hiking Trail (劍潭山步道). The trailhead is tucked behind a small temple near Lane 165, Tongbei Street.
+Start at Jiantan MRT Station on the Red Line, a short walk from Shilin Night Market. Take Exit 2 and walk 5–10 minutes to the Yuanshan Scenic Area gate; the trail starts beside the small Fuzheng Temple (福正宮), where there are public toilets. From there, follow the Jiantanshan Hiking Trail (劍潭山步道) signs for Old Place. A shorter climb of about 20 minutes begins at Lane 165, Tongbei Street, on the Dazhi side of the hill, which makes sense if you come by taxi.
 
-The climb itself takes 20–30 minutes on stone steps and packed dirt paths, gaining a few hundred feet through subtropical forest. It's not technical, but it's steep enough to leave you sweating in Taipei's humidity, and the steps can be slick after rain.
+From Jiantan the climb takes 40–60 minutes on stone steps and packed dirt paths, gaining a few hundred feet through subtropical forest. It's not technical, but it's steep enough to leave you sweating in Taipei's humidity, and the steps can be slick after rain.
 
 ## What to expect at the top
 
-The platform itself is modest, a few tiers of railing, room for maybe a few dozen people at once. There's no ticket booth, no gift shop, no facilities. What you're paying for in effort, you get back in view.
+The platform itself is modest, a few tiers of railing, room for maybe a few dozen people at once. There's a rest pavilion, but no ticket booth or gift shop. What you're paying for in effort, you get back in view.
 
 - Taipei 101 and the Xinyi skyline, dead ahead
 - Songshan Airport's runway, with planes landing every few minutes during peak hours
@@ -135,4 +124,4 @@ Locals and regular visitors treat this less like a sightseeing stop and more lik
 - **Don't linger on the narrow viewing spots** once you've got your shot, with no barriers keeping crowds moving, courtesy matters more than usual.
 - **Skip the weekend midday crush.** With busiest hours running 7am to 6pm on weekends, a weekday visit or an after-dark climb gets you a far calmer platform and a better shot at the railing.
 
-Combine the hike with dinner at Shilin Night Market afterward. It's a ten-minute walk back down and across from the MRT station, and it makes the whole outing an easy half-day loop.
+Combine the hike with dinner at Shilin Night Market afterward. Allow time to hike back down to Jiantan Station. From there, the market is a short walk away, making this an easy half-day outing.

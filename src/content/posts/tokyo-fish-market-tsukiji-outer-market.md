@@ -1,6 +1,6 @@
 ---
 title: 'Fish Market Tsukiji Outer Market: Where to Eat in Tokyo'
-description: Tsukiji Outer Market (Jonai-gai) in Chuo City is a compact grid of 400+ stalls and small eateries near the old wholesale market. Go on an empty stomach between 8-10am for the best mix of fresh sashimi, grilled skewers, and tamagoyaki, before crowds and lines peak midday.
+description: Tsukiji Outer Market (Tsukiji Jōgai Shijō) in Chuo City is a compact grid of 400+ stalls and small eateries near the old wholesale market. Go on an empty stomach between 9 and 10am for the best mix of fresh sashimi, grilled skewers, and tamagoyaki, before crowds and lines peak midday.
 country: Japan
 region: Tokyo
 category: restaurant
@@ -28,34 +28,21 @@ place:
 tags:
   - tokyo
   - Tsukiji Outer Market
-quickAnswer: Tsukiji Outer Market (Jonai-gai) in Chuo City is a compact grid of 400+ stalls and small eateries near the old wholesale market. Go on an empty stomach between 8-10am for the best mix of fresh sashimi, grilled skewers, and tamagoyaki, before crowds and lines peak midday. The famous tuna auctions moved to Toyosu in 2018, but the outer market's food stalls, knife shops, and sit-down sushi counters remain the real draw. Budget 1.5-2 hours and cash for small vendors.
+quickAnswer: Tsukiji Outer Market (Tsukiji Jōgai Shijō) in Chuo City is a compact grid of 400+ stalls and small eateries near the old wholesale market. Go on an empty stomach between 9 and 10am for the best mix of fresh sashimi, grilled skewers, and tamagoyaki, before crowds and lines peak midday. The famous tuna auctions moved to Toyosu in 2018, but the outer market's food stalls, knife shops, and sit-down sushi counters remain the real draw. Budget 1.5-2 hours and cash for small vendors.
 faq:
   - q: Is the Tsukiji tuna auction still held at the outer market?
-    a: >-
-      No. The tuna auction and wholesale trading moved to Toyosu Market in
-      October 2018. The outer market retains its food stalls and shops but not
-      the auction itself.
+    a: No. The tuna auction and wholesale trading moved to Toyosu Market in October 2018. The outer market retains its food stalls and shops but not the auction itself.
   - q: What's the best time to visit for food?
-    a: >-
-      Arrive by 8-9am for the freshest items and shortest lines. By late
-      morning, especially on weekends, lanes get crowded and popular stalls may
-      sell out.
+    a: Arrive around 9am, when shopping hours for the public begin. By late morning, especially on weekends, lanes get crowded and popular stalls may sell out.
   - q: How do I get to Tsukiji Outer Market?
-    a: >-
-      Take the Hibiya Line to Tsukiji Station (exit 1 or 2) or the Yurakucho
-      Line to Shintomicho Station — both are roughly a 3-5 minute walk to the
-      market.
+    a: Take the Hibiya Line to Tsukiji Station (exit 1 or 2) or the Toei Oedo Line to Tsukijishijo Station (exit A1). Both are about a minute from the market.
   - q: How much time should I budget?
-    a: >-
-      1.5 to 2 hours is enough to sample several stalls and browse shops without
-      rushing. Add extra time if queuing for a sit-down sushi breakfast.
+    a: 1.5 to 2 hours is enough to sample several stalls and browse shops without rushing. Add extra time if queuing for a sit-down sushi breakfast.
   - q: Do stalls take credit cards?
-    a: >-
-      Many small stalls are cash-only. Carry yen in smaller denominations, as
-      change can be limited at busy times.
+    a: Many small stalls are cash-only. Carry yen in smaller denominations, as change can be limited at busy times.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-17'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -64,24 +51,24 @@ Tsukiji Outer Market is the street-food and specialty-shop half of what was once
 
 ## Getting there
 
-The market sits between Tsukiji Station (Hibiya Line, exit 1 or 2) and Shintomicho Station (Yurakucho Line), both about a 3-5 minute walk. If arriving from central Tokyo, Tsukiji Station is the more direct option. Ginza is a 15-minute walk south, so many visitors combine a morning market visit with an afternoon in Ginza's department stores. Look for the covered Namiyoke Inari Shrine area as a landmark near the market's eastern edge. It's a good orientation point if the lanes feel maze-like.
+The market is about a minute on foot from Tsukiji Station (Hibiya Line, exit 1 or 2) or Tsukijishijo Station (Toei Oedo Line, exit A1). If arriving from central Tokyo, Tsukiji Station is the more direct option. Ginza is a 15-minute walk northwest, so many visitors combine a morning market visit with an afternoon in Ginza's department stores. Look for the covered Namiyoke Inari Shrine area as a landmark near the market's eastern edge. It's a good orientation point if the lanes feel maze-like.
 
 ## What to eat
 
-The market is arranged in a rough grid of stalls (locally called Jonai-gai), and the specialties worth seeking out include:
+The market, known locally as Tsukiji Jōgai Shijō, is laid out in a rough grid, and the specialties worth seeking out include:
 
 - **Fresh sashimi and kaisen-don (seafood rice bowls)**, small counters sell single skewers of tuna, uni, or scallop alongside full bowls; portions are designed for grazing rather than one big sit-down meal.
-- **Tamagoyaki (rolled omelet)**, several stalls specialize in this alone, often served on a stick for easy eating while walking.
+- **Tamagoyaki (rolled omelet)**, several stalls specialize in this alone, often served on a stick to enjoy in a designated eating area.
 - **Grilled unagi and anago (eel)**, smoky, char-grilled right at the stall front.
 - **Uni (sea urchin)** served straight from the shell, and scallops grilled to order.
 - **Dashi and dried bonito (katsuobushi) shops**, not edible on the spot, but worth browsing for take-home souvenirs; several shops let you sample shavings.
 - **Sushi counters**. A handful of long-standing sit-down sushi shops inside and around the market offer set breakfasts; expect a line, especially on weekends, and cash-only policies at many.
 
-Portions at stalls are intentionally small and inexpensive so you can sample five or six different things rather than filling up at one stop. Eating while walking is normal and expected here, unlike most of Tokyo.
+Portions at stalls are intentionally small and inexpensive so you can sample five or six different things rather than filling up at one stop. Keep the narrow lanes clear by eating inside the shop or in a designated eating area.
 
 ## When to go
 
-Arrive early, ideally by 8am, for the freshest selection and shorter lines; by 11am, lanes narrow with crowds and some stalls sell out of popular items. The market is busiest on weekends, so weekday mornings offer a calmer pace. Most stalls and shops close by early-to-mid afternoon and many are shut on Sundays and irregular holidays, so it's not a dinner destination.
+Arrive around 9am, when priority shopping for professional buyers ends. By 11am, lanes narrow with crowds and some stalls sell out of popular items. Weekday mornings are generally quieter than Saturdays. Many shops close on Sundays, national holidays and some Wednesdays, so check the market calendar. Most close by early to mid-afternoon, well before dinner.
 
 If you specifically want to see the tuna auction that made Tsukiji famous, note that this now happens at Toyosu Market, a short taxi or train ride away via the Yurikamome line to Shijo-mae Station, the outer market itself no longer hosts it.
 
@@ -89,7 +76,7 @@ If you specifically want to see the tuna auction that made Tsukiji famous, note 
 
 - Bring small cash; many stalls don't take cards and ATMs are not abundant inside the market lanes.
 - Wear shoes you don't mind getting slightly wet. Some lanes are damp from ice and rinsing.
-- Combine the visit with nearby Hamarikyu Gardens, a 10-15 minute walk south, for a quiet contrast after the market's energy.
+- Combine the visit with nearby Hamarikyu Gardens, a 10-15 minute walk southwest, for a quiet contrast after the market's energy.
 - The market carries a strong 4.2 rating across tens of thousands of reviews, reflecting its enduring popularity despite the 2018 auction relocation. It's still considered one of Tokyo's essential food experiences, just recalibrated as a market-to-eat destination rather than a wholesale trading floor.
 - Expect no formal reservations for stall food; sit-down sushi shops may allow booking, but many operate first-come, first-served with posted queue times.
 

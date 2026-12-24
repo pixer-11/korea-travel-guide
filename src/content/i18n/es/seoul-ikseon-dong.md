@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-ikseon-dong
-srcHash: 'b74033196863'
+srcHash: 'f2564c6b7121'
 title: Ikseon-dong en Seúl
 description: Ikseon-dong es un pequeño reducto de hanok (casas tradicionales coreanas) de principios del siglo XX escondido detrás de Jongno 3-ga, hoy repleto de cafés con patios ocultos, bares de cócteles y restaurantes de cocina coreana moderna.
 quickAnswer: 'Ikseon-dong es un pequeño reducto de hanok (casas tradicionales coreanas) de principios del siglo XX escondido detrás de Jongno 3-ga, hoy repleto de cafés con patios ocultos, bares de cócteles y restaurantes de cocina coreana moderna. Baja en la estación de Jongno 3-ga (líneas 1, 3 o 5), salida 6, y simplemente recorre a pie los estrechos callejones durante 1,5–2 horas: la gracia está en perderse, no en marcar una lista de sitios. Ve en la mañana entre semana o al atardecer para evitar las peores aglomeraciones.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Calcula entre 1,5 y 2 horas para pasear y tomar un café; suma una hora más si vas a comer o quedarte a tomar algo por la noche.
   - q: ¿Es caro Ikseon-dong?
-    a: Los cafés y restaurantes de la zona suelen ser más caros que la media de Seúl debido al ambiente y a los pequeños espacios reconvertidos en hanok; considéralo una salida de gama media-alta más que una opción económica.
+    a: Los cafés y restaurantes de la zona suelen ser más caros que la media de Seúl debido al ambiente y a los pequeños hanok reconvertidos en locales de hostelería; considéralo una salida de gama media-alta más que una opción económica.
   - q: ¿Qué hay cerca si quiero hacer una jornada completa?
     a: El Palacio Changdeokgung y el Santuario Jongmyo están a poca distancia a pie, y el barrio de galerías y casas de té de Insadong queda a unos 15–20 minutos caminando, lo que permite un itinerario combinado fácil.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Ikseon-dong es uno de los últimos conjuntos de hanok que sobreviven tan cerca del centro de Seúl y, a diferencia del más famoso Bukchon Hanok Village, estas casas bajas de tejado de tejas no son solo para fotos: se han convertido en cafés, bares, casas de té y restaurantes en funcionamiento. El barrio se remonta a la década de 1920, cuando fue uno de los primeros desarrollos planificados de hanok en Seúl.
+Ikseon-dong es uno de los últimos conjuntos de hanok que sobreviven tan cerca del centro de Seúl y estas casas bajas con tejados de teja ofrecen mucho más que una bonita estampa: se han convertido en cafés, bares, casas de té y restaurantes en funcionamiento. El barrio se remonta a la década de 1920, cuando fue uno de los primeros desarrollos planificados de hanok en Seúl.
 
 En la última década se ha convertido en uno de los distritos de "callejones ocultos" más fotografiados de la ciudad, comparado a menudo con una versión en miniatura y muy transitable de Insadong, pero con mejor comida y menos tiendas de souvenirs.
 

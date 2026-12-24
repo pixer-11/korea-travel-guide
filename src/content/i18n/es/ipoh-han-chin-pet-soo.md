@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ipoh-han-chin-pet-soo
-srcHash: 'd57487f83239'
+srcHash: '6eb8d7f74881'
 title: 'Han Chin Pet Soo: Guía de viaje de Ipoh'
 description: Han Chin Pet Soo, antigua sede social de los mineros de estaño hakka en Jalan Bijeh Timah, en el casco antiguo de Ipoh, es hoy un pequeño museo cuidadosamente curado sobre la riqueza del estaño, las sociedades secretas y la cultura de las salas de mahjong y opio.
-quickAnswer: Han Chin Pet Soo, antigua sede social de los mineros de estaño hakka en Jalan Bijeh Timah, en el casco antiguo de Ipoh, es hoy un pequeño museo cuidadosamente curado sobre la riqueza del estaño, las sociedades secretas y la cultura de las salas de mahjong y opio. Por lo general solo abre para un par de visitas guiadas al día (los recorridos tienen horarios fijos y a menudo requieren reserva previa), así que conviene planificar en función de eso en lugar de simplemente aparecer. Reserva entre 45 y 60 minutos, y combínalo con un paseo por los edificios patrimoniales del casco antiguo que lo rodean.
+quickAnswer: Han Chin Pet Soo, antigua sede social de los mineros de estaño hakka en Jalan Bijeh Timah, en el casco antiguo de Ipoh, es hoy un pequeño museo cuidadosamente curado sobre la riqueza del estaño, las sociedades secretas y la cultura de las salas de mahjong y opio. Por lo general solo abre para un par de visitas guiadas al día (los recorridos tienen horarios fijos y requieren reserva previa), así que conviene planificar en función de eso en lugar de simplemente aparecer. Reserva entre 45 y 60 minutos, y combínalo con un paseo por los edificios patrimoniales del casco antiguo que lo rodean.
 faq:
   - q: ¿Cómo llego a Han Chin Pet Soo?
     a: Está en Jalan Bijeh Timah, en el casco antiguo de Ipoh, a un cómodo paseo de 15-20 minutos desde la estación de tren de Ipoh (Ipoh railway station), o a pocos minutos a pie de las calles de murales y la zona del Padang. Grab (servicio de vehículos con conductor) es económico y práctico si prefieres no caminar.
   - q: ¿Necesito reservar con antelación?
-    a: Es recomendable consultar o reservar con antelación, ya que el museo funciona con horarios fijos de visita guiada en lugar de entrada continua sin cita. Presentarse entre una sesión y otra es el error más común entre los visitantes.
+    a: Sí. Reserva la visita en la web de IpohWorld con hasta 30 días de antelación y lleva el correo de confirmación. Presentarse entre una sesión y otra es el error más común entre los visitantes.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Entre 45 minutos y una hora, la mayor parte en el recorrido guiado por las salas de la sede social.
   - q: ¿Vale la pena visitarlo si no soy aficionado a la historia?
@@ -18,17 +18,17 @@ faq:
     a: Las casas de tiendas patrimoniales del casco antiguo de Ipoh, Concubine Lane y las calles de murales, y la estación de tren de Ipoh de época colonial están todas a poca distancia a pie, ideales para combinarlas en una salida de medio día.
 ---
 
-Casi pasas de largo sin verlo. En Jalan Bijeh Timah —literalmente "Calle del Mineral de Estaño"— en el casco antiguo de Ipoh, Han Chin Pet Soo se esconde tras la fachada sencilla de una casa de tiendas de época colonial, con un letrero discreto que no deja entrever que, detrás de la puerta, se encuentra uno de los museos pequeños con más atmósfera de Malasia.
+Al acercarte, levanta la vista. En Jalan Bijeh Timah —literalmente "Calle del Mineral de Estaño"— en el casco antiguo de Ipoh, Han Chin Pet Soo destaca por sus azulejos decorativos, su mirador con cúpula y el nombre del club en chino e inglés. Tras la puerta te espera uno de los pequeños museos con más encanto de Malasia.
 
-No hay cola en la entrada ni una taquilla con carteles llamativos. Llamas a la puerta, o llegas a tu horario reservado, y alguien te deja entrar.
+No hay cola en la entrada ni una taquilla con carteles llamativos. Al llegar a la hora reservada, muestra el correo de confirmación para entrar.
 
 ## Por qué ir
 
-Este edificio fue en su día una sede social privada para los magnates del estaño hakka, y siguió siendo un club social solo para miembros durante más de un siglo antes de abrir como museo. Esa historia es precisamente el atractivo: las salas todavía se sienten habitadas en lugar de puestas en escena. Encontrarás una mesa de mahjong con fichas desgastadas, la reconstrucción de una sala de opio con una plataforma baja de madera y su pipa, fotografías en blanco y negro de propietarios de minas con bigote y trajes de lino, y vitrinas con libros de contabilidad y herramientas mineras que trazan cómo la riqueza de Ipoh —y su arquitectura colonial tan característica— se construyó a partir del mineral de estaño extraído del valle de Kinta. No es un espacio grande, pero casi nada en él es relleno.
+El magnate del estaño de origen hakka Leong Fee fundó el club privado en 1893. El edificio adquirió su aspecto actual entre 1929 y 1930 y abrió como museo en 2015. Esa historia es precisamente el atractivo: las salas todavía se sienten habitadas en lugar de puestas en escena. Encontrarás una mesa de mahjong con fichas desgastadas, la reconstrucción de una sala de opio con una plataforma baja de madera y su pipa, fotografías en blanco y negro de propietarios de minas con bigote y trajes de lino, y vitrinas con libros de contabilidad y herramientas mineras que trazan cómo la riqueza de Ipoh —y su arquitectura colonial tan característica— se construyó a partir del mineral de estaño extraído del valle de Kinta. No es un espacio grande, pero casi nada en él es relleno.
 
 ## Cómo llegar
 
-Han Chin Pet Soo se encuentra en 3, Jalan Bijeh Timah, en el corazón del casco antiguo de Ipoh, una cuadrícula compacta de casas de tiendas patrimoniales que se recorre fácilmente a pie. Si vienes desde el Padang de Ipoh o desde las famosas calles de murales (Concubine Lane, Mural Arts Lane), es un paseo de cinco a diez minutos hacia el norte a través de la cuadrícula del casco antiguo.
+Han Chin Pet Soo se encuentra en 3, Jalan Bijeh Timah, en el corazón del casco antiguo de Ipoh, una cuadrícula compacta de casas de tiendas patrimoniales que se recorre fácilmente a pie. Desde el Padang de Ipoh, camina entre cinco y diez minutos hacia el sureste. El museo queda cerca del extremo oriental de Concubine Lane. Si vienes de Mural Art's Lane, cruza el río Kinta hacia el casco antiguo.
 
 La estación de tren de Ipoh (Ipoh railway station) —un llamativo edificio colonial blanco apodado el "Taj Mahal de Ipoh"— está a unos 15-20 minutos a pie, o a un corto trayecto en taxi/Grab si prefieres evitar el calor del mediodía.
 
@@ -46,11 +46,11 @@ Como es un espacio compacto, no te apresuran de sala en sala como podría ocurri
 
 Reserva entre 45 minutos y una hora, la mayor parte dentro, durante el recorrido guiado. Como el museo funciona con horarios fijos de visita en lugar de entrada continua sin cita previa, el "mejor momento" aquí no tiene tanto que ver con evitar multitudes, sino con ajustar tu horario a los horarios de las sesiones del día. La media mañana suele tener un clima agradable para el paseo desde la estación o el padang, antes de que se instale el calor tropical del mediodía.
 
-Combínalo con los alrededores del casco antiguo: el templo-cueva de Sam Poh Tong, las calles de murales y los kopitiam del casco antiguo para probar el café blanco, todo está a fácil alcance en la misma salida.
+Recorre las calles de murales del casco antiguo y prueba el café blanco en un kopitiam. Para visitar el templo rupestre de Sam Poh Tong, reserva tiempo para ir en coche a Gunung Rapat, a unos cinco kilómetros al sur de la ciudad.
 
 ## Cómo visitarlo como un local
 
-Reserva o al menos llama con antelación para confirmar los horarios de visita del día antes de acercarte hasta allí; no es un museo en el que puedas contar con entrar por casualidad, y presentarse entre sesiones es el error más común entre los visitantes. La entrada generalmente se paga con una pequeña tarifa en efectivo al llegar, así que lleva ringgit en lugar de dar por hecho que se acepta tarjeta.
+Reserva en la web de IpohWorld con hasta 30 días de antelación y lleva el correo de confirmación; no es un museo en el que puedas contar con entrar por casualidad, y presentarse entre sesiones es el error más común entre los visitantes. Los visitantes particulares no pagan una entrada fija, aunque se les invita a hacer un donativo para la conservación del edificio.
 
 Vístete y comportate como lo harías en la antigua casa familiar de alguien, porque eso es esencialmente lo que es: se habla en voz baja en las salas reconstruidas, y por lo general se puede fotografiar, pero no usar flash ni tocar los objetos. Como todavía es relativamente poco conocido comparado con los murales y cafés de Ipoh, aquí no encontrarás multitudes que evitar; el verdadero conocimiento local está simplemente en saber que existe y organizar tu paseo por el casco antiguo alrededor de su horario de visitas, y no al revés.
 

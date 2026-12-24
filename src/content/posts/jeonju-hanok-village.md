@@ -53,18 +53,18 @@ quickAnswer: >-
   city.
 faq:
   - q: How do I get to Jeonju Hanok Village from Seoul?
-    a: Take a KTX train from Seoul's Yongsan Station to Jeonju Station (about 1 hour 40 minutes to 2 hours), then a taxi or local bus into the village (15-20 minutes). Intercity buses from Seoul's bus terminals are a cheaper alternative, arriving at Jeonju Bus Terminal.
+    a: Take a KTX train from Seoul's Yongsan Station to Jeonju Station (about 1 hour 40 minutes to 2 hours), then a taxi (15–20 minutes) or city bus (about 25 minutes) to the village. Express buses from Seoul's Central City Terminal arrive at Jeonju Express Bus Terminal. Intercity buses also run from Seoul Nambu Terminal.
   - q: How much time should I set aside for the hanok village?
     a: Plan for 3-5 hours to see the main sights (Gyeonggijeon, Omokdae, Jeondong Cathedral) and eat, longer if you rent a hanbok or want to explore Nambu Market nearby.
   - q: What's the best time of day and year to visit?
     a: Weekday mornings before 10 a.m. have the fewest crowds. Spring and autumn offer the best weather, though weekends and holidays get busy; winter is quieter with occasional snow.
   - q: Is renting a hanbok worth it?
-    a: Yes, it's a popular local tradition, not just a tourist photo op, and wearing one often grants free or discounted entry to nearby sites like Gyeonggijeon Shrine.
+    a: Yes, wearing hanbok is a popular way to explore the village. On the fourth Saturday of each month, visitors wearing hanbok receive half-price admission to Gyeonggijeon Shrine.
   - q: What food should I try there?
-    a: Jeonju bibimbap is the must-try dish, ideally served dolsot-style in a hot stone bowl. Also look for kongnamul gukbap (bean sprout soup) and makgeolli served with side dishes at local taverns.
+    a: Try traditional Jeonju bibimbap, often served in a brass bowl with local soybean sprouts. Also look for kongnamul gukbap (bean sprout soup) and makgeolli served with side dishes at local taverns.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2026-12-25'
 ---
 
 ## Why go
@@ -75,17 +75,17 @@ This is the birthplace of the Jeonju Yi clan, ancestors of the Joseon dynasty's 
 
 ## Getting there
 
-Jeonju has no subway system, so the standard route is by KTX or SRT high-speed rail into Jeonju Station, followed by a taxi (roughly 15–20 minutes) or city bus into the hanok village. From Seoul, KTX trains run out of Yongsan Station and take about 1 hour 40 minutes to 2 hours depending on the route. Intercity buses from Seoul's Central City Terminal or Gangnam are another option, arriving at Jeonju Bus Terminal, from which the village is a further 10–15 minute taxi ride. If arriving by bus or train, ask for "Hanok Maeul". It's the name locals and drivers recognize instantly.
+Jeonju has no subway system, so the standard route is by KTX or SRT high-speed rail into Jeonju Station, followed by a taxi (roughly 15–20 minutes) or city bus into the hanok village. From Seoul, KTX trains run out of Yongsan Station and take about 1 hour 40 minutes to 2 hours depending on the route. Express buses from Seoul's Central City Terminal in Gangnam are another option, arriving at Jeonju Express Bus Terminal, from which the village is a further 10–15 minute taxi ride. If arriving by bus or train, ask for "Hanok Maeul". It's the name locals and drivers recognize instantly.
 
 ## What to see and eat
 
-Start at Gyeonggijeon Shrine, the walled royal compound with quiet courtyards shaded by old pine and gingko trees, a good introduction before the crowds thicken on the main streets. From there, wander toward Omokdae and Imokdae, hillside pavilions with panoramic rooftop views over the sea of curved tiled roofs; the climb to Omokdae takes about 10–15 minutes and is worth doing near sunset.
+Start at Gyeonggijeon Shrine, the walled royal compound with quiet courtyards shaded by old pine and ginkgo trees. The main hall's painted woodwork is being restored into 2027, and the area beyond Naesinmun Gate stays closed until it's done. There's no screen around it, so you can watch the work from outside the gate; the outer grounds and the Royal Portrait Museum are open as usual. From there, wander toward Omokdae and Imokdae, hillside pavilions with panoramic rooftop views over the sea of curved tiled roofs; the climb to Omokdae takes about 10–15 minutes and is worth doing near sunset.
 
 Jeondong Catholic Cathedral, a Romanesque brick building from 1914, sits at the village's edge and makes a striking contrast to the surrounding hanok. It's also said to be near the site where early Korean Catholic martyrs were executed.
 
-Food is central to any visit. Jeonju bibimbap is the signature dish, distinguished from other regional versions by the use of raw beef, bean sprouts, and a rich sesame-oil-laced rice base often served in a hot stone pot (dolsot). Look for it at the small family-run restaurants lining the side streets rather than the busiest main strip. Other local specialties worth seeking out include kongnamul gukbap (bean sprout soup with rice), makgeolli served in brass kettles with an array of complimentary side dishes at makgeolli-town-style taverns, and street snacks like PNB-style hollow bread ("choco pie" origin story bakeries) and skewered rice cakes along the main pedestrian lane.
+Food is central to any visit. Jeonju bibimbap is the signature dish, known for crisp local soybean sprouts and colorful toppings, sometimes including raw beef. The rice is often cooked in beef-bone broth. Look for it at the small family-run restaurants lining the side streets rather than the busiest main strip. Other local specialties worth seeking out include kongnamul gukbap (bean sprout soup with rice), makgeolli served in brass kettles with an array of complimentary side dishes at makgeolli-town-style taverns, and street snacks like PNB Bakery's handmade choco pies filled with cream and strawberry jam and skewered rice cakes along the main pedestrian lane.
 
-Hanbok rental shops are everywhere in the village and are a genuine local tradition rather than pure tourist gimmick, renting a hanbok for a few hours (typically half-day blocks) also gets free or discounted entry to several nearby attractions, including Gyeonggijeon.
+Hanbok rental shops are scattered throughout the village. If you visit on the fourth Saturday of the month, wear your hanbok to Gyeonggijeon Shrine for a 50% admission discount.
 
 ## When to go
 

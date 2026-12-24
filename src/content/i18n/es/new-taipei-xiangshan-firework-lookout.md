@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-taipei-xiangshan-firework-lookout
-srcHash: '691cfbd4f950'
+srcHash: 'ffa1d9aedb05'
 title: 'Mirador de fuegos artificiales de Xiangshan: guía de viaje de Taipéi (4.7★)'
 description: En la colina de Xiangshan (montaña del Elefante), en el distrito de Xinyi de Taipéi, este mirador al aire libre se asoma directamente al Taipei 101. Tiene una valoración de 4.7★ (262 reseñas). Le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: En la colina de Xiangshan, conocida como montaña del Elefante, en el distrito de Xinyi de Taipéi, se encuentra el mirador de fuegos artificiales de Xiangshan (Xiangshan Firework Lookout). Este mirador al aire libre tiene el Taipei 101 justo enfrente. Para llegar, tome la Línea Roja hasta la estación Xiangshan y suba después por el sendero. Los fines de semana, el mirador suele estar más tranquilo de 11am a 5pm y más concurrido de 8am a 9am.
 faq:
   - q: ¿Cómo se llega al mirador de fuegos artificiales de Xiangshan?
-    a: Tome la Línea Roja del metro de Taipéi (línea Tamsui–Xinyi) hasta la estación Xiangshan, que es la última parada. Desde allí, camine hasta el inicio del sendero de la montaña del Elefante, junto al parque Xiangshan, y suba por las escaleras de piedra de la colina.
+    a: Tome la Línea Roja del metro de Taipéi (línea Tamsui–Xinyi) hasta la estación Xiangshan, una parada antes de Guangci/Fengtian Temple. Desde allí, camine hasta el inicio del sendero de la montaña del Elefante, junto al parque Xiangshan, y suba por las escaleras de piedra de la colina.
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Los sábados y domingos suele haber menos gente entre las 11am y las 5pm. Evite ir los sábados y domingos entre las 8am and 9am, cuando los senderistas madrugadores llenan el sendero.
   - q: ¿Está abierto por la noche?
@@ -30,7 +30,7 @@ Las valoraciones son buenas de manera constante, pero recibe muchas menos reseñ
 
 ## Cómo subir a Xiangshan
 
-El recorrido comienza en la **estación Xiangshan**, terminal oriental de la Línea Roja del metro de Taipéi (línea Tamsui–Xinyi). El arranque del sendero de la montaña del Elefante queda a un breve paseo de la estación, por las calles residenciales que bordean el parque Xiangshan.
+El recorrido comienza en la **estación Xiangshan**, a una parada de la terminal oriental de la Línea Roja del metro de Taipéi (línea Tamsui–Xinyi). El arranque del sendero de la montaña del Elefante queda a un breve paseo de la estación, por las calles residenciales que bordean el parque Xiangshan.
 
 A partir de ese punto empieza la subida. El sendero consiste casi por completo en escalones de piedra, empinados e implacables en el tramo inicial, y cuenta con pasamanos en buena parte del trayecto. Sea cual sea la estación del año, va a sudar. La humedad de Taipéi hace que incluso una ascensión corta parezca más larga de lo que indica el mapa.
 
@@ -68,4 +68,4 @@ En el metro se puede pagar con la EasyCard y con la mayoría de los medios sin c
 
 Desde la estación Xiangshan tiene a mano el resto del distrito de Xinyi. Si quiere ver la torre de cerca o subir a su observatorio, el Taipei 101 queda a un corto paseo o a una sola parada. Para cenar, los centros comerciales y los patios de comidas que rodean la estación Taipei City Hall están muy cerca.
 
-Si le apetece seguir caminando, el sendero de la montaña del Elefante continúa más allá de las plataformas principales hasta las Seis Rocas Gigantes (Six Giant Rocks). También enlaza con la red de senderos de las montañas de las Cuatro Bestias (Four Beasts Mountain), con la que podrá completar una excursión más larga de media jornada.
+Si le apetece seguir caminando, tome el sendero de la montaña del Elefante hacia las Seis Rocas Gigantes (Six Giant Rocks) y respete los desvíos señalizados por obras. También enlaza con la red de senderos de las montañas de las Cuatro Bestias (Four Beasts Mountain), con la que podrá completar una excursión más larga de media jornada.

@@ -60,7 +60,7 @@ tags:
 quickAnswer: Xiangshan Firework Lookout is an open-air viewpoint on Xiangshan (Elephant Mountain) in Taipei's Xinyi District, looking straight at Taipei 101. Take the Red Line to Xiangshan Station and climb the trail. On weekends the lookout is usually quietest from 11am–5pm and busiest from 8am–9am.
 faq:
   - q: How do I get to Xiangshan Firework Lookout?
-    a: Take the Taipei Metro Red Line (Tamsui–Xinyi Line) to Xiangshan Station, the end of the line. Walk to the Elephant Mountain trailhead near Xiangshan Park, then climb the stone stairs up the hill.
+    a: Take the Taipei Metro Red Line (Tamsui–Xinyi Line) to Xiangshan Station, one stop before Guangci/Fengtian Temple. Walk to the Elephant Mountain trailhead near Xiangshan Park, then climb the stone stairs up the hill.
   - q: When is the quietest time to visit?
     a: On Saturdays and Sundays, you'll usually find the fewest people at the lookout between 11am and 5pm. Try not to go between 8am and 9am on Saturdays and Sundays, when morning hikers crowd the trail.
   - q: Is it open at night?
@@ -84,7 +84,7 @@ It's consistently well rated, but it hasn't been reviewed anywhere near as often
 
 ## Getting up Xiangshan
 
-The approach starts at **Xiangshan Station**, the eastern terminus of the Taipei Metro Red Line (Tamsui–Xinyi Line). From the station, the Elephant Mountain trailhead is a short walk through the residential streets beside Xiangshan Park.
+The approach starts at **Xiangshan Station**, one stop before the eastern terminus of the Taipei Metro Red Line (Tamsui–Xinyi Line). From the station, the Elephant Mountain trailhead is a short walk through the residential streets beside Xiangshan Park.
 
 From there you climb. The Elephant Mountain trail is almost entirely stone steps, steep and relentless near the bottom, with handrails along much of it. Expect to sweat in any season. Taipei's humidity makes even a short climb feel longer than the map suggests.
 
@@ -122,4 +122,4 @@ The MRT takes EasyCard and most contactless payment, so you won't need cash to g
 
 Xiangshan Station puts you close to the rest of Xinyi District. Taipei 101 is a short walk or one stop away if you want to see the tower up close, or go up to its observatory. The malls and food courts around Taipei City Hall Station are nearby for dinner.
 
-If you'd like more hill, the Elephant Mountain trail continues past the main platforms to the Six Giant Rocks. It also links into the wider Four Beasts Mountain network for a longer half-day hike.
+For a longer walk, take the Elephant Mountain trail toward the Six Giant Rocks, following any posted detours around construction work. It also links into the wider Four Beasts Mountain network for a longer half-day hike.

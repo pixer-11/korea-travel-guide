@@ -93,7 +93,7 @@ itinerary:
         why: Spend two and a half hours in the afternoon on the pair of lighthouses at the harbour mouth, one red and one white, the live-fish tanks along the quay and the glass floor of the Daritdol Skywalk. Afterwards, head back to Haeundae for dinner.
         dwellMin: 150
         walkToNext:
-          km: 3.2
+          km: 3.6
           minutes: null
           transit: true
       - slug: busan-haeundae-traditional-market
