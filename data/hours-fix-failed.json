@@ -22,15 +22,5 @@
  "alice-springs-todd-mall-markets": {
   "hash": "70317db91843c7b4",
   "at": "2026-12-24T07:41:55.374Z"
- },
- "taroko-gorge-xiangde-temple": {
-  "hash": "a0726f76e81f0a47",
-  "at": "2026-12-24T12:42:16.053Z",
-  "tries": 1
- },
- "yokohama-yokohama-landmark-tower": {
-  "hash": "38f38d6a9105941f",
-  "at": "2026-12-24T12:42:16.957Z",
-  "tries": 1
  }
 }

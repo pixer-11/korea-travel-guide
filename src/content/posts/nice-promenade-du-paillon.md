@@ -68,7 +68,7 @@ If you're coming from the train station, Gare de Nice-Ville, it's about a 15-min
 
 Break the walk into its sections rather than trying to see it all at once. Nearest the sea, the Jardin Albert 1er and the fountains near Place Masséna give way to the reflecting pool and play area, the most photographed stretch, especially at dusk when the water catches the light from the surrounding buildings. Further north, past Rue de la Préfecture, the park turns leafier and quieter, with a dedicated children's playground, a skate spot, and stretches of lawn where locals actually sit and eat lunch rather than just pass through.
 
-The older part of the park ends at MAMAC, Nice's modern art museum in white marble and glass. It reopened on 22 December 2026 after nearly three years, with its collection on two floors and the entrance on the park side. One floor and the roof terrace are still closed, and the museum is open daily.
+The older part of the park ends at MAMAC, Nice's modern art museum in white marble and glass. It reopened on 22 December 2026 after nearly three years, with its collection on two floors and the entrance on the park side. One floor and the roof terrace are still closed, and the museum is shut on Mondays.
 
 Beyond MAMAC, the park now carries on to the Palais des Expositions. The Acropolis convention centre that stood here is gone. In its place, an 8-hectare extension opened on 18 October 2025, with thousands of new trees, forest-style playgrounds, a fitness course and pétanque courts.
 

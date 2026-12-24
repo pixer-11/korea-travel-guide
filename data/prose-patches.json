@@ -5526,27 +5526,6 @@
    }
   ]
  },
- "chicago-the-mart": {
-  "steps": [
-   {
-    "from": "fd4d5767b78d",
-    "to": "0b47c5a6c6bb",
-    "at": "2026-12-24T12:41:48.965Z",
-    "removed": [
-     "[QUICK ANSWER] THE MART, formally the Merchandise Mart, is a huge Art Deco wholesale building on the north bank of the Chicago River. Visitors come for the 1930s lobby and its murals, the food hall, and ART on THE MART, the free light show on the river front. Go inside on a weekday: the shops and food hall open 9am to 6pm, Monday to Friday, and close on Sunday. Check before a Saturday trip. The light show runs Thursday to Sunday evenings from April to late December.",
-     "[FAQ 1] Q: What are THE MART's hours? A: The shops and food hall are open from 9am to 6pm, Monday to Friday, and closed on Sunday. THE MART's website gives two answers for Saturday, 10am to 3pm on the home page and closed on the visitor page, so check before you go. Showrooms set their own hours.",
-     "The shops and food hall open from 9am to 6pm, Monday to Friday, and close on Sunday. Saturday is unclear: THE MART's own website says 10am to 3pm on one page and closed on another. A weekday is the safe choice. If Saturday is your only day, check before you make the trip.",
-     "From April to late December, ART on THE MART projects films across the whole river side of the building. It's free, and it runs for half an hour a night, Thursday to Sunday. In 2026 it started at 8:30pm in April and May, at 9pm from June to early September, and at 7:30pm after that. Watch from the Riverwalk on the opposite bank, between Wells and Franklin streets, where speakers carry the sound."
-    ],
-    "added": [
-     "[QUICK ANSWER] THE MART, formally the Merchandise Mart, is a huge Art Deco wholesale building on the north bank of the Chicago River. Visitors come for the 1930s lobby and its murals, the food hall, and ART on THE MART, the free light show on the river front. Go inside on a weekday: the shops and food hall open 9am to 6pm, Monday to Friday, and close on Saturday and Sunday. Check before a Saturday trip. The light show runs Thursday to Sunday evenings from April to late December.",
-     "[FAQ 1] Q: What are THE MART's hours? A: The shops and food hall are open from 9am to 6pm, Monday to Friday, and closed on Saturday and Sunday. THE MART is closed on Saturday, so plan your visit for a weekday instead. Showrooms set their own hours.",
-     "The shops and food hall open from 9am to 6pm, Monday to Friday, and close on Saturday and Sunday. Saturday is simple: THE MART is closed that day, so plan your visit for a weekday. A weekday is the safe choice. If Saturday is your only day, check before you make the trip.",
-     "From April to late December, ART on THE MART projects films across the whole river side of the building. It's free, and it runs for half an hour a night, Thursday to Sunday. In 2026 it started in the evening, earlier after the clocks changed back in the autumn. Watch from the Riverwalk on the opposite bank, between Wells and Franklin streets, where speakers carry the sound."
-    ]
-   }
-  ]
- },
  "chicago-wonho-noche-tour-chicago": {
   "steps": [
    {
@@ -12335,21 +12314,6 @@
    }
   ]
  },
- "nice-promenade-du-paillon": {
-  "steps": [
-   {
-    "from": "98432a191605",
-    "to": "362a319e3260",
-    "at": "2026-12-24T12:41:56.342Z",
-    "removed": [
-     "The older part of the park ends at MAMAC, Nice's modern art museum in white marble and glass. It reopened on 22 December 2026 after nearly three years, with its collection on two floors and the entrance on the park side. One floor and the roof terrace are still closed, and the museum is shut on Mondays."
-    ],
-    "added": [
-     "The older part of the park ends at MAMAC, Nice's modern art museum in white marble and glass. It reopened on 22 December 2026 after nearly three years, with its collection on two floors and the entrance on the park side. One floor and the roof terrace are still closed, and the museum is open daily."
-    ]
-   }
-  ]
- },
  "nuremberg-imperial-castle-of-nuremberg": {
   "steps": [
    {
@@ -15213,31 +15177,6 @@
      "Experienced local runners treat hydration as part of the race plan, not an afterthought. Many also carry a light layer or poncho for the wait in the start pen after overnight rain.",
      "At races like this, supporters usually gather near the finish rather than out on the course. Family members tend to wait there with towels and cold drinks.",
      "BSD City wakes up as a race morning winds down. The township is built around malls and food streets, and post-race breakfast is a ritual in itself."
-    ]
-   }
-  ]
- },
- "taroko-gorge-xiangde-temple": {
-  "steps": [
-   {
-    "from": "f7fcf727ac1d",
-    "to": "b18865171f2e",
-    "at": "2026-12-24T12:42:16.052Z",
-    "removed": [
-     "[QUICK ANSWER] Xiangde Temple stands above Tianxiang in Taroko Gorge and can be visited, but the road there runs on a timetable. As of December 2026, Highway 8 up to Tianxiang opens only at five set times a day and is closed from 6:30pm to 6:30am, so check the national park's road notice on the day you go. From the red suspension bridge it's a steep 15-20 minute climb. The temple is open daily 8am-4pm; allow 45 minutes to an hour for the round trip.",
-     "[FAQ 2] Q: What are the opening hours? A: Xiangde Temple is open daily, 8am to 4pm, with no listed closing day. Aim to finish your visit well before 4pm to allow time for the descent.",
-     "[FAQ 3] Q: When is it quietest? A: The whole 8am-4pm window tends to be calm on both weekdays and weekends. The one exception is Saturday and Sunday between 10am and 2pm, the busiest hours of the week.",
-     "From 6 to 6:30pm cars may only leave, and after that the road is shut until 6:30am. The times are set month by month and can change with the weather, so read the national park's Roads and Trails page before you set out.",
-     "Opening hours run 8am to 4pm every day, no closing day listed, so plan your climb to finish well before 4pm since the descent still takes time. Weekends get busiest between 10am and 2pm.",
-     "Both weekday and weekend mornings right at 8am stay calm by comparison; the crowd data marks the whole 8am-4pm stretch as generally quiet outside that weekend midday peak. If you're staying overnight in Tianxiang, an early climb before breakfast crowds arrive is the easiest way to get the terrace to yourself."
-    ],
-    "added": [
-     "[QUICK ANSWER] Xiangde Temple stands above Tianxiang in Taroko Gorge and can be visited, but the road there runs on a timetable. From the red suspension bridge it's a steep 15-20 minute climb. The temple is open daily 8am-4pm; allow 45 minutes to an hour for the round trip.",
-     "[FAQ 2] Q: What are the opening hours? A: Xiangde Temple is open daily, 8am to 4pm. Aim to finish your visit well before 4pm to allow time for the descent.",
-     "[FAQ 3] Q: When is it quietest? A: The whole 8am-4pm window tends to be calm on both weekdays and weekends, aside from the busiest hours below. The one exception is Saturday and Sunday between 10am and 2pm, the busiest hours of the week.",
-     "The times are set month by month and can change with the weather, so read the national park's Roads and Trails page before you set out.",
-     "Opening hours run 8am to 4pm every day, so plan your climb to finish well before 4pm since the descent still takes time. Weekends get busiest between 10am and 2pm.",
-     "If you're staying overnight in Tianxiang, an early climb before breakfast crowds arrive is the easiest way to get the terrace to yourself."
     ]
    }
   ]
