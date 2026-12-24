@@ -51,13 +51,13 @@ updatedDate: '2026-12-24'
 
 ## Through the farm gate, by coach
 
-You don't walk into the Shire. You get driven there. Tours board a shuttle coach at the visitor base, and the coach runs along a farm road between paddocks of grazing sheep before it drops you at the top of the set.
+You don't walk into the Shire. You get driven there. At the visitor centre, you board a shuttle coach that takes you past fields of grazing sheep to the top of the set.
 
 The set belongs to the Alexander family farm. Peter Jackson's location scouts spotted it from the air in the late 1990s, drawn by a large pine beside a lake and the rolling grass with no roads or power lines in view. The set built for *The Lord of the Rings* was mostly temporary. It was rebuilt in permanent materials for *The Hobbit* trilogy, which is why there is something to tour today.
 
 ## What the guided walk covers
 
-The route is set, and a guide leads it. You go downhill on gravel paths, through gardens that are kept in season, past round doors cut into the hillsides. There are 44 hobbit holes, each with its own painted door, and many have tiny props in the front garden: washing on a line, a wheelbarrow, jars on a windowsill.
+Your guide follows a fixed route through the village. The paths wind through gardens and past round doors set into the hillsides. The climb to Bag End is steep and includes about ten steps. There are 44 hobbit holes, each with its own painted door, and many have tiny props in the front garden: washing on a line, a wheelbarrow, jars on a windowsill.
 
 The stops most people come for:
 
@@ -102,7 +102,7 @@ There is also an evening banquet tour. It ends with a feast in the Green Dragon 
 
 ## Season, light and weather
 
-This is a garden as much as a film set. In spring and summer the vegetable plots and flower beds are full, while the autumn and winter months are greener and quieter. The paths are outdoors and gravel, so the Waikato's rain comes with you; the site usually has umbrellas, but a rain jacket is easier to carry.
+This is a garden as much as a film set. In spring and summer the vegetable plots and flower beds are full, while the autumn and winter months are greener and quieter. The outdoor paths are mostly packed earth with stretches of uneven cobblestones, and they turn muddy after rain. Umbrellas are provided when it rains, but a rain jacket leaves your hands free.
 
 Bad weather rarely cancels a walking tour, though it changes how the photos look. Morning light on Bag End's hillside and late-afternoon light over the lake both flatter the set. Departure times change through the year, so the official site has the current schedule.
 

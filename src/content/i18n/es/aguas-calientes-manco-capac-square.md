@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: aguas-calientes-manco-capac-square
-srcHash: '1937c4b1b6fd'
+srcHash: '5fb0efaf1571'
 title: 'Plaza Manco Cápac: guía de viaje de Aguas Calientes (4.6★)'
 description: La Plaza Manco Cápac (Manco Capac Square) es la plaza principal de Aguas Calientes, cuyo nombre oficial es Machu Picchu Pueblo. Se encuentra en la Calle Collasuyo, a pocos minutos a pie de la estación de tren y de la parada de buses a Machu Picchu. Tiene una valoración de 4.6★ (4,725 reseñas). Qué hay alrededor y cómo incluirla en la visita a Machu Picchu.
 quickAnswer: En la Calle Collasuyo se encuentra la Plaza Manco Cápac, plaza principal de Aguas Calientes (cuyo nombre oficial es Machu Picchu Pueblo). Desde la estación de tren y desde la parada de buses a Machu Picchu se llega caminando en pocos minutos. Es una plaza abierta, así que puede pasar a cualquier hora. Bastan 20–30 minutos para ver la estatua y la iglesia y contemplar las montañas, aunque también puede servirle como punto de encuentro antes de subir a las ruinas.
 faq:
   - q: ¿Dónde se encuentra la Plaza Manco Cápac en Aguas Calientes?
-    a: Es la plaza principal del pueblo y está en la Calle Collasuyo. Desde la estación de tren hay que cruzar el mercado artesanal y subir unas pocas cuadras cortas.
+    a: Es la plaza principal del pueblo y está en la Calle Collasuyo. Desde la estación de tren, cruce el mercado artesanal y suba unas cuadras hasta la plaza.
   - q: ¿Cuánto tiempo conviene dedicar a la plaza?
     a: Con unos 20–30 minutos basta para ver la estatua de Pachacútec y la iglesia y fotografiar las montañas. Muchos visitantes la usan además como punto de encuentro antes o después de visitar Machu Picchu.
   - q: ¿Cuál es el horario?
@@ -24,17 +24,17 @@ Por todos lados se alzan, muy cerca, las cumbres verdes. Aguas Calientes ocupa u
 
 En el centro, sobre un pedestal de piedra, se levanta una gran estatua de bronce de un gobernante inca con el brazo en alto. Sin embargo, la plaza debe su nombre a Manco Cápac, el legendario fundador de la dinastía inca, algo que desconcierta a más de un visitante mientras posa para la foto. Alrededor de la estatua hay bancas y jardineras, y detrás de ellas dan a la plaza la pequeña iglesia del pueblo y el edificio municipal.
 
-Desde casi cualquier banca basta con levantar la vista para descubrir las crestas cubiertas de bosque. Entre ellas destaca el Putucusi, la cúpula rocosa que se eleva al otro lado del río. El paisaje resulta mucho más hermoso de lo que el desorden a pie de calle haría suponer.
+Desde casi cualquier banca basta con levantar la vista para descubrir las crestas cubiertas de bosque. Entre ellas destaca la cúpula rocosa del Putucusi, que se alza en la misma orilla del Urubamba que el pueblo. Desde la plaza, las vistas de las montañas sorprenden en medio del bullicio del pueblo.
 
 ## Cómo llegar a pie
 
-Ninguna carretera une Aguas Calientes con el resto del Perú. Todos los viajeros llegan en tren, con PeruRail o Inca Rail desde Ollantaytambo o Cusco, o bien caminando junto a la vía férrea desde Hidroeléctrica. Al salir de la estación se atraviesa el mercado artesanal techado y, tras subir unas pocas cuadras cortas, se llega a la plaza.
+Ninguna carretera une Aguas Calientes con el resto del Perú. La mayoría de los viajeros llega en tren desde Ollantaytambo con PeruRail o Inca Rail. También hay trenes directos desde Cusco en determinadas épocas del año y, desde Hidroeléctrica, puede tomar un tren de PeruRail o seguir el sendero junto a la vía férrea. Al salir de la estación, cruce el mercado artesanal techado y siga cuesta arriba unas cuadras hasta la plaza.
 
 Puntos de referencia útiles a poca distancia:
 
 - **Parada de buses a Machu Picchu:** cuesta abajo por la Avenida Hermanos Ayar, junto al río
-- **Oficina de venta de entradas a Machu Picchu (Ministerio de Cultura):** cerca de la plaza; resulta práctica si aún le faltan las entradas con horario
-- **Aguas termales (Baños Termales):** en lo alto de la Avenida Pachacútec, a unos 10 minutos de subida a pie
+- **Oficina de venta de entradas a Machu Picchu (Ministerio de Cultura):** en el Centro Cultural de Machupicchu Pueblo. Cada día se vende un número limitado de entradas, siempre para días posteriores, así que no cuente con entrar el mismo día
+- **Aguas termales (Baños Termales):** suba por la avenida Pachacútec hasta la taquilla y siga el sendero unos 5–10 minutos más para llegar a las piscinas
 - **Mercado artesanal:** entre la plaza y la vía del tren
 
 ## Cómo incluirla en un viaje a Machu Picchu
@@ -51,6 +51,6 @@ Restaurantes y pizzerías rodean toda la plaza, y sus empleados esperan en los b
 
 Si decide comer, lea antes de sentarse la carta expuesta en la puerta y compruebe si la cuenta incluye un cargo por servicio. Lo más sencillo es pagar en efectivo con soles peruanos. Algunos locales cobran un recargo por pagar con tarjeta, así que pregunte antes de pedir.
 
-La entrada a Machu Picchu y el boleto de bus se controlan por separado de cualquier compra que haga en el pueblo. Adquiera los boletos de bus en la taquilla oficial situada junto a la parada, y no a las personas que los ofrecen por la plaza.
+La entrada a Machu Picchu y el boleto de bus se comprueban por separado. Tenga ambos a mano. Adquiera los boletos de bus en la taquilla oficial situada junto a la parada, y no a las personas que los ofrecen por la plaza.
 
 Al entrar en la iglesia rigen las normas habituales de cortesía: quítese el sombrero, hable en voz baja y no tome fotografías durante los oficios. Los días de fiesta, la plaza se llena de procesiones y danzantes; déjeles espacio y apártese de su recorrido.

@@ -38,7 +38,7 @@ tags:
 quickAnswer: Manco Capac Square is the main plaza of Aguas Calientes (officially Machu Picchu Pueblo), on Calle Collasuyo, a few minutes' walk from the train station and the Machu Picchu bus stop. It's an open square, so you can stop by at any hour. Plan on 20–30 minutes for the statue, the church and the mountain views, or use it as your meeting point before heading up to the ruins.
 faq:
   - q: Where is Manco Capac Square in Aguas Calientes?
-    a: It's on Calle Collasuyo, the main plaza of the town. From the train station, walk through the artisan market and up a few short blocks.
+    a: Manco Capac Square is the town's main plaza, on Calle Collasuyo. From the train station, walk through the artisan market and up a few short blocks.
   - q: How long should I spend at the square?
     a: About 20–30 minutes is enough to see the Pachacútec statue and the church and take photos of the mountains. Many visitors also use it as a meeting point before or after visiting Machu Picchu.
   - q: What are the opening hours?
@@ -57,17 +57,17 @@ The green peaks press close on every side. Aguas Calientes sits in a narrow gorg
 
 At the centre stands a large bronze statue of an Inca ruler, arm raised, on a stone base. The plaza is named for Manco Cápac, the legendary founder of the Inca dynasty, which confuses plenty of visitors posing for photos. Benches and flowerbeds circle the statue. Behind them the town's small church and the municipal building face the square.
 
-Look up from almost any bench and you see forested ridges, including Putucusi, the rock dome across the river. It's a much better view than the street-level clutter suggests.
+Look up from almost any bench and you see forested ridges, including the rocky dome of Putucusi on the same side of the Urubamba as the town. It's a much better view than the street-level clutter suggests.
 
 ## Getting here on foot
 
-No roads connect Aguas Calientes to the rest of Peru. Everyone arrives by PeruRail or Inca Rail from Ollantaytambo or Cusco, or walks the rail line from Hidroeléctrica. From the station you pass through the covered artisan market, then climb a few short blocks uphill to the square.
+No roads connect Aguas Calientes to the rest of Peru. Most visitors arrive on PeruRail or Inca Rail trains from Ollantaytambo, with direct services from Cusco available seasonally. From Hidroeléctrica, you can take a PeruRail train or follow the walking route alongside the railway. From the station you pass through the covered artisan market, then climb a few short blocks uphill to the square.
 
 Useful landmarks within a short walk:
 
 - **Machu Picchu bus stop:** downhill along Avenida Hermanos Ayar, beside the river
-- **Machu Picchu entry ticket office (Ministry of Culture):** close to the plaza, handy if you still need timed tickets
-- **Hot springs (Baños Termales):** at the top of Avenida Pachacútec, about a 10-minute uphill walk
+- **Machu Picchu ticket office (Ministry of Culture):** in the town's cultural centre, the Centro Cultural de Machupicchu Pueblo. It sells a limited number of tickets each day, for entry on a later day, so don't count on a same-day visit
+- **Hot springs (Baños Termales):** walk uphill along Avenida Pachacútec to the ticket office, then follow the path for another 5–10 minutes to reach the pools
 - **Artisan market:** between the plaza and the railway
 
 ## Fitting it into a Machu Picchu trip
@@ -84,6 +84,6 @@ The square is lined with restaurants and pizzerias, and their staff stand at the
 
 If you do want to eat, read the menu posted at the door before you sit down. Check whether a service charge is added to the bill. Peruvian soles in cash are the simplest way to pay. Some places add a surcharge for cards, so ask before ordering.
 
-Your Machu Picchu entry ticket and bus ticket are checked separately from anything in town. Buy bus tickets at the official booth near the bus stop, not from people offering them around the plaza.
+The bus ticket and the Machu Picchu entry ticket are separate. Keep both handy for inspection. Buy bus tickets at the official booth near the bus stop, not from people offering them around the plaza.
 
 Ordinary courtesy applies when you go into the church: hats off and voices down, and don't take photos during a service. On festival days the square fills with processions and dancers. Give them space and step back from the route.

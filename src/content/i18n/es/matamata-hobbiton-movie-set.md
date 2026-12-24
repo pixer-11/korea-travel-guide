@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: matamata-hobbiton-movie-set
-srcHash: 'c7bf2634f407'
+srcHash: 'eb1b2f0aae10'
 title: 'Hobbiton Movie Set: guía de viaje de Matamata (4.8★)'
 description: En una granja ovina en plena actividad de Buckland Road, a unos 15 minutos en coche de Matamata, en la región neozelandesa de Waikato, se encuentra el Hobbiton Movie Set. 4.8★ (27,632 reseñas). Qué se ve en la visita, de dónde sale y con cuánta antelación reservar.
 quickAnswer: El Hobbiton Movie Set ocupa una granja ovina en plena actividad de Buckland Road, a unos 15 minutos en coche de Matamata, en la región neozelandesa de Waikato. Solo puede recorrerse con visita guiada. Dura unas dos horas y media desde el centro de recepción, e incluye la entrada a un agujero hobbit y una consumición en la posada del Dragón Verde. Reserve por internet con bastante antelación, sobre todo si va entre noviembre y abril.
@@ -15,18 +15,18 @@ faq:
   - q: ¿Cuál es la mejor época del año para visitar Hobbiton?
     a: Los jardines lucen en todo su esplendor en primavera y verano, que son también los meses de mayor afluencia, de modo que conviene reservar con mucha antelación. En otoño e invierno las visitas se mantienen aunque llueva; lleve una chaqueta y consulte en la web oficial los horarios de salida vigentes.
   - q: ¿Qué más se puede hacer cerca de Matamata?
-    a: Las cataratas Wairere, en la cordillera Kaimai, permiten una caminata empinada de media jornada. Cambridge queda a poca distancia en coche hacia el oeste, y los parques geotérmicos de Rotorua están a cerca de una hora, por lo que esta ciudad resulta una buena opción para pasar la noche.
+    a: Si dispone de medio día, puede recorrer el empinado sendero de las cataratas Wairere, en la cordillera Kaimai. Cambridge queda a poca distancia en coche hacia el oeste, y los parques geotérmicos de Rotorua están a cerca de una hora, por lo que esta ciudad resulta una buena opción para pasar la noche.
 ---
 
 ## En autocar, a través de la granja
 
-A la Comarca no se llega a pie, sino en vehículo. Las visitas suben a un autocar lanzadera en el centro de recepción, que recorre un camino rural entre prados donde pastan las ovejas y deja a los visitantes en lo alto del plató.
+A la Comarca no se llega a pie, sino en vehículo. En el centro de recepción, los visitantes suben a un autocar que atraviesa los prados donde pastan las ovejas y los deja en lo alto del plató.
 
 El terreno pertenece a la granja de la familia Alexander. A finales de los años noventa, los localizadores de Peter Jackson la descubrieron desde el aire: les llamaron la atención un gran pino junto a un lago y unas suaves colinas de hierba sin carreteras ni tendidos eléctricos a la vista. El decorado levantado para *El Señor de los Anillos* era en su mayor parte provisional. Con la trilogía de *El Hobbit* se reconstruyó con materiales duraderos, y por eso hoy en día puede visitarse.
 
 ## Qué incluye el recorrido guiado
 
-El itinerario es fijo y lo dirige un guía. Por senderos de grava se desciende entre jardines que se cuidan según la estación y se pasa junto a puertas redondas excavadas en las laderas. Hay 44 agujeros hobbit, cada uno con su puerta pintada, y en muchos de los jardines delanteros se ven pequeños objetos de atrezo: ropa tendida, una carretilla o tarros en el alféizar.
+El itinerario es fijo y lo dirige un guía. Los senderos serpentean entre jardines y puertas redondas empotradas en las laderas. La subida a Bolsón Cerrado es empinada e incluye unos diez escalones. Hay 44 agujeros hobbit, cada uno con su puerta pintada, y en muchos de los jardines delanteros se ven pequeños objetos de atrezo: ropa tendida, una carretilla o tarros en el alféizar.
 
 Las paradas que la mayoría viene a ver:
 
@@ -54,7 +54,7 @@ Tiempos aproximados en coche:
 - **Rotorua**: alrededor de una hora
 - **Tauranga**: alrededor de una hora
 
-Muchos viajeros lo incluyen en la jornada que separa Auckland de Rotorua. El aparcamiento está en el centro de recepción, The Shire's Rest. Una vez al día hay también una salida desde el Matamata Information Centre, en el 45 de Broadway, en el centro del pueblo, un edificio que imita una casa de guarda de las películas. Compruebe desde qué punto sale la visita que ha reservado.
+Muchos viajeros aprovechan el trayecto entre Auckland y Rotorua para visitar el plató. El aparcamiento está en el centro de recepción, The Shire's Rest. Una vez al día hay también una salida desde el Matamata Information Centre, en el 45 de Broadway, en el centro del pueblo, un edificio que imita una casa de guarda de las películas. Compruebe desde qué punto sale la visita que ha reservado.
 
 ## Reserva de la visita y trayecto en lanzadera
 
@@ -71,7 +71,7 @@ Existe además una visita nocturna con banquete, que culmina con un festín en e
 
 ## Estación, luz y clima
 
-Este lugar es tanto un jardín como un plató. En primavera y verano los huertos y los parterres están en plena exuberancia, mientras que en otoño e invierno predomina el verde y hay más tranquilidad. Los senderos son de grava y al aire libre, así que la lluvia de Waikato le acompañará; suele haber paraguas disponibles, pero un chubasquero resulta más cómodo de llevar.
+Este lugar es tanto un jardín como un plató. En primavera y verano los huertos y los parterres están en plena exuberancia, mientras que en otoño e invierno predomina el verde y hay más tranquilidad. Los caminos, al aire libre, son en su mayoría de tierra compactada con tramos de adoquines irregulares, y se embarran cuando llueve. En días de lluvia se prestan paraguas, aunque un chubasquero le deja las manos libres.
 
 El mal tiempo rara vez obliga a cancelar una visita a pie, aunque sí cambia el aspecto de las fotos. Tanto la luz de la mañana sobre la ladera de Bolsón Cerrado como la del final de la tarde sobre el lago favorecen al plató. Los horarios de salida varían a lo largo del año; el calendario vigente está en la web oficial.
 

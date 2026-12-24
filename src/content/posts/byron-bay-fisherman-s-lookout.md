@@ -62,15 +62,15 @@ tags:
 quickAnswer: Fisherman's Lookout in Byron Bay is a small headland viewpoint above The Pass on the Cape Byron Walking Track, looking back along Clarkes and Main beaches toward town. Come for surfers on the point break, dolphins in the shallows and humpback whales in migration season. Avoid weekends between 9am and 5pm, when it's typically busiest, and come early on a weekday morning if you can.
 faq:
   - q: Where exactly is Fisherman's Lookout?
-    a: It's on the headland directly above The Pass, at the start of the Cape Byron Walking Track between The Pass car park and Wategos Beach. It looks west across Clarkes and Main beaches toward Byron Bay town.
+    a: It's on a rocky outcrop at The Pass. From the beach, climb the stairs to the viewing platform before heading back to the car park for the track to Wategos Beach. It looks west across Clarkes and Main beaches toward Byron Bay town.
   - q: When is the quietest time to visit?
     a: Early on a weekday morning. Weekends are typically busiest from 9am to 5pm, so come before 9am if a weekend is your only option.
   - q: How do I get there without a car?
-    a: Walk east along the sand from Main Beach past Clarkes Beach to The Pass, about 30 minutes from the town centre. Then follow the track uphill for a few minutes to the lookout.
+    a: Walk east along the sand from Main Beach past Clarkes Beach to The Pass, about 30 minutes from the town centre. At The Pass, take the stairs from the beach up the rocky outcrop to the lookout.
   - q: When can I see whales from the lookout?
     a: Humpback whales pass Cape Byron on their migration roughly from June to November. Bring binoculars and look for spouts beyond the surf break. Dolphins can turn up at any time of year.
   - q: What's nearby?
-    a: The walking track continues to Wategos Beach and Cape Byron Lighthouse, then loops back past Captain Cook Lookout. Allow two to three hours for the full circuit.
+    a: Back at The Pass car park, take the track to Wategos Beach and Cape Byron Lighthouse. The loop returns via Bawaii rest area (formerly Captain Cook Lookout). Allow two to three hours for the full circuit.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
@@ -78,7 +78,7 @@ updatedDate: '2026-12-24'
 
 ## Above The Pass, facing back toward town
 
-This lookout faces the bay, not the open ocean. It sits on the headland just above The Pass, where the Cape Byron Walking Track climbs from the car park toward Wategos Beach and the lighthouse.
+The platform stands on a rocky outcrop at The Pass, reached by stairs from the beach. From here you can look back across the bay towards town or out to the open ocean.
 
 From the rail, the curve of sand runs west: The Pass first, then Clarkes Beach, then Main Beach and the low rooftops of Byron Bay. On clear days the peak of Wollumbin (Mount Warning) shows on the inland skyline. Most people stay 15–30 minutes, or longer if dolphins turn up.
 
@@ -98,9 +98,9 @@ A pair of binoculars makes a real difference for whales. Dolphins are usually cl
 
 The walk is part of the view. From the town centre, head down to Main Beach and follow the sand east past Clarkes Beach to The Pass, about half an hour at an easy pace. At high tide, the path above the dunes is the drier option.
 
-Drivers can use The Pass car park at the bottom of the headland. It's small and paid, it fills quickly on sunny days, and current rates are posted at the machines. From there, follow the walking track uphill for a few minutes to the lookout.
+Drivers can use The Pass car park at the bottom of the headland. It's small and paid, it fills quickly on sunny days, and current rates are posted at the machines. From the car park, head down to the beach and take the stairs up the rocky outcrop to the lookout.
 
-If you keep going, the track continues over the headland to Wategos Beach and then up to Cape Byron Lighthouse. It loops back to town past Captain Cook Lookout. Allow two to three hours for the full circuit with stops.
+Return to The Pass car park to pick up the track over the headland to Wategos Beach and Cape Byron Lighthouse. The loop returns via Bawaii rest area, where you can take the coastal path back to town. Allow two to three hours for the full circuit with stops.
 
 ## Picking your moment on the headland
 
@@ -112,6 +112,6 @@ For daylight with fewer people, early weekday mornings are the sensible choice. 
 
 A few habits help on the track:
 
-- Keep to the formed path. The headland is part of Cape Byron State Conservation Area, and the slopes are fenced for regeneration.
+- Keep to the formed path. The headland is part of Walgun Cape Byron State Conservation Area. Stay outside fenced areas where vegetation is recovering.
 - Step aside for runners. Locals use this track as a morning workout.
 - Let dolphins and whales be. Watching from up here disturbs nothing, which is half the appeal.

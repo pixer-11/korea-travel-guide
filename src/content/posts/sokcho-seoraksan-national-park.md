@@ -34,7 +34,7 @@ tags:
 quickAnswer: Seoraksan National Park stretches inland from the east-coast city of Sokcho, taking in a range of granite peaks. Entry is free. The shorter trails from the main entrance, Sogongwon, open two hours before sunrise and close at sunset. Summit routes have earlier cut-offs. For the view without the climb, take the cable car to Gwongeumseong. For an easy walk, follow the stream to Biseondae, 3 km each way. Autumn colour reaches the valleys in mid to late October. Expect the biggest crowds on weekends.
 faq:
   - q: How do I get to Seoraksan National Park from Sokcho?
-    a: Take city bus 7 or 7-1 to Sogongwon, the park's main entrance. The ride is 20 to 40 minutes, depending on traffic, and the gate is about three minutes on foot from the stop.
+    a: Take city bus 7 or 7-1 to the last stop, Seoraksan Parking Lot (설악산 주차장), for Sogongwon. Stay on the bus past Seoraksan Entrance (설악산 입구) and the visitor information centre. The ride is 20 to 40 minutes, depending on traffic, and the gate is about three minutes on foot from the stop.
   - q: What are the opening hours?
     a: 'There''s no single closing time. The low trails from Sogongwon (Biseondae, Ulsanbawi, the waterfalls) are open from two hours before sunrise until sunset. High trails set a latest start: for the summit from Osaek, it''s noon from April to October and 11am from November to March.'
   - q: When is the best time to see autumn foliage?
@@ -52,7 +52,7 @@ Granite towers stand straight up out of the forest as the bus turns into Seorak-
 
 ## Pick your walk
 
-Almost everything starts at Sogongwon, the main entrance on the Sokcho side. These are the park's own distances and times, one way.
+Most of these walks start at Sogongwon, the main entrance on the Sokcho side. The shortest route to Daecheongbong starts at Osaek, on the southern side of the park. These are the park's own distances and times, one way.
 
 - **Biseondae:** 3 km, about 1 hour 20 minutes. This is the easy one. The path follows the stream to a broad, smooth rock at the foot of the cliffs.
 - **Towangseong Falls lookout:** 2.8 km, 1 hour 30 minutes. You pass two smaller waterfalls, Yukdam and Biryong, on the way. The last 400 metres are steep steps.

@@ -5,11 +5,6 @@ country: Japan
 region: Matsuyama
 category: attraction
 pubDate: "2026-10-10T14:59:57.059Z"
-gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Matsuyama_Central_Park_Pool.jpg/3840px-Matsuyama_Central_Park_Pool.jpg"
-    credit: "Photo: Drivephotographer / Wikimedia Commons (CC0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Matsuyama_Central_Park_Pool.jpg"
 place:
   id: ChIJTXNPKI_vTzURgza20MSMbww
   name: Matsuyama General Park
@@ -38,12 +33,12 @@ place:
 tags:
   - matsuyama
   - park
-quickAnswer: Matsuyama General Park is a large hillside park in the Asahigaoka district of western Matsuyama, Ehime. It has an observation tower looking out over the city, a big children's playground and a grove of cherry trees. The park has no closing days, and the tower is open 9am–5pm, or until 7:30pm in July and August. Weekdays stay quiet all day, so skip weekends between 10am and 4pm if you want space.
+quickAnswer: Matsuyama General Park is a large hillside park in the Asahigaoka district of western Matsuyama, Ehime. It has an observation tower looking out over the city, a big children's playground and a grove of cherry trees. The park has no closing days. The tower opens at 9am and closes at 5pm, or at 9pm from July to September. Weekdays stay quiet all day, so skip weekends between 10am and 4pm if you want space.
 faq:
   - q: When is the quietest time to visit Matsuyama General Park?
     a: Weekdays are quiet all day. On weekends it's busiest from 10am to 4pm, so come around 9am, when the tower opens, if a weekend is your only option.
   - q: What are the opening hours?
-    a: The park itself has no closing days. The observation tower is open 9am–5pm, and until 7:30pm in July and August. The main car park stays open until 8pm, or 9pm from July to September.
+    a: The park itself has no closing days. The observation tower is open 9am–5pm, or 9am–9pm from July to September. Car park 1 normally opens at 9am and closes at 8pm, or at 9pm from July to September.
   - q: How do I get there from central Matsuyama?
     a: The park is in Asahigaoka, on a hill on the western side of the city. A taxi or car is the easiest way up, and there's parking for drivers. If you're going by bus, check current Iyotetsu routes toward Asahigaoka and expect an uphill walk.
   - q: When is cherry blossom season at the park?
@@ -87,7 +82,7 @@ Outside that window, the trees still give shade along the paths. In early summer
 
 ## When to come up
 
-The observation tower is open from 9am to 5pm, and until 7:30pm in July and August. The hilltop observation plaza was recognised as a Japan Night View Heritage site in 2022, and you can still walk up to it after the tower has closed. The main car park is open until 8pm, or 9pm from July to September, so drivers have time to see the city lights. It's about 15 minutes uphill from the car park to the plaza. Bring a torch after dark.
+The observation tower is open from 9am to 5pm, with extended hours until 9pm from July to September. The hilltop observation plaza was recognised as a Japan Night View Heritage site in 2022, and you can still walk up to it after the tower has closed. Car park 1 closes at 8pm, or 9pm from July to September, and is closed all day for the Mitsuhama fireworks festival. Allow about 15 minutes to walk uphill to the plaza and leave enough time to get back before the gates close. Bring a torch after dark.
 
 - **Weekdays:** quiet all day. Any weekday slot works.
 - **Weekends:** busiest from 10am to 4pm. Try not to arrive in the middle of that window, because that's when families fill the playground and the paths.
@@ -97,11 +92,11 @@ For a full visit with the tower, a loop of the paths and a sit on the lawn, plan
 
 ## Getting up the hill
 
-The address is 1-chōme Asahigaoka, Matsuyama, Ehime. The park is outside the compact centre where the trams run. A car or taxi from central Matsuyama is the easiest option, and a taxi saves you the climb. By public transport, take the Iyotetsu Takahama Line to Kinuyama or Nishi-Kinuyama station and walk about 15 minutes, or city bus No. 10 to Matsuyama Sōgō Kōen-mae, about 5 minutes on foot.
+The address is 1-chōme Asahigaoka, Matsuyama, Ehime. The park is outside the compact centre where the trams run. A car or taxi from central Matsuyama saves you part of the climb, but there is still an uphill walk to the observation tower. By public transport, take the Iyotetsu Takahama Line to Kinuyama or Nishi-Kinuyama station and walk about 15 minutes, or city bus No. 10 to Matsuyama Sōgō Kōen-mae, about 5 minutes on foot.
 
-If you'd rather use public transport, check current Iyotetsu bus routes toward Asahigaoka before you set out. Expect an uphill walk from the stop. Drivers will find parking at the park.
+From the bus stop, the walk to the park's east entrance is uphill. Drivers will find parking at the park.
 
-It works well as a half-day trip combined with Matsuyama Castle. See the castle from below in the morning, then look back at it from the tower in the afternoon. The tower closes at 5pm except in July and August, so plan the afternoon around that.
+You can easily combine the park with Matsuyama Castle in a day. See the castle from below in the morning, then look back at it from the tower in the afternoon. From October to June, aim to reach the tower well before it closes at 5pm.
 
 ## Picnic manners on the slope
 

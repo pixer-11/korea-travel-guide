@@ -43,11 +43,11 @@ faq:
   - q: How do I get to Byron Bay Lighthouse from town?
     a: Walk the Cape Byron Walking Track loop from Clarkes Beach or The Pass. It is about 3.7 km in total, with the lighthouse roughly halfway. You can also drive Lighthouse Rd to the small paid car park at the top.
   - q: How long should I allow?
-    a: Two to three hours covers the full walking loop, the Most Easterly Point detour, the museum and time at the lookout. If you drive up and only visit the lighthouse, allow about an hour.
+    a: Allow two to three hours for the full loop, including stops at the Most Easterly Point marker, the museum and the lookout. If you drive up and only visit the lighthouse, allow about an hour.
   - q: When is the best time to see whales?
     a: Humpback whales migrate past the cape from June to November. Watch for spouts from the lighthouse lawn and the clifftop sections of the track.
   - q: Can I go inside the lighthouse?
-    a: Yes, but only on a guided tour. Tours run at scheduled times, so check the NSW National Parks website before you visit.
+    a: You can visit the maritime museum at the base of the lighthouse independently, but climbing the tower requires a guided tour. Tours run on limited days and at limited times, so call 02 6639 8300 before you visit.
   - q: What's nearby?
     a: Wategos Beach and Little Wategos sit just below the headland. Tallow Beach runs south, and The Pass and Clarkes Beach are at the town end of the walking track.
 aiGenerated: true
@@ -63,18 +63,18 @@ Below the tower, the Pacific breaks on rock on three sides. Wategos Beach curves
 
 ## Walking up from the beach
 
-Driving to the top is possible, but walking is the better way to arrive. The Cape Byron Walking Track is a loop of roughly 3.7 km, mostly boardwalk and staircase, and it passes through rainforest pockets and open clifftop.
+Driving to the top is possible, but walking is the better way to arrive. The Walgun Cape Byron walking track is a 3.7 km loop with paved paths, boardwalks and many steps. It winds through rainforest, crosses open grassland and follows the clifftops.
 
-- **Start points:** Clarkes Beach, The Pass or Captain Cook Lookout, all an easy walk from town.
+- **Start points:** Join the loop at Bawaii rest area (formerly Captain Cook Lookout) above Clarkes Beach or at The Pass, both within walking distance of town.
 - **Direction:** Clockwise from The Pass, by Wategos Beach, gets the steep stairs done before the lighthouse, which is about halfway round.
-- **Detours:** A short spur drops to the Most Easterly Point marker below the tower.
-- **Return:** From the lighthouse, follow the Tallow Ridge track down through the rainforest to Captain Cook Lookout, then the beach path to town.
+- **Most Easterly Point:** The marker is on the main walking track between Wategos Beach and the lighthouse, about 300 m below the lighthouse along the track.
+- **Return:** From the lighthouse, follow the Tallow Ridge track through the rainforest to Bawaii rest area, then take the coastal path back to town.
 
 Bring water and a hat, because most of the upper track has no shade. The stairs are steep, so allow extra time if you have knee trouble.
 
 ## What's at the top
 
-The tower grounds hold the old keepers' buildings. A maritime museum inside tells the story of the light, the coast and the ships it has guarded. Guided tours climb inside the tower itself. Check the NSW National Parks website for tour times before you go, because they are scheduled and not continuous.
+The tower grounds hold the old keepers' buildings. A maritime museum inside tells the story of the light, the coast and the ships it has guarded. Guided climbs are available only on certain days and at certain times. Call NSW National Parks on 02 6639 8300 to check availability.
 
 From June to November, humpback whales pass close to the cape on their migration. Their spouts are visible from the lighthouse lawn, and binoculars help. Dolphins are often seen in the surf off The Pass and Wategos all year. The restored keepers' cottages beside the tower are rented out as holiday accommodation.
 
@@ -91,6 +91,6 @@ A weekday morning after the sunrise walkers have left usually means a quieter la
 
 ## Making a morning of it
 
-Pair the lighthouse with a swim. Wategos Beach sits just below the north side of the headland and is sheltered enough for a dip on most days. The Pass, at the start of the loop, is one of the town's best-known surf breaks for longboarders.
+Pair the lighthouse with a swim. Wategos Beach lies below the north side of the headland, but strong rip currents can develop. Swim only between the red and yellow flags when lifeguards are on duty. The Pass, at the start of the loop, is one of the town's best-known surf breaks for longboarders.
 
 Back in town, Jonson Street and Lawson Street are a short walk from Main Beach for breakfast after a sunrise climb. Allow about half a day in total if you walk from town and add a beach stop. Reaching it by car and only looking around the top takes about an hour.
