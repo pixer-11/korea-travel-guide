@@ -318,7 +318,7 @@ async function main() {
   // new ones. A guide that only got a phone number is none of its business.
   if (withHours.length) {
     const CURSOR = 'data/refresh-cursor.json';
-    const cursor = existsSync(CURSOR) ? JSON.parse(await readFile(CURSOR, 'utf8')) : {};
+    const cursor = existsSync(CURSOR) ? JSON.parse(await readFile(CURSOR, 'utf8')) : { checked: {} };
     cursor.moved ??= {};
     for (const f of withHours) noteArrived(cursor.moved, f, new Date().toISOString().slice(0, 10));
     await writeFile(CURSOR, JSON.stringify(cursor, null, 2) + '\n', 'utf8');

@@ -302,6 +302,10 @@ const cases = [
   // The range pins only its own clause (Codex review, 10-15).
   ['TP-season-in-other-clause-does-not-excuse (must FLAG)', post(KORAKUEN_OCT,
     'From March 20 to September 30, gates open at 7:30am; arrive at 7am for photos.'), 1],
+  ['FP-between-two-months (must PASS)', post(KORAKUEN_OCT,
+    'Open seven days a week, from 7:30am to 6pm between 20 March and 30 September. Gates open at 7am between mid-April and the end of August.'), 0],
+  ['TP-between-two-times-in-a-month (must FLAG)', post(KORAKUEN_OCT,
+    'Come between 7am and 9am in March.'), 1],
   ['FP-season-clause-time (must PASS)', post(KORAKUEN_OCT,
     'From March 20 to September 30, gates open at 7:30am; it is quieter then.'), 0],
 ];
@@ -313,7 +317,10 @@ const day = new Date().toISOString().slice(0, 10);
 const read = [
   ['nobody read it (must FLAG)', { checked: {}, moved: {} }, 1],
   ['read by a person, hours as they were (should be CLEAN)', { checked: { fort: day }, moved: {} }, 0],
-  ['read by a person, table moved since (must FLAG)', { checked: { fort: day }, moved: { 'fort.md': { was: [] } } }, 1],
+  ['read by a person, table moved since (must FLAG)', { checked: { fort: day }, moved: { 'fort.md': { was: SPLIT_DAY } } }, 1],
+  ['read by a person, first hours came since (should be CLEAN)', { checked: { fort: day }, moved: { 'fort.md': { was: [] } } }, 0],
+  ['read by a person, first hours came and moved (should be CLEAN)', { checked: { fort: day }, moved: { 'fort.md': { was: [], also: [SPLIT_DAY] } } }, 0],
+  ['nobody read it, first hours came (must FLAG)', { checked: {}, moved: { 'fort.md': { was: [] } } }, 1],
   ['read two years ago (must FLAG)', { checked: { fort: '2024-01-01' }, moved: {} }, 1],
   ['another guide was read (must FLAG)', { checked: { castle: day }, moved: {} }, 1],
 ];

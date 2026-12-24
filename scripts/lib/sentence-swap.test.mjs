@@ -205,3 +205,18 @@ test('a fact is kept as a whole word, not as part of another', () => {
   assert.equal(lostFact('Kyoto is a short ride away.', 'It is a short ride away.', guide), 'Kyoto');
   assert.equal(lostFact('Weekdays are calm.', 'It is calm on any day.', guide), null);
 });
+
+test('bus 7A is not bus 7', () => {
+  const item = { sentence: 'Take bus 7 to the station.', paragraph: 'It closes at 8pm. Take bus 7 to the station.' };
+  assert.match(refuseReplacement(item, 'Take bus 7A to the station.') ?? '', /a number that was not there \(7A\)/);
+  assert.match(refuseReplacement(item, 'Take bus N7 to the station.') ?? '', /a number that was not there \(N7\)/);
+  assert.equal(refuseReplacement(item, 'Bus 7 goes to the station.'), null);
+  assert.equal(lostFact('Take bus 7A to the station.', 'Take bus 7 to the station.'), '7A');
+  assert.equal(lostFact('Take bus 7A to the station.', 'Bus 7A goes to the station.'), null);
+  const line = { sentence: 'Take the M4 or bus 42B.', paragraph: 'Take the M4 or bus 42B. Doors open at 9AM.' };
+  assert.equal(refuseReplacement(line, 'Bus 42B and the M4 both stop here.'), null);
+  assert.equal(refuseReplacement(line, 'The M4 stops here, and doors open at 9AM.'), null, 'a time is no line');
+  const seven = { sentence: 'Take bus 7A before it closes at 8pm.', paragraph: 'Take bus 7A before it closes at 8pm.' };
+  assert.match(refuseReplacement(seven, 'Take bus 7 before it closes at 8pm.') ?? '', /a number that was not there \(7\)/);
+  assert.equal(refuseReplacement(seven, 'Take bus 7A; it closes at 8pm.'), null);
+});

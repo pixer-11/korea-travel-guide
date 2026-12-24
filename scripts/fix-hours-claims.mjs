@@ -34,7 +34,7 @@ import { createHash } from 'node:crypto';
 import { hoursProblems } from './audit-hours-claims.mjs';
 import { editFrontmatter, readFrontmatter, splitFrontmatter } from './lib/frontmatter-edit.mjs';
 import { crowdLine, hoursItems, hoursPrompt, linesOf, readingPrompt, repairHoursText, staleHints } from './lib/hours-sentences.mjs';
-import { hoursArrived, oldTables, sameHours } from './lib/hours-recheck.mjs';
+import { hoursArrived, hoursMoved, oldTables, sameHours } from './lib/hours-recheck.mjs';
 import { factsChecked, loadFactsChecked } from './lib/facts-checked.mjs';
 import { readAnswers, SENTENCES_TOOL } from './lib/sentence-swap.mjs';
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
@@ -112,7 +112,7 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   const flagged = hoursProblems(raw);
   const tables = oldTables(movedList[f]), arrived = hoursArrived(movedList[f]);
   if (!flagged.length && !tables.length) { crossOff(f); continue; }
-  if (!tables.length && factsChecked(checked, slug)) {
+  if (!hoursMoved(movedList[f]) && factsChecked(checked, slug)) {
     if (only.length || arrived) console.log(`  ✗ ${f}: not attempted, a person read its facts against official pages`);
     continue;
   }
@@ -125,8 +125,9 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   const moved = was.length ? { was, wasRead: was[0] === tables[0] ? monthYear(movedList[f].read) : '', office } : null;
   const before = guideOf(raw, fm);
   // What the audit said beside every older table as well is not the move's doing:
-  // the bus still leaves at 6:25am.
-  const olds = moved && !office ? moved.was.map((t) => flaggedBeside(raw, fm, t)) : [];
+  // the bus still leaves at 6:25am. A guide written without hours was never held
+  // against any, so all of it counts.
+  const olds = moved && !office && !arrived ? moved.was.map((t) => flaggedBeside(raw, fm, t)) : [];
   const caused = (list) => (olds.length ? list.filter((p) => !olds.every((o) => o.has(bare(p)))) : list);
   const problems = caused(flagged);
   const hints = moved ? staleHints(hoursItems(before, { office, was: moved.was, now }).map((x) => x.sentence), moved.was, now) : [];

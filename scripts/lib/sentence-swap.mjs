@@ -100,6 +100,8 @@ export function readAnswers(input, count) {
 }
 
 const numbers = (s) => (String(s).match(/\d+(?:[.,:]\d+)*/g) ?? []).map((n) => n.replace(/:00$/, ''));
+/** Bus 7A, road B12, line M4: a letter makes another one of them. */
+const codes = (s) => String(s).match(/(?<![\w.,:$€£¥])(?:\d+[A-Z]|[A-Z]{1,3}\d+[A-Z]?)(?!\w)/g) ?? [];
 
 /**
  * A number the known text does not have. A time of day counts by the minute:
@@ -107,14 +109,16 @@ const numbers = (s) => (String(s).match(/\d+(?:[.,:]\d+)*/g) ?? []).map((n) => n
  * known from nine in the morning.
  */
 function newNumber(text, known) {
-  const digits = new Set(numbers(known)), minutes = new Set(clockTimes(known).flatMap((t) => t.mins));
+  // The seven of bus 7A is no bus 7.
+  const given = codes(known), plain = (s) => given.reduce((x, c) => x.replaceAll(c, ' '), s);
+  const digits = new Set(numbers(plain(known))), minutes = new Set(clockTimes(known).flatMap((t) => t.mins));
   const isKnown = (s) => numbers(s).every((n) => digits.has(n));
   let rest = text;
   for (const t of clockTimes(text).reverse()) {
     if (!t.mins.some((m) => minutes.has(m)) && (!isKnown(t.text) || t.mins.some((m) => minutes.has((m + 720) % 1440)))) return t.text;
     rest = rest.slice(0, t.index) + ' '.repeat(t.text.length) + rest.slice(t.index + t.text.length);
   }
-  return numbers(rest).find((n) => !digits.has(n)) ?? null;
+  return codes(rest).find((c) => !given.includes(c)) ?? numbers(plain(rest)).find((n) => !digits.has(n)) ?? null;
 }
 
 // What neither job has any business bringing up: "open daily, with free
@@ -139,8 +143,8 @@ function names(text) {
  */
 export function lostFact(sentence, text, guide = '') {
   const first = /^["'“‘(*_]*(\p{Lu}[\p{L}\p{M}]+)/u.exec(sentence)?.[1], known = names(guide);
-  const has = new Set([...numbers(text), ...(String(text).toLowerCase().match(/[\p{L}\p{M}]+/gu) ?? [])]);
-  return [...numbers(sentence), ...names(sentence), ...(first && known.includes(first) ? [first] : [])].find((w) => !has.has(w.toLowerCase())) ?? null;
+  const has = new Set([...numbers(text), ...codes(text).map((c) => c.toLowerCase()), ...(String(text).toLowerCase().match(/[\p{L}\p{M}]+/gu) ?? [])]);
+  return [...numbers(sentence), ...codes(sentence), ...names(sentence), ...(first && known.includes(first) ? [first] : [])].find((w) => !has.has(w.toLowerCase())) ?? null;
 }
 
 /** A phrase of the banned list that the sentence did not have before. */

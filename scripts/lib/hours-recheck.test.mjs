@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import matter from 'gray-matter';
-import { hoursArrived, noteArrived, noteMoved, oldTables, readableWeek, recheckHours, sameHours } from './hours-recheck.mjs';
+import { hoursArrived, hoursMoved, noteArrived, noteMoved, oldTables, readableWeek, recheckHours, sameHours } from './hours-recheck.mjs';
 import { busynessProblems } from '../audit-hours-claims.mjs';
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
@@ -147,4 +147,13 @@ test('a guide that gets its first hours is on the list without a table', () => {
   noteArrived(moved, 'old.md', '2026-12-25');
   assert.equal(hoursArrived(moved['old.md']), false);
   assert.equal(hoursArrived(undefined), false);
+});
+
+test('first hours that move before the text was read against them leave a table behind', () => {
+  const moved = {}, a = week('9:00 AM – 5:00 PM'), b = week('9:00 AM – 6:00 PM');
+  noteArrived(moved, 'x.md', '2026-12-25');
+  noteMoved(moved, 'x.md', a, '2026-12-26');
+  noteMoved(moved, 'x.md', b, '2026-12-27');
+  assert.deepEqual(oldTables(moved['x.md']), [a, b], 'a repair half done may quote either');
+  assert.deepEqual([hoursArrived(moved['x.md']), hoursMoved(moved['x.md'])], [true, false], 'and the text still was written without any');
 });

@@ -27,13 +27,12 @@ import yaml from 'js-yaml';
 import { clampBusynessHours } from '../src/lib/hours.mjs';
 import { requireExamined } from './lib/examined.mjs';
 import { factsChecked, loadFactsChecked } from './lib/facts-checked.mjs';
+import { hoursMoved } from './lib/hours-recheck.mjs';
+import { inMonthRange } from './lib/door-claims.mjs';
 
 const DIR = 'src/content/posts';
 const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 // "from March to September", "March 20 to September 30", "December–February".
-// Two month names joined by a range word — a bare "in March" is not a season.
-const MONTH = String.raw`(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)`;
-const SEASON_RANGE = new RegExp(String.raw`\b${MONTH}\b(?:\s+\d{1,2})?\s*(?:to|through|until|till|–|-)\s*(?:\d{1,2}\s+)?${MONTH}\b`, 'i');
 
 /** "8:00 AM" / "5 PM" / "10:30pm" → minutes since midnight, or null. */
 export const toMin = (h, m, mer) => {
@@ -139,14 +138,7 @@ export function hoursProblems(raw) {
       const sStart = Math.max(prose.lastIndexOf('.', m.index), prose.lastIndexOf('\n', m.index)) + 1;
       const sEndRaw = prose.slice(m.index).search(/[.\n]/);
       const sentence = prose.slice(sStart, sEndRaw < 0 ? prose.length : m.index + sEndRaw);
-      // Only the clause the time sits in: "From March to September, gates open
-      // at 7am; arrive at 6am for photos" pins 7am, not the 6am advice after
-      // the semicolon (Codex review, 10-15).
-      const at = m.index - sStart;
-      const cStart = sentence.lastIndexOf(';', at) + 1;
-      const cEndRaw = sentence.indexOf(';', at);
-      const clause = sentence.slice(cStart, cEndRaw < 0 ? sentence.length : cEndRaw);
-      if (SEASON_RANGE.test(clause)) continue;
+      if (inMonthRange(sentence, m.index - sStart)) continue;
       seen.add(min);
       const ok = open.some((p) => inAnyRange(min, p.ranges));
       if (!ok) found.push(`prose says ${m[0]}, outside every day's hours (${lines[0]} … )`);
@@ -420,7 +412,7 @@ export function hoursFindings(slug, raw, known = null) {
   if (!found.length) return found;
   if (!known) settled ??= { checked: loadFactsChecked(), moved: (existsSync(CURSOR) ? JSON.parse(readFileSync(CURSOR, 'utf8')) : {}).moved ?? {} };
   const { checked, moved } = known ?? settled;
-  return factsChecked(checked, slug) && !moved[`${slug}.md`] ? [] : found;
+  return factsChecked(checked, slug) && !hoursMoved(moved[`${slug}.md`]) ? [] : found;
 }
 
 /**

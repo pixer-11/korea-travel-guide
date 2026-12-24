@@ -10,7 +10,7 @@ import { splitSentences } from './invented-outcomes.mjs';
 import { applySentences, lostFact, placesOf, sentencesOf, sentenceList } from './sentence-swap.mjs';
 import { selfTalkMatch } from './self-talk.mjs';
 import { clockTimes } from './clock-times.mjs';
-import { WEEK, broken, byDay, daysBeside, daysNamed, doorProblem, doorTimes, list, namedDays, ofTheNight } from './door-claims.mjs';
+import { WEEK, broken, byDay, daysBeside, daysNamed, doorProblem, doorTimes, list, namedDays, ofTheNight, seasonal } from './door-claims.mjs';
 import { dayGroupLabel, hourRuns24, quietWindowSummaryWithinHours } from './quiet-window.mjs';
 import { busyDayGroups } from '../../src/lib/busyness.mjs';
 
@@ -29,7 +29,10 @@ export const isHoursSentence = (s) => ANY_HOUR.test(s) || (DAY.test(s) && DOORS.
 
 // "The light show runs every hour until midnight", "the last train leaves at
 // 10pm": a time that is not the doors', though it may be the same minute.
-const OTHER_TIMES = /\b(?:(?:light|laser|sound|water|fountain|fire|night|evening|puppet) (?:and \w+ )?shows?|sparkl\w+|illuminations?|performances?|concerts?|ceremon(?:y|ies)|parades?|screenings?|feedings?|prayers?|mass(?:es)?|trains?|ferr(?:y|ies)|flights?|sunset|sunrise|sun (?:sets|rises|goes down|comes up)|tides?)\b/i;
+const OTHER_TIMES = /\b(?:(?:light|laser|sound|water|fountain|fire|night|evening|puppet) (?:and \w+ )?shows?|sparkl\w+|illuminations?|performances?|concerts?|ceremon(?:y|ies)|parades?|screenings?|feedings?|prayers?|mass(?:es)?|trains?|bus(?:es)?|shuttles?|metro|subway|ferr(?:y|ies)|flights?|sunset|sunrise|sun (?:sets|rises|goes down|comes up)|tides?)\b/i;
+// "Arrive by metro at 5pm" gives the visitor's time; the metro is only the way there.
+const THE_WAY_THERE = /\b(?:by|via)\s+(?:the\s+)?(?:trains?|bus|shuttle|metro|subway|ferry)\b/gi;
+const ofAnother = (c) => OTHER_TIMES.test(c.replace(THE_WAY_THERE, ' '));
 /** The clock times of a sentence that belong to a show, a train or the sun. */
 function othersTimes(sentence) {
   const doors = new Set(doorTimes(sentence).map((t) => t.index));
@@ -37,7 +40,7 @@ function othersTimes(sentence) {
   return clauses(sentence).flatMap((c) => c.split(/\bor\b/)).flatMap((c) => {
     const start = sentence.indexOf(c, at);
     at = start + c.length;
-    return OTHER_TIMES.test(c) ? clockTimes(c).map((t) => ({ ...t, index: start + t.index })).filter((t) => !doors.has(t.index)) : [];
+    return ofAnother(c) ? clockTimes(c).map((t) => ({ ...t, index: start + t.index })).filter((t) => !doors.has(t.index)) : [];
   });
 }
 
@@ -55,14 +58,17 @@ const PART_OF_WEEK = /\b(?:late|later|early|earlier)(?: on)? in the week\b|\bmid
 // time in it. "Hours can change around holidays, so check on the day" is another matter.
 const DIFFER = /\b(?:var(?:y|ies)|chang(?:e|es|ing)|shift(?:s|ing)?|differ(?:s|ent)?|depend(?:s|ing)?|uneven|unusual|irregular|split|not the same)\b|n['’]t the same\b/i;
 const NOT_BY_DAY = /\b(?:season\w*|holidays?|holy|feasts?|festivals?|mass(?:es)?|services?|weather|storms?|wind|winter|summer|spring|autumn|years?|exhibitions?|events?|ramadan|christmas|notice)\b/i;
-const variesByDay = (s) => !NOT_BY_DAY.test(s) && [s, ...clauses(s)].some((c) => DIFFER.test(c) && /\b(?:hours?|opening|closing|closes?|opens?|schedule)\b/i.test(c) && /\b(?:days?|week(?:day|end)?s?|mid-?week)\b/i.test(c) && !doorTimes(c).length);
+const DENIED = /(?:\b(?:no longer|not|never|hardly|rarely)|n['’]t)\b[^.;,]{0,20}$/i;
+/** "The hours no longer vary by day" says the opposite, and the train's timetable is the train's. */
+const differs = (c) => { const m = DIFFER.exec(c); return Boolean(m) && !DENIED.test(c.slice(0, m.index)) && !ofAnother(c); };
+const variesByDay = (s) => !NOT_BY_DAY.test(s) && [s, ...clauses(s)].some((c) => differs(c) && /\b(?:hours?|opening|closing|closes?|opens?|schedule)\b/i.test(c) && /\b(?:days?|week(?:day|end)?s?|mid-?week)\b/i.test(c) && !doorTimes(c).length);
 const isOpen = (table, d) => Boolean(table.get(d)) && !table.get(d).closed;
 /** A day's doors as text: the whole day, or the one end a claim is about. */
 const doorsOn = (table, d, c = { till: true }) => (!isOpen(table, d) ? 'closed' : c.till ? table.get(d).spans.join(';') : [...table.get(d)[c.role]].join());
 
-/** Every open day has the same hours now, and that was not so. */
+/** Every open day has the same hours now, and that was not so: the others moved, or shut for good. */
 function evened(olds, cur) {
-  const open = WEEK.filter((d) => isOpen(cur, d)), kinds = (t) => new Set(open.filter((d) => isOpen(t, d)).map((d) => doorsOn(t, d))).size;
+  const kinds = (t) => new Set(WEEK.filter((d) => isOpen(t, d)).map((d) => doorsOn(t, d))).size;
   return kinds(cur) === 1 && olds.some((t) => kinds(t) > 1);
 }
 
@@ -78,7 +84,7 @@ export function setApart(sentence, { now, old = [] }) {
   const cur = byDay(now), were = old.map(byDay);
   // "Late in the week, the 4pm close leaves little time": days without their names.
   const part = PART_OF_WEEK.exec(sentence);
-  if ((part || DIFFER.test(sentence)) && evened(were, cur)) {
+  if ((part || variesByDay(sentence)) && evened(were, cur)) {
     if (part && doorTimes(sentence).length) return { days: [part[0].toLowerCase()], others: ['the other open days'] };
     if (variesByDay(sentence)) return { days: ['the days'], others: ['all of them'] };
   }
@@ -96,6 +102,12 @@ const theyHave = (days) => `${list(days)} ${days.length > 1 || /days$|^all /.tes
 
 // What makes a sentence pick its days for their hours: how long or how late they
 // are, or a plain choice. "Some Sunday stalls sell live animals" does not.
+// "The walk takes an hour longer on weekends", and the ferry runs later: no hours of the place's.
+const A_WAY = /\b(?:takes?|walk|hike|climb|drive|ride|journey|trip|wait)\b/i;
+const PLACE_HOURS = /\b(?:long\w*|short\w*|late\w*|earl\w*|extended|opening|closing|visiting|week(?:day|end)|same|its|their) hours\b|\b(?:opens?|clos(?:es|ed|ing)|doors?|gates?)\b/i;
+const onTheWay = (s) => ofAnother(s) || (A_WAY.test(s) && !PLACE_HOURS.test(s));
+/** "9am on weekdays and 10am on weekends": every kind of day has its own time there. */
+const eachItsTime = (s) => new Set(clockTimes(s).map((t) => daysBeside(s, t.index, t.index + t.text.length).join()).filter(Boolean)).size > 1;
 const FOR_THE_HOURS = /\b(?:long|short|late|earl|extend|exception|session|differ|split|hours?|(?<!next )doors?|gates?)\w*\b|\b(?:choose|pick|opt|prefer|if you (?:can|have (?:a|the) choice))\b/i;
 
 /**
@@ -108,6 +120,7 @@ const FOR_THE_HOURS = /\b(?:long|short|late|earl|extend|exception|session|differ
 function picked(sentence, old, cur) {
   const days = namedDays(sentence);
   if (!days.length || !cur.size || crowds(sentence) || doorTimes(sentence).length || !days.every((d) => isOpen(old, d))) return null;
+  if (onTheWay(sentence) || eachItsTime(sentence)) return null;
   if (days.join() !== WEEK.filter((d) => doorsOn(old, d) === doorsOn(old, days[0])).join()) return null;
   // "**Monday to Friday:** 9am to 5pm" gives the hours without a word for them.
   const given = clockTimes(sentence).flatMap((t) => t.mins);
@@ -152,13 +165,15 @@ export function staleHints(sentences, was, now) {
 const ENDS_A_RANGE = /(?:\b(?:to|until|till|through|before)|\bbetween\b[^.;]{1,30}\band|[–—-])\s*(?:about |around |roughly )?$/i;
 /**
  * How late a minute is for coming, on one day: 2 when the doors are shut by then,
- * 1 in the hour before they shut, for the night or for lunch, 0 in good time. The
- * end of a stretch of time is no time to come, and may be the closing minute.
+ * 1 in the hour before they shut, for the night or for lunch, 0 in good time, -1
+ * when they are not open yet. The end of a stretch of time is no time to come, and
+ * may be the closing minute. `as`: the day the minute was written for: one in the
+ * morning stays the end of the night at a bar that used to shut at three.
  */
-function lateness(min, day, endsRange = false) {
+function lateness(min, day, endsRange = false, as = day) {
   if (day.allDay || !day.spans.length) return 0;
-  const at = min === 0 && day.end === 1440 ? 1440 : ofTheNight(min, day);
-  if (at < Math.min(...day.opens)) return 0;
+  const at = min === 0 && as.end === 1440 ? 1440 : ofTheNight(min, as);
+  if (at < Math.min(...day.opens)) return -1;
   const inside = day.spans.filter(([from, to]) => at >= from && at <= to);
   if (inside.some(([, to]) => endsRange || at <= to - 60)) return 0;
   return inside.some(([, to]) => at < to) ? 1 : 2;
@@ -179,26 +194,30 @@ function leads(sentences, was, now) {
     // "It closes at 6pm" of a place that opens at 6 by now: the minute is still in the table.
     const left = (d, min, what) => Boolean(old.get(d)?.[what]?.has(min) && !cur.get(d)?.[what]?.has(min));
     for (const t of clockTimes(s)) {
-      if (others.has(t.index)) continue;
+      // "10am to 4pm between October and March" is right whatever this week's table says.
+      if (others.has(t.index) || seasonal(s, t.index)) continue;
       for (const min of t.mins) {
         const moved = days.filter((d) => left(d, min, 'bounds') || left(d, min, doors.get(t.index)));
         if (moved.length) { out.push(`${at} says ${t.text}: ${says(min)} was an opening or closing time of the old table (${list(moved)})${gone ? '' : ' and is not one now'}`); continue; }
         // "Arrive by 4pm and you have two hours" of a place that now shuts at 4.
         const ends = ENDS_A_RANGE.test(s.slice(0, t.index));
-        const late = doors.has(t.index) ? [] : days.filter((d) => isOpen(cur, d) && isOpen(old, d) && lateness(min, cur.get(d), ends) > lateness(min, old.get(d), ends));
-        if (late.length) out.push(`${at} says ${t.text}: the doors now shut ${lateness(min, cur.get(late[0]), ends) > 1 ? 'at or before that' : 'within the hour'} (${list(late)})`);
+        const both = doors.has(t.index) ? [] : days.filter((d) => isOpen(cur, d) && isOpen(old, d)), were = (d) => lateness(min, old.get(d), ends), is = (d) => lateness(min, cur.get(d), ends, old.get(d));
+        const late = both.filter((d) => is(d) > Math.max(0, were(d))), early = both.filter((d) => is(d) < 0 && were(d) >= 0);
+        if (late.length) out.push(`${at} says ${t.text}: the doors now shut ${is(late[0]) > 1 ? 'at or before that' : 'within the hour'} (${list(late)})`);
+        if (early.length) out.push(`${at} says ${t.text}: the doors open later than that now (${list(early)})`);
       }
     }
     const apart = setApart(s, { now, old: [was] }), pick = apart ? null : pickedOne(s, old, cur);
     if (apart) out.push(`${at} tells ${list(apart.days)} from the rest, and ${theyHave(apart.others)} the same hours now`);
     if (pick) out.push(`${at} singles out ${list(pick.days)}, and ${pick.why}`);
     // "9am to 5pm" of a place that now shuts from noon to two: both ends still hold.
-    for (const t of doorTimes(s).filter((x) => x.till)) {
+    const here = doorTimes(s).filter((x) => !seasonal(s, x.index));
+    for (const t of here.filter((x) => x.till)) {
       const split = (t.days.length ? t.days : days).filter((d) => broken(cur.get(d), t) && old.get(d)?.opens.size && !broken(old.get(d), t));
       if (split.length) out.push(`${at} gives ${t.text} and the closing time as one stretch; the doors now shut in between (${list(split)})`);
     }
     // "Last entry 5pm" of a place that shut at 6 and now shuts at 5.
-    for (const t of doorTimes(s).filter((x) => x.role === 'last')) {
+    for (const t of here.filter((x) => x.role === 'last')) {
       const open = days.filter((d) => cur.get(d)?.end && !cur.get(d).allDay);
       const late = open.filter((d) => t.mins.every((m) => { const min = ofTheNight(m, old.get(d)?.end > 1440 ? old.get(d) : cur.get(d)); return min >= cur.get(d).end && min < (old.get(d)?.end ?? 0); }));
       if (late.length) out.push(`${at} gives ${t.text} as the last entry, and the doors now shut at or before that (${list(late)}): say that last entry is before closing, without a time`);
@@ -346,13 +365,56 @@ function strayCrowdTime(text, item, busyness, now) {
 }
 
 // "Arrive by 4pm", and not "don't turn up right at 4pm" or "arrive at 4pm and the
-// stalls are packing up", which know that it is too late.
+// stalls are packing up", which know that it is too late. "If you can, arrive at
+// 5pm" is advice all the same: only the words of its own clause count.
 const ARRIVE = /\b(?:come|go|arrive|visit|aim|get there|turn up|show up|be there|be here|stop by|swing by|plan(?: a visit)?)\b[^,;.]{0,30}$/i;
-const NOT_THEN = /\b(?:not|never|avoid\w*|rather than|instead of|if|when)\b|n['’]t\b/i, TOO_LATE = /^[^.;]*\b(?:clos\w*|shut\w*|lock\w*|pack\w*|fold\w*|gone|empty|late|miss|find|nothing|no time|leaves? you)\b/i;
-const comesAt = (text, t) => {
-  const before = text.slice(0, t.index), verb = ARRIVE.exec(before);
-  return Boolean(verb) && !NOT_THEN.test(before.slice(Math.max(0, verb.index - 30))) && !TOO_LATE.test(text.slice(t.index + t.text.length));
-};
+const NOT_THEN = /\b(?:not|never|avoid\w*|rather than|instead of|if|when|unless)\b|n['’]t\b/i;
+const TOO_LATE = /^[^.;]*\b(?:clos\w*|shut\w*|lock\w*|pack\w*|fold\w*|too late|nothing (?:is|will|left|open)|nobody (?:lets?|is there)|no one (?:lets?|is there)|no time|little (?:time|left)|leaves? you (?:with )?(?:no|little|only|barely|hardly)|miss(?! the (?:[\w-]+ )?(?:crowds?|rush|queues?|lines?|heat)))\b/i;
+// "To find a seat before closing", "and stay until they shut": the doors are named, and nobody is warned.
+const UP_TO_CLOSING = /\b(?:before|until|till|by|ahead of)\s+(?:\w+\s+){0,2}?(?:clos|shut|lock)\w*/gi;
+// "Arrive at 9am on weekends, and at 5pm on weekdays": one verb for both.
+const AND_AT = /^(?:[\s,]|\b(?:on|at|by|around|about|before|or|and|but|the|from|to|week(?:day|end)s?|(?:mon|tues|wednes|thurs|fri|satur|sun)days?)\b)*$/i;
+/** The times a text tells the reader to come at, each with the days it is said for; `named` when it names them. */
+function arrivals(text) {
+  const out = [];
+  let last = null;
+  for (const t of clockTimes(text)) {
+    const before = text.slice(0, t.index), end = t.index + t.text.length, verb = ARRIVE.exec(before);
+    const told = verb ? !NOT_THEN.test(before.slice(Math.max(0, verb.index - 30)).split(/[,;:.]\s/).at(-1)) : last !== null && AND_AT.test(text.slice(last, t.index));
+    const comes = told && !TOO_LATE.test(text.slice(end).replace(UP_TO_CLOSING, ' '));
+    last = comes ? end : null;
+    const own = daysBeside(text, t.index, end), days = own.length ? own : daysNamed(text);
+    if (comes) out.push({ ...t, days, named: own.length > 0 || days.length < 7 });
+  }
+  return out;
+}
+// "Be there at 8:45am, before the doors open": early on purpose. "To avoid a long wait" is not.
+const ON_PURPOSE = /\b(?:before|ahead of|until|till)\b[^.;,]{0,25}\b(?:open\w*|doors?|gates?)\b|\b(?:in|join|form|start|front of) (?:the |a )?(?:queue|line)\b|\bqueue (?:up|from|at|by|for|outside)\b|\bline up\b|\bfirst (?:in|through)\b|\bwait (?:for|at|outside|until|by)\b/i;
+
+/**
+ * "Arrive by 5pm" must not become "arrive by 4pm" where the doors shut at 4, nor
+ * "on weekdays, arrive at 9am" where they open at 10 on those days. Each time is
+ * held against its own days: against every one of them when it names them, or says
+ * "every day". What the old sentence advised for the same days, at a minute that was
+ * no better by the old table, is about something else.
+ */
+function comesInVain(text, said, cur, olds) {
+  const doors = new Set(doorTimes(text).map((t) => t.index)), before = arrivals(said);
+  for (const t of arrivals(text)) {
+    if (doors.has(t.index)) continue;
+    const on = t.days.filter((d) => isOpen(cur, d)), ends = ENDS_A_RANGE.test(text.slice(0, t.index));
+    const vain = (is) => {
+      const wrong = (table, d) => t.mins.every((m) => is(lateness(m, table.get(d), ends)));
+      const bad = on.filter((d) => wrong(cur, d));
+      const news = bad.filter((d) => !(before.some((b) => b.days.includes(d) && b.mins.some((m) => t.mins.includes(m))) && olds.some((o) => !isOpen(o, d) || wrong(o, d))));
+      return news.length && (t.named || bad.length === on.length) ? `${t.text}${bad.length < on.length ? ` on ${list(bad)}` : ''}` : null;
+    };
+    const shut = vain((x) => x > 1), early = ON_PURPOSE.test(text) ? null : vain((x) => x < 0);
+    if (shut) return `the doors are shut at ${shut}`;
+    if (early) return `the doors are not open yet at ${early}`;
+  }
+  return null;
+}
 
 // ── what a replacement may not say ───────────────────────────
 /** The days a text calls open round the clock, one list per time it says so. */
@@ -404,11 +466,8 @@ export function refuseHoursText(text, item, { busyness, now, was = [], office = 
     if (clumsy) return `nobody says "${clumsy[0]}"`;
     const had = new Set(clockTimes(said).flatMap((t) => t.mins)), other = othersTimes(text).find((t) => !t.mins.some((m) => had.has(m)));
     if (other) return `it gives ${other.text} as the time of a show, a train or the sun, and nobody said so: leave that time as it was, or out`;
-    // "Arrive by 5pm" must not become "arrive by 4pm" where the doors shut at 4.
-    const doors = new Set(doorTimes(text).map((t) => t.index)), on = daysNamed(text).filter((d) => isOpen(cur, d));
-    const shut = clockTimes(text).find((t) => on.length && !doors.has(t.index) && !t.mins.some((m) => had.has(m)) && comesAt(text, t)
-      && on.every((d) => t.mins.every((m) => lateness(m, cur.get(d), ENDS_A_RANGE.test(text.slice(0, t.index))) > 1)));
-    if (shut) return `the doors are shut at ${shut.text}`;
+    const vain = comesInVain(text, said, cur, old.map(byDay));
+    if (vain) return vain;
   }
   if (item && crowds(text)) {
     const known = item.paragraph.toLowerCase();
@@ -545,6 +604,9 @@ export async function repairHoursText(guide, { problems, hints = [], now, was = 
     const some = items.filter((x) => pending.has(key(x)) || alone(x.sentence).length || staleHints([x.sentence], old, now ?? []).length);
     return new Set((some.length ? some : items.filter((x) => left.some((p) => sharesIt(x.sentence, p)))).map(key));
   };
+  // "It closes at 5pm" of a place that shut at 5 and shuts at 8 now: no matter of
+  // taste, so silence does not settle it. The café next door gets the same question.
+  const obsolete = (s) => (office || !now ? null : doorProblem(s, { now, said: s, old }));
   const contrasts = (g) => (office || !now ? [] : itemsOf(g).filter((x) => setApart(x.sentence, { now, old }) ?? pickedIn(x.sentence, old.map(byDay), byDay(now))).map((x) => x.sentence));
   const refuseIn = (base) => (text, item) => {
     const own = refuseHoursText(text, item, { busyness, now, was, office });
@@ -565,22 +627,26 @@ export async function repairHoursText(guide, { problems, hints = [], now, was = 
       if (!why) pending.delete(k); // changed, cut, or given back as it was: right after all
       // No answer means the model finds the sentence right, unless it wanted it changed before.
       else if (why !== 'no replacement came back') pending.set(k, { sentence: item.sentence, why });
+      else if (open.has(k) && !pending.has(k) && obsolete(item.sentence)) pending.set(k, { sentence: item.sentence, why: obsolete(item.sentence), silent: true });
     }
     clash = added(r.out); // two good answers can still clash
     if (clash) break;
     cur = r.out; left = problemsOf(cur); rewrote += r.rewrote; cut += r.cut;
     const same = contrasts(cur);
     if (!pending.size && !same.length && (!left.length || (!r.rewrote && !r.cut))) break;
-    findings = [...left, ...same.map((x) => `"${x}" still tells days apart that have the same hours now: say it once for all of them, or cut it`), ...[...pending.values()].map((x) => `your answer for "${x.sentence}" could not be used: ${x.why}. Give another, an empty string to cut it, or the same sentence again if it was right after all`)];
+    findings = [...left, ...same.map((x) => `"${x}" still tells days apart that have the same hours now: say it once for all of them, or cut it`), ...[...pending.values()].map((x) => (x.silent ? `you left out "${x.sentence}": ${x.why}. Correct it, or give the same sentence again if it speaks of something else`
+      : `your answer for "${x.sentence}" could not be used: ${x.why}. Give another, an empty string to cut it, or the same sentence again if it was right after all`))];
     leadsNow = [];
   }
-  if (pending.size) {
+  // One it said nothing about twice stays, and keeps the guide on the list.
+  const wished = new Set([...pending.keys()].filter((k) => !pending.get(k).silent));
+  if (wished.size) {
     const items = itemsOf(cur), key = keyIn(cur);
-    const r = applySentences(cur, items, items.map((x, i) => ({ n: i + 1, text: pending.has(key(x)) ? '' : x.sentence })), opts);
+    const r = applySentences(cur, items, items.map((x, i) => ({ n: i + 1, text: wished.has(key(x)) ? '' : x.sentence })), opts);
     if (r.cut && !added(r.out)) {
       const still = new Set(r.kept.map(key));
       cur = r.out; left = problemsOf(cur); cut += r.cut;
-      for (const k of [...pending.keys()]) if (!still.has(k)) pending.delete(k);
+      for (const k of wished) if (!still.has(k)) pending.delete(k);
     }
   }
   if (read && (rewrote || cut)) {

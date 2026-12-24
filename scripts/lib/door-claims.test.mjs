@@ -191,3 +191,13 @@ test('a noun takes the day beside it, and a long list costs no time', () => {
   doorTimes(`It opens ${'early '.repeat(60)}bad 4pm.`);
   assert.ok(performance.now() - from < 200);
 });
+
+test('a list of broken times is read in one go', () => {
+  for (const s of [`It opens ${'1:99 '.repeat(2000)}bad 4pm.`, `It opens ${'12 '.repeat(2000)}bad 4pm.`, `It opens ${'1234 '.repeat(2000)}bad 4pm.`]) {
+    const from = performance.now();
+    doorTimes(s);
+    assert.ok(performance.now() - from < 500, `${s.slice(0, 24)}… ${performance.now() - from} ms`);
+  }
+  assert.equal(read('It opens daily, all 7 days, at 9:30am.'), 'opens 9:30am');
+  assert.equal(read('It opens at 9 am on 5 days.'), 'opens 9 am');
+});

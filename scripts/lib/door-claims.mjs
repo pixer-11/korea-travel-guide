@@ -71,9 +71,10 @@ export function daysNamed(sentence) {
 // Words that may stand between a door word and its time without making it the
 // time of something else: "open daily from around 9am", "closes on Fridays at 8pm".
 const MONTH = '(?:jan(?:uary)?|feb(?:ruary)?|march|april|may|june|july|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)';
-// One separator at a time, and no word that is also a word in -ly ("early"):
-// two ways to read a link double the work with every link of a long list.
-const LINK = new RegExp(String.raw`^(?:[\s,(:/&*_–—-]|\b(?:at|by|from|between|about|around|sharp|[a-z]{3,}ly|usual|same|simple|regular|every|each|both|all|day|days|week|year(?:-round)?|night|morning|mornings|evening|evenings|on|in|the|a|of|and|or|to|through|until|till|is|are|run|runs|keeps?|going|start|starts|begin|begins|end|ends|finish|finishes|as|late|later|earlier|only|just|again|for|lunch|dinner|breakfast|time|times|hours?|doors?|gates?|set|listed|posted|seven|except|apart from|weekdays?|weekends?|summer|winter|spring|autumn|fall|season|months?|noon|midnight|midday|${SHORT}|am|pm|[ap]\.m\.|\d{1,2}(?::\d{2})?(?:am|pm)?)(?![a-z])|${NAME}|\b${MONTH}\b)*$`, 'i');
+// One separator at a time, a number only as a whole ("1:99" is one, never "1" and
+// "99"), and no word that is also a word in -ly ("early"): two ways to read a link
+// double the work with every link of a long list.
+const LINK = new RegExp(String.raw`^(?:[\s,(:/&*_–—-]|\b(?:at|by|from|between|about|around|sharp|[a-z]{3,}ly|usual|same|simple|regular|every|each|both|all|day|days|week|year(?:-round)?|night|morning|mornings|evening|evenings|on|in|the|a|of|and|or|to|through|until|till|is|are|run|runs|keeps?|going|start|starts|begin|begins|end|ends|finish|finishes|as|late|later|earlier|only|just|again|for|lunch|dinner|breakfast|time|times|hours?|doors?|gates?|set|listed|posted|seven|except|apart from|weekdays?|weekends?|summer|winter|spring|autumn|fall|season|months?|noon|midnight|midday|${SHORT}|am|pm|[ap]\.m\.|(?<!\d)\d{1,2}(?::\d{2}(?!\d)|(?!:?\d))(?:am|pm)?)(?![a-z])|${NAME}|\b${MONTH}\b)*$`, 'i');
 const DOOR_WORD = /\blast (?:entry|entries|admissions?)\b|\b(?:re-?)?open(?:s|ed|ing)?\b|\bclos(?:es|ed|ing|ure)\b|\bclose\b(?!\s+(?:to|by|at hand)\b)|\bshut(?:s|ting)?\b|\bhours\b/gi;
 // "The busiest weekend hours run from 9am to 3pm" are not the doors'.
 const OTHER_HOURS = /\b(?:bus(?:y|ier|iest)|calm(?:er|est)?|quiet(?:er|est)?|peak|off-peak|rush|hot(?:ter|test)?|warm(?:er|est)?|cool(?:er|est)?|best|good|golden|evening|morning|afternoon|midday|lunch|dinner|brunch|daylight|daytime|night|early|late|later|last|first|final|few|two|three|four|several|crowd(?:ed|s)?|prime|popular|comfortable|heaviest|after-work|avoid|\d+)(?:\s+[\w-]+){0,2}\s*$/i;
@@ -231,10 +232,25 @@ const VARIES = /\b(?:late|later|earlier|longer|shorter|extended|depending|var(?:
 // season than the table's, when its own part of the sentence says so, or the
 // sentence begins with it. "Hours change with the season" says nothing of the kind.
 const SEASON = new RegExp(String.raw`\b${MONTH}\b|\b(?:summer|winter|(?<!hot )spring(?!-)|autumn|ramadan|christmas|new year)\b`, 'i');
-const seasonal = (s, at) => {
+// Two month names joined by a range word: a bare "in March" is not a season.
+const A_MONTH = '(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)';
+const PART_OF_MONTH = String.raw`(?:(?:the\s+)?(?:end|start|beginning|middle)\s+of\s+|(?:mid|early|late)[\s-]+|\d{1,2}(?:st|nd|rd|th)?\s+(?:of\s+)?)?`;
+const MONTH_RANGE = new RegExp(String.raw`\b${A_MONTH}\b(?:\s+\d{1,2}(?:st|nd|rd|th)?)?\s*(?:to|through|until|till|–|-)\s*${PART_OF_MONTH}${A_MONTH}\b|\bbetween\s+${PART_OF_MONTH}${A_MONTH}\b(?:\s+\d{1,2}(?:st|nd|rd|th)?)?\s+and\s+${PART_OF_MONTH}${A_MONTH}\b`, 'i');
+/**
+ * Is the time at `at` pinned to a range of months? Only the clause it sits in
+ * counts: "From March to September, gates open at 7am; arrive at 6am for photos"
+ * pins 7am, not the 6am advice after the semicolon (Codex review, 10-15).
+ */
+export function inMonthRange(s, at) {
+  const end = s.indexOf(';', at);
+  return MONTH_RANGE.test(s.slice(s.lastIndexOf(';', at) + 1, end < 0 ? s.length : end));
+}
+// "Doors may close early" is no month.
+const inSeason = (s) => SEASON.test(s.replace(/\b(?:may|march)\b/g, ' '));
+export const seasonal = (s, at) => {
   const from = [...s.slice(0, at).matchAll(/[,;.()]\s|\band\b|\bbut\b/gi)].at(-1)?.index ?? 0;
   const next = /[,;.()]\s|\band\b|\bbut\b/i.exec(s.slice(at));
-  return SEASON.test(s.slice(0, 30)) || SEASON.test(s.slice(from, next ? at + next.index : undefined));
+  return inSeason(s.slice(0, Math.min(30, at))) || inSeason(s.slice(from, next ? at + next.index : undefined)) || inMonthRange(s, at);
 };
 
 /**
