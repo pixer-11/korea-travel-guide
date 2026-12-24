@@ -40,11 +40,19 @@ const LIST = process.argv.includes('--list');
 // the one the tests and the weekly audit know by name.
 export { TELLS, countTells } from './lib/ai-tells.mjs';
 import { TELLS, countTells } from './lib/ai-tells.mjs';
+import { selfTalkItems } from './lib/self-talk.mjs';
+import { readFrontmatter } from './lib/frontmatter-edit.mjs';
 
 const totals = {};
 const perPost = [];
 let posts = 0;
 let words = 0;
+// Sentences where a guide talks about itself or about where a fact was read
+// ("Google currently lists it as …"). Counted apart and never queued: a phrase
+// in TELLS goes to the paid weekly rewrite, this one is stopped at birth
+// (lib/self-talk.mjs, 2026-12-24).
+let selfTalk = 0;
+let selfTalkPosts = 0;
 
 for (const f of readdirSync(DIR).filter((f) => f.endsWith('.md'))) {
   const raw = readFileSync(join(DIR, f), 'utf8');
@@ -54,6 +62,10 @@ for (const f of readdirSync(DIR).filter((f) => f.endsWith('.md'))) {
   const body = raw.slice(i + 4);
   posts++;
   words += body.split(/\s+/).filter(Boolean).length;
+  const fm = readFrontmatter(raw) ?? {};
+  const talk = selfTalkItems({ quickAnswer: fm.quickAnswer, body, faq: fm.faq }).length;
+  selfTalk += talk;
+  if (talk) selfTalkPosts++;
   const found = countTells(body);
   const hits = Object.values(found).reduce((a, b) => a + b, 0);
   if (hits) {
@@ -86,4 +98,4 @@ if (!LIST && perPost.length > 10) console.log(`… and ${perPost.length - 10} mo
 // Always exits 0. This is a measurement, not a gate: the generator prompt is
 // where the phrases are prevented, and holding a live guide over one adjective
 // would cost more than the adjective.
-console.log(`\nAI_TELLS total=${total} per1k=${per1k} posts=${perPost.length}/${posts}`);
+console.log(`\nAI_TELLS total=${total} per1k=${per1k} posts=${perPost.length}/${posts} self_talk=${selfTalk} in ${selfTalkPosts}`);

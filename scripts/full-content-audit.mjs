@@ -16,6 +16,7 @@ import regionCovers from '../data/region-covers.json' with { type: 'json' };
 import { crowdClaimSupported } from './lib/crowd-claim.mjs';
 import { recordBacksQuote, recordFactLines } from './lib/record-claim.mjs';
 import { isStableBackground } from './lib/stable-background.mjs';
+import { loadFactsChecked, withoutCheckedFacts } from './lib/facts-checked.mjs';
 
 /** An "invented" finding that only repeats the post's own address or event days, or is an event/attraction page's stable background (lib/stable-background, 11-02). */
 const backedByRecord = (issue, data) => issue?.type === 'invented-specifics' && (recordBacksQuote(issue.quote, data) || isStableBackground(issue.quote, data.category));
@@ -154,6 +155,9 @@ async function main() {
   const AUDIT_ALL = process.env.AUDIT_ALL === '1';
   const seen = existsSync(SEEN) ? JSON.parse(await readFile(SEEN, 'utf8')) : {};
   const vision = existsSync(VISION_STORE) ? JSON.parse(await readFile(VISION_STORE, 'utf8')) : {};
+  // Guides read against official pages by hand (lib/facts-checked). Loaded first:
+  // a list that cannot be read must stop the run before it has cost anything.
+  const CHECKED = loadFactsChecked();
   const hashOf = (s) => createHash('sha1').update(s).digest('hex').slice(0, 12);
 
   const carried = [];
@@ -256,7 +260,7 @@ async function main() {
         // wrong claim ("quietest" at a measured-busy hour) still stands.
         const kept = issues.filter((i) => !crowdClaimSupported(i.quote, p.data.place?.busyness) && !backedByRecord(i, p.data));
         const vetoed = issues.length - kept.length;
-        if (vetoed) console.log(`    · ${p.slug}: ${vetoed} crowd claim(s) match the measured hours — not a finding`);
+        if (vetoed) console.log(`    · ${p.slug}: ${vetoed} claim(s) match the post's own record, the measured hours or a page we checked — not a finding`);
         if (kept.length) { r.prose = kept; proseBad++; }
       } catch (e) { r.proseError = e.message.slice(0, 60); }
       const bad = r.image || r.prose || r.imageError || r.proseError;
@@ -344,12 +348,25 @@ async function main() {
   }
   if (keptRows) console.log(`   ↩ 이번 실행이 보지 않은 ${keptRows}편의 지적을 그대로 유지`);
 
+  // ── what somebody read on an official page is not invented ────
+  // Left out here, of the finished list and nowhere earlier: a carried row or a
+  // kept one would bring the finding back, and full-audit-seen.json has to
+  // remember what the model said, or an unchanged guide would be excused for
+  // good after its mark ran out (Codex, 2026-12-24).
+  const report = results.flatMap((row) => {
+    const { prose, ...rest } = row;
+    const stands = withoutCheckedFacts(prose, CHECKED, row.slug);
+    if (stands.length) return [{ ...rest, prose: stands }];
+    return rest.image || rest.imageError || rest.proseError ? [rest] : [];
+  });
+  proseBad = report.filter((r) => r.prose).length;
+
   const covered = todo.length + skipped;
-  await writeFile(OUT, JSON.stringify({ audited: covered, checkedNow: todo.length, skipped, at: new Date().toISOString(), imgBad, proseBad, results }, null, 2) + '\n', 'utf8');
+  await writeFile(OUT, JSON.stringify({ audited: covered, checkedNow: todo.length, skipped, at: new Date().toISOString(), imgBad, proseBad, results: report }, null, 2) + '\n', 'utf8');
   console.log(`\n📦 AUDIT DONE — ${covered} posts | image FAIL ${imgBad} | prose issues ${proseBad} → ${OUT}`);
   console.log(`   (이번 실행에서 모델 호출: ${todo.length}편 · 지난 판정 재사용: ${skipped}편)`);
   const types = {};
-  for (const r of results) for (const i of r.prose || []) types[i.type] = (types[i.type] || 0) + 1;
+  for (const r of report) for (const i of r.prose || []) types[i.type] = (types[i.type] || 0) + 1;
   console.log('prose issue types:', JSON.stringify(types));
 }
 

@@ -59,6 +59,53 @@ export function rotationDays(venuePosts, perDay) {
   return perDay > 0 ? Math.ceil(venuePosts / perDay) : Infinity;
 }
 
+// ── THE HOURS LANE (2026-12-24) ──────────────────────────────
+// A sight closes with the daylight, and Google's weekly table moves with it. The
+// rotation alone meets a post every 75 to 100 days, so a palace read in October
+// would print its summer closing time until February. After each turn of the
+// season, part of every run goes to the sights whose hours were last read before
+// it, the most visited first. Two turns serve both hemispheres: by 1 November and
+// by 5 April the clocks and the timetables have changed on either side.
+//
+// The size is what the 120-day alarm leaves room for: simulated on the real
+// 2,820 venue posts at 35 a day, 15 in the lane keep the longest wait at 97 days
+// and empty it (1,369 sights) by the end of February; 25 would push it to 114.
+export const SEASON_TURNS = ['04-05', '11-01'];
+export const HOURS_LANE_SHARE = 15 / 35;
+const LANE = new Set(['attraction', 'hidden-gem']);
+// Asked, and no whole week came back: not again for three weeks, or a handful of
+// such sights would hold the lane every night.
+export const HOURS_RETRY_DAYS = 21;
+
+/** The latest turn of the season that is not after `today` (YYYY-MM-DD). */
+export function lastSeasonTurn(today) {
+  const y = Number(String(today).slice(0, 4));
+  return [y, y - 1].flatMap((n) => SEASON_TURNS.map((d) => `${n}-${d}`)).sort().filter((d) => d <= today).at(-1);
+}
+
+/** A sight with doors of its own: hours that are not "always open" and not ours. */
+const hasDoors = (c) => LANE.has(c.category) && !c.draft && !c.hoursOurs
+  && Array.isArray(c.hours) && c.hours.length > 0 && !c.hours.every((l) => /open 24 hours/i.test(String(l)));
+
+/**
+ * Who gets today's calls, in order. The first `limit` are the run.
+ * @param {{file: string, pubDate?: string|Date, category?: string, draft?: boolean, hours?: string[], hoursOurs?: boolean, reviews?: number}[]} candidates
+ * @param {{checked: Record<string, string>, hours?: Record<string, string>, hoursTried?: Record<string, string>}} cursor
+ *   `hours`: filename → the day its opening hours were last read; `hoursTried`: the day they were asked for in vain
+ * @param {number} limit
+ * @param {string} today  YYYY-MM-DD
+ */
+export function refreshQueue(candidates, cursor, limit, today) {
+  const turn = lastSeasonTurn(today);
+  const again = new Date(Date.parse(today) - HOURS_RETRY_DAYS * 864e5).toISOString().slice(0, 10);
+  const lane = candidates
+    .filter((c) => hasDoors(c) && (day(cursor.hours?.[c.file]) || day(c.pubDate)) < turn && !(day(cursor.hoursTried?.[c.file]) > again))
+    .sort((a, b) => (b.reviews ?? 0) - (a.reviews ?? 0) || a.file.localeCompare(b.file))
+    .slice(0, Math.max(0, Math.floor(limit * HOURS_LANE_SHARE)));
+  const first = new Set(lane);
+  return [...lane, ...sortRefreshCandidates(candidates.filter((c) => !first.has(c)), cursor.checked)];
+}
+
 /**
  * @param {{file: string, pubDate?: string|Date}[]} candidates
  * @param {Record<string, string>} checked  filename → YYYY-MM-DD last checked

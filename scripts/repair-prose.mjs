@@ -31,6 +31,7 @@ import { srcHashOfPostFile } from './lib/src-hash.mjs';
 import { paragraphDiff, recordRepair, pruneRecords, loadRecords, saveRecords, cleanRepairOutput } from './lib/prose-patch.mjs';
 import { recordBacksQuote } from './lib/record-claim.mjs';
 import { isStableBackground } from './lib/stable-background.mjs';
+import { loadFactsChecked, withoutCheckedFacts } from './lib/facts-checked.mjs';
 import { runBatch, batchWaitMin } from './lib/claude-batch.mjs';
 
 const POSTS = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
@@ -77,6 +78,7 @@ Repair ONLY those spans. Rules:
 - Change nothing else. Every other sentence must come back byte-identical.
 - Never invent a replacement fact. If a detail cannot be verified, remove it or generalise it honestly.
 - Do not add hedging boilerplate ("it is said that", "reportedly") — just don't make the claim.
+- Write about the place only: never mention a listing, Google, data, an update or the guide itself.
 - Keep the voice and length; do not summarise the article.
 - Keep all markdown structure (headings, lists, links) intact.
 
@@ -97,6 +99,7 @@ async function repair(body, findings, title, reply = null) {
   return (msg.content.find((c) => c.type === 'text')?.text || '').trim();
 }
 
+const CHECKED = loadFactsChecked();
 const audit = JSON.parse(await readFile(AUDIT, 'utf8'));
 const rows = (Array.isArray(audit) ? audit : audit.results || Object.values(audit))
   .filter((r) => Array.isArray(r.prose) && r.prose.length && r.slug);
@@ -167,6 +170,10 @@ async function readCandidate(row) {
       return !verified;
     });
   }
+  // Facts read against official pages by hand: the auditor saw only our record.
+  const found = live.length;
+  live = withoutCheckedFacts(live, CHECKED, row.slug);
+  if (live.length < found) console.log(`   ✓ facts checked by hand, ${found - live.length} finding(s) not repaired: ${row.slug}`);
   return live.length ? { path, raw, cut, fm, body, live } : null;
 }
 

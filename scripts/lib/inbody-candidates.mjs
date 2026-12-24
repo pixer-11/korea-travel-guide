@@ -153,11 +153,16 @@ export async function* eventInBodyCandidates({ name, region, performer = '', her
  * caller so the bar cannot drift: not used on another post, vision says yes
  * without hedging, guardrails allow the licence. `verify(c)` is the caller's
  * verifyGalleryImage call (passed in so this file never imports the API client).
+ * `rejected(url)`: a photo already judged to show another place for this post
+ * (lib/photo-verdict identityRejection). Matsuyama General Park got a pool in
+ * another park back as its second photo after a person had refused the same file
+ * as its hero (2026-12-24); the hero patrol asks, this loop did not.
  */
-export async function pickFirstPassing(candidates, { used, verify, allowed, why = [] }) {
+export async function pickFirstPassing(candidates, { used, verify, allowed, rejected = () => false, why = [] }) {
   for await (const c of candidates) {
     const tag = c.license || 'cand';
     if (isUsedImage(used, c.url)) { why.push(`${tag}: already used on another post`); continue; }
+    if (rejected(c.url)) { why.push(`${tag}: already refused for this post`); continue; }
     let v;
     try { v = await verify(c); } catch (e) { why.push(`${tag}: verify threw ${String(e.message).slice(0, 30)}`); continue; }
     const hedged = HEDGED.test(v?.reason || '');

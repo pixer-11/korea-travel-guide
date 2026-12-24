@@ -71,6 +71,11 @@ export const CODED_AMOUNT_PATTERN = [
 ].join('|');
 const CODED_AMOUNT = new RegExp(CODED_AMOUNT_PATTERN, 'g');
 
+// "entry at ten pounds": 낱말로 적은 금액(코덱스, 12-24). `all` 에서만 본다. 무게("a pound
+// of mangoes")와 동사 won 은 뺀다.
+const NUMBER_WORD = '(?:an?|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|(?:thir|four|fif|six|seven|eigh|nine)teen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|million|dozen|few|several)';
+const WORDED_AMOUNT = new RegExp(String.raw`\b${NUMBER_WORD}(?:[\s-]+(?:and\s+)?${NUMBER_WORD})*\s+(?:(?:${CURRENCY_ADJECTIVES.join('|')})\s+)?(?:yen|(?<=Korean\s)won|baht|yuan|ringgit|rupiah|euros?|dollars?|pesos?|rupees?|dirhams?|riyals?|liras?|lari|tenges?|bucks|quid|cents|pence|pounds?(?!\s+(?:of|cake)\b))\b`, 'gi');
+
 // 액수가 "오늘 낼 돈"이 아닌 경우: 지폐·동전·수집품·역사적 금액.
 const NOT_A_PRICE = [
   // "bill" only as a banknote right after the amount ("a $5 bill"): a bare
@@ -89,13 +94,15 @@ const PINYIN_STREET = /\d[\d,.]*\s?(?:Dong|Nan|Xi|Bei|Yuan)\s+[A-Z]/;
 
 /**
  * 한 덩어리의 글에서 가격 주장으로 보이는 금액을 뽑는다.
+ * `all`: 지폐·건설비 예외 없이, 낱말로 적은 것까지 전부. 고쳐 쓴 문장에 없던 금액이 생겼는지
+ * 볼 때 쓴다 — "Note that entry costs $5" 의 Note 가 지폐로 읽혀 통과했다(코덱스, 12-24).
  * @returns {{amount: string, context: string}[]}
  */
-export function moneyClaims(text) {
+export function moneyClaims(text, { all = false } = {}) {
   const src = String(text || '');
   const out = [];
   // 두 정규식이 같은 금액을 볼 수 있다("300 THB"): 앞 건 안에서 시작하면 건너뛴다.
-  const found = [...src.matchAll(AMOUNT), ...src.matchAll(CODED_AMOUNT)].sort((a, b) => a.index - b.index);
+  const found = [...src.matchAll(AMOUNT), ...src.matchAll(CODED_AMOUNT), ...(all ? src.matchAll(WORDED_AMOUNT) : [])].sort((a, b) => a.index - b.index);
   let end = 0;
   for (const m of found) {
     const i = m.index;
@@ -108,7 +115,7 @@ export function moneyClaims(text) {
     if (/^rp/i.test(m[0]) && !m[0].startsWith('Rp')) continue;
     const window = src.slice(Math.max(0, i - 70), i + m[0].length + 40);
     if (PINYIN_STREET.test(src.slice(Math.max(0, i - 4), i + m[0].length + 12))) continue;
-    if (NOT_A_PRICE.some((re) => re.test(window))) continue;
+    if (!all && NOT_A_PRICE.some((re) => re.test(window))) continue;
     out.push({ amount: m[0], context: window.replace(/\s+/g, ' ').trim() });
   }
   return out;

@@ -28,6 +28,7 @@ import yaml from 'js-yaml';
 import { existsSync, readFileSync } from 'node:fs';
 import { fetchPlaceReviewSignals } from './lib/places.mjs';
 import { clampBusynessInRaw } from './lib/busyness-clamp.mjs';
+import { officeHoursReason } from './lib/public-place-hours.mjs';
 
 const DIR = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const ITINERARIES_DIR = fileURLToPath(new URL('../src/content/itineraries/', import.meta.url));
@@ -260,7 +261,11 @@ async function main() {
     let inject = '';
     if (phone && !hasPhone) inject += `  phone: ${yq(phone)}\n`;
     if (hours?.length && !hasHours) {
-      inject += `  openingHours:\n` + hours.map((h) => `    - ${yq(h)}`).join('\n') + '\n';
+      // An office's desk hours under a park or a street: say why there are none
+      // instead, and the post counts as done (lib/public-place-hours).
+      const office = officeHoursReason(raw, hours);
+      inject += office ? `  hoursOmitted: ${yq(office)}\n`
+        : `  openingHours:\n` + hours.map((h) => `    - ${yq(h)}`).join('\n') + '\n';
     }
     if (!inject) { noData++; noDataLog[id] = { at: new Date().toISOString(), f }; continue; }
 

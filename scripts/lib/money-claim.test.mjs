@@ -222,3 +222,12 @@ test('뒤에 붙는 통화 기호도 금액이고, 한국이 아닌 형용사 �
   }
   assert.deepEqual(moneyClaims('In 2019 $5 bought lunch.').map((m) => m.amount), ['$5']);
 });
+
+test('낱말로 적은 금액은 `all` 에서만, 무게와 동사 won 은 빼고 (12-24)', () => {
+  const all = (s) => moneyClaims(s, { all: true }).map((m) => m.amount);
+  for (const s of ['Entry at ten pounds.', 'It costs twenty-five dollars.', 'Bring a few euros.', 'About two hundred Thai baht.', 'A hundred Korean won.']) {
+    assert.equal(all(s).length, 1, s);
+    assert.equal(moneyClaims(s).length, 0, s);
+  }
+  for (const s of ['Buy a pound of mangoes.', 'A slice of pound cake.', 'The two won gold.', 'One dong in the bell tower.', 'A few people.']) assert.equal(all(s).length, 0, s);
+});

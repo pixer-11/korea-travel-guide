@@ -20,6 +20,7 @@
 // ─────────────────────────────────────────────────────────────
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import yaml from 'js-yaml';
 import { requireExamined } from './lib/examined.mjs';
 import { splitFrontmatter } from './lib/frontmatter-edit.mjs';
 
@@ -138,11 +139,14 @@ for (const f of readdirSync(DIR)) {
   // 오탐했고 가나자와성이 억울하게 격리됐다. 블록 존재만으로도 부족하다 —
   // 시간값이 하나라도 있어야 시계창 주장 자격이 된다(방콕 왕궁처럼 측정은
   // 했으나 창이 빈 글이 시계창을 말하면 그것도 지어낸 것이다).
-  const hasBusynessBlock = /^\s*busyness:/m.test(fm);
-  const hasHourValues =
-    /(?:weekday|weekend)(?:Quiet|Busy):\s*\[\s*\d/.test(fm) ||
-    /(?:weekday|weekend)(?:Quiet|Busy):\s*\r?\n\s+-\s*\d/.test(fm);
-  if (hasBusynessBlock && hasHourValues) continue;
+  // 2026-12-24: read from the parsed block, not from the text around it. The daily
+  // re-check keeps the full lists beside the ones cut to the winter hours
+  // (place.busynessAll, lib/hours-recheck.mjs), and a search of the raw text took
+  // the spare for the measurement the page shows.
+  let data = null;
+  try { data = yaml.load(fm); } catch { /* audit-frontmatter-parse says it */ }
+  const measured = data?.place?.busyness ?? data?.busyness;
+  if (['weekdayQuiet', 'weekdayBusy', 'weekendQuiet', 'weekendBusy'].some((k) => measured?.[k]?.length)) continue;
 
   // Body AND the frontmatter prose: 9 of the 12 invented windows found on
   // 2026-09-02 sat in quickAnswer or an FAQ answer, which render on the page

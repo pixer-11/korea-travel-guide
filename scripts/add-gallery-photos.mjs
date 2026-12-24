@@ -27,6 +27,7 @@ import { commonsBest, tokens } from './lib/commons.mjs';
 import { venuePhotoCandidates } from './lib/photo-sources.mjs';
 import { verifyGalleryImage } from './lib/vision-check.mjs';
 import { isUsedImage, markUsedImage } from './lib/hero-url.mjs';
+import { identityRejection } from './lib/photo-verdict.mjs';
 
 const POSTS_DIR = 'src/content/posts';
 const LIMIT = Number(process.env.LIMIT || 20);
@@ -54,6 +55,11 @@ function withGallery(raw, gallery) {
 }
 
 const files = readdirSync(POSTS_DIR).filter((f) => f.endsWith('.md'));
+
+// Photos already judged to show another place, per post.
+const verdicts = (() => {
+  try { return JSON.parse(readFileSync('data/visual-audit.json', 'utf8')); } catch { return {}; }
+})();
 
 // Every image URL already in use ANYWHERE — heroes and existing gallery entries
 // alike. loadUsedImageUrls() only matches the hero's 2-space `url:` line, so
@@ -140,6 +146,7 @@ for (const file of files) {
   let cand = null, lastReason = '', okReason = '';
   for (const c of candidates) {
     if (isUsedImage(usedUrls, c.url)) continue;   // already the hero or gallery of another post
+    if (identityRejection(verdicts, file.replace(/\.md$/, ''), c.url, d.category)) continue; // judged another place for this very post
     const check = await verifyGalleryImage({
       url: c.url,
       heroUrl,

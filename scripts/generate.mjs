@@ -35,6 +35,7 @@ import { checkPlace, isImageAllowed } from './lib/guardrails.mjs';
 import { heroUrlOf, isUsedImage, markUsedImage } from './lib/hero-url.mjs';
 import { qualifyingPosts } from '../src/lib/itinerary.mjs';
 import { openHourSet, clampBusynessHours } from '../src/lib/hours.mjs';
+import { officeHoursReason } from './lib/public-place-hours.mjs';
 import { exitIfSlotServed } from './lib/slot-served.mjs';
 import { stripLeadingRule } from './lib/body-normalize.mjs';
 
@@ -1330,7 +1331,12 @@ async function buildLivePost(target) {
     localSignals = computeLocalSignals(raw, target.country);
     // Verified contact/hours from the same Details call → practical fact box.
     if (raw?.phone) place.phone = raw.phone;
-    if (raw?.openingHours?.length) place.openingHours = raw.openingHours;
+    if (raw?.openingHours?.length) {
+      // A park office's desk hours are not the park's (lib/public-place-hours):
+      // neither the fact box nor the writer gets them.
+      const office = officeHoursReason(raw, raw.openingHours);
+      if (office) place.hoursOmitted = office; else place.openingHours = raw.openingHours;
+    }
     // raw === null means the CALL failed (quota/network), not that the venue
     // has no phone listed. Counting the two separately is what tells a thin
     // run apart from a run full of ancient gates and public squares, which
@@ -1641,6 +1647,7 @@ function assemble(target, place, title, heroImage, gallery, content) {
         lng: place.lng,
         phone: place.phone,
         openingHours: place.openingHours,
+        hoursOmitted: place.hoursOmitted,
         busyness: place.busyness,
       },
     }),

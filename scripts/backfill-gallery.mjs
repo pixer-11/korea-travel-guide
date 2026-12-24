@@ -33,6 +33,7 @@ import { isImageAllowed } from './lib/guardrails.mjs';
 import { isUsedImage, markUsedImage } from './lib/hero-url.mjs';
 import { sendTelegram } from './lib/telegram.mjs';
 import { editFrontmatter } from './lib/frontmatter-edit.mjs';
+import { identityRejection } from './lib/photo-verdict.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const POSTS_DIR = join(ROOT, 'src', 'content', 'posts');
@@ -110,6 +111,10 @@ if (staleSlugs.size) console.log(`stale-indexed lane: ${candidates.filter((c) =>
 console.log(`${candidates.length} one-photo venue/event post(s) eligible · trying up to ${LIMIT}${DRY ? ' (dry-run)' : ''}`);
 let tried = 0, added = 0;
 const wins = [];
+// Photos already judged to show another place, per post (data/visual-audit.json).
+const verdicts = await (async () => {
+  try { return JSON.parse(await readFile(join(ROOT, 'data', 'visual-audit.json'), 'utf8')); } catch { return {}; }
+})();
 
 for (const { f, data, content } of candidates) {
   if (tried >= LIMIT) break;
@@ -131,6 +136,7 @@ for (const { f, data, content } of candidates) {
     : venueInBodyCandidates({ name, region: data.region, country: data.country, lat: data.place.lat, lng: data.place.lng, heroUrl, landmark: isLandmarkPost(data.category, data.heroImage.license, name) }, why);
   const picked = await pickFirstPassing(offered, {
     used: usedUrls, why, allowed: isImageAllowed,
+    rejected: (url) => Boolean(identityRejection(verdicts, slug, url, data.category)),
     verify: (c) => verifyGalleryImage({
       url: c.url, heroUrl, name,
       category: data.category, region: data.region, country: data.country, eventMode: isEvent,

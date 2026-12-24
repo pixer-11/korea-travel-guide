@@ -149,7 +149,8 @@ export function describeSearch(job, { allowance, spentToday }) {
  * How many Details calls `job` may make right now: its own share, capped by
  * the day's remaining total. (No carryover between jobs — see the header.)
  * Returns 0 when the pot is dry, which callers should treat as "do nothing
- * today", not as an error.
+ * today", not as an error. `mine` is what this job has spent today already: 0
+ * left with nothing of it mine means the others took the share.
  */
 export async function claim(job) {
   const share = SHARES[job];
@@ -158,7 +159,7 @@ export async function claim(job) {
   const remainingToday = Math.max(0, DAILY_CAP - led.spent);
   const alreadyMine = led.byJob[job] || 0;
   const allowance = Math.max(0, Math.min(share - alreadyMine, remainingToday));
-  return { allowance, spentToday: led.spent, remainingToday };
+  return { allowance, spentToday: led.spent, remainingToday, mine: alreadyMine };
 }
 
 /** Record what a job actually used, so the next job in the chain sees it. */

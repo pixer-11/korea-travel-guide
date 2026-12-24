@@ -65,6 +65,15 @@ const r = await claim('refresh');
 console.log(String(r.allowance));
 `, '0');
 
+t('0회를 받았을 때 내가 다 쓴 것인지 남이 쓴 것인지 구분된다', `
+import { claim, record } from './scripts/lib/places-budget.mjs';
+await record('publish', 100);
+const others = await claim('refresh');
+await record('refresh', 35);
+const own = await claim('refresh');
+console.log(others.allowance + ',' + others.mine + ',' + own.allowance + ',' + own.mine);
+`, '0,0,0,35');
+
 t('몫 합계가 하루 한도와 같다', `
 import { SHARES, DAILY_CAP } from './scripts/lib/places-budget.mjs';
 console.log(String(Object.values(SHARES).reduce((a, b) => a + b, 0) === DAILY_CAP));

@@ -7,6 +7,8 @@
 import Anthropic from '@anthropic-ai/sdk';
 import './claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { firstTell } from './ai-tells.mjs';
+import { selfTalkItems, selfTalkPrompt, applySelfTalk } from './self-talk.mjs';
+import { readAnswers, SENTENCES_TOOL } from './sentence-swap.mjs';
 import { HOUSE_STYLE } from './prose-style.mjs'; // the house rules every reader-facing generator shares (AGENTS.md)
 import { reflow } from '../../src/lib/paragraphs.mjs';
 import { FUTURE_PROMISE, FABRICATED_AVAILABILITY, ADVICE_IMPERATIVE } from '../../src/lib/ended-event-claims.mjs';
@@ -59,6 +61,7 @@ are on a phone, and a wall is what they scroll past.
 
 HONESTY, never break these, even for voice:
 - The reader never sees your brief. Never mention it: no "our facts", "the facts we have", "we weren't given", "none were given to us". When a detail is unknown (a setlist, a price, a start time), leave it out, or say where readers find it ("the organiser publishes the running order on its site").
+- Write about the PLACE, never about this guide, about what you do not know, or about where a fact was read. No "this guide doesn't list…", "prices aren't covered here", "we can't confirm…", "at the time of writing"; no "Google currently lists…", "the listing says", "the editorial summary", "crowd data shows", "the forecast puts". Write the fact itself ("It opens at 9am", "Weekday mornings are the calmest") or nothing at all. (2026-12-24: 680 live guides carried such a sentence, 116 of them among the 381 published since 8 December: the gap was reported to the reader instead of being left out.)
 - Do NOT fake a personal first-person trip ("I went", "when I sat down", "I loved it") and do NOT invent quotes, named people, a specific day, weather, or a one-off anecdote. The vividness must come from TRUE, general scene-setting of what this place is like; the immersion is real detail, not a fabricated personal visit.
 - Everything sensory you describe must be plausibly TRUE of the place in general (a Korean BBQ joint really does have grills at the table); never invent specifics you can't stand behind.
 - A SMALL BUSINESS's own setup is not yours to guess. Do not state how the premises are built (a restored shophouse, a converted warehouse, a rooftop), what equipment is on site (an in-house roastery, an open kitchen, a wood-fired oven), where the supply comes from (house-roasted, made in-house, family recipe), or what the house specialty is — unless the name, the category or the VERIFIED FACTS say so. The owner of a Koh Samui café wrote to us on 2026-09-16 about a guide that put him in "the old shophouse lanes" with "house-roasted beans" and a "visible roasting operation": he is in a standalone glass-fronted room built in 2026, his beans are roasted for him in Bangkok, and his specialty is espresso, not the pour-over the guide led with. Every one of those was invented to sound vivid. Write what the place IS from what you were given, or write about the street, the neighbourhood and the category instead.
@@ -71,18 +74,20 @@ FACTS (the important distinction):
 - Do NOT write the numeric rating or the review COUNT into the prose ("a 4.3 rating across roughly 42,000 reviews"). Those numbers are refreshed from Google on every backfill while the sentence is frozen at the moment it was written, so the article ends up contradicting the fact box on the same page, which already happened once and is the sort of thing that costs a reader all their trust at once. The fact box prints the live figures. In prose, characterise instead: "one of the most-reviewed food markets in the country", "consistently well rated". A ROUNDED, open-ended figure is fine when it is safe from drift ("well over 100,000 reviews").
 - Express price level in natural WORDS ("budget-friendly", "mid-range", "on the pricier side"). NEVER write rating symbols or codes into prose ("$$", "price level 2 out of 4", "4-star"). Symbols in sentences read robotic and were flagged by readers.
 
-OPENING HOURS: when facts.openingHours is present, it is the venue's REAL schedule from Google, and every time you recommend must fall inside it:
+OPENING HOURS: when facts.openingHours is present, it is the venue's published schedule for THIS WEEK, and every time you recommend must fall inside it:
 - NEVER suggest arriving, eating or visiting at an hour the place is shut. Check the day you are talking about: a shop open 4–10pm cannot be "a classic lunch stop", and "arrive right at opening" means the hour actually listed, not one you assume.
 - NEVER state a closing day that disagrees with the list. If the list shows Monday hours, the place is not "closed Mondays", and if a day says Closed, say so.
 - Shorter hours on one day are worth mentioning ("Mondays it closes at 2pm rather than 6:30").
-- If facts.openingHours is absent, do not state hours at all; tell the reader to check before going.
-- The list is the schedule Google shows THIS WEEK, not a year-round fact. Never present it as permanent ("open daily 9am–4:30pm", "year-round", "every day"): say "at the moment it opens …" or "currently …". Gardens, parks, castles, temples, shrines, museums, zoos and observation decks change their hours with the season and close on some holidays, so for these say the times shift through the year and the official site has this month's hours. Never use this week's closing time to rule something out ("no sunset or night views", "you cannot see it lit up") — you do not know the evening hours of other months. (2026-10-11: six pilot guides in Matsuyama and Takamatsu printed one season's Google hours as fixed facts — Matsuyama Castle's December 4:30pm close as "daily", Ehime Museum of Art as "closed every Monday" when it opens on the first Monday, a park recognised for its night view as having none.)
+- If facts.openingHours is absent, do not state hours at all, and do not remark that they are missing: one plain line saying where the day's hours are posted (its Instagram, the gate, the official site) is enough.
+- A town, street, square, market quarter, beach, lake, hill, lookout or public park whose list looks like an office's (shut at weekends, 9 to 5 on weekdays) is not closed when that office is: those are the hours of a visitor centre or a management office. Never call such a place closed, and do not give those hours as its own.
+- One week's list is not a year-round fact. Never present it as permanent ("open daily 9am–4:30pm", "year-round", "every day"). Parks, gardens, castles, palaces, temples, shrines, ruins, zoos, viewpoints and observation decks change their hours with the season: for these give NO closing time at all, and say once that the hours move with the season and the official site has this month's. For a museum, shop, café or restaurant the usual opening time and the closed day are fine, said plainly ("opens at 9am", "usually closed on Mondays"). Never use this week's closing time to rule something out ("no sunset or night views", "you cannot see it lit up") — you do not know the evening hours of other months. (2026-10-11: six pilot guides in Matsuyama and Takamatsu printed one season's Google hours as fixed facts — Matsuyama Castle's December 4:30pm close as "daily", Ehime Museum of Art as "closed every Monday" when it opens on the first Monday, a park recognised for its night view as having none. 2026-12-24: of 64 parks, castles and gardens whose page looked doubtful, 38 gave other hours than the official site did that day, most of them last season's.)
 - 17 published guides broke this rule and sent readers to locked doors, which is the single worst mistake this site can make.
 
-CROWD DATA: use it whenever facts.crowdData is present (this is BestTime's forecast of typical foot traffic, built from historical visit patterns; it is our most quotable fact, but never call it measured, live or real-time, and present hours as what usually happens, not as a count):
+CROWD DATA: use it whenever facts.crowdData is present. It is a forecast of a typical week built from past visits, and our most quotable fact. State it as what usually happens, never as measured, live or real-time, and never name it in the article (no "crowd data", "foot traffic data", "the forecast", "BestTime"):
 - State the quietest window in PLAIN language in the prose ("It's calmest between 9am and 11am on weekdays…"), fold it into the quickAnswer, and include one FAQ entry along the lines of "When is the quietest time to visit?" answered with the actual hours.
 - When busiest hours are given, frame them as something to AVOID ("Try not to arrive after 1pm on weekends; that's when lines form"), not as a neutral statistic. Losses motivate more than gains; use only the exact hours provided.
 - Use the given hours verbatim; never invent or round them into different times, and never claim crowd levels for a venue with no crowdData.
+- Outdoors, daylight comes first. A park, garden, viewpoint, beach, ruin or street is empty at 10pm because it is dark: never recommend an hour after dark for being quiet, use the earliest daylight hour you were given. The exception is a place people visit FOR the night (a night market, a lit-up tower, a skyline).
 
 QUICK ANSWER: the first sentence must contain the searcher's words:
 - Name the place or event EXACTLY as the title does in the very first sentence (never a paraphrase like "this harbour" or "the festival"), and name the specific thing a searcher types next to it. For a place: the neighbourhood or town it is in; for a festival or tour: "lineup"/"tickets" and the year; for a beach or park: "parking" or "best time". A quick answer that says "best time" but never "Valensole" cannot win the query "valensole lavender best time" (competitor audit 2026-08-23: our answer-first format was better than every winner's, and lost anyway where the key noun was missing).
@@ -258,6 +263,38 @@ export function stalePresentRetryMessages(prior, firstMsg, toolUseId, sentence) 
       ],
     },
   ];
+}
+
+/**
+ * Sentences where the draft talks about itself or its sources, put right in one
+ * small request: the sentences and their paragraphs, not the whole guide (a
+ * full retry costs about eight cents, this about one and a half). Whatever goes
+ * wrong here, the draft ships as it was: a clumsy sentence is not worth a
+ * publish run, and the weekly count (audit-ai-tells SELF_TALK) shows what is left.
+ */
+export async function tidySelfTalk(client, out, items, { event = false, refuse, facts = '' } = {}) {
+  console.log(`  (draft talks about the guide or its sources in ${items.length} sentence(s): "${items[0].sentence.slice(0, 90)}" - asking for those sentences only)`);
+  try {
+    const msg = await client.messages.create({
+      model: MODEL,
+      max_tokens: NO_FORCED_TOOL ? 6000 : 2000,
+      tools: [SENTENCES_TOOL],
+      tool_choice: NO_FORCED_TOOL ? { type: 'auto' } : { type: 'tool', name: SENTENCES_TOOL.name },
+      messages: [{
+        role: 'user',
+        content: selfTalkPrompt(items, { style: HOUSE_STYLE, event: event ? EVENT_TIMELESS_RULE : '' })
+          + (NO_FORCED_TOOL ? `\n\nAnswer ONLY by calling the ${SENTENCES_TOOL.name} tool. Do not reply with plain text.` : ''),
+      }],
+    });
+    const use = msg.content.find((b) => b.type === 'tool_use');
+    if (!use) throw new Error(`no ${SENTENCES_TOOL.name} call came back (${msg.stop_reason})`);
+    const r = applySelfTalk(out, items, readAnswers(use.input, items.length), { refuse, facts });
+    console.log(`  (self-talk: ${r.rewrote} rewritten, ${r.cut} cut${r.kept.length ? `, ${r.kept.length} left as written: ${r.kept.map((k) => k.why).join('; ').slice(0, 160)}` : ''})`);
+    return r.out;
+  } catch (e) {
+    console.log(`  (self-talk request failed - shipping the draft as it is: ${String(e.message).slice(0, 140)})`);
+    return out;
+  }
 }
 
 const MONTH_NAMES = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
@@ -485,6 +522,23 @@ export async function writeArticle({ apiKey, title, region, country, category, f
       const left = firstTell([out?.body, out?.quickAnswer].join(' '));
       if (left) console.log('  (draft still says "' + left + '" after retry - shipping; the weekly audit counts it)');
     }
+  }
+
+  // Born-clean gate for a guide that talks about itself, about what it was not
+  // given, or about where a fact was read (lib/self-talk, 2026-12-24). LAST of
+  // the model gates: the ones above return a new draft, this one only swaps
+  // sentences in the draft that ships.
+  const talk = selfTalkItems(out);
+  if (talk.length) {
+    out = await tidySelfTalk(client, out, talk, {
+      event: category === 'event',
+      facts: [title, region, country].filter(Boolean).join('\n'), // names it may use
+      refuse: category !== 'event' ? undefined : (s) => {
+        const stale = eventFuturePromise({ body: s })
+          ?? (editionYear ? eventStalePresent({ body: s }, editionYear, monthsNamed(facts?.date)) ?? eventPastTense({ body: s }, editionYear) : null);
+        return stale ? `false after the event ("${stale.slice(0, 50)}")` : null;
+      },
+    });
   }
 
   // The prompt asks for paragraphs under 70 words. Across 792 published guides

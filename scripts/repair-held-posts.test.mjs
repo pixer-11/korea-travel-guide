@@ -8,7 +8,7 @@
 //   node --test scripts/repair-held-posts.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -30,7 +30,9 @@ const FLAG_RATING = `node -e "console.log(\\\\"RATING-BELOW-FLOOR: fixture.md 3.
 // 스크립트 사본을 임시 저장소(빈 posts 폴더 + fixture 1편)에서 돌린다. 진짜
 // 검사기·수리기·번역기는 전부 가짜 명령으로 바꾼다 — 작은따옴표는 쓰지 않는다
 // (스크립트의 명령 문자열이 작은따옴표라 사본이 SyntaxError 로 죽는다).
-function runWith({ heldReason, region = NOOP, hours = NOOP, closed = NOOP, ratingCheck = NOOP, placeRating, liveTwin = false }) {
+// `fixer`: 영업시간 수리기가 찍는 줄들. 돌려주는 memo 는 "실패했으니 당분간 다시 사지
+// 말 것" 목록(data/hours-fix-failed.json)이다.
+function runWith({ heldReason, region = NOOP, hours = NOOP, closed = NOOP, ratingCheck = NOOP, placeRating, liveTwin = false, fixer = '' }) {
   const root = mkdtempSync(join(tmpdir(), 'repair-held-'));
   const dir = join(root, 'src', 'content', 'posts');
   mkdirSync(dir, { recursive: true });
@@ -60,7 +62,9 @@ function runWith({ heldReason, region = NOOP, hours = NOOP, closed = NOOP, ratin
       `from ${JSON.stringify(pathToFileURL(join(process.cwd(), 'scripts', 'lib', 'live-twin.mjs')).href)}`);
     swap("from './lib/rating-floor.mjs'",
       `from ${JSON.stringify(pathToFileURL(join(process.cwd(), 'scripts', 'lib', 'rating-floor.mjs')).href)}`);
-    src = src.replace(/node scripts\/fix-hours-claims\.mjs[^`']*/g, NOOP);
+    writeFileSync(join(root, 'fixer.mjs'), `console.log(${JSON.stringify(fixer)});`, 'utf8');
+    mkdirSync(join(root, 'data'));
+    swap("`node scripts/fix-hours-claims.mjs --drafts --only=${toFix.join(',')}`", "'node fixer.mjs'");
     src = src.replace(/node scripts\/translate-posts\.mjs[^`']*/g, NOOP);
     const p = join(root, 'repair.mjs');
     writeFileSync(p, src, 'utf8');
@@ -68,7 +72,8 @@ function runWith({ heldReason, region = NOOP, hours = NOOP, closed = NOOP, ratin
     try { out = execFileSync(process.execPath, [p], { encoding: 'utf8', cwd: root }); }
     catch (e) { out = (e.stdout || '') + (e.stderr || ''); }
     assert.ok(!/SyntaxError/.test(out), `사본이 죽음: ${out.slice(-300)}`);
-    return { out, file: readFileSync(fixture, 'utf8') };
+    const memoFile = join(root, 'data', 'hours-fix-failed.json');
+    return { out, file: readFileSync(fixture, 'utf8'), memo: existsSync(memoFile) ? JSON.parse(readFileSync(memoFile, 'utf8')) : {} };
   } finally { rmSync(root, { recursive: true, force: true }); }
 }
 
@@ -252,4 +257,18 @@ test('평점 미달에 진짜 결함이 겹치면 진짜 결함이 이긴다 —
   stillHeld(r, 'rating+wrong-region');
   assert.match(r.out, /✗ fixture — wrong-region 결함이 여전함/);
   assert.doesNotMatch(r.out, /평점 미달로 내려둔/);
+});
+
+// 2026-12-24: 수리기는 한 번에 25편까지만 산다. 차례가 안 온 글을 "실패" 로 적으면
+// 두 주 동안 아무도 다시 고치지 않는다. 진짜 실패는 지금처럼 기억해야 한다.
+const FLAG_HOURS = `node -e "console.log(\\\\"HOURS-CONTRADICTION: fixture.md says 9pm\\\\"); process.exit(1)"`;
+
+test('차례가 오지 않은 글은 실패로 기억하지 않는다', () => {
+  const waiting = runWith({ heldReason: 'hours', hours: FLAG_HOURS, fixer: '  ✗ fixture.md: not attempted, 25 guides a run' });
+  stillHeld(waiting, 'hours');
+  assert.deepEqual(waiting.memo, {});
+  const offline = runWith({ heldReason: 'hours', hours: FLAG_HOURS, fixer: '  ✗ fixture.md: Connection error.' });
+  assert.deepEqual(offline.memo, {});
+  const failed = runWith({ heldReason: 'hours', hours: FLAG_HOURS, fixer: '  ✗ fixture.md: rewrite still contradicts hours: says 9pm' });
+  assert.match(failed.memo.fixture.hash, /^[0-9a-f]{16}$/, '고치고도 틀린 글은 기억한다');
 });

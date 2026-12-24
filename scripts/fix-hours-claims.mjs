@@ -1,131 +1,196 @@
-// Rewrite the sentences that send readers to a closed venue.
+// Put right the sentences the venue's opening hours contradict.
 //
-// audit-hours-claims.mjs finds them; this fixes them. The venue's opening hours
-// are the fact — they come from Google — so the PROSE is what changes, never the
-// frontmatter. The model is given the hours and the offending sentences and told
-// to keep everything else about the article untouched.
+// audit-hours-claims.mjs finds them; this fixes them. The hours are the fact, so
+// the PROSE is what changes, never the table. Two kinds of guide come here:
+//   · one the audit flags: the text sends readers to a closed door;
+//   · one whose hours moved in the daily re-check (data/refresh-cursor.json,
+//     `moved`), when the text still gives a time of the old table. "Closes at
+//     5pm" in a guide to a place now open until 6 contradicts nothing, and it is
+//     wrong all the same.
 //
-//   node scripts/fix-hours-claims.mjs            # every post the audit flags
+// Until 2026-12-24 the whole article was rewritten: about seven cents a guide,
+// and the four translations again in full, because nothing recorded what had
+// changed. Now only the sentences about hours are sent (lib/hours-sentences.mjs),
+// code puts the answers back, and the change is recorded so that translate-posts
+// patches the translations instead of buying them again.
+//
+//   node scripts/fix-hours-claims.mjs            # every guide of the two kinds
 //   node scripts/fix-hours-claims.mjs --dry      # show the rewrites, change nothing
 //   node scripts/fix-hours-claims.mjs --only=a,b
+//   node scripts/fix-hours-claims.mjs --drafts   # held guides too (repair-held-posts)
 import './lib/env.mjs';
 import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
-import { readFileSync, writeFileSync } from 'fs';
-import { join } from 'path';
-import { execSync } from 'child_process';
-import yaml from 'js-yaml';
+import { existsSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 import { hoursProblems } from './audit-hours-claims.mjs';
+import { editFrontmatter, readFrontmatter, splitFrontmatter } from './lib/frontmatter-edit.mjs';
+import { crowdLine, hoursItems, hoursPrompt, repairHoursText, staleHints } from './lib/hours-sentences.mjs';
+import { oldTables, sameHours } from './lib/hours-recheck.mjs';
+import { readAnswers, SENTENCES_TOOL } from './lib/sentence-swap.mjs';
+import { HOUSE_STYLE } from './lib/prose-style.mjs';
+import { fieldDiff, recordRepair, pruneRecords, loadRecords, saveRecords } from './lib/prose-patch.mjs';
+import { srcHashOfPostFile } from './lib/src-hash.mjs';
 
 const DIR = 'src/content/posts';
 const MODEL = process.env.WRITER_MODEL || 'claude-sonnet-5';
+// A model that refuses a forced tool call is asked for it in words (lib/writer.mjs).
+const NO_FORCED_TOOL = /opus-5-5|fable-5|mythos-5/.test(MODEL);
 const dry = process.argv.includes('--dry');
+const drafts = process.argv.includes('--drafts');
 const only = (process.argv.find((a) => a.startsWith('--only=')) || '').slice(7)
   .split(',').map((s) => s.trim()).filter(Boolean);
+// A strange day at Google must not become a strange day on the bill. What is
+// left over stays on the lists above and is taken tomorrow; guides asked for by
+// name are told they had no turn, so that repair-held-posts does not remember
+// them as failures.
+const MAX = Number(process.env.HOURS_FIX_MAX) > 0 ? Number(process.env.HOURS_FIX_MAX) : 25;
+// A ledger that is there and cannot be read ends the run: taken for an empty one
+// it would be written back empty.
+const readJson = (p) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : {});
+const monthYear = (d) => (d ? new Date(d).toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' }) : '');
 
-// Ask the auditor which posts are wrong rather than re-implementing the test —
-// one definition of "contradicts its hours", used by both.
-// The auditor exits 1 when it finds something, which is the normal case here —
-// execSync throws on a non-zero exit, so read stdout off the error too.
-const auditOut = (() => {
-  const flags = process.argv.includes('--drafts') ? ' --drafts' : '';
-  try { return execSync('node scripts/audit-hours-claims.mjs' + flags, { encoding: 'utf8', maxBuffer: 1e8 }); }
-  catch (e) { return String(e.stdout ?? ''); }
-})();
-const flagged = auditOut
-  .split('\n')
-  .map((l) => l.match(/^HOURS-CONTRADICTION:\s*(\S+\.md)/)?.[1])
-  .filter(Boolean)
-  .filter((f) => !only.length || only.includes(f.replace(/\.md$/, '')));
+// Which tables moved, and what they were when the text was written.
+const CURSOR = 'data/refresh-cursor.json';
+const cursor = readJson(CURSOR);
+const movedList = cursor.moved ?? {};
+let cursorDirty = false;
+const crossOff = (f) => { if (movedList[f] && !dry) { delete movedList[f]; cursorDirty = true; } };
 
-if (!flagged.length) { console.log('nothing to fix'); process.exit(0); }
-console.log(`${flagged.length} post(s) to correct\n`);
+// A rewrite the model answered and the checker still refused is not bought again
+// until the file changes or two weeks pass, then four, then six. repair-held-posts
+// keeps the same memo for the held guides it sends here (--drafts).
+const MEMO = 'data/hours-fix-failed.json';
+const MEMO_DAYS = 14;
+const memo = readJson(MEMO);
+let memoDirty = false;
+const fileHash = (raw) => createHash('sha1').update(raw).digest('hex').slice(0, 16);
+const remembered = (slug, raw) => !drafts && memo[slug]?.hash === fileHash(raw)
+  && (Date.now() - Date.parse(memo[slug].at ?? '')) / 864e5 < MEMO_DAYS * (memo[slug].tries ?? 1);
+
+const guideOf = (raw, fm) => ({
+  description: fm.description ?? '', quickAnswer: fm.quickAnswer ?? '', faq: fm.faq ?? [],
+  body: splitFrontmatter(raw).body.replace(/\r\n/g, '\n'),
+});
+const linesOf = (g) => [g.description, g.quickAnswer, g.body, ...g.faq.flatMap((x) => [x?.q, x?.a])].filter(Boolean).join('\n').split('\n');
+
+/** The file with the guide's text in it, every other byte as it was. */
+function fileWith(raw, before, g) {
+  const changes = {};
+  for (const k of ['description', 'quickAnswer']) if (g[k] !== before[k]) changes[k] = g[k];
+  if (JSON.stringify(g.faq) !== JSON.stringify(before.faq)) changes.faq = g.faq;
+  const head = Object.keys(changes).length ? editFrontmatter(raw, changes) : raw;
+  if (g.body === before.body) return head;
+  // A bare tilde is strikethrough in Markdown (repair-prose.mjs has the case).
+  const body = g.body.replace(/(^|[^\\])~/g, '$1\\~').replace(/\n/g, raw.includes('\r\n') ? '\r\n' : '\n');
+  return head.slice(0, head.length - splitFrontmatter(head).body.length) + body;
+}
+
+const queue = [];
+let rested = 0;
+for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
+  const slug = f.slice(0, -3);
+  if (only.length && !only.includes(slug)) continue;
+  const raw = readFileSync(join(DIR, f), 'utf8');
+  if (!drafts && /^draft:\s*true\s*$/m.test(raw)) continue;
+  const problems = hoursProblems(raw);
+  const tables = oldTables(movedList[f]);
+  if (!problems.length && !tables.length) continue;
+  const fm = readFrontmatter(raw);
+  const now = fm?.place?.openingHours ?? [];
+  const office = Boolean(tables.length && !now.length && fm?.place?.hoursOmitted);
+  // Hours that went and came back leave the table in between, if a repair ever quoted it.
+  const was = office || now.length ? tables.filter((t) => !sameHours(t, now)) : [];
+  const moved = was.length ? { was, wasRead: was[0] === tables[0] ? monthYear(movedList[f].read) : '', office } : null;
+  const before = guideOf(raw, fm);
+  const hints = moved ? staleHints(hoursItems(before, { office }).map((x) => x.sentence), moved.was, now) : [];
+  if (!problems.length && !hints.length) { crossOff(f); continue; } // the text never quoted what moved
+  if (remembered(slug, raw)) { rested++; continue; }
+  queue.push({ f, slug, raw, fm, now, before, moved, problems, hints, crowds: office ? '' : crowdLine(fm?.place?.busyness, now) });
+}
+for (const f of Object.keys(movedList)) if (!existsSync(join(DIR, f))) crossOff(f);
+if (rested) console.log(`${rested} post(s) left alone: the same text already failed this repair (${MEMO})`);
+
+const save = () => {
+  if (cursorDirty) writeFileSync(CURSOR, JSON.stringify(cursor, null, 2) + '\n');
+  if (memoDirty) writeFileSync(MEMO, JSON.stringify(memo, null, 1) + '\n');
+};
+if (!queue.length) { save(); console.log('nothing to fix'); process.exit(0); }
+// A closed door first, then the merely outdated.
+queue.sort((a, b) => Number(b.problems.length > 0) - Number(a.problems.length > 0));
+console.log(`${queue.length} post(s) to correct${queue.length > MAX ? `, ${MAX} of them now` : ''}\n`);
 
 const client = new Anthropic({ maxRetries: 6 });
-let fixed = 0, failed = 0;
+const today = monthYear(new Date());
 
-for (const f of flagged) {
-  const path = join(DIR, f);
-  const raw = readFileSync(path, 'utf8');
-  const cut = raw.indexOf('\n---', 3);
-  let fm;
-  try { fm = yaml.load(raw.slice(4, cut)); } catch { console.log(`  ✗ ${f}: unparseable`); failed++; continue; }
-  const body = raw.slice(cut + 4);
-  const hours = (fm.place?.openingHours ?? []).join('\n');
-  // Tell the model exactly what the auditor flagged. Without this list the
-  // model judged "arrive 9–10am, right at opening" as close enough to a 9:30
-  // door and returned the text unchanged — while this script still printed
-  // "✓ fixed" (nice-parc-ph-nix looped through hold→repair→hold twice).
-  const violations = hoursProblems(raw);
+let answered = 0;
+/** One request; its answers, or an error when the reply is not a list of them. */
+async function ask({ fm, now, moved, crowds }, items, findings, hints) {
+  const prompt = hoursPrompt(items, {
+    name: fm.place?.name || fm.title, where: [fm.region, fm.country].filter(Boolean).join(', '),
+    now, was: moved?.was, wasRead: moved?.wasRead, today, findings, hints, crowds, office: Boolean(moved?.office), style: HOUSE_STYLE,
+  });
+  const msg = await client.messages.create({
+    model: MODEL,
+    max_tokens: NO_FORCED_TOOL ? 8000 : 4000,
+    tools: [SENTENCES_TOOL],
+    tool_choice: NO_FORCED_TOOL ? { type: 'auto' } : { type: 'tool', name: SENTENCES_TOOL.name },
+    messages: [{ role: 'user', content: prompt + (NO_FORCED_TOOL ? `\n\nAnswer ONLY by calling the ${SENTENCES_TOOL.name} tool. Do not reply with plain text.` : '') }],
+  });
+  if (msg.stop_reason === 'max_tokens') throw new Error('reply cut at max_tokens');
+  const use = msg.content.find((b) => b.type === 'tool_use');
+  if (!use) throw new Error(`no ${SENTENCES_TOOL.name} call came back (${msg.stop_reason})`);
+  const answers = readAnswers(use.input, items.length);
+  answered++;
+  return answers;
+}
 
-  const prompt = `This published travel guide gives visiting advice that contradicts the venue's real opening hours. Readers following it arrive at a closed door.
-
-VENUE: ${fm.place?.name || fm.title}
-REAL OPENING HOURS (from Google — these are correct and must not be contradicted):
-${hours}
-
-AUTOMATED AUDIT FINDINGS — every one of these MUST be resolved, they are exact (minute-precise), not stylistic:
-${violations.map((v) => `- ${v}`).join('\n')}
-Note: a time like "9am" means 9:00 sharp. If the venue opens 9:30, "9am" and "9–10am" are WRONG and must become "9:30am" / "9:30–10am". Sub-hour precision matters.
-
-ARTICLE BODY:
-${body}
-
-ALSO CHECK THESE FIELDS, which appear on the page above the article:
-DESCRIPTION: ${fm.description ?? '(none)'}
-QUICK ANSWER: ${fm.quickAnswer ?? '(none)'}
-FAQ: ${JSON.stringify(fm.faq ?? [], null, 1)}
-
-Rewrite ONLY the sentences whose timing advice is wrong, so that every time and day mentioned falls inside the real hours above. Rules:
-- Keep the article's voice, length and structure. Do not restructure, retitle, or add sections.
-- Do not touch any sentence that is already consistent with the hours.
-- Where the article recommended a time the venue is shut, recommend the nearest sensible time it is OPEN — e.g. if it opens at 11:00 and the text said "arrive at 10:30", say "right at opening, 11am".
-- If the text names a closing day incorrectly, correct it to the real closing day (or remove the claim if there is none).
-- Never invent facts that are not in the article or the hours above.
-- Keep markdown formatting exactly as it is.
-
-Reply with ONE JSON object and nothing else:
-{"body":"<corrected article body, markdown, unchanged where it was already right>","description":"<corrected or unchanged>","quickAnswer":"<corrected or unchanged>","faq":[{"q":"…","a":"…"}]}
-Include description, quickAnswer and faq exactly as given if they needed no correction. The museum FAQ that said "closed on Mondays" beside hours listing Monday 9:00 AM – 2:00 PM is why these fields are here: fixing only the body leaves the wrong answer on the page.`;
-
+const patches = loadRecords();
+let fixed = 0, failed = 0, patchesDirty = false;
+if (only.length) for (const { f } of queue.slice(MAX)) console.log(`  ✗ ${f}: not attempted, ${MAX} guides a run`);
+for (const post of queue.slice(0, MAX)) {
+  const { f, slug, raw, fm, before, now, moved, problems, hints, crowds } = post;
   try {
-    const msg = await client.messages.create({
-      model: MODEL, max_tokens: 8000,
-      messages: [{ role: 'user', content: prompt }],
+    const r = await repairHoursText(before, {
+      problems, hints, now, was: moved?.was, office: Boolean(moved?.office), busyness: fm.place?.busyness,
+      facts: [...now, crowds, fm.place?.name, fm.title, fm.region, fm.country].filter(Boolean).join('\n'),
+      problemsOf: (g) => hoursProblems(fileWith(raw, before, g)),
+      ask: (items, findings, leads) => ask(post, items, findings, leads),
     });
-    const text = msg.content.find((b) => b.type === 'text')?.text?.trim();
-    if (!text) throw new Error('empty response');
-    const j = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
-    const out = String(j.body || '').replace(/^```(?:markdown)?\n?/, '').replace(/\n?```$/, '').trim();
-    if (!out) throw new Error('no body in response');
-    // A rewrite that loses a third of the article is a failure, not a fix.
-    if (out.length < body.length * 0.6) throw new Error(`body shrank ${body.length}→${out.length}`);
-
-    // The frontmatter is rewritten field by field, never re-serialised wholesale:
-    // place/heroImage/gallery carry data this script has no business reshaping.
-    const next = { ...fm };
-    if (j.description) next.description = String(j.description);
-    if (j.quickAnswer) next.quickAnswer = String(j.quickAnswer);
-    if (Array.isArray(j.faq) && j.faq.length === (fm.faq ?? []).length) next.faq = j.faq;
-    else if (Array.isArray(j.faq) && j.faq.length && (fm.faq ?? []).length) {
-      throw new Error(`faq count changed ${(fm.faq ?? []).length}→${j.faq.length}`);
+    // Every sentence that went in agrees with the hours on its own, and nothing in
+    // r.left is new (repairHoursText refuses both), so an unfinished repair is
+    // still a better guide than the one before it.
+    const done = !r.left.length && !r.notUsed.length;
+    const text = fileWith(raw, before, r.guide);
+    if (text !== raw && dry) {
+      const old = linesOf(before);
+      for (const l of linesOf(r.guide)) if (!old.includes(l)) console.log(`    + ${l.slice(0, 500)}`);
+    } else if (text !== raw) {
+      writeFileSync(join(DIR, f), text);
+      // So translate-posts patches the four translations (lib/prose-patch.mjs). A
+      // guide that lost a question is translated again in full.
+      if (r.guide.faq.length === before.faq.length) {
+        recordRepair(patches, slug, srcHashOfPostFile(raw), srcHashOfPostFile(text), fieldDiff(before, r.guide));
+        patchesDirty = true;
+      }
     }
-
-    if (dry) {
-      console.log(`  — ${f}: would rewrite body ${body.length}→${out.length}` +
-        `${next.description !== fm.description ? ' +description' : ''}` +
-        `${next.quickAnswer !== fm.quickAnswer ? ' +quickAnswer' : ''}` +
-        `${JSON.stringify(next.faq) !== JSON.stringify(fm.faq) ? ' +faq' : ''}`);
-    } else {
-      const head = yaml.dump(next, { lineWidth: -1, quotingType: '"', forceQuotes: false });
-      const candidate = `---\n${head}---\n\n${out}\n`;
-      // Success is "the auditor is satisfied", not "the model replied". An
-      // unchanged reply used to be written and reported as ✓ here.
-      const still = hoursProblems(candidate);
-      if (still.length) throw new Error(`rewrite still contradicts hours: ${still.join(' | ')}`);
-      writeFileSync(path, candidate);
-      console.log(`  ✓ ${f}`);
+    // Success is "the auditor is satisfied and no sentence the model wanted changed
+    // still says the old thing", not "the model replied". Otherwise the table the
+    // guide was written from stays on the list: "closes at 5pm" in a place now open
+    // until 6 is no contradiction, and only that list remembers it is wrong.
+    if (!done) {
+      if (!dry && !drafts) {
+        const hash = fileHash(text);
+        memo[slug] = { hash, at: new Date().toISOString(), tries: memo[slug]?.hash === hash ? (memo[slug].tries ?? 1) + 1 : 1 };
+        memoDirty = true;
+      }
+      const why = r.notUsed.map((k) => `${k.sentence ? `"${k.sentence.slice(0, 60)}": ` : ''}${k.why}`).join('; ').slice(0, 300);
+      throw new Error(r.left.length ? `rewrite still contradicts hours: ${r.left.join(' | ')}${why ? ` (${why})` : ''}` : `an outdated sentence stays: ${why}`);
     }
+    crossOff(f);
+    if (memo[slug] && !dry && !drafts) { delete memo[slug]; memoDirty = true; }
+    console.log(`  ✓ ${f}: ${r.rewrote} sentence(s) rewritten, ${r.cut} cut${moved ? (moved.office ? ', office hours taken off' : ', hours moved') : ''}`);
     fixed++;
   } catch (e) {
     console.log(`  ✗ ${f}: ${e.message}`);
@@ -133,5 +198,9 @@ Include description, quickAnswer and faq exactly as given if they needed no corr
   }
 }
 
+if (patchesDirty) saveRecords(pruneRecords(patches));
+save();
 console.log(`\n${dry ? 'would fix' : 'fixed'} ${fixed}, failed ${failed}`);
-console.log(dry ? '' : 'Re-run scripts/audit-hours-claims.mjs to confirm, then re-translate the changed posts.');
+// One guide that could not be helped is a quiet line. No usable reply to anything
+// (no key, no credit, a model that changed its habits) is a repair that is off.
+if (!answered) { console.error('⛔ not one request came back with an answer: this repair did not run'); process.exitCode = 1; }

@@ -34,7 +34,7 @@ const MONTH = String.raw`(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May
 const SEASON_RANGE = new RegExp(String.raw`\b${MONTH}\b(?:\s+\d{1,2})?\s*(?:to|through|until|till|–|-)\s*(?:\d{1,2}\s+)?${MONTH}\b`, 'i');
 
 /** "8:00 AM" / "5 PM" / "10:30pm" → minutes since midnight, or null. */
-const toMin = (h, m, mer) => {
+export const toMin = (h, m, mer) => {
   let hh = Number(h);
   if (mer) {
     const pm = /p/i.test(mer);
@@ -45,7 +45,7 @@ const toMin = (h, m, mer) => {
 };
 
 /** Parse one frontmatter line: "Monday: 8:00 AM – 12:00 AM" → {day, ranges}. */
-function parseLine(line) {
+export function parseHoursLine(line) {
   const s = String(line);
   const day = DAYS.find((d) => s.startsWith(d));
   if (!day) return null;
@@ -83,7 +83,7 @@ export function hoursProblems(raw) {
 
   const lines = fm.place?.openingHours ?? [];
   if (!lines.length) return [];
-  const parsed = lines.map(parseLine).filter(Boolean);
+  const parsed = lines.map(parseHoursLine).filter(Boolean);
   if (!parsed.length) return [];
 
   // Everything the reader sees: body plus the frontmatter prose fields.

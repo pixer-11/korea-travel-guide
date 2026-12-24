@@ -49,7 +49,13 @@ jobs:
       - name: Name the Claude cost ledger
         run: echo "CLAUDE_COST_LEDGER=$GITHUB_WORKSPACE/data/claude-cost.jsonl" >> "$GITHUB_ENV"
 
+      # A run that read nothing (no key, no quota, no connection, a request Google
+      # refuses) exits 1. It must not take the commit below with it: the cursor
+      # says which guides were read and which tables moved. The last step of this
+      # job turns the failure red.
       - name: Refresh data
+        id: venues
+        continue-on-error: true
         env:
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
           # Caps Details calls per run; refresh.mjs also keeps a cursor
@@ -102,7 +108,9 @@ jobs:
       # fix the sentence in the same commit that moved the fact it cites.
       # continue-on-error because this calls the writer model — a rewrite that
       # fails must not cost the venue-data commit below.
+      # Its failure is told at the end of the job like that of the re-check.
       - name: Correct prose that contradicts the new hours
+        id: prose
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -149,6 +157,8 @@ jobs:
           # a no-change week forgets its progress and re-checks the same posts.
           # visual-audit.json carries the dead-hotlink flags for the nightly
           # patrol; losing it would silently drop the replacement queue.
+          # prose-patches.json tells the publish run which sentences the hours
+          # repair changed; without it all four translations are bought again.
           # src/content/i18n was missing here until 2026-08-17, and both resync
           # steps above write translations. Every translated file they fixed was
           # discarded on the runner — no refresh commit in the repo's history
@@ -158,7 +168,7 @@ jobs:
           node scripts/reassert-hero-pins.mjs || true # hand-picked heroes stay (data/hero-pins.json, 10-09)
           git add src/content/posts src/content/i18n data/translation-quality.json \
                   data/refresh-cursor.json data/visual-audit.json data/places-budget.json \
-                  data/common-words.json
+                  data/common-words.json data/prose-patches.json data/hours-fix-failed.json
           # A staged DELETION here is never this job's intent: it only rewrites
           # figures in files that already exist. Windows disk cleanup emptied a
           # worktree on 2026-08-13 and a directory-wide `git add` is exactly how
@@ -175,6 +185,12 @@ jobs:
             git commit -m "content: refresh venue data ($(date -u +%Y-%m-%d))"
             bash scripts/git-push-retry.sh
           fi
+
+      - name: Fail when the re-check or the correction did not run
+        if: steps.venues.outcome == 'failure' || steps.prose.outcome == 'failure'
+        run: |
+          echo "::error::Refresh data: ${{ steps.venues.outcome }}, correct prose: ${{ steps.prose.outcome }}. See the log of the one that failed; what was done is committed above."
+          exit 1
 
       - name: Notify Telegram (photo link check)
         if: always() && (github.event.schedule == '33 20 * * 0' || (github.event_name == 'workflow_dispatch' && inputs.full != 'false'))

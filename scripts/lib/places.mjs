@@ -17,6 +17,26 @@ const FIELD_MASK = [
   'places.editorialSummary',
 ].join(',');
 
+// What one Details call asks for, by job. Google bills a call at the tier of the
+// dearest field in its mask, and every tier has free calls of its own each month
+// (data-fields and pricing pages, read 2026-12-24):
+//   editorialSummary, reviews                  Enterprise + Atmosphere   $25 per 1,000,  1,000 free
+//   rating, priceLevel, regularOpeningHours    Enterprise                $20 per 1,000,  1,000 free
+//   displayName, businessStatus, primaryType   Pro                       $17 per 1,000,  5,000 free
+//   formattedAddress, types, location          Essentials                 $5 per 1,000, 10,000 free
+//   id, photos                                 IDs only                  free
+// Until that day every job sent the search mask: the daily re-check paid the top
+// tier for an editorialSummary only the writer reads, and never asked for the
+// opening hours it was believed to refresh (1,380 re-checks, 0 hours changed).
+export const DETAILS_FIELDS = {
+  full: FIELD_MASK.replaceAll('places.', ''),
+  // refresh.mjs: what the re-check writes, plus the types that tell a sight's
+  // hours from its office's (lib/public-place-hours).
+  recheck: 'id,formattedAddress,rating,userRatingCount,priceLevel,businessStatus,regularOpeningHours,primaryType,types',
+  // quality-audit.mjs: an English address and the list of photos.
+  addressAndPhotos: 'id,formattedAddress,photos',
+};
+
 const PRICE_LEVEL_MAP = {
   PRICE_LEVEL_FREE: 0,
   PRICE_LEVEL_INEXPENSIVE: 1,
@@ -60,7 +80,9 @@ export async function searchPlaces(query, { max = 5 } = {}) {
 
 // Re-fetch a single place by its stored id — used by the freshness job to
 // detect rating changes and closures without re-running a text search.
-export async function getPlaceById(placeId, { throwOnQuota = false, throwOnError = false, languageCode } = {}) {
+// `fields` names one of DETAILS_FIELDS; a field that is not in it comes back undefined.
+export async function getPlaceById(placeId, { throwOnQuota = false, throwOnError = false, languageCode, fields = 'full' } = {}) {
+  if (!DETAILS_FIELDS[fields]) throw new Error(`unknown Details fields "${fields}"`);
   if (!KEY || !placeId) return null;
   // languageCode forces the response language — pass 'en' to get an English
   // formattedAddress for venues whose default address comes back in local script.
@@ -69,7 +91,7 @@ export async function getPlaceById(placeId, { throwOnQuota = false, throwOnError
   const res = await fetch(url, {
     headers: {
       'X-Goog-Api-Key': KEY,
-      'X-Goog-FieldMask': FIELD_MASK.replaceAll('places.', ''),
+      'X-Goog-FieldMask': DETAILS_FIELDS[fields],
       'Content-Type': 'application/json',
     },
   });
@@ -187,6 +209,10 @@ function normalizePlace(p) {
     lng: p.location?.longitude,
     editorialSummary: p.editorialSummary?.text,
     photos: p.photos ?? [],
+    // Only when the mask asked (DETAILS_FIELDS.recheck).
+    openingHours: p.regularOpeningHours?.weekdayDescriptions,
+    primaryType: p.primaryType,
+    types: p.types,
   };
 }
 

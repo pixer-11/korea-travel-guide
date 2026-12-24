@@ -135,3 +135,12 @@ test('한 문장의 부정이 다음 문장의 주장을 덮어주지는 않는�
   });
   assert.equal(r.code, 1, r.out);
 });
+
+test('겨울 시간표에 잘려 나간 예비 목록(busynessAll)은 실측으로 치지 않는다', () => {
+  const claim = 'It is calmest between 6pm and 7pm on weekdays.';
+  const all = '  busynessAll:\n    updated: "2026-07-23"\n    weekdayQuiet: [18]\n';
+  const cut = runOn({ 'd.md': post(`draft: false\nplace:\n  name: "T"\n  busyness:\n    updated: "2026-07-23"\n    venueId: v\n${all}`, claim) });
+  assert.equal(cut.code, 1, cut.out);
+  const kept = runOn({ 'e.md': post(`draft: false\nplace:\n  name: "T"\n  busyness:\n    updated: "2026-07-23"\n    weekdayQuiet: [9]\n${all}`, claim) });
+  assert.equal(kept.code, 0, kept.out);
+});

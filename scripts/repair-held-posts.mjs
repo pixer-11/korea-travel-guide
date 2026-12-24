@@ -177,9 +177,10 @@ const fixOut = toFix.length ? run(`node scripts/fix-hours-claims.mjs --drafts --
 // Only a rewrite the model produced and the auditor refused is worth
 // remembering. Out of credit, a 529 or a dropped connection leaves the file
 // unchanged too, and memoising that skipped the post after the API came back
-// (Codex, 10-05). The fixer prints "✗ <file>: <reason>" for every failure.
+// (Codex, 10-05). Nor is one the fixer had no turn left for ("not attempted",
+// 12-24). The fixer prints "✗ <file>: <reason>" for every one of them.
 const transient = new Set([...fixOut.matchAll(/^\s*✗ ([^:\s]+?)(?:\.md)?: (.*)$/gm)]
-  .filter((m) => /credit|rate.?limit|overloaded|\b(?:429|5\d\d)\b|ECONN|ETIMEDOUT|fetch failed|network|timed? ?out|socket|APIError|Connection/i.test(m[2]))
+  .filter((m) => /not attempted|credit|rate.?limit|overloaded|\b(?:429|5\d\d)\b|ECONN|ETIMEDOUT|fetch failed|network|timed? ?out|socket|APIError|Connection/i.test(m[2]))
   .map((m) => m[1]));
 
 // Re-check each recorded reason once, lazily. A result is {still: Set} or

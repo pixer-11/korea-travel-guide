@@ -115,3 +115,25 @@ test('an event second photo must name the act or the event in its file name', as
   assert.equal(n('Jethro Tull - Bouree, concert in Serbia, Belgrade, 2018', { performer: 'Jethro Tull', name: 'Jethro Tull', region: 'Istanbul' }), true);
   assert.equal(n('2019-09-01 ISTAF 2019 (Martin Rulsch) 01', { name: 'ISTAF Indoor Berlin', region: 'Berlin' }), true);
 });
+
+// Matsuyama General Park, 2026-12-24: a pool in another park, refused as the
+// hero by a person, came back as the second photo two weeks later.
+test('a photo already refused for this very post is skipped before the vision call', async () => {
+  const why = [];
+  let calls = 0;
+  const got = await pickFirstPassing(from([cand(1), cand(2)], []), {
+    used: new Set(), allowed: () => true, why, rejected: (url) => url === cand(1).url,
+    verify: async () => { calls++; return { ok: true, reason: 'Interior view' }; },
+  });
+  assert.equal(got.entry.url, cand(2).url);
+  assert.equal(calls, 1);
+  assert.match(why[0], /already refused for this post/);
+});
+
+test('both second-photo patrols ask the record of refusals', async () => {
+  const { readFileSync } = await import('node:fs');
+  for (const [file, call] of [
+    ['backfill-gallery.mjs', /rejected: \(url\) => Boolean\(identityRejection\(verdicts, slug, url, data\.category\)\)/],
+    ['add-gallery-photos.mjs', /if \(identityRejection\(verdicts, file\.replace\(\/\\\.md\$\/, ''\), c\.url, d\.category\)\) continue;/],
+  ]) assert.match(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'), call, file);
+});

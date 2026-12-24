@@ -854,7 +854,9 @@ for (const f of files) {
         const patch = found && patchIsCheaper(found, docOf(data)) ? found : null;
         if (found && !patch) patchStats.tooBig = (patchStats.tooBig || 0) + 1;
         const cur = patch && readTranslation(existing);
-        if (cur) {
+        // A patch keeps the translation's own questions, so a question the English
+        // lost would stay on the page under a fresh hash (Codex, 12-24).
+        if (cur && (cur.faq?.length ?? 0) === (data.faq?.length ?? 0)) {
           jobs.push({ lang, id, data, hash, patch, cur });
           queuedForThisPost = true;
           continue;

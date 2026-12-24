@@ -101,12 +101,24 @@ test('wiring: the repair records, the audit commits the record, the translator p
   const branch = tr.slice(tr.indexOf('if (!FORCE && !ONLY.length) {'), tr.indexOf('jobs.push({ lang, id, data, hash });'));
   assert.match(branch, /const found = patchFor\(PATCHES\[id\], stored, hash\);/);
   assert.match(branch, /const patch = found && patchIsCheaper\(found, docOf\(data\)\) \? found : null;/);
+  // 2026-12-24: never on a translation with another number of questions. A patch
+  // keeps the old ones, and the fresh hash would hide that for good (Codex).
+  assert.match(branch, /if \(cur && \(cur\.faq\?\.length \?\? 0\) === \(data\.faq\?\.length \?\? 0\)\) \{\s*jobs\.push\(\{ lang, id, data, hash, patch, cur \}\);/);
   // 2026-10-06: the ended-event rewrite records its change too, and the two
   // workflows it runs in commit the record (it is translated the NEXT day).
   const ended = read('scripts/repair-ended-event-editorial.mjs');
   assert.match(ended, /recordRepair\(patches, slug, srcHashOfPostFile\(curRaw\), srcHashOfPostFile\(nextRaw\),\s*fieldDiff\(/);
   assert.match(ended, /if \(!DRY && patchesDirty\) saveRecords\(pruneRecords\(patches\)\)/);
   for (const wf of ['publish.yml', 'alt-photos.yml']) assert.match(read(`.github/workflows/${wf}`), /git add [^\n]*data\/prose-patches\.json/, wf);
+  // 2026-12-24: so does the hours repair, which runs after every venue re-check.
+  const hours = read('scripts/fix-hours-claims.mjs');
+  assert.match(hours, /recordRepair\(patches, slug, srcHashOfPostFile\(raw\), srcHashOfPostFile\(text\), fieldDiff\(before, r\.guide\)\)/);
+  assert.match(hours, /if \(patchesDirty\) saveRecords\(pruneRecords\(patches\)\)/);
+  assert.match(hours, /if \(r\.guide\.faq\.length === before\.faq\.length\) \{\s*recordRepair\(/);
+  for (const wf of ['refresh.yml', 'backfill-details.yml']) {
+    const add = read(`.github/workflows/${wf}`).replace(/\\\r?\n\s*/g, ' ').match(/git add src\/content\/posts[^\n]*/)[0];
+    for (const f of ['data/prose-patches.json', 'data/hours-fix-failed.json', 'data/refresh-cursor.json']) assert.ok(add.includes(f), `${wf} does not commit ${f}`);
+  }
   // The batch must send a patch job the PATCH request: sending it translateParams
   // would pay for a full translation, see no edits, and pay again (Codex, 09-28).
   assert.match(tr, /params: j\.patch \? patchParams\(j\.lang, j\) : translateParams\(j\.lang, j\.data\)/);

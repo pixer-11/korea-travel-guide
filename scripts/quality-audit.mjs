@@ -93,7 +93,7 @@ try {
     calls++;
 
     // ONE Details call (English) — gives both the English address and photo list.
-    const place = await getPlaceById(id, { languageCode: 'en', throwOnQuota: true });
+    const place = await getPlaceById(id, { languageCode: 'en', throwOnQuota: true, fields: 'addressAndPhotos' });
     if (!place) continue;
 
     const nl = src.includes('\r\n') ? '\r\n' : '\n';
