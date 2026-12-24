@@ -19732,5 +19732,32 @@
       "getting": "大多数旅行者会先飞抵科尔多瓦主要国际机场（COR），再转乘大巴或火车前往比亚马利亚，车程根据班次和路线不同，大约需要2.5到4小时。市区以北还有一座规模较小的支线机场（VMR），但对大多数游客而言，从科尔多瓦转乘陆路交通依然是更可靠的选择。",
       "days": "建议安排2到3天时间，以轻松的节奏游览这座城市沿河而建的风光、悠久的铁路历史，以及市中心的各个广场。"
     }
+  },
+  "Shymkent": {
+    "en": {
+      "blurb": "Shymkent is Kazakhstan's third largest city, a warm-toned hub of bazaars, Soviet-era mosaics and a rebuilt old town near the Uzbek border. It has long served as the cultural and economic capital of the south, where plov houses and coffee shops sit side by side along avenues radiating from Ordabasy Square.",
+      "getting": "Most travellers fly into Shymkent International Airport (CIT), which connects to major cities in Kazakhstan and abroad, or arrive by train at the centrally located Shymkent Railway Station, which has services to Almaty, Turkistan and other regional hubs. From either arrival point, the city centre is reachable in well under an hour by taxi or local bus.",
+      "days": "Two to three days is enough to cover Shymkent's historic centre, markets and restaurants at an easy pace, with time left for a side trip to nearby Turkistan."
+    },
+    "ko": {
+      "blurb": "심켄트는 카자흐스탄에서 세 번째로 큰 도시로, 바자르와 소비에트 시대 모자이크, 그리고 우즈베키스탄 국경 인근에 복원된 구시가지가 어우러진 따뜻한 색채의 교통 요지다. 오래전부터 남부 지역의 문화·경제 중심지 역할을 해왔으며, 오르다바시 광장에서 사방으로 뻗어나가는 대로를 따라 플로프 식당과 카페가 나란히 늘어서 있다.",
+      "getting": "대부분의 여행자는 카자흐스탄 국내외 주요 도시와 연결되는 심켄트 국제공항(CIT)을 통해 입국하거나, 알마티와 투르키스탄 등 주변 지역으로 운행하는 열차가 서는 시내 중심가의 심켄트 기차역을 이용해 도착한다. 어느 쪽으로 도착하든 택시나 시내버스를 이용하면 한 시간이 채 걸리지 않아 시내 중심부에 닿을 수 있다.",
+      "days": "심켄트의 역사 지구와 시장, 식당가를 여유롭게 둘러보는 데는 2~3일이면 충분하며, 인근 투르키스탄으로의 당일 여행을 다녀올 시간도 남는다."
+    },
+    "ja": {
+      "blurb": "シムケントはカザフスタン第3の都市で、バザールやソビエト時代のモザイク、ウズベキスタン国境近くに復元された旧市街が織りなす、どこか温かみのある町だ。長らく南部の文化・経済の中心地として栄えてきたこの街では、オルダバサイ広場から放射状に延びる大通り沿いに、プロフ(ピラフ)を出す食堂とカフェが仲良く軒を連ねている。",
+      "getting": "多くの旅行者はシムケント国際空港(CIT)を利用して訪れる。カザフスタン国内の主要都市や海外とも結ばれている空港だ。あるいは、市の中心部にあるシムケント駅から鉄道で入る人も多く、アルマトイやトルキスタンなど周辺の主要都市とを結ぶ便がある。空港・駅のどちらから出発しても、タクシーや路線バスを使えば1時間もかからずに市街中心部へ到着できる。",
+      "days": "シムケントの歴史地区や市場、レストランをのんびり巡るなら2~3日あれば十分で、近郊のトルキスタンへ足を延ばす時間的余裕も残せる。"
+    },
+    "es": {
+      "blurb": "Shymkent es la tercera ciudad más grande de Kazajistán, un animado centro de bazares, mosaicos de la era soviética y un casco antiguo reconstruido cerca de la frontera con Uzbekistán. Durante mucho tiempo ha sido la capital cultural y económica del sur, donde casas de plov y cafeterías conviven a lo largo de las avenidas que irradian desde la plaza Ordabasy.",
+      "getting": "La mayoría de los viajeros llega en avión al Aeropuerto Internacional de Shymkent (CIT), conectado con las principales ciudades de Kazajistán y del extranjero, o en tren a la céntrica Estación Ferroviaria de Shymkent, con servicios hacia Almaty, Turkistán y otros núcleos regionales. Desde cualquiera de los dos puntos de llegada, el centro de la ciudad se alcanza en bastante menos de una hora en taxi o autobús local.",
+      "days": "Con dos o tres días es suficiente para recorrer con calma el centro histórico, los mercados y los restaurantes de Shymkent, y aún queda tiempo para una escapada a la cercana Turkistán."
+    },
+    "zh": {
+      "blurb": "希姆肯特是哈萨克斯坦第三大城市,色调温暖,这里既有热闹的集市，也有苏联时期的马赛克装饰，还有一座在乌兹别克斯坦边境附近重建的老城区。长久以来，它一直是南部地区的文化与经济中心，手抓饭馆与咖啡馆沿着从奥尔达巴斯广场延伸出去的大道并肩而立。",
+      "getting": "大多数旅行者选择飞抵希姆肯特国际机场（CIT），该机场与哈萨克斯坦国内主要城市及海外多地相通；也有人乘火车抵达位于市中心的希姆肯特火车站，这里有开往阿拉木图、突厥斯坦及其他周边城市的班次。无论从机场还是火车站出发，乘坐出租车或市内公交，都能在不到一小时内抵达市中心。",
+      "days": "两到三天的时间，足以悠闲地游览希姆肯特的历史老城、集市与各色餐馆，还能抽空前往附近的突厥斯坦来一趟短途旅行。"
+    }
   }
 }

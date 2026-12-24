@@ -44758,11 +44758,11 @@
   "at": "2026-12-23T08:30:05.575Z"
  },
  "ko/tashkent-new-year-s-tree-lighting-and-independence-square-celebrations": {
-  "hash": "1c18099a78db",
+  "hash": "71e4e76a678c",
   "score": 1,
   "registerBreak": false,
-  "worst": "남의 사진에 불쑥 끼어드는 것만큼 사람들의 눈총을 사기 쉬운 일도 없습니다.",
-  "at": "2026-12-24T07:39:07.316Z"
+  "worst": "남의 사진 속으로 끼어드는 것만큼 사람들의 눈총을 빨리 사는 일도 없습니다.",
+  "at": "2026-12-24T08:37:01.904Z"
  },
  "es/astana-zhetisu-park": {
   "hash": "e5113fac36be",
@@ -44819,5 +44819,82 @@
   "registerBreak": false,
   "worst": "以下几点小建议在这里很实用：",
   "at": "2026-12-24T07:39:27.689Z"
+ },
+ "es/tashkent-wtt-feeder-tashkent-2027": {
+  "hash": "cb1c81f2bbf5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "el ambiente del pabellón sube de tono y el público sigue cada punto con atención",
+  "at": "2026-12-24T08:36:59.764Z"
+ },
+ "ja/tashkent-wtt-feeder-tashkent-2027": {
+  "hash": "e796c463608b",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "フィーダーの出場選手は、実績ある国際選手に、若手プロや代表入りを目指す選手が加わる顔ぶれが一般的です。",
+  "at": "2026-12-24T08:37:00.882Z"
+ },
+ "ko/tashkent-wtt-feeder-tashkent-2027": {
+  "hash": "9ddde8efea68",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "경기장에서 보게 될 풍경도 이 등급에 따라 달라집니다.",
+  "at": "2026-12-24T08:37:05.268Z"
+ },
+ "zh/tashkent-wtt-feeder-tashkent-2027": {
+  "hash": "a444c69436c9",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "球在比赛状态时绝不起身。",
+  "at": "2026-12-24T08:37:09.672Z"
+ },
+ "es/almaty-cafe-apa-katya-gorelnik-visit-center": {
+  "hash": "21953bcbc89a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Por ahora mantiene el mismo horario todos los días de la semana, de 7am–10pm.",
+  "at": "2026-12-24T08:37:15.113Z"
+ },
+ "es/almaty-eastern-gate-indian-restaurant": {
+  "hash": "f8a9e9c3a3d0",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "Para los vegetarianos, esto cobra aquí más importancia que en la mayoría de las ciudades.",
+  "at": "2026-12-24T08:37:16.057Z"
+ },
+ "ja/almaty-cafe-apa-katya-gorelnik-visit-center": {
+  "hash": "1308c0cbb689",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "カフェはベースキャンプのつもりで使うとよいでしょう。",
+  "at": "2026-12-24T08:37:17.215Z"
+ },
+ "ja/almaty-eastern-gate-indian-restaurant": {
+  "hash": "ff45c0bb8737",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "豆料理とスパイス、そして羊肉の付け合わせではない野菜料理です。",
+  "at": "2026-12-24T08:37:23.327Z"
+ },
+ "ko/almaty-cafe-apa-katya-gorelnik-visit-center": {
+  "hash": "bf18d6467ec7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "산길에 오르기 전에 따뜻한 한 끼를 먹을 수 있다는 것만으로도 일찍 서두를 이유는 충분합니다.",
+  "at": "2026-12-24T08:37:40.962Z"
+ },
+ "zh/almaty-cafe-apa-katya-gorelnik-visit-center": {
+  "hash": "afd68aaa2cd1",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "虽然它就在阿拉木图最热闹的休闲公路之一旁边，知道这个地方的人却并不多。",
+  "at": "2026-12-24T08:37:41.979Z"
+ },
+ "zh/almaty-eastern-gate-indian-restaurant": {
+  "hash": "f66d7721fdbf",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "夜里离开时，可以坐在桌边就先叫好车。",
+  "at": "2026-12-24T08:37:51.450Z"
  }
 }

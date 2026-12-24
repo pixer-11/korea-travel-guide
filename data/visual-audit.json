@@ -1444,11 +1444,23 @@
   "reason": "publish gate: Lit exterior of restaurant building, representative hero shot",
   "at": "2026-12-23T08:18:02.082Z"
  },
+ "almaty-cafe-apa-katya-gorelnik-visit-center\u0001https://fastly.4sqi.net/img/general/original/29479936_4uH1GrnXPQq2OfC5gjiGQ4Twi0msDdKjWgjEvSSBFAg.jpg": {
+  "slug": "almaty-cafe-apa-katya-gorelnik-visit-center",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows cafe counter, staff, menu boards - representative interior view",
+  "at": "2026-12-24T08:21:43.160Z"
+ },
  "almaty-central-state-museum-of-the-republic-of-kazakhstan\u0001https://fastly.4sqi.net/img/general/original/92929197_qLNAin2ImS9FsDQulVy16-1x5Fs6G3lqXwhBGyn_V5g.jpg": {
   "slug": "almaty-central-state-museum-of-the-republic-of-kazakhstan",
   "verdict": "MATCH",
   "reason": "publish gate: Exterior view of museum building with domes, representative hero",
   "at": "2026-12-23T08:18:01.750Z"
+ },
+ "almaty-eastern-gate-indian-restaurant\u0001https://fastly.4sqi.net/img/general/original/4329344_HNj3pOhg1A3n59vK7nptr4zcU5HUg0YHowX33edzPjM.jpg": {
+  "slug": "almaty-eastern-gate-indian-restaurant",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior storefront with signage, terrace, representative hero shot",
+  "at": "2026-12-24T08:21:42.922Z"
  },
  "almaty-isu-four-continents-figure-skating-championships-2027\u0001https://upload.wikimedia.org/wikipedia/commons/4/4b/ISU_Four_Continents_Speed_Skating_Championships_2022_Centre_de_glaces_Quebec_14.jpg": {
   "slug": "almaty-isu-four-continents-figure-skating-championships-2027",
@@ -1976,11 +1988,29 @@
   "reason": "patrol reject: Indoor event/stage unrelated to Astana athletics venue",
   "at": "2026-12-23T21:29:46.370Z"
  },
+ "astana-astana-opera\u0001https://fastly.4sqi.net/img/general/original/15049780_UtuTJYRApi_Fj88Z43jvXlHByoNbiv7ifxYKnuRnygc.jpg": {
+  "slug": "astana-astana-opera",
+  "verdict": "MATCH",
+  "reason": "publish gate: Lit Astana Opera facade clearly shown at night",
+  "at": "2026-12-24T08:21:42.866Z"
+ },
+ "astana-hazrat-sultan-mosque\u0001https://fastly.4sqi.net/img/general/original/74843966_kdLmrpQqmI9LfdiZ79h16g9yPeZi_dxci31dvtLfu-g.jpg": {
+  "slug": "astana-hazrat-sultan-mosque",
+  "verdict": "MATCH",
+  "reason": "publish gate: Lit mosque exterior with minarets, recognizable hero shot",
+  "at": "2026-12-24T08:21:42.810Z"
+ },
  "astana-lovers-park\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Astana-2021-10_-_3.jpg/1920px-Astana-2021-10_-_3.jpg": {
   "slug": "astana-lovers-park",
   "verdict": "MATCH",
   "reason": "publish gate: Shows Lovers Park statue and surroundings in Astana",
   "at": "2026-12-22T08:12:14.911Z"
+ },
+ "astana-ma-famille\u0001https://fastly.4sqi.net/img/general/original/17644912_odo-QfTyAUTAX61dHC2WrViht9tLhuhXoQOIvwm50Yo.jpg": {
+  "slug": "astana-ma-famille",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior storefront with signage shows actual venue facade",
+  "at": "2026-12-24T08:21:43.109Z"
  },
  "astana-wonderland-astana-winter-festival\u0001https://upload.wikimedia.org/wikipedia/commons/4/42/Last_Day_in_Wonderland_Group_profo_2026.jpg": {
   "slug": "astana-wonderland-astana-winter-festival",
@@ -9019,6 +9049,12 @@
   "verdict": "MATCH",
   "reason": "publish gate: Representative canyon landscape with rock formations and path",
   "at": "2026-12-22T08:12:14.604Z"
+ },
+ "charyn-laffa\u0001https://fastly.4sqi.net/img/general/original/30976905_8n4W4iKM9aLGLDkR-Rb4paiwewJUoSPGrpUlVbtnh6w.jpg": {
+  "slug": "charyn-laffa",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows venue interior seating, bar area, representative of place",
+  "at": "2026-12-24T08:21:43.212Z"
  },
  "chengdu-anshun-bridge\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Anshun_Bridge_Jin_River_Chengdu_night_2026_dllu.jpg/1920px-Anshun_Bridge_Jin_River_Chengdu_night_2026_dllu.jpg": {
   "slug": "chengdu-anshun-bridge",
@@ -20737,6 +20773,12 @@
   "reason": "patrol replace: Performers on stage at concert event",
   "at": "2026-12-16T21:30:28.527Z"
  },
+ "karaganda-dolce-city-cafe\u0001https://fastly.4sqi.net/img/general/original/35071502_H1fK4zO2QlL53ihYrFDQluBPHYxyMnhORotAnmQbhNY.jpg": {
+  "slug": "karaganda-dolce-city-cafe",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows cafe interior with seating and bar area",
+  "at": "2026-12-24T08:21:43.271Z"
+ },
  "karaganda-karagandy-zoo\u0001https://fastly.4sqi.net/img/general/original/34408156_ESBLxSvtpstzl3Zi2btJeze8HMuNFX-t0tb0QFM8AHI.jpg": {
   "slug": "karaganda-karagandy-zoo",
   "verdict": "MATCH",
@@ -26493,6 +26535,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Modern upscale bar interior, Philippines aesthetic fits",
   "at": "2026-10-25T22:00:04.078Z"
+ },
+ "mangystau-barashka-dine-drink\u0001https://fastly.4sqi.net/img/general/original/451242466_UVZtU30XK7L-NcXADrvNPK7QV-82JEPYcPqBdKrFG_8.jpg": {
+  "slug": "mangystau-barashka-dine-drink",
+  "verdict": "MATCH",
+  "reason": "publish gate: Interior dining room matching article's described restaurant decor",
+  "at": "2026-12-24T08:21:43.030Z"
  },
  "mangystau-sherkala\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Sherqala.jpg/1920px-Sherqala.jpg": {
   "slug": "mangystau-sherkala",
@@ -33956,6 +34004,12 @@
   "reason": "publish gate: Exterior of Alpenhof building with visible signage, entrance",
   "at": "2026-12-23T08:18:01.978Z"
  },
+ "pavlodar-historical-and-regional-studies-museum-of-pavlodar-province\u0001https://upload.wikimedia.org/wikipedia/commons/1/19/Harmonium_-_Grigory_Potanin_Historical_and_Regional_Studies_Museum_of_Pavlodar_Province_%282023-01_by_mtsucan_%40_Flickr_52639556352%29.jpg": {
+  "slug": "pavlodar-historical-and-regional-studies-museum-of-pavlodar-province",
+  "verdict": "MATCH",
+  "reason": "publish gate: Antique pump organ exhibit plausible in regional history museum",
+  "at": "2026-12-24T08:21:42.739Z"
+ },
  "pavlodar-mashkhur-zhusup-mosque\u0001https://upload.wikimedia.org/wikipedia/commons/6/69/Mashkhur-Zhusup_Mosque.png": {
   "slug": "pavlodar-mashkhur-zhusup-mosque",
   "verdict": "MATCH",
@@ -39287,6 +39341,18 @@
   "verdict": "MATCH",
   "reason": "event publish gate: Shows Shirakawa-go village venue, snowy daytime, no light-up visible",
   "at": "2026-12-09T20:54:17.655Z"
+ },
+ "shymkent-kok-saray\u0001https://fastly.4sqi.net/img/general/original/13086716_JP5_ZHtbPQmY5qE4vq6ICfThcMYbHIx2NxcS4ZOneX0.jpg": {
+  "slug": "shymkent-kok-saray",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows restaurant entrance with signage, matching venue name",
+  "at": "2026-12-24T08:21:42.978Z"
+ },
+ "shymkent-procoffee\u0001https://fastly.4sqi.net/img/general/original/135082019_OUHaoaS8I1AJTKGOQ1RsseaxsuG3031btck3YAjnbIA.jpg": {
+  "slug": "shymkent-procoffee",
+  "verdict": "MATCH",
+  "reason": "publish gate: Shows cafe counter, signage, and interior ambiance",
+  "at": "2026-12-24T08:21:43.329Z"
  },
  "siargao-cloud-9-surfing-area\u0001https://fastly.4sqi.net/img/general/original/15266569_9L8y5XQYXbihBmkPY1-V6R0LxYlFWm94IxPh2K6PW1o.jpg": {
   "slug": "siargao-cloud-9-surfing-area",

@@ -2,8 +2,8 @@
  "_note": "Per-topic search→post yield, written by scripts/generate.mjs (scripts/lib/topic-yield.mjs). Seeded 2026-08-23 from the 08-17..23 publish/bulk logs; counts halve past 200 so recent runs weigh more.",
  "topics": {
   "local restaurant": {
-   "attempts": 186,
-   "hits": 21
+   "attempts": 190,
+   "hits": 24
   },
   "historic site": {
    "attempts": 130,
@@ -54,16 +54,16 @@
    "hits": 4
   },
   "hidden gem": {
-   "attempts": 119,
-   "hits": 63
+   "attempts": 125,
+   "hits": 64
   },
   "breakfast": {
    "attempts": 78,
    "hits": 7
   },
   "trendy cafe": {
-   "attempts": 182,
-   "hits": 15
+   "attempts": 193,
+   "hits": 20
   },
   "street food": {
    "attempts": 154,
@@ -1536,7 +1536,43 @@
   "Lake Kaindy": {
    "attempts": 1,
    "hits": 1
+  },
+  "Khan Shatyr": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "National Museum of the Republic of Kazakhstan": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Astana Grand Mosque": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Palace of Peace and Reconciliation": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Abai Museum": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Mausoleum of Khoja Ahmed Yasawi": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Central State Museum of Kazakhstan": {
+   "attempts": 1,
+   "hits": 0
+  },
+  "Hazrat Sultan Mosque": {
+   "attempts": 1,
+   "hits": 1
+  },
+  "Astana Opera": {
+   "attempts": 1,
+   "hits": 1
   }
  },
- "updated": "2026-12-24T07:27:37.053Z"
+ "updated": "2026-12-24T08:21:43.357Z"
 }
