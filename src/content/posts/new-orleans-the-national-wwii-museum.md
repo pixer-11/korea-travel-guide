@@ -1,6 +1,9 @@
 ---
 title: 'The National WWII Museum: New Orleans Travel Guide (4.8★)'
-description: The National WWII Museum sits in New Orleans' Warehouse District at 945 Magazine St, open daily 9am–5pm. 4.8★ (30,478 reviews). What visitors say, hours, and tips.
+description: >-
+  The National WWII Museum sits in New Orleans' Warehouse District at 945
+  Magazine St, open daily 9am–5pm. 4.8★ (31,168 reviews). What visitors say,
+  hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -24,7 +27,7 @@ place:
   name: The National WWII Museum
   address: '945 Magazine St, New Orleans, LA 70130, USA'
   rating: 4.8
-  userRatingsTotal: 30478
+  userRatingsTotal: 31168
   googleMapsUrl: >-
     https://maps.google.com/?cid=9609115709056296554&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -67,7 +70,7 @@ quickAnswer: >-
 faq: []
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-21'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 

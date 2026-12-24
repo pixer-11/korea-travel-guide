@@ -1,6 +1,9 @@
 ---
 title: 'Pantheon: Rome Travel Guide (4.8★)'
-description: The Pantheon in Rome sits on Piazza della Rotonda in the historic centre, open daily 9am to 7pm, and it's free to walk in. 4.8★ (291,627 reviews). What visitors say, hours, and tips.
+description: >-
+  The Pantheon in Rome sits on Piazza della Rotonda in the historic centre, open
+  daily 9am to 7pm, and it's free to walk in. 4.8★ (294,907 reviews). What
+  visitors say, hours, and tips.
 country: Italy
 region: Rome
 category: attraction
@@ -27,7 +30,7 @@ place:
   name: Pantheon
   address: 'Piazza della Rotonda, 00186 Roma RM, Italy'
   rating: 4.8
-  userRatingsTotal: 291627
+  userRatingsTotal: 294907
   googleMapsUrl: >-
     https://maps.google.com/?cid=14614574390750662188&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -78,7 +81,7 @@ faq:
       for an affordable coffee than the cafés directly on the square.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-08'
+updatedDate: '2026-12-24'
 ---
 
 Nothing else standing from ancient Rome does what this building does: it still has its original roof. The dome, poured in unreinforced concrete around 118-125 AD under Hadrian, remains the world's largest unreinforced concrete dome. At its centre is the oculus, a nine-metre circular opening that is the only source of light and, when it rains, the only source of water hitting the marble floor below.

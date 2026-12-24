@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: paris-eiffel-tower
-srcHash: '26b3bce0f78a'
+srcHash: '56928a82e911'
 title: 'Torre Eiffel: guía de viaje de París'
-description: La Torre Eiffel abre todos los días del año. Las entradas con ascensor se pueden reservar por internet con hasta 60 días de antelación. Llegue antes de las 11am para encontrar menos cola y quédese de noche para verla destellar a cada hora en punto. 4.7★ (499,212 reseñas).
+description: La Torre Eiffel abre todos los días del año. Las entradas con ascensor se pueden reservar por internet con hasta 60 días de antelación. Llegue antes de las 11am para encontrar menos cola y quédese de noche para verla destellar a cada hora en punto. 4.7★ (502,514 reseñas).
 quickAnswer: 'Reserve cuanto antes la entrada con hora en la web oficial: las de ascensor salen a la venta 60 días antes. Cualquier día de la semana, lo más tranquilo es antes de las 11am; los sábados y domingos hay mucha gente de 2pm a 11pm. Calcule al menos dos horas y media para subir hasta arriba. La estación más cercana es Champ de Mars–Tour Eiffel, del RER C, a 5 minutos a pie. Desde Bir-Hakeim, en la línea 6 del metro, son unos 10 minutos.'
 faq:
   - q: ¿Cómo se llega a la Torre Eiffel en metro?

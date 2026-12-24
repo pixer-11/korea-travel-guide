@@ -1,6 +1,10 @@
 ---
 title: 'Central Park: New York Travel Guide (4.8★)'
-description: Central Park is open daily from 6am to 1am, and the calmest stretch to walk it is early (roughly 7am to 11am on weekdays) before the loop road fills with runners, tour groups and picnic blankets. 4.8★ (302,758 reviews). What visitors say, hours, and tips.
+description: >-
+  Central Park is open daily from 6am to 1am, and the calmest stretch to walk it
+  is early (roughly 7am to 11am on weekdays) before the loop road fills with
+  runners, tour groups and picnic blankets. 4.8★ (304,647 reviews). What
+  visitors say, hours, and tips.
 country: United States
 region: New York
 category: attraction
@@ -26,7 +30,7 @@ place:
   name: Central Park
   address: 'New York, NY, USA'
   rating: 4.8
-  userRatingsTotal: 302758
+  userRatingsTotal: 304647
   googleMapsUrl: >-
     https://maps.google.com/?cid=13393458397880860953&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -71,7 +75,13 @@ place:
 tags:
   - new york
   - Central Park
-quickAnswer: Central Park is open daily from 6am to 1am, and the calmest stretch to walk it is early (roughly 7am to 11am on weekdays) before the loop road fills with runners, tour groups and picnic blankets. Enter near 72nd Street on the West or East Side to hit Bethesda Terrace, the Mall and the Lake within a 20-minute walk. Avoid weekend afternoons between 12pm and 7pm, when the park is at its busiest.
+quickAnswer: >-
+  Central Park is open daily from 6am to 1am, and the calmest stretch to walk it
+  is early (roughly 7am to 11am on weekdays) before the loop road fills with
+  runners, tour groups and picnic blankets. Enter near 72nd Street on the West
+  or East Side to hit Bethesda Terrace, the Mall and the Lake within a 20-minute
+  walk. Avoid weekend afternoons between 12pm and 7pm, when the park is at its
+  busiest.
 faq:
   - q: What are Central Park's opening hours?
     a: >-
@@ -100,7 +110,7 @@ faq:
       charge their own separate fees.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-23'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 

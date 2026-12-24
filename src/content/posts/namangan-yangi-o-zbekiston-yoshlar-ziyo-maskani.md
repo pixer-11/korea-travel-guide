@@ -1,60 +1,92 @@
 ---
-title: "Yangi O'zbekiston - Yoshlar ziyo maskani: Namangan Travel Guide"
-description: "Yangi O'zbekiston - Yoshlar ziyo maskani is a youth library and reading centre on Islama Karimova street in Namangan, Uzbekistan, a short taxi ride from the city's central bazaar district."
-country: "Uzbekistan"
-region: "Namangan"
-category: "hidden-gem"
-pubDate: "2026-09-21T14:22:28.151Z"
+title: 'Yangi O''zbekiston - Yoshlar ziyo maskani: Namangan Travel Guide'
+description: >-
+  Yangi O'zbekiston - Yoshlar ziyo maskani is a youth library and reading centre
+  on Islama Karimova street in Namangan, Uzbekistan, a short taxi ride from the
+  city's central bazaar district.
+country: Uzbekistan
+region: Namangan
+category: hidden-gem
+pubDate: '2026-09-21T14:22:28.151Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Yangi_O%CA%BBzbekiston_-_Yoshlar_Ziyo_Maskani.jpg/3840px-Yangi_O%CA%BBzbekiston_-_Yoshlar_Ziyo_Maskani.jpg"
-  credit: "Photo: Alpasli / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Yangi_O%CA%BBzbekiston_-_Yoshlar_Ziyo_Maskani.jpg"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Yangi_O%CA%BBzbekiston_-_Yoshlar_Ziyo_Maskani.jpg/3840px-Yangi_O%CA%BBzbekiston_-_Yoshlar_Ziyo_Maskani.jpg
+  credit: 'Photo: Alpasli / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Yangi_O%CA%BBzbekiston_-_Yoshlar_Ziyo_Maskani.jpg
+  via: act
   focus:
     x: 50
-    y: 45
+    'y': 45
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/d/dc/Yangi_o%27zbekistan_-_Yoshlar_ziyo_maskani.jpg"
-    credit: "Photo: G'aniyeva Mubinaxon / Wikimedia Commons (CC0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Yangi_o%27zbekistan_-_Yoshlar_ziyo_maskani.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/d/dc/Yangi_o%27zbekistan_-_Yoshlar_ziyo_maskani.jpg
+    credit: 'Photo: G''aniyeva Mubinaxon / Wikimedia Commons (CC0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Yangi_o%27zbekistan_-_Yoshlar_ziyo_maskani.jpg
 place:
-  id: "ChIJR7LwSoNLuzgRNNw1VQtzZ3Q"
-  name: "Yangi O'zbekiston - Yoshlar ziyo maskani"
-  address: "Республика Узбекистан, Наманганская область г. Наманган, улица Ислама Каримова, д, Namangan, Namangan Region, Uzbekistan"
+  id: ChIJR7LwSoNLuzgRNNw1VQtzZ3Q
+  name: Yangi O'zbekiston - Yoshlar ziyo maskani
+  address: >-
+    Республика Узбекистан, Наманганская область г. Наманган, улица Ислама
+    Каримова, д, Namangan, Namangan Region, Uzbekistan
   rating: 4.6
-  userRatingsTotal: 53
-  googleMapsUrl: "https://maps.google.com/?cid=8387799323512265780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 54
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=8387799323512265780&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 41.0011571
   lng: 71.60552040000002
-  phone: "+998 97 830 10 00"
+  phone: +998 97 830 10 00
   openingHours:
-    - "Monday: 9:00 AM – 8:00 PM"
-    - "Tuesday: 9:00 AM – 8:00 PM"
-    - "Wednesday: 9:00 AM – 8:00 PM"
-    - "Thursday: 9:00 AM – 8:00 PM"
-    - "Friday: 9:00 AM – 8:00 PM"
-    - "Saturday: 9:00 AM – 6:00 PM"
-    - "Sunday: Closed"
+    - 'Monday: 9:00 AM – 8:00 PM'
+    - 'Tuesday: 9:00 AM – 8:00 PM'
+    - 'Wednesday: 9:00 AM – 8:00 PM'
+    - 'Thursday: 9:00 AM – 8:00 PM'
+    - 'Friday: 9:00 AM – 8:00 PM'
+    - 'Saturday: 9:00 AM – 6:00 PM'
+    - 'Sunday: Closed'
 tags:
-  - "namangan"
-  - "bookshop"
-quickAnswer: "Yangi O'zbekiston - Yoshlar ziyo maskani is a youth library and reading centre on Islama Karimova street in Namangan, Uzbekistan, a short taxi ride from the city's central bazaar district. It's open daily except Sunday, with shorter Saturday hours, and stays genuinely quiet since it sits well outside the usual tourist route through the Fergana Valley. Best treated as a one-hour stop to see how a provincial Uzbek city invests in its young readers, not a headline sight."
+  - namangan
+  - bookshop
+quickAnswer: >-
+  Yangi O'zbekiston - Yoshlar ziyo maskani is a youth library and reading centre
+  on Islama Karimova street in Namangan, Uzbekistan, a short taxi ride from the
+  city's central bazaar district. It's open daily except Sunday, with shorter
+  Saturday hours, and stays genuinely quiet since it sits well outside the usual
+  tourist route through the Fergana Valley. Best treated as a one-hour stop to
+  see how a provincial Uzbek city invests in its young readers, not a headline
+  sight.
 faq:
-  - q: "How do I get to Yangi O'zbekiston - Yoshlar ziyo maskani in Namangan?"
-    a: "It's on Islama Karimova street in central Namangan. There's no metro in the city, so a taxi or the Yandex Go rideshare app is the most reliable way in; local marshrutka minibuses also pass through the central district."
-  - q: "What are the opening hours?"
-    a: "It's open 9:00 AM to 8:00 PM Monday through Friday, 9:00 AM to 6:00 PM on Saturday, and closed all day Sunday."
-  - q: "Is this a tourist attraction or a working library?"
-    a: "It's a working youth library and reading centre (a 'ziyo maskani') used by local students, not a museum or tourist site, so expect no English signage or visitor amenities."
-  - q: "How much time should I plan for a visit?"
-    a: "Twenty to forty minutes is enough for most visitors, since it's a functional civic building rather than a sight with exhibits to work through."
-  - q: "What else is nearby in Namangan worth combining with this stop?"
-    a: "Namangan's central bazaar and other civic buildings along Islama Karimova street are within easy reach, and it fits naturally into a broader Fergana Valley day trip that might also include Andijan or Fergana city."
+  - q: How do I get to Yangi O'zbekiston - Yoshlar ziyo maskani in Namangan?
+    a: >-
+      It's on Islama Karimova street in central Namangan. There's no metro in
+      the city, so a taxi or the Yandex Go rideshare app is the most reliable
+      way in; local marshrutka minibuses also pass through the central district.
+  - q: What are the opening hours?
+    a: >-
+      It's open 9:00 AM to 8:00 PM Monday through Friday, 9:00 AM to 6:00 PM on
+      Saturday, and closed all day Sunday.
+  - q: Is this a tourist attraction or a working library?
+    a: >-
+      It's a working youth library and reading centre (a 'ziyo maskani') used by
+      local students, not a museum or tourist site, so expect no English signage
+      or visitor amenities.
+  - q: How much time should I plan for a visit?
+    a: >-
+      Twenty to forty minutes is enough for most visitors, since it's a
+      functional civic building rather than a sight with exhibits to work
+      through.
+  - q: What else is nearby in Namangan worth combining with this stop?
+    a: >-
+      Namangan's central bazaar and other civic buildings along Islama Karimova
+      street are within easy reach, and it fits naturally into a broader Fergana
+      Valley day trip that might also include Andijan or Fergana city.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Namangan doesn't get many foreign visitors who wander past its civic buildings on purpose. Yangi O'zbekiston - Yoshlar ziyo maskani, whose name translates roughly as "New Uzbekistan: Youth Enlightenment Space," is exactly that kind of building: a public library aimed at young readers, tucked along Islama Karimova street in the regional capital of the Namangan Region.

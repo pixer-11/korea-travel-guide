@@ -1,43 +1,50 @@
 ---
-title: "Kowloon Park: Tsim Sha Tsui Travel Guide (4.4★)"
-description: Kowloon Park in Tsim Sha Tsui is the green break behind Nathan Road, a short walk from Tsim Sha Tsui MTR Exit A1, open daily from 5am to midnight. 4.4★ (1,822 reviews). What visitors say, hours, and tips.
-country: "Hong Kong"
-region: "Tsim Sha Tsui"
-category: "attraction"
-pubDate: "2026-09-21T07:38:56.194Z"
+title: 'Kowloon Park: Tsim Sha Tsui Travel Guide (4.5★)'
+description: >-
+  Kowloon Park in Tsim Sha Tsui is the green break behind Nathan Road, a short
+  walk from Tsim Sha Tsui MTR Exit A1, open daily from 5am to midnight. 4.5★
+  (1,933 reviews). What visitors say, hours, and tips.
+country: Hong Kong
+region: Tsim Sha Tsui
+category: attraction
+pubDate: '2026-09-21T07:38:56.194Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/2013-08-06_06-44-02_Wikimania.jpg/1920px-2013-08-06_06-44-02_Wikimania.jpg"
-  credit: "Photo: Manuel Schneider / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:2013-08-06_06-44-02_Wikimania.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/2013-08-06_06-44-02_Wikimania.jpg/1920px-2013-08-06_06-44-02_Wikimania.jpg
+  credit: 'Photo: Manuel Schneider / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:2013-08-06_06-44-02_Wikimania.jpg'
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kowloon_Park%2C_Tsim_Sha_Tsui%2C_Kowloon%2C_Hong_Kong_-_DSC00655.JPG/3840px-Kowloon_Park%2C_Tsim_Sha_Tsui%2C_Kowloon%2C_Hong_Kong_-_DSC00655.JPG"
-    credit: "Photo: Daderot / Wikimedia Commons (CC0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Kowloon_Park,_Tsim_Sha_Tsui,_Kowloon,_Hong_Kong_-_DSC00655.JPG"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Kowloon_Park%2C_Tsim_Sha_Tsui%2C_Kowloon%2C_Hong_Kong_-_DSC00655.JPG/3840px-Kowloon_Park%2C_Tsim_Sha_Tsui%2C_Kowloon%2C_Hong_Kong_-_DSC00655.JPG
+    credit: 'Photo: Daderot / Wikimedia Commons (CC0)'
+    license: wikimedia
+    source: >-
+      https://commons.wikimedia.org/wiki/File:Kowloon_Park,_Tsim_Sha_Tsui,_Kowloon,_Hong_Kong_-_DSC00655.JPG
 place:
-  id: "ChIJd8rg21wBBDQR7AunDXFnpQ8"
-  name: "Kowloon Park"
-  address: "22 Austin Rd, Tsim Sha Tsui, Kowloon, Hong Kong"
-  rating: 4.4
-  userRatingsTotal: 1822
-  googleMapsUrl: "https://maps.google.com/?cid=1127421016984194028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  id: ChIJd8rg21wBBDQR7AunDXFnpQ8
+  name: Kowloon Park
+  address: '22 Austin Rd, Tsim Sha Tsui, Kowloon, Hong Kong'
+  rating: 4.5
+  userRatingsTotal: 1933
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=1127421016984194028&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.300392799999997
   lng: 114.1707929
   openingHours:
-    - "Monday: 5:00 AM – 12:00 AM"
-    - "Tuesday: 5:00 AM – 12:00 AM"
-    - "Wednesday: 5:00 AM – 12:00 AM"
-    - "Thursday: 5:00 AM – 12:00 AM"
-    - "Friday: 5:00 AM – 12:00 AM"
-    - "Saturday: 5:00 AM – 12:00 AM"
-    - "Sunday: 5:00 AM – 12:00 AM"
+    - 'Monday: 5:00 AM – 12:00 AM'
+    - 'Tuesday: 5:00 AM – 12:00 AM'
+    - 'Wednesday: 5:00 AM – 12:00 AM'
+    - 'Thursday: 5:00 AM – 12:00 AM'
+    - 'Friday: 5:00 AM – 12:00 AM'
+    - 'Saturday: 5:00 AM – 12:00 AM'
+    - 'Sunday: 5:00 AM – 12:00 AM'
   busyness:
-    updated: 2026-09-21
+    updated: 2026-09-21T00:00:00.000Z
     weekdayQuiet:
       - 22
     weekendQuiet:
@@ -54,24 +61,43 @@ place:
       - 16
       - 17
       - 18
-    venueId: "ven_3851706e4658446e7541375251444242773132677238644a496843"
+    venueId: ven_3851706e4658446e7541375251444242773132677238644a496843
 tags:
-  - "tsim sha tsui"
-  - "park"
-quickAnswer: "Kowloon Park in Tsim Sha Tsui is the green break behind Nathan Road, a short walk from Tsim Sha Tsui MTR Exit A1, open daily from 5am to midnight. It's calmest very early or late (10pm–11pm on weekdays is the quiet stretch), while 10am–7pm on weekends draws the heaviest crowds. Set aside 45 minutes to 90 minutes to cover the aviary, the swimming pool complex, and the flamingo pond."
+  - tsim sha tsui
+  - park
+quickAnswer: >-
+  Kowloon Park in Tsim Sha Tsui is the green break behind Nathan Road, a short
+  walk from Tsim Sha Tsui MTR Exit A1, open daily from 5am to midnight. It's
+  calmest very early or late (10pm–11pm on weekdays is the quiet stretch), while
+  10am–7pm on weekends draws the heaviest crowds. Set aside 45 minutes to 90
+  minutes to cover the aviary, the swimming pool complex, and the flamingo pond.
 faq:
-  - q: "How do I get to Kowloon Park from the MTR?"
-    a: "Take Tsim Sha Tsui MTR Station Exit A1 and walk a couple of minutes along Nathan Road to the main gate near the Kowloon Mosque."
-  - q: "What are the opening hours?"
-    a: "Kowloon Park is open daily from 5:00 AM to midnight, every day of the week including weekends."
-  - q: "When is the quietest time to visit?"
-    a: "On weekdays, 10pm to 11pm is the calmest stretch in the forecast. On weekends, mornings from around 7am before 11am are noticeably lighter than midday."
-  - q: "How long should I plan to spend there?"
-    a: "Most visitors spend 45 minutes to 90 minutes covering the aviary, sculpture walk, and flamingo pond, longer if you swim or catch the Sunday Kung Fu Corner performances."
-  - q: "What's nearby if I want to combine the visit?"
-    a: "The Hong Kong Science Museum and Hong Kong Museum of History are a short walk north, while the Star Ferry pier and Tsim Sha Tsui Promenade are a flat walk south."
+  - q: How do I get to Kowloon Park from the MTR?
+    a: >-
+      Take Tsim Sha Tsui MTR Station Exit A1 and walk a couple of minutes along
+      Nathan Road to the main gate near the Kowloon Mosque.
+  - q: What are the opening hours?
+    a: >-
+      Kowloon Park is open daily from 5:00 AM to midnight, every day of the week
+      including weekends.
+  - q: When is the quietest time to visit?
+    a: >-
+      On weekdays, 10pm to 11pm is the calmest stretch in the forecast. On
+      weekends, mornings from around 7am before 11am are noticeably lighter than
+      midday.
+  - q: How long should I plan to spend there?
+    a: >-
+      Most visitors spend 45 minutes to 90 minutes covering the aviary,
+      sculpture walk, and flamingo pond, longer if you swim or catch the Sunday
+      Kung Fu Corner performances.
+  - q: What's nearby if I want to combine the visit?
+    a: >-
+      The Hong Kong Science Museum and Hong Kong Museum of History are a short
+      walk north, while the Star Ferry pier and Tsim Sha Tsui Promenade are a
+      flat walk south.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Kowloon Park sits on land that was a British Army barracks until the 1960s, wedged between Nathan Road's shopping strip and the Kowloon Mosque. Walk in from Haiphong Road or Austin Road and the traffic noise drops away within a few steps, replaced by the low chatter of the walk-in aviary and the splash from the outdoor pool complex.

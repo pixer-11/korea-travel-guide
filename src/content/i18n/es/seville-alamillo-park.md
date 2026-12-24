@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seville-alamillo-park
-srcHash: 'c224df148de8'
+srcHash: '2c97ea628ffc'
 title: 'Parque del Alamillo: guía de viaje de Sevilla (4,6★)'
-description: 'El Parque del Alamillo, en Sevilla, es una extensa zona verde en la orilla oeste del Guadalquivir, dividida en dos mitades por el antiguo cauce del río. 4,6★ (11.029 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El Parque del Alamillo, en Sevilla, es una extensa zona verde en la orilla oeste del Guadalquivir, dividida en dos mitades por el antiguo cauce del río. 4,6★ (11.089 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque del Alamillo, en Sevilla, es una extensa zona verde en la orilla oeste del Guadalquivir, dividida en dos mitades por el antiguo cauce del río. Abre todos los días de 7:00 a 22:00, y conviene visitarlo temprano: entre semana, de 7:00 a 10:00, o los fines de semana, de 7:00 a 9:00, son las franjas tranquilas antes de que lleguen las multitudes a partir de las 11:00. Se puede alquilar una bicicleta, recorrer los senderos del humedal o llevar un picnic; conviene reservar al menos dos horas para la visita.'
 faq:
   - q: ¿Cómo se llega al Parque del Alamillo desde el centro de Sevilla?

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: washington-dc-baked-wired
-srcHash: 'cc3e6596ff78'
+srcHash: '71591868c54a'
 title: 'Baked & Wired: Guía de viaje de Washington DC (4.5★)'
-description: 'Baked & Wired es una panadería y cafetería en Thomas Jefferson Street NW, en Georgetown, Washington DC, conocida por sus enormes cupcakes y su granola característica. 4.5★ (3,826 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Baked & Wired es una panadería y cafetería en Thomas Jefferson Street NW, en Georgetown, Washington DC, conocida por sus enormes cupcakes y su granola característica. 4.5★ (3,867 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Baked & Wired es una panadería y cafetería en Thomas Jefferson Street NW, en Georgetown, Washington DC, conocida por sus enormes cupcakes y su granola característica. Abre todos los días de 8am a 4pm, y el momento más tranquilo es justo a la apertura: de 8am a 10am entre semana, y de 8am a 9am los fines de semana. Después de las 9am, los fines de semana se llenan rápido y siguen concurridos hasta el cierre.'
 faq:
   - q: ¿Por qué es conocido Baked & Wired?

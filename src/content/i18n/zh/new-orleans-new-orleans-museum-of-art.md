@@ -1,9 +1,9 @@
 ---
 lang: zh
 slug: new-orleans-new-orleans-museum-of-art
-srcHash: '4ceb62b6387d'
+srcHash: '3ef14c5b5850'
 title: 新奥尔良艺术博物馆（NOMA）旅行指南（4.7★）
-description: NOMA坐落在市中区（Mid-City）城市公园（City Park）边缘，是一栋收藏逾4万件藏品的博艺复兴风格建筑，藏品从法贝热彩蛋到日本江户时代屏风应有尽有。4.7★（5,398条评价）。看看游客怎么说，附开放时间与实用建议。
+description: NOMA坐落在市中区（Mid-City）城市公园（City Park）边缘，是一栋收藏逾4万件藏品的博艺复兴风格建筑，藏品从法贝热彩蛋到日本江户时代屏风应有尽有。4.7★（5,480条评价）。看看游客怎么说，附开放时间与实用建议。
 quickAnswer: NOMA坐落在市中区（Mid-City）城市公园（City Park）边缘，是一栋博艺复兴风格建筑，收藏逾4万件藏品，从法贝热彩蛋到日本江户时代屏风应有尽有。建议预留两到三小时参观，之后可直接走进毗邻的西德尼与瓦尔达·贝斯托夫雕塑园（Sydney and Walda Besthoff Sculpture Garden）。博物馆周一闭馆，想避开周末人潮的话，不妨选周二或周四上午前往。
 faq:
   - q: 参观NOMA应该预留多长时间？

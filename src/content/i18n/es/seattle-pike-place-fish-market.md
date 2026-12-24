@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seattle-pike-place-fish-market
-srcHash: 'c9769f1ca820'
+srcHash: 'e5a6ffcf3d86'
 title: 'Pike Place Fish Market: guía de viaje de Seattle (4,6★)'
-description: 'Pike Place Fish Market está justo dentro de la galería principal de Pike Place Market, en el centro de Seattle, en la esquina de Pike St y Pike Place. 4,6★ (4.491 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'Pike Place Fish Market está justo dentro de la galería principal de Pike Place Market, en el centro de Seattle, en la esquina de Pike St y Pike Place. 4,6★ (4.524 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Pike Place Fish Market está justo dentro de la galería principal de Pike Place Market, en el centro de Seattle, en la esquina de Pike St y Pike Place. Conviene ir apenas abre, entre las 7:00 y las 10:00 h en días laborables o entre las 7:00 y las 9:00 h los fines de semana, antes de que lleguen los grupos turísticos y se agolpe la multitud que viene a ver el lanzamiento de pescado, entre las 10:00 y las 17:00 h. Es un puesto de pescado en pleno funcionamiento, no un espectáculo montado para turistas, aunque el espectáculo sea auténtico.
 faq:
   - q: ¿Dónde está exactamente Pike Place Fish Market?

@@ -1,6 +1,9 @@
 ---
 title: 'Eiffel Tower: Paris Travel Guide'
-description: The Eiffel Tower is open every day of the year. Book lift tickets online up to 60 days ahead, come before 11am for the shortest queues, and stay after dark to see it sparkle on the hour. 4.7★ (499,212 reviews).
+description: >-
+  The Eiffel Tower is open every day of the year. Book lift tickets online up to
+  60 days ahead, come before 11am for the shortest queues, and stay after dark
+  to see it sparkle on the hour. 4.7★ (502,514 reviews).
 country: France
 region: Paris
 category: attraction
@@ -24,7 +27,7 @@ place:
   name: Eiffel Tower
   address: 'Av. Gustave Eiffel, 75007 Paris, France'
   rating: 4.7
-  userRatingsTotal: 499212
+  userRatingsTotal: 502514
   googleMapsUrl: >-
     https://maps.google.com/?cid=10222232094831998944&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -60,18 +63,41 @@ place:
 tags:
   - paris
   - Eiffel Tower
-quickAnswer: Book a timed ticket on the official website as early as you can. Lift tickets go on sale 60 days ahead. Before 11am is the quietest time on any day of the week, while Saturdays and Sundays stay busy from 2pm to 11pm. Allow at least 2.5 hours to go to the top. The closest station is Champ de Mars–Tour Eiffel on RER C, 5 minutes away on foot. From Bir-Hakeim on metro Line 6 it's about 10 minutes.
+quickAnswer: >-
+  Book a timed ticket on the official website as early as you can. Lift tickets
+  go on sale 60 days ahead. Before 11am is the quietest time on any day of the
+  week, while Saturdays and Sundays stay busy from 2pm to 11pm. Allow at least
+  2.5 hours to go to the top. The closest station is Champ de Mars–Tour Eiffel
+  on RER C, 5 minutes away on foot. From Bir-Hakeim on metro Line 6 it's about
+  10 minutes.
 faq:
   - q: How do I get to the Eiffel Tower by metro?
-    a: Take Line 6 to Bir-Hakeim and walk about 10 minutes, or Line 8 to École Militaire and walk about 15. RER C stops closer, at Champ de Mars–Tour Eiffel, 5 minutes from the tower. Trocadéro on Line 9 is about 20 minutes away, but you come out of the station at the best-known view of the tower.
+    a: >-
+      Take Line 6 to Bir-Hakeim and walk about 10 minutes, or Line 8 to École
+      Militaire and walk about 15. RER C stops closer, at Champ de Mars–Tour
+      Eiffel, 5 minutes from the tower. Trocadéro on Line 9 is about 20 minutes
+      away, but you come out of the station at the best-known view of the tower.
   - q: Should I book tickets in advance?
-    a: Yes. You pick a date and time on the official website. Lift tickets go on sale 60 days ahead, stair tickets closer to the day. If your date is sold out online, the ticket office at the tower sells tickets for immediate entry while they last.
+    a: >-
+      Yes. You pick a date and time on the official website. Lift tickets go on
+      sale 60 days ahead, stair tickets closer to the day. If your date is sold
+      out online, the ticket office at the tower sells tickets for immediate
+      entry while they last.
   - q: How long should I plan for a visit?
-    a: At least two and a half hours to go to the top, or an hour and a half if you stop at the 2nd floor. Come 15 to 20 minutes before your booked time for the first security check. At weekends, add time for the lift queues.
+    a: >-
+      At least two and a half hours to go to the top, or an hour and a half if
+      you stop at the 2nd floor. Come 15 to 20 minutes before your booked time
+      for the first security check. At weekends, add time for the lift queues.
   - q: What's the best time of day to visit?
-    a: 'Before 11am, whatever the day. Weekends are busiest from 2pm to 11pm. If you want to see the lights, come after dark: the tower sparkles for the first five minutes of every hour until it closes.'
+    a: >-
+      Before 11am, whatever the day. Weekends are busiest from 2pm to 11pm. If
+      you want to see the lights, come after dark: the tower sparkles for the
+      first five minutes of every hour until it closes.
   - q: Is it worth climbing the stairs instead of taking the lift?
-    a: If you're fit, yes. It's 674 steps to the 2nd floor, and the stair ticket is the cheapest one. Visitors can't climb any higher than that. To go on to the top you need a ticket that includes the lift from there.
+    a: >-
+      If you're fit, yes. It's 674 steps to the 2nd floor, and the stair ticket
+      is the cheapest one. Visitors can't climb any higher than that. To go on
+      to the top you need a ticket that includes the lift from there.
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'

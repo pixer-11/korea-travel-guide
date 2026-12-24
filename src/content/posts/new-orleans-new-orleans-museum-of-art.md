@@ -1,6 +1,9 @@
 ---
 title: 'New Orleans Museum of Art: Travel Guide (4.7★)'
-description: NOMA sits at the edge of City Park in Mid-City, a Beaux-Arts building holding over 40,000 works from Fabergé eggs to Japanese Edo-era screens. 4.7★ (5,398 reviews). What visitors say, hours, and tips.
+description: >-
+  NOMA sits at the edge of City Park in Mid-City, a Beaux-Arts building holding
+  over 40,000 works from Fabergé eggs to Japanese Edo-era screens. 4.7★ (5,480
+  reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -18,7 +21,7 @@ place:
   name: New Orleans Museum of Art
   address: '1 Collins Diboll Cir, New Orleans, LA 70124, USA'
   rating: 4.7
-  userRatingsTotal: 5398
+  userRatingsTotal: 5480
   googleMapsUrl: >-
     https://maps.google.com/?cid=11319559526574597361&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -44,18 +47,31 @@ quickAnswer: >-
   beat the weekend crowds.
 faq:
   - q: How much time should I budget for NOMA?
-    a: Plan for two to three hours for the museum galleries, plus another 45 minutes to an hour if you walk through the adjoining Sydney and Walda Besthoff Sculpture Garden.
+    a: >-
+      Plan for two to three hours for the museum galleries, plus another 45
+      minutes to an hour if you walk through the adjoining Sydney and Walda
+      Besthoff Sculpture Garden.
   - q: Is NOMA open every day?
-    a: It's closed Mondays. Tuesday, Thursday, Friday, Saturday, and Sunday it runs 10am–5pm, and Wednesday it stays open later, until 7pm.
+    a: >-
+      It's closed Mondays. Tuesday, Thursday, Friday, Saturday, and Sunday it
+      runs 10am–5pm, and Wednesday it stays open later, until 7pm.
   - q: When is the quietest time to visit?
-    a: Weekday mornings, especially Tuesday or Thursday right at opening, are calmer than weekends, when the museum's popularity brings heavier afternoon crowds.
+    a: >-
+      Weekday mornings, especially Tuesday or Thursday right at opening, are
+      calmer than weekends, when the museum's popularity brings heavier
+      afternoon crowds.
   - q: Is the sculpture garden free?
-    a: Yes, the Besthoff Sculpture Garden behind the museum is free to enter and doesn't require a museum ticket, though the galleries inside NOMA do.
+    a: >-
+      Yes, the Besthoff Sculpture Garden behind the museum is free to enter and
+      doesn't require a museum ticket, though the galleries inside NOMA do.
   - q: How do I get to NOMA without a car?
-    a: Take the RTA Canal Streetcar to the City Park/Museum terminus, then walk a few minutes through City Park to the museum entrance at 1 Collins Diboll Circle.
+    a: >-
+      Take the RTA Canal Streetcar to the City Park/Museum terminus, then walk a
+      few minutes through City Park to the museum entrance at 1 Collins Diboll
+      Circle.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-21'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 

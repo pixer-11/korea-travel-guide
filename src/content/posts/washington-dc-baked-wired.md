@@ -1,45 +1,52 @@
 ---
-title: "Baked & Wired: Washington DC Travel Guide (4.5★)"
-description: Baked & Wired is a bakery and coffeehouse on Thomas Jefferson Street NW in Georgetown, Washington DC, known for oversized cupcakes and signature granola. 4.5★ (3,826 reviews). What visitors say, hours, and tips.
-country: "United States"
-region: "Washington DC"
-category: "trendy"
-pubDate: "2026-09-21T07:40:04.175Z"
+title: 'Baked & Wired: Washington DC Travel Guide (4.5★)'
+description: >-
+  Baked & Wired is a bakery and coffeehouse on Thomas Jefferson Street NW in
+  Georgetown, Washington DC, known for oversized cupcakes and signature granola.
+  4.5★ (3,867 reviews). What visitors say, hours, and tips.
+country: United States
+region: Washington DC
+category: trendy
+pubDate: '2026-09-21T07:40:04.175Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Baked_%26_Wired_-_Georgetown_%2855264711438%29.jpg/1920px-Baked_%26_Wired_-_Georgetown_%2855264711438%29.jpg"
-  credit: "Photo: ajay_suresh / Wikimedia Commons (CC BY 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Baked_%26_Wired_-_Georgetown_(55264711438).jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Baked_%26_Wired_-_Georgetown_%2855264711438%29.jpg/1920px-Baked_%26_Wired_-_Georgetown_%2855264711438%29.jpg
+  credit: 'Photo: ajay_suresh / Wikimedia Commons (CC BY 4.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Baked_%26_Wired_-_Georgetown_(55264711438).jpg
   focus:
     x: 40
-    y: 35
+    'y': 35
 gallery:
-  - url: "https://fastly.4sqi.net/img/general/original/58794963_qz0ExbzD58aIgHij76GGA9ci0f9u9QujxiW01PuljF4.jpg"
-    credit: "Photo: Foursquare user content (Baked & Wired)"
-    license: "foursquare"
-    source: "https://foursquare.com/v/49bfffd0f964a5203c551fe3"
+  - url: >-
+      https://fastly.4sqi.net/img/general/original/58794963_qz0ExbzD58aIgHij76GGA9ci0f9u9QujxiW01PuljF4.jpg
+    credit: 'Photo: Foursquare user content (Baked & Wired)'
+    license: foursquare
+    source: 'https://foursquare.com/v/49bfffd0f964a5203c551fe3'
 place:
-  id: "ChIJh1gSd0y2t4kRVFtw1KAS1-E"
-  name: "Baked & Wired"
-  address: "1052 Thomas Jefferson St NW, Washington, DC 20007, USA"
+  id: ChIJh1gSd0y2t4kRVFtw1KAS1-E
+  name: Baked & Wired
+  address: '1052 Thomas Jefferson St NW, Washington, DC 20007, USA'
   rating: 4.5
-  userRatingsTotal: 3826
-  priceLevel: 2
-  googleMapsUrl: "https://maps.google.com/?cid=16273496260494777172&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3867
+  priceLevel: 1
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=16273496260494777172&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 38.9040548
   lng: -77.0602771
-  phone: "+1 703-663-8727"
+  phone: +1 703-663-8727
   openingHours:
-    - "Monday: 8:00 AM – 4:00 PM"
-    - "Tuesday: 8:00 AM – 4:00 PM"
-    - "Wednesday: 8:00 AM – 4:00 PM"
-    - "Thursday: 8:00 AM – 4:00 PM"
-    - "Friday: 8:00 AM – 4:00 PM"
-    - "Saturday: 8:00 AM – 4:00 PM"
-    - "Sunday: 8:00 AM – 4:00 PM"
+    - 'Monday: 8:00 AM – 4:00 PM'
+    - 'Tuesday: 8:00 AM – 4:00 PM'
+    - 'Wednesday: 8:00 AM – 4:00 PM'
+    - 'Thursday: 8:00 AM – 4:00 PM'
+    - 'Friday: 8:00 AM – 4:00 PM'
+    - 'Saturday: 8:00 AM – 4:00 PM'
+    - 'Sunday: 8:00 AM – 4:00 PM'
   busyness:
-    updated: 2026-09-21
+    updated: 2026-09-21T00:00:00.000Z
     weekdayQuiet:
       - 8
       - 9
@@ -53,24 +60,44 @@ place:
       - 13
       - 14
       - 15
-    venueId: "ven_452d3153414b3177744656526b347432793064536731684a496843"
+    venueId: ven_452d3153414b3177744656526b347432793064536731684a496843
 tags:
-  - "washington dc"
-  - "bakery"
-quickAnswer: "Baked & Wired is a bakery and coffeehouse on Thomas Jefferson Street NW in Georgetown, Washington DC, known for oversized cupcakes and signature granola. It's open daily 8am to 4pm, and the calmest window is right at opening: 8am–10am on weekdays, 8am–9am on weekends. Weekends fill up fast after 9am and stay busy straight through closing."
+  - washington dc
+  - bakery
+quickAnswer: >-
+  Baked & Wired is a bakery and coffeehouse on Thomas Jefferson Street NW in
+  Georgetown, Washington DC, known for oversized cupcakes and signature granola.
+  It's open daily 8am to 4pm, and the calmest window is right at opening:
+  8am–10am on weekdays, 8am–9am on weekends. Weekends fill up fast after 9am and
+  stay busy straight through closing.
 faq:
-  - q: "What is Baked & Wired known for?"
-    a: "It's a Georgetown bakery and coffeehouse known for oversized cupcakes in rotating flavors and its signature granola, sold both by the bag and in bowls, alongside standard espresso drinks."
-  - q: "What are the quietest times to visit Baked & Wired?"
-    a: "Weekdays, it's calmest between 8am and 10am right after opening. On weekends the quiet window is shorter, only 8am to 9am, before it gets busy for the rest of the day."
-  - q: "How do I get to Baked & Wired without a car?"
-    a: "Georgetown has no Metro station of its own. The closest stops are Foggy Bottom-GWU or Rosslyn, both about a 20-minute walk, or you can take the DC Circulator bus along M Street."
-  - q: "What are the opening hours?"
-    a: "Baked & Wired is open daily from 8am to 4pm, seven days a week, with no late-afternoon or evening hours, so it works best as a morning stop."
-  - q: "What's nearby if I want to make a morning of it?"
-    a: "The C&O Canal towpath and Georgetown Waterfront Park are both a short walk downhill, and the M Street and Wisconsin Avenue shopping strip is close by if you want to browse afterward."
+  - q: What is Baked & Wired known for?
+    a: >-
+      It's a Georgetown bakery and coffeehouse known for oversized cupcakes in
+      rotating flavors and its signature granola, sold both by the bag and in
+      bowls, alongside standard espresso drinks.
+  - q: What are the quietest times to visit Baked & Wired?
+    a: >-
+      Weekdays, it's calmest between 8am and 10am right after opening. On
+      weekends the quiet window is shorter, only 8am to 9am, before it gets busy
+      for the rest of the day.
+  - q: How do I get to Baked & Wired without a car?
+    a: >-
+      Georgetown has no Metro station of its own. The closest stops are Foggy
+      Bottom-GWU or Rosslyn, both about a 20-minute walk, or you can take the DC
+      Circulator bus along M Street.
+  - q: What are the opening hours?
+    a: >-
+      Baked & Wired is open daily from 8am to 4pm, seven days a week, with no
+      late-afternoon or evening hours, so it works best as a morning stop.
+  - q: What's nearby if I want to make a morning of it?
+    a: >-
+      The C&O Canal towpath and Georgetown Waterfront Park are both a short walk
+      downhill, and the M Street and Wisconsin Avenue shopping strip is close by
+      if you want to browse afterward.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 Georgetown's main drag is all cobblestone and rowhouses, and Thomas Jefferson Street NW is one of the narrow side streets that drops down toward the Potomac and the C&O Canal. Baked & Wired sits on this quieter stretch, a short walk from the canal towpath and from Georgetown's cluster of boutiques on M Street and Wisconsin Avenue.
 

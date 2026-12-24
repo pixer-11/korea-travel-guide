@@ -19,7 +19,7 @@ place:
   name: Louvre Museum
   address: '75001 Paris, France'
   rating: 4.7
-  userRatingsTotal: 381272
+  userRatingsTotal: 385701
   googleMapsUrl: >-
     https://maps.google.com/?cid=13363865620386383060&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -67,18 +67,33 @@ quickAnswer: >-
   wander.
 faq:
   - q: What's the best time to visit the Louvre to avoid crowds?
-    a: Arrive right at 9am on a weekday, especially Wednesday or Friday since those days stay open until 9pm. Typical foot traffic shows 9am–10am is the quietest weekday window, while the busiest period to avoid is 11am–6pm on weekends.
+    a: >-
+      Arrive right at 9am on a weekday, especially Wednesday or Friday since
+      those days stay open until 9pm. Typical foot traffic shows 9am–10am is the
+      quietest weekday window, while the busiest period to avoid is 11am–6pm on
+      weekends.
   - q: How do I get to the Louvre by public transport?
-    a: Take Métro Line 1 or Line 7 to Palais-Royal–Musée du Louvre station, which connects directly to the underground Carrousel du Louvre entrance, often faster than queuing at the Pyramid.
+    a: >-
+      Take Métro Line 1 or Line 7 to Palais-Royal–Musée du Louvre station, which
+      connects directly to the underground Carrousel du Louvre entrance, often
+      faster than queuing at the Pyramid.
   - q: Is the Louvre open on Tuesdays?
-    a: No, the Louvre is closed every Tuesday. It's open 9am–6pm Monday, Thursday, Saturday and Sunday, and 9am–9pm on Wednesday and Friday.
+    a: >-
+      No, the Louvre is closed every Tuesday. It's open 9am–6pm Monday,
+      Thursday, Saturday and Sunday, and 9am–9pm on Wednesday and Friday.
   - q: How much time should I plan for a visit?
-    a: Budget at least half a day (3–4 hours) to see key highlights like the Mona Lisa, Winged Victory, and major French paintings without rushing; a full day suits those who want to explore multiple wings.
+    a: >-
+      Budget at least half a day (3–4 hours) to see key highlights like the Mona
+      Lisa, Winged Victory, and major French paintings without rushing; a full
+      day suits those who want to explore multiple wings.
   - q: Should I book tickets in advance?
-    a: Yes, timed-entry tickets booked online ahead of time are strongly recommended, as walk-up lines can be long, particularly during peak season and midday hours.
+    a: >-
+      Yes, timed-entry tickets booked online ahead of time are strongly
+      recommended, as walk-up lines can be long, particularly during peak season
+      and midday hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-27'
+updatedDate: '2026-12-24'
 ---
 You feel the scale of the place before you see a single painting. The glass Pyramid sits in the middle of the Cour Napoléon like a diamond dropped into a stone courtyard, and once you're through security and down the escalator into the Carrousel du Louvre, the sheer size of the building starts to sink in, three wings, Sully, Denon and Richelieu, wrapping around a courtyard so large you could lose an afternoon just walking its perimeter.
 

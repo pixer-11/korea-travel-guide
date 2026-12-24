@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: al-ain-al-ain-central-market
-srcHash: '1289fec4fea9'
+srcHash: 'fb1d0f6d41ae'
 title: 'Mercado Central de Al Ain: Guía de viaje (4,4★)'
-description: El Mercado Central de Al Ain está en la calle Zayed Bin Sultan, en la zona de Al Noud/Wadi Al Ain 1, y es un zoco de productos frescos y artículos varios que abre todos los días de 8:00 a 22:30. Con 4,4★ (1.178 reseñas), te contamos qué opinan los visitantes, los horarios y algunos consejos.
+description: El Mercado Central de Al Ain está en la calle Zayed Bin Sultan, en la zona de Al Noud/Wadi Al Ain 1, y es un zoco de productos frescos y artículos varios que abre todos los días de 8:00 a 22:30. Con 4,4★ (1.218 reseñas), te contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: El Mercado Central de Al Ain está en la calle Zayed Bin Sultan, en la zona de Al Noud/Wadi Al Ain 1, y es un zoco de productos frescos y artículos varios que abre todos los días de 8:00 a 22:30. Sigue siendo una parada discreta si se compara con los grandes mercados de Abu Dabi, así que las mañanas entre semana te permiten recorrer los puestos casi en soledad. Calcula entre 45 minutos y una hora si quieres curiosear entre productos frescos y alimentos secos.
 faq:
   - q: ¿Dónde está exactamente el Mercado Central de Al Ain?

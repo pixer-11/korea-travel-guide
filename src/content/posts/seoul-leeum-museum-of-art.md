@@ -1,40 +1,45 @@
 ---
-title: "Leeum Museum of Art: Seoul Travel Guide (4.6★)"
-description: Leeum Museum of Art sits on a quiet slope in Itaewon, Yongsan District, split across three connected buildings designed by Mario Botta, Jean Nouvel and Rem Koolhaas. 4.6★ (3,177 reviews). What visitors say, hours, and tips.
-country: "South Korea"
-region: "Seoul"
-category: "attraction"
-pubDate: "2026-09-21T03:21:36.992Z"
+title: 'Leeum Museum of Art: Seoul Travel Guide (4.6★)'
+description: >-
+  Leeum Museum of Art sits on a quiet slope in Itaewon, Yongsan District, split
+  across three connected buildings designed by Mario Botta, Jean Nouvel and Rem
+  Koolhaas. 4.6★ (3,318 reviews). What visitors say, hours, and tips.
+country: South Korea
+region: Seoul
+category: attraction
+pubDate: '2026-09-21T03:21:36.992Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Leeum%2C_Samsung_Museum_of_Art.jpg/1920px-Leeum%2C_Samsung_Museum_of_Art.jpg"
-  credit: "Photo: takato marui / Wikimedia Commons (CC BY-SA 2.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Leeum,_Samsung_Museum_of_Art.jpg"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Leeum%2C_Samsung_Museum_of_Art.jpg/1920px-Leeum%2C_Samsung_Museum_of_Art.jpg
+  credit: 'Photo: takato marui / Wikimedia Commons (CC BY-SA 2.0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:Leeum,_Samsung_Museum_of_Art.jpg'
   focus:
     x: 75
-    y: 30
+    'y': 30
 gallery: []
 place:
-  id: "ChIJU97c4xujfDURu6F4mICL7Ps"
-  name: "Leeum Museum of Art"
-  address: "60-16 Itaewon-ro 55-gil, Yongsan District, Seoul, South Korea"
+  id: ChIJU97c4xujfDURu6F4mICL7Ps
+  name: Leeum Museum of Art
+  address: '60-16 Itaewon-ro 55-gil, Yongsan District, Seoul, South Korea'
   rating: 4.6
-  userRatingsTotal: 3177
-  googleMapsUrl: "https://maps.google.com/?cid=18153037582453744059&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 3318
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=18153037582453744059&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.5379389
   lng: 126.9992749
-  phone: "+82 2-2014-6901"
+  phone: +82 2-2014-6901
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 10:00 AM – 6:00 PM"
-    - "Wednesday: 10:00 AM – 6:00 PM"
-    - "Thursday: 10:00 AM – 6:00 PM"
-    - "Friday: 10:00 AM – 6:00 PM"
-    - "Saturday: 10:00 AM – 6:00 PM"
-    - "Sunday: 10:00 AM – 6:00 PM"
+    - 'Monday: Closed'
+    - 'Tuesday: 10:00 AM – 6:00 PM'
+    - 'Wednesday: 10:00 AM – 6:00 PM'
+    - 'Thursday: 10:00 AM – 6:00 PM'
+    - 'Friday: 10:00 AM – 6:00 PM'
+    - 'Saturday: 10:00 AM – 6:00 PM'
+    - 'Sunday: 10:00 AM – 6:00 PM'
   busyness:
-    updated: 2026-09-21
+    updated: 2026-09-21T00:00:00.000Z
     weekdayBusy:
       - 11
       - 12
@@ -50,24 +55,45 @@ place:
       - 15
       - 16
       - 17
-    venueId: "ven_7350374c43496d34463675525544666a757834633739554a496843"
+    venueId: ven_7350374c43496d34463675525544666a757834633739554a496843
 tags:
-  - "seoul"
-  - "art gallery"
-quickAnswer: "Leeum Museum of Art sits on a quiet slope in Itaewon, Yongsan District, split across three connected buildings designed by Mario Botta, Jean Nouvel and Rem Koolhaas. It's closed Mondays and open 10am–6pm the rest of the week; weekends get busy between 11am and 6pm, so an early weekday visit is the calmest option. Budget two to three hours to cover the traditional art collection, the contemporary galleries and the outdoor sculpture areas."
+  - seoul
+  - art gallery
+quickAnswer: >-
+  Leeum Museum of Art sits on a quiet slope in Itaewon, Yongsan District, split
+  across three connected buildings designed by Mario Botta, Jean Nouvel and Rem
+  Koolhaas. It's closed Mondays and open 10am–6pm the rest of the week; weekends
+  get busy between 11am and 6pm, so an early weekday visit is the calmest
+  option. Budget two to three hours to cover the traditional art collection, the
+  contemporary galleries and the outdoor sculpture areas.
 faq:
-  - q: "What are the opening hours for Leeum Museum of Art?"
-    a: "It's open Tuesday through Sunday from 10:00 AM to 6:00 PM and closed every Monday. Last entry is typically before the closing hour, so arrive by mid-afternoon to see everything unhurried."
-  - q: "When is the quietest time to visit Leeum?"
-    a: "Weekends get busy from 11am to 6pm, so a weekday, especially soon after the 10am opening, is your best chance at emptier galleries."
-  - q: "How do I get to Leeum Museum of Art?"
-    a: "The museum is in Yongsan District at 60-16 Itaewon-ro 55-gil, on a hillside above Itaewon. It's about a ten-to-fifteen-minute uphill walk from either Itaewon Station or Hangangjin Station, both on Line 6."
-  - q: "How much time should I plan for a visit?"
-    a: "Most visitors spend two to three hours covering both the M1 traditional art building and the M2 contemporary building, plus the outdoor sculpture areas."
-  - q: "What's nearby if I want to combine this with another stop?"
-    a: "Leeum sits close to the Itaewon and Hannam-dong neighborhoods, both known for cafes, galleries, and boutique shopping, making them an easy add-on before or after the museum."
+  - q: What are the opening hours for Leeum Museum of Art?
+    a: >-
+      It's open Tuesday through Sunday from 10:00 AM to 6:00 PM and closed every
+      Monday. Last entry is typically before the closing hour, so arrive by
+      mid-afternoon to see everything unhurried.
+  - q: When is the quietest time to visit Leeum?
+    a: >-
+      Weekends get busy from 11am to 6pm, so a weekday, especially soon after
+      the 10am opening, is your best chance at emptier galleries.
+  - q: How do I get to Leeum Museum of Art?
+    a: >-
+      The museum is in Yongsan District at 60-16 Itaewon-ro 55-gil, on a
+      hillside above Itaewon. It's about a ten-to-fifteen-minute uphill walk
+      from either Itaewon Station or Hangangjin Station, both on Line 6.
+  - q: How much time should I plan for a visit?
+    a: >-
+      Most visitors spend two to three hours covering both the M1 traditional
+      art building and the M2 contemporary building, plus the outdoor sculpture
+      areas.
+  - q: What's nearby if I want to combine this with another stop?
+    a: >-
+      Leeum sits close to the Itaewon and Hannam-dong neighborhoods, both known
+      for cafes, galleries, and boutique shopping, making them an easy add-on
+      before or after the museum.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Three distinct buildings sit on the hillside above Itaewon, each a different material and shape: Mario Botta's terracotta-brick M1 for traditional Korean art, Jean Nouvel's black metal M2 for contemporary and international work, and Rem Koolhaas's low glass-and-concrete structure that houses the Samsung Child Education & Culture Center and event spaces. You notice the contrast before you notice any single artwork, which is the point. Leeum was built by the Samsung family's Hoam Foundation and opened in 2004, and the architecture itself is treated as part of the collection.

@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: seoul-namdaemun-market
-srcHash: '12f3a0a100c2'
+srcHash: 'b7f630ad8e91'
 title: 'Mercado de Namdaemun: guía de viaje de Seúl (4,2★)'
-description: 'El mercado de Namdaemun, en el distrito de Jung, en pleno centro de Seúl, es el mercado tradicional más antiguo y más grande de la ciudad, abierto todos los días de 9:00 a 17:00 salvo los domingos. 4,2★ (28.364 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El mercado de Namdaemun, en el distrito de Jung, en pleno centro de Seúl, es el mercado tradicional más antiguo y más grande de la ciudad, abierto todos los días de 9:00 a 17:00 salvo los domingos. 4,2★ (28.629 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado de Namdaemun, en el distrito de Jung, en pleno centro de Seúl, es el mercado tradicional más antiguo y más grande de la ciudad, abierto todos los días de 9:00 a 17:00 salvo los domingos. Es un lugar genuinamente popular, no un secreto, así que conviene aprovechar la franja de 9:00 a 10:00 cualquier día para recorrer los callejones de ropa, menaje de cocina y comida callejera antes de que los grupos turísticos y el gentío del almuerzo los llenen a partir de las 11:00 los fines de semana. Calcule entre dos y tres horas, y combine la visita con un paseo hasta la cercana Puerta de Namdaemun o hasta Myeongdong.
 faq:
   - q: ¿Cuál es el horario del mercado de Namdaemun?

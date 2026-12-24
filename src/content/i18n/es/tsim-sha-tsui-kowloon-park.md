@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: tsim-sha-tsui-kowloon-park
-srcHash: '70ec3079a655'
+srcHash: 'a0ee10fe0445'
 title: 'Parque de Kowloon: guía de viaje de Tsim Sha Tsui (4,4★)'
-description: 'El parque de Kowloon (Kowloon Park), en Tsim Sha Tsui, es el respiro verde que se esconde detrás de Nathan Road, a un corto paseo de la salida A1 del metro (MTR) de Tsim Sha Tsui, abierto todos los días de 5:00 a medianoche. 4,4★ (1.822 reseñas): lo que dicen los visitantes, horarios y consejos.'
+description: 'El parque de Kowloon (Kowloon Park), en Tsim Sha Tsui, es el respiro verde que se esconde detrás de Nathan Road, a un corto paseo de la salida A1 del metro (MTR) de Tsim Sha Tsui, abierto todos los días de 5:00 a medianoche. 4,5★ (1.933 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El parque de Kowloon, en Tsim Sha Tsui, es el respiro verde que se esconde detrás de Nathan Road, a un corto paseo de la salida A1 del metro (MTR) de Tsim Sha Tsui, y abre todos los días de 5:00 a medianoche. El momento más tranquilo es muy temprano o muy tarde (entre las 22:00 y las 23:00 los días de semana es el tramo más silencioso), mientras que los fines de semana entre las 10:00 y las 19:00 se registra la mayor afluencia. Conviene reservar entre 45 y 90 minutos para recorrer el aviario, el complejo de piscinas y el estanque de los flamencos.
 faq:
   - q: ¿Cómo se llega al parque de Kowloon desde el metro?

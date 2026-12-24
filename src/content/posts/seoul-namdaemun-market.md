@@ -1,45 +1,52 @@
 ---
-title: "Namdaemun Market: Seoul Travel Guide (4.2★)"
-description: Namdaemun Market in Jung District, central Seoul, is the city's oldest and largest traditional market, open daily 9am to 5pm except Sundays. 4.2★ (28,364 reviews). What visitors say, hours, and tips.
-country: "South Korea"
-region: "Seoul"
-category: "hidden-gem"
-pubDate: "2026-09-21T03:20:30.871Z"
+title: 'Namdaemun Market: Seoul Travel Guide (4.2★)'
+description: >-
+  Namdaemun Market in Jung District, central Seoul, is the city's oldest and
+  largest traditional market, open daily 9am to 5pm except Sundays. 4.2★ (28,629
+  reviews). What visitors say, hours, and tips.
+country: South Korea
+region: Seoul
+category: hidden-gem
+pubDate: '2026-09-21T03:20:30.871Z'
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Namdaemun_market_restaurants_street.JPG/3840px-Namdaemun_market_restaurants_street.JPG"
-  credit: "Photo: Sakaori (talk) / Wikimedia Commons (CC BY-SA 3.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Namdaemun_market_restaurants_street.JPG"
-  via: "act"
+  url: >-
+    https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Namdaemun_market_restaurants_street.JPG/3840px-Namdaemun_market_restaurants_street.JPG
+  credit: 'Photo: Sakaori (talk) / Wikimedia Commons (CC BY-SA 3.0)'
+  license: wikimedia
+  source: >-
+    https://commons.wikimedia.org/wiki/File:Namdaemun_market_restaurants_street.JPG
+  via: act
   focus:
     x: 50
-    y: 50
+    'y': 50
 gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Namdaemun_market_in_Seoul_I.jpg/3840px-Namdaemun_market_in_Seoul_I.jpg"
-    credit: "Photo: Smiley.toerist / Wikimedia Commons (CC BY-SA 4.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:Namdaemun_market_in_Seoul_I.jpg"
+  - url: >-
+      https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Namdaemun_market_in_Seoul_I.jpg/3840px-Namdaemun_market_in_Seoul_I.jpg
+    credit: 'Photo: Smiley.toerist / Wikimedia Commons (CC BY-SA 4.0)'
+    license: wikimedia
+    source: 'https://commons.wikimedia.org/wiki/File:Namdaemun_market_in_Seoul_I.jpg'
 place:
-  id: "ChIJfYjlFvWifDURYSDsoxYbN80"
-  name: "Namdaemun Market"
-  address: "21 Namdaemunsijang 4-gil, Jung District, Seoul, South Korea"
+  id: ChIJfYjlFvWifDURYSDsoxYbN80
+  name: Namdaemun Market
+  address: '21 Namdaemunsijang 4-gil, Jung District, Seoul, South Korea'
   rating: 4.2
-  userRatingsTotal: 28364
-  googleMapsUrl: "https://maps.google.com/?cid=14787317685547704417&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  userRatingsTotal: 28629
+  googleMapsUrl: >-
+    https://maps.google.com/?cid=14787317685547704417&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 37.559277
   lng: 126.9777029
-  phone: "+82 2-753-2805"
+  phone: +82 2-753-2805
   openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: Closed"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: Closed'
   busyness:
-    updated: 2026-09-21
+    updated: 2026-09-21T00:00:00.000Z
     weekdayQuiet:
       - 9
     weekdayBusy:
@@ -57,24 +64,44 @@ place:
       - 14
       - 15
       - 16
-    venueId: "ven_30384e6259786f7344535952554466695776466c6a59664a496843"
+    venueId: ven_30384e6259786f7344535952554466695776466c6a59664a496843
 tags:
-  - "seoul"
-  - "local market"
-quickAnswer: "Namdaemun Market in Jung District, central Seoul, is the city's oldest and largest traditional market, open daily 9am to 5pm except Sundays. It's genuinely popular, not a secret, so aim for the 9am-10am window on any day to shop the alleys of clothing, kitchenware and street food before tour groups and lunch crowds fill them in from 11am on weekends. Give it two to three hours, and pair it with a walk to nearby Namdaemun Gate or Myeongdong."
+  - seoul
+  - local market
+quickAnswer: >-
+  Namdaemun Market in Jung District, central Seoul, is the city's oldest and
+  largest traditional market, open daily 9am to 5pm except Sundays. It's
+  genuinely popular, not a secret, so aim for the 9am-10am window on any day to
+  shop the alleys of clothing, kitchenware and street food before tour groups
+  and lunch crowds fill them in from 11am on weekends. Give it two to three
+  hours, and pair it with a walk to nearby Namdaemun Gate or Myeongdong.
 faq:
-  - q: "What are Namdaemun Market's opening hours?"
-    a: "It's open daily from 9am to 5pm, Monday through Saturday, and closed entirely on Sundays."
-  - q: "When is Namdaemun Market least crowded?"
-    a: "Both on weekdays and weekends, the quietest window is 9am to 10am, right at opening. On weekends, crowds build steadily from 11am until closing, so avoid that stretch if you want to move freely."
-  - q: "How do I get to Namdaemun Market by subway?"
-    a: "Take Line 1 or Line 4 to Seoul Station and walk about ten minutes, or use Hoehyeon Station on Line 4, Exit 5, which is closer to the market's south side."
-  - q: "How long should I spend at the market?"
-    a: "Two to three hours is enough to walk the main lanes, browse a few stalls, and eat at the food alley without rushing."
-  - q: "Is Namdaemun Market near other Seoul attractions?"
-    a: "Namdaemun Gate sits right at the market's edge, and Myeongdong's shopping district is an easy walk away, making it simple to combine both in one outing."
+  - q: What are Namdaemun Market's opening hours?
+    a: >-
+      It's open daily from 9am to 5pm, Monday through Saturday, and closed
+      entirely on Sundays.
+  - q: When is Namdaemun Market least crowded?
+    a: >-
+      Both on weekdays and weekends, the quietest window is 9am to 10am, right
+      at opening. On weekends, crowds build steadily from 11am until closing, so
+      avoid that stretch if you want to move freely.
+  - q: How do I get to Namdaemun Market by subway?
+    a: >-
+      Take Line 1 or Line 4 to Seoul Station and walk about ten minutes, or use
+      Hoehyeon Station on Line 4, Exit 5, which is closer to the market's south
+      side.
+  - q: How long should I spend at the market?
+    a: >-
+      Two to three hours is enough to walk the main lanes, browse a few stalls,
+      and eat at the food alley without rushing.
+  - q: Is Namdaemun Market near other Seoul attractions?
+    a: >-
+      Namdaemun Gate sits right at the market's edge, and Myeongdong's shopping
+      district is an easy walk away, making it simple to combine both in one
+      outing.
 aiGenerated: true
 draft: false
+updatedDate: '2026-12-24'
 ---
 
 Namdaemun Market has been trading since 1964, though merchants set up stalls near this gate long before that. Today it sprawls across dozens of narrow lanes just south of Seoul Station, a grid so dense that first-time visitors often give up trying to map it and just follow the flow of shopping carts instead.

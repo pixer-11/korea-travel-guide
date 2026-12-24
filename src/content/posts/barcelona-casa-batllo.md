@@ -1,6 +1,6 @@
 ---
 title: 'Casa Batlló: Barcelona Travel Guide (4.7★)'
-description: Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–10:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. 4.7★ (225,648 reviews). What visitors say, hours, and tips.
+description: Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–9:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. 4.7★ (227,833 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Barcelona
 category: attraction
@@ -23,7 +23,7 @@ place:
   name: Casa Batlló
   address: 'Pg. de Gràcia, 43, Eixample, 08007 Barcelona, Spain'
   rating: 4.7
-  userRatingsTotal: 225648
+  userRatingsTotal: 227833
   googleMapsUrl: >-
     https://maps.google.com/?cid=4670927909449256463&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -31,14 +31,30 @@ place:
   lng: 2.164918
   phone: +34 932 16 03 06
   openingHours:
-    - 'Monday: 8:30 AM – 10:30 PM'
-    - 'Tuesday: 8:30 AM – 10:30 PM'
-    - 'Wednesday: 8:30 AM – 10:30 PM'
-    - 'Thursday: 8:30 AM – 10:30 PM'
-    - 'Friday: 8:30 AM – 10:30 PM'
-    - 'Saturday: 8:30 AM – 10:30 PM'
-    - 'Sunday: 8:30 AM – 10:30 PM'
+    - 'Monday: 8:30 AM – 9:30 PM'
+    - 'Tuesday: 8:30 AM – 9:30 PM'
+    - 'Wednesday: 8:30 AM – 9:30 PM'
+    - 'Thursday: 8:30 AM – 9:30 PM'
+    - 'Friday: 8:30 AM – 9:30 PM'
+    - 'Saturday: 8:30 AM – 9:30 PM'
+    - 'Sunday: 8:30 AM – 9:30 PM'
   busyness:
+    updated: 2026-08-04T00:00:00.000Z
+    weekdayQuiet:
+      - 9
+    weekendQuiet:
+      - 9
+    weekendBusy:
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+      - 18
+      - 19
+    venueId: ven_416b303439696e7534304452494270693265534c4655594a496843
+  busynessAll:
     updated: 2026-08-04T00:00:00.000Z
     weekdayQuiet:
       - 9
@@ -59,36 +75,21 @@ place:
 tags:
   - barcelona
   - top attraction
-quickAnswer: Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–10:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. Book a timed-entry ticket online in advance. This is one of the most-visited landmarks in the city, and same-day queues at the door are common. Give yourself 1–1.5 hours inside, more if you linger on the rooftop.
+quickAnswer: Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–9:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. Book a timed-entry ticket online in advance. This is one of the most-visited landmarks in the city, and same-day queues at the door are common. Give yourself 1–1.5 hours inside, more if you linger on the rooftop.
 faq:
   - q: How long does a visit to Casa Batlló take?
-    a: >-
-      Plan on 1 to 1.5 hours for the self-guided route through the Noble Floor,
-      lightwell, attic, and rooftop, longer if you want to linger for photos on
-      the roof terrace.
+    a: Plan on 1 to 1.5 hours for the self-guided route through the Noble Floor, lightwell, attic, and rooftop, longer if you want to linger for photos on the roof terrace.
   - q: What's the quietest time to visit?
-    a: >-
-      Right at opening (8:30am) on any day tends to be calmest, along with
-      evenings before the 10:30pm close. Weekends between 12pm and 8pm are the
-      busiest window and worth avoiding if you can.
+    a: Coming between 9am and 10am, soon after the 8:30am opening, tends to be calmest on any day. Weekends between 12pm and 8pm are the busiest window and worth avoiding if you can.
   - q: How do I get to Casa Batlló by public transport?
-    a: >-
-      Take metro lines L2, L3, or L4 to Passeig de Gràcia station, which is a
-      couple of minutes' walk from the entrance at Passeig de Gràcia, 43, in the
-      Eixample district.
+    a: Take metro lines L2, L3, or L4 to Passeig de Gràcia station, which is a couple of minutes' walk from the entrance at Passeig de Gràcia, 43, in the Eixample district.
   - q: Should I book tickets in advance?
-    a: >-
-      Yes. It's one of Barcelona's most-visited landmarks, so booking a
-      timed-entry slot online ahead of time is strongly recommended to avoid
-      long queues at the door.
+    a: Yes. It's one of Barcelona's most-visited landmarks, so booking a timed-entry slot online ahead of time is strongly recommended to avoid long queues at the door.
   - q: What else is nearby worth visiting?
-    a: >-
-      Gaudí's Casa Milà (La Pedrera) is about a seven-minute walk up the same
-      boulevard, making it easy to combine both Modernisme landmarks in one
-      outing.
+    a: Gaudí's Casa Milà (La Pedrera) is about a seven-minute walk up the same boulevard, making it easy to combine both Modernisme landmarks in one outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-27'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 

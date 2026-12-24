@@ -1,9 +1,9 @@
 ---
 lang: es
 slug: washington-dc-eastern-market
-srcHash: '435dc6089534'
-title: 'Eastern Market: Guía de viaje de Washington D. C. (4.5★)'
-description: 'Eastern Market, en el barrio de Capitol Hill de Washington D. C., es el mercado público más antiguo de la ciudad en funcionamiento continuo; abre de martes a domingo (cerrado los lunes) en 225 7th St SE. 4.5★ (4,468 reseñas): lo que dicen los visitantes, horarios y consejos.'
+srcHash: '77a7c23349f0'
+title: 'Eastern Market: Guía de viaje de Washington D. C. (4.6★)'
+description: 'Eastern Market, en el barrio de Capitol Hill de Washington D. C., es el mercado público más antiguo de la ciudad en funcionamiento continuo; abre de martes a domingo (cerrado los lunes) en 225 7th St SE. 4.6★ (4,516 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Eastern Market, en el barrio de Capitol Hill de Washington D. C., es el mercado público más antiguo de la ciudad en funcionamiento continuo; abre de martes a domingo (cerrado los lunes) en 225 7th St SE. Los fines de semana son los momentos de mayor afluencia, de 9am a 5pm; si busca más tranquilidad, la mejor opción es la última hora antes del cierre, de 5pm a 6pm los sábados. Vale la pena ir por los puestos del food hall, el mercado de arte al aire libre de sábados y domingos, y los cangrejos azules que se venden por libra.
 faq:
   - q: ¿Cuál es la estación de metro más cercana a Eastern Market?
@@ -22,7 +22,7 @@ faq:
 
 Eastern Market funciona sin interrupciones desde 1873, lo que lo convierte en el más antiguo de los mercados públicos originales de Washington D. C. El edificio de ladrillo en 7th Street SE alberga el food hall interior, con carniceros, un puesto de pescado, panaderos y un puesto de productos frescos. Los fines de semana, afuera, las mesas de los vendedores se extienden a lo largo de 7th Street y ocupan también el lote adyacente, donde se instala el mercado de artesanías y una hilera de puestos agrícolas.
 
-Tiene una calificación de 4.5 sobre más de 4,000 reseñas, y no es ningún secreto: tanto los residentes de Capitol Hill como los turistas lo llenan los sábados.
+Tiene una calificación de 4.6 sobre más de 4,000 reseñas, y no es ningún secreto: tanto los residentes de Capitol Hill como los turistas lo llenan los sábados.
 
 ## Cómo moverse por el edificio y la calle
 

@@ -1,6 +1,9 @@
 ---
 title: 'New Orleans Botanical Garden: Travel Guide (4.7★)'
-description: The New Orleans Botanical Garden sits inside City Park at 5 Victory Ave, open Tuesday–Sunday from 10am to 4:30pm (closed Mondays). 4.7★ (1,602 reviews). What visitors say, hours, and tips.
+description: >-
+  The New Orleans Botanical Garden sits inside City Park at 5 Victory Ave, open
+  Tuesday–Sunday from 10am to 4:30pm (closed Mondays). 4.7★ (1,653 reviews).
+  What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -24,7 +27,7 @@ place:
   name: New Orleans Botanical Garden
   address: '5 Victory Ave, New Orleans, LA 70119, USA'
   rating: 4.7
-  userRatingsTotal: 1602
+  userRatingsTotal: 1653
   googleMapsUrl: >-
     https://maps.google.com/?cid=4861559106616680886&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
@@ -60,18 +63,33 @@ quickAnswer: >-
   a weekday morning if you can.
 faq:
   - q: What are the opening hours?
-    a: Tuesday through Sunday, 10am to 4:30pm. The garden is closed on Mondays. Hours can shift around holidays, so check the official City Park site before visiting.
+    a: >-
+      Tuesday through Sunday, 10am to 4:30pm. The garden is closed on Mondays.
+      Hours can shift around holidays, so check the official City Park site
+      before visiting.
   - q: When is the quietest time to visit?
-    a: Weekday mornings tend to be calmest. Weekends from 10am to 4pm are the busiest window, so avoid that stretch if you want a quieter walk through the greenhouses.
+    a: >-
+      Weekday mornings tend to be calmest. Weekends from 10am to 4pm are the
+      busiest window, so avoid that stretch if you want a quieter walk through
+      the greenhouses.
   - q: How long should I plan to spend there?
-    a: Most visitors spend 90 minutes to two hours, especially if you linger in the orchid house and cactus collection rather than just walking the outdoor paths.
+    a: >-
+      Most visitors spend 90 minutes to two hours, especially if you linger in
+      the orchid house and cactus collection rather than just walking the
+      outdoor paths.
   - q: How do I get there without a car?
-    a: Take the Canal Street Streetcar (Cemeteries line) to City Park, then walk about 10–15 minutes through the park to the garden entrance at 5 Victory Ave.
+    a: >-
+      Take the Canal Street Streetcar (Cemeteries line) to City Park, then walk
+      about 10–15 minutes through the park to the garden entrance at 5 Victory
+      Ave.
   - q: Is it worth combining with other City Park attractions?
-    a: Yes, the New Orleans Museum of Art sits right nearby, and City Park's oak-lined paths and Train Garden make for an easy add-on to the same visit.
+    a: >-
+      Yes, the New Orleans Museum of Art sits right nearby, and City Park's
+      oak-lined paths and Train Garden make for an easy add-on to the same
+      visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-21'
+updatedDate: '2026-12-24'
 ---
 ## Why go
 

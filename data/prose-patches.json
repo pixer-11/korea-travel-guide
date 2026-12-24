@@ -2414,14 +2414,18 @@
  "barcelona-casa-batllo": {
   "steps": [
    {
-    "from": "a4b6ab0f5097",
-    "to": "e51ccea1fd27",
-    "at": "2026-12-05T18:42:39.501Z",
+    "from": "30a0a0d3dda7",
+    "to": "5af4b7eed9a4",
+    "at": "2026-12-24T19:36:33.582Z",
     "removed": [
-     "Casa Batlló sits directly on Passeig de Gràcia, at number 43, in the Eixample (Barcelona's grid-planned 19th-century expansion district. The closest stop is Passeig de Gràcia station, served by metro lines L2, L3, and L4, just a couple of minutes' walk from the entrance. It's also an easy 10–15 minute stroll from Plaça Catalunya if you're coming from the Old Town, and the same boulevard leads you north toward Gaudí's other Eixample showpiece, Casa Milà (La Pedrera), about a seven-minute walk away) worth pairing the two in a single Modernisme-focused afternoon."
+     "[DESCRIPTION] Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–10:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. 4.7★ (227,833 reviews). What visitors say, hours, and tips.",
+     "[QUICK ANSWER] Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–10:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. Book a timed-entry ticket online in advance. This is one of the most-visited landmarks in the city, and same-day queues at the door are common. Give yourself 1–1.5 hours inside, more if you linger on the rooftop.",
+     "[FAQ 2] Q: What's the quietest time to visit? A: Right at opening (8:30am) on any day tends to be calmest, along with evenings before the 10:30pm close. Weekends between 12pm and 8pm are the busiest window and worth avoiding if you can."
     ],
     "added": [
-     "Casa Batlló sits directly on Passeig de Gràcia, at number 43, in the Eixample (Barcelona's grid-planned 19th-century expansion district). The closest stop is Passeig de Gràcia station, served by metro lines L2, L3, and L4, just a couple of minutes' walk from the entrance. It's also an easy 10–15 minute stroll from Plaça Catalunya if you're coming from the Old Town, and the same boulevard leads you north toward Gaudí's other Eixample showpiece, Casa Milà (La Pedrera), about a seven-minute walk away—worth pairing the two in a single Modernisme-focused afternoon."
+     "[DESCRIPTION] Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–9:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. 4.7★ (227,833 reviews). What visitors say, hours, and tips.",
+     "[QUICK ANSWER] Casa Batlló, on Passeig de Gràcia in Barcelona's Eixample district, is open daily 8:30am–9:30pm, and the calmest hours to walk its curving corridors are right after opening, before the weekend crush that builds from midday to 8pm. Book a timed-entry ticket online in advance. This is one of the most-visited landmarks in the city, and same-day queues at the door are common. Give yourself 1–1.5 hours inside, more if you linger on the rooftop.",
+     "[FAQ 2] Q: What's the quietest time to visit? A: Coming between 9am and 10am, soon after the 8:30am opening, tends to be calmest on any day. Weekends between 12pm and 8pm are the busiest window and worth avoiding if you can."
     ]
    }
   ]
@@ -2694,6 +2698,27 @@
     ],
     "added": [
      "El Raval rewards a wander after your visit. The Centre de Cultura Contemporània de Barcelona (CCCB) sits right next door, sharing the same plaza, and is an easy add-on if you want more contemporary culture in one trip. La Rambla and the Boqueria market are a short walk east if you'd rather trade galleries for market stalls and a vermouth."
+    ]
+   }
+  ]
+ },
+ "barcelona-park-guell": {
+  "steps": [
+   {
+    "from": "2208e8846b19",
+    "to": "1a5fc0eb6fa3",
+    "at": "2026-12-24T19:36:45.353Z",
+    "removed": [
+     "[DESCRIPTION] Park Güell is Gaudí's hilltop fantasy of tiled dragons, wavy benches, and stone colonnades in the Gràcia district, open daily 9am–7:30pm. 4.4★ (247,372 reviews). What visitors say, hours, and tips.",
+     "[QUICK ANSWER] Park Güell is Gaudí's hilltop fantasy of tiled dragons, wavy benches, and stone colonnades in the Gràcia district, open daily 9am–7:30pm. The famous mosaic terrace and Monumental Zone require a timed-entry ticket booked in advance, while the rest of the park (woodland trails, viewpoints) is free. Go right at 9am, or on weekends aim for the 9–10am window, since 11am–3pm is when tour groups clog the main terrace.",
+     "[FAQ 2] Q: What time should I go to avoid crowds? A: Foot-traffic data shows weekends are busiest 11am–3pm, so aim for the 9–10am opening window on weekends. Weekdays stay comparatively calm throughout the day.",
+     "[FAQ 5] Q: What are the opening hours? A: Park Güell is open daily from 9:00 AM to 7:30 PM, with no variation by day of the week, but always confirm current hours before you go, as they can shift seasonally."
+    ],
+    "added": [
+     "[DESCRIPTION] Park Güell is Gaudí's hilltop fantasy of tiled dragons, wavy benches, and stone colonnades in the Gràcia district, open daily 9:30am–5:30pm. 4.4★ (247,372 reviews). What visitors say, hours, and tips.",
+     "[QUICK ANSWER] Park Güell is Gaudí's hilltop fantasy of tiled dragons, wavy benches, and stone colonnades in the Gràcia district, open daily 9:30am–5:30pm. The famous mosaic terrace and Monumental Zone require a timed-entry ticket booked in advance, while the rest of the park (woodland trails, viewpoints) is free. Come right at opening, since 11am–3pm on weekends is when tour groups clog the main terrace.",
+     "[FAQ 2] Q: What time should I go to avoid crowds? A: Weekends are busiest 11am–3pm, so on a Saturday or Sunday aim to arrive right at opening. Weekdays stay comparatively calm throughout the day.",
+     "[FAQ 5] Q: What are the opening hours? A: Park Güell is open daily from 9:30 AM to 5:30 PM, with no variation by day of the week, but always confirm current hours before you go, as they can shift seasonally."
     ]
    }
   ]
@@ -12158,6 +12183,21 @@
    }
   ]
  },
+ "new-orleans-napoleon-house": {
+  "steps": [
+   {
+    "from": "5e22ab9cec6d",
+    "to": "0fd77df78c4c",
+    "at": "2026-12-24T19:36:57.634Z",
+    "removed": [
+     "[QUICK ANSWER] Napoleon House, at 500 Chartres St in the French Quarter, is the spot for a muffaletta and a Pimm's Cup in a crumbling, sepia-toned courtyard that's been serving since 1914. It's open daily (11am–9pm most nights, till 10pm Fri–Sat), and since it's genuinely busy, aim for an early lunch on a weekday rather than the 3pm–8pm weekend crush. Budget an hour to linger. This is a place you sit in, not just eat at."
+    ],
+    "added": [
+     "[QUICK ANSWER] Napoleon House, at 500 Chartres St in the French Quarter, is the spot for a muffaletta and a Pimm's Cup in a crumbling, sepia-toned courtyard that's been serving since 1914. It's open daily from 11am to 10pm, and since it's genuinely busy, aim for an early lunch on a weekday rather than the 3pm–8pm weekend crush. Budget an hour to linger. This is a place you sit in, not just eat at."
+    ]
+   }
+  ]
+ },
  "new-york-city-league-of-legends-world-championship-finals-worlds-2026": {
   "steps": [
    {
@@ -13914,6 +13954,25 @@
      "- **Lightstick:** the official one is the Nachimbong, a compass-shaped stick. Inside Korean arenas, organisers commonly sync lightsticks over Bluetooth so the whole bowl changes colour together.\n- **Fanchants:** STAY chant the members' names in debut order (Bang Chan, Lee Know, Changbin, Hyunjin, Han, Felix, Seungmin, I.N) during the intros of major songs. Fans learn them from fan-made guide videos.\n- **Cameras:** filming and professional cameras are generally banned, and staff hold up warning signs during shows.\n- **Merch:** official merchandise booths usually stand outside the dome. On concert days, queues there tend to form hours before doors.",
      "Olympic Park is worth a walk in its own right. Its grass hills hide Mongchontoseong, an earthen fortress wall from the Baekje kingdom. The Peace Gate and the World Peace Gate plaza are where fans usually gather and take photos.",
      "Two stops west on Line 8 is Jamsil, home to Lotte World Tower, Seokchon Lake and the Lotte World complex. Restaurants around Bangi-dong's food alley, just south of the park, stay busy with late diners on concert nights. Visitors coming to the dome for a show often pick hotels in Jamsil to avoid a long trip after midnight."
+    ]
+   }
+  ]
+ },
+ "seville-alamillo-park": {
+  "steps": [
+   {
+    "from": "2c97ea628ffc",
+    "to": "09246d5b45e8",
+    "at": "2026-12-24T19:36:51.982Z",
+    "removed": [
+     "[QUICK ANSWER] Alamillo Park (Parque del Alamillo) in Seville is a sprawling green space on the west bank of the Guadalquivir, split into two halves by the old riverbed. It's open daily 7am–10pm, best tackled early: weekdays 7am–10am or weekends 7am–9am are the quiet windows before the crowds land from 11am onward. Rent a bike, walk the wetland trails, or bring a picnic; give it at least two hours.",
+     "[FAQ 2] Q: What is the quietest time to visit? A: Weekdays between 7am and 10am, or weekends between 7am and 9am. After that, especially on weekends, crowds build and stay heavy until the park closes at 10pm.",
+     "The park opens at 7am and closes at 10pm every day, all week, with no seasonal variation. Weekday mornings between 7am and 10am are the calmest stretch, before joggers and cyclists thicken the paths. On weekends the quiet window is even tighter: 7am to 9am, after which crowds build steadily and stay heavy from 11am right through to closing. If you want empty paths and good light for photos of the bridge, an early weekday visit beats any weekend slot."
+    ],
+    "added": [
+     "[QUICK ANSWER] Alamillo Park (Parque del Alamillo) in Seville is a sprawling green space on the west bank of the Guadalquivir, split into two halves by the old riverbed. It's open daily 7am–8pm, best tackled early: weekdays 7am–10am or weekends 7am–9am are the quiet windows before the crowds land from 11am onward. Rent a bike, walk the wetland trails, or bring a picnic; give it at least two hours.",
+     "[FAQ 2] Q: What is the quietest time to visit? A: Weekdays between 7am and 10am, or weekends between 7am and 9am. After that, especially on weekends, crowds build and stay heavy until the park closes at 8pm.",
+     "The park opens at 7am and closes at 8pm every day of the week. Weekday mornings between 7am and 10am are the calmest stretch, before joggers and cyclists thicken the paths. On weekends the quiet window is even tighter: 7am to 9am, after which crowds build steadily and stay heavy from 11am right through to closing. If you want empty paths and good light for photos of the bridge, an early weekday visit beats any weekend slot."
     ]
    }
   ]

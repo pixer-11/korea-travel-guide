@@ -1,6 +1,10 @@
 ---
 title: 'Pêche Seafood Grill: Where to Eat in New Orleans (4.6★)'
-description: Pêche Seafood Grill, at 800 Magazine St in the Warehouse District, is the place in New Orleans for whole coal-grilled fish, oysters, and gulf seafood in a rustic, weathered-wood dining room. 4.6★ (5,771 reviews). What visitors say, hours, and tips.
+description: >-
+  Pêche Seafood Grill, at 800 Magazine St in the Warehouse District, is the
+  place in New Orleans for whole coal-grilled fish, oysters, and gulf seafood in
+  a rustic, weathered-wood dining room. 4.6★ (5,934 reviews). What visitors say,
+  hours, and tips.
 country: United States
 region: New Orleans
 category: restaurant
@@ -17,7 +21,7 @@ place:
   name: Pêche Seafood Grill
   address: '800 Magazine St, New Orleans, LA 70130, USA'
   rating: 4.6
-  userRatingsTotal: 5771
+  userRatingsTotal: 5934
   priceLevel: 3
   googleMapsUrl: >-
     https://maps.google.com/?cid=9665197064724161172&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
@@ -61,18 +65,30 @@ quickAnswer: >-
   evenings.
 faq:
   - q: Do I need a reservation at Pêche Seafood Grill?
-    a: Not strictly, but weekend dinners (5pm–9pm) get busy fast. Reserve ahead for Friday/Saturday nights, or plan to walk in right at 5pm.
+    a: >-
+      Not strictly, but weekend dinners (5pm–9pm) get busy fast. Reserve ahead
+      for Friday/Saturday nights, or plan to walk in right at 5pm.
   - q: When is the quietest time to visit?
-    a: Weekdays from 11am to noon, or weekends from 11am to 1pm — both are well before the evening rush.
+    a: >-
+      Weekdays from 11am to noon, or weekends from 11am to 1pm — both are well
+      before the evening rush.
   - q: How much does a meal cost at Pêche?
-    a: It's mid-to-upper-range for New Orleans, with whole grilled fish and raw bar items priced by the piece. Expect the bill to add up if you order broadly.
+    a: >-
+      It's mid-to-upper-range for New Orleans, with whole grilled fish and raw
+      bar items priced by the piece. Expect the bill to add up if you order
+      broadly.
   - q: How do I get to Pêche from the French Quarter?
-    a: It's about a 10-15 minute walk or a short rideshare into the Warehouse District at 800 Magazine St, near the Convention Center and National WWII Museum.
+    a: >-
+      It's about a 10-15 minute walk or a short rideshare into the Warehouse
+      District at 800 Magazine St, near the Convention Center and National WWII
+      Museum.
   - q: How long should I plan to stay?
-    a: Budget 75-90 minutes for a full shared meal of raw bar, grilled fish, and sides — service moves at a relaxed, sit-down pace.
+    a: >-
+      Budget 75-90 minutes for a full shared meal of raw bar, grilled fish, and
+      sides — service moves at a relaxed, sit-down pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-09-21'
+updatedDate: '2026-12-24'
 ---
 ## Why Pêche is worth the wait
 
