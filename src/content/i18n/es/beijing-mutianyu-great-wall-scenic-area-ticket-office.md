@@ -1,49 +1,69 @@
 ---
 lang: es
 slug: beijing-mutianyu-great-wall-scenic-area-ticket-office
-srcHash: '7deed4c23047'
-title: 'Taquilla de la Zona Escénica de la Gran Muralla de Mutianyu: Guía de Viaje de Pekín'
-description: La taquilla de la Zona Escénica de la Gran Muralla de Mutianyu, en el distrito de Huairou, a unos 70-80 km al noreste del centro de Pekín, es donde se compran las entradas y los boletos combinados de teleférico y tobogán.
-quickAnswer: La taquilla de la Zona Escénica de la Gran Muralla de Mutianyu, en el distrito de Huairou, a unos 70-80 km al noreste del centro de Pekín, es donde se compran las entradas y los boletos combinados de teleférico y tobogán antes de recorrer uno de los tramos mejor conservados y menos concurridos de la Gran Muralla. Reserva entre medio día y un día completo, compra las entradas en línea o en el lugar, y toma el teleférico para evitar la subida inicial más empinada. Con una calificación de 4.8 sobre casi 1,500 reseñas, es constantemente uno de los puntos de acceso más cómodos para los visitantes de la Muralla.
+srcHash: '8cfcb9e68bfd'
+title: 'Gran Muralla de Mutianyu: guía de viaje de Pekín'
+description: A qué torre llegan el teleférico y el telesilla de la Gran Muralla de Mutianyu, cómo ir desde Pekín en taxi, autocar o autobús urbano, el horario de invierno y cómo reservar con el pasaporte.
+quickAnswer: 'Mutianyu es un largo tramo restaurado de la Gran Muralla, a unos 70 km del centro de Pekín y a hora y media en taxi. Decida cómo quiere subir antes de pagar: el teleférico llega a la torre 14 y el telesilla, a la torre 6, donde empieza el tobogán, y las entradas de uno no sirven para el otro. Calcule entre tres y cuatro horas en el recinto. Del 16 de noviembre al 15 de marzo abre de 8:00 a 17:30, con última entrada a las 17:00.'
 faq:
-  - q: ¿Cómo llego a la taquilla de Mutianyu desde el centro de Pekín sin un tour?
-    a: Toma un autobús o el metro hasta la estación de transporte de Dongzhimen (Dongzhimen Transport Hub) en Pekín, luego transborda a un autobús con destino a Huairou, seguido de un servicio de transporte local o un taxi hasta la zona escénica de Mutianyu. Un auto privado o un transporte organizado por el hotel (1.5–2 horas cada trayecto) es mucho más sencillo y es la opción más usada por los visitantes con poco tiempo.
-  - q: ¿Cuánto tiempo debo planear para visitar Mutianyu?
-    a: Una visita cómoda, incluyendo el traslado desde Pekín, caminar por algunas torres y el teleférico o el tobogán, toma al menos medio día; considera un día completo si lo combinas con un almuerzo tranquilo o una caminata más larga a lo largo de la muralla.
-  - q: ¿Vale la pena el teleférico en Mutianyu?
-    a: 'Sí, para la mayoría de los visitantes: la subida inicial desde la taquilla es empinada y puede tomar más de 40 minutos a pie, mientras que el teleférico te lleva a la muralla en pocos minutos, dejándote más energía para caminar por las almenas.'
-  - q: ¿Cuál es la mejor época del año para visitar Mutianyu?
-    a: De finales de septiembre a octubre por el follaje otoñal, o de abril a mayo por el clima primaveral templado, son generalmente consideradas las mejores ventanas; ambas evitan la humedad del verano y el hielo del invierno, manteniendo las multitudes manejables entre semana.
-  - q: ¿Hay instalaciones cerca de la taquilla?
-    a: 'Sí: baños, pequeños restaurantes y puestos de souvenirs y bocadillos se agrupan en la zona base cerca de la taquilla, aunque las opciones escasean conforme avanzas por la muralla.'
+  - q: ¿Es mejor el teleférico o el telesilla en Mutianyu?
+    a: En una primera visita, o si le dan miedo las alturas, suba en el teleférico de cabinas cerradas hasta la torre 14; queda cerca de la subida empinada del oeste. Si quiere bajar en tobogán, tome el telesilla abierto hasta la torre 6, porque el tobogán sale de allí. Son de empresas distintas, así que el billete de ida y vuelta del teleférico no vale para el tobogán. Para subir de una forma y bajar de otra, compre dos billetes sencillos.
+  - q: ¿Cómo se llega a Mutianyu desde Pekín sin una excursión organizada?
+    a: En taxi se tarda alrededor de hora y media; enseñe al conductor 慕田峪长城 P1停车场 (aparcamiento P1). Desde el extremo norte de la calle Qianmen salen autocares turísticos durante la mañana, hasta las 10:30 más o menos; el último de vuelta sale a las 16:00 o a las 16:30, según la línea. En autobús urbano, tome el 916 exprés (916快) de Dongzhimen a Huairou Beidajie y después el H23 hasta Mutianyu Jingqu.
+  - q: ¿Hay que reservar con antelación las entradas de Mutianyu?
+    a: Es recomendable, pero no obligatorio. Las entradas son nominativas y se pueden reservar hasta 30 días antes con el número de pasaporte, en la web oficial o en su cuenta de WeChat. También se venden en el día, hasta una hora antes del cierre. En ambos casos lleve el pasaporte original, porque lo comprueban en la entrada.
+  - q: ¿Cuál es el horario de Mutianyu en invierno y en verano?
+    a: Del 16 de noviembre al 15 de marzo abre todos los días de 8:00 a 17:30. Del 16 de marzo al 15 de noviembre, de 7:30 a 18:00 entre semana y de 7:30 a 18:30 los fines de semana. La venta de entradas termina una hora antes del cierre y el acceso, media hora antes. La lluvia, la nieve, la niebla o el viento fuerte pueden obligar a cerrar una parte o todo el recinto.
+  - q: ¿Cuánto tiempo hace falta para visitar Mutianyu?
+    a: Entre tres y cuatro horas en el recinto, suficientes para subir en teleférico o telesilla, recorrer a pie un tramo de la muralla con varias torres y comer. El recorrido completo, a pie hasta la torre 10, al oeste hasta la 20 y de vuelta al este hasta la 1, exige al menos cuatro horas. Con el viaje desde Pekín, reserve el día entero.
 ---
 
-## Por qué Mutianyu
+Mutianyu es la Gran Muralla tal como la imagina casi todo el mundo: unos 3 km de muralla sobre una cresta cubierta de bosque, con 23 torres de vigilancia y dos maneras de subir sin caminar, el teleférico y el telesilla. Lo difícil es acertar con el billete. El teleférico y el telesilla son de empresas distintas y llegan a puntos distintos de la muralla, así que elija su torre antes de llegar.
 
-Mutianyu es el tramo de la Gran Muralla que la mayoría de las guías de viaje recomiendan discretamente por encima del más famoso Badaling, y con buena razón: hay menos multitudes, está mejor restaurado y se encuentra en un dramático paisaje montañoso cubierto de bosques de castaños y pinos. Este tramo se construyó originalmente durante la dinastía Qi del Norte (siglo VI) y fue reconstruido ampliamente bajo la dinastía Ming (1368–1644) para proteger las rutas que conducían a la capital.
+## Primero, elija la torre
 
-Cuenta con una densidad inusual de torres de vigilancia —aproximadamente una cada 300 metros—, incluida la conocida plataforma de Zhengguantai, una estructura de tres torres que en su día sirvió como puesto de mando. La taquilla se encuentra en la base de la zona escénica y es el punto de partida para todos, ya sea que planees caminar, subir en teleférico o bajar en tobogán.
+- **Teleférico de cabinas cerradas, a la torre 14.** El recinto lo recomienda para la primera visita y para quien tenga miedo a las alturas. Se accede por la puerta norte. Con el billete de ida y vuelta hay que bajar por el mismo sitio.
+- **Telesilla abierto, a la torre 6.** Al lado empieza el tobogán, una pista metálica con freno de mano que baja hasta el pie de la montaña. Los dos usan la puerta del tobogán.
+- **A pie, a las torres 6, 8 o 10.** Son escaleras de principio a fin, unos 40 minutos.
 
-## Cómo llegar
+Si quiere subir en teleférico y bajar en tobogán, compre dos billetes sencillos. El paseo por la muralla entre ambos, de la torre 14 a la 6, lleva unos 40 minutos a paso tranquilo. La lluvia, la nieve, el hielo o el viento fuerte pueden parar el teleférico, el telesilla y el tobogán sin mucho aviso, así que tenga en cuenta también el camino a pie.
 
-Mutianyu está en el distrito de Huairou, a unos 70–80 km del centro de Pekín, lo que normalmente implica entre 1.5 y 2 horas en coche según el tráfico. No hay una línea de metro directa hasta Mutianyu, así que la mayoría de los visitantes llega por uno de tres métodos: un coche contratado o un chófer privado, un paquete de autobús turístico, o conexiones en autobús público vía Dongzhimen (busca autobuses o transportes que se dirijan a Huairou, para luego transbordar a un servicio local hasta la zona escénica).
+## Hacia dónde caminar
 
-Muchos hoteles en Pekín organizan transporte de ida y vuelta con algunas horas de espera incluidas, lo que suele ser la opción menos estresante para quienes visitan por primera vez. Si conduces por tu cuenta, las coordenadas GPS de la zona de la taquilla corresponden a Mu Tian Yu Lu, en Huairou Qu; hay estacionamientos disponibles cerca de la entrada.
+Al oeste de la torre 14, la muralla sube. El último tramo, entre las torres 19 y 20, se llama Cuesta de los Héroes (好汉坡) y es la escalera más empinada de la parte restaurada; desde arriba se ve toda la cresta recorrida. Calcule alrededor de una hora por sentido. Estuvo cerrado por obras buena parte de 2026 y reabrió a finales de octubre. Según la información oficial, el tramo abierto va de la torre 1 a la 20, así que prevea dar la vuelta en la 20 y siga hasta la 21, la 22 y la 23 solo si el personal le confirma que se puede pasar.
 
-## Qué ver y hacer
+Al este de la torre 14 el recorrido es más suave hasta la torre 4. Pasados el telesilla y el tobogán de la torre 6 está precisamente la torre 4, Zhengguantai, que en realidad son tres torres unidas. A partir de ahí la muralla vuelve a subir con fuerza, más de 100 metros, hasta la torre 1, la Gran Torre de la Esquina (大角楼), en el extremo oriental.
 
-Una vez que pases la taquilla, deberás elegir entre subir directamente por los escalones de piedra o tomar el teleférico parte del trayecto: un gasto que vale la pena dado lo empinado e irregular que es el ascenso inicial. Desde la estación superior del teleférico, puedes caminar en cualquier dirección a lo largo de la muralla: hacia la derecha (este) te lleva hacia la Torre 14 y más allá, hacia algunos tramos más exigentes, menos restaurados y con menos gente; hacia la izquierda (oeste) conduce a la torre de vigilancia de Zhengguantai, uno de los puntos más fotografiados de este tramo.
+- **Versión corta:** suba en teleférico, camine al oeste hasta la torre 16, dé la vuelta y baje en teleférico desde la 14.
+- **Versión larga:** suba a pie a la torre 10, siga al oeste hasta la 20, vaya después al este hasta la 1 y baje desde la 6. El recinto calcula al menos cuatro horas.
 
-Calcula al menos 3 horas para una caminata cómoda de ida y vuelta que cubra unas cuantas torres, o un día completo si quieres avanzar más a lo largo de la cresta. Para el descenso, el tobogán es una opción popular y algo kitsch que reduce el desgaste en las rodillas y resulta genuinamente divertida. En la base, pequeños puestos y restaurantes cerca de la taquilla venden bocadillos locales y platos sencillos de fideos o dumplings si necesitas reponer energías antes o después de la subida.
+## Cómo llegar desde Pekín
+
+Ningún tren ni línea de metro llega a Mutianyu. Estas son las formas de ir por su cuenta:
+
+- **Taxi o coche con conductor:** unos 70 km y hora y media. Pida el aparcamiento P1 y enseñe al conductor 慕田峪长城 P1停车场. Deje acordada la vuelta antes de subir.
+- **Autocar turístico desde Qianmen:** los autocares salen del extremo norte de la calle Qianmen durante toda la mañana. La línea de la taquilla 4 sale a las 7:30, 8:30, 9:30 y 10:30 y regresa a las 14:30, 15:30 y 16:30; en la otra línea, el último autocar de vuelta es a las 16:00. Compre el billete allí y pregunte a qué hora y de dónde sale el suyo de regreso.
+- **Autobús urbano:** el 916 exprés de Dongzhimen a Huairou Beidajie (怀柔北大街) y después el H23 hasta Mutianyu Jingqu (慕田峪景区). También van otras líneas H, así que compruebe el nombre en el poste de la parada. No se baje del 916 antes de Huairou Beidajie aunque alguien insista: desde hace años hay quien intenta que los viajeros bajen antes para llevarlos en taxi.
+
+Desde el aparcamiento se sube por una calle comercial hasta el centro de servicios. Un autobús lanzadera, con billete aparte, cubre los últimos 3 km hasta las puertas.
+
+Si está de escala, el recinto aconseja venir solo con al menos 14 horas en el aeropuerto de Pekín-Capital o 16 en el de Daxing.
+
+## Entradas y horario
+
+Las entradas son nominativas. Resérvelas hasta 30 días antes con el número de pasaporte en la web del recinto, en.mutianyugreatwall.com, o en su cuenta de WeChat, 慕田峪长城. También se venden en el día hasta una hora antes del cierre. En cualquier caso, lleve el pasaporte original.
+
+- **Del 16 de noviembre al 15 de marzo:** de 8:00 a 17:30, última entrada a las 17:00
+- **Del 16 de marzo al 15 de noviembre:** de 7:30 a 18:00 entre semana, última entrada a las 17:30; hasta las 18:30 los fines de semana, última entrada a las 18:00
+
+En invierno el teleférico tiene el mismo horario. En las vacaciones de verano la muralla ha llegado a cerrar más tarde, algunos años con una entrada nocturna aparte, así que mire la web si viaja en julio o agosto. No se admiten mascotas y está prohibido fumar. Deje el dron en casa: desde el 15 de noviembre de 2026 está prohibido incluso introducirlo en Pekín.
 
 ## Cuándo ir
 
-La primavera (abril–mayo) y el otoño (septiembre–octubre) ofrecen las temperaturas más agradables para caminar y el mejor paisaje —especialmente el otoño, cuando las colinas circundantes se tiñen de tonos rojos y dorados. El verano es caluroso y húmedo, con posibilidad real de lluvias repentinas, así que lleva un impermeable ligero si visitas entre junio y agosto. El invierno es frío pero a menudo sorprendentemente tranquilo, y la nieve ligera sobre la muralla ofrece un conjunto de fotos memorablemente distinto, aunque el piso puede resbalar.
+Las montañas se tiñen de rojo desde finales de octubre; en 2026 el recinto anunció el mejor momento el 6 de noviembre. Los melocotoneros silvestres y otros árboles florecen entre principios y mediados de abril. El invierno es frío y despejado, y el recinto sigue abierto, aunque la nieve o el hielo pueden cerrar algunas partes.
 
-Sin importar la temporada, llegar temprano (antes de las 8:30–9 am) permite evitar tanto las multitudes de los autobuses turísticos como el peor sol del mediodía, ya que gran parte del recorrido tiene poca sombra.
+Si puede, llegue a la hora de apertura. En los días largos del verano, llegar después de las 15:30 también evita las multitudes. Descarte el Año Nuevo chino, el puente del 1 de mayo y la semana del 1 al 7 de octubre.
 
-## Consejos prácticos
+## Comida, taquillas y aseos
 
-Los precios de las entradas y las tarifas adicionales del teleférico y el tobogán cambian periódicamente, así que confirma las tarifas y horarios vigentes en el sitio web oficial de Mutianyu o a través de tu hotel antes de salir. Usa calzado adecuado de senderismo o trekking: los escalones de la muralla son irregulares, a menudo empinados, y varían mucho en altura entre torre y torre.
-
-Lleva agua y protección solar, ya que las opciones para comprar suministros una vez que estás sobre la muralla son limitadas. Si la movilidad es una preocupación, ten en cuenta que el punto de acceso del teleférico todavía requiere caminar y subir escaleras para llegar hasta la muralla misma. Hay baños disponibles cerca de la taquilla y en algunos puntos a lo largo de la muralla, pero las instalaciones se vuelven más escasas cuanto más lejos camines.
+Coma abajo. Junto a la entrada hay restaurantes y una cafetería, y en la calle comercial, empanadillas, fideos y las cadenas de siempre. Hay aseos en el centro de servicios, en la parada de la lanzadera y en las dos estaciones del teleférico. El centro de visitantes tiene consignas gratuitas y presta sillas de ruedas, muletas y paraguas. Unas rampas llevan del aparcamiento a la entrada del teleférico, pero arriba, en la muralla, casi todo son escaleras, muchas empinadas y con peldaños desiguales, y hay poca sombra. Lleve calzado que agarre bien y agua.

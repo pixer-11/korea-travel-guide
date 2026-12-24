@@ -5186,6 +5186,12 @@
   "reason": "patrol reject: Shows Great Wall scenery, not the ticket office",
   "at": "2026-09-19T21:38:14.550Z"
  },
+ "beijing-mutianyu-great-wall-scenic-area-ticket-office\u0001https://upload.wikimedia.org/wikipedia/commons/6/6b/67058-The-Great-Wall%2C_Mutianyu.jpg": {
+  "slug": "beijing-mutianyu-great-wall-scenic-area-ticket-office",
+  "verdict": "MATCH",
+  "reason": "hand-picked: the Mutianyu wall itself, seen from the walkway — Shows Great Wall at Mutianyu with visitors walking",
+  "at": "2026-12-24T21:04:28.555Z"
+ },
  "beijing-national-museum-of-china\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/62684-Beijing-Tiananmen-Square_%2828609003992%29.jpg/1920px-62684-Beijing-Tiananmen-Square_%2828609003992%29.jpg": {
   "slug": "beijing-national-museum-of-china",
   "verdict": "MATCH",

@@ -67,6 +67,7 @@
   "beijing-jingshan-park": {"best":["morning"],"bad":[]},
   "beijing-lama-temple": {"best":["morning","afternoon"],"bad":["evening"]},
   "beijing-liulichang": {"best":["morning","afternoon"],"bad":["evening"]},
+  "beijing-mutianyu-great-wall-scenic-area-ticket-office": {"best":["morning"],"bad":["evening"],"out":"a day trip of its own: about 70 km from the city, an hour and a half by road each way"},
   "beijing-national-museum-of-china": {"best":["morning","afternoon"],"bad":["evening"]},
   "beijing-prince-gong-mansion": {"best":["morning"],"bad":["evening"]},
   "beijing-summer-palace": {"best":["morning","afternoon"],"bad":["evening"]},
